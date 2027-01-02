@@ -2,6 +2,314 @@
 --      E X P A N S I O N   F E A T U R E S    M O D U L E       --
 -------------------------------------------------------------------
 
+-- Descriptions used by this file.
+local OBTAIN_OF_THESE_BOOKS_TO_COMPLETE_THE_SET_DESCRIPTION = createLocalizationString({
+	readable = "Obtain 12 of these books to complete the set and receive the Discipline Priest Hidden A...",
+	constant = "OBTAIN_OF_THESE_BOOKS_TO_COMPLETE_THE_SET_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Obtain 12 of these books to complete the set and receive the Discipline Priest Hidden Artifact Appearance.\n\n|cFFE50D12IMPORTANT:|r Start with Volume IV and Archivist Inkforge in your Order Hall.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "集齐 12 本此类书籍即可完成套装，并获得戒律牧师隐藏神器外观。\n\n|cFFE50D12重要：|r先从职业大厅的档案员伊克弗吉和第四卷开始。",
+		-- TODO: tw = "",
+	},
+});
+local AFTER_ENTERING_THE_VIOLET_CITADEL_IN_NEW_DALARAN_DESCRIPTION = createLocalizationString({
+	readable = "After entering The Violet Citadel in new Dalaran, on the left side, there is an NPC nam...",
+	constant = "AFTER_ENTERING_THE_VIOLET_CITADEL_IN_NEW_DALARAN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "After entering The Violet Citadel in new Dalaran, on the left side, there is an NPC named Archivist Elysiana. Volume 1 is on the right-hand bookshelf behind her.\n\n|cFFE50D12NOTE:|r This is a World Spawn. If someone else has looted it, it might take a while for it to respawn!",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "进入新达拉然的紫罗兰城堡后，左侧有一名名叫档案员伊莉莎娜的角色。第 1 卷就在她身后右侧的书架上。\n\n|cFFE50D12注意：|r这是一个世界刷新点。如果已被别人拾取，可能需要一段时间才会重新刷新！",
+		-- TODO: tw = "",
+	},
+});
+local IN_THE_TOP_RIGHT_POINT_OF_THE_TEMPLE_DESCRIPTION = createLocalizationString({
+	readable = "In the top right point of the Temple alcove, Volume II is on a table in front of a Drae...",
+	constant = "IN_THE_TOP_RIGHT_POINT_OF_THE_TEMPLE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "In the top right point of the Temple alcove, Volume II is on a table in front of a Draenei Anchorite.\n\n|cFFE50D12NOTE:|r This is a World Spawn. If someone else has looted it, it might take a while for it to respawn!",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在神殿壁龛的右上角，第二卷放在一名德莱尼隐修士面前的桌子上。\n\n|cFFE50D12注意：|r这是一个世界刷新点。如果已被别人拾取，可能需要一段时间才会重新刷新！",
+		-- TODO: tw = "",
+	},
+});
+local VOLUME_III_IS_ON_TOP_OF_A_BOOKSHELF_DESCRIPTION = createLocalizationString({
+	readable = "Volume III is on top of a bookshelf on the left side of the cloister, on the ground flo...",
+	constant = "VOLUME_III_IS_ON_TOP_OF_A_BOOKSHELF_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Volume III is on top of a bookshelf on the left side of the cloister, on the ground floor.\n\n|cFFE50D12NOTE:|r This is a World Spawn. If someone else has looted it, it might take a while for it to respawn!",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "第三卷在底层回廊左侧的书架顶上。\n\n|cFFE50D12注意：|r这是一个世界刷新点。如果已被别人拾取，可能需要一段时间才会重新刷新！",
+		-- TODO: tw = "",
+	},
+});
+local YOU_MUST_GET_VOLUME_IV_FIRST_IN_ORDER_DESCRIPTION = createLocalizationString({
+	readable = "You must get Volume IV first in order to collect the others. Talk to Archivist Inkforge...",
+	constant = "YOU_MUST_GET_VOLUME_IV_FIRST_IN_ORDER_DESCRIPTION",
+	export = true,
+	text = {
+		en = "You must get Volume IV first in order to collect the others. Talk to Archivist Inkforge. Always choose the middle answer (passive curious, not judging) and he will give you Volume IV.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "你必须先拿到第四卷，才能收集其他卷册。与档案员伊克弗吉交谈。始终选择中间的答案（被动好奇，不带评判），他就会把第四卷交给你。",
+		-- TODO: tw = "",
+	},
+});
+local ENTER_CHILLHEARTS_ROOM_YOU_DONT_NEED_TO_KILL_DESCRIPTION = createLocalizationString({
+	readable = "Enter Chillheart's room - you don't need to kill the boss. Kill the first trash-pack on...",
+	constant = "ENTER_CHILLHEARTS_ROOM_YOU_DONT_NEED_TO_KILL_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Enter Chillheart's room - you don't need to kill the boss. Kill the first trash-pack on the right side. Volume V is on top of the 6th bookshelf from the right.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "进入寒心的房间——你不需要击杀首领。击杀右侧的第一波小怪。第五卷在从右数第 6 个书架的顶部。",
+		-- TODO: tw = "",
+	},
+});
+local IN_THE_TOP_LEFT_POINT_OF_THE_TEMPLE_DESCRIPTION = createLocalizationString({
+	readable = "In the top left point of the Temple alcove, Volume VI is on a shelf to the left of Meri...",
+	constant = "IN_THE_TOP_LEFT_POINT_OF_THE_TEMPLE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "In the top left point of the Temple alcove, Volume VI is on a shelf to the left of Meridelle Lightspark.\n\n|cFFE50D12NOTE:|r This is a World Spawn. If someone else has looted it, it might take a while for it to respawn!",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在神殿壁龛的左上角，第六卷在梅丽黛尔·光星左侧的架子上。\n\n|cFFE50D12注意：|r这是一个世界刷新点。如果已被别人拾取，可能需要一段时间才会重新刷新！",
+		-- TODO: tw = "",
+	},
+});
+local RUN_THROUGH_THE_INSTANCE_TO_FLAMEWEAVER_KOEGLERS_ROOM_DESCRIPTION = createLocalizationString({
+	readable = "Run through the instance to Flameweaver Koegler's room. On the left-hand side of the ro...",
+	constant = "RUN_THROUGH_THE_INSTANCE_TO_FLAMEWEAVER_KOEGLERS_ROOM_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Run through the instance to Flameweaver Koegler's room. On the left-hand side of the room there's a table with a candelabra. Volume VII is on the bench between the table and the bookshelf.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "穿过副本前往织焰者科格勒的房间。房间左侧有一张放着烛台的桌子。第七卷在桌子和书架之间的长凳上。",
+		-- TODO: tw = "",
+	},
+});
+local IN_ORDER_TO_BE_ABLE_TO_LOOT_VOLUME_DESCRIPTION = createLocalizationString({
+	readable = "In order to be able to loot Volume VIII, you must kill the Rare AFTER getting Volume IV...",
+	constant = "IN_ORDER_TO_BE_ABLE_TO_LOOT_VOLUME_DESCRIPTION",
+	export = true,
+	text = {
+		en = "In order to be able to loot Volume VIII, you must kill the Rare AFTER getting Volume IV from Archivist Inkforge in your Order Hall.\n\n|cFFE50D12WARNING:|r If several Priests kill the Rare, only one will be able to loot it!",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "要拾取第八卷，你必须在从职业大厅的档案员伊克弗吉处拿到第四卷之后，再击杀该稀有怪物。\n\n|cFFE50D12警告：|r如果多名牧师击杀了该稀有怪物，只有一人能拾取！",
+		-- TODO: tw = "",
+	},
+});
+local IN_ORDER_TO_BE_ABLE_TO_LOOT_VOLUME_2BD81_DESCRIPTION = createLocalizationString({
+	readable = "In order to be able to loot Volume IX, you must kill the Rare AFTER getting Volume IV f...",
+	constant = "IN_ORDER_TO_BE_ABLE_TO_LOOT_VOLUME_2BD81_DESCRIPTION",
+	export = true,
+	text = {
+		en = "In order to be able to loot Volume IX, you must kill the Rare AFTER getting Volume IV from Archivist Inkforge in your Order Hall.\n\n|cFFE50D12WARNING:|r If several Priests kill the Rare, only one will be able to loot it!",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "要拾取第九卷，你必须在从职业大厅的档案员伊克弗吉处拿到第四卷之后，再击杀该稀有怪物。\n\n|cFFE50D12警告：|r如果多名牧师击杀了该稀有怪物，只有一人能拾取！",
+		-- TODO: tw = "",
+	},
+});
+local AFTER_DEFEATING_THE_AMALGAM_OF_SOULS_YOU_WILL_DESCRIPTION = createLocalizationString({
+	readable = "After defeating The Amalgam of Souls, you will enter the Library with a large setup in...",
+	constant = "AFTER_DEFEATING_THE_AMALGAM_OF_SOULS_YOU_WILL_DESCRIPTION",
+	export = true,
+	text = {
+		en = "After defeating The Amalgam of Souls, you will enter the Library with a large setup in the middle.\nHead along the left side, Volume X is on one of the tables.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "击败灵魂聚合体后，你会进入图书馆，中央有一处大型陈设。\n沿左侧前行，第十卷就在其中一张桌子上。",
+		-- TODO: tw = "",
+	},
+});
+local AFTER_DEFEATING_THE_CURATOR_JUMP_DOWN_TO_THE_DESCRIPTION = createLocalizationString({
+	readable = "After defeating The Curator, jump down to the right and head straight into the first no...",
+	constant = "AFTER_DEFEATING_THE_CURATOR_JUMP_DOWN_TO_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "After defeating The Curator, jump down to the right and head straight into the first nook. There is a tapestry on the wall and three bookshelves below. Volume XI is on the bottom of the left-hand bookshelf.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "击败馆长后，向右跳下并径直走入第一个角落。墙上挂着一幅挂毯，下方有三个书架。第十一卷在左边书架的底层。",
+		-- TODO: tw = "",
+	},
+});
+local IN_ORDER_TO_BE_ABLE_TO_LOOT_VOLUME_24429_DESCRIPTION = createLocalizationString({
+	readable = "In order to be able to loot Volume XII, you must kill the Rare AFTER getting Volume IV...",
+	constant = "IN_ORDER_TO_BE_ABLE_TO_LOOT_VOLUME_24429_DESCRIPTION",
+	export = true,
+	text = {
+		en = "In order to be able to loot Volume XII, you must kill the Rare AFTER getting Volume IV from Archivist Inkforge in your Order Hall.\n\n|cFFE50D12WARNING:|r If several Priests kill the Rare, only one will be able to loot it!",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "要拾取第十二卷，你必须在从职业大厅的档案员伊克弗吉处拿到第四卷之后，再击杀该稀有怪物。\n\n|cFFE50D12警告：|r如果多名牧师击杀了该稀有怪物，只有一人能拾取！",
+		-- TODO: tw = "",
+	},
+});
+local ONCE_YOU_HAVE_OBTAINED_ALL_VOLUMES_RETURN_TO_DESCRIPTION = createLocalizationString({
+	readable = "Once you have obtained all 12 volumes, return to Archivist Inkforge in the class order...",
+	constant = "ONCE_YOU_HAVE_OBTAINED_ALL_VOLUMES_RETURN_TO_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Once you have obtained all 12 volumes, return to Archivist Inkforge in the class order hall and give them to him and he will give you this item.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "收集齐全部 12 卷后，返回职业大厅找到档案员伊克弗吉，将它们交给他，他就会把此物品交给你。",
+		-- TODO: tw = "",
+	},
+});
+local ONLY_AVAILABLE_IF_YOU_HAVE_THE_TITHE_ORDER_DESCRIPTION = createLocalizationString({
+	readable = "Only available if you have the Tithe order hall upgrade.",
+	constant = "ONLY_AVAILABLE_IF_YOU_HAVE_THE_TITHE_ORDER_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Only available if you have the |cFFFFD700Tithe|r order hall upgrade.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "只有拥有|cFFFFD700什一税|r职业大厅升级时才可获得。",
+		-- TODO: tw = "",
+	},
+});
+local ONLY_AVAILABLE_IF_YOU_HAVE_THE_ARMAMENTS_OF_DESCRIPTION = createLocalizationString({
+	readable = "Only available if you have the Armaments of Light order hall upgrade.",
+	constant = "ONLY_AVAILABLE_IF_YOU_HAVE_THE_ARMAMENTS_OF_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Only available if you have the |cFFFFD700Armaments of Light|r order hall upgrade.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "只有拥有|cFFFFD700圣光军备|r职业大厅升级时才可获得。",
+		-- TODO: tw = "",
+	},
+});
+local ONLY_AVAILABLE_IF_YOU_HAVE_THE_BLESSED_SEALS_DESCRIPTION = createLocalizationString({
+	readable = "Only available if you have the Blessed Seals order hall upgrade.",
+	constant = "ONLY_AVAILABLE_IF_YOU_HAVE_THE_BLESSED_SEALS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Only available if you have the |cFFFFD700Blessed Seals|r order hall upgrade.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "只有拥有|cFFFFD700受祝福的印记|r职业大厅升级时才可获得。",
+		-- TODO: tw = "",
+	},
+});
+
 root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 	n(CLASS_HALL, {
 		cl(PRIEST, bubbleDownSelf({ classes = { PRIEST } }, {
@@ -23,25 +331,25 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 				})),
 				n(ARTIFACTS, {
 					header(HEADERS.Item, 141332, {	-- The Annals of Light and Shadow
-						description = "Obtain 12 of these books to complete the set and receive the Discipline Priest Hidden Artifact Appearance.\n\n|cFFE50D12IMPORTANT:|r Start with Volume IV and Archivist Inkforge in your Order Hall.",
+						description = OBTAIN_OF_THESE_BOOKS_TO_COMPLETE_THE_SET_DESCRIPTION,
 						groups = sharedData({
 							groups = { i(141332) },	-- The Annals of Light and Shadow
 						},{
 							q(44339, {	-- Volume I
 								name = "|cFFFFFFFFVolume I|r | The Violet Citadel in new Dalaran.",
-								description = "After entering The Violet Citadel in new Dalaran, on the left side, there is an NPC named Archivist Elysiana. Volume 1 is on the right-hand bookshelf behind her.\n\n|cFFE50D12NOTE:|r This is a World Spawn. If someone else has looted it, it might take a while for it to respawn!",
+								description = AFTER_ENTERING_THE_VIOLET_CITADEL_IN_NEW_DALARAN_DESCRIPTION,
 								provider = { "o", 252294 },	-- The Annals of Light and Shadow - Volume I
 								coord = { 30.0, 51.4, LEGION_DALARAN },
 							}),
 							q(44340, {	-- Volume II
 								name = "|cFFFFFFFFVolume II|r | Behind Juvess the Duskwhisperer in the Class Order Hall.",
-								description = "In the top right point of the Temple alcove, Volume II is on a table in front of a Draenei Anchorite.\n\n|cFFE50D12NOTE:|r This is a World Spawn. If someone else has looted it, it might take a while for it to respawn!",
+								description = IN_THE_TOP_RIGHT_POINT_OF_THE_TEMPLE_DESCRIPTION,
 								provider = { "o", 252295 },	-- The Annals of Light and Shadow - Volume II
 								coord = { 58.4, 24.8, NETHERLIGHT_TEMPLE },
 							}),
 							q(44341, {	-- Volume III
 								name = "|cFFFFFFFFVolume III|r | New Hearthglen in Northrend.",
-								description = "Volume III is on top of a bookshelf on the left side of the cloister, on the ground floor.\n\n|cFFE50D12NOTE:|r This is a World Spawn. If someone else has looted it, it might take a while for it to respawn!",
+								description = VOLUME_III_IS_ON_TOP_OF_A_BOOKSHELF_DESCRIPTION,
 								provider = { "o", 252296 },	-- The Annals of Light and Shadow - Volume III
 								coords = {
 									{ 72.2, 73.4, DRAGONBLIGHT },	-- Entrance to cloister
@@ -50,13 +358,13 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							}),
 							q(44342, {	-- Volume IV
 								name = "|cFFFFFFFFVolume IV|r | Archivist Inkforge in the class order hall.",
-								description = "You must get Volume IV first in order to collect the others. Talk to Archivist Inkforge. Always choose the middle answer (passive curious, not judging) and he will give you Volume IV.",
+								description = YOU_MUST_GET_VOLUME_IV_FIRST_IN_ORDER_DESCRIPTION,
 								provider = { "n", 111119 },	-- Archivist Inkforge
 								coord = { 62.8, 36.0, NETHERLIGHT_TEMPLE },
 							}),
 							q(44343, {	-- Volume V
 								name = "|cFFFFFFFFVolume V|r | Chillheart's room in Scholomance.",
-								description = "Enter Chillheart's room - you don't need to kill the boss. Kill the first trash-pack on the right side. Volume V is on top of the 6th bookshelf from the right.",
+								description = ENTER_CHILLHEARTS_ROOM_YOU_DONT_NEED_TO_KILL_DESCRIPTION,
 								providers = {
 									{ "o", 252297 },	-- The Annals of Light and Shadow - Volume V
 									-- #if AFTER 11.2.5
@@ -77,13 +385,13 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							}),
 							q(44344, {	-- Volume VI
 								name = "|cFFFFFFFFVolume VI|r | Bookshelf to the left of Meridelle Lightspark in the Class Order Hall. ",
-								description = "In the top left point of the Temple alcove, Volume VI is on a shelf to the left of Meridelle Lightspark.\n\n|cFFE50D12NOTE:|r This is a World Spawn. If someone else has looted it, it might take a while for it to respawn!",
+								description = IN_THE_TOP_LEFT_POINT_OF_THE_TEMPLE_DESCRIPTION,
 								provider = { "o", 252298 },	-- The Annals of Light and Shadow - Volume VI
 								coord = { 37.2, 25.1, NETHERLIGHT_TEMPLE },
 							}),
 							q(44345, {	-- Volume VII
 								name = "|cFFFFFFFFVolume VII|r | The Flameweaver's library in Scarlet Halls.",
-								description = "Run through the instance to Flameweaver Koegler's room. On the left-hand side of the room there's a table with a candelabra. Volume VII is on the bench between the table and the bookshelf.",
+								description = RUN_THROUGH_THE_INSTANCE_TO_FLAMEWEAVER_KOEGLERS_ROOM_DESCRIPTION,
 								providers = {
 									{ "o", 252299 },	-- The Annals of Light and Shadow - Volume VII
 									-- #if AFTER 11.2.5
@@ -104,19 +412,19 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							}),
 							q(44350, {	-- Volume VIII
 								name = "|cFFFFFFFFVolume VIII|r | Inquisitor Ernstenbok, a Rare in the cave southwest of Halls of Valor, Stormheim.",
-								description = "In order to be able to loot Volume VIII, you must kill the Rare AFTER getting Volume IV from Archivist Inkforge in your Order Hall.\n\n|cFFE50D12WARNING:|r If several Priests kill the Rare, only one will be able to loot it!",
+								description = IN_ORDER_TO_BE_ABLE_TO_LOOT_VOLUME_DESCRIPTION,
 								provider = { "n", 90139 },	-- Inquisitor Ernstenbok
 								coord = { 63.6, 74.4, STORMHEIM },
 							}),
 							q(44347, {	-- Volume IX
 								name = "|cFFFFFFFFVolume IX|r | Artificer Lothaire in Moon Guard Stronghold, Suramar.",
-								description = "In order to be able to loot Volume IX, you must kill the Rare AFTER getting Volume IV from Archivist Inkforge in your Order Hall.\n\n|cFFE50D12WARNING:|r If several Priests kill the Rare, only one will be able to loot it!",
+								description = IN_ORDER_TO_BE_ABLE_TO_LOOT_VOLUME_2BD81_DESCRIPTION,
 								provider = { "n", 106351 },	-- Artificer Lothaire
 								coord = { 33.8, 15.0, SURAMAR },
 							}),
 							q(44348, {	-- Volume X
 								name = "|cFFFFFFFFVolume X|r | Black Rook Hold Library.",
-								description = "After defeating The Amalgam of Souls, you will enter the Library with a large setup in the middle.\nHead along the left side, Volume X is on one of the tables.",
+								description = AFTER_DEFEATING_THE_AMALGAM_OF_SOULS_YOU_WILL_DESCRIPTION,
 								provider = { "o", 252300 },	-- The Annals of Light and Shadow - Volume X
 								coords = {
 									{ 38.4, 50.8, VALSHARAH },	-- Black Rook Hold entrance
@@ -125,7 +433,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							}),
 							q(44349, {	-- Volume XI
 								name = "|cFFFFFFFFVolume XI|r | Guardian's Library in old Karazhan.",
-								description = "After defeating The Curator, jump down to the right and head straight into the first nook. There is a tapestry on the wall and three bookshelves below. Volume XI is on the bottom of the left-hand bookshelf.",
+								description = AFTER_DEFEATING_THE_CURATOR_JUMP_DOWN_TO_THE_DESCRIPTION,
 								providers = {
 									{ "o", 252301 },	-- The Annals of Light and Shadow - Volume XI
 									-- #if AFTER 11.2.5
@@ -146,12 +454,12 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							}),
 							q(44346, {	-- Volume XII
 								name = "|cFFFFFFFFVolume XII|r | Chief Bitterbrine in The Queen's Reprisal, Azsuna.",
-								description = "In order to be able to loot Volume XII, you must kill the Rare AFTER getting Volume IV from Archivist Inkforge in your Order Hall.\n\n|cFFE50D12WARNING:|r If several Priests kill the Rare, only one will be able to loot it!",
+								description = IN_ORDER_TO_BE_ABLE_TO_LOOT_VOLUME_24429_DESCRIPTION,
 								provider = { "n", 106990 },	-- Chief Bitterbrine
 								coord = { 65.6, 56.8, AZSUNA },
 							}),
 							i(139567, {	-- Writings of the End
-								description = "Once you have obtained all 12 volumes, return to Archivist Inkforge in the class order hall and give them to him and he will give you this item.",
+								description = ONCE_YOU_HAVE_OBTAINED_ALL_VOLUMES_RETURN_TO_DESCRIPTION,
 								coord = { 62.5, 36.3, NETHERLIGHT_TEMPLE },
 								cost = { { "i", 141332, 12 } },	-- The Annals of Light and Shadow
 								groups = { artifact(738) },	-- Tomekeeper's Spire, Discipline Priest Hidden Artifact appearance
@@ -1128,17 +1436,17 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 				}),
 				n(SPECIAL, {
 					q(44306, {	-- Blessings of the Order
-						description = "Only available if you have the |cFFFFD700Tithe|r order hall upgrade.",
+						description = ONLY_AVAILABLE_IF_YOU_HAVE_THE_TITHE_ORDER_DESCRIPTION,
 						provider = { "n", 111773 },	-- Sister Oriel
 						coord = { 61.6, 45.6, NETHERLIGHT_TEMPLE },
 					}),
 					q(44229, {	-- Champion Armaments
-						description = "Only available if you have the |cFFFFD700Armaments of Light|r order hall upgrade.",
+						description = ONLY_AVAILABLE_IF_YOU_HAVE_THE_ARMAMENTS_OF_DESCRIPTION,
 						provider = { "n", 110595 },	-- Lilith
 						coord = { 45.8, 27.2, NETHERLIGHT_TEMPLE },
 					}),
 					q(44230, {	-- The Fates Bless Us
-						description = "Only available if you have the |cFFFFD700Blessed Seals|r order hall upgrade.",
+						description = ONLY_AVAILABLE_IF_YOU_HAVE_THE_BLESSED_SEALS_DESCRIPTION,
 						provider = { "n", 110819 },	-- Truth
 						coord = { 58.6, 29.9, NETHERLIGHT_TEMPLE },
 					}),

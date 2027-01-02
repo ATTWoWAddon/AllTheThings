@@ -2,6 +2,99 @@
 --   D U N G E O N S  &  R A I D S  M O D U L E    --
 -----------------------------------------------------
 ------ Encounter Constants ------
+
+-- Descriptions used by this file.
+local IN_THE_BUILDING_DIRECTLY_AT_THE_END_OF_DESCRIPTION = createLocalizationString({
+	readable = "In the building directly at the end of the first road after entering the dungeon.",
+	constant = "IN_THE_BUILDING_DIRECTLY_AT_THE_END_OF_DESCRIPTION",
+	export = true,
+	text = {
+		en = "In the building directly at the end of the first road after entering the dungeon.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "进入地下城后，沿第一条路直走到底，就在那栋建筑里。",
+		-- TODO: tw = "",
+	},
+});
+local SEEMS_TO_REQUIRE_AT_LEAST_BFA_ENGINEERING_SKILL_DESCRIPTION = createLocalizationString({
+	readable = "Seems to require at least 175 BFA Engineering Skill to drop.",
+	constant = "SEEMS_TO_REQUIRE_AT_LEAST_BFA_ENGINEERING_SKILL_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Seems to require at least 175 BFA Engineering Skill to drop.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "似乎需要至少 175 点《争霸艾泽拉斯》工程学技能才会掉落。",
+		-- TODO: tw = "",
+	},
+});
+local SEEMS_TO_REQUIRE_AT_LEAST_BFA_ENGINEERING_SKILL_13CEC_DESCRIPTION = createLocalizationString({
+	readable = "Seems to require at least 225 BFA Engineering Skill to drop.",
+	constant = "SEEMS_TO_REQUIRE_AT_LEAST_BFA_ENGINEERING_SKILL_13CEC_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Seems to require at least 225 BFA Engineering Skill to drop.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "似乎需要至少 225 点《争霸艾泽拉斯》工程学技能才会掉落。",
+		-- TODO: tw = "",
+	},
+});
+local SEEMS_TO_REQUIRE_AT_LEAST_BFA_ENGINEERING_SKILL_708E5_DESCRIPTION = createLocalizationString({
+	readable = "Seems to require at least 200 BFA Engineering Skill to drop.",
+	constant = "SEEMS_TO_REQUIRE_AT_LEAST_BFA_ENGINEERING_SKILL_708E5_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Seems to require at least 200 BFA Engineering Skill to drop.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "似乎需要至少 200 点《争霸艾泽拉斯》工程学技能才会掉落。",
+		-- TODO: tw = "",
+	},
+});
+local SEEMS_TO_REQUIRE_AT_LEAST_BFA_ENGINEERING_SKILL_EB30E_DESCRIPTION = createLocalizationString({
+	readable = "Seems to require at least 250 BFA Engineering Skill to drop.",
+	constant = "SEEMS_TO_REQUIRE_AT_LEAST_BFA_ENGINEERING_SKILL_EB30E_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Seems to require at least 250 BFA Engineering Skill to drop.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "似乎需要至少 250 点《争霸艾泽拉斯》工程学技能才会掉落。",
+		-- TODO: tw = "",
+	},
+});
+
 local PUMMELER = 2109
 local AZEROKK = 2114
 local RIXXA = 2115
@@ -193,7 +286,7 @@ appendAllGroups(SeasonDifficultyGroups, {
 local INSTANCE_GROUPS = {
 	n(VENDORS, {
 		n(140319, {	-- Hobart Grapplehammer
-			description = "In the building directly at the end of the first road after entering the dungeon.",
+			description = IN_THE_BUILDING_DIRECTLY_AT_THE_END_OF_DESCRIPTION,
 			groups = {
 				i(161131, {	-- Barely Stable Azerite Reactor
 					cost = { { "g", 300000000 } },	-- 30k gold
@@ -247,16 +340,16 @@ local INSTANCE_GROUPS = {
 			ach(12844),	-- The MOTHERLODE!!
 			ig(163708),	-- Ironfoe (Dark Iron Dwarf Quest Item)
 			ig(161136, {	-- Azerite Forged Protection Plating
-				description = "Seems to require at least 175 BFA Engineering Skill to drop.",
+				description = SEEMS_TO_REQUIRE_AT_LEAST_BFA_ENGINEERING_SKILL_DESCRIPTION,
 			}),
 			ig(161137, {	-- Blast-Fired Electric Servomotor
-				description = "Seems to require at least 225 BFA Engineering Skill to drop.",
+				description = SEEMS_TO_REQUIRE_AT_LEAST_BFA_ENGINEERING_SKILL_13CEC_DESCRIPTION,
 			}),
 			ig(161132, {	-- Crush Resistant Stabilizer
-				description = "Seems to require at least 200 BFA Engineering Skill to drop.",
+				description = SEEMS_TO_REQUIRE_AT_LEAST_BFA_ENGINEERING_SKILL_708E5_DESCRIPTION,
 			}),
 			ig(161129, {	-- Mecha-Mogul Mk1 Remote Activation Device
-				description = "Seems to require at least 250 BFA Engineering Skill to drop.",
+				description = SEEMS_TO_REQUIRE_AT_LEAST_BFA_ENGINEERING_SKILL_EB30E_DESCRIPTION,
 				requireSkill = ENGINEERING,
 				cost = { { "i", 161138, 1 } },	-- Azerite Inspir-A-Geneering Elixir
 			}),
@@ -280,7 +373,7 @@ local INSTANCE_GROUPS = {
 	Difficulty(DIFFICULTY.DUNGEON.MYTHIC).AddGroups({
 		n(ZONE_DROPS, {
 			ig(161138, {	-- Azerite Inspir-A-Geneering Elixir
-				description = "Seems to require at least 225 BFA Engineering Skill to drop.",
+				description = SEEMS_TO_REQUIRE_AT_LEAST_BFA_ENGINEERING_SKILL_13CEC_DESCRIPTION,
 				requireSkill = ENGINEERING,
 				crs = {
 					133430,	-- Venture Co. Mastermind
@@ -299,13 +392,13 @@ local INSTANCE_GROUPS = {
 			requireSkill = ENGINEERING,
 		},{
 			ig(161136, {	-- Azerite Forged Protection Plating
-				description = "Seems to require at least 175 BFA Engineering Skill to drop.",
+				description = SEEMS_TO_REQUIRE_AT_LEAST_BFA_ENGINEERING_SKILL_DESCRIPTION,
 			}),
 			ig(161137, {	-- Blast-Fired Electric Servomotor
-				description = "Seems to require at least 225 BFA Engineering Skill to drop.",
+				description = SEEMS_TO_REQUIRE_AT_LEAST_BFA_ENGINEERING_SKILL_13CEC_DESCRIPTION,
 			}),
 			ig(161132, {	-- Crush Resistant Stabilizer
-				description = "Seems to require at least 200 BFA Engineering Skill to drop.",
+				description = SEEMS_TO_REQUIRE_AT_LEAST_BFA_ENGINEERING_SKILL_708E5_DESCRIPTION,
 			}),
 		})),
 		BossOnly(PUMMELER, {

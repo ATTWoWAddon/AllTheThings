@@ -3,6 +3,27 @@
 -----------------------------------------------------
 
 ------ Encounter Constants ------
+
+-- Descriptions used by this file.
+local IN_KASRETHS_WING_OF_THE_DUNGEON_ARE_CORESPARK_DESCRIPTION = createLocalizationString({
+	readable = "In Kasreth's wing of the dungeon are 5 Corespark Conduits. As a group, stand on all 5 a...",
+	constant = "IN_KASRETHS_WING_OF_THE_DUNGEON_ARE_CORESPARK_DESCRIPTION",
+	export = true,
+	text = {
+		en = "In Kasreth's wing of the dungeon are 5 Corespark Conduits. As a group, stand on all 5 at the same time for a few seconds to spawn a cage holding Gortham. The conduits hurt.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在副本中卡斯雷斯的区域有5个芯火花导管。全队同时站在全部5个导管上几秒钟，就会生成一个关着高尔萨姆的笼子。导管会造成伤害。",
+		-- TODO: tw = "",
+	},
+});
+
 local KASRETH = 2813;
 local NYSARRA = 2814;
 local LOTHRAXION = 2815;
@@ -32,7 +53,7 @@ root(ROOTS.Instances, expansion(EXPANSION.MID, {
 		groups = {
 			Difficulty(DIFFICULTY.DUNGEON.MULTI.NORMAL_PLUS).AddGroups({
 				ach(61585, {	-- You Conduit!
-					description = "In Kasreth's wing of the dungeon are 5 Corespark Conduits. As a group, stand on all 5 at the same time for a few seconds to spawn a cage holding Gortham. The conduits hurt.",
+					description = IN_KASRETHS_WING_OF_THE_DUNGEON_ARE_CORESPARK_DESCRIPTION,
 					groups = {
 						o(619736, {	-- Netherstorm Structural Cage
 							i(262774),	-- Gortham (PET!)

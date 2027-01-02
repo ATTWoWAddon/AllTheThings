@@ -2,12 +2,68 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local DO_NOT_KILL_FABIOUS_SPAWNS_EVERY_COUPLE_HOURS_DESCRIPTION = createLocalizationString({
+	readable = "!!DO NOT KILL!! Fabious spawns every couple hours, walks around for a couple minutes, t...",
+	constant = "DO_NOT_KILL_FABIOUS_SPAWNS_EVERY_COUPLE_HOURS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "|c00CC2222!!DO NOT KILL!!|r\n|cFFFFD700Fabious|r spawns every couple hours, walks around for a couple minutes, then disappears. Use the |cFFFFD700S.E.L.F.I.E. Camera MkII|r to take a picture with him for the mount.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "|c00CC2222!!不要杀死!!|r\n|cFFFFD700法比乌斯|r每隔几小时刷新一次，四处走动几分钟后消失。使用|cFFFFD700自拍相机二代|r与他合影以获得坐骑。",
+		-- TODO: tw = "",
+	},
+});
+local FEED_THE_SAME_RAVENOUS_SLIME_A_CRITTER_BY_DESCRIPTION = createLocalizationString({
+	readable = "Feed the same Ravenous Slime a critter by using a Prismatic Crystal to charm them. Do t...",
+	constant = "FEED_THE_SAME_RAVENOUS_SLIME_A_CRITTER_BY_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Feed the same |cFFFFD700Ravenous Slime|r a critter by using a |cFFFFD700Prismatic Crystal|r to charm them. Do this for 5 days to get a random pet from the cocoon. You can do this for each |cFFFFD700Ravenous Slime|r once per week.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "使用|cFFFFD700幻灵晶体|r魅惑一只小动物，并将其喂给同一只|cFFFFD700饥渴软泥|r。这样做 5 天，就能从茧中获得一只随机宠物。每周你可以对每只|cFFFFD700饥渴软泥|r这样做一次。",
+		-- TODO: tw = "",
+	},
+});
+local SPAWNS_RANDOMLY_SOMEWHERE_IN_THE_SKY_AND_PARACHUTES_DESCRIPTION = createLocalizationString({
+	readable = "Spawns randomly somewhere in the sky and parachutes downwards to the ground.",
+	constant = "SPAWNS_RANDOMLY_SOMEWHERE_IN_THE_SKY_AND_PARACHUTES_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Spawns randomly somewhere in the sky and parachutes downwards to the ground.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "随机刷新在天空中的某处，然后跳伞降落至地面。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(NAZJATAR, {
 	timeline = { ADDED_8_2_0 },
 	groups = {
 		n(SPECIAL, {
 			i(169201, {	-- Fabious (MOUNT!)
-				description = "|c00CC2222!!DO NOT KILL!!|r\n|cFFFFD700Fabious|r spawns every couple hours, walks around for a couple minutes, then disappears. Use the |cFFFFD700S.E.L.F.I.E. Camera MkII|r to take a picture with him for the mount.",
+				description = DO_NOT_KILL_FABIOUS_SPAWNS_EVERY_COUPLE_HOURS_DESCRIPTION,
 				coords = {
 					{ 38.2, 9.60, NAZJATAR },
 					{ 26.1, 29.7, NAZJATAR },
@@ -28,7 +84,7 @@ maproot(NAZJATAR, {
 				},
 			}),
 			header(HEADERS.Achievement, 13715, {	-- From The Belly Of The Jelly
-				description = "Feed the same |cFFFFD700Ravenous Slime|r a critter by using a |cFFFFD700Prismatic Crystal|r to charm them. Do this for 5 days to get a random pet from the cocoon. You can do this for each |cFFFFD700Ravenous Slime|r once per week.",
+				description = FEED_THE_SAME_RAVENOUS_SLIME_A_CRITTER_BY_DESCRIPTION,
 				groups = {
 					ach(13715),	-- From The Belly Of The Jelly
 					n(151218, {	-- Ravenous Slime (South)
@@ -90,7 +146,7 @@ maproot(NAZJATAR, {
 				i(167893),	-- Prismatic Crystal
 			}),
 			pvp(o(327652, {	-- War Supply Chest (A)
-				description = "Spawns randomly somewhere in the sky and parachutes downwards to the ground.",
+				description = SPAWNS_RANDOMLY_SOMEWHERE_IN_THE_SKY_AND_PARACHUTES_DESCRIPTION,
 				races = ALLIANCE_ONLY,
 				coords = {
 					{ 33.4, 38.8, NAZJATAR, },
@@ -106,7 +162,7 @@ maproot(NAZJATAR, {
 				},
 			})),
 			pvp(o(327650, {	-- War Supply Chest (H)
-				description = "Spawns randomly somewhere in the sky and parachutes downwards to the ground.",
+				description = SPAWNS_RANDOMLY_SOMEWHERE_IN_THE_SKY_AND_PARACHUTES_DESCRIPTION,
 				races = HORDE_ONLY,
 				coords = {
 					{ 33.4, 38.8, NAZJATAR, },

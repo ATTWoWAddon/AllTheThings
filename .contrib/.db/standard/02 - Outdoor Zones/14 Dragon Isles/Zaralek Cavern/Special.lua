@@ -2,6 +2,26 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local NOT_TECHNICALLY_A_RARE_BUT_BEHAVES_LIKE_ONE_DESCRIPTION = createLocalizationString({
+	readable = "Not technically a rare but behaves like one in regards to certain drops. May require ki...",
+	constant = "NOT_TECHNICALLY_A_RARE_BUT_BEHAVES_LIKE_ONE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Not technically a rare but behaves like one in regards to certain drops. May require killing any active 'Sundered Flame Cleaver' NPCs to trigger a spawn after 10 minutes.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "严格来说不算稀有生物，但在某些掉落方面与稀有生物类似。可能需要击杀所有已激活的“碎裂之焰砍杀者”角色，才能在10分钟后触发刷新。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(DRAGON_ISLES, ZARALEK_CAVERN, {
 	timeline = { ADDED_10_1_0 },
 	groups = {
@@ -36,7 +56,7 @@ maproot(DRAGON_ISLES, ZARALEK_CAVERN, {
 				},
 			}),
 			n(205227, {	-- Tarasek Fighter
-				description = "Not technically a rare but behaves like one in regards to certain drops. May require killing any active 'Sundered Flame Cleaver' NPCs to trigger a spawn after 10 minutes.",
+				description = NOT_TECHNICALLY_A_RARE_BUT_BEHAVES_LIKE_ONE_DESCRIPTION,
 				coords = {
 					{ 45.4, 56.2, ZARALEK_CAVERN },
 					{ 46.6, 54.4, ZARALEK_CAVERN },

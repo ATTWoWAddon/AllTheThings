@@ -3,6 +3,27 @@
 -----------------------------------------------------
 
 ------ Encounter Constants ------
+
+-- Descriptions used by this file.
+local THE_BOSSES_ARE_RANDOM_ON_ALL_DIFFICULTIES_DESCRIPTION = createLocalizationString({
+	readable = "The bosses are random on all difficulties.",
+	constant = "THE_BOSSES_ARE_RANDOM_ON_ALL_DIFFICULTIES_DESCRIPTION",
+	export = true,
+	text = {
+		en = "The bosses are random on all difficulties.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "所有难度下的首领都是随机出现的。",
+		-- TODO: tw = "",
+	},
+});
+
 local EREKEM = 626;
 local MORAGG = 627;
 local ICHORON = 628;
@@ -29,7 +50,7 @@ InstanceHelper.BossOnly, InstanceHelper.Difficulty
 
 root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_ONE, {
 	inst(283, {	-- The Violet Hold (Wrath)
-		description = "The bosses are random on all difficulties.",
+		description = THE_BOSSES_ARE_RANDOM_ON_ALL_DIFFICULTIES_DESCRIPTION,
 		mapID = THE_VIOLET_HOLD_WRATH,
 		coord = { 66.6, 67.9, NORTHREND_DALARAN },
 		timeline = { ADDED_3_0_2 },

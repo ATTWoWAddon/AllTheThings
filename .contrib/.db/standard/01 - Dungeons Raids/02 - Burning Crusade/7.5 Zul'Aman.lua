@@ -2,6 +2,134 @@
 --   D U N G E O N S  &  R A I D S  M O D U L E    --
 -----------------------------------------------------
 
+-- Descriptions used by this file.
+local LOCATED_IN_THE_BIG_HUT_JUST_SOUTHEAST_OF_DESCRIPTION = createLocalizationString({
+	readable = "Located in the big hut just southeast of Halazzi's room.",
+	constant = "LOCATED_IN_THE_BIG_HUT_JUST_SOUTHEAST_OF_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Located in the big hut just southeast of Halazzi's room.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "位于哈尔拉兹房间东南方不远处的大棚屋里。",
+		-- TODO: tw = "",
+	},
+});
+local RIGHT_SIDE_BEFORE_BEAR_BOSS_DESCRIPTION = createLocalizationString({
+	readable = "Right side before bear boss.",
+	constant = "RIGHT_SIDE_BEFORE_BEAR_BOSS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Right side before bear boss.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "熊神首领前的右侧。",
+		-- TODO: tw = "",
+	},
+});
+local WARNING_THIS_WILL_DESPAWN_IF_YOU_LEAVE_THE_DESCRIPTION = createLocalizationString({
+	readable = "WARNING: This will despawn if you leave the instance!",
+	constant = "WARNING_THIS_WILL_DESPAWN_IF_YOU_LEAVE_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "WARNING: This will despawn if you leave the instance!",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "警告：如果你离开副本，它会消失！",
+		-- TODO: tw = "",
+	},
+});
+local USE_AN_AMANI_HEX_STICK_ON_A_FOREST_DESCRIPTION = createLocalizationString({
+	readable = "Use an Amani Hex Stick on a Forest Frog for a chance to have Mojo spawn and hop into yo...",
+	constant = "USE_AN_AMANI_HEX_STICK_ON_A_FOREST_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Use an Amani Hex Stick on a Forest Frog for a chance to have Mojo spawn and hop into your bags.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "对森林蛙使用阿曼尼妖术杖，有机会使魔汁出现并跳进你的背包。",
+		-- TODO: tw = "",
+	},
+});
+local THE_EVENT_STARTS_AS_SOON_AS_YOU_OPEN_DESCRIPTION = createLocalizationString({
+	readable = "The event starts as soon as you open the gate. You now have 20 minutes to defeat the fi...",
+	constant = "THE_EVENT_STARTS_AS_SOON_AS_YOU_OPEN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "The event starts as soon as you open the gate. You now have 20 minutes to defeat the first animal-boss of your choice. Any of the loa spirit bosses will do and there is no required order, however killing Nalorakk will add 15 minutes and killing Akil'zon will add an additional 10 minutes to your timer. This is generally why players kill these two bosses first.\n\nThe loot from the event is dependent on the number of hostages you rescue, not which chest you loot first.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "打开大门后事件即刻开始。你需要在20分钟内击败任选的第一位动物首领。任意一位神灵首领都可以，没有规定的击杀顺序；不过击杀纳洛拉克会为你的计时增加15分钟，击杀埃基尔松则会额外增加10分钟。这通常就是玩家们先击杀这两位首领的原因。\n\n该事件的战利品取决于你营救的人质数量，而不是你先打开哪个箱子。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_ITEM_COULD_ONLY_BE_FOUND_AFTER_THE_DESCRIPTION = createLocalizationString({
+	readable = "This item could only be found after the fourth animal boss had been defeated within the...",
+	constant = "THIS_ITEM_COULD_ONLY_BE_FOUND_AFTER_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This item could only be found after the fourth animal boss had been defeated within the required time limit for the event.\n\nOnly one player can receive this within a given raid lockout.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "此物品只能在活动规定时限内击败第四个动物首领后找到。\n\n在每个团队副本锁定周期内，只有一名玩家能获得此物品。",
+		-- TODO: tw = "",
+	},
+});
+local TO_OBTAIN_THIS_TALK_TO_BUDD_NEDRECK_AFTER_DESCRIPTION = createLocalizationString({
+	readable = "To obtain this, talk to Budd Nedreck after completing 'Promises, Promises...', click th...",
+	constant = "TO_OBTAIN_THIS_TALK_TO_BUDD_NEDRECK_AFTER_DESCRIPTION",
+	export = true,
+	text = {
+		en = "To obtain this, talk to Budd Nedreck after completing 'Promises, Promises...', click the dialog \"You gave the crew disguises?\", and look in your inventory.\n\n|Cffff0000WARNING: If you complete 'X Marks... Your Doom!' this option is NOT available to you!|r",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "要获得此物品，请在完成“承诺，承诺……”后与巴德·内德雷克对话，点击对话选项“你给船员们发了伪装？”，然后查看你的背包。\n\n|Cffff0000警告：如果你完成了“叉号标记……你的末日！”，此选项将无法选择！|r",
+		-- TODO: tw = "",
+	},
+});
+
 root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_FOUR, {
 	inst(77, {	-- Zul'Aman
 		lore = "When the high elves were first exiled and landed in Lordaeron, they met violent clashes with the forest trolls, who viewed them as defiling their homeland. At the time of the founding of Quel'Thalas, the Amani Empire was the most powerful empire in the Eastern Kingdoms; they still held much of northern Lordaeron in their territorial grasp.\n\nEventually, the high elves joined with the humans of Arathor and defeated the forest trolls in an immense battle that signaled the end of the forest trolls' empire. The Amani would never recover enough to extend their land beyond their home province of Zul'Aman, but they continued to be an enemy of humans and elves for thousands of years.\n\nZul'jin, planning to take revenge against Quel'Thalas, saw the opportunity when most of the blood elves and Horde were busy fighting on Outland. He had his champions harness the power of the loa with the help of the cunning Hex Lord Malacrass.",
@@ -60,7 +188,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_FOUR,
 					}),
 					q(11195, {	-- Playin' With Dolls
 						-- #if BEFORE CATA
-						description = "Located in the big hut just southeast of Halazzi's room.",
+						description = LOCATED_IN_THE_BIG_HUT_JUST_SOUTHEAST_OF_DESCRIPTION,
 						lvl = 70,
 						-- #endif
 						sourceQuest = 11165,	-- A Troll Among Trolls
@@ -84,7 +212,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_FOUR,
 									{ "i",  33013 },	-- Budd's Map of Zul'Aman
 									{ "o", 186733 },	-- The Map of Zul'Aman
 								},
-								description = "Right side before bear boss.",
+								description = RIGHT_SIDE_BEFORE_BEAR_BOSS_DESCRIPTION,
 							}),
 							i(34067),	-- Tattered Hexcloth Sack
 						},
@@ -150,7 +278,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_FOUR,
 				n(ZONE_DROPS, {
 					i(33865, {	-- Amani Hex Stick
 						-- #if BEFORE CATA
-						description = "WARNING: This will despawn if you leave the instance!",
+						description = WARNING_THIS_WILL_DESPAWN_IF_YOU_LEAVE_THE_DESCRIPTION,
 						-- #endif
 					}),
 				}),
@@ -158,7 +286,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_FOUR,
 					i(33307),	-- Formula: Enchant Weapon - Executioner (RECIPE!)
 				}),
 				n(24396, {	-- Forest Frog
-					description = "Use an Amani Hex Stick on a Forest Frog for a chance to have Mojo spawn and hop into your bags.",
+					description = USE_AN_AMANI_HEX_STICK_ON_A_FOREST_DESCRIPTION,
 					cost = { { "i", 33865, 1 } },	-- Amani Hex Stick
 					groups = {
 						i(33993),	-- Mojo (PET!)
@@ -169,7 +297,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_FOUR,
 					},
 				}),
 				n(ZULAMAN_TIMED_EVENT, {
-					description = "The event starts as soon as you open the gate. You now have 20 minutes to defeat the first animal-boss of your choice. Any of the loa spirit bosses will do and there is no required order, however killing Nalorakk will add 15 minutes and killing Akil'zon will add an additional 10 minutes to your timer. This is generally why players kill these two bosses first.\n\nThe loot from the event is dependent on the number of hostages you rescue, not which chest you loot first.",
+					description = THE_EVENT_STARTS_AS_SOON_AS_YOU_OPEN_DESCRIPTION,
 					groups = {
 						n(ZULAMAN_CHEST_1, {
 							i(33489),	-- Mantle of Ill Intent
@@ -197,7 +325,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_FOUR,
 							i(33498),	-- Signet of the Quiet Forest
 						}),
 						n(ZULAMAN_CHEST_4, {
-							description = "This item could only be found after the fourth animal boss had been defeated within the required time limit for the event.\n\nOnly one player can receive this within a given raid lockout.",
+							description = THIS_ITEM_COULD_ONLY_BE_FOUND_AFTER_THE_DESCRIPTION,
 							groups = {
 								ach(430, {	-- Amani War Bear
 									provider = { "i", 33809 },	-- Amani War Bear
@@ -216,7 +344,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_FOUR,
 						coord = { 71.0, 67.2, GHOSTLANDS },
 						groups = {
 							i(33105, {	-- Budd's Guise of Zul'aman
-								description = "To obtain this, talk to Budd Nedreck after completing 'Promises, Promises...', click the dialog \"You gave the crew disguises?\", and look in your inventory.\n\n|Cffff0000WARNING: If you complete 'X Marks... Your Doom!' this option is NOT available to you!|r",
+								description = TO_OBTAIN_THIS_TALK_TO_BUDD_NEDRECK_AFTER_DESCRIPTION,
 								sourceQuest = 11132,	-- Promises, Promises...
 								timeline = { ADDED_2_3_0, REMOVED_4_0_1 },	-- Conditionally removed based on quest progress.
 							}),

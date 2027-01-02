@@ -2,6 +2,26 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local YOU_NEED_TO_GIVE_MARMADUKE_THE_WELL_LOVED_DESCRIPTION = createLocalizationString({
+	readable = "You need to give Marmaduke the well loved squeky toy before to trigger this quest",
+	constant = "YOU_NEED_TO_GIVE_MARMADUKE_THE_WELL_LOVED_DESCRIPTION",
+	export = true,
+	text = {
+		en = "You need to give Marmaduke the well loved squeky toy before to trigger this quest",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "需要先将深受喜爱的吱吱玩具交给马玛杜克，才能触发此任务。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(KHAZ_ALGAR, SIREN_ISLE, {
 	n(QUESTS, {
 		n(BONUS_OBJECTIVES, {
@@ -686,7 +706,7 @@ maproot(KHAZ_ALGAR, SIREN_ISLE, {
 		}),
 		-- Marmaduke (move to special?)
 		q(86261, {	-- Homeward Bound to Safer Shores
-			description = "You need to give Marmaduke the well loved squeky toy before to trigger this quest",
+			description = YOU_NEED_TO_GIVE_MARMADUKE_THE_WELL_LOVED_DESCRIPTION,
 			sourceQuests = { 86240 },	-- HQT: give toy to Marmaduke
 			provider = { "n", 234357 },	-- Marmaduke
 			coord = { 68.3, 44.9, SIREN_ISLE },

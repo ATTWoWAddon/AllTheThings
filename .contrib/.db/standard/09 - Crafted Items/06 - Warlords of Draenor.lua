@@ -2,6 +2,44 @@
 --    C R A F T A B L E S   M O D U L E    --
 ---------------------------------------------
 
+-- Descriptions used by this file.
+local THE_UPGRADED_VERSIONS_OF_THIS_ITEM_ARE_STILL_DESCRIPTION = createLocalizationString({
+	readable = "The upgraded versions of this Item are *still* not available, but they share the same S...",
+	constant = "THE_UPGRADED_VERSIONS_OF_THIS_ITEM_ARE_STILL_DESCRIPTION",
+	export = true,
+	text = {
+		en = "The upgraded versions of this Item are *still* not available, but they share the same SourceID as this base Item so they will appear as available in ATT.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "该物品的升级版本*仍然*无法获得，但它们与此基础物品共享相同的来源ID，因此在 ATT 中会显示为可获得。",
+		-- TODO: tw = "",
+	},
+});
+local THESE_ITEMS_HAVE_A_CHANCE_TO_APPEAR_IN_DESCRIPTION = createLocalizationString({
+	readable = "These items have a chance to appear in your bag after cooking any recipe from Warlords...",
+	constant = "THESE_ITEMS_HAVE_A_CHANCE_TO_APPEAR_IN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "These items have a chance to appear in your bag after cooking any recipe from Warlords of Draenor.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "烹饪任何德拉诺之王配方后，这些物品有几率出现在你的背包中。",
+		-- TODO: tw = "",
+	},
+});
+
 local WOD_CRAFTED_ITEM = function(id, upgradeItem)
 	return
 	i(id, {	-- Base Item 1/6
@@ -57,7 +95,7 @@ local WOD_CRAFTED_IDENTICAL_ITEM = function(id, upgradeItem)
 	return
 	i(id, {	-- Base Item 1/6
 		bonusID = 525,
-		description = "The upgraded versions of this Item are *still* not available, but they share the same SourceID as this base Item so they will appear as available in ATT.",
+		description = THE_UPGRADED_VERSIONS_OF_THIS_ITEM_ARE_STILL_DESCRIPTION,
 		groups = bubbleDown({cost = upgradeItem and { { "i", upgradeItem, 1 } },},{
 			i(id, {	-- Upgrade 1 2/6
 				bonusID = 558,
@@ -423,7 +461,7 @@ root(ROOTS.Craftables, expansion(EXPANSION.WOD, applyclassicphase(WOD_PHASE_ONE,
 	}),
 	prof(COOKING, {
 		n(DISCOVERY, {
-			description = "These items have a chance to appear in your bag after cooking any recipe from Warlords of Draenor.",
+			description = THESE_ITEMS_HAVE_A_CHANCE_TO_APPEAR_IN_DESCRIPTION,
 			groups = {
 				i(110684),	-- Lil' Leftovers (PET!)
 				i(118323),	-- Recipe Idea: Blackrock Barbecue (RECIPE!)
@@ -699,7 +737,7 @@ root(ROOTS.Craftables, expansion(EXPANSION.WOD, applyclassicphase(WOD_PHASE_ONE,
 		i(118391),	-- Worm Supreme
 		filter(RECIPES, {
 			i(34109, {	-- Weather-Beaten Journal (RECIPE!)
-				description = "Can be fished from schools.",
+				description = [[~L.CAN_BE_FISHED_FROM_SCHOOLS_DESCRIPTION]],
 			}),
 		}),
 	}),

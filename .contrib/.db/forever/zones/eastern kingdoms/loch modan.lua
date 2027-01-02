@@ -223,7 +223,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.LOCH_MODAN, {
 							{ "i", 4610 },	-- Carved Stone Urn
 							{ "o", 2743 },	-- Carved Stone Urn
 						},
-						description = "Can be found in the outdoor section of Uldaman.",
+						description = [[~L.CAN_BE_FOUND_IN_THE_OUTDOOR_SECTION_OF_DESCRIPTION]],
 					}),
 					i(4980),	-- Prospector Gloves
 					i(270059, {	-- Restorer's Fine Gloves
@@ -1262,7 +1262,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.LOCH_MODAN, {
 				},
 			}),
 			i(2700, {	-- Recipe: Succulent Pork Ribs (RECIPE!)
-				description = "Has a chance to drop from any creature in the zone.",
+				description = [[~L.HAS_A_CHANCE_TO_DROP_FROM_ANY_CREATURE_DESCRIPTION]],
 			}),
 			i(2281, {	-- Rodentia Flint Axe
 				coords = {

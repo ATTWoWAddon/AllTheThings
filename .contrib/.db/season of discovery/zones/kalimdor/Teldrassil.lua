@@ -2,6 +2,44 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local KNEEL_KNEEL_IN_THE_MOONWELL_TO_GAIN_A_DESCRIPTION = createLocalizationString({
+	readable = "Kneel (/kneel) in the Moonwell to gain a Meditation buff, then use the Rune to complete...",
+	constant = "KNEEL_KNEEL_IN_THE_MOONWELL_TO_GAIN_A_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Kneel (/kneel) in the Moonwell to gain a Meditation buff, then use the Rune to complete the quest.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在月亮井中跪下（/kneel）以获得冥想增益，然后使用符文完成任务。",
+		-- TODO: tw = "",
+	},
+});
+local CAST_HUNTERS_MARK_ON_THE_BUSH_TO_SPAWN_026A0_DESCRIPTION = createLocalizationString({
+	readable = "Cast Hunter's Mark on the bush to spawn the Rare Creature.",
+	constant = "CAST_HUNTERS_MARK_ON_THE_BUSH_TO_SPAWN_026A0_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Cast Hunter's Mark on the bush to spawn the Rare Creature.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "对灌木施放猎人印记以刷新稀有生物。",
+		-- TODO: tw = "",
+	},
+});
+
 local PRIESTESS_OF_THE_MOON_RACES = ALLIANCE_ONLY;
 PRIESTESS_OF_THE_MOON_RACES = { NIGHTELF };
 
@@ -198,7 +236,7 @@ maproot(KALIMDOR, TELDRASSIL, {
 							objective(1, {	-- 0/1 Learn Spell: Engrave Gloves - Penance
 								provider = { "i", 205951 },	-- Memory of a Troubled Acolyte
 								-- coord = { , TELDRASSIL },	-- TODO: Find the coordinate for the closest moonwell.
-								description = "Kneel (/kneel) in the Moonwell to gain a Meditation buff, then use the Rune to complete the quest.",
+								description = KNEEL_KNEEL_IN_THE_MOONWELL_TO_GAIN_A_DESCRIPTION,
 							}),
 							recipe(402862),	-- Engrave Gloves - Penance
 							i(711),	-- Tattered Cloth Gloves
@@ -641,8 +679,7 @@ maproot(KALIMDOR, TELDRASSIL, {
 				lvl = 10,
 			}),
 			q(1581, {	-- Elixirs for the Bladeleafs
-				description =
-					"This quest becomes available at Alchemy skill level 20 when the character level requirement is met.",
+				description = [[~L.THIS_QUEST_BECOMES_AVAILABLE_AT_ALCHEMY_SKILL_LEVEL_DESCRIPTION]],
 				qg = 2083,	-- Syral Bladeleaf
 				coords = {
 					{ 56.0, 57.8, TELDRASSIL },
@@ -680,7 +717,7 @@ maproot(KALIMDOR, TELDRASSIL, {
 							{ "i",  10819 },	-- Wildkin Feather
 							{ "o", 153239 },	-- Wildkin Feather
 						},
-						description = "Scattered on the ground around the Hinterlands.",
+						description = [[~L.SCATTERED_ON_THE_GROUND_AROUND_THE_HINTERLANDS_DESCRIPTION]],
 					}),
 				},
 			}),
@@ -760,7 +797,7 @@ maproot(KALIMDOR, TELDRASSIL, {
 					i(5590),	-- Cord Bracers
 					i(5593),	-- Crag Buckler
 					i(5618, {	-- Scout's Cloak
-						description = "This gets completely removed. To be safe, keep this in your bank on an alt forever.",
+						description = [[~L.THIS_GETS_COMPLETELY_REMOVED_TO_BE_SAFE_KEEP_DESCRIPTION]],
 					}),
 				},
 			}),
@@ -983,7 +1020,7 @@ maproot(KALIMDOR, TELDRASSIL, {
 					}),
 					i(5591),	-- Rain-spotted Cape
 					i(5592, {	-- Shackled Girdle
-						description = "This gets completely removed. To be safe, keep this in your bank forever on a mail user.",
+						description = [[~L.THIS_GETS_COMPLETELY_REMOVED_TO_BE_SAFE_KEEP_9F262_DESCRIPTION]],
 					}),
 				},
 			}),
@@ -1090,7 +1127,7 @@ maproot(KALIMDOR, TELDRASSIL, {
 					}),
 					i(9599),	-- Barkmail Leggings
 					i(9603, {	-- Gritroot Staff
-						description = "This gets completely removed. To be safe, keep this in your bank on an alt forever.",
+						description = [[~L.THIS_GETS_COMPLETELY_REMOVED_TO_BE_SAFE_KEEP_DESCRIPTION]],
 					}),
 				},
 			}),
@@ -1242,10 +1279,10 @@ maproot(KALIMDOR, TELDRASSIL, {
 						},
 					}),
 					i(5459, {	-- Defender Axe
-						description = "This gets completely removed. To be safe, keep this in your bank on an alt forever.",
+						description = [[~L.THIS_GETS_COMPLETELY_REMOVED_TO_BE_SAFE_KEEP_DESCRIPTION]],
 					}),
 					i(5587, {	-- Thornroot Club
-						description = "This gets completely removed. To be safe, keep this in your bank on an alt forever.",
+						description = [[~L.THIS_GETS_COMPLETELY_REMOVED_TO_BE_SAFE_KEEP_DESCRIPTION]],
 					}),
 				},
 			}),
@@ -1311,7 +1348,7 @@ maproot(KALIMDOR, TELDRASSIL, {
 				},
 				groups = {
 					i(5179, {	-- Moss-twined Heart
-						description = "This is one of the only drops from a rare spawn in the game that start a quest. Good luck!",
+						description = [[~L.THIS_IS_ONE_OF_THE_ONLY_DROPS_FROM_DESCRIPTION]],
 						races = ALLIANCE_ONLY,
 					}),
 				},
@@ -1330,7 +1367,7 @@ maproot(KALIMDOR, TELDRASSIL, {
 			}),
 			applyclassicphase(SOD_PHASE_ONE, n(209812, {	-- Fallenroot Poacher
 				provider = { "n", 209811 },	-- Rustling Bush
-				description = "Cast Hunter's Mark on the bush to spawn the Rare Creature.",
+				description = CAST_HUNTERS_MARK_ON_THE_BUSH_TO_SPAWN_026A0_DESCRIPTION,
 				coord = { 46.6, 46.4, TELDRASSIL },
 				classes = { HUNTER },
 				groups = {
@@ -1363,7 +1400,7 @@ maproot(KALIMDOR, TELDRASSIL, {
 				},
 			}),
 			applyclassicphase(SOD_PHASE_ONE, n(209928, {	-- Mowgh
-				description = "You can tame him and you still get the rune!",
+				description = [[~L.YOU_CAN_TAME_HIM_AND_YOU_STILL_GET_DESCRIPTION]],
 				coord = { 48.3, 31.4, TELDRASSIL },
 				cost = { { "i", 208608, 1 } },	-- Teldrassil Bird Meat
 				groups = {
@@ -1500,7 +1537,7 @@ maproot(KALIMDOR, TELDRASSIL, {
 				},
 			})),
 			applyclassicphase(SOD_PHASE_ONE, i(206989, {	-- Rune of the Sun
-				description = "Cast Moonfire on each of the Lunar Stones to spawn the Lunar Chest nearby.",
+				description = [[~L.CAST_MOONFIRE_ON_EACH_OF_THE_LUNAR_STONES_DESCRIPTION]],
 				providers = {
 					{ "n", 207577 },	-- Lunar Stone
 					{ "o", 404433 },	-- Lunar Chest
@@ -1575,7 +1612,7 @@ maproot(KALIMDOR, TELDRASSIL, {
 				cr = 2030,	-- Elder Timberling
 			}),
 			applyclassicphase(SOD_PHASE_ONE, i(208609, {	-- Glade Flower
-				description = "These are scattered throughout the zone.",
+				description = [[~L.THESE_ARE_SCATTERED_THROUGHOUT_THE_ZONE_DESCRIPTION]],
 				provider = { "o", 407247 },	-- Glade Flower
 			})),
 			applyclassicphase(SOD_PHASE_ONE, i(206954, {	-- Idol of Ursine Rage
@@ -1661,7 +1698,7 @@ maproot(KALIMDOR, TELDRASSIL, {
 
 root(ROOTS.HiddenQuestTriggers, {
 	q(934, {	-- Crown of the Earth (5/6)
-		description = "This quest gets marked as completed when you complete the quest ' Crown of the Earth (5/6)' (7383).",
+		description = [[~L.THIS_QUEST_GETS_MARKED_AS_COMPLETED_WHEN_YOU_DESCRIPTION]],
 		timeline = { REMOVED_1_7_0 },
 		races = ALLIANCE_ONLY,
 	}),

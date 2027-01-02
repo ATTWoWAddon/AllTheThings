@@ -2,6 +2,44 @@
 --   D U N G E O N S  &  R A I D S  M O D U L E    --
 -----------------------------------------------------
 
+-- Descriptions used by this file.
+local AFTER_YOU_DEFEAT_FATHOM_LORD_KARATHRESS_SEER_OLUM_DESCRIPTION = createLocalizationString({
+	readable = "After you defeat Fathom-Lord Karathress, Seer Olum will be freed from his cage and offe...",
+	constant = "AFTER_YOU_DEFEAT_FATHOM_LORD_KARATHRESS_SEER_OLUM_DESCRIPTION",
+	export = true,
+	text = {
+		en = "After you defeat Fathom-Lord Karathress, Seer Olum will be freed from his cage and offer you the quest.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "击败深水领主卡拉瑟雷斯后，先知奥鲁姆将从笼中被释放，并为你提供任务。",
+		-- TODO: tw = "",
+	},
+});
+local ONLY_USED_TO_BUY_FLASKS_USABLE_FOR_LATER_DESCRIPTION = createLocalizationString({
+	readable = "Only used to buy flasks usable for later TBC raids. Access to the apothecary vendor req...",
+	constant = "ONLY_USED_TO_BUY_FLASKS_USABLE_FOR_LATER_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Only used to buy flasks usable for later TBC raids. Access to the apothecary vendor requires being Exalted with Cenarion Expedition, the Sha'tar, and the Aldor/Scryers.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "仅用于购买可供后续燃烧的远征团队副本使用的合剂。要接触药剂师商人，需要在塞纳里奥远征队、沙塔尔以及奥尔多/占星者中达到崇拜。",
+		-- TODO: tw = "",
+	},
+});
+
 root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_TWO, {
 	inst(748, {	-- Serpentshrine Cavern
 		lore = "Whoever controls the water controls Outland.\n\nThese are the words of Lord Illidan Stormrage to his most trusted lieutenant, Lady Vashj. Shortly after the Third War, when Illidan requested the aid of the naga, a group of naga led by Lady Vashj answered his call. Ever since, Vashj has displayed a fierce dedication to Illidan.\n\nNow the naga witch carefully monitors Coilfang's operations from her seat of power within Serpentshrine Cavern. Far more at home here among the waters of the reservoir than locked within the cold stone walls of Black Temple, Vashj maintains a close eye on her minions and personally oversees the draining of Zangarmarsh.\n\nWhether her loyalties belong to Illidan alone, however, remains to be seen.",
@@ -23,7 +61,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_TWO, 
 		groups = {
 			n(QUESTS, {
 				q(10944, {	-- The Secret Compromised
-					description = "After you defeat Fathom-Lord Karathress, Seer Olum will be freed from his cage and offer you the quest.",
+					description = AFTER_YOU_DEFEAT_FATHOM_LORD_KARATHRESS_SEER_OLUM_DESCRIPTION,
 					sourceQuest = 10708,	-- Akama's Promise
 					qg = 22820,	-- Seer Olum
 					timeline = { ADDED_2_1_0 },
@@ -60,7 +98,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_TWO, 
 				i(30021),	-- Wildfury Greatstaff
 				i(30183),	-- Nether Vortex
 				i(32897, {	-- Mark of the Illidari
-					description = "Only used to buy flasks usable for later TBC raids. Access to the apothecary vendor requires being Exalted with Cenarion Expedition, the Sha'tar, and the Aldor/Scryers.",
+					description = ONLY_USED_TO_BUY_FLASKS_USABLE_FOR_LATER_DESCRIPTION,
 				}),
 				-- #if BEFORE MOP
 				i(30023, {	-- Totem of the Maelstrom

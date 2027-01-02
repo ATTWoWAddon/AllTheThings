@@ -42,7 +42,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 			}),
 			n(QUESTS, {
 				q(6564, {	-- Allegiance to the Old Gods (1/2)
-					description = "For this to drop, you need to be on the Essence of Aku'Mai quest.",
+					description = [[~L.FOR_THIS_TO_DROP_YOU_NEED_TO_BE_DESCRIPTION]],
 					sourceQuest = 6563,	-- The Essence of Aku'Mai [Pre-CATA]
 					qs = 16790,	-- Damp Note (QS!)
 					timeline = { REMOVED_4_0_3 },
@@ -81,7 +81,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					coord = { 11.6, 34.3, ASHENVALE },
 					timeline = { REMOVED_1_2_4 },
 					-- #if AFTER 1.2.4
-					description = "This quest gets marked as completed when you complete the quest 'Amongst the Ruins' (6921).",
+					description = [[~L.THIS_QUEST_GETS_MARKED_AS_COMPLETED_WHEN_YOU_B8E54_DESCRIPTION]],
 					-- #endif
 					races = HORDE_ONLY,
 					lvl = 21,
@@ -209,7 +209,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					-- #if AFTER 3.1.0
 					races = ALLIANCE_ONLY,
 					-- #else
-					description = "This quest is also available to Horde, though the questgiver is a bit out of the way. (And, of course, it doesn't grant the Darnassus rep.)",
+					description = [[~L.THIS_QUEST_IS_ALSO_AVAILABLE_TO_HORDE_THOUGH_DESCRIPTION]],
 					-- #endif
 					qg = 4786,	-- Dawnwatcher Shaedlass <The Argent Dawn>
 					coord = { 28.7, 52.1, DARNASSUS },
@@ -237,7 +237,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 								{ "i", 5359 },	-- Lorgalis Manuscript
 								{ "o", 13949 },	-- Pitted Iron Chest
 							},
-							description = "Guarded by a few Naga in the underwater room directly to the right of Ghamoo-ra.",
+							description = [[~L.GUARDED_BY_A_FEW_NAGA_IN_THE_UNDERWATER_DESCRIPTION]],
 						}),
 						-- #if BEFORE 4.0.3
 						i(6743, {	-- Sustaining Ring
@@ -257,7 +257,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 								{ "i", 5359 },	-- Lorgalis Manuscript
 								{ "o", 13949 },	-- Pitted Iron Chest
 							},
-							description = "Guarded by a few Naga in the underwater room directly to the right of Ghamoo-ra.",
+							description = [[~L.GUARDED_BY_A_FEW_NAGA_IN_THE_UNDERWATER_DESCRIPTION]],
 						}),
 						i(56660),	-- Dusk-Stained Cloak
 						i(56658),	-- Eventide Bow
@@ -489,7 +489,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				-- #endif
 			}),
 			o(177964, {	-- Fathom Stone
-				description = "In the water below the Twilight bridge.\n\nWARNING: Spawns Baron Aquanis.",
+				description = [[~L.IN_THE_WATER_BELOW_THE_TWILIGHT_BRIDGE_WARNING_DESCRIPTION]],
 				sourceQuests = {
 					-- #if AFTER 4.0.3
 					26891,	-- Amongst the Ruins
@@ -502,7 +502,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				groups = {
 					i(16762),	-- Fathom Core
 					n(12876, {	-- Baron Aquanis
-						description = "This boss can only be summoned by Horde players on the Amongst the Ruins quest.",
+						description = [[~L.THIS_BOSS_CAN_ONLY_BE_SUMMONED_BY_HORDE_DESCRIPTION]],
 						groups = {
 							i(16782),	-- Strange Water Globe
 						},

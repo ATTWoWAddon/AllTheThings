@@ -2,6 +2,26 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local IGNORE_THRALL_IF_YOU_ARE_DOING_THE_INITIAL_DESCRIPTION = createLocalizationString({
+	readable = "Ignore Thrall if you are doing the initial quests around Nordrassil, he will become rel...",
+	constant = "IGNORE_THRALL_IF_YOU_ARE_DOING_THE_INITIAL_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Ignore Thrall if you are doing the initial quests around Nordrassil, he will become relevant later in the story.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "如果你正在做诺达希尔附近的前期任务，可以忽略萨尔；他会在后续剧情中变得重要。",
+		-- TODO: tw = "",
+	},
+});
+
 local ELEMENTAL_BONDS = createHeader({
 	readable = "Elemental Bonds",
 	icon = 516313,
@@ -136,7 +156,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.CATA, applyclassicphase(CATA_P
 				coord = { 60.6, 31.4, MOUNT_HYJAL },
 				groups = {
 					n(54313, {
-						description = "Ignore Thrall if you are doing the initial quests around Nordrassil, he will become relevant later in the story.",
+						description = IGNORE_THRALL_IF_YOU_ARE_DOING_THE_INITIAL_DESCRIPTION,
 					}),
 				},
 			}),

@@ -284,7 +284,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.LOVE_IS_IN_THE_AIR, n(LOVE_IS_IN_THE_AIR_
 				{ "i", 22166 },	-- Gift of Adoration: Undercity
 				{ "i", 22157 },	-- Pledge of Adoration: Undercity
 			},
-			description = "These items are contained within the Gifts and Pledges of Adoration.",
+			description = [[~L.THESE_ITEMS_ARE_CONTAINED_WITHIN_THE_GIFTS_AND_DESCRIPTION]],
 			groups = {
 				i(21813, {	-- Bag of Heart Candies
 					i(21816),	-- Heart Candy (Be Mine!)
@@ -329,7 +329,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.LOVE_IS_IN_THE_AIR, n(LOVE_IS_IN_THE_AIR_
 			},
 		}),
 		n(ZONE_DROPS, {
-			description = "Apply a perfume or cologne buff to your character and speak to a guard in a major city to receive one of these items. Items exclusively found within each container will be listed within.",
+			description = [[~L.APPLY_A_PERFUME_OR_COLOGNE_BUFF_TO_YOUR_DESCRIPTION]],
 			cost = {
 				{ "i", 21833, 1 },	-- Cologne Bottle
 				{ "i", 21829, 1 },	-- Perfume Bottle

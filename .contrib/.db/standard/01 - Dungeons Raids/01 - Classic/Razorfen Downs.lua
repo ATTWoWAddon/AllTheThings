@@ -2,6 +2,116 @@
 --   D U N G E O N S  &  R A I D S  M O D U L E    --
 -----------------------------------------------------
 
+-- Descriptions used by this file.
+local THIS_QUEST_GETS_MARKED_AS_COMPLETED_WHEN_YOU_3F248_DESCRIPTION = createLocalizationString({
+	readable = "This quest gets marked as completed when you complete the quest 'Blackthorn's Lieutenan...",
+	constant = "THIS_QUEST_GETS_MARKED_AS_COMPLETED_WHEN_YOU_3F248_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This quest gets marked as completed when you complete the quest '|cFFFFD700Blackthorn's Lieutenants|r' (33513).",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "当你完成任务“|cFFFFD700黑棘的副官|r”（33513）时，此任务会被标记为已完成。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_QUEST_GETS_MARKED_AS_COMPLETED_WHEN_YOU_4BAFA_DESCRIPTION = createLocalizationString({
+	readable = "This quest gets marked as completed when you complete the quest 'The Ritual' (33514).",
+	constant = "THIS_QUEST_GETS_MARKED_AS_COMPLETED_WHEN_YOU_4BAFA_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This quest gets marked as completed when you complete the quest '|cFFFFD700The Ritual|r' (33514).",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "当你完成任务“|cFFFFD700仪式|r”（33514）时，此任务会被标记为已完成。",
+		-- TODO: tw = "",
+	},
+});
+local HEAD_TO_THE_MURDER_PENS_AREA_AND_LOOK_DESCRIPTION = createLocalizationString({
+	readable = "Head to the Murder Pens area and look for hanging bag, recipe is inside.",
+	constant = "HEAD_TO_THE_MURDER_PENS_AREA_AND_LOOK_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Head to the Murder Pens area and look for hanging bag, recipe is inside.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "前往杀戮围栏区域，寻找悬挂的袋子，配方就在里面。",
+		-- TODO: tw = "",
+	},
+});
+local GOLDTHORN_TEA_WILL_STILL_TEASE_US_ON_OUR_DESCRIPTION = createLocalizationString({
+	readable = "Goldthorn Tea will still tease us on our Unlearned tab until Blizzard brings Henry back...",
+	constant = "GOLDTHORN_TEA_WILL_STILL_TEASE_US_ON_OUR_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Goldthorn Tea will still tease us on our Unlearned tab until Blizzard brings Henry back, takes the recipe off the list, or gives us another way to obtain it.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在暴雪让亨利回归、将该配方从列表中移除，或提供其他获取途径之前，金棘茶仍会一直出现在我们的“未学习”标签页里，吊着我们的胃口。",
+		-- TODO: tw = "",
+	},
+});
+local SAHRHEE_DOESNT_SPAWN_IN_EVERY_INSTANCE_RUN_WHENEVER_DESCRIPTION = createLocalizationString({
+	readable = "Sah'rhee doesn't spawn in every instance run. Whenever he spawns, he's trackable as a g...",
+	constant = "SAHRHEE_DOESNT_SPAWN_IN_EVERY_INSTANCE_RUN_WHENEVER_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Sah'rhee doesn't spawn in every instance run. Whenever he spawns, he's trackable as a green dot on the mini-map, and you can click his body to start the encounter.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "萨赫里并非每次进入副本都会刷新。每当他刷新时，都会在小地图上显示为可追踪的绿点，你可以点击他的尸体来开始战斗。",
+		-- TODO: tw = "",
+	},
+});
+local SAHRHEE_DOESNT_SPAWN_IN_EVERY_INSTANCE_RUN_CLICK_DESCRIPTION = createLocalizationString({
+	readable = "Sah'rhee doesn't spawn in every instance run. Click his body in The Murder Pen to start...",
+	constant = "SAHRHEE_DOESNT_SPAWN_IN_EVERY_INSTANCE_RUN_CLICK_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Sah'rhee doesn't spawn in every instance run. Click his body in The Murder Pen to start the encounter.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "萨赫里并非每次进入副本都会刷新。在杀戮围栏点击他的尸体来开始战斗。",
+		-- TODO: tw = "",
+	},
+});
+
 root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 	inst(233, {	-- Razorfen Downs
 		-- #if BEFORE MOP
@@ -204,7 +314,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				}),
 				q(27024, {	-- Partners in Crime
 					-- #if AFTER 6.0.2
-					description = "This quest gets marked as completed when you complete the quest '|cFFFFD700Blackthorn's Lieutenants|r' (33513).",
+					description = THIS_QUEST_GETS_MARKED_AS_COMPLETED_WHEN_YOU_3F248_DESCRIPTION,
 					-- #endif
 					qg = 44837,	-- Koristrasza
 					timeline = { ADDED_4_0_3, REMOVED_6_0_2 },
@@ -235,7 +345,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				}),
 				q(27009, {	-- The Coldbringer
 					-- #if AFTER 6.0.2
-					description = "This quest gets marked as completed when you complete the quest '|cFFFFD700The Ritual|r' (33514).",
+					description = THIS_QUEST_GETS_MARKED_AS_COMPLETED_WHEN_YOU_4BAFA_DESCRIPTION,
 					-- #endif
 					sourceQuests = {
 						27063,	-- Looming Threat [Alliance]
@@ -306,7 +416,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				-- #else
 				maps = { SOUTHERN_BARRENS },
 				-- #endif
-				description = "This is a rare that is not always present.",
+				description = [[~L.THIS_IS_A_RARE_THAT_IS_NOT_ALWAYS_DESCRIPTION]],
 				timeline = { REMOVED_4_0_3 },
 			}),
 			-- #if BEFORE 6.0.2
@@ -342,7 +452,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				},
 			}),
 			o(385581, {	-- Henry's Handbag (object)
-				description = "Head to the Murder Pens area and look for hanging bag, recipe is inside.",
+				description = HEAD_TO_THE_MURDER_PENS_AREA_AND_LOOK_DESCRIPTION,
 				timeline = { ADDED_10_0_5 },
 				groups = {
 					i(202691),	-- Henry's Handbag (Reagent Bag)
@@ -350,22 +460,21 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				},
 			}),
 			n(8696, {	-- Henry Stern
-				description = "The only source of acquiring Goldthorn Tea.",
+				description = [[~L.THE_ONLY_SOURCE_OF_ACQUIRING_GOLDTHORN_TEA_DESCRIPTION]],
 				timeline = { REMOVED_6_0_2 },
 				groups = {
 					recipe(13028, {	-- Goldthorn Tea
 						-- #if AFTER 6.0.2
-						description = "Goldthorn Tea will still tease us on our Unlearned tab until Blizzard brings Henry back, takes the recipe off the list, or gives us another way to obtain it.",
+						description = GOLDTHORN_TEA_WILL_STILL_TEASE_US_ON_OUR_DESCRIPTION,
 						-- #endif
 					}),
 				},
 			}),
 			n(75813, {	-- Sah'rhee
-				description =
 					-- #if AFTER 8.3.0
-					"Sah'rhee doesn't spawn in every instance run. Whenever he spawns, he's trackable as a green dot on the mini-map, and you can click his body to start the encounter.",
+					description = SAHRHEE_DOESNT_SPAWN_IN_EVERY_INSTANCE_RUN_WHENEVER_DESCRIPTION,
 					-- #else
-					"Sah'rhee doesn't spawn in every instance run. Click his body in The Murder Pen to start the encounter.",
+					description = SAHRHEE_DOESNT_SPAWN_IN_EVERY_INSTANCE_RUN_CLICK_DESCRIPTION,
 					-- #endif
 				coord = { 80.0, 26.0, RAZORFEN_DOWNS },	-- The Murder Pens
 				crs = { 75329 },	-- Sah'rhee (prior to clicking)
@@ -420,7 +529,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				},
 			}),
 			n(7354, {	-- Ragglesnout
-				description = "This is a rare spawn that is not always present.",
+				description = [[~L.THIS_IS_A_RARE_SPAWN_THAT_IS_NOT_DESCRIPTION]],
 				timeline = { REMOVED_6_0_2 },
 				groups = {
 					i(10758),	-- X'caliboar

@@ -2,6 +2,80 @@
 --      P L A Y E R   V S   P L A Y E R      --
 -----------------------------------------------
 
+-- Descriptions used by this file.
+local AWARDED_TO_MEMBERS_OF_THE_ARENA_TEAMS_DURING_DESCRIPTION = createLocalizationString({
+	readable = "Awarded to members of the Arena teams during TBC Season 1 that were in the 0.5% bracket...",
+	constant = "AWARDED_TO_MEMBERS_OF_THE_ARENA_TEAMS_DURING_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Awarded to members of the Arena teams during TBC Season 1 that were in the 0.5% bracket of their battlegroup.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "授予燃烧的远征第1赛季期间在所在战场组排名前0.5%的竞技场战队成员。",
+		-- TODO: tw = "",
+	},
+});
+local AWARDED_TO_MEMBERS_OF_THE_ARENA_TEAMS_DURING_DAAF4_DESCRIPTION = createLocalizationString({
+	readable = "Awarded to members of the Arena teams during TBC Season 2 that were in the 0.5% bracket...",
+	constant = "AWARDED_TO_MEMBERS_OF_THE_ARENA_TEAMS_DURING_DAAF4_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Awarded to members of the Arena teams during TBC Season 2 that were in the 0.5% bracket of their battlegroup.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "授予燃烧的远征第2赛季期间在所在战场组排名前0.5%的竞技场战队成员。",
+		-- TODO: tw = "",
+	},
+});
+local AWARDED_TO_MEMBERS_OF_THE_ARENA_TEAMS_DURING_72242_DESCRIPTION = createLocalizationString({
+	readable = "Awarded to members of the Arena teams during TBC Season 3 that were in the 0.5% bracket...",
+	constant = "AWARDED_TO_MEMBERS_OF_THE_ARENA_TEAMS_DURING_72242_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Awarded to members of the Arena teams during TBC Season 3 that were in the 0.5% bracket of their battlegroup.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "授予燃烧的远征第3赛季期间在所在战场组排名前0.5%的竞技场战队成员。",
+		-- TODO: tw = "",
+	},
+});
+local AWARDED_TO_MEMBERS_OF_THE_ARENA_TEAMS_DURING_334A6_DESCRIPTION = createLocalizationString({
+	readable = "Awarded to members of the Arena teams during TBC Season 4 that were in the 0.5% bracket...",
+	constant = "AWARDED_TO_MEMBERS_OF_THE_ARENA_TEAMS_DURING_334A6_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Awarded to members of the Arena teams during TBC Season 4 that were in the 0.5% bracket of their battlegroup.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "授予燃烧的远征第4赛季期间在所在战场组排名前0.5%的竞技场战队成员。",
+		-- TODO: tw = "",
+	},
+});
+
 local function MarkOfWHOOOWHATNow(t)
 	-- #if BEFORE LEGION
 	-- Programmatically remove all references to Mark of Honor.
@@ -386,7 +460,7 @@ root(ROOTS.PVP, applyclassicphase(TBC_PHASE_ONE, run(MarkOfWHOOOWHATNow, pvp(exp
 						filterID = MOUNTS,
 					}),
 					i(30609, {	-- Swift Nether Drake
-						description = "Awarded to members of the Arena teams during TBC Season 1 that were in the 0.5% bracket of their battlegroup.",
+						description = AWARDED_TO_MEMBERS_OF_THE_ARENA_TEAMS_DURING_DESCRIPTION,
 					}),
 					ach(11706, {timeline = {ADDED_7_2_0}}),	-- The Original (PvP Season 1)
 					-- #if ANYCLASSIC
@@ -1030,7 +1104,7 @@ root(ROOTS.PVP, applyclassicphase(TBC_PHASE_ONE, run(MarkOfWHOOOWHATNow, pvp(exp
 						filterID = MOUNTS,
 					}),
 					i(34092, {	-- Merciless Nether Drake
-						description = "Awarded to members of the Arena teams during TBC Season 2 that were in the 0.5% bracket of their battlegroup.",
+						description = AWARDED_TO_MEMBERS_OF_THE_ARENA_TEAMS_DURING_DAAF4_DESCRIPTION,
 					}),
 					-- #if ANYCLASSIC
 					ach(15210),	-- Challenger: Season 2
@@ -1362,7 +1436,7 @@ root(ROOTS.PVP, applyclassicphase(TBC_PHASE_ONE, run(MarkOfWHOOOWHATNow, pvp(exp
 						filterID = MOUNTS,
 					}),
 					i(37676, {	-- Vengeful Nether Drake
-						description = "Awarded to members of the Arena teams during TBC Season 3 that were in the 0.5% bracket of their battlegroup.",
+						description = AWARDED_TO_MEMBERS_OF_THE_ARENA_TEAMS_DURING_72242_DESCRIPTION,
 					}),
 					-- #if ANYCLASSIC
 					ach(15207),	-- Challenger: Season 3
@@ -1724,7 +1798,7 @@ root(ROOTS.PVP, applyclassicphase(TBC_PHASE_ONE, run(MarkOfWHOOOWHATNow, pvp(exp
 						filterID = MOUNTS,
 					}),
 					i(43516, {	-- Brutal Nether Drake
-						description = "Awarded to members of the Arena teams during TBC Season 4 that were in the 0.5% bracket of their battlegroup.",
+						description = AWARDED_TO_MEMBERS_OF_THE_ARENA_TEAMS_DURING_334A6_DESCRIPTION,
 					}),
 					-- #if ANYCLASSIC
 					ach(15203),	-- Challenger: Season 4

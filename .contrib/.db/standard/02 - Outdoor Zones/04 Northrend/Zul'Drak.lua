@@ -2,6 +2,260 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local SPAWNS_IN_THE_FARMS_SOUTH_OF_THE_ARGENT_DESCRIPTION = createLocalizationString({
+	readable = "Spawns in the farms south of The Argent Stand.",
+	constant = "SPAWNS_IN_THE_FARMS_SOUTH_OF_THE_ARGENT_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Spawns in the farms south of The Argent Stand.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "刷新在银色前沿以南的农场里。",
+		-- TODO: tw = "",
+	},
+});
+local WARNING_ONCE_YOU_COMPLETE_THIS_QUEST_THE_QUEST_DESCRIPTION = createLocalizationString({
+	readable = "WARNING: Once you complete this quest, the quest Feedin' Da Goolz will become unavailab...",
+	constant = "WARNING_ONCE_YOU_COMPLETE_THIS_QUEST_THE_QUEST_DESCRIPTION",
+	export = true,
+	text = {
+		en = "WARNING: Once you complete this quest, the quest |cFFFFD700Feedin' Da Goolz|r will become unavailable forever!",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "警告：一旦你完成此任务，任务|cFFFFD700喂饱食尸鬼|r将永久无法接取！",
+		-- TODO: tw = "",
+	},
+});
+local COMPLETE_TROLL_PATROL_WITHIN_MINUTES_TO_ACCESS_DESCRIPTION = createLocalizationString({
+	readable = "Complete Troll Patrol within 20 minutes to access.",
+	constant = "COMPLETE_TROLL_PATROL_WITHIN_MINUTES_TO_ACCESS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Complete Troll Patrol within 20 minutes to access.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在20分钟内完成《巨魔巡逻》即可解锁。",
+		-- TODO: tw = "",
+	},
+});
+local SMALL_CHANCE_TO_CONTAIN_LISTED_ITEMS_DESCRIPTION = createLocalizationString({
+	readable = "Small chance to contain listed items.",
+	constant = "SMALL_CHANCE_TO_CONTAIN_LISTED_ITEMS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Small chance to contain listed items.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "有小概率包含所列物品。",
+		-- TODO: tw = "",
+	},
+});
+local MUST_BE_ON_PATROLL_TO_SEE_THIS_QUEST_DESCRIPTION = createLocalizationString({
+	readable = "Must be on Pa'Troll to see this quest.",
+	constant = "MUST_BE_ON_PATROLL_TO_SEE_THIS_QUEST_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Must be on |cFFFFD700Pa'Troll|r to see this quest.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "必须正在进行|cFFFFD700巡逻吧，巨魔|r才能看到此任务。",
+		-- TODO: tw = "",
+	},
+});
+local MUST_BE_ON_INFILTRATING_VOLTARUS_TO_SEE_THIS_DESCRIPTION = createLocalizationString({
+	readable = "Must be on Infiltrating Voltarus to see this quest.",
+	constant = "MUST_BE_ON_INFILTRATING_VOLTARUS_TO_SEE_THIS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Must be on |cFFFFD700Infiltrating Voltarus|r to see this quest.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "必须正在进行|cFFFFD700潜入沃尔塔鲁斯|r才能看到此任务。",
+		-- TODO: tw = "",
+	},
+});
+local MUST_BE_ON_SUIT_UP_OR_DRESSING_DOWN_DESCRIPTION = createLocalizationString({
+	readable = "Must be on Suit Up! or Dressing Down to see this quest. WARNING: Once you complete Betr...",
+	constant = "MUST_BE_ON_SUIT_UP_OR_DRESSING_DOWN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Must be on |cFFFFD700Suit Up!|r or |cFFFFD700Dressing Down|r to see this quest.\n\nWARNING: Once you complete |cFFFFD700Betrayal|r this quest will become unavailable forever!",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "必须正在进行|cFFFFD700全副武装！|r或|cFFFFD700卸下伪装|r才能看到此任务。\n\n警告：一旦你完成|cFFFFD700背叛|r，此任务将永久无法接取！",
+		-- TODO: tw = "",
+	},
+});
+local MUST_BE_ON_SABOTAGE_TO_SEE_THIS_QUEST_DESCRIPTION = createLocalizationString({
+	readable = "Must be on Sabotage to see this quest.",
+	constant = "MUST_BE_ON_SABOTAGE_TO_SEE_THIS_QUEST_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Must be on |cFFFFD700Sabotage|r to see this quest.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "必须正在进行|cFFFFD700破坏行动|r才能看到此任务。",
+		-- TODO: tw = "",
+	},
+});
+local MUST_BE_ON_SO_FAR_SO_BAD_TO_DESCRIPTION = createLocalizationString({
+	readable = "Must be on So Far, So Bad to see this quest.",
+	constant = "MUST_BE_ON_SO_FAR_SO_BAD_TO_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Must be on |cFFFFD700So Far, So Bad|r to see this quest.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "必须正在进行|cFFFFD700进展不顺|r才能看到此任务。",
+		-- TODO: tw = "",
+	},
+});
+local YOU_WILL_GET_THIS_VERSION_IF_YOU_DID_DESCRIPTION = createLocalizationString({
+	readable = "You will get this version if you did The Ring of Blood questline in Nagrand before.",
+	constant = "YOU_WILL_GET_THIS_VERSION_IF_YOU_DID_DESCRIPTION",
+	export = true,
+	text = {
+		en = "You will get this version if you did |cFFFFD700The Ring of Blood|r questline in Nagrand before.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "如果你以前做过纳格兰的|cFFFFD700鲜血之环|r任务线，就会接到这个版本。",
+		-- TODO: tw = "",
+	},
+});
+local MUST_BE_ON_HAZARDOUS_MATERIALS_TO_SEE_THIS_DESCRIPTION = createLocalizationString({
+	readable = "Must be on Hazardous Materials to see this quest.",
+	constant = "MUST_BE_ON_HAZARDOUS_MATERIALS_TO_SEE_THIS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Must be on |cFFFFD700Hazardous Materials|r to see this quest.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "必须正在进行|cFFFFD700危险材料|r才能看到此任务。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_IS_A_VERY_SOUGHT_AFTER_HUNTER_PET_DESCRIPTION = createLocalizationString({
+	readable = "This is a very sought-after Hunter Pet. If you see this mob, be a kind soul and announc...",
+	constant = "THIS_IS_A_VERY_SOUGHT_AFTER_HUNTER_PET_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This is a very sought-after Hunter Pet. If you see this mob, be a kind soul and announce to General chat instead of killing it.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "这是非常抢手的猎人宠物。如果你看到这个怪物，请发发善心，在综合频道里告诉大家，而不是杀掉它。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_ITEM_WILL_DROP_INSTEAD_OF_WRITHING_CHOKER_DESCRIPTION = createLocalizationString({
+	readable = "This Item will drop instead of Writhing Choker until Cleansing Drak'Tharon has been com...",
+	constant = "THIS_ITEM_WILL_DROP_INSTEAD_OF_WRITHING_CHOKER_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This Item will drop instead of |cffffffffWrithing Choker|r until |cffffd700Cleansing Drak'Tharon|r has been completed.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "此物品会取代|cffffffff蠕动项圈|r掉落，直到你完成|cffffd700净化达克萨隆|r为止。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_ITEM_WILL_DROP_INSTEAD_OF_UNLIVING_CHOKER_DESCRIPTION = createLocalizationString({
+	readable = "This Item will drop instead of Unliving Choker once Cleansing Drak'Tharon has been comp...",
+	constant = "THIS_ITEM_WILL_DROP_INSTEAD_OF_UNLIVING_CHOKER_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This Item will drop instead of |cffffffffUnliving Choker|r once |cffffd700Cleansing Drak'Tharon|r has been completed.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "此物品会取代|cffffffff无生项圈|r掉落，只要你完成了|cffffd700净化达克萨隆|r。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 	m(ZULDRAK, {
 		lore = "Zul'Drak is a zone in central Northrend, intended for level 20+ players leveling. It is the home of the Drakkari ice trolls, who have gone insane after sacrificing their loa gods to fight off the Scourge. The Argent Dawn and the Zandalari tribe have tried to restore order to the zone, after its decimation and betrayal by Drakkuru. The zone is covered in Scourge blight and abandoned ziggurats, with Gundrak at its pinnacle.",
@@ -51,7 +305,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 				groups = {
 					pet(535, {	-- Water Waveling (PET!)
 						coord = { 43.0, 77.6,ZULDRAK },
-						description = "Spawns in the farms south of The Argent Stand.",
+						description = SPAWNS_IN_THE_FARMS_SOUTH_OF_THE_ARGENT_DESCRIPTION,
 					}),
 				},
 			}),
@@ -206,7 +460,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					coord = { 53.4, 39.0, ZULDRAK },
 				}),
 				q(12713, {	-- Betrayal
-					description = "WARNING: Once you complete this quest, the quest |cFFFFD700Feedin' Da Goolz|r will become unavailable forever!",
+					description = WARNING_ONCE_YOU_COMPLETE_THIS_QUEST_THE_QUEST_DESCRIPTION,
 					sourceQuests = {
 						12652,	-- Feedin' Da Goolz
 						12676,	-- Sabotage
@@ -378,14 +632,14 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					},
 				}),
 				q(12604, {	-- Congratulations!
-					description = "Complete Troll Patrol within 20 minutes to access.",
+					description = COMPLETE_TROLL_PATROL_WITHIN_MINUTES_TO_ACCESS_DESCRIPTION,
 					qg = 28039,	-- Commander Kunz
 					coord = { 40.2, 66.6, ZULDRAK },
 					maxReputation = { FACTION_ARGENT_CRUSADE, EXALTED },
 					isDaily = true,
 					groups = {
 						i(43556, {	-- Patroller's Pack
-							description = "Small chance to contain listed items.",
+							description = SMALL_CHANCE_TO_CONTAIN_LISTED_ITEMS_DESCRIPTION,
 							groups = {
 								i(43555),	-- Deputy Pa'trolla Badge
 								i(36335),	-- Grizzlemaw Helm
@@ -427,7 +681,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					},
 				}),
 				q(12599, {	-- Creature Comforts
-					description = "Must be on |cFFFFD700Pa'Troll|r to see this quest.",
+					description = MUST_BE_ON_PATROLL_TO_SEE_THIS_QUEST_DESCRIPTION,
 					sourceQuest = 12740,	-- Parachutes for the Argent Crusade
 					qg = 28043,	-- Captain Grondel
 					coord = { 48.1, 63.8, ZULDRAK },
@@ -448,7 +702,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					coord = { 32.1, 75.1, ZULDRAK },
 				}),
 				q(12664, {	-- Dark Horizon
-					description = "Must be on |cFFFFD700Infiltrating Voltarus|r to see this quest.",
+					description = MUST_BE_ON_INFILTRATING_VOLTARUS_TO_SEE_THIS_DESCRIPTION,
 					sourceQuest = 12648,	-- Dressing Down
 					altQuests = { 12663 },	-- Reunited
 					qg = 28503,	-- Overlord Drakuru
@@ -535,7 +789,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					},
 				}),
 				q(12652, {	-- Feedin' Da Goolz
-					description = "Must be on |cFFFFD700Suit Up!|r or |cFFFFD700Dressing Down|r to see this quest.\n\nWARNING: Once you complete |cFFFFD700Betrayal|r this quest will become unavailable forever!",
+					description = MUST_BE_ON_SUIT_UP_OR_DRESSING_DOWN_DESCRIPTION,
 					sourceQuest = 12649,	-- Suit Up!
 					altQuests = { 12713 },	-- Betrayal
 					qg = 28589,	-- Gristlegut
@@ -561,7 +815,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					coord = { 75.3, 58.6, ZULDRAK },
 				}),
 				q(12690, {	-- Fuel for the Fire
-					description = "Must be on |cFFFFD700Sabotage|r to see this quest.",
+					description = MUST_BE_ON_SABOTAGE_TO_SEE_THIS_QUEST_DESCRIPTION,
 					sourceQuest = 12677,	-- Hazardous Materials
 					qg = 28503,	-- Overlord Drakuru
 					coord = { 27.0, 46.1, ZULDRAK },
@@ -715,7 +969,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					},
 				}),
 				q(12673, {	-- It Rolls Downhill
-					description = "Must be on |cFFFFD700So Far, So Bad|r to see this quest.",
+					description = MUST_BE_ON_SO_FAR_SO_BAD_TO_DESCRIPTION,
 					sourceQuest = 12661,	-- Infiltrating Voltarus
 					qg = 28503,	-- Overlord Drakuru
 					coord = { 27.0, 46.1, ZULDRAK },
@@ -746,7 +1000,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					},
 				}),
 				q(12557, {	-- Lab Work
-					description = "Must be on |cFFFFD700Pa'Troll|r to see this quest.",
+					description = MUST_BE_ON_PATROLL_TO_SEE_THIS_QUEST_DESCRIPTION,
 					sourceQuest = 12740,	-- Parachutes for the Argent Crusade
 					qg = 28205,	-- Alchemist Finklestein
 					coord = { 35.0, 52.1, ZULDRAK },
@@ -1093,7 +1347,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					},
 				}),
 				q(12663, {	-- Reunited
-					description = "Must be on |cFFFFD700Infiltrating Voltarus|r to see this quest.",
+					description = MUST_BE_ON_INFILTRATING_VOLTARUS_TO_SEE_THIS_DESCRIPTION,
 					sourceQuest = 12649,	-- Suit Up!
 					altQuests = { 12664 },	-- Dark Horizon
 					qg = 28503,	-- Overlord Drakuru
@@ -1231,7 +1485,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					},
 				}),
 				q(12597, {	-- Something for the Pain
-					description = "Must be on |cFFFFD700Pa'Troll|r to see this quest.",
+					description = MUST_BE_ON_PATROLL_TO_SEE_THIS_QUEST_DESCRIPTION,
 					sourceQuest = 12740,	-- Parachutes for the Argent Crusade
 					qg = 28042,	-- Captain Brandon
 					coord = { 48.7, 78.8, ZULDRAK },
@@ -1373,7 +1627,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					coord = { 48.4, 56.3, ZULDRAK },
 				}),
 				q(12954, {	-- The Amphitheater of Anguish: Yggdras!
-					description = "You will get this version if you did |cFFFFD700The Ring of Blood|r questline in Nagrand before.",
+					description = YOU_WILL_GET_THIS_VERSION_IF_YOU_DID_DESCRIPTION,
 					sourceQuest = 12974,	-- The Champion's Call
 					qg = 30007,	-- Gurgthock
 					coord = { 48.4, 56.3, ZULDRAK },
@@ -1587,7 +1841,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					},
 				}),
 				q(12598, {	-- Throwing Down
-					description = "Must be on |cFFFFD700Pa'Troll|r to see this quest.",
+					description = MUST_BE_ON_PATROLL_TO_SEE_THIS_QUEST_DESCRIPTION,
 					sourceQuest = 12740,	-- Parachutes for the Argent Crusade
 					qg = 28044,	-- Captain Rupert
 					coord = { 58.0, 72.4, ZULDRAK },
@@ -1949,7 +2203,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					},
 				}),
 				q(12686, {	-- Zero Tolerance
-					description = "Must be on |cFFFFD700Hazardous Materials|r to see this quest.",
+					description = MUST_BE_ON_HAZARDOUS_MATERIALS_TO_SEE_THIS_DESCRIPTION,
 					sourceQuest = 12669,	-- So Far, So Bad
 					qg = 28503,	-- Overlord Drakuru
 					coord = { 27.0, 46.1, ZULDRAK },
@@ -1968,7 +2222,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 			}),
 			n(RARES, {
 				n(33776, {	-- Gondria
-					description = "This is a very sought-after Hunter Pet. If you see this mob, be a kind soul and announce to General chat instead of killing it.",
+					description = THIS_IS_A_VERY_SOUGHT_AFTER_HUNTER_PET_DESCRIPTION,
 					coords = {
 						{ 63.0, 43.0, ZULDRAK },
 						{ 69.6, 48.2, ZULDRAK },
@@ -2064,7 +2318,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					cr = 29235,	-- Gundrak Savage
 				}),
 				i(38660, {	-- Unliving Choker
-					description = "This Item will drop instead of |cffffffffWrithing Choker|r until |cffffd700Cleansing Drak'Tharon|r has been completed.",
+					description = THIS_ITEM_WILL_DROP_INSTEAD_OF_WRITHING_CHOKER_DESCRIPTION,
 					coords = {
 						{ 14.0, 69.0, ZULDRAK },
 						{ 16.2, 75.6, ZULDRAK },
@@ -2074,7 +2328,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					cr = 28519,	-- Withered Troll
 				}),
 				i(38673, {	-- Writhing Choker
-					description = "This Item will drop instead of |cffffffffUnliving Choker|r once |cffffd700Cleansing Drak'Tharon|r has been completed.",
+					description = THIS_ITEM_WILL_DROP_INSTEAD_OF_UNLIVING_CHOKER_DESCRIPTION,
 					sourceQuests = {
 						-- #if AFTER 4.3.0.14890
 						30120,	-- Cleansing Drak'Tharon

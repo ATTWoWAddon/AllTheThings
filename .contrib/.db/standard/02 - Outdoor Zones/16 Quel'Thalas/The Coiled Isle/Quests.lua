@@ -2,6 +2,134 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local POPS_UP_ON_FIRST_LOG_IN_CAN_BE_DESCRIPTION = createLocalizationString({
+	readable = "Pops-up on first log-in. Can be accepted from Adventure Guide.",
+	constant = "POPS_UP_ON_FIRST_LOG_IN_CAN_BE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Pops-up on first log-in. Can be accepted from Adventure Guide.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "首次登录时弹出。也可从冒险指南中接受。",
+		-- TODO: tw = "",
+	},
+});
+local QUEST_BECOMES_AVAILABLE_AFTER_ACCEPTING_SAVING_THOSE_BOUND_DESCRIPTION = createLocalizationString({
+	readable = "Quest becomes available after accepting 'Saving Those Bound' (92917).",
+	constant = "QUEST_BECOMES_AVAILABLE_AFTER_ACCEPTING_SAVING_THOSE_BOUND_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Quest becomes available after accepting 'Saving Those Bound' (92917).",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "接受“解救受困者”（92917）后任务解锁。",
+		-- TODO: tw = "",
+	},
+});
+local DIALOGUE_BECOMES_AVAILABLE_AFTER_ACCEPTING_UNDER_NEW_MANAGEMENT_DESCRIPTION = createLocalizationString({
+	readable = "Dialogue becomes available after accepting 'Under New Management' (94524).",
+	constant = "DIALOGUE_BECOMES_AVAILABLE_AFTER_ACCEPTING_UNDER_NEW_MANAGEMENT_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Dialogue becomes available after accepting 'Under New Management' (94524).",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "接受“新官上任”（94524）后可进行此对话。",
+		-- TODO: tw = "",
+	},
+});
+local DIALOGUE_BECOMES_AVAILABLE_AFTER_ACCEPTING_A_DARK_SHADOW_DESCRIPTION = createLocalizationString({
+	readable = "Dialogue becomes available after accepting 'A Dark Shadow Looms' (94529).",
+	constant = "DIALOGUE_BECOMES_AVAILABLE_AFTER_ACCEPTING_A_DARK_SHADOW_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Dialogue becomes available after accepting 'A Dark Shadow Looms' (94529).",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "接受“暗影笼罩”（94529）后可进行此对话。",
+		-- TODO: tw = "",
+	},
+});
+local DIALOGUE_BECOMES_AVAILABLE_AFTER_COMPLETING_LIKE_MOTHER_LIKE_DESCRIPTION = createLocalizationString({
+	readable = "Dialogue becomes available after completing 'Like Mother, Like Son' (94531).",
+	constant = "DIALOGUE_BECOMES_AVAILABLE_AFTER_COMPLETING_LIKE_MOTHER_LIKE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Dialogue becomes available after completing 'Like Mother, Like Son' (94531).",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "完成“有其母必有其子”（94531）后可进行此对话。",
+		-- TODO: tw = "",
+	},
+});
+local TO_BYPASS_THE_BARRIER_INTERACT_WITH_THE_OBJECTS_DESCRIPTION = createLocalizationString({
+	readable = "To bypass the barrier, interact with the objects in the following order: Charm, Mortar...",
+	constant = "TO_BYPASS_THE_BARRIER_INTERACT_WITH_THE_OBJECTS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "To bypass the barrier, interact with the objects in the following order:\n\nCharm, Mortar and Pestle, Urn, Bones.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "要绕过屏障，请按以下顺序与物品互动：\n\n护符、研钵和研杵、骨灰瓮、骸骨。",
+		-- TODO: tw = "",
+	},
+});
+local IF_YOU_GET_THIS_PET_FROM_ANY_OTHER_DESCRIPTION = createLocalizationString({
+	readable = "If you get this pet from any other offering, please let us know",
+	constant = "IF_YOU_GET_THIS_PET_FROM_ANY_OTHER_DESCRIPTION",
+	export = true,
+	text = {
+		en = "If you get this pet from any other offering, please let us know",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "如果你从其他任何献礼中获得了这只宠物，请告诉我们",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.THE_COILED_ISLE, {
 	n(QUESTS, {
 		header(HEADERS.Achievement, 62297, {	-- The Curse of Ula'tek (Main Campaign)
@@ -9,7 +137,7 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.THE_COILED_ISLE, {
 			-- Everything else related to 'The Coiled Isle' is 12.1.0. A personal decision has been made to separate the first chapter from everything else and place it in Zul'Aman.
 			header(HEADERS.AchCriteria, 62297.02, {	-- An Island of Fangs
 				q(98218, {	-- Return to Amani'Zar
-					description = "Pops-up on first log-in. Can be accepted from Adventure Guide.",
+					description = POPS_UP_ON_FIRST_LOG_IN_CAN_BE_DESCRIPTION,
 					isBreadcrumb = true,
 				}),
 				q(92916, {	-- A Call for Aid
@@ -36,7 +164,7 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.THE_COILED_ISLE, {
 					},
 				}),
 				q(92919, {	-- All Bark, All Bite
-					description = "Quest becomes available after accepting 'Saving Those Bound' (92917).",
+					description = QUEST_BECOMES_AVAILABLE_AFTER_ACCEPTING_SAVING_THOSE_BOUND_DESCRIPTION,
 					sourceQuest = 92916,	-- A Call for Aid
 					qg = 253493,	-- Orweyna
 					coord = { 37.0, 23.4, MAP.MIDNIGHT.ZULAMAN },
@@ -726,7 +854,7 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.THE_COILED_ISLE, {
 				------ Stay awhile and listen ------
 				hqt(95960, {	-- Stay awhile and listen: Arator
 					name = "Stay awhile and listen: Arator",
-					description = "Dialogue becomes available after accepting 'Under New Management' (94524).",
+					description = DIALOGUE_BECOMES_AVAILABLE_AFTER_ACCEPTING_UNDER_NEW_MANAGEMENT_DESCRIPTION,
 					sourceQuests = {
 						94521,	-- The Direct Method
 						94522,	-- They Always Write It Down
@@ -807,7 +935,7 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.THE_COILED_ISLE, {
 				------ Stay awhile and listen ------
 				hqt(95959, {	-- Stay awhile and listen: Arator
 					name = "Stay awhile and listen: Arator",
-					description = "Dialogue becomes available after accepting 'A Dark Shadow Looms' (94529).",
+					description = DIALOGUE_BECOMES_AVAILABLE_AFTER_ACCEPTING_A_DARK_SHADOW_DESCRIPTION,
 					sourceQuest = 94527,	-- Null Space
 					qg = 263465,	-- Arator
 					coord = { 38.8, 74.1, MAP.MIDNIGHT.ZULAMAN },
@@ -842,7 +970,7 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.THE_COILED_ISLE, {
 				------ Stay awhile and listen ------
 				hqt(95958, {	-- Stay awhile and listen: Magister Umbric
 					name = "Stay awhile and listen: Magister Umbric",
-					description = "Dialogue becomes available after completing 'Like Mother, Like Son' (94531).",
+					description = DIALOGUE_BECOMES_AVAILABLE_AFTER_COMPLETING_LIKE_MOTHER_LIKE_DESCRIPTION,
 					sourceQuest = 94531,	-- Like Mother, Like Son
 					qg = 258538,	-- Magister Umbric
 					coord = { 45.3, 70.4, MAP.MIDNIGHT.SILVERMOON_CITY },
@@ -1103,7 +1231,7 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.THE_COILED_ISLE, {
 					isBreadcrumb = true,
 				}),
 				q(96469, {	-- The Crypt of the Disgraced
-					description = "To bypass the barrier, interact with the objects in the following order:\n\nCharm, Mortar and Pestle, Urn, Bones.",
+					description = TO_BYPASS_THE_BARRIER_INTERACT_WITH_THE_OBJECTS_DESCRIPTION,
 					sourceQuest = 96467,	-- Thirst for Knowledge
 					qg = 265329,	-- Zei'ka
 					coord = { 75.0, 62.6, MAP.MIDNIGHT.THE_COILED_ISLE },
@@ -1889,7 +2017,7 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.THE_COILED_ISLE, {
 					},
 					groups = {
 						i(280189, {	-- Cauldron Concoction (PET!)
-							description = "If you get this pet from any other offering, please let us know",
+							description = IF_YOU_GET_THIS_PET_FROM_ANY_OTHER_DESCRIPTION,
 						}),
 					},
 				}),

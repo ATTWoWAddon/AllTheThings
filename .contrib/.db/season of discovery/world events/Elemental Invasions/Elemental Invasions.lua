@@ -49,7 +49,7 @@ root(ROOTS.WorldEvents, {
 				groups = { i(19268) },	-- Ace of Elementals
 			})),
 			n(14464, {	-- Avalanchion
-				description = "This is only available during an Elemental Invasion.",
+				description = [[~L.THIS_IS_ONLY_AVAILABLE_DURING_AN_ELEMENTAL_INVASION_DESCRIPTION]],
 				coords = {
 					{ 72.6, 20.0, AZSHARA },
 					{ 77.2, 16.6, AZSHARA },
@@ -63,7 +63,7 @@ root(ROOTS.WorldEvents, {
 				},
 			}),
 			n(14461, {	-- Baron Charr
-				description = "This is only available during an Elemental Invasion.",
+				description = [[~L.THIS_IS_ONLY_AVAILABLE_DURING_AN_ELEMENTAL_INVASION_DESCRIPTION]],
 				coords = {
 					{ 44.6, 46.0, UNGORO_CRATER },
 					{ 48.2, 41.2, UNGORO_CRATER },
@@ -80,7 +80,7 @@ root(ROOTS.WorldEvents, {
 				},
 			}),
 			n(14457, {	-- Princess Tempestria
-				description = "This is only available during an Elemental Invasion.",
+				description = [[~L.THIS_IS_ONLY_AVAILABLE_DURING_AN_ELEMENTAL_INVASION_DESCRIPTION]],
 				coord = { 54.6, 42.6, WINTERSPRING },
 				groups = {
 					i(21548),	-- Pattern: Stormshroud Gloves (RECIPE!)
@@ -90,7 +90,7 @@ root(ROOTS.WorldEvents, {
 				},
 			}),
 			n(14454, {	-- The Windreaver
-				description = "This is only available during an Elemental Invasion.",
+				description = [[~L.THIS_IS_ONLY_AVAILABLE_DURING_AN_ELEMENTAL_INVASION_DESCRIPTION]],
 				coords = {
 					{ 17.6, 27.0, SILITHUS },
 					{ 26.6, 29.6, SILITHUS },

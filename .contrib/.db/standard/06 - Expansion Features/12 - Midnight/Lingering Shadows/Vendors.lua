@@ -2,6 +2,26 @@
 --      E X P A N S I O N   F E A T U R E S    M O D U L E       --
 -------------------------------------------------------------------
 
+-- Descriptions used by this file.
+local ITEMS_PURCHASED_FROM_THIS_VENDOR_WILL_BLOCK_YOU_DESCRIPTION = createLocalizationString({
+	readable = "Items purchased from this Vendor will block you from completing the neighboring Cosmeti...",
+	constant = "ITEMS_PURCHASED_FROM_THIS_VENDOR_WILL_BLOCK_YOU_DESCRIPTION",
+	export = true,
+	text = {
+		en = "|cffFF0000Items purchased from this Vendor will block you|r from completing the neighboring Cosmetic Vendor in ATT Completionist Mode.\nThis is a |cff00CCFFBlizzard|r restriction.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "|cffFF0000从该商人处购买的物品会使你无法|r在 ATT 全收集模式下完成相邻外观商人的收集内容。\n这是|cff00CCFF暴雪|r的限制。",
+		-- TODO: tw = "",
+	},
+});
+
 local FIELD_ACCOLADE = 3405;
 local DARK_PARTICLE = 267051;
 
@@ -20,7 +40,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.MID, {
 		groups = {
 			n(VENDORS, {
 				n(255473, {	-- Maren Silverwing <Quartermaster>
-					description = "|cffFF0000Items purchased from this Vendor will block you|r from completing the neighboring Cosmetic Vendor in ATT Completionist Mode.\nThis is a |cff00CCFFBlizzard|r restriction.",
+					description = ITEMS_PURCHASED_FROM_THIS_VENDOR_WILL_BLOCK_YOU_DESCRIPTION,
 					coord = { 48.0, 49.2, MAP.MIDNIGHT.SILVERMOON_CITY },
 					groups = {
 						i(281407, {	-- Cache of Void-Touched Armaments: Belts (Adventurer)

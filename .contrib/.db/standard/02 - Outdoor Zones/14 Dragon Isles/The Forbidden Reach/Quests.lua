@@ -2,6 +2,26 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local YOU_GET_THIS_ANYWHERE_IN_THE_DRAGON_ISLES_DESCRIPTION = createLocalizationString({
+	readable = "You get this anywhere in the Dragon Isles when you specialize in Augmentation for the f...",
+	constant = "YOU_GET_THIS_ANYWHERE_IN_THE_DRAGON_ISLES_DESCRIPTION",
+	export = true,
+	text = {
+		en = "You get this anywhere in the Dragon Isles when you specialize in Augmentation for the first time.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "首次专精为增辉时，在巨龙群岛任意地点都能获得。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(DRAGON_ISLES, THE_FORBIDDEN_REACH, {
 	timeline = { ADDED_10_0_7 },
 	groups = {
@@ -478,7 +498,7 @@ maproot(DRAGON_ISLES, THE_FORBIDDEN_REACH, {
 			}),
 			-- Augmentation Evoker questline
 			q(72513, {	-- Our Destiny
-				description = "You get this anywhere in the Dragon Isles when you specialize in Augmentation for the first time.",
+				description = YOU_GET_THIS_ANYWHERE_IN_THE_DRAGON_ISLES_DESCRIPTION,
 				races = { DRACTHYR_ALLIANCE, DRACTHYR_HORDE },
 				timeline = { ADDED_10_1_5 },
 			}),

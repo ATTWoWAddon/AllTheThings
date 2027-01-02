@@ -1,6 +1,27 @@
 ------------
 -- MINING --
 ------------
+
+-- Descriptions used by this file.
+local THIS_CAN_DROP_FROM_ANY_ORE_GATHERING_NODE_DESCRIPTION = createLocalizationString({
+	readable = "This can drop from any ore gathering node on Draenor.",
+	constant = "THIS_CAN_DROP_FROM_ANY_ORE_GATHERING_NODE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This can drop from any ore gathering node on Draenor.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "这可以由德拉诺的任意矿石采集点掉落。",
+		-- TODO: tw = "",
+	},
+});
+
 CLASSIC_MINING = {
 	r(2580, {	-- Find Minerals [Rank 1]
 		-- #if NOT ANYCLASSIC
@@ -143,7 +164,7 @@ MOP_MINING = applyclassicphase(MOP_PHASE_LANDFALL, bubbleDownFiltered({ timeline
 	r(102167),	-- Smelt Trillium
 }));
 DRAENOR_MINING = applyclassicphase(WOD_PHASE_ONE, i(111349, {
-	description = "This can drop from any ore gathering node on Draenor.",
+	description = THIS_CAN_DROP_FROM_ANY_ORE_GATHERING_NODE_DESCRIPTION,
 	timeline = { ADDED_6_0_3_LAUNCH },
 	groups = {
 		r(158754, {	-- Mining (Draenor Master)

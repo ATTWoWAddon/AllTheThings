@@ -3,6 +3,81 @@
 ---------------------------------------------------
 
 -- CRIEVE NOTE: Going to do a playthrough on the Cataclysm Beta to make sure the map coordinate stuff works correctly.
+
+-- Descriptions used by this file.
+local GIVEN_IF_THE_HAYWARD_BROTHERS_QUESTLINE_IS_COMPLETED_DESCRIPTION = createLocalizationString({
+	readable = "Given if The Hayward Brothers questline is completed last.",
+	constant = "GIVEN_IF_THE_HAYWARD_BROTHERS_QUESTLINE_IS_COMPLETED_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Given if |cFFFFD700The Hayward Brothers|r questline is completed last.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "如果|cFFFFD700海沃德兄弟|r任务线最后完成，则给予此任务。",
+		-- TODO: tw = "",
+	},
+});
+local GIVEN_IF_THE_CROWLEY_ORCHARD_QUESTLINE_IS_COMPLETED_DESCRIPTION = createLocalizationString({
+	readable = "Given if The Crowley Orchard questline is completed last.",
+	constant = "GIVEN_IF_THE_CROWLEY_ORCHARD_QUESTLINE_IS_COMPLETED_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Given if |cFFFFD700The Crowley Orchard|r questline is completed last.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "如果|cFFFFD700克劳利果园|r任务线最后完成，则给予此任务。",
+		-- TODO: tw = "",
+	},
+});
+local GIVEN_IF_THE_GRANDMA_WAHL_QUESTLINE_IS_COMPLETED_DESCRIPTION = createLocalizationString({
+	readable = "Given if the Grandma Wahl questline is completed last.",
+	constant = "GIVEN_IF_THE_GRANDMA_WAHL_QUESTLINE_IS_COMPLETED_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Given if the |cFFFFD700Grandma Wahl|r questline is completed last.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "如果|cFFFFD700瓦尔奶奶|r任务线最后完成，则给予此任务。",
+		-- TODO: tw = "",
+	},
+});
+local ONLY_ONE_OF_THE_SOURCE_QUESTS_CAN_BE_DESCRIPTION = createLocalizationString({
+	readable = "Only one of the source quests can be turned in, but all become marked completed.",
+	constant = "ONLY_ONE_OF_THE_SOURCE_QUESTS_CAN_BE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Only one of the source quests can be turned in, but all become marked completed.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "只能向其中一个来源任务交任务，但它们都会被标记为已完成。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(EASTERN_KINGDOMS, GILNEAS, {
 	lore = "Gilneas, once a human kingdom, was isolated from the rest of the world ever since the Second War. It is now home of Genn Graymane's worgen who have re-joined the Alliance once again since the Forsaken invasion and the Cataclysm wrecked their kingdom. Gilneas is a worgen-only leveling zone that relies heavily upon phasing. The starting zone covers how the player transforms into a Worgen, later aiding Graymane in trying to protect his kingdom from Sylvanas.",
 	icon = 462671,
@@ -585,7 +660,7 @@ maproot(EASTERN_KINGDOMS, GILNEAS, {
 				races = { WORGEN },
 			}),
 			q(14405, {	-- Escape By Sea
-				description = "Given if |cFFFFD700The Hayward Brothers|r questline is completed last.",
+				description = GIVEN_IF_THE_HAYWARD_BROTHERS_QUESTLINE_IS_COMPLETED_DESCRIPTION,
 				sourceQuests = {
 					14404,	-- Not Quite Shipshape
 					14412,	-- Washed Up
@@ -687,7 +762,7 @@ maproot(EASTERN_KINGDOMS, GILNEAS, {
 				races = { WORGEN },
 			}),
 			q(14463, {	-- Horses for Duskhaven
-				description = "Given if |cFFFFD700The Crowley Orchard|r questline is completed last.",
+				description = GIVEN_IF_THE_CROWLEY_ORCHARD_QUESTLINE_IS_COMPLETED_DESCRIPTION,
 				sourceQuest = 14416,	-- The Hungry Ettin
 				qg = 36457,	-- Lorna Crowley
 				coord = { 37.68, 72.75, GILNEAS },
@@ -1007,7 +1082,7 @@ maproot(EASTERN_KINGDOMS, GILNEAS, {
 				},
 			}),
 			q(14402, {	-- Ready to Go
-				description = "Given if the |cFFFFD700Grandma Wahl|r questline is completed last.",
+				description = GIVEN_IF_THE_GRANDMA_WAHL_QUESTLINE_IS_COMPLETED_DESCRIPTION,
 				sourceQuest = 14401,	-- Grandma's Cat
 				qg = 36458,	-- Grandma Wahl
 				coord = { 32.52, 75.48, GILNEAS },
@@ -1209,7 +1284,7 @@ maproot(EASTERN_KINGDOMS, GILNEAS, {
 				},
 			}),
 			q(14465, {	-- To Greymane Manor
-				description = "Only one of the source quests can be turned in, but all become marked completed.",
+				description = ONLY_ONE_OF_THE_SOURCE_QUESTS_CAN_BE_DESCRIPTION,
 				sourceQuests = {
 					14405,	-- Escape By Sea
 					14463,	-- Horses for Duskhaven

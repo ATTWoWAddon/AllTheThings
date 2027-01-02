@@ -3,6 +3,27 @@
 -----------------------------------------------------
 
 ------ Encounter Constants ------
+
+-- Descriptions used by this file.
+local AUTOMATICALLY_PROVIDED_UPON_STARTING_THE_INSTANCE_DESCRIPTION = createLocalizationString({
+	readable = "Automatically provided upon starting the instance.",
+	constant = "AUTOMATICALLY_PROVIDED_UPON_STARTING_THE_INSTANCE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Automatically provided upon starting the instance.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "开始副本时自动获得。",
+		-- TODO: tw = "",
+	},
+});
+
 local SARANNIS = 558;
 local FREYWINN = 559;
 local THORNGRIN = 560;
@@ -76,7 +97,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, 
 					},
 				}),
 				q(29660, {	-- Saving the Botanica
-					description = "Automatically provided upon starting the instance.",
+					description = AUTOMATICALLY_PROVIDED_UPON_STARTING_THE_INSTANCE_DESCRIPTION,
 					timeline = { ADDED_4_3_0 },
 					lvl = lvlsquish(67, 67, 20),
 					groups = {
@@ -245,7 +266,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, 
 			}),
 			Difficulty(DIFFICULTY.DUNGEON.HEROIC, {
 				-- #if BEFORE 4.2.0
-				description = "You need to have a key to the instance in order to access this mode.",
+				description = [[~L.YOU_NEED_TO_HAVE_A_KEY_TO_THE_DESCRIPTION]],
 				attunement = {
 					-- #if CLASSIC_ANNIVERSARY
 					{ "i", 265847 },	-- Communal Warpforged Key

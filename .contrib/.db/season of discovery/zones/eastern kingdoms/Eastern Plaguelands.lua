@@ -2,6 +2,26 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local BEFORE_YOU_CAN_ENTER_THE_MAGE_TOWER_TO_DESCRIPTION = createLocalizationString({
+	readable = "Before you can enter the Mage Tower to pick up the books, you will need to complete a s...",
+	constant = "BEFORE_YOU_CAN_ENTER_THE_MAGE_TOWER_TO_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Before you can enter the Mage Tower to pick up the books, you will need to complete a small puzzle. First use the Scarlet Insignia, to disguise yourself then head to the Mage Tower within New Avalon.\nRun through the Stone Arches, and you will get a buff called Mystical Refraction this allows you to see colored crystals in the area.\nYou need to blend the color of the crystals to match the Mage Tower Portal door. You blend these by running under the floating tree.\nOnce you have solved the puzzle, simply walk through the portal to enter the Mage Tower. Once inside you will be greeted with Distracted Scarlet Wizards who you must avoid.\nOnce in, you will find the books on the bookcases throughout.\nEach book equals a different enchanting formula. Once you have looted the book, disenchant it then use 15 Illusion Dust, and 1 Righteous Orb to learn the enchant.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在进入法师塔拾取书籍之前，你需要先完成一个小谜题。首先使用血色徽记伪装自己，然后前往新阿瓦隆内的法师塔。\n穿过石拱门，你会获得一个名为神秘折射的增益效果，它可以让你看到该区域内的彩色水晶。\n你需要调和这些水晶的颜色，使其与法师塔传送门的颜色相匹配。你可以通过从漂浮的树下跑过来调和颜色。\n解开谜题后，只需穿过传送门就能进入法师塔。进入后，你会遇到分心的血色巫师，必须避开他们。\n进去之后，你会在各处的书架上找到那些书。\n每本书对应一种不同的附魔公式。拾取书本后，分解它，然后使用15个幻象之尘和1个正义宝珠来学习该附魔。",
+		-- TODO: tw = "",
+	},
+});
+
 local CRAFTSMANS_WRIT_QUEST = function(id, itemID, cost)
 	return applyclassicphase(PHASE_SIX, q(id, {	-- Craftsman's Writ - Quest
 		provider = { "i", itemID },	-- Craftsman's Writ - Item
@@ -80,7 +100,7 @@ maproot(EASTERN_KINGDOMS, EASTERN_PLAGUELANDS, {
 				}),
 				n(PROFESSIONS, {
 					prof(ENCHANTING, {
-						description = "Before you can enter the Mage Tower to pick up the books, you will need to complete a small puzzle. First use the Scarlet Insignia, to disguise yourself then head to the Mage Tower within New Avalon.\nRun through the Stone Arches, and you will get a buff called Mystical Refraction this allows you to see colored crystals in the area.\nYou need to blend the color of the crystals to match the Mage Tower Portal door. You blend these by running under the floating tree.\nOnce you have solved the puzzle, simply walk through the portal to enter the Mage Tower. Once inside you will be greeted with Distracted Scarlet Wizards who you must avoid.\nOnce in, you will find the books on the bookcases throughout.\nEach book equals a different enchanting formula. Once you have looted the book, disenchant it then use 15 Illusion Dust, and 1 Righteous Orb to learn the enchant.",
+						description = BEFORE_YOU_CAN_ENTER_THE_MAGE_TOWER_TO_DESCRIPTION,
 						groups = {
 							i(242268, {	-- If You Give a Crusader an Enchant
 								i(241191),	-- Formula: Enchant Weapon - Grand Crusader
@@ -162,11 +182,11 @@ maproot(EASTERN_KINGDOMS, EASTERN_PLAGUELANDS, {
 		}),
 		n(FLIGHT_PATHS, {
 			fp(87, {	-- Crown Guard Tower, Eastern Plaguelands
-				description = "If Plaguewood Tower is controlled by your faction, you can fly to this tower.",
+				description = [[~L.IF_PLAGUEWOOD_TOWER_IS_CONTROLLED_BY_YOUR_FACTION_DESCRIPTION]],
 				collectible = false,
 			}),
 			fp(86, {	-- Eastwall Tower, Eastern Plaguelands
-				description = "If Plaguewood Tower is controlled by your faction, you can fly to this tower.",
+				description = [[~L.IF_PLAGUEWOOD_TOWER_IS_CONTROLLED_BY_YOUR_FACTION_DESCRIPTION]],
 				collectible = false,
 			}),
 			fp(67, {	-- Light's Hope Chapel, Eastern Plaguelands
@@ -184,7 +204,7 @@ maproot(EASTERN_KINGDOMS, EASTERN_PLAGUELANDS, {
 				races = HORDE_ONLY,
 			}),
 			fp(85, {	-- Northpass Tower, Eastern Plaguelands
-				description = "If Plaguewood Tower is controlled by your faction, you can fly to this tower.",
+				description = [[~L.IF_PLAGUEWOOD_TOWER_IS_CONTROLLED_BY_YOUR_FACTION_DESCRIPTION]],
 				collectible = false,
 			}),
 			fp(84, {	-- Plaguewood Tower, Eastern Plaguelands
@@ -194,7 +214,7 @@ maproot(EASTERN_KINGDOMS, EASTERN_PLAGUELANDS, {
 				coords = {
 					{ 22.2, 31.4, EASTERN_PLAGUELANDS },
 				},
-				description = "If this tower is controlled by your faction, you can fly from this tower to the other towers your faction controls.",
+				description = [[~L.IF_THIS_TOWER_IS_CONTROLLED_BY_YOUR_FACTION_DESCRIPTION]],
 				collectible = false,
 			}),
 		}),
@@ -1283,7 +1303,7 @@ maproot(EASTERN_KINGDOMS, EASTERN_PLAGUELANDS, {
 					}),
 					i(15454),	-- Mortar and Pestle
 					i(15447, {	-- Living Rot
-						description = "PROTIP: Do NOT loot these until you have a couple of creatures killed nearby. The timer starts the second you pick it up.",
+						description = [[~L.PROTIP_DO_NOT_LOOT_THESE_UNTIL_YOU_HAVE_DESCRIPTION]],
 					}),
 				},
 			}),
@@ -1366,7 +1386,7 @@ maproot(EASTERN_KINGDOMS, EASTERN_PLAGUELANDS, {
 				},
 			}),
 			applyclassicphase(PHASE_SIX, q(9165, {	-- Writ of Safe Passage
-				description = "Twice per day, Guard Didier starts a caravan westward. Simply protect him and the mules, but if any of them die, it's over. After the caravan arrives at its destination, he will offer this quest.",
+				description = [[~L.TWICE_PER_DAY_GUARD_DIDIER_STARTS_A_CARAVAN_DESCRIPTION]],
 				qg = 16226,	-- Guard Didier <Brotherhood of the Light>
 				coords = {
 					{ 80.0, 58.0, EASTERN_PLAGUELANDS },
@@ -1482,7 +1502,7 @@ maproot(EASTERN_KINGDOMS, EASTERN_PLAGUELANDS, {
 			}),
 		}),
 		n(REWARDS, {
-			description = "These are rewarded from multiple quests in the zone. Refer to the individual item tooltips for more information.",
+			description = [[~L.THESE_ARE_REWARDED_FROM_MULTIPLE_QUESTS_IN_THE_DESCRIPTION]],
 			groups = {
 				CRAFTSMANS_WRIT_QUEST(9188, 22609, { "i", 14104, 6 }),	-- Craftsman's Writ - Brightcloth Pants
 				CRAFTSMANS_WRIT_QUEST(9178, 22600, { "i", 12643, 120 }),	-- Craftsman's Writ - Dense Weightstone
@@ -1540,7 +1560,7 @@ maproot(EASTERN_KINGDOMS, EASTERN_PLAGUELANDS, {
 		}),
 		n(TREASURES, {
 			o(176213, {	-- Blood of Heroes
-				description = "This item can be found sporatically on the ground in the Plaguelands.",
+				description = [[~L.THIS_ITEM_CAN_BE_FOUND_SPORATICALLY_ON_THE_DESCRIPTION]],
 				coords = {
 					-- Plaguewood
 					{ 34.5, 25.8, EASTERN_PLAGUELANDS },
@@ -1712,7 +1732,7 @@ maproot(EASTERN_KINGDOMS, EASTERN_PLAGUELANDS, {
 		}),
 		n(VENDORS, {
 			n(12384, {	-- Augustus the Touched
-				description = "Vendor will not sell anything until you complete his quest.",
+				description = [[~L.VENDOR_WILL_NOT_SELL_ANYTHING_UNTIL_YOU_COMPLETE_DESCRIPTION]],
 				sourceQuests = {
 					6164,	-- Augustus' Receipt Book
 				},
@@ -1721,7 +1741,7 @@ maproot(EASTERN_KINGDOMS, EASTERN_PLAGUELANDS, {
 				},
 				groups = {
 					i(15902, {	-- A Crazy Grab Bag
-						description = "Contains a random green item. In later expansions due to gold inflation, this might not be a bad purchase, but if you're trying to buy it before say Legion, don't bother.",
+						description = [[~L.CONTAINS_A_RANDOM_GREEN_ITEM_IN_LATER_EXPANSIONS_DESCRIPTION]],
 						cost = { { "g", 80000 } },	-- 8g
 						isLimited = true,
 					}),
@@ -1836,7 +1856,7 @@ maproot(EASTERN_KINGDOMS, EASTERN_PLAGUELANDS, {
 					},
 					{	-- Revered
 						i(18171, {	-- Arcane Mantle of the Dawn
-							description = "You must have first completed 'Mantles of the Dawn' in order to purchase this.",
+							description = [[~L.YOU_MUST_HAVE_FIRST_COMPLETED_MANTLES_OF_THE_DESCRIPTION]],
 							sourceQuests = {
 								5504,	-- Mantles of the Dawn
 								5507,	-- Mantles of the Dawn
@@ -1844,7 +1864,7 @@ maproot(EASTERN_KINGDOMS, EASTERN_PLAGUELANDS, {
 							},
 						}),
 						i(18169, {	-- Flame Mantle of the Dawn
-							description = "You must have first completed 'Mantles of the Dawn' in order to purchase this.",
+							description = [[~L.YOU_MUST_HAVE_FIRST_COMPLETED_MANTLES_OF_THE_DESCRIPTION]],
 							sourceQuests = {
 								5504,	-- Mantles of the Dawn
 								5507,	-- Mantles of the Dawn
@@ -1852,7 +1872,7 @@ maproot(EASTERN_KINGDOMS, EASTERN_PLAGUELANDS, {
 							},
 						}),
 						i(18170, {	-- Frost Mantle of the Dawn
-							description = "You must have first completed 'Mantles of the Dawn' in order to purchase this.",
+							description = [[~L.YOU_MUST_HAVE_FIRST_COMPLETED_MANTLES_OF_THE_DESCRIPTION]],
 							sourceQuests = {
 								5504,	-- Mantles of the Dawn
 								5507,	-- Mantles of the Dawn
@@ -1860,7 +1880,7 @@ maproot(EASTERN_KINGDOMS, EASTERN_PLAGUELANDS, {
 							},
 						}),
 						i(18172, {	-- Nature Mantle of the Dawn
-							description = "You must have first completed 'Mantles of the Dawn' in order to purchase this.",
+							description = [[~L.YOU_MUST_HAVE_FIRST_COMPLETED_MANTLES_OF_THE_DESCRIPTION]],
 							sourceQuests = {
 								5504,	-- Mantles of the Dawn
 								5507,	-- Mantles of the Dawn
@@ -1868,7 +1888,7 @@ maproot(EASTERN_KINGDOMS, EASTERN_PLAGUELANDS, {
 							},
 						}),
 						i(18173, {	-- Shadow Mantle of the Dawn
-							description = "You must have first completed 'Mantles of the Dawn' in order to purchase this.",
+							description = [[~L.YOU_MUST_HAVE_FIRST_COMPLETED_MANTLES_OF_THE_DESCRIPTION]],
 							sourceQuests = {
 								5504,	-- Mantles of the Dawn
 								5507,	-- Mantles of the Dawn
@@ -1888,7 +1908,7 @@ maproot(EASTERN_KINGDOMS, EASTERN_PLAGUELANDS, {
 					},
 					{	-- Exalted
 						i(18182, {	-- Chromatic Mantle of the Dawn
-							description = "You must have first completed 'Chromatic Mantle of the Dawn' in order to purchase this.",
+							description = [[~L.YOU_MUST_HAVE_FIRST_COMPLETED_CHROMATIC_MANTLE_OF_DESCRIPTION]],
 							sourceQuests = {
 								5517,	-- Chromatic Mantle of the Dawn
 								5521,	-- Chromatic Mantle of the Dawn
@@ -1896,7 +1916,7 @@ maproot(EASTERN_KINGDOMS, EASTERN_PLAGUELANDS, {
 							},
 						}),
 						applyclassicphase(SOD_PHASE_FOUR, i(227819, {	-- Blessed Flame Mantle of the Dawn
-							description = "You must have first completed 'Chromatic Mantle of the Dawn' in order to purchase this.",
+							description = [[~L.YOU_MUST_HAVE_FIRST_COMPLETED_CHROMATIC_MANTLE_OF_DESCRIPTION]],
 							sourceQuests = {
 								5517,	-- Chromatic Mantle of the Dawn
 								5521,	-- Chromatic Mantle of the Dawn
@@ -1911,13 +1931,13 @@ maproot(EASTERN_KINGDOMS, EASTERN_PLAGUELANDS, {
 		n(ZONE_DROPS, {
 			applyclassicphase(PHASE_SIX, i(22526)),	-- Bone Fragments
 			i(12843, {	-- Corruptor's Scourgestone / Inert Corruptor's Scourgestone
-				description = "Can drop from any Undead creature in the Plaguelands and associated dungeons so long as you are equipped with one of the Argent Dawn trinkets.",
+				description = [[~L.CAN_DROP_FROM_ANY_UNDEAD_CREATURE_IN_THE_DESCRIPTION]],
 			}),
 			i(12841, {	-- Invader's Scourgestone / Inert Invader's Scourgestone
-				description = "Can drop from any Undead creature in the Plaguelands and associated dungeons so long as you are equipped with one of the Argent Dawn trinkets.",
+				description = [[~L.CAN_DROP_FROM_ANY_UNDEAD_CREATURE_IN_THE_DESCRIPTION]],
 			}),
 			i(12840, {	-- Minion's Scourgestone / Inert Minion's Scourgestone
-				description = "Can drop from weak Undead creature in the Plaguelands and associated dungeons so long as you are equipped with one of the Argent Dawn trinkets.",
+				description = [[~L.CAN_DROP_FROM_WEAK_UNDEAD_CREATURE_IN_THE_DESCRIPTION]],
 			}),
 			i(16242, {	-- Formula: Enchant Chest - Major Mana (RECIPE!)
 				cr = 9452,	-- Scarlet Enchanter
@@ -1976,11 +1996,11 @@ maproot(EASTERN_KINGDOMS, EASTERN_PLAGUELANDS, {
 				},
 			}),
 			i(12811, {	-- Righteous Orb
-				description = "Can drop from any Scarlet Crusade member in Stratholme in addition to the Scarlet Oracle and the Crimson Elite in the Plaguelands.",
+				description = [[~L.CAN_DROP_FROM_ANY_SCARLET_CRUSADE_MEMBER_IN_DESCRIPTION]],
 				cr = 12339,	-- Demetria <The Scarlet Oracle>
 			}),
 			i(16056, {	-- Schematic: Flawless Arcanite Rifle (RECIPE!)
-				description = "Can kill Mossflayer Scout and Mossflayer Cannibal to get Shadowhunters.",
+				description = [[~L.CAN_KILL_MOSSFLAYER_SCOUT_AND_MOSSFLAYER_CANNIBAL_TO_DESCRIPTION]],
 				coords = {
 					{ 72.8, 15.2, EASTERN_PLAGUELANDS },
 					{ 68.8, 20.6, EASTERN_PLAGUELANDS },

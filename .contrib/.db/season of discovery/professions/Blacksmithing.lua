@@ -6,7 +6,7 @@ root(ROOTS.Professions, prof(BLACKSMITHING, bubbleDownSelf({ requireSkill = BLAC
 		lvl = 40,
 	}, {
 		q(85713, {	-- The Art of the Armorsmith [A]
-			description = "You must have asked Myolor Sunderfury about armorsmithing to be offered this quest.\n\nUpon finishing this quest, you will become an Armorsmith and be locked out of becoming a Weaponsmith.",
+			description = [[~L.YOU_MUST_HAVE_ASKED_MYOLOR_SUNDERFURY_ABOUT_ARMORSMITHING_DESCRIPTION]],
 			altQuests = {
 				85712,	-- The Art of the Armorsmith [H]
 				82662,	-- The Way of the Weaponsmith [A]
@@ -30,7 +30,7 @@ root(ROOTS.Professions, prof(BLACKSMITHING, bubbleDownSelf({ requireSkill = BLAC
 			},
 		}),
 		q(85712, {	-- The Art of the Armorsmith [H]
-			description = "You must have asked Krathok Moltenfist about armorsmithing to be offered this quest.\n\nUpon finishing this quest, you will become an Armorsmith and be locked out of becoming a Weaponsmith.",
+			description = [[~L.YOU_MUST_HAVE_ASKED_KRATHOK_MOLTENFIST_ABOUT_ARMORSMITHING_DESCRIPTION]],
 			altQuests = {
 				85713,	-- The Art of the Armorsmith [A]
 				82662,	-- The Way of the Weaponsmith [A]
@@ -54,7 +54,7 @@ root(ROOTS.Professions, prof(BLACKSMITHING, bubbleDownSelf({ requireSkill = BLAC
 			},
 		}),
 		applyclassicphase(SOD_PHASE_THREE, q(82662, {	-- The Way of the Weaponsmith [A]
-			description = "You must have asked Myolor Sunderfury about weaponsmithing to be offered this quest.\n\nUpon finishing this quest, you will become a Weaponsmith and be locked out of becoming an Armorsmith.",
+			description = [[~L.YOU_MUST_HAVE_ASKED_MYOLOR_SUNDERFURY_ABOUT_WEAPONSMITHING_DESCRIPTION]],
 			altQuests = {
 				85713,	-- The Art of the Armorsmith [A]
 				85712,	-- The Art of the Armorsmith [H]
@@ -73,7 +73,7 @@ root(ROOTS.Professions, prof(BLACKSMITHING, bubbleDownSelf({ requireSkill = BLAC
 			learnedAt = 200,
 		})),
 		applyclassicphase(SOD_PHASE_THREE, q(82665, {	-- The Way of the Weaponsmith [H]
-			description = "You must have asked Krathok Moltenfist about weaponsmithing to be offered this quest.\n\nUpon finishing this quest, you will become a Weaponsmith and be locked out of becoming an Armorsmith.",
+			description = [[~L.YOU_MUST_HAVE_ASKED_KRATHOK_MOLTENFIST_ABOUT_WEAPONSMITHING_DESCRIPTION]],
 			altQuests = {
 				85713,	-- The Art of the Armorsmith [A]
 				85712,	-- The Art of the Armorsmith [H]

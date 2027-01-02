@@ -3,6 +3,26 @@
 ---------------------------------------------------
 
 
+-- Descriptions used by this file.
+local COMPLETING_THIS_QUEST_WILL_ALLOW_YOU_TO_MEDITATE_88356_DESCRIPTION = createLocalizationString({
+	readable = "Completing this quest will allow you to meditate in the same manner as the undead.",
+	constant = "COMPLETING_THIS_QUEST_WILL_ALLOW_YOU_TO_MEDITATE_88356_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Completing this quest will allow you to meditate in the same manner as the undead.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "完成此任务后，你就能像亡灵一样冥想。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(KALIMDOR, ORGRIMMAR, {
 	lore = "Named in honor of the legendary Orgrim Doomhammer, Orgrimmar was founded as the capital city of the orcs' new homeland. Built within a huge, winding canyon in the harsh land of Durotar, Orgrimmar stands as one of the mightiest warrior cities in the world. Behind Orgrimmar's immense walls, elderly shaman pass their knowledge on to the Horde's newest generation of leaders, while warriors spar in the gladiatorial arena, honing their skills in preparation for the trials that await them in this dangerous land.",
 	zoneTextAreaIDs = {
@@ -287,8 +307,7 @@ maproot(KALIMDOR, ORGRIMMAR, {
 			}),
 
 			q(2751, {	-- Barbaric Battlements
-				description =
-					"Becomes available at Blacksmithing skill level 140 when character level requirement is met.",
+				description = [[~L.BECOMES_AVAILABLE_AT_BLACKSMITHING_SKILL_LEVEL_WHEN_CHARACTER_DESCRIPTION]],
 				qg = 7790,	-- Orokk Omosh
 				coords = {
 					{ 79.4, 22.4, ORGRIMMAR },
@@ -308,8 +327,7 @@ maproot(KALIMDOR, ORGRIMMAR, {
 						cost = {{ "i", 5635, 2 }},	-- 2x Sharp Claw
 					}),
 					i(7979, {	-- Plans: Barbaric Iron Breastplate (RECIPE!)
-						description =
-							"This recipe can be sold on the Neutral Auction House to Alliance Blacksmiths for a... nominal fee.\n\nOnly naturally accessible to Horde Blacksmiths, this recipe is not soulbound and can be mailed to Horde alts.",
+						description = [[~L.THIS_RECIPE_CAN_BE_SOLD_ON_THE_NEUTRAL_DESCRIPTION]],
 					}),
 				},
 			}),
@@ -500,8 +518,7 @@ maproot(KALIMDOR, ORGRIMMAR, {
 				lvl = 20,
 			}),
 			q(2754, {	-- Horns of Frenzy
-				description =
-					"This questline begins with the quest 'Barbaric Battlements', which requires Blacksmithing skill level 140.\n\nPlans: Solid Iron Maul is a 1-in-stock recipe that can either be bought from Muuran at Ghost Walker Post in Desolace, or the Alliance-only vendor Jannos Ironwill at Refuge Pointe in Arathi Highlands.",
+				description = [[~L.THIS_QUESTLINE_BEGINS_WITH_THE_QUEST_BARBARIC_BATTLEMENTS_DESCRIPTION]],
 				sourceQuest = 2753,	-- Trampled Under Foot
 				qg = 7790,	-- Orokk Omosh
 				coords = {
@@ -522,14 +539,12 @@ maproot(KALIMDOR, ORGRIMMAR, {
 						cost = {{ "i", 3483, 2 }},	-- 2x Silvered Bronze Gauntlets
 					}),
 					i(7980, {	-- Plans: Barbaric Iron Helm (RECIPE!)
-						description =
-							"This recipe can be sold on the Neutral Auction House to Alliance Blacksmiths for a... nominal fee.\n\nOnly naturally accessible to Horde Blacksmiths, this recipe is not soulbound and can be mailed to Horde alts.",
+						description = [[~L.THIS_RECIPE_CAN_BE_SOLD_ON_THE_NEUTRAL_DESCRIPTION]],
 					}),
 				},
 			}),
 			q(2755, {	-- Joys of Omosh
-				description =
-					"This questline begins with the quest 'Barbaric Battlements', which requires Blacksmithing skill level 140.",
+				description = [[~L.THIS_QUESTLINE_BEGINS_WITH_THE_QUEST_BARBARIC_BATTLEMENTS_73DC2_DESCRIPTION]],
 				sourceQuest = 2754,	-- Horns of Frenzy
 				qg = 7790,	-- Orokk Omosh
 				coords = {
@@ -541,8 +556,7 @@ maproot(KALIMDOR, ORGRIMMAR, {
 				lvl = 32,
 				groups = {
 					i(7982, {	-- Plans: Barbaric Iron Gloves (RECIPE!)
-						description =
-							"This recipe can be sold on the Neutral Auction House to Alliance Blacksmiths for a... nominal fee.\n\nOnly naturally accessible to Horde Blacksmiths, this recipe is not soulbound and can be mailed to Horde alts.",
+						description = [[~L.THIS_RECIPE_CAN_BE_SOLD_ON_THE_NEUTRAL_DESCRIPTION]],
 					}),
 				},
 			}),
@@ -585,8 +599,7 @@ maproot(KALIMDOR, ORGRIMMAR, {
 				lvl = 20,
 			}),
 			q(2752, {	-- On Iron Pauldrons
-				description =
-					"This questline begins with the quest 'Barbaric Battlements', which requires Blacksmithing skill level 140.",
+				description = [[~L.THIS_QUESTLINE_BEGINS_WITH_THE_QUEST_BARBARIC_BATTLEMENTS_73DC2_DESCRIPTION]],
 				sourceQuest = 2751,	-- Barbaric Battlements
 				qg = 7790,	-- Orokk Omosh
 				coords = {
@@ -604,8 +617,7 @@ maproot(KALIMDOR, ORGRIMMAR, {
 						cost = {{ "i", 7956, 4 }},	-- 4x Bronze Warhammer
 					}),
 					i(7978, {	-- Plans: Barbaric Iron Shoulders (RECIPE!)
-					description =
-						"This recipe can be sold on the Neutral Auction House to Alliance Blacksmiths for a... nominal fee.\n\nOnly naturally accessible to Horde Blacksmiths, this recipe is not soulbound and can be mailed to Horde alts.",
+					description = [[~L.THIS_RECIPE_CAN_BE_SOLD_ON_THE_NEUTRAL_DESCRIPTION]],
 					}),
 				},
 			}),
@@ -630,7 +642,7 @@ maproot(KALIMDOR, ORGRIMMAR, {
 				},
 			})),
 			applyclassicphase(SOD_PHASE_ONE, q(78197, {	-- Secrets of Undeath (2/2)
-				description = "Completing this quest will allow you to meditate in the same manner as the undead.",
+				description = COMPLETING_THIS_QUEST_WILL_ALLOW_YOU_TO_MEDITATE_88356_DESCRIPTION,
 				sourceQuest = 78196,	-- Secrets of Undeath (1/2)
 				providers = {
 					{ "n", 211229 },	-- Dietrich Praice
@@ -677,7 +689,7 @@ maproot(KALIMDOR, ORGRIMMAR, {
 				groups = {
 					objective(1, {	-- Pray over the Supplicant
 						provider = { "n", 215096 },	-- Supplicant
-						description = "You must first have your Meditation buff and then use /pray on the kneeling Supplicant.",
+						description = [[~L.YOU_MUST_FIRST_HAVE_YOUR_MEDITATION_BUFF_AND_DESCRIPTION]],
 					}),
 				},
 			})),
@@ -848,8 +860,7 @@ maproot(KALIMDOR, ORGRIMMAR, {
 				},
 			}),
 			q(2753, {	-- Trampled Under Foot
-				description =
-					"This questline begins with the quest 'Barbaric Battlements', which requires Blacksmithing skill level 140.",
+				description = [[~L.THIS_QUESTLINE_BEGINS_WITH_THE_QUEST_BARBARIC_BATTLEMENTS_73DC2_DESCRIPTION]],
 				sourceQuest = 2752,	-- On Iron Pauldrons
 				qg = 7790,	-- Orokk Omosh
 				coords = {
@@ -870,8 +881,7 @@ maproot(KALIMDOR, ORGRIMMAR, {
 						cost = {{ "i", 3842, 2 }},	-- 2x Green Iron Leggings
 					}),
 					i(7981, {	-- Plans: Barbaric Iron Boots (RECIPE!)
-					description =
-						"This recipe can be sold on the Neutral Auction House to Alliance Blacksmiths for a... nominal fee.\n\nOnly naturally accessible to Horde Blacksmiths, this recipe is not soulbound and can be mailed to Horde alts.",
+					description = [[~L.THIS_RECIPE_CAN_BE_SOLD_ON_THE_NEUTRAL_DESCRIPTION]],
 					}),
 				},
 			}),
@@ -914,7 +924,7 @@ maproot(KALIMDOR, ORGRIMMAR, {
 				},
 			}),
 			q(7660, {	-- Wolf Swapping - Arctic Wolf
-				description = "If you are one of the poor unfortunate souls that turned in your unique mount for one of the generic mounts I'm so sorry.",
+				description = [[~L.IF_YOU_ARE_ONE_OF_THE_POOR_UNFORTUNATE_DESCRIPTION]],
 				qg = 3362,	-- Ogunaro Wolfrunner
 				coords = {
 					{ 69.4, 12.4, ORGRIMMAR },
@@ -931,7 +941,7 @@ maproot(KALIMDOR, ORGRIMMAR, {
 				},
 			}),
 			q(7661, {	-- Wolf Swapping - Red Wolf
-				description = "If you are one of the poor unfortunate souls that turned in your unique mount for one of the generic mounts I'm so sorry.",
+				description = [[~L.IF_YOU_ARE_ONE_OF_THE_POOR_UNFORTUNATE_DESCRIPTION]],
 				qg = 3362,	-- Ogunaro Wolfrunner
 				coords = {
 					{ 69.4, 12.4, ORGRIMMAR },
@@ -1067,7 +1077,7 @@ maproot(KALIMDOR, ORGRIMMAR, {
 				},
 			}),
 			n(12793, {	-- Brave Stonehide <Officer Accessories Quartermaster>
-				description = "Found within the Hall of Legends.",
+				description = [[~L.FOUND_WITHIN_THE_HALL_OF_LEGENDS_DESCRIPTION]],
 				maps = { ORGRIMMAR },
 				coords = {
 					{ 40.6, 69.5, ORGRIMMAR },
@@ -1094,7 +1104,7 @@ maproot(KALIMDOR, ORGRIMMAR, {
 				},
 			})),
 			n(3367, {	-- Felika <Trade Supplies>
-				description = "This NPC walks between the Valley of Wisdom and Valley of Strength on the right path.",
+				description = [[~L.THIS_NPC_WALKS_BETWEEN_THE_VALLEY_OF_WISDOM_DESCRIPTION]],
 				coords = {
 					{ 46.5, 36.6, ORGRIMMAR },
 					{ 50.8, 58.7, ORGRIMMAR },
@@ -1310,8 +1320,7 @@ maproot(KALIMDOR, ORGRIMMAR, {
 			n(8122, {	-- Kizzak Sparks
 				coord = { 74.4, 27.2, ORGRIMMAR },
 				races = HORDE_ONLY,
-				description =
-					"This NPC is only available on July 4th (US) or September 30th (EU).",
+				description = [[~L.THIS_NPC_IS_ONLY_AVAILABLE_ON_JULY_4TH_136FA_DESCRIPTION]],
 				groups = {
 					i(8626),	-- Blue Sparkler
 					i(8625),	-- White Sparkler
@@ -1350,7 +1359,7 @@ maproot(KALIMDOR, ORGRIMMAR, {
 				},
 			}),
 			n(12792, {	-- Lady Palanseer <Armor Quartermaster>
-				description = "Found within the Hall of Legends.",
+				description = [[~L.FOUND_WITHIN_THE_HALL_OF_LEGENDS_DESCRIPTION]],
 				races = HORDE_ONLY,
 				groups = {
 					i(22860, {	-- Blood Guard's Silk Walkers (60)
@@ -1865,7 +1874,7 @@ maproot(KALIMDOR, ORGRIMMAR, {
 				},
 			}),
 			n(12796, {	-- Raider Bork <War Mount Quartermaster> [WRATH+] / Raider Bork <Mount Quartermaster>
-					description = "Found within the Hall of Legends.",
+					description = [[~L.FOUND_WITHIN_THE_HALL_OF_LEGENDS_DESCRIPTION]],
 				races = HORDE_ONLY,
 				groups = pvp({
 					i(18247),	-- Black War Kodo (MOUNT!)
@@ -1947,7 +1956,7 @@ maproot(KALIMDOR, ORGRIMMAR, {
 				},
 			}),
 			n(14581, {	-- Sergeant Thunderhorn <Weapons Quartermaster>
-				description = "Found within the Hall of Legends.",
+				description = [[~L.FOUND_WITHIN_THE_HALL_OF_LEGENDS_DESCRIPTION]],
 				races = HORDE_ONLY,
 				groups = {
 					i(18831),	-- High Warlord's Battle Axe
@@ -2150,7 +2159,7 @@ maproot(KALIMDOR, ORGRIMMAR, {
 				},
 			}),
 			n(8404, {	-- Xan'tish <Snake Vendor>
-				description = "This NPC walks around in a circle in the Valley of Spirits.",
+				description = [[~L.THIS_NPC_WALKS_AROUND_IN_A_CIRCLE_IN_DESCRIPTION]],
 				coords = {
 					{ 37.6, 75.8, ORGRIMMAR },
 				},

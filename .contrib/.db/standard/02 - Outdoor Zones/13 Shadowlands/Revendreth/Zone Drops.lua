@@ -2,6 +2,170 @@
 --          Z O N E S       M O D U L E          --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local USED_TO_OPEN_THE_CRYPTS_AROUND_DESCRIPTION = createLocalizationString({
+	readable = "Used to open the crypts around 70.1, 55.2.",
+	constant = "USED_TO_OPEN_THE_CRYPTS_AROUND_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Used to open the crypts around |cFFFFFFFF70.1, 55.2|r.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "用于打开|cFFFFFFFF70.1, 55.2|r附近的地窖。",
+		-- TODO: tw = "",
+	},
+});
+local DROPS_FROM_MOBS_OR_DISCARDED_VIALS_IN_THE_DESCRIPTION = createLocalizationString({
+	readable = "Drops from mobs or Discarded Vials in the Blistering Bog area (35.7, 32.7).",
+	constant = "DROPS_FROM_MOBS_OR_DISCARDED_VIALS_IN_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Drops from mobs or |cFFFFFFFFDiscarded Vials|r in the Blistering Bog area (|cFFFFFFFF35.7, 32.7|r).",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "由炽热沼泽一带的怪物或|cFFFFFFFF被丢弃的小瓶|r掉落（|cFFFFFFFF35.7, 32.7|r）。",
+		-- TODO: tw = "",
+	},
+});
+local DROPS_FROM_MOBS_IN_THE_ENDMIRE_AREA_DESCRIPTION = createLocalizationString({
+	readable = "Drops from mobs in the Endmire area (62.5, 44.3).",
+	constant = "DROPS_FROM_MOBS_IN_THE_ENDMIRE_AREA_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Drops from mobs in the Endmire area (|cFFFFFFFF62.5, 44.3|r).",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "由末日迷沼一带的怪物掉落（|cFFFFFFFF62.5, 44.3|r）。",
+		-- TODO: tw = "",
+	},
+});
+local USE_IN_FRONT_OF_THE_SEAL_OF_THE_DESCRIPTION = createLocalizationString({
+	readable = "Use in front of the Seal of the Forgotten at 73.2, 33.8.",
+	constant = "USE_IN_FRONT_OF_THE_SEAL_OF_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Use in front of the Seal of the Forgotten at |cFFFFFFFF73.2, 33.8|r.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在|cFFFFFFFF73.2, 33.8|r的被遗忘之印前使用。",
+		-- TODO: tw = "",
+	},
+});
+local AWARDED_REGARDLESS_OF_YOUR_JUDGMENT_DESCRIPTION = createLocalizationString({
+	readable = "Awarded regardless of your judgment.",
+	constant = "AWARDED_REGARDLESS_OF_YOUR_JUDGMENT_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Awarded regardless of your judgment.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "无论你的审判结果如何，都会获得此奖励。",
+		-- TODO: tw = "",
+	},
+});
+local USED_TO_SUMMON_THE_WORLDEDGE_GORGER_DESCRIPTION = createLocalizationString({
+	readable = "Used to summon the Worldedge Gorger.",
+	constant = "USED_TO_SUMMON_THE_WORLDEDGE_GORGER_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Used to summon the Worldedge Gorger.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "用于召唤吞界者。",
+		-- TODO: tw = "",
+	},
+});
+local DROPS_FROM_EVEDWELLER_BATS_IN_DOMINANCE_KEEP_DESCRIPTION = createLocalizationString({
+	readable = "Drops from Evedweller bats in Dominance Keep.",
+	constant = "DROPS_FROM_EVEDWELLER_BATS_IN_DOMINANCE_KEEP_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Drops from Evedweller bats in Dominance Keep.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "由统御要塞的暮居蝙蝠掉落。",
+		-- TODO: tw = "",
+	},
+});
+local DROPS_FROM_MOBS_OR_DISCARDED_VIALS_IN_THE_6146A_DESCRIPTION = createLocalizationString({
+	readable = "Drops from mobs or Discarded Vials in the Dredgewood area (72.9, 73.5).",
+	constant = "DROPS_FROM_MOBS_OR_DISCARDED_VIALS_IN_THE_6146A_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Drops from mobs or |cFFFFFFFFDiscarded Vials|r in the Dredgewood area (|cFFFFFFFF72.9, 73.5|r).",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "由泥仆林地一带的怪物或|cFFFFFFFF被丢弃的小瓶|r掉落（|cFFFFFFFF72.9, 73.5|r）。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_VERSION_OF_THE_DYE_APPEARS_TO_ONLY_DESCRIPTION = createLocalizationString({
+	readable = "This version of the dye appears to only be used during the initial questline to obtain...",
+	constant = "THIS_VERSION_OF_THE_DYE_APPEARS_TO_ONLY_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This version of the dye appears to only be used during the initial questline to obtain your Dredger.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "这个版本的染料似乎只用于获取你的泥仆的初始任务线。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(SHADOWLANDS, REVENDRETH, {
 	timeline = { ADDED_9_0_2_LAUNCH },
 	groups = {
@@ -16,14 +180,14 @@ maproot(SHADOWLANDS, REVENDRETH, {
 				},
 			}),
 			i(172957, {	-- Atonement Crypt Key
-				description = "Used to open the crypts around |cFFFFFFFF70.1, 55.2|r.",
+				description = USED_TO_OPEN_THE_CRYPTS_AROUND_DESCRIPTION,
 				sourceQuests = { 57928 },	-- Atonement Crypt Key
 			}),
 			i(173735, {	-- Atonement Crypt Key (QI!)
 				sourceQuest = 57925,	-- Archivist Fane
 			}),
 			i(182703, {	-- Bubbling Red Muck Dye
-				description = "Drops from mobs or |cFFFFFFFFDiscarded Vials|r in the Blistering Bog area (|cFFFFFFFF35.7, 32.7|r).",
+				description = DROPS_FROM_MOBS_OR_DISCARDED_VIALS_IN_THE_DESCRIPTION,
 				crs = {
 					166292,	-- Bog Beast
 					166320,	-- Bog Dredger
@@ -45,7 +209,7 @@ maproot(SHADOWLANDS, REVENDRETH, {
 				},
 			}),
 			i(182972, {	-- Critter Two-Thumbs Portrait
-				description = "Drops from mobs in the Endmire area (|cFFFFFFFF62.5, 44.3|r).",
+				description = DROPS_FROM_MOBS_IN_THE_ENDMIRE_AREA_DESCRIPTION,
 				crs = {
 					159676,	-- Animus Mite
 					160421,	-- Devourer Mite
@@ -133,14 +297,14 @@ maproot(SHADOWLANDS, REVENDRETH, {
 			i(177806),	-- Banewood Dirk
 			i(174655, {	-- Bell of Remembrance
 				questID = 61194,	-- after the first day, when you can do the original quest item > second looted bell (this one), i haven't been able to loot more than one bell per day. they also generally drop very quickly, like in < 10 mob kills, and this quest triggers on loot each time
-				description = "Use in front of the Seal of the Forgotten at |cFFFFFFFF73.2, 33.8|r.",
+				description = USE_IN_FRONT_OF_THE_SEAL_OF_THE_DESCRIPTION,
 				sourceQuests = { 58725 },	-- Sinkeeper
 				isDaily = true,
 				crs = { 160716 },	-- Sinstone Rampager
 				-- no questID appears to be attached to this, you can just judge souls as often as you loot bells. this gives no rep (with court of harvesters or the avowed) and i'm not sure if there's anything interesting from the satchel either. it gave me a buff item + some greys the first time, the second one gave me a Crumbling Sinstone that gave 8 Sinstone Fragments
 				groups = {
 					i(174652, {	-- Satchel of Forgotten Heirlooms
-						description = "Awarded regardless of your judgment.",	-- as of December 14th 2021 she gives the satchel regardless of player's decision.
+						description = AWARDED_REGARDLESS_OF_YOUR_JUDGMENT_DESCRIPTION,	-- as of December 14th 2021 she gives the satchel regardless of player's decision.
 						groups = {
 							i(180387),	-- Crumbling Sinstone
 							i(180403),	-- Vessel of Distilled Regret
@@ -172,7 +336,7 @@ maproot(SHADOWLANDS, REVENDRETH, {
 			i(177816),	-- Dredhollow Cape
 			i(179323),	-- Dredhollow Cudgel
 			i(173939, {	-- Enticing Anima
-				description = "Used to summon the Worldedge Gorger.",
+				description = USED_TO_SUMMON_THE_WORLDEDGE_GORGER_DESCRIPTION,
 				crs = {
 					159676,	-- Animus Mite
 					156061,	-- Devourer Mite
@@ -227,7 +391,7 @@ maproot(SHADOWLANDS, REVENDRETH, {
 			i(177810),	-- Stonebreaker Mace
 			i(180487),	-- Stonefist's Knuckle Cover
 			i(187930, {	-- Technique: Mark of the Regal Dredbat (RECIPE!)
-				description = "Drops from Evedweller bats in Dominance Keep.",
+				description = DROPS_FROM_EVEDWELLER_BATS_IN_DOMINANCE_KEEP_DESCRIPTION,
 				timeline = { ADDED_9_1_5 },
 				crs = {
 					158976,	-- Shrieking Evedweller
@@ -236,7 +400,7 @@ maproot(SHADOWLANDS, REVENDRETH, {
 			}),
 			i(182705, {	-- Vial of Blue Muck Dye
 				-- may also come from the |cFFFFFFFFDiscarded Vial object that can be found around the muck lakes - only the other itemID version shows up for that now, though|r
-				description = "Drops from mobs or |cFFFFFFFFDiscarded Vials|r in the Dredgewood area (|cFFFFFFFF72.9, 73.5|r).",
+				description = DROPS_FROM_MOBS_OR_DISCARDED_VIALS_IN_THE_6146A_DESCRIPTION,
 			--[[ commenting until we know whether it's based on the mobs being in the specific area, or the mobs themselves, most of which are in multiple areas
 				crs = {
 					157332,	-- Bonemauler Alpha
@@ -247,7 +411,7 @@ maproot(SHADOWLANDS, REVENDRETH, {
 			--]]
 			}),
 			i(184446, {	-- Vial of Blue Muck Dye
-				description = "This version of the dye appears to only be used during the initial questline to obtain your Dredger.",
+				description = THIS_VERSION_OF_THE_DYE_APPEARS_TO_ONLY_DESCRIPTION,
 			}),
 			i(179334),	-- Wingblade Staff
 		}),

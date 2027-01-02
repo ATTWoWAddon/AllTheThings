@@ -2,6 +2,152 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local OBTAINED_FROM_THE_12TH_ARCANE_CHEST_YOU_OPEN_DESCRIPTION = createLocalizationString({
+	readable = "Obtained from the 12th Arcane Chest you open.",
+	constant = "OBTAINED_FROM_THE_12TH_ARCANE_CHEST_YOU_OPEN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Obtained from the 12th |cFFFFD700Arcane Chest|r you open.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "从你打开的第 12 个|cFFFFD700奥术宝箱|r中获得。",
+		-- TODO: tw = "",
+	},
+});
+local OBTAINED_FROM_LOOTING_ALL_ARCANE_CHESTS_DESCRIPTION = createLocalizationString({
+	readable = "Obtained from looting all 20 Arcane Chests.",
+	constant = "OBTAINED_FROM_LOOTING_ALL_ARCANE_CHESTS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Obtained from looting all 20 |cFFFFD700Arcane Chests|r.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "拾取全部 20 个|cFFFFD700奥术宝箱|r后获得。",
+		-- TODO: tw = "",
+	},
+});
+local AT_THE_BACK_OF_A_CAVE_DESCRIPTION = createLocalizationString({
+	readable = "At the back of a cave.",
+	constant = "AT_THE_BACK_OF_A_CAVE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "At the back of a cave.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在洞穴深处。",
+		-- TODO: tw = "",
+	},
+});
+local USE_A_GOBLIN_GLIDER_DEEPCORAL_POD_OR_FLY_DESCRIPTION = createLocalizationString({
+	readable = "Use a Goblin Glider, Deepcoral Pod, or fly on top of the rocks.",
+	constant = "USE_A_GOBLIN_GLIDER_DEEPCORAL_POD_OR_FLY_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Use a |cFFFFD700Goblin Glider|r, |cFFFFD700Deepcoral Pod|r, or fly on top of the rocks.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "使用|cFFFFD700地精滑翔器|r、|cFFFFD700深珊瑚荚|r，或飞到岩石顶端。",
+		-- TODO: tw = "",
+	},
+});
+local AT_THE_VERY_TOP_OF_THE_MOUNTAIN_FLYING_DESCRIPTION = createLocalizationString({
+	readable = "At the very top of the mountain. Flying is recommended, but it's possible with a Deepco...",
+	constant = "AT_THE_VERY_TOP_OF_THE_MOUNTAIN_FLYING_DESCRIPTION",
+	export = true,
+	text = {
+		en = "At the very top of the mountain. Flying is recommended, but it's possible with a |cFFFFD700Deepcoral Pod|r, but very tricky.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "位于山的最顶端。建议飞行前往；使用|cFFFFD700深珊瑚荚|r也能上去，但非常困难。",
+		-- TODO: tw = "",
+	},
+});
+local MATCH_RED_RUNES_DESCRIPTION = createLocalizationString({
+	readable = "Match 3 Red runes.",
+	constant = "MATCH_RED_RUNES_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Match 3 Red runes.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "匹配 3 个红色符文。",
+		-- TODO: tw = "",
+	},
+});
+local MATCH_CYAN_RUNES_DESCRIPTION = createLocalizationString({
+	readable = "Match 4 Cyan runes.",
+	constant = "MATCH_CYAN_RUNES_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Match 4 Cyan runes.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "匹配 4 个青色符文。",
+		-- TODO: tw = "",
+	},
+});
+local USE_A_DEEPCORAL_POD_OR_FLY_TO_GET_DESCRIPTION = createLocalizationString({
+	readable = "Use a Deepcoral Pod or fly to get on the roof.",
+	constant = "USE_A_DEEPCORAL_POD_OR_FLY_TO_GET_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Use a |cFFFFD700Deepcoral Pod|r or fly to get on the roof.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "使用|cFFFFD700深珊瑚荚|r或飞行到屋顶上。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(NAZJATAR, {
 	timeline = { ADDED_8_2_0 },
 	groups = {
@@ -14,10 +160,10 @@ maproot(NAZJATAR, {
 				groups = {
 					-- Drops
 					i(170198, {	-- Eternal Palace Dining Set (TOY!)
-						description = "Obtained from the 12th |cFFFFD700Arcane Chest|r you open.",
+						description = OBTAINED_FROM_THE_12TH_ARCANE_CHEST_YOU_OPEN_DESCRIPTION,
 					}),
 					i(168824, {	-- Ocean Simulator (TOY!)
-						description = "Obtained from looting all 20 |cFFFFD700Arcane Chests|r.",
+						description = OBTAINED_FROM_LOOTING_ALL_ARCANE_CHESTS_DESCRIPTION,
 					}),
 					i(169215),	-- Silver Knife (A)
 					i(169216),	-- Silver Knife (H)
@@ -69,7 +215,7 @@ maproot(NAZJATAR, {
 					o(326412, {	-- Arcane Chest
 						questID = 55946,
 						coord = { 58.0, 35.0, NAZJATAR },
-						description = "In an underwater cave.",
+						description = [[~L.IN_AN_UNDERWATER_CAVE_DESCRIPTION]],
 					}),
 					o(326413, {	-- Arcane Chest
 						questID = 55952,
@@ -77,7 +223,7 @@ maproot(NAZJATAR, {
 							{ 37.4, 42.8, NAZJATAR },	-- cave
 							{ 34.6, 43.6, NAZJATAR },	-- treasure
 						},
-						description = "At the back of a cave.",
+						description = AT_THE_BACK_OF_A_CAVE_DESCRIPTION,
 					}),
 					o(326414, {	-- Arcane Chest
 						questID = 55940,
@@ -98,7 +244,7 @@ maproot(NAZJATAR, {
 					o(326401, {	-- Arcane Chest
 						questID = 55950,
 						coord = { 38.7, 74.4, NAZJATAR },
-						description = "Use a |cFFFFD700Goblin Glider|r, |cFFFFD700Deepcoral Pod|r, or fly on top of the rocks.",
+						description = USE_A_GOBLIN_GLIDER_DEEPCORAL_POD_OR_FLY_DESCRIPTION,
 					}),
 					o(326418, {	-- Arcane Chest
 						questID = 55943,
@@ -107,7 +253,7 @@ maproot(NAZJATAR, {
 					o(326419, {	-- Arcane Chest
 						questID = 55944,
 						coord = { 56.3, 33.8, NAZJATAR },
-						description = "At the very top of the mountain. Flying is recommended, but it's possible with a |cFFFFD700Deepcoral Pod|r, but very tricky."
+						description = AT_THE_VERY_TOP_OF_THE_MOUNTAIN_FLYING_DESCRIPTION
 					}),
 				},
 			}),
@@ -143,7 +289,7 @@ maproot(NAZJATAR, {
 					o(326398, {	-- Glowing Arcane Trunk
 						questID = 55961,
 						coord = { 55.7, 14.5, NAZJATAR },
-						description = "Match 3 Red runes.",
+						description = MATCH_RED_RUNES_DESCRIPTION,
 					}),
 					o(326399, {	-- Glowing Arcane Trunk
 						questID = 55958,
@@ -156,12 +302,12 @@ maproot(NAZJATAR, {
 					o(329783, {	-- Glowing Arcane Trunk
 						questID = 55960,
 						coord = { 37.2, 19.2, NAZJATAR },
-						description = "Match 4 Cyan runes.",
+						description = MATCH_CYAN_RUNES_DESCRIPTION,
 					}),
 					o(332220, {	-- Glowing Arcane Trunk
 						questID = 56547,
 						coord = { 80.5, 31.9, NAZJATAR },
-						description = "Use a |cFFFFD700Deepcoral Pod|r or fly to get on the roof.",
+						description = USE_A_DEEPCORAL_POD_OR_FLY_TO_GET_DESCRIPTION,
 					}),
 				},
 			}),

@@ -3,6 +3,81 @@
 -----------------------------------------------------
 
 ------ Encounter Constants ------
+
+-- Descriptions used by this file.
+local AUTOMATICALLY_PROVIDED_AFTER_KILLING_EITHER_GATEWATCHER_IF_AUTOC_DESCRIPTION = createLocalizationString({
+	readable = "Automatically provided after killing either Gatewatcher. If autocomplete doesn't work,...",
+	constant = "AUTOMATICALLY_PROVIDED_AFTER_KILLING_EITHER_GATEWATCHER_IF_AUTOC_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Automatically provided after killing either Gatewatcher. If autocomplete doesn't work, you can turn in at A'dal in Shattrath City.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "击败任意一名看门者后自动获得。如果自动完成不生效，可以在沙塔斯城的阿达尔处交任务。",
+		-- TODO: tw = "",
+	},
+});
+local BLIZZARD_BROKE_THE_CACHE_OF_THE_LEGION_WITH_DESCRIPTION = createLocalizationString({
+	readable = "Blizzard broke the cache of the legion with Cataclysm Classic by removing the keys and...",
+	constant = "BLIZZARD_BROKE_THE_CACHE_OF_THE_LEGION_WITH_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Blizzard broke the cache of the legion with Cataclysm Classic by removing the keys and not adding the automatic unlock from killing the mini bosses.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "暴雪在《大灾变》怀旧服中破坏了军团宝箱的机制：移除了钥匙，却没有加入击杀小首领后自动解锁的功能。",
+		-- TODO: tw = "",
+	},
+});
+local AUTOMATICALLY_PROVIDED_UPON_STEPPING_INTO_THE_FINAL_HALLWAY_DESCRIPTION = createLocalizationString({
+	readable = "Automatically provided upon stepping into the final hallway. If autocomplete doesn't wo...",
+	constant = "AUTOMATICALLY_PROVIDED_UPON_STEPPING_INTO_THE_FINAL_HALLWAY_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Automatically provided upon stepping into the final hallway. If autocomplete doesn't work, you can turn in at A'dal in Shattrath City.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "踏入最终走廊时自动获得。如果自动完成不生效，可以在沙塔斯城的阿达尔处交任务。",
+		-- TODO: tw = "",
+	},
+});
+local AUTOMATICALLY_PROVIDED_UPON_STARTING_THE_INSTANCE_IF_AUTOCOMPLET_DESCRIPTION = createLocalizationString({
+	readable = "Automatically provided upon starting the instance. If autocomplete doesn't work, you ca...",
+	constant = "AUTOMATICALLY_PROVIDED_UPON_STARTING_THE_INSTANCE_IF_AUTOCOMPLET_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Automatically provided upon starting the instance. If autocomplete doesn't work, you can turn in at A'dal in Shattrath City.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "开始副本时自动获得。如果自动完成不生效，可以在沙塔斯城的阿达尔处交任务。",
+		-- TODO: tw = "",
+	},
+});
+
 local CAPACITUS = 563;
 local SEPETHREA = 564;
 local PATHALEON = 565;
@@ -46,11 +121,10 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, 
 					},
 				}),
 				q(29659, {	-- Lost Treasure
-					description =
 						-- #if AFTER MOP
-						"Automatically provided after killing either Gatewatcher. If autocomplete doesn't work, you can turn in at A'dal in Shattrath City.",
+						description = AUTOMATICALLY_PROVIDED_AFTER_KILLING_EITHER_GATEWATCHER_IF_AUTOC_DESCRIPTION,
 						-- #else
-						"Blizzard broke the cache of the legion with Cataclysm Classic by removing the keys and not adding the automatic unlock from killing the mini bosses.",
+						description = BLIZZARD_BROKE_THE_CACHE_OF_THE_LEGION_WITH_DESCRIPTION,
 						-- #endif
 					qg = 18481,	-- A'dal
 					timeline = {
@@ -69,7 +143,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, 
 					},
 				}),
 				q(29658, {	-- The Calculator
-					description = "Automatically provided upon stepping into the final hallway. If autocomplete doesn't work, you can turn in at A'dal in Shattrath City.",
+					description = AUTOMATICALLY_PROVIDED_UPON_STEPPING_INTO_THE_FINAL_HALLWAY_DESCRIPTION,
 					sourceQuest = 29657,	-- With Great Power, Comes Great Responsibility
 					qg = 18481,	-- A'dal
 					timeline = { ADDED_4_3_0 },
@@ -81,7 +155,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, 
 					},
 				}),
 				q(29657, {	-- With Great Power, Comes Great Responsibility
-					description = "Automatically provided upon starting the instance. If autocomplete doesn't work, you can turn in at A'dal in Shattrath City.",
+					description = AUTOMATICALLY_PROVIDED_UPON_STARTING_THE_INSTANCE_IF_AUTOCOMPLET_DESCRIPTION,
 					qg = 18481,	-- A'dal
 					timeline = { ADDED_4_3_0 },
 					lvl = lvlsquish(67, 67, 20),
@@ -254,7 +328,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, 
 			}),
 			Difficulty(DIFFICULTY.DUNGEON.HEROIC, {
 				-- #if BEFORE 4.2.0
-				description = "You need to have a key to the instance in order to access this mode.",
+				description = [[~L.YOU_NEED_TO_HAVE_A_KEY_TO_THE_DESCRIPTION]],
 				attunement = {
 					-- #if CLASSIC_ANNIVERSARY
 					{ "i", 265847 },	-- Communal Warpforged Key

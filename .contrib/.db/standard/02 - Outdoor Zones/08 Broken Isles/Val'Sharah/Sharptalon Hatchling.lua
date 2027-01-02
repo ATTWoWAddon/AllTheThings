@@ -2,11 +2,31 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local BUY_DRIED_BILBERRIES_FROM_NALYSSE_DAWNSORROW_IN_AZSUNA_DESCRIPTION = createLocalizationString({
+	readable = "1. Buy Dried Bilberries from Nalysse Dawnsorrow in Azsuna. 2. Kill Sharptalon Matriarch...",
+	constant = "BUY_DRIED_BILBERRIES_FROM_NALYSSE_DAWNSORROW_IN_AZSUNA_DESCRIPTION",
+	export = true,
+	text = {
+		en = "1. Buy Dried Bilberries from Nalysse Dawnsorrow in Azsuna.\n2. Kill Sharptalon Matriarch.\n3. /target Orphaned Sharptalon\n4. Feed Orphaned Sharptalon Dried Bilberries.\n5. Enjoy new Sharptalon Hatchling! Do one quest each day for a mount!|r",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "1. 在阿苏纳向娜莉丝·晨悲购买越橘干。\n2. 击杀锐爪龙母兽。\n3. /target 失怙的利爪龙\n4. 给失怙的利爪龙喂食越橘干。\n5. 好好享受你的新宠物锐爪雏龙吧！每天完成一个任务，就能获得一只坐骑！|r",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(BROKEN_ISLES, VALSHARAH, {
 	timeline = { ADDED_7_0_3_LAUNCH },
 	groups = {
 		header(HEADERS.NPC, 115786, {	-- Sharptalon Hatchling
-			description = "1. Buy Dried Bilberries from Nalysse Dawnsorrow in Azsuna.\n2. Kill Sharptalon Matriarch.\n3. /target Orphaned Sharptalon\n4. Feed Orphaned Sharptalon Dried Bilberries.\n5. Enjoy new Sharptalon Hatchling! Do one quest each day for a mount!|r",
+			description = BUY_DRIED_BILBERRIES_FROM_NALYSSE_DAWNSORROW_IN_AZSUNA_DESCRIPTION,
 			crs = { 115740 },	-- Orphaned Sharptalon
 			timeline = { ADDED_7_1_0 },
 			groups = {

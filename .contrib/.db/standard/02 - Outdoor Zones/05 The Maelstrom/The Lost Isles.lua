@@ -2,6 +2,152 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local THIS_QUEST_IS_ONLY_AVAILABLE_WHEN_CHOOSING_CANDY_DESCRIPTION = createLocalizationString({
+	readable = "This quest is only available when choosing Candy during 'It's All in the Image'. Cross-...",
+	constant = "THIS_QUEST_IS_ONLY_AVAILABLE_WHEN_CHOOSING_CANDY_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This quest is only available when choosing Candy during 'It's All in the Image'. Cross-completes with 'The Fastest Way to His Heart' after relogging.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "此任务仅在“全凭形象”中选择坎迪时可用。重新登录后，可与《通往他内心的捷径》互相完成。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_QUEST_IS_ONLY_AVAILABLE_FOR_MALE_BODY_DESCRIPTION = createLocalizationString({
+	readable = "This quest is only available for male/ body type 1 characters. Cross-completes with 'Th...",
+	constant = "THIS_QUEST_IS_ONLY_AVAILABLE_FOR_MALE_BODY_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This quest is only available for male/\nbody type 1 characters. Cross-completes with 'The Fastest Way to His Heart' after relogging.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "此任务仅限男性/\n体型1角色。重新登录后，可与《通往他内心的捷径》互相完成。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_QUEST_IS_ONLY_AVAILABLE_WHEN_CHOOSING_CHIP_DESCRIPTION = createLocalizationString({
+	readable = "This quest is only available when choosing Chip during 'It's All in the Image'. Cross-c...",
+	constant = "THIS_QUEST_IS_ONLY_AVAILABLE_WHEN_CHOOSING_CHIP_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This quest is only available when choosing Chip during 'It's All in the Image'. Cross-completes with 'She Loves Me, She Loves Me NOT!' after relogging.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "此任务仅在“全凭形象”中选择奇普时可用。重新登录后，可与《她爱我，她不爱我！》互相完成。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_QUEST_IS_ONLY_AVAILABLE_FOR_FEMALE_BODY_DESCRIPTION = createLocalizationString({
+	readable = "This quest is only available for female/ body type 2 characters. Cross-completes with '...",
+	constant = "THIS_QUEST_IS_ONLY_AVAILABLE_FOR_FEMALE_BODY_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This quest is only available for female/\nbody type 2 characters. Cross-completes with 'She Loves Me, She Loves Me NOT!' after relogging.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "此任务仅限女性/\n体型2角色。重新登录后，可与《她爱我，她不爱我！》互相完成。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_QUEST_IS_ONLY_AVAILABLE_WHEN_CHOOSING_CHIP_9B4B7_DESCRIPTION = createLocalizationString({
+	readable = "This quest is only available when choosing Chip during 'It's All in the Image'. Cross-c...",
+	constant = "THIS_QUEST_IS_ONLY_AVAILABLE_WHEN_CHOOSING_CHIP_9B4B7_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This quest is only available when choosing Chip during 'It's All in the Image'. Cross-completes with 'What Kind of Name is Chip, Anyway?' after relogging.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "此任务仅在“全凭形象”中选择奇普时可用。重新登录后，可与《奇普算什么名字？》互相完成。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_QUEST_IS_ONLY_AVAILABLE_FOR_FEMALE_BODY_B9CD7_DESCRIPTION = createLocalizationString({
+	readable = "This quest is only available for female/ body type 2 characters. Cross-completes with '...",
+	constant = "THIS_QUEST_IS_ONLY_AVAILABLE_FOR_FEMALE_BODY_B9CD7_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This quest is only available for female/\nbody type 2 characters. Cross-completes with 'What Kind of Name is Chip, Anyway?' after relogging.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "此任务仅限女性/\n体型2角色。重新登录后，可与《奇普算什么名字？》互相完成。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_QUEST_IS_ONLY_AVAILABLE_WHEN_CHOOSING_CANDY_286AB_DESCRIPTION = createLocalizationString({
+	readable = "This quest is only available when choosing Candy during 'It's All in the Image'. Cross-...",
+	constant = "THIS_QUEST_IS_ONLY_AVAILABLE_WHEN_CHOOSING_CANDY_286AB_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This quest is only available when choosing Candy during 'It's All in the Image'. Cross-completes with 'What Kind of Name is Candy, Anyway?' after relogging.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "此任务仅在“全凭形象”中选择坎迪时可用。重新登录后，可与《坎迪算什么名字？》互相完成。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_QUEST_IS_ONLY_AVAILABLE_FOR_MALE_BODY_2CBB4_DESCRIPTION = createLocalizationString({
+	readable = "This quest is only available for male/ body type 1 characters. Cross-completes with 'Wh...",
+	constant = "THIS_QUEST_IS_ONLY_AVAILABLE_FOR_MALE_BODY_2CBB4_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This quest is only available for male/\nbody type 1 characters. Cross-completes with 'What Kind of Name is Candy, Anyway?' after relogging.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "此任务仅限男性/\n体型1角色。重新登录后，可与《坎迪算什么名字？》互相完成。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(THE_MAELSTROM, THE_LOST_ISLES, {
 	lore = "The Lost Isles are a chain of islands to the south of Azshara that the Bilgewater Cartel goblins reached after their shipwreck. Things get interesting when the orc ship Draka's Fury also crashes. This is a phased area that only leveling goblins can reach.",
 	icon = 463874,	-- Achievement_goblinhead
@@ -550,11 +696,10 @@ maproot(THE_MAELSTROM, THE_LOST_ISLES, {
 				},
 			}),
 			q(25243, {	-- She Loves Me, She Loves Me NOT! [Male Version]
-				description =
 					-- #if AFTER 11.2.0
-					"This quest is only available when choosing Candy during 'It's All in the Image'. Cross-completes with 'The Fastest Way to His Heart' after relogging.",
+					description = THIS_QUEST_IS_ONLY_AVAILABLE_WHEN_CHOOSING_CANDY_DESCRIPTION,
 					-- #else
-					"This quest is only available for male/\nbody type 1 characters. Cross-completes with 'The Fastest Way to His Heart' after relogging.",
+					description = THIS_QUEST_IS_ONLY_AVAILABLE_FOR_MALE_BODY_DESCRIPTION,
 					-- #endif
 				sourceQuest = 25213,	-- The Slave Pits
 				qg = 38387,	-- Sassy Hardwrench
@@ -639,11 +784,10 @@ maproot(THE_MAELSTROM, THE_LOST_ISLES, {
 				},
 			}),
 			q(25202, {	-- The Fastest Way to His Heart
-				description =
 					-- #if AFTER 11.2.0
-					"This quest is only available when choosing Chip during 'It's All in the Image'. Cross-completes with 'She Loves Me, She Loves Me NOT!' after relogging.",
+					description = THIS_QUEST_IS_ONLY_AVAILABLE_WHEN_CHOOSING_CHIP_DESCRIPTION,
 					-- #else
-					"This quest is only available for female/\nbody type 2 characters. Cross-completes with 'She Loves Me, She Loves Me NOT!' after relogging.",
+					description = THIS_QUEST_IS_ONLY_AVAILABLE_FOR_FEMALE_BODY_DESCRIPTION,
 					-- #endif
 				sourceQuests = {
 					25200,	-- Shredder Shutdown
@@ -896,11 +1040,10 @@ maproot(THE_MAELSTROM, THE_LOST_ISLES, {
 				},
 			}),
 			q(25244, {	-- What Kind of Name is Candy, Anyway?
-				description =
 					-- #if AFTER 11.2.0
-					"This quest is only available when choosing Chip during 'It's All in the Image'. Cross-completes with 'What Kind of Name is Chip, Anyway?' after relogging.",
+					description = THIS_QUEST_IS_ONLY_AVAILABLE_WHEN_CHOOSING_CHIP_9B4B7_DESCRIPTION,
 					-- #else
-					"This quest is only available for female/\nbody type 2 characters. Cross-completes with 'What Kind of Name is Chip, Anyway?' after relogging.",
+					description = THIS_QUEST_IS_ONLY_AVAILABLE_FOR_FEMALE_BODY_B9CD7_DESCRIPTION,
 					-- #endif
 				sourceQuest = 25213,	-- The Slave Pits
 				qg = 38387,	-- Sassy Hardwrench
@@ -917,11 +1060,10 @@ maproot(THE_MAELSTROM, THE_LOST_ISLES, {
 				},
 			}),
 			q(25203, {	-- What Kind of Name is Chip, Anyway?
-				description =
 					-- #if AFTER 11.2.0
-					"This quest is only available when choosing Candy during 'It's All in the Image'. Cross-completes with 'What Kind of Name is Candy, Anyway?' after relogging.",
+					description = THIS_QUEST_IS_ONLY_AVAILABLE_WHEN_CHOOSING_CANDY_286AB_DESCRIPTION,
 					-- #else
-					"This quest is only available for male/\nbody type 1 characters. Cross-completes with 'What Kind of Name is Candy, Anyway?' after relogging.",
+					description = THIS_QUEST_IS_ONLY_AVAILABLE_FOR_MALE_BODY_2CBB4_DESCRIPTION,
 					-- #endif
 				sourceQuests = {
 					25200,	-- Shredder Shutdown

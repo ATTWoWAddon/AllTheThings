@@ -3,6 +3,27 @@
 -----------------------------------------------------
 
 -- Expects Difficulty and Slot constants of custom headers
+
+-- Descriptions used by this file.
+local THE_FOLLOWING_ITEMS_CAN_BE_OBTAINED_IN_THE_DESCRIPTION = createLocalizationString({
+	readable = "The following items can be obtained in the mentioned dungeons.",
+	constant = "THE_FOLLOWING_ITEMS_CAN_BE_OBTAINED_IN_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "The following items can be obtained in the mentioned dungeons.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "以下物品可以在提到的地下城中获得。",
+		-- TODO: tw = "",
+	},
+});
+
 SYM_WOD_COMMON_DUNGEON_SLOTS = function(difficultyID, ...)
 	local c = select("#", ...)
 	if c == 0 then return end
@@ -97,7 +118,7 @@ end
 
 root(ROOTS.Instances, expansion(EXPANSION.WOD, {
 	n(COMMON_DUNGEON_DROPS, {
-		description = "The following items can be obtained in the mentioned dungeons.",
+		description = THE_FOLLOWING_ITEMS_CAN_BE_OBTAINED_IN_THE_DESCRIPTION,
 		groups = {
 			i(141643, {	-- Technique: Codex of the Clear Mind (RECIPE!)
 				maps = { WOD_MAP.AUCH, WOD_MAP.BSM, WOD_MAP.RAIL, WOD_MAP.DOCKS, WOD_MAP.SBG, WOD_MAP.SKY, WOD_MAP.BLOOM, WOD_MAP.UBRS },

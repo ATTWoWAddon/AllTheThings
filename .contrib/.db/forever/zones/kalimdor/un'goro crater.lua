@@ -423,7 +423,7 @@ maproot(MAP.KALIMDOR, MAP.UNGORO_CRATER, {
 							{ "i", 11522 },	-- Silver Totem of Aquementas
 						},
 						coord = { 49.6, 49.6, MAP.UNGORO_CRATER },
-						description = "Use the Silter Totem of Aquementas on Blazerunner to remove his protective barrier.",
+						description = [[~L.USE_THE_SILTER_TOTEM_OF_AQUEMENTAS_ON_BLAZERUNNER_DESCRIPTION]],
 					}),
 					objective(2, {	-- 0/1 Golden Flame
 						providers = {

@@ -2,6 +2,62 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local JUMP_ON_HIM_TIMES_DESCRIPTION = createLocalizationString({
+	readable = "Jump on him 10 times.",
+	constant = "JUMP_ON_HIM_TIMES_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Jump on him 10 times.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "跳到他身上10次。",
+		-- TODO: tw = "",
+	},
+});
+local FLIES_ABOVE_THE_CHASM_BETWEEN_THE_COREWAY_LANDING_DESCRIPTION = createLocalizationString({
+	readable = "Flies above the chasm between the Coreway Landing and The Archaedas Gate.",
+	constant = "FLIES_ABOVE_THE_CHASM_BETWEEN_THE_COREWAY_LANDING_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Flies above the chasm between the Coreway Landing and The Archaedas Gate.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在核心通道登陆点与阿扎达斯之门之间的峡谷上方飞行。",
+		-- TODO: tw = "",
+	},
+});
+local ATTACK_NEARBY_PROTOSHARDS_IN_ORDER_TO_PROVOKE_THE_DESCRIPTION = createLocalizationString({
+	readable = "Attack nearby Protoshards in order to provoke the Mother into attacking you.",
+	constant = "ATTACK_NEARBY_PROTOSHARDS_IN_ORDER_TO_PROVOKE_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Attack nearby Protoshards in order to provoke the Mother into attacking you.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "攻击附近的原始碎片，以激怒母体主动攻击你。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.THE_MANTLE_VAULT, {
 	n(RARES, sharedData({ isDaily = true }, {
 		--[[n(COMMON_BOSS_DROPS, {
@@ -45,7 +101,7 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.THE_MANTLE_VAULT, {
 			},
 		}),
 		n(262573, {	-- Gloog
-			description = "Jump on him 10 times.",
+			description = JUMP_ON_HIM_TIMES_DESCRIPTION,
 			coord = { 18.7, 74.9, MAP.MIDNIGHT.THE_MANTLE_VAULT },
 			questID = 99315,
 			groups = {
@@ -54,7 +110,7 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.THE_MANTLE_VAULT, {
 			},
 		}),
 		n(262664, {	-- Kyanaxx
-			description = "Flies above the chasm between the Coreway Landing and The Archaedas Gate.",
+			description = FLIES_ABOVE_THE_CHASM_BETWEEN_THE_COREWAY_LANDING_DESCRIPTION,
 			coords = {
 				{ 39.9, 51.5, MAP.MIDNIGHT.THE_MANTLE_VAULT },
 				{ 52.7, 58.0, MAP.MIDNIGHT.THE_MANTLE_VAULT },
@@ -101,7 +157,7 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.THE_MANTLE_VAULT, {
 			},
 		}),
 		n(262571, {	-- Protocrystallis <Mother of Quartz>
-			description = "Attack nearby Protoshards in order to provoke the Mother into attacking you.",
+			description = ATTACK_NEARBY_PROTOSHARDS_IN_ORDER_TO_PROVOKE_THE_DESCRIPTION,
 			coord = { 55.9, 67.6, MAP.MIDNIGHT.THE_MANTLE_VAULT },
 			questID = 98214,
 			groups = {

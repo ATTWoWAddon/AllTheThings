@@ -2,6 +2,152 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local THIS_QUEST_REQUIRES_THE_USE_OF_A_PET_DESCRIPTION = createLocalizationString({
+	readable = "This quest requires the use of a pet named Budd. Any pet classes must dismiss their act...",
+	constant = "THIS_QUEST_REQUIRES_THE_USE_OF_A_PET_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This quest requires the use of a pet named Budd.\nAny pet classes must dismiss their active pets.\nSpeak with Budd in the camp to get him as a pet.\nThe ability to tag a troll can be found on the pet bar.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "此任务需要驱使一只名叫巴德的宠物。\n所有带宠物的职业都必须解散当前激活的宠物。\n与营地里的巴德交谈，让他成为你的宠物。\n标记巨魔的技能可在宠物技能栏中找到。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_IS_A_HIGHLY_SOUGHT_AFTER_HUNTER_PET_DESCRIPTION = createLocalizationString({
+	readable = "This is a highly sought-after Hunter Pet. If you see this mob, be a kind soul and annou...",
+	constant = "THIS_IS_A_HIGHLY_SOUGHT_AFTER_HUNTER_PET_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This is a highly sought-after Hunter Pet. If you see this mob, be a kind soul and announce to General chat instead of killing it.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "这是非常抢手的猎人宠物。如果你看到这个怪物，请发发善心，在综合频道里告诉大家，而不是杀掉它。",
+		-- TODO: tw = "",
+	},
+});
+local IS_ONLY_VISIBLE_WHILE_YOUR_FACTION_CONTROLS_VENTURE_DESCRIPTION = createLocalizationString({
+	readable = "Is only visible while your faction controls Venture Bay.",
+	constant = "IS_ONLY_VISIBLE_WHILE_YOUR_FACTION_CONTROLS_VENTURE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Is only visible while your faction controls Venture Bay.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "仅在你的阵营控制风险湾时可见。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_VENDOR_IS_ONLY_FRIENDLY_TO_ALLIANCE_PLAYERS_DESCRIPTION = createLocalizationString({
+	readable = "This vendor is only friendly to Alliance players, and even then it only applies until y...",
+	constant = "THIS_VENDOR_IS_ONLY_FRIENDLY_TO_ALLIANCE_PLAYERS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This vendor is only friendly to Alliance players, and even then it only applies until you finalise your relationship with the people at Silverbrook!",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "这名商人只对联盟玩家友善，而且即便如此，这种友善也只持续到你最终确定与银溪镇居民的关系为止！",
+		-- TODO: tw = "",
+	},
+});
+local ACCESS_TO_THIS_VENDOR_REQUIRES_COMPLETING_REPLENISHING_THE_DESCRIPTION = createLocalizationString({
+	readable = "Access to this vendor requires completing 'Replenishing the Storehouse' and the followi...",
+	constant = "ACCESS_TO_THIS_VENDOR_REQUIRES_COMPLETING_REPLENISHING_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Access to this vendor requires completing 'Replenishing the Storehouse' and the following 'Take Their Rear!'.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "要接触这名商人，需要完成《补充仓库》以及随后的《攻其后方！》。",
+		-- TODO: tw = "",
+	},
+});
+local PATROLS_ALL_OVER_GRIZZLY_HILLS_WHEN_YOU_FIND_DESCRIPTION = createLocalizationString({
+	readable = "Patrols all over Grizzly Hills. When you find him select \"<Breathe deeply.>\", \"I'm look...",
+	constant = "PATROLS_ALL_OVER_GRIZZLY_HILLS_WHEN_YOU_FIND_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Patrols all over Grizzly Hills. When you find him select\n \"<Breathe deeply.>\",\n \"I'm looking for a song...\",\n \"A song about the wilderness.\",\n and \"Yes!\"",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在灰熊丘陵各地巡逻。找到他后选择\n “<深呼吸。>”，\n “我在找一首歌……”，\n “一首关于荒野的歌。”，\n 以及“是的！”",
+		-- TODO: tw = "",
+	},
+});
+local KISS_THIS_FROG_DESCRIPTION = createLocalizationString({
+	readable = "Kiss this frog.",
+	constant = "KISS_THIS_FROG_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Kiss this frog.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "亲吻这只青蛙。",
+		-- TODO: tw = "",
+	},
+});
+local ONLY_USED_FOR_A_GIVEN_QUEST_CAN_OTHERWISE_DESCRIPTION = createLocalizationString({
+	readable = "Only used for a given quest, can otherwise be vendored.",
+	constant = "ONLY_USED_FOR_A_GIVEN_QUEST_CAN_OTHERWISE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Only used for a given quest, can otherwise be vendored.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "仅用于特定任务，其他情况下可以卖给商人。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 	m(GRIZZLY_HILLS, {
 		lore = "Grizzly Hills is a stunning but sinister pine forest in eastern Northrend. Players investigate Arugal and the curse of the Worgen, PvP for control of the Blackriver Logging Camp and Venture Bay, escort Harrison Jones and the rest of the Zul'Aman crew through troll ruins, and heal Vordrassil, a defective World Tree. Grizzly Hills is home to trappers, ice trolls, iron dwarves, and furbolgs.",
@@ -658,7 +804,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					coord = { 44.0, 47.9, GRIZZLY_HILLS },
 				}),
 				q(11984, {	-- Filling the Cages
-					description = "This quest requires the use of a pet named Budd.\nAny pet classes must dismiss their active pets.\nSpeak with Budd in the camp to get him as a pet.\nThe ability to tag a troll can be found on the pet bar.",
+					description = THIS_QUEST_REQUIRES_THE_USE_OF_A_PET_DESCRIPTION,
 					sourceQuests = {
 						12210,	-- Troll Season! (A)
 						12208,	-- Good Troll Hunting (H)
@@ -2299,7 +2445,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 			}),
 			n(RARES, {
 				n(38453, {	-- Arcturis
-					description = "This is a highly sought-after Hunter Pet. If you see this mob, be a kind soul and announce to General chat instead of killing it.",
+					description = THIS_IS_A_HIGHLY_SOUGHT_AFTER_HUNTER_PET_DESCRIPTION,
 					coord = { 31.2, 55.4, GRIZZLY_HILLS },
 					groups = {
 						i(51958),	-- Pristine Glowbear Pelt
@@ -2363,7 +2509,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 				groups = {
 					n(27760, {	-- "Grizzly" D. Adams <Venture Coin Vendor>
 						coord = { 13.8, 86.4, GRIZZLY_HILLS },
-						description = "Is only visible while your faction controls Venture Bay.",
+						description = IS_ONLY_VISIBLE_WHILE_YOUR_FACTION_CONTROLS_VENTURE_DESCRIPTION,
 						races = ALLIANCE_ONLY,
 						groups = pvp({
 							-- TODO: For Cata, we're gonna need to add the honor costs... yuck.
@@ -2416,7 +2562,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					}),
 					n(29275, {	-- Aspen Grove Supplier <Food & Drink>
 						coord = { 34.6, 55.0, GRIZZLY_HILLS },
-						description = "This vendor is only friendly to Alliance players, and even then it only applies until you finalise your relationship with the people at Silverbrook!",
+						description = THIS_VENDOR_IS_ONLY_FRIENDLY_TO_ALLIANCE_PLAYERS_DESCRIPTION,
 						races = ALLIANCE_ONLY,
 						groups = {
 							i(40359),	-- Fresh Eagle Meat
@@ -2433,7 +2579,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					}),
 					n(29244, {	-- Jesse Masters <Butcher>
 						coord = { 31.6, 59.8, GRIZZLY_HILLS },
-						description = "Access to this vendor requires completing 'Replenishing the Storehouse' and the following 'Take Their Rear!'.",
+						description = ACCESS_TO_THIS_VENDOR_REQUIRES_COMPLETING_REPLENISHING_THE_DESCRIPTION,
 						races = ALLIANCE_ONLY,
 						groups = {
 							i(40202),	-- Sizzling Grizzly Flank
@@ -2449,7 +2595,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					}),
 					n(27730, {	-- Purkom <Venture Coin Vendor>
 						coord = { 13.8, 86.2, GRIZZLY_HILLS },
-						description = "Is only visible while your faction controls Venture Bay.",
+						description = IS_ONLY_VISIBLE_WHILE_YOUR_FACTION_CONTROLS_VENTURE_DESCRIPTION,
 						races = HORDE_ONLY,
 						groups = pvp({
 							-- TODO: For Cata, we're gonna need to add the honor costs... yuck.
@@ -2501,7 +2647,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 						}),
 					}),
 					n(91632, {	-- Remington Brode <Traveling Lumberjack>
-						description = "Patrols all over Grizzly Hills. When you find him select\n \"<Breathe deeply.>\",\n \"I'm looking for a song...\",\n \"A song about the wilderness.\",\n and \"Yes!\"",
+						description = PATROLS_ALL_OVER_GRIZZLY_HILLS_WHEN_YOU_FIND_DESCRIPTION,
 						timeline = { ADDED_6_1_0 },
 						groups = {
 							i(122236),	-- Music Roll: Totems of the Grizzlemaw
@@ -2529,16 +2675,16 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 			}),
 			n(ZONE_DROPS, {
 				applyclassicphase(WRATH_PHASE_TWO, n(33224, {	-- Maiden of Ashwood Lake
-					description = "Kiss this frog.",
+					description = KISS_THIS_FROG_DESCRIPTION,
 					provider = { "i", 44986 },	-- Warts-B-Gone Lip Balm
 					coord = { 60.5, 51.5, GRIZZLY_HILLS },
 					groups = { i(44981) },	-- Ashwood Brand (QI!)
 				})),
 				i(36743, {	-- Desperate Mojo
-					description = "Only used for a given quest, can otherwise be vendored.",
+					description = ONLY_USED_FOR_A_GIVEN_QUEST_CAN_OTHERWISE_DESCRIPTION,
 				}),
 				i(35799, {	-- Frozen Mojo
-					description = "Only used for a given quest, can otherwise be vendored.",
+					description = ONLY_USED_FOR_A_GIVEN_QUEST_CAN_OTHERWISE_DESCRIPTION,
 				}),
 				i(41123, {	-- Plans: Reinforced Cobalt Helm (RECIPE!)
 					coord = { 68.4, 16.0, GRIZZLY_HILLS },
@@ -2559,7 +2705,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					},
 				}),
 				i(35836, {	-- Zim'bo's Mojo
-					description = "Only used for a given quest, can otherwise be vendored.",
+					description = ONLY_USED_FOR_A_GIVEN_QUEST_CAN_OTHERWISE_DESCRIPTION,
 				}),
 			}),
 		},

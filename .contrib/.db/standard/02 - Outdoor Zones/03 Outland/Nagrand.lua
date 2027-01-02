@@ -2,6 +2,242 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local YOU_CAN_ALSO_JUST_FLY_UP_THERE_IF_DESCRIPTION = createLocalizationString({
+	readable = "You can also just fly up there if you have flying.",
+	constant = "YOU_CAN_ALSO_JUST_FLY_UP_THERE_IF_DESCRIPTION",
+	export = true,
+	text = {
+		en = "You can also just fly up there if you have flying.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "如果你会飞行，也可以直接飞上去。",
+		-- TODO: tw = "",
+	},
+});
+local YOU_HAVE_TO_RESCUE_KRISTEN_DIPSWITCH_FROM_GANKLY_DESCRIPTION = createLocalizationString({
+	readable = "You have to rescue Kristen Dipswitch from Gankly Rottenfist to get offered the quest. W...",
+	constant = "YOU_HAVE_TO_RESCUE_KRISTEN_DIPSWITCH_FROM_GANKLY_DESCRIPTION",
+	export = true,
+	text = {
+		en = "You have to rescue Kristen Dipswitch from Gankly Rottenfist to get offered the quest. When she is not getting attacked by Gankly you have to get her killed by a mob and wait ~90 minutes until she respanws.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "你需要从甘克利·烂拳手中救出克里斯滕·迪普斯维奇，才会接到此任务。当她没有受到甘克利攻击时，你需要让其他怪物杀死她，然后等待大约90分钟直到她重新刷新。",
+		-- TODO: tw = "",
+	},
+});
+local COMPLETING_THE_IMPOTENT_LEADER_WILL_GRANT_NEUTRAL_WITH_DESCRIPTION = createLocalizationString({
+	readable = "Completing [9888] 'The Impotent Leader' will grant Neutral with The Mag'har.",
+	constant = "COMPLETING_THE_IMPOTENT_LEADER_WILL_GRANT_NEUTRAL_WITH_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Completing [9888] 'The Impotent Leader' will grant Neutral with The Mag'har.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "完成[9888]‘落魄的领袖’后，你在玛格汉中的声望将变为中立。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_QUEST_IS_ONLY_ACCESSIBLE_WHEN_THE_ALLIANCE_DESCRIPTION = createLocalizationString({
+	readable = "This quest is only accessible when the Alliance controls Halaa.",
+	constant = "THIS_QUEST_IS_ONLY_ACCESSIBLE_WHEN_THE_ALLIANCE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This quest is only accessible when the Alliance controls Halaa.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "此任务仅在联盟占领哈兰时才可接取。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_QUEST_IS_ONLY_ACCESSIBLE_WHEN_THE_HORDE_DESCRIPTION = createLocalizationString({
+	readable = "This quest is only accessible when the Horde controls Halaa.",
+	constant = "THIS_QUEST_IS_ONLY_ACCESSIBLE_WHEN_THE_HORDE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This quest is only accessible when the Horde controls Halaa.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "此任务仅在部落占领哈兰时才可接取。",
+		-- TODO: tw = "",
+	},
+});
+local COMPLETING_THIS_QUEST_WILL_GRANT_NEUTRAL_WITH_THE_DESCRIPTION = createLocalizationString({
+	readable = "Completing this quest will grant Neutral with The Mag'har.",
+	constant = "COMPLETING_THIS_QUEST_WILL_GRANT_NEUTRAL_WITH_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Completing this quest will grant Neutral with The Mag'har.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "完成此任务后，你在玛格汉中的声望将变为中立。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_VENDOR_IS_ONLY_ACCESSIBLE_WHEN_THE_ALLIANCE_DESCRIPTION = createLocalizationString({
+	readable = "This vendor is only accessible when the Alliance controls Halaa.",
+	constant = "THIS_VENDOR_IS_ONLY_ACCESSIBLE_WHEN_THE_ALLIANCE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This vendor is only accessible when the Alliance controls Halaa.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "这名商人仅在联盟占领哈兰时才可使用。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_VENDOR_IS_ONLY_ACCESSIBLE_WHEN_THE_HORDE_DESCRIPTION = createLocalizationString({
+	readable = "This vendor is only accessible when the Horde controls Halaa.",
+	constant = "THIS_VENDOR_IS_ONLY_ACCESSIBLE_WHEN_THE_HORDE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This vendor is only accessible when the Horde controls Halaa.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "这名商人仅在部落占领哈兰时才可使用。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_VENDOR_PATS_AROUND_GARADAR_DESCRIPTION = createLocalizationString({
+	readable = "This vendor pats around Garadar.",
+	constant = "THIS_VENDOR_PATS_AROUND_GARADAR_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This vendor pats around Garadar.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "这名商人在加拉达尔周边走动。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_NPC_IS_ONLY_ACCESSIBLE_WHEN_THE_ALLIANCE_DESCRIPTION = createLocalizationString({
+	readable = "This NPC is only accessible when the Alliance controls Halaa.",
+	constant = "THIS_NPC_IS_ONLY_ACCESSIBLE_WHEN_THE_ALLIANCE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This NPC is only accessible when the Alliance controls Halaa.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "此角色仅在联盟占领哈兰时才可访问。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_NPC_IS_ONLY_ACCESSIBLE_WHEN_THE_HORDE_DESCRIPTION = createLocalizationString({
+	readable = "This NPC is only accessible when the Horde controls Halaa.",
+	constant = "THIS_NPC_IS_ONLY_ACCESSIBLE_WHEN_THE_HORDE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This NPC is only accessible when the Horde controls Halaa.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "此角色仅在部落占领哈兰时才可访问。",
+		-- TODO: tw = "",
+	},
+});
+local KILL_MEMBERS_OF_THE_OPPOSITE_FACTION_THAT_ARE_DESCRIPTION = createLocalizationString({
+	readable = "Kill members of the opposite faction that are on the plataeu of Halaa or on one of the...",
+	constant = "KILL_MEMBERS_OF_THE_OPPOSITE_FACTION_THAT_ARE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Kill members of the opposite faction that are on the plataeu of Halaa or on one of the neighboring assault platforms. Only players of honorable level without res sickness can be used to farm these tokens.\n\nAs a Level 70, your target must be Level 65+",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "击杀位于哈兰台地或周边进攻平台上的敌对阵营成员。只有处于荣誉击杀等级范围内且没有复活虚弱的玩家才能用来刷这些勋章。\n\n如果你是70级，目标必须达到65级以上。",
+		-- TODO: tw = "",
+	},
+});
+local KILL_MEMBERS_OF_THE_OPPOSITE_FACTION_THAT_ARE_2BE0C_DESCRIPTION = createLocalizationString({
+	readable = "Kill members of the opposite faction that are on the plataeu of Halaa or on one of the...",
+	constant = "KILL_MEMBERS_OF_THE_OPPOSITE_FACTION_THAT_ARE_2BE0C_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Kill members of the opposite faction that are on the plataeu of Halaa or on one of the neighboring assault platforms. Only players of honorable level without res sickness can be used to farm these tokens.\n\nThese can also be found as Garrison Mission Rewards.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "击杀位于哈兰台地或周边进攻平台上的敌对阵营成员。只有处于荣誉击杀等级范围内且没有复活虚弱的玩家才能用来刷这些勋章。\n\n这些也可作为要塞任务奖励获得。",
+		-- TODO: tw = "",
+	},
+});
+
 ExportDB.OnTooltipDB.ForConsortium = [[~function(t, tooltipInfo)
 	local reputation = t.reputation;
 	if reputation < 42000 then
@@ -431,7 +667,7 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 							-- #IF BEFORE 4.2.0
 							provider = { "i", 27808 },	-- Jump-a-tron 4000 Key
 							-- #ENDIF
-							description = "You can also just fly up there if you have flying.",
+							description = YOU_CAN_ALSO_JUST_FLY_UP_THERE_IF_DESCRIPTION,
 						}),
 						objective(2, {	-- Severed Talon of the Matriarch
 							provider = { "i", 27841 },	-- Severed Talon of the Matriarch
@@ -787,7 +1023,7 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					},
 				}),
 				q(9897, {	-- I'm Saved!
-					description = "You have to rescue Kristen Dipswitch from Gankly Rottenfist to get offered the quest. When she is not getting attacked by Gankly you have to get her killed by a mob and wait ~90 minutes until she respanws.",
+					description = YOU_HAVE_TO_RESCUE_KRISTEN_DIPSWITCH_FROM_GANKLY_DESCRIPTION,
 					qg = 18294,	-- Kristen Dipswitch
 					coord = { 71.4, 40.6, NAGRAND },
 					qi = 25449,	-- Bundle of Skins (PQI!)
@@ -1180,7 +1416,7 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					-- #endif
 				},
 				q(9867, {	-- Murkblood Leaders..
-					description = "Completing [9888] 'The Impotent Leader' will grant Neutral with The Mag'har.",
+					description = COMPLETING_THE_IMPOTENT_LEADER_WILL_GRANT_NEUTRAL_WITH_DESCRIPTION,
 					qg = 18068,	-- Farseer Margadesh <The Lightning Sons>
 					coord = { 54.6, 39.8, NAGRAND },
 					minReputation = { FACTION_THE_MAGHAR, NEUTRAL },
@@ -1230,7 +1466,7 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					},
 				}),
 				q(10076, {	-- Oshu'gun Crystal Powder (A)
-					description = "This quest is only accessible when the Alliance controls Halaa.",
+					description = THIS_QUEST_IS_ONLY_ACCESSIBLE_WHEN_THE_ALLIANCE_DESCRIPTION,
 					qg = 18817,	-- Chief Researcher Kartos
 					coord = { 41.2, 44.2, NAGRAND },
 					races = ALLIANCE_ONLY,
@@ -1248,7 +1484,7 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					},
 				}),
 				q(10077, {	-- Oshu'gun Crystal Powder (A)
-					description = "This quest is only accessible when the Alliance controls Halaa.",
+					description = THIS_QUEST_IS_ONLY_ACCESSIBLE_WHEN_THE_ALLIANCE_DESCRIPTION,
 					sourceQuest = 10076,	-- Oshu'gun Crystal Powder (Alliance Version)
 					qg = 18817,	-- Chief Researcher Kartos
 					coord = { 41.2, 44.2, NAGRAND },
@@ -1268,7 +1504,7 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					},
 				}),
 				q(10074, {	-- Oshu'gun Crystal Powder (H)
-					description = "This quest is only accessible when the Horde controls Halaa.",
+					description = THIS_QUEST_IS_ONLY_ACCESSIBLE_WHEN_THE_HORDE_DESCRIPTION,
 					qg = 18816,	-- Chief Researcher Amereldine
 					coord = { 41.2, 44.2, NAGRAND },
 					races = HORDE_ONLY,
@@ -1286,7 +1522,7 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					},
 				}),
 				q(10075, {	-- Oshu'gun Crystal Powder (H)
-					description = "This quest is only accessible when the Horde controls Halaa.",
+					description = THIS_QUEST_IS_ONLY_ACCESSIBLE_WHEN_THE_HORDE_DESCRIPTION,
 					sourceQuest = 10074,	-- Oshu'gun Crystal Powder (Horde Version)
 					qg = 18816,	-- Chief Researcher Amereldine
 					coord = { 41.2, 44.2, NAGRAND },
@@ -1485,7 +1721,7 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					},
 				}),
 				q(9888, {	-- The Impotent Leader
-					description = "Completing this quest will grant Neutral with The Mag'har.",
+					description = COMPLETING_THIS_QUEST_WILL_GRANT_NEUTRAL_WITH_THE_DESCRIPTION,
 					sourceQuests = {
 						9797,	-- Reinforcements for Garadar
 						-- #if AFTER 6.2.0.19953
@@ -1514,7 +1750,7 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					},
 				}),
 				q(9864, {	-- The Missing War Party
-					description = "Completing [9888] 'The Impotent Leader' will grant Neutral with The Mag'har.",
+					description = COMPLETING_THE_IMPOTENT_LEADER_WILL_GRANT_NEUTRAL_WITH_DESCRIPTION,
 					qg = 18067,	-- Farseer Corhuk <The Lightning Sons>
 					coord = { 54.8, 39.8, NAGRAND },
 					minReputation = { FACTION_THE_MAGHAR, NEUTRAL },
@@ -1809,7 +2045,7 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					races = HORDE_ONLY,
 				}),
 				q(9863, {	-- Vile Idolatry
-					description = "Completing [9888] 'The Impotent Leader' will grant Neutral with The Mag'har.",
+					description = COMPLETING_THE_IMPOTENT_LEADER_WILL_GRANT_NEUTRAL_WITH_DESCRIPTION,
 					qg = 18066,	-- Farseer Kurkush <The Lightning Sons>
 					coord = { 54.8, 39.4, NAGRAND },
 					minReputation = { FACTION_THE_MAGHAR, NEUTRAL },
@@ -2086,7 +2322,7 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 			-- #endif
 			n(VENDORS, {
 				n(21485, {	-- Aldraan <Blade Merchant>
-					description = "This vendor is only accessible when the Alliance controls Halaa.",
+					description = THIS_VENDOR_IS_ONLY_ACCESSIBLE_WHEN_THE_ALLIANCE_DESCRIPTION,
 					coord = { 42.8, 42.6, NAGRAND },
 					races = ALLIANCE_ONLY,
 					sym = {{"select", "itemID",
@@ -2151,7 +2387,7 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					},
 				}),
 				n(21474, {	-- Coreiel <Blade Merchant>
-					description = "This vendor is only accessible when the Horde controls Halaa.",
+					description = THIS_VENDOR_IS_ONLY_ACCESSIBLE_WHEN_THE_HORDE_DESCRIPTION,
 					coord = { 42.8, 42.6, NAGRAND },
 					races = HORDE_ONLY,
 					groups = pvp({
@@ -2230,7 +2466,7 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					},
 				})),
 				n(19015, {	-- Mathar G'ochar <Trade Supplies>
-					description = "This vendor pats around Garadar.",
+					description = THIS_VENDOR_PATS_AROUND_GARADAR_DESCRIPTION,
 					coords = {
 						{ 55.2, 37.0, NAGRAND },
 						{ 57.0, 40.0, NAGRAND },
@@ -2332,7 +2568,7 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					}),
 				}),
 				n(18822, {	-- Quartermaster Davian Vaclav
-					description = "This NPC is only accessible when the Alliance controls Halaa.",
+					description = THIS_NPC_IS_ONLY_ACCESSIBLE_WHEN_THE_ALLIANCE_DESCRIPTION,
 					coord = { 41.2, 44.2, NAGRAND },
 					races = ALLIANCE_ONLY,
 					groups = {
@@ -2434,7 +2670,7 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					},
 				}),
 				n(18821, {	-- Quartermaster Jaffrey Noreliqe
-					description = "This NPC is only accessible when the Horde controls Halaa.",
+					description = THIS_NPC_IS_ONLY_ACCESSIBLE_WHEN_THE_HORDE_DESCRIPTION,
 					coord = { 41.2, 44.2, NAGRAND },
 					races = HORDE_ONLY,
 					groups = {
@@ -2623,11 +2859,10 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 			}),
 			n(ZONE_DROPS, {
 				i(26045, {	-- Halaa Battle Token
-					description =
 					-- #IF ANYCLASSIC
-					"Kill members of the opposite faction that are on the plataeu of Halaa or on one of the neighboring assault platforms. Only players of honorable level without res sickness can be used to farm these tokens.\n\nAs a Level 70, your target must be Level 65+",
+					description = KILL_MEMBERS_OF_THE_OPPOSITE_FACTION_THAT_ARE_DESCRIPTION,
 					-- #ELSE
-					"Kill members of the opposite faction that are on the plataeu of Halaa or on one of the neighboring assault platforms. Only players of honorable level without res sickness can be used to farm these tokens.\n\nThese can also be found as Garrison Mission Rewards.",
+					description = KILL_MEMBERS_OF_THE_OPPOSITE_FACTION_THAT_ARE_2BE0C_DESCRIPTION,
 					-- #ENDIF
 				}),
 				i(23608, {	-- Plans: Khorium Belt (RECIPE!)

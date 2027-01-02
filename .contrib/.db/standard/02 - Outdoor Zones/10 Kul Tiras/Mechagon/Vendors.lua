@@ -2,6 +2,44 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local THIS_IS_A_TOY_SINCE_IF_YOU_BUY_DESCRIPTION = createLocalizationString({
+	readable = "This is a toy since 11.1.5. If you buy the goggles from the vendor, the toy is automati...",
+	constant = "THIS_IS_A_TOY_SINCE_IF_YOU_BUY_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This is a toy since 11.1.5.\nIf you buy the goggles from the vendor, the toy is automatically added to your Toy Box. You do not have to click it on to add it (as you do with most toys).\n\nBut, the vendor won't sell you the goggles if you already have one on your bag or your bank, so make sure to delete it first.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "自 11.1.5 版本起，这是一件玩具。\n如果你从商人处购买护目镜，该玩具会自动加入你的玩具箱。你不必像对待大多数玩具那样点击启用它才能添加。\n\n不过，如果你的背包或银行里已经有一副护目镜，商人就不会卖给你，因此请务必先将其删除。",
+		-- TODO: tw = "",
+	},
+});
+local MUST_BE_AN_ENGINEER_HAVE_COMPLETED_THE_ITERATION_DESCRIPTION = createLocalizationString({
+	readable = "Must be an engineer, have completed the Iteration Is Key quest, and have a crafted Ub3r...",
+	constant = "MUST_BE_AN_ENGINEER_HAVE_COMPLETED_THE_ITERATION_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Must be an engineer, have completed the |cFFFFD700Iteration Is Key|r quest, and have a crafted Ub3r-Spanner for this to show up on the vendor.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "必须是工程师，已完成|cFFFFD700迭代是关键|r任务，并拥有一把制作的超级扳手，这件物品才会出现在商人处。",
+		-- TODO: tw = "",
+	},
+});
+
 local ENERGY_CELL = 166970;
 local SPARE_CRATE = 169610;
 local SPARE_PARTS = 166846;
@@ -30,7 +68,7 @@ maproot(KUL_TIRAS, MECHAGON, {
 				groups = {
 					i(167698, {	-- Secret Fish Goggles
 						-- #if AFTER 11.1.5
-						description = "This is a toy since 11.1.5.\nIf you buy the goggles from the vendor, the toy is automatically added to your Toy Box. You do not have to click it on to add it (as you do with most toys).\n\nBut, the vendor won't sell you the goggles if you already have one on your bag or your bank, so make sure to delete it first.",
+						description = THIS_IS_A_TOY_SINCE_IF_YOU_BUY_DESCRIPTION,
 						-- #endif
 						sourceAchievement = 13489,	-- Secret Fish of Mechagon
 					}),
@@ -195,15 +233,15 @@ maproot(KUL_TIRAS, MECHAGON, {
 							cost = 5120000,	-- 512g
 						}),
 						i(168533, {	-- Schematic: Ub3r-Module: P.O.G.O. (RECIPE!)
-							description = "Must be an engineer, have completed the |cFFFFD700Iteration Is Key|r quest, and have a crafted Ub3r-Spanner for this to show up on the vendor.",
+							description = MUST_BE_AN_ENGINEER_HAVE_COMPLETED_THE_ITERATION_DESCRIPTION,
 							cost = 14000000,	-- 1,400g
 						}),
 						i(168535, {	-- Schematic: Ub3r-Module: Scrap Cannon (RECIPE!)
-							description = "Must be an engineer, have completed the |cFFFFD700Iteration Is Key|r quest, and have a crafted Ub3r-Spanner for this to show up on the vendor.",
+							description = MUST_BE_AN_ENGINEER_HAVE_COMPLETED_THE_ITERATION_DESCRIPTION,
 							cost = 14000000,	-- 1,400g
 						}),
 						i(168534, {	-- Schematic: Ub3r-Module: Ub3r-Coil (RECIPE!)
-							description = "Must be an engineer, have completed the |cFFFFD700Iteration Is Key|r quest, and have a crafted Ub3r-Spanner for this to show up on the vendor.",
+							description = MUST_BE_AN_ENGINEER_HAVE_COMPLETED_THE_ITERATION_DESCRIPTION,
 							cost = 14000000,	-- 1,400g
 						}),
 						i(169547, {	-- Technique: Contract: Rustbolt Resistance (RECIPE!)

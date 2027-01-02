@@ -1,12 +1,69 @@
 ---------------------------------------------------
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
+
+-- Descriptions used by this file.
+local SPAWNS_IMMEDIATELY_SOMEWHERE_IN_THE_ZONE_THE_MOMENT_DESCRIPTION = createLocalizationString({
+	readable = "Spawns immediately somewhere in the zone the moment Beledar shifts into its Void state.",
+	constant = "SPAWNS_IMMEDIATELY_SOMEWHERE_IN_THE_ZONE_THE_MOMENT_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Spawns immediately somewhere in the zone the moment Beledar shifts into its Void state.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "贝雷达尔转为虚空状态的瞬间，会在该区域某处立即刷新。",
+		-- TODO: tw = "",
+	},
+});
+local SWIMMING_ALONG_THE_WESTERN_COAST_OF_HALLOWFALL_BETWEEN_DESCRIPTION = createLocalizationString({
+	readable = "Swimming along the western coast of Hallowfall between the coordinates.",
+	constant = "SWIMMING_ALONG_THE_WESTERN_COAST_OF_HALLOWFALL_BETWEEN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Swimming along the western coast of Hallowfall between the coordinates.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在陨圣峪西海岸的坐标区间内游动。",
+		-- TODO: tw = "",
+	},
+});
+local WALKING_AROUND_THE_PARK_CAN_BE_KILLED_BY_DESCRIPTION = createLocalizationString({
+	readable = "Walking around the park. Can be killed by random Arathi NPCs in area.",
+	constant = "WALKING_AROUND_THE_PARK_CAN_BE_KILLED_BY_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Walking around the park. Can be killed by random Arathi NPCs in area.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在公园里四处走动。可能会被该区域随机的阿拉希角色击杀。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(KHAZ_ALGAR, HALLOWFALL, {
 	n(RARES, sharedData({
 		isDaily = true,
 	}, {
 		n(207802, {	-- Beledar's Spawn
-			description = "Spawns immediately somewhere in the zone the moment Beledar shifts into its Void state.",
+			description = SPAWNS_IMMEDIATELY_SOMEWHERE_IN_THE_ZONE_THE_MOMENT_DESCRIPTION,
 			questID = 81763,
 			crs = {
 				225404,	-- Beledar's Spawn [Vignette]
@@ -35,7 +92,7 @@ maproot(KHAZ_ALGAR, HALLOWFALL, {
 			},
 		}),
 		n(221668, {	-- Horror of the Shallows
-			description = "Swimming along the western coast of Hallowfall between the coordinates.",
+			description = SWIMMING_ALONG_THE_WESTERN_COAST_OF_HALLOWFALL_BETWEEN_DESCRIPTION,
 			coords = {
 				{ 20.6, 51.6, HALLOWFALL },
 				{ 31.2, 41.4, HALLOWFALL },
@@ -148,7 +205,7 @@ maproot(KHAZ_ALGAR, HALLOWFALL, {
 			},
 		}),
 		n(221551, {	-- Grimslice
-			description = "Walking around the park. Can be killed by random Arathi NPCs in area.",
+			description = WALKING_AROUND_THE_PARK_CAN_BE_KILLED_BY_DESCRIPTION,
 			coords = {
 				{ 35.0, 58.7, HALLOWFALL },
 				{ 35.0, 50.4, HALLOWFALL },

@@ -2,6 +2,116 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local TURN_IN_TO_ARTISAN_ITANU_ALLIANCE_OR_FINDER_DESCRIPTION = createLocalizationString({
+	readable = "Turn in to Artisan Itanu (Alliance) or Finder Palta (Horde) for 350 reputation, plus 10...",
+	constant = "TURN_IN_TO_ARTISAN_ITANU_ALLIANCE_OR_FINDER_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Turn in to |cFFFFD700Artisan Itanu|r (Alliance) or |cFFFFD700Finder Palta|r (Horde) for 350 reputation, plus 100 experience for each of your faction's bodyguards.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "交给|cFFFFD700工匠伊塔努|r（联盟）或|cFFFFD700寻路者帕尔塔|r（部落），可获得 350 点声望，并使你所在阵营的每位保镖获得 100 点经验。",
+		-- TODO: tw = "",
+	},
+});
+local DROPS_VERY_RARELY_FROM_KILKARROK_MOBS_DESCRIPTION = createLocalizationString({
+	readable = "Drops very rarely from Kil'karrok Mobs.",
+	constant = "DROPS_VERY_RARELY_FROM_KILKARROK_MOBS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Drops very rarely from Kil'karrok Mobs.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "由基尔卡洛克怪物极低几率掉落。",
+		-- TODO: tw = "",
+	},
+});
+local DROPS_COMMONLY_FROM_CHITTERSPINE_ENCROACHERS_IN_THE_NORTH_DESCRIPTION = createLocalizationString({
+	readable = "Drops commonly from Chitterspine Encroachers in the north north west of Nazjatar, after...",
+	constant = "DROPS_COMMONLY_FROM_CHITTERSPINE_ENCROACHERS_IN_THE_NORTH_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Drops commonly from Chitterspine Encroachers in the north north west of Nazjatar, after completing the white item version of Brinestone Pickaxe (/att quest:55531)",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "完成白色品质的盐石镐（/att quest:55531）后，由纳沙塔尔西北偏北的鸣脊入侵者常见掉落。",
+		-- TODO: tw = "",
+	},
+});
+local GIVES_REPUTATION_AND_EXPERIENCE_FOR_YOUR_BODYGUARD_DESCRIPTION = createLocalizationString({
+	readable = "Gives 250 reputation and 50 experience for your bodyguard.",
+	constant = "GIVES_REPUTATION_AND_EXPERIENCE_FOR_YOUR_BODYGUARD_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Gives 250 reputation and 50 experience for your bodyguard.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "使你在纳沙塔尔所属阵营的声望提高 250 点，并使相应的保镖获得 50 点经验。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_ITEM_CAN_DROP_FROM_MOBS_CHESTS_OR_DESCRIPTION = createLocalizationString({
+	readable = "This item can drop from mobs, chests, or Mardivas's Universally Lauded Tote. Turn it in...",
+	constant = "THIS_ITEM_CAN_DROP_FROM_MOBS_CHESTS_OR_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This item can drop from mobs, chests, or Mardivas's Universally Lauded Tote. Turn it in to |cFFFFD700Gloomseeker Yarga|r for a hefty sum of gold.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "该物品可由怪物、宝箱或马尔迪瓦斯的举世赞誉提袋掉落。交给|cFFFFD700寻暗者亚尔加|r，可换得一大笔金币。",
+		-- TODO: tw = "",
+	},
+});
+local TURN_IN_TO_ARTISAN_ITANU_ALLIANCE_OR_FINDER_7E8EA_DESCRIPTION = createLocalizationString({
+	readable = "Turn in to Artisan Itanu (Alliance) or Finder Palta (Horde) for 75 reputation, plus 20...",
+	constant = "TURN_IN_TO_ARTISAN_ITANU_ALLIANCE_OR_FINDER_7E8EA_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Turn in to |cFFFFD700Artisan Itanu|r (Alliance) or |cFFFFD700Finder Palta|r (Horde) for 75 reputation, plus 20 reputation with each of your faction's bodyguards.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "交给|cFFFFD700工匠伊塔努|r（联盟）或|cFFFFD700寻路者帕尔塔|r（部落），可获得 75 点声望，并使你所在阵营的每位保镖获得 20 点声望。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(NAZJATAR, {
 	timeline = { ADDED_8_2_0 },
 	groups = {
@@ -37,11 +147,11 @@ maproot(NAZJATAR, {
 				},
 			}),
 			i(170184, {	-- Ancient Reefwalker Bark
-				description = "Turn in to |cFFFFD700Artisan Itanu|r (Alliance) or |cFFFFD700Finder Palta|r (Horde) for 350 reputation, plus 100 experience for each of your faction's bodyguards.",
+				description = TURN_IN_TO_ARTISAN_ITANU_ALLIANCE_OR_FINDER_DESCRIPTION,
 			}),
 			i(169475),	-- Barnacled Lockbox
 			i(170188, {	-- Barnacled Bag of Goods
-				description = "Drops very rarely from Kil'karrok Mobs.",
+				description = DROPS_VERY_RARELY_FROM_KILKARROK_MOBS_DESCRIPTION,
 				crs = {	-- may drop from additional mobs. check back and add crs as appropriate.
 					145346,	-- Kil'karrok Commander
 					152413,	-- Kil'karrok Hammerclaw
@@ -58,7 +168,7 @@ maproot(NAZJATAR, {
 				},
 			}),
 			i(167012, {	-- Brinestone Pickaxe
-				description = "Drops commonly from Chitterspine Encroachers in the north north west of Nazjatar, after completing the white item version of Brinestone Pickaxe (/att quest:55531)",
+				description = DROPS_COMMONLY_FROM_CHITTERSPINE_ENCROACHERS_IN_THE_NORTH_DESCRIPTION,
 				coord = { 36.8, 13.1, NAZJATAR },
 				crs = {	--
 					153804,	-- Chitterspine Encroacher
@@ -79,7 +189,7 @@ maproot(NAZJATAR, {
 				cr = 152297,	-- Deepcoral Bud
 			}),
 			i(170167, {	-- Eel Filet
-				description = "Gives 250 reputation and 50 experience for your bodyguard.",
+				description = GIVES_REPUTATION_AND_EXPERIENCE_FOR_YOUR_BODYGUARD_DESCRIPTION,
 				crs = {	-- may drop from additional mobs. check back and add crs as appropriate.
 					145338,	-- Abyssal Eel
 					152554,	-- Abyssal Spawn
@@ -91,7 +201,7 @@ maproot(NAZJATAR, {
 			}),
 			i(170472, {	-- Encrusted Coin (possibly part of a secret?)
 				questID = 57141,
-				description = "This item can drop from mobs, chests, or Mardivas's Universally Lauded Tote. Turn it in to |cFFFFD700Gloomseeker Yarga|r for a hefty sum of gold.",
+				description = THIS_ITEM_CAN_DROP_FROM_MOBS_CHESTS_OR_DESCRIPTION,
 				coord = { 38.0, 59.2, NAZJATAR },
 				repeatable = true,
 				groups = {
@@ -123,7 +233,7 @@ maproot(NAZJATAR, {
 				},
 			}),
 			i(170176, {	-- Fathom Ray Wing
-				description = "Gives 250 reputation and 50 experience for your bodyguard.",
+				description = GIVES_REPUTATION_AND_EXPERIENCE_FOR_YOUR_BODYGUARD_DESCRIPTION,
 				crs = {	-- may drop from additional mobs. check back and add crs as appropriate.
 					150373,	-- Bloated Sky Ray
 					150467,	-- Colossal Sky Ray
@@ -140,7 +250,7 @@ maproot(NAZJATAR, {
 				},
 			}),
 			i(170171, {	-- Giant Crab Leg
-				description = "Gives 250 reputation and 50 experience for your bodyguard.",
+				description = GIVES_REPUTATION_AND_EXPERIENCE_FOR_YOUR_BODYGUARD_DESCRIPTION,
 				crs = {	-- may drop from additional mobs. check back and add crs as appropriate.
 					153026,	-- Braxicus
 					152462,	-- Chitterspine Ambusher
@@ -215,7 +325,7 @@ maproot(NAZJATAR, {
 				},
 			}),
 			i(170183, {	-- Reefwalker Bark
-				description = "Turn in to |cFFFFD700Artisan Itanu|r (Alliance) or |cFFFFD700Finder Palta|r (Horde) for 75 reputation, plus 20 reputation with each of your faction's bodyguards.",
+				description = TURN_IN_TO_ARTISAN_ITANU_ALLIANCE_OR_FINDER_7E8EA_DESCRIPTION,
 				crs = {	-- may drop from additional mobs. check back and add crs as appropriate.
 					-- there are lots of mobs that have "reefwalker" in their name	-- maybe those?  there are also elite ones, so possibly more common from them?
 					152558,	-- Barnacled Reefwalker
@@ -250,7 +360,7 @@ maproot(NAZJATAR, {
 				},
 			}),
 			i(170191, {	-- Skeletal Hand
-				description = "Turn it in to |cFFFFD700Gloomseeker Yarga|r for a hefty sum of gold.",
+				description = [[~L.TURN_IT_IN_TO_GLOOMSEEKER_YARGA_FOR_A_DESCRIPTION]],
 				coord = { 38.0, 59.2, NAZJATAR },
 				crs = {	-- may drop from additional mobs. check back and add crs as appropriate.
 					152710,	-- Necrofin Deep Oracle

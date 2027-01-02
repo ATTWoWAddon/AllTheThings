@@ -2,6 +2,404 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local FOUND_ALL_OVER_FROSTWALL_AND_IN_SMALL_GROUPS_DESCRIPTION = createLocalizationString({
+	readable = "Found all over Frostwall and in small groups around the zone.",
+	constant = "FOUND_ALL_OVER_FROSTWALL_AND_IN_SMALL_GROUPS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Found all over Frostwall and in small groups around the zone. ",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "可在霜壁各处找到，也会在该区域周围以小群形式出现。 ",
+		-- TODO: tw = "",
+	},
+});
+local FOUND_IN_A_SMALL_AREA_AROUND_THIS_COORD_DESCRIPTION = createLocalizationString({
+	readable = "Found in a small area around this coord.",
+	constant = "FOUND_IN_A_SMALL_AREA_AROUND_THIS_COORD_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Found in a small area around this coord.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在此坐标附近的一小片区域内。",
+		-- TODO: tw = "",
+	},
+});
+local FOUND_LARGE_AREA_AROUND_THIS_COORD_NORTH_OF_DESCRIPTION = createLocalizationString({
+	readable = "Found large area around this coord, north of the Horde Garrison.",
+	constant = "FOUND_LARGE_AREA_AROUND_THIS_COORD_NORTH_OF_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Found large area around this coord, north of the Horde Garrison.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在此坐标周围的大片区域内，位于部落要塞以北。",
+		-- TODO: tw = "",
+	},
+});
+local FOUND_IN_A_LINE_ALONG_THE_RIGHT_SIDE_DESCRIPTION = createLocalizationString({
+	readable = "Found in a line along the right side of Bladespire Citadel.",
+	constant = "FOUND_IN_A_LINE_ALONG_THE_RIGHT_SIDE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Found in a line along the right side of Bladespire Citadel.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "沿刃刺城堡右侧排成一线分布。",
+		-- TODO: tw = "",
+	},
+});
+local FOUND_IN_FROSTWALL_AND_THE_NORTH_COAST_OF_DESCRIPTION = createLocalizationString({
+	readable = "Found in Frostwall and the north coast of Frostfire.",
+	constant = "FOUND_IN_FROSTWALL_AND_THE_NORTH_COAST_OF_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Found in Frostwall and the north coast of Frostfire.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "可在霜壁以及霜火岭的北海岸找到。",
+		-- TODO: tw = "",
+	},
+});
+local MUST_BE_ON_SAVE_WOLF_HOME_TO_PICK_DESCRIPTION = createLocalizationString({
+	readable = "Must be on Save Wolf Home to pick up this quest.",
+	constant = "MUST_BE_ON_SAVE_WOLF_HOME_TO_PICK_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Must be on |cFFFFD700Save Wolf Home|r to pick up this quest.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "必须正在做|cFFFFD700拯救狼族家园|r才能接取此任务。",
+		-- TODO: tw = "",
+	},
+});
+local ITEM_THAT_STARTS_THE_QUEST_CAN_BE_LOOTED_DESCRIPTION = createLocalizationString({
+	readable = "Item that starts the Quest can be looted from almost any creature in Frostfire Ridge; h...",
+	constant = "ITEM_THAT_STARTS_THE_QUEST_CAN_BE_LOOTED_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Item that starts the Quest can be looted from almost any creature in Frostfire Ridge; however, Dorogg has a guaranteed drop chance.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "触发该任务的任务物品可以从霜火岭几乎任何生物身上拾取，不过多罗格必定会掉落。",
+		-- TODO: tw = "",
+	},
+});
+local YOU_CAN_ONLY_PICK_ONE_OF_THE_THREE_DESCRIPTION = createLocalizationString({
+	readable = "You can only pick one of the three available followers. The other two can be purchased...",
+	constant = "YOU_CAN_ONLY_PICK_ONE_OF_THE_THREE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "You can only pick one of the three available followers. The other two can be purchased from Nalya Battlehorn in the Level 3 Garrison.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "你只能从三名可选随从中选择一名。另外两名可以在3级要塞中向娜莉亚·战角购买。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_CANNOT_BE_ACQUIRED_WITH_A_LEVEL_GARRISON_DESCRIPTION = createLocalizationString({
+	readable = "This cannot be acquired with a Level 3 Garrison.",
+	constant = "THIS_CANNOT_BE_ACQUIRED_WITH_A_LEVEL_GARRISON_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This cannot be acquired with a Level 3 Garrison.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "拥有3级要塞时无法获得此内容。",
+		-- TODO: tw = "",
+	},
+});
+local GRANTED_AUTOMATICALLY_WHEN_YOU_ARE_NEAR_GRONDO_IN_DESCRIPTION = createLocalizationString({
+	readable = "Granted automatically when you are near Grondo in The Cracking Plains.",
+	constant = "GRANTED_AUTOMATICALLY_WHEN_YOU_ARE_NEAR_GRONDO_IN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Granted automatically when you are near Grondo in The Cracking Plains.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在崩裂平原靠近格隆多时会自动获得。",
+		-- TODO: tw = "",
+	},
+});
+local CURRENTLY_NO_VERIFIED_WAY_TO_ACTUALLY_OBTAIN_THIS_DESCRIPTION = createLocalizationString({
+	readable = "Currently no verified way to actually obtain this quest on a character which has establ...",
+	constant = "CURRENTLY_NO_VERIFIED_WAY_TO_ACTUALLY_OBTAIN_THIS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Currently no verified way to actually obtain this quest on a character which has established their Garrison.\n\nOther characters will be able to obtain this Quest from the Warboard after completion of 'The Home of the Frostwolves' (33868) if completing the Tanaan intro quests, or possibly from the Warboard during WoD Chromie Time.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "目前尚无经证实的方法能让已经建立要塞的角色真正接到这个任务。\n\n如果其他角色正在完成塔纳安丛林的开场任务，则在完成“霜狼氏族的家园”（33868）后可以从战争告示板接取此任务；也可能在德拉诺之王克罗米时间线期间从战争告示板获得。",
+		-- TODO: tw = "",
+	},
+});
+local FEED_OGRES_TO_HIM_DEFEAT_AN_OGRE_IT_DESCRIPTION = createLocalizationString({
+	readable = "Feed 10 ogres to him — defeat an ogre, it will kneel, click on it to throw it over your...",
+	constant = "FEED_OGRES_TO_HIM_DEFEAT_AN_OGRE_IT_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Feed 10 ogres to him — defeat an ogre, it will kneel, click on it to throw it over your back (Druids must be in human form), and then walk into the feeding area. Repeat. Loot the Devourer's Gutstone afterwards.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "喂它吃下10个食人魔——击败一个食人魔后，它会跪下，点击它将其扛到背上（德鲁伊必须处于人形态），然后走进喂食区。重复此步骤。之后拾取吞噬者的胃石。",
+		-- TODO: tw = "",
+	},
+});
+local YOU_NEED_TO_BE_ON_THE_QUEST_ASSAULT_DESCRIPTION = createLocalizationString({
+	readable = "You need to be on the quest \"Assault on Stonefury Cliffs\".",
+	constant = "YOU_NEED_TO_BE_ON_THE_QUEST_ASSAULT_DESCRIPTION",
+	export = true,
+	text = {
+		en = "You need to be on the quest \"Assault on Stonefury Cliffs\".",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "你需要正在执行“突袭石怒崖”任务。",
+		-- TODO: tw = "",
+	},
+});
+local GOROK_HAS_A_RESPAWN_TIMER_BETWEEN_HOURS_MOUNT_DESCRIPTION = createLocalizationString({
+	readable = "Gorok has a respawn timer between 5-16 hours. Mount drop rate is 100% for all participa...",
+	constant = "GOROK_HAS_A_RESPAWN_TIMER_BETWEEN_HOURS_MOUNT_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Gorok has a respawn timer between 5-16 hours. Mount drop rate is 100% for all participants.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "戈罗克的刷新时间在5-16小时之间。所有参与者获得坐骑的掉落率均为100%。",
+		-- TODO: tw = "",
+	},
+});
+local THERE_ARE_REPORTS_THAT_THIS_DROPS_FROM_THIS_DESCRIPTION = createLocalizationString({
+	readable = "There are reports that this drops from this rare. This rare is only lootable once, but...",
+	constant = "THERE_ARE_REPORTS_THAT_THIS_DROPS_FROM_THIS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "There are reports that this drops from this rare. This rare is only lootable once, but it appears this may either not drop anymore, or you may only have the one chance per toon to loot it. Please let us know if you get this item to drop.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "有报告称此物品由这只稀有怪物掉落。这只稀有怪物只能被拾取一次，但现在看来，它可能已经不再掉落，或者每个角色只有一次拾取机会。如果你成功获得此物品，请告诉我们。",
+		-- TODO: tw = "",
+	},
+});
+local LOOT_THE_BRUTE_AT_THE_BASE_OF_MORDUL_DESCRIPTION = createLocalizationString({
+	readable = "Loot the brute at the base of Mor'dul Tower.",
+	constant = "LOOT_THE_BRUTE_AT_THE_BASE_OF_MORDUL_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Loot the brute at the base of Mor'dul Tower.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "拾取莫尔杜塔底部的蛮兵掉落。",
+		-- TODO: tw = "",
+	},
+});
+local LOOT_THE_FALLING_BRUTE_HALFWAY_UP_MORDUL_TOWER_DESCRIPTION = createLocalizationString({
+	readable = "Loot the falling brute halfway up Mor'dul Tower.",
+	constant = "LOOT_THE_FALLING_BRUTE_HALFWAY_UP_MORDUL_TOWER_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Loot the falling brute halfway up Mor'dul Tower.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在莫尔杜塔半山腰拾取坠落蛮兵的掉落。",
+		-- TODO: tw = "",
+	},
+});
+local LOOT_THE_FALLING_BRUTE_AT_THE_TOP_OF_DESCRIPTION = createLocalizationString({
+	readable = "Loot the falling brute at the top of Mor'dul Tower.",
+	constant = "LOOT_THE_FALLING_BRUTE_AT_THE_TOP_OF_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Loot the falling brute at the top of Mor'dul Tower.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在莫尔杜塔顶部拾取坠落蛮兵的掉落。",
+		-- TODO: tw = "",
+	},
+});
+local LOOT_THE_COWERING_OGRE_AT_THE_TOP_OF_DESCRIPTION = createLocalizationString({
+	readable = "Loot the cowering ogre at the top of Mor'dul Tower.",
+	constant = "LOOT_THE_COWERING_OGRE_AT_THE_TOP_OF_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Loot the cowering ogre at the top of Mor'dul Tower.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在莫尔杜塔顶部拾取畏缩的食人魔掉落。",
+		-- TODO: tw = "",
+	},
+});
+local AT_THE_BOTTOM_OF_A_NEARBY_CAVE_DESCRIPTION = createLocalizationString({
+	readable = "At the bottom of a nearby cave.",
+	constant = "AT_THE_BOTTOM_OF_A_NEARBY_CAVE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "At the bottom of a nearby cave.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在附近一个洞穴的底部。",
+		-- TODO: tw = "",
+	},
+});
+local USE_THE_BOUND_TRAVELERS_SCROLL_TO_OBTAIN_SNOW_DESCRIPTION = createLocalizationString({
+	readable = "Use the Bound Traveler's Scroll to obtain Snow Hare's Foot. Must collect the Frostwolf...",
+	constant = "USE_THE_BOUND_TRAVELERS_SCROLL_TO_OBTAIN_SNOW_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Use the Bound Traveler's Scroll to obtain Snow Hare's Foot. Must collect the Frostwolf First-Fang from the Young Orc Woman to complete.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "使用受缚旅人的卷轴可获得雪兔之足。必须从年轻女兽人那里收集霜狼第一獠牙才能完成。",
+		-- TODO: tw = "",
+	},
+});
+local USE_THE_FROZEN_ENVELOPE_TO_OBTAIN_FROSTWOLF_FIRST_DESCRIPTION = createLocalizationString({
+	readable = "Use the Frozen Envelope to obtain Frostwolf First-Fang. Must collect the Snow Hare's Fo...",
+	constant = "USE_THE_FROZEN_ENVELOPE_TO_OBTAIN_FROSTWOLF_FIRST_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Use the Frozen Envelope to obtain Frostwolf First-Fang. Must collect the Snow Hare's Foot from the Young Orc Traveler to complete.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "使用冰冻信封可获得霜狼第一獠牙。必须从年轻兽人旅行者那里收集雪兔之足才能完成。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(DRAENOR, FROSTFIRE_RIDGE, {
 	lore = "Frostfire Ridge is a zone in north-western Draenor. It is home to the Frostwolf clan and the Thunderlord clan. The ogre stronghold-turned Horde capital, Bladespire Citadel is located here. When Draenor shattered and became Outland, Frostfire Ridge and Gorgrond were pressed together to become the Blade's Edge Mountains. Several recognizable landmarks in Blade's Edge Mountains can be found in Frostfire, such as the Circle of Blood and the rock spires jutting from the earth.",
 	icon = 1031536,
@@ -63,22 +461,22 @@ maproot(DRAENOR, FROSTFIRE_RIDGE, {
 			}},
 			groups = {
 				pet(1427, {	-- Frostfur Rat (PET!)
-					description = "Found all over Frostwall and in small groups around the zone. ",
+					description = FOUND_ALL_OVER_FROSTWALL_AND_IN_SMALL_GROUPS_DESCRIPTION,
 				}),
 				pet(1578, {	-- Frostshell Pincher (PET!)
 					coord = { 23.6, 64.4, FROSTFIRE_RIDGE },
-					description = "Found in a small area around this coord.",
+					description = FOUND_IN_A_SMALL_AREA_AROUND_THIS_COORD_DESCRIPTION,
 				}),
 				pet(1457, {	-- Icespine Hatchling (PET!)
 					coord = { 49.2,  58.0, FROSTFIRE_RIDGE },
-					description = "Found large area around this coord, north of the Horde Garrison.",
+					description = FOUND_LARGE_AREA_AROUND_THIS_COORD_NORTH_OF_DESCRIPTION,
 				}),
 				pet(1579, {	-- Ironclaw Scuttler (PET!)
 					coord = { 33.8, 41.6, FROSTFIRE_RIDGE },
-					description = "Found in a line along the right side of Bladespire Citadel.",
+					description = FOUND_IN_A_LINE_ALONG_THE_RIGHT_SIDE_DESCRIPTION,
 				}),
 				pet(1464, {	-- Twilight Wasp (PET!)
-					description = "Found in Frostwall and the north coast of Frostfire.",
+					description = FOUND_IN_FROSTWALL_AND_THE_NORTH_COAST_OF_DESCRIPTION,
 				}),
 			},
 		})),
@@ -673,7 +1071,7 @@ maproot(DRAENOR, FROSTFIRE_RIDGE, {
 				},
 			}),
 			q(33807, {	-- Free Our Brothers and Sisters
-				description = "Must be on |cFFFFD700Save Wolf Home|r to pick up this quest.",
+				description = MUST_BE_ON_SAVE_WOLF_HOME_TO_PICK_DESCRIPTION,
 				sourceQuest = 33527,	-- Last Steps
 				qgs = {
 					74507,	-- Wor'gol Defender
@@ -1521,14 +1919,14 @@ maproot(DRAENOR, FROSTFIRE_RIDGE, {
 				},
 			}),
 			q(36205, {	-- The Fractured Hammer
-				description = "Item that starts the Quest can be looted from almost any creature in Frostfire Ridge; however, Dorogg has a guaranteed drop chance.",
+				description = ITEM_THAT_STARTS_THE_QUEST_CAN_BE_LOOTED_DESCRIPTION,
 				qs = 114965,	-- Fractured Forge Hammer (QS!)
 				requireSkill = BLACKSMITHING,
 				races = HORDE_ONLY,
 				cr = 74254,	-- Dorogg the Ruthless
 			}),
 			q(37563, {	-- The Frostwolves Stand Ready
-				description = "You can only pick one of the three available followers. The other two can be purchased from Nalya Battlehorn in the Level 3 Garrison.",
+				description = YOU_CAN_ONLY_PICK_ONE_OF_THE_THREE_DESCRIPTION,
 				sourceQuest = 34124,	-- The Battle of Thunder Pass
 				qgs = {
 					76730,	-- Makar Stonebinder
@@ -1832,7 +2230,7 @@ maproot(DRAENOR, FROSTFIRE_RIDGE, {
 				},
 			}),
 			q(37291, {	-- Thunderlord Invasion
-				description = "This cannot be acquired with a Level 3 Garrison.",
+				description = THIS_CANNOT_BE_ACQUIRED_WITH_A_LEVEL_GARRISON_DESCRIPTION,
 				sourceQuests = {
 					36567,	-- Bigger is Better
 					32796,	-- To the Garrison
@@ -1933,7 +2331,7 @@ maproot(DRAENOR, FROSTFIRE_RIDGE, {
 				},
 			}),
 			q(33918, {	-- WANTED: Grondo's Bounty
-				description = "Granted automatically when you are near Grondo in The Cracking Plains.",
+				description = GRANTED_AUTOMATICALLY_WHEN_YOU_ARE_NEAR_GRONDO_IN_DESCRIPTION,
 				coord = { 54.4, 42.4, FROSTFIRE_RIDGE },
 				races = HORDE_ONLY,
 				groups = {
@@ -1962,7 +2360,7 @@ maproot(DRAENOR, FROSTFIRE_RIDGE, {
 				},
 			}),
 			warchiefscommand(q(49545, {	-- Warchief's Command: Frostfire Ridge!
-				description = "Currently no verified way to actually obtain this quest on a character which has established their Garrison.\n\nOther characters will be able to obtain this Quest from the Warboard after completion of 'The Home of the Frostwolves' (33868) if completing the Tanaan intro quests, or possibly from the Warboard during WoD Chromie Time.",
+				description = CURRENTLY_NO_VERIFIED_WAY_TO_ACTUALLY_OBTAIN_THIS_DESCRIPTION,
 				sourceQuest	= 33868,	-- The Home of the Frostwolves
 				timeline = { ADDED_7_3_5 },
 				races = HORDE_ONLY,
@@ -2429,7 +2827,7 @@ maproot(DRAENOR, FROSTFIRE_RIDGE, {
 				groups = { i(119365) },	-- Bloodied Tourniquet Belt
 			}),
 			n(72156, {	-- Borrok the Devourer
-				description = "Feed 10 ogres to him — defeat an ogre, it will kneel, click on it to throw it over your back (Druids must be in human form), and then walk into the feeding area. Repeat. Loot the Devourer's Gutstone afterwards.",
+				description = FEED_OGRES_TO_HIM_DEFEAT_AN_OGRE_IT_DESCRIPTION,
 				questID = 33511,
 				coord = { 62.6, 42.4, FROSTFIRE_RIDGE },
 				groups = {
@@ -2518,14 +2916,14 @@ maproot(DRAENOR, FROSTFIRE_RIDGE, {
 				groups = { i(111545) },	-- Smoldering Fist of Gorg'ak
 			}),
 			n(82536, {	-- Gorivax <Spawn of the Soulgrinder>
-				description = "You need to be on the quest \"Assault on Stonefury Cliffs\".",
+				description = YOU_NEED_TO_BE_ON_THE_QUEST_ASSAULT_DESCRIPTION,
 				questID = 37388,
 				isDaily = true,
 				coord = { 38.0, 14.0, FROSTFIRE_RIDGE },
 				groups = { i(119358) },	-- Voidmesh Cloth Wristwraps
 			}),
 			n(50992, {	-- Gorok
-				description = "Gorok has a respawn timer between 5-16 hours. Mount drop rate is 100% for all participants.",
+				description = GOROK_HAS_A_RESPAWN_TIMER_BETWEEN_HOURS_MOUNT_DESCRIPTION,
 				coords = {	-- **Coords unconfirmed, relied on wowhead**
 					{ 64.6, 52.0, FROSTFIRE_RIDGE },
 					{ 63.4, 79.6, FROSTFIRE_RIDGE },
@@ -2704,7 +3102,7 @@ maproot(DRAENOR, FROSTFIRE_RIDGE, {
 				groups = {
 					i(119409, {	-- Icebound Bloodmaul Spire
 						-- #if BEFORE 10.1.5
-						description = "There are reports that this drops from this rare. This rare is only lootable once, but it appears this may either not drop anymore, or you may only have the one chance per toon to loot it. Please let us know if you get this item to drop.",
+						description = THERE_ARE_REPORTS_THAT_THIS_DROPS_FROM_THIS_DESCRIPTION,
 						-- #endif
 						timeline = { ADDED_6_0_3, REMOVED_6_1_0 },
 					}),
@@ -2748,20 +3146,20 @@ maproot(DRAENOR, FROSTFIRE_RIDGE, {
 			n(74575, {	-- Bladespire Brute
 				questID = 33439,
 				coord = { 30.3, 50.6, FROSTFIRE_RIDGE },
-				description = "Loot the brute at the base of Mor'dul Tower.",
+				description = LOOT_THE_BRUTE_AT_THE_BASE_OF_MORDUL_DESCRIPTION,
 			}),
 			n(74924, {	-- Bladespire Brute
 				questID = 33440,
 				coord = { 30.6, 50.8, FROSTFIRE_RIDGE },
-				description = "Loot the falling brute halfway up Mor'dul Tower.",
+				description = LOOT_THE_FALLING_BRUTE_HALFWAY_UP_MORDUL_TOWER_DESCRIPTION,
 			}),
 			n(74918, {	-- Bladespire Brute
 				questID = 33497,
 				coord = { 30.5, 50.9, FROSTFIRE_RIDGE },
-				description = "Loot the falling brute at the top of Mor'dul Tower.",
+				description = LOOT_THE_FALLING_BRUTE_AT_THE_TOP_OF_DESCRIPTION,
 			}),
 			n(74574, {	-- Bladespire Primalist
-				description = "Loot the cowering ogre at the top of Mor'dul Tower.",
+				description = LOOT_THE_COWERING_OGRE_AT_THE_TOP_OF_DESCRIPTION,
 				questID = 33438,
 				coord = { 30.3, 51.1, FROSTFIRE_RIDGE },
 				groups = { i(107662) },	-- Primalist's Prismatic Pendant
@@ -2902,7 +3300,7 @@ maproot(DRAENOR, FROSTFIRE_RIDGE, {
 				coord = { 44.7, 64.8, 526 },	-- Bladespire Citadel
 			}),
 			o(230611, {	-- Pale Loot Sack
-				description = "At the bottom of a nearby cave.",
+				description = AT_THE_BOTTOM_OF_A_NEARBY_CAVE_DESCRIPTION,
 				questID = 34931,
 				coord = { 21.7, 50.8, FROSTFIRE_RIDGE },
 			}),
@@ -2981,13 +3379,13 @@ maproot(DRAENOR, FROSTFIRE_RIDGE, {
 				},
 			}),
 			n(75072, {	-- Young Orc Traveler
-				description = "Use the Bound Traveler's Scroll to obtain Snow Hare's Foot. Must collect the Frostwolf First-Fang from the Young Orc Woman to complete.",
+				description = USE_THE_BOUND_TRAVELERS_SCROLL_TO_OBTAIN_SNOW_DESCRIPTION,
 				questID = 33525,
 				coord = { 54.8, 35.4, FROSTFIRE_RIDGE },
 				groups = { i(112206) },	-- Talisman of Yearning Unfulfilled
 			}),
 			n(75081, {	-- Young Orc Woman
-				description = "Use the Frozen Envelope to obtain Frostwolf First-Fang. Must collect the Snow Hare's Foot from the Young Orc Traveler to complete.",
+				description = USE_THE_FROZEN_ENVELOPE_TO_OBTAIN_FROSTWOLF_FIRST_DESCRIPTION,
 				questID = 33525,
 				coord = { 63.4, 14.7, FROSTFIRE_RIDGE },
 				groups = { i(112206) },	-- Talisman of Yearning Unfulfilled

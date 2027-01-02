@@ -2,6 +2,80 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local USE_HEALING_SPELLS_BANDAGES_OR_ALGARI_HEALING_POTION_DESCRIPTION = createLocalizationString({
+	readable = "Use healing spells, bandages or Algari Healing Potion to heal 20 patients over 20 days....",
+	constant = "USE_HEALING_SPELLS_BANDAGES_OR_ALGARI_HEALING_POTION_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Use healing spells, bandages or Algari Healing Potion to heal 20 patients over 20 days. This does not have to be done on consecutive days.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在 20 个不同的日子里，每天使用治疗法术、绷带或阿加治疗药水治疗 1 名伤员。无需连续完成。",
+		-- TODO: tw = "",
+	},
+});
+local USE_THROWING_STONE_AT_THE_COORDINATES_TO_HIT_DESCRIPTION = createLocalizationString({
+	readable = "Use Throwing Stone at the 3 coordinates to hit nearby targets. Chat dialogs will indica...",
+	constant = "USE_THROWING_STONE_AT_THE_COORDINATES_TO_HIT_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Use Throwing Stone at the 3 coordinates to hit nearby targets. Chat dialogs will indicate success per target.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在3个坐标处使用投掷石块击中附近的目标。聊天对话会显示每个目标是否成功命中。",
+		-- TODO: tw = "",
+	},
+});
+local AVAILABLE_WHEN_LESSER_KEYFLAME_IS_ACTIVE_DESCRIPTION = createLocalizationString({
+	readable = "Available when Lesser Keyflame is active.",
+	constant = "AVAILABLE_WHEN_LESSER_KEYFLAME_IS_ACTIVE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Available when Lesser Keyflame is active.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在次级钥焰激活时可用。",
+		-- TODO: tw = "",
+	},
+});
+local AVAILABLE_WHEN_LIGHTS_BLOOMING_KEYFLAME_IS_ACTIVE_DESCRIPTION = createLocalizationString({
+	readable = "Available when Light's Blooming Keyflame is active.",
+	constant = "AVAILABLE_WHEN_LIGHTS_BLOOMING_KEYFLAME_IS_ACTIVE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Available when Light's Blooming Keyflame is active.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在圣光绽放钥焰激活时可用。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(KHAZ_ALGAR, HALLOWFALL, {
 	n(ACHIEVEMENTS, {
 		ach(40851),	-- Adventurer of Hallowfall (automated)
@@ -24,7 +98,7 @@ maproot(KHAZ_ALGAR, HALLOWFALL, {
 		}),
 		ach(40826),	-- Explore Hallowfall (automated)
 		ach(20594, {	-- Flamegard's Hope
-			description = "Use healing spells, bandages or Algari Healing Potion to heal 20 patients over 20 days. This does not have to be done on consecutive days.",
+			description = USE_HEALING_SPELLS_BANDAGES_OR_ALGARI_HEALING_POTION_DESCRIPTION,
 			coord = { 43.2, 51.8, HALLOWFALL },
 			crs = {
 				213306,	-- Injured Soldier
@@ -58,7 +132,7 @@ maproot(KHAZ_ALGAR, HALLOWFALL, {
 			iensemble(219105),	-- Sandy Quotidian Wear
 		}),
 		ach(40151, {	-- Mereldar Menace
-			description = "Use Throwing Stone at the 3 coordinates to hit nearby targets. Chat dialogs will indicate success per target.",
+			description = USE_THROWING_STONE_AT_THE_COORDINATES_TO_HIT_DESCRIPTION,
 			provider = { "o", 412066 },	-- Throwing Stone
 			coords = {
 				{ 41.9, 55.5, HALLOWFALL },	-- Throwing Stone
@@ -123,15 +197,15 @@ maproot(KHAZ_ALGAR, HALLOWFALL, {
 				coord = { 69.3, 43.7, HALLOWFALL },
 			}),
 			crit(69003, {	-- Nightclaw
-				description = "Available when Lesser Keyflame is active.",
+				description = AVAILABLE_WHEN_LESSER_KEYFLAME_IS_ACTIVE_DESCRIPTION,
 				coord = { 63.2, 29.3, HALLOWFALL },
 			}),
 			crit(69004, {	-- Purrlock
-				description = "Available when Light's Blooming Keyflame is active.",
+				description = AVAILABLE_WHEN_LIGHTS_BLOOMING_KEYFLAME_IS_ACTIVE_DESCRIPTION,
 				coord = { 63.8, 29.6, HALLOWFALL },
 			}),
 			crit(69005, {	-- Shadowpouncer
-				description = "Available when Light's Blooming Keyflame is active.",
+				description = AVAILABLE_WHEN_LIGHTS_BLOOMING_KEYFLAME_IS_ACTIVE_DESCRIPTION,
 				coord = { 63.3, 28.1, HALLOWFALL },
 			}),
 			crit(69006, {	-- Miral Murder-Mittens

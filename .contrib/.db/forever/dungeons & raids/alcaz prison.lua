@@ -1,6 +1,45 @@
 -----------------------------------------------------
 --  D U N G E O N S  &  R A I D S  M O D U L E    --
 -----------------------------------------------------
+
+-- Descriptions used by this file.
+local THIS_QUEST_IS_NOT_OFFERED_IF_THE_QUESTIONER_DESCRIPTION = createLocalizationString({
+	readable = "This quest is not offered if The Questioner is killed before it is picked up.",
+	constant = "THIS_QUEST_IS_NOT_OFFERED_IF_THE_QUESTIONER_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This quest is not offered if The Questioner is killed before it is picked up.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "如果在接取此任务前就杀死了审讯者，此任务将不会提供。",
+		-- TODO: tw = "",
+	},
+});
+local USE_THE_DISGUISE_THEN_TALK_TO_THE_GUARD_DESCRIPTION = createLocalizationString({
+	readable = "Use the disguise, then talk to the guard standing next to Archmage Tervosh at the top o...",
+	constant = "USE_THE_DISGUISE_THEN_TALK_TO_THE_GUARD_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Use the disguise, then talk to the guard standing next to Archmage Tervosh at the top of Jaina's tower and relieve him. Don't get too close to Jaina, she sees through the disguise.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "使用伪装，然后与吉安娜高塔顶端大法师特沃什身旁站着的卫兵交谈，接替他的岗位。不要离吉安娜太近，她能看穿伪装。",
+		-- TODO: tw = "",
+	},
+});
+
 instanceroot(2994, {	-- Alcaz Prison
 	-- Blizzard lists it for levels 48-53.
 	--lore = "",
@@ -218,7 +257,7 @@ instanceroot(2994, {	-- Alcaz Prison
 			}),
 			q(96335, {	-- The Man in the Iron Chains
 				-- TODO: Given by Mason Connery at the end of the dungeon (Sammy's Contributor Report, Nov 12); find his creatureID (Wowhead has two Mason Connery NPCs, 264770 and 264845, with no quests yet).
-				description = "This quest is not offered if The Questioner is killed before it is picked up.",
+				description = THIS_QUEST_IS_NOT_OFFERED_IF_THE_QUESTIONER_DESCRIPTION,
 				lvl = 48,
 				groups = {
 					objective(1, {	-- 0/1 Ornate Shackle Key
@@ -229,7 +268,7 @@ instanceroot(2994, {	-- Alcaz Prison
 			}),
 			q(95198, {	-- The Return of the King?
 				sourceQuest = 95196,	-- Watch Yer Back
-				description = "Use the disguise, then talk to the guard standing next to Archmage Tervosh at the top of Jaina's tower and relieve him. Don't get too close to Jaina, she sees through the disguise.",
+				description = USE_THE_DISGUISE_THEN_TALK_TO_THE_GUARD_DESCRIPTION,
 				qg = 260271,	-- Sully McCleary
 				qi = 269000,	-- SI:7 Disguise Kit (PQI!)
 				coord = { 63.4, 42.4, MAP.DUSTWALLOW_MARSH },

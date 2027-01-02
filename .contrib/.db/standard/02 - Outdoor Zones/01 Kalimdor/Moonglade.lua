@@ -2,6 +2,44 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local THIS_QUEST_IS_ONLY_AVAILABLE_DURING_THE_MOONKIN_DESCRIPTION = createLocalizationString({
+	readable = "This quest is only available during the Moonkin Festival event, on 12 November each yea...",
+	constant = "THIS_QUEST_IS_ONLY_AVAILABLE_DURING_THE_MOONKIN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This quest is only available during the Moonkin Festival event, on 12 November each year. The title granted by completing this quest is temporary.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "此任务仅在每年11月12日的枭兽节活动期间可用。完成此任务奖励的头衔是临时的。",
+		-- TODO: tw = "",
+	},
+});
+local REQUIRES_LEARN_THE_ARTISAN_RIDING_SKILL_DESCRIPTION = createLocalizationString({
+	readable = "Requires Learn the artisan riding skill (280%)",
+	constant = "REQUIRES_LEARN_THE_ARTISAN_RIDING_SKILL_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Requires Learn the artisan riding skill (280%)",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "需要学会专家级骑术（280%）",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(KALIMDOR, MOONGLADE, {
 	lore = "Moonglade is both home of the Cenarion Circle and a haven for all druids. It is an uncorrupted neutral zone, protected by mountains and shrouded in green light, without any hostile mobs or gathering resources. The main village of Nighthaven is maintained by the Cenarion Circle and features druid trainers and a rare robe vendor, Geenia Sunshadow, who sells items like Formal Dangui.",
 	icon = 135758,
@@ -355,7 +393,7 @@ maproot(KALIMDOR, MOONGLADE, {
 				isBreadcrumb = true,
 			}),
 			q(47430, {	-- Moonkin Monitoring (HOLIDAY/WORLD EVENT: Moonkin Festival)
-				description = "This quest is only available during the Moonkin Festival event, on 12 November each year. The title granted by completing this quest is temporary.",
+				description = THIS_QUEST_IS_ONLY_AVAILABLE_DURING_THE_MOONKIN_DESCRIPTION,
 				qg = 122134,	-- Makkaw <Moonkin Festival>
 				coord = { 45.4, 62.0, MOONGLADE },
 				timeline = { ADDED_7_2_5 },
@@ -374,7 +412,7 @@ maproot(KALIMDOR, MOONGLADE, {
 					ZANGARMARSH,
 				},
 				timeline = { ADDED_2_1_0, REMOVED_4_0_1 },
-				description = "Requires Learn the artisan riding skill (280%)",
+				description = REQUIRES_LEARN_THE_ARTISAN_RIDING_SKILL_DESCRIPTION,
 				classes = { DRUID },
 				lvl = 70,
 			})),

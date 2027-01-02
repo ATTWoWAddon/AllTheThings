@@ -1,6 +1,27 @@
 ---------------------------------------------------
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
+
+-- Descriptions used by this file.
+local CAN_ONLY_BE_BOUGHT_FROM_TRADE_SUPPLIERS_DESCRIPTION = createLocalizationString({
+	readable = "Can only be bought from Trade suppliers.",
+	constant = "CAN_ONLY_BE_BOUGHT_FROM_TRADE_SUPPLIERS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Can only be bought from Trade suppliers.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "只能从贸易供应商处购买。",
+		-- TODO: tw = "",
+	},
+});
+
 root(ROOTS.Zones, n(COMMON_VENDOR_ITEMS, {
 	filter(BAGS, {
 		i(39489, {	-- Scribe's Satchel
@@ -510,7 +531,7 @@ root(ROOTS.Zones, n(COMMON_VENDOR_ITEMS, {
 		i(85663, {	-- Herbalist's Spade
 			-- Danny Donkey: For some Blizzard reason Herbalism Suppliers does not sell this equipment.
 			collectible = false,
-			description = "Can only be bought from Trade suppliers.",
+			description = CAN_ONLY_BE_BOUGHT_FROM_TRADE_SUPPLIERS_DESCRIPTION,
 			timeline = { ADDED_5_0_4 },
 		}),
 		i(20815, {	-- Jeweler's Toolset/-Kit

@@ -2,6 +2,44 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local THIS_RARE_IS_AT_THE_VERY_TOP_OF_DESCRIPTION = createLocalizationString({
+	readable = "This rare is at the very top of the Ashvane encampment, not down by the ship.",
+	constant = "THIS_RARE_IS_AT_THE_VERY_TOP_OF_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This rare is at the very top of the Ashvane encampment, not down by the ship.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "这只稀有生物位于艾什凡营地的最顶端，不在下方的船边。",
+		-- TODO: tw = "",
+	},
+});
+local FEED_IT_SEASIDE_LEAFY_GREENS_MIX_TO_GET_DESCRIPTION = createLocalizationString({
+	readable = "Feed it Seaside Leafy Greens Mix to get the mount.",
+	constant = "FEED_IT_SEASIDE_LEAFY_GREENS_MIX_TO_GET_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Feed it Seaside Leafy Greens Mix to get the mount.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "喂它海滨绿叶蔬菜拌料以获得坐骑。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(ZANDALAR, VOLDUN, {
 	timeline = { ADDED_8_0_1 },
 	groups = {
@@ -82,7 +120,7 @@ maproot(ZANDALAR, VOLDUN, {
 				},
 			}),
 			n(124722, {	-- Commodore Calhoun
-				description = "This rare is at the very top of the Ashvane encampment, not down by the ship.",
+				description = THIS_RARE_IS_AT_THE_VERY_TOP_OF_DESCRIPTION,
 				questID = 50905,
 				coord = { 42.5, 92.1, VOLDUN },
 				groups = {
@@ -93,7 +131,7 @@ maproot(ZANDALAR, VOLDUN, {
 				},
 			}),
 			n(162681, {	-- Elusive Quickhoof
-				description = "Feed it Seaside Leafy Greens Mix to get the mount.",
+				description = FEED_IT_SEASIDE_LEAFY_GREENS_MIX_TO_GET_DESCRIPTION,
 				cost = { { "i", 161128, 1 } },	-- Seaside Leafy Greens
 				coords = {
 					{ 54.2, 51.0, VOLDUN },

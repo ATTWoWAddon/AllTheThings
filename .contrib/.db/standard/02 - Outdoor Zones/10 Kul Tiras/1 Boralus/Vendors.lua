@@ -75,10 +75,10 @@ maproot(KUL_TIRAS, timelineSelf({ timeline = { ADDED_8_0_1 } }, {
 						cost = { { "c", 1710, 100 } },	-- 100x Seaferer's Dubloon
 					}),
 					i(163616, {	-- Dented Coin (A)
-						description = "|CFFFF0000Turn in to Cyrus Crestfall in Boralus for Proudmoore Admiralty rep.|r",
+						description = [[~L.CFFFF0000TURN_IN_TO_CYRUS_CRESTFALL_IN_BORALUS_FOR_DESCRIPTION]],
 					}),
 					i(163614, {	-- Exotic Spices (A)
-						description = "|CFFFF0000Turn in to Xun Xun Sweetflower in Drustvar for Order of Embers rep.|r",
+						description = [[~L.CFFFF0000TURN_IN_TO_XUN_XUN_SWEETFLOWER_IN_DRUSTVAR_DESCRIPTION]],
 					}),
 					i(166461, {	-- Gnarlwood Waveboard (TOY!)
 						cost = { { "c", 1710, 300 } },	-- 300x Seaferer's Dubloon
@@ -116,7 +116,7 @@ maproot(KUL_TIRAS, timelineSelf({ timeline = { ADDED_8_0_1 } }, {
 						cost = { { "c", 1710, 35 } },	-- 35x Seaferer's Dubloon
 					}),
 					i(163615, {	-- Lost Sea Scroll (A)
-						description = "|CFFFF0000Turn in to Brother Pike in Stormsong Valley for Storm's Wake rep.|r",
+						description = [[~L.CFFFF0000TURN_IN_TO_BROTHER_PIKE_IN_STORMSONG_VALLEY_DESCRIPTION]],
 					}),
 					i(166749, {	-- Lyrics: Song of the Sea (CI!)
 						cost = { { "c", 1710, 25 } },	-- 25x Seaferer's Dubloon
@@ -131,7 +131,7 @@ maproot(KUL_TIRAS, timelineSelf({ timeline = { ADDED_8_0_1 } }, {
 						cost = { { "c", 1710, 1000 } },	-- 1,000x Seaferer's Dubloon
 					}),
 					i(166501, {	-- Soggy Page
-						description = "|CFFFF0000Turn in to Collector Kojo in Stormsong Valley (Alliance) or Zuldazar (Horde) for Tortollan Seekers rep.|r",
+						description = [[~L.CFFFF0000TURN_IN_TO_COLLECTOR_KOJO_IN_STORMSONG_VALLEY_DESCRIPTION]],
 						cost = { { "c", 1710, 100 } },	-- 100x Seaferer's Dubloon
 					}),
 				},
@@ -234,7 +234,7 @@ maproot(KUL_TIRAS, timelineSelf({ timeline = { ADDED_8_0_1 } }, {
 				groups = {
 					i(159959),	-- Nylon Thread
 					i(168029, {	-- Pattern: Synchronous Thread
-						description = "This recipe is for relearning the Synchronous Thread after you have completed the Tools of the Trade questline.",
+						description = [[~L.THIS_RECIPE_IS_FOR_RELEARNING_THE_SYNCHRONOUS_THREAD_DESCRIPTION]],
 						sourceQuests = {
 							53881,	-- Cut from the Same Cloth (Alliance)
 							53962,	-- Cut from the Same Cloth (Horde)
@@ -244,7 +244,7 @@ maproot(KUL_TIRAS, timelineSelf({ timeline = { ADDED_8_0_1 } }, {
 				},
 			}),
 			n(148024, {	-- Dodger <Pet Smuggler>
-				description = "To unlock this vendor, win PvP pet battles until the mission \"A Shady Message\" spawns. Complete the mission, and you'll be able to purchase items from the vendor. It could take 1, 10, 100 or 1,000 PvP pet battles before it spawns.",
+				description = [[~L.TO_UNLOCK_THIS_VENDOR_WIN_PVP_PET_BATTLES_DESCRIPTION]],
 				coord = { 68.9, 17.0, BORALUS },
 				races = ALLIANCE_ONLY,
 				groups = {
@@ -382,39 +382,39 @@ maproot(KUL_TIRAS, timelineSelf({ timeline = { ADDED_8_0_1 } }, {
 						sourceQuests = { 56499 },	-- Storming the Battlefields
 					})),
 					moh(10, i(168921, {	-- Azerite-Infused Timequartz [Rank 2]
-						description = "Requires completing the achievement |cffffff00Battlefield Brawler|r.\n",
+						description = [[~L.REQUIRES_COMPLETING_THE_ACHIEVEMENT_BATTLEFIELD_BRAWLER_DESCRIPTION]],
 					})),
 					moh(10, i(168922, {	-- Azerite-Fueled Timequartz [Rank 3]
-						description = "Requires completing the achievement |cffffff00Battlefield Tactician|r.\n",
+						description = [[~L.REQUIRES_COMPLETING_THE_ACHIEVEMENT_BATTLEFIELD_TACTICIAN_DESCRIPTION]],
 					})),
 					moh(25, i(168923, {	-- Unburdened Azerite Timequartz (Rank 4)
-						description = "Requires completing the achievement |cffffff00Battlefield Master|r.\n",
+						description = [[~L.REQUIRES_COMPLETING_THE_ACHIEVEMENT_BATTLEFIELD_MASTER_DESCRIPTION]],
 						u = REMOVED_FROM_GAME,
 					})),
 					moh(5, i(168442, {	-- Roiling Blood of the Vanquished (Rank 1)
 						sourceQuests = { 56499 },	-- Storming the Battlefields
 					})),
 					moh(25, i(168443, {	-- Agitated Blood of the Dominated [Rank 2]
-						description = "Requires completing the achievement |cffffff00Battlefield Brawler|r.\n",
+						description = [[~L.REQUIRES_COMPLETING_THE_ACHIEVEMENT_BATTLEFIELD_BRAWLER_DESCRIPTION]],
 					})),
 					moh(25, i(168444, {	-- Churning Blood of the Conquered [Rank 3]
-						description = "Requires completing the achievement |cffffff00Battlefield Tactician|r.\n",
+						description = [[~L.REQUIRES_COMPLETING_THE_ACHIEVEMENT_BATTLEFIELD_TACTICIAN_DESCRIPTION]],
 					})),
 					moh(25, i(168814, {	-- Animated Blood of the Decimated (Rank 4)
-						description = "Requires completing the achievement |cffffff00Battlefield Master|r.\n",
+						description = [[~L.REQUIRES_COMPLETING_THE_ACHIEVEMENT_BATTLEFIELD_MASTER_DESCRIPTION]],
 						u = REMOVED_FROM_GAME,
 					})),
 					moh(5, i(168578, {	-- Sphere of Suppressed Force (Rank 1)
 						sourceQuests = { 56499 },	-- Storming the Battlefields
 					})),
 					moh(10, i(168579, {	-- Sphere of Unrestrained Fury [Rank 2]
-						description = "Requires completing the achievement |cffffff00Battlefield Brawler|r.\n",
+						description = [[~L.REQUIRES_COMPLETING_THE_ACHIEVEMENT_BATTLEFIELD_BRAWLER_DESCRIPTION]],
 					})),
 					moh(25, i(168580, {	-- Sphere of Leeched Mobility [Rank 3]
-						description = "Requires completing the achievement |cffffff00Battlefield Tactician|r.\n",
+						description = [[~L.REQUIRES_COMPLETING_THE_ACHIEVEMENT_BATTLEFIELD_TACTICIAN_DESCRIPTION]],
 					})),
 					moh(25, i(168581, {	-- Sphere of Incandescent Neutralization (Rank 4)
-						description = "Requires completing the achievement |cffffff00Battlefield Master|r.\n",
+						description = [[~L.REQUIRES_COMPLETING_THE_ACHIEVEMENT_BATTLEFIELD_MASTER_DESCRIPTION]],
 						classes = TANKS,
 						u = REMOVED_FROM_GAME,
 					})),
@@ -671,18 +671,18 @@ maproot(KUL_TIRAS, timelineSelf({ timeline = { ADDED_8_0_1 } }, {
 				coord = { 71.7, 13.7, BORALUS },
 				groups = {
 					i(168623, {	-- Biconcavic Lens of the Focusing Iris (Rank 4)
-						description = "Requires completing the achievement |cffffff00Battle for Azeroth Keystone Master|r.\n",
+						description = [[~L.REQUIRES_COMPLETING_THE_ACHIEVEMENT_BATTLE_FOR_AZEROTH_KEYSTONE_DESCRIPTION]],
 						cost = { { "c", 1718, 800 } },	-- 800x Titan Residuum
 						u = REMOVED_FROM_GAME,
 					}),
 					i(168560, {	-- Fetish of the Gilded Catacombs (Rank 4)
-						description = "Requires completing the achievement |cffffff00Battle for Azeroth Keystone Master|r.\n",
+						description = [[~L.REQUIRES_COMPLETING_THE_ACHIEVEMENT_BATTLE_FOR_AZEROTH_KEYSTONE_DESCRIPTION]],
 						cost = { { "c", 1718, 800 } },	-- 800x Titan Residuum
 						classes = TANKS,
 						u = REMOVED_FROM_GAME,
 					}),
 					i(168927, {	-- Seed of Vibrant Blooms (Rank 4)
-						description = "Requires completing the achievement |cffffff00Battle for Azeroth Keystone Master|r.\n",
+						description = [[~L.REQUIRES_COMPLETING_THE_ACHIEVEMENT_BATTLE_FOR_AZEROTH_KEYSTONE_DESCRIPTION]],
 						cost = { { "c", 1718, 800 } },	-- 800x Titan Residuum
 						classes = HEALERS,
 						u = REMOVED_FROM_GAME,

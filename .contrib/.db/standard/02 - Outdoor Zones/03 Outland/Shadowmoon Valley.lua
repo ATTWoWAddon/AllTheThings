@@ -2,6 +2,116 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local FOUND_AROUND_THE_HAND_OF_GULDAN_IN_OLD_DESCRIPTION = createLocalizationString({
+	readable = "Found around the Hand of Gul'dan in old Shadowmoon Valley and fel areas in Tanaan.",
+	constant = "FOUND_AROUND_THE_HAND_OF_GULDAN_IN_OLD_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Found around the Hand of Gul'dan in old Shadowmoon Valley and fel areas in Tanaan.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "分布在旧影月谷的古尔丹之手附近，以及塔纳安丛林的邪能区域。",
+		-- TODO: tw = "",
+	},
+});
+local USE_YOUR_WILDHAMMER_FLARE_GUN_TO_SUMMON_THE_DESCRIPTION = createLocalizationString({
+	readable = "Use your Wildhammer Flare Gun to summon the questgiver anywhere on the Path of Conquest.",
+	constant = "USE_YOUR_WILDHAMMER_FLARE_GUN_TO_SUMMON_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Use your Wildhammer Flare Gun to summon the questgiver anywhere on the Path of Conquest.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在征服之路上的任意位置使用蛮锤信号弹枪，即可召唤任务发布者。",
+		-- TODO: tw = "",
+	},
+});
+local USE_YOUR_KORKRON_FLARE_GUN_TO_SUMMON_THE_DESCRIPTION = createLocalizationString({
+	readable = "Use your Kor'kron Flare Gun to summon the questgiver anywhere on the Path of Conquest.",
+	constant = "USE_YOUR_KORKRON_FLARE_GUN_TO_SUMMON_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Use your Kor'kron Flare Gun to summon the questgiver anywhere on the Path of Conquest.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在征服之路上的任意位置使用库卡隆信号弹枪，即可召唤任务发布者。",
+		-- TODO: tw = "",
+	},
+});
+local THE_RIDERS_TRAVEL_ALONG_THE_ROAD_COUNTER_CLOCKWISE_DESCRIPTION = createLocalizationString({
+	readable = "The riders travel along the road counter clockwise, so travel clockwise to encounter th...",
+	constant = "THE_RIDERS_TRAVEL_ALONG_THE_ROAD_COUNTER_CLOCKWISE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "The riders travel along the road counter clockwise, so travel clockwise to encounter them more quickly.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "骑手沿道路逆时针行进，因此顺时针前进能更快遇到他们。",
+		-- TODO: tw = "",
+	},
+});
+local QUESTGIVER_ONLY_BECOMES_INTERACTABLE_AFTER_YOU_KILL_KEEPER_DESCRIPTION = createLocalizationString({
+	readable = "Questgiver only becomes interactable after you kill Keeper of the Cistern at the back o...",
+	constant = "QUESTGIVER_ONLY_BECOMES_INTERACTABLE_AFTER_YOU_KILL_KEEPER_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Questgiver only becomes interactable after you kill Keeper of the Cistern at the back of the cave.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "只有在杀死洞穴深处的蓄水池看守者后，才能与任务发布者互动。",
+		-- TODO: tw = "",
+	},
+});
+local LOOT_THE_WARDENS_SCROLL_CASE_INSIDE_THE_WARDENS_DESCRIPTION = createLocalizationString({
+	readable = "Loot the Warden's Scroll Case inside the Warden's Cage (underground).",
+	constant = "LOOT_THE_WARDENS_SCROLL_CASE_INSIDE_THE_WARDENS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Loot the Warden's Scroll Case inside the Warden's Cage (underground).",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在守望者牢笼内（地下）拾取守望者的卷轴匣。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 	m(SHADOWMOON_VALLEY, {
 		lore = "Shadowmoon Valley is a fel-infused zone intended for level 25-30 players in southeastern Outland. Illidan Stormrage resides there in the Black Temple, as well as Maiev Shadowsong, held captive there by the Broken. There are several elite areas that document the destruction of the Burning Legion, as well as Illidan's methods of training demon hunters.",
@@ -64,7 +174,7 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 				}},
 				groups = {
 					pet(519, {	-- Fel Flame (PET!)
-						description = "Found around the Hand of Gul'dan in old Shadowmoon Valley and fel areas in Tanaan.",
+						description = FOUND_AROUND_THE_HAND_OF_GULDAN_IN_OLD_DESCRIPTION,
 					}),
 				},
 			}),
@@ -531,7 +641,7 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					},
 				},
 				q(10774, {	-- Blood Elf + Giant = ???
-					description = "Use your Wildhammer Flare Gun to summon the questgiver anywhere on the Path of Conquest.",
+					description = USE_YOUR_WILDHAMMER_FLARE_GUN_TO_SUMMON_THE_DESCRIPTION,
 					sourceQuest = 10773,	-- Breaching the Path
 					qg = 22059,	-- Wildhammer Gryphon Rider
 					qi = 31310,	-- Wildhammer Flare Gun (Provided)
@@ -560,7 +670,7 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					lvl = lvlsquish(68, 68, 25),
 				}),
 				q(10773, {	-- Breaching the Path (A)
-					description = "Use your Wildhammer Flare Gun to summon the questgiver anywhere on the Path of Conquest.",
+					description = USE_YOUR_WILDHAMMER_FLARE_GUN_TO_SUMMON_THE_DESCRIPTION,
 					sourceQuest = 10772,	-- The Path of Conquest (A)
 					qg = 22059,	-- Wildhammer Gryphon Rider
 					qi = 31310,	-- Wildhammer Flare Gun (Provided)
@@ -579,7 +689,7 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					},
 				}),
 				q(10751, {	-- Breaching the Path (H)
-					description = "Use your Kor'kron Flare Gun to summon the questgiver anywhere on the Path of Conquest.",
+					description = USE_YOUR_KORKRON_FLARE_GUN_TO_SUMMON_THE_DESCRIPTION,
 					sourceQuest = 10750,	-- The Path of Conquest (H)
 					qg = 21998,	-- Kor'kron Wind Rider
 					qi = 31108,	-- Kor'kron Flare Gun (Provided)
@@ -682,14 +792,14 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 				}),
 				{	-- Dissension Amongst the Ranks...
 					allianceQuestData = q(10776, {	-- Dissension Amongst the Ranks... (A)
-						description = "Use your Wildhammer Flare Gun to summon the questgiver anywhere on the Path of Conquest.",
+						description = USE_YOUR_WILDHAMMER_FLARE_GUN_TO_SUMMON_THE_DESCRIPTION,
 						sourceQuest = 10775,	-- Tabards of the Illidari (A)
 						qg = 22059,	-- Wildhammer Gryphon Rider
 						qi = 31310,	-- Wildhammer Flare Gun (Provided)
 						coord = { 52.4, 68.4, SHADOWMOON_VALLEY },
 					}),
 					hordeQuestData = q(10769, {	-- Dissension Amongst the Ranks... (H)
-						description = "Use your Kor'kron Flare Gun to summon the questgiver anywhere on the Path of Conquest.",
+						description = USE_YOUR_KORKRON_FLARE_GUN_TO_SUMMON_THE_DESCRIPTION,
 						sourceQuest = 10768,	-- Tabards of the Illidari (H)
 						qg = 21998,	-- Kor'kron Wind Rider
 						qi = 31108,	-- Kor'kron Flare Gun (Provided)
@@ -760,7 +870,7 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					groups = {
 						objective(1, {	-- 0/1 Gorefiend's Truncheon
 							provider = { "i", 30800 },	-- Gorefiend's Truncheon
-							description = "The riders travel along the road counter clockwise, so travel clockwise to encounter them more quickly.",
+							description = THE_RIDERS_TRAVEL_ALONG_THE_ROAD_COUNTER_CLOCKWISE_DESCRIPTION,
 							coord = { 55.4, 57.2, SHADOWMOON_VALLEY },
 							cr = 21784,	-- Ghostrider of Karabor
 						}),
@@ -818,7 +928,7 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					},
 				}),
 				q(10451, {	-- Escape from Coilskar Cistern
-					description = "Questgiver only becomes interactable after you kill Keeper of the Cistern at the back of the cave.",
+					description = QUESTGIVER_ONLY_BECOMES_INTERACTABLE_AFTER_YOU_KILL_KEEPER_DESCRIPTION,
 					qg = 21027,	-- Earthmender Wilda
 					coord = { 52.1, 18.8, SHADOWMOON_VALLEY },
 					lvl = lvlsquish(68, 68, 25),
@@ -1425,14 +1535,14 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 				}),
 				{	-- Tabards of the Illidari
 					allianceQuestData = q(10775, {	-- Tabards of the Illidari (A)
-						description = "Use your Wildhammer Flare Gun to summon the questgiver anywhere on the Path of Conquest.",
+						description = USE_YOUR_WILDHAMMER_FLARE_GUN_TO_SUMMON_THE_DESCRIPTION,
 						sourceQuest = 10774,	-- Blood Elf + Giant = ???
 						qg = 22059,	-- Wildhammer Gryphon Rider
 						qi = 31310,	-- Wildhammer Flare Gun (Provided)
 						coord = { 52.4, 68.4, SHADOWMOON_VALLEY },
 					}),
 					hordeQuestData = q(10768, {	-- Tabards of the Illidari (H)
-						description = "Use your Kor'kron Flare Gun to summon the questgiver anywhere on the Path of Conquest.",
+						description = USE_YOUR_KORKRON_FLARE_GUN_TO_SUMMON_THE_DESCRIPTION,
 						sourceQuest = 10765,	-- When Worlds Collide
 						qg = 21998,	-- Kor'kron Wind Rider
 						qi = 31108,	-- Kor'kron Flare Gun (Provided)
@@ -2307,7 +2417,7 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					},
 				}),
 				q(10765, {	-- When Worlds Collide...
-					description = "Use your Kor'kron Flare Gun to summon the questgiver anywhere on the Path of Conquest.",
+					description = USE_YOUR_KORKRON_FLARE_GUN_TO_SUMMON_THE_DESCRIPTION,
 					sourceQuest = 10751,	-- Breaching the Path (H)
 					qg = 21998,	-- Kor'kron Wind Rider
 					qi = 31108,	-- Kor'kron Flare Gun (Provided)
@@ -2714,7 +2824,7 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 			}),
 			n(TREASURES, {
 				o(240622, {	-- Warden's Scroll Case
-					description = "Loot the Warden's Scroll Case inside the Warden's Cage (underground).",
+					description = LOOT_THE_WARDENS_SCROLL_CASE_INSIDE_THE_WARDENS_DESCRIPTION,
 					coord = { 57.3, 47.1, SHADOWMOON_VALLEY },
 					modelScale = .5,
 					timeline = { ADDED_6_1_0 },

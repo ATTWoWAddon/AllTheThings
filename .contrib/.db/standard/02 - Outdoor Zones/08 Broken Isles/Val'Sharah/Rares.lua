@@ -1,6 +1,63 @@
 ---------------------------------------------------
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
+
+-- Descriptions used by this file.
+local THIS_PART_OF_THE_ADVENTURER_OF_VALSHARAH_ACHIEVEMENT_DESCRIPTION = createLocalizationString({
+	readable = "This part of the 'Adventurer of Val'sharah' achievement doesn't involve killing a rare,...",
+	constant = "THIS_PART_OF_THE_ADVENTURER_OF_VALSHARAH_ACHIEVEMENT_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This part of the 'Adventurer of Val'sharah' achievement doesn't involve killing a rare, but stealing an NPC's treasure. The treasure chest is on the second floor of the building and can be found directly across the room from Antydas, hidden next to the sink. Enjoy your foray into larceny!",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "这一部分“瓦尔莎拉冒险家”成就并不需要击杀稀有怪物，而是要偷走一名非玩家角色的宝藏。宝箱藏在二楼同一房间里，安提达斯正对面的水槽旁边。祝你这次偷盗之旅愉快！",
+		-- TODO: tw = "",
+	},
+});
+local REVIVE_ELINDYA_FEATHERLIGHT_FOLLOW_HER_TO_SWIFTFLIGHT_AND_DESCRIPTION = createLocalizationString({
+	readable = "Revive Elindya Featherlight, follow her to Swiftflight and Skul'vrax will spawn.",
+	constant = "REVIVE_ELINDYA_FEATHERLIGHT_FOLLOW_HER_TO_SWIFTFLIGHT_AND_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Revive Elindya Featherlight, follow her to Swiftflight and Skul'vrax will spawn.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "复活艾琳迪亚·轻羽，跟随她前往迅风处，斯库尔弗拉克斯就会刷新。",
+		-- TODO: tw = "",
+	},
+});
+local CLICK_ON_THERYSSIAS_NAMEPLATE_ON_THE_GRAVESTONE_DESCRIPTION = createLocalizationString({
+	readable = "Click on Theryssia's nameplate on the gravestone.",
+	constant = "CLICK_ON_THERYSSIAS_NAMEPLATE_ON_THE_GRAVESTONE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Click on Theryssia's nameplate on the gravestone.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "点击墓碑上瑟瑞西娅的姓名板。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(BROKEN_ISLES, VALSHARAH, {
 	timeline = { ADDED_7_0_3_LAUNCH },
 	groups = {
@@ -8,7 +65,7 @@ maproot(BROKEN_ISLES, VALSHARAH, {
 			isDaily = true,
 		}, {
 			n(93758, {	-- Antydas Nightcaller
-				description = "This part of the 'Adventurer of Val'sharah' achievement doesn't involve killing a rare, but stealing an NPC's treasure. The treasure chest is on the second floor of the building and can be found directly across the room from Antydas, hidden next to the sink. Enjoy your foray into larceny!",
+				description = THIS_PART_OF_THE_ADVENTURER_OF_VALSHARAH_ACHIEVEMENT_DESCRIPTION,
 				coord = { 64.5, 85.3, VALSHARAH },
 				questID = 38903,
 				isDaily = IGNORED_VALUE,
@@ -36,7 +93,7 @@ maproot(BROKEN_ISLES, VALSHARAH, {
 				},
 			}),
 			n(92334, {	-- Elindya Featherlight (Skul'vrax)
-				description = "Revive Elindya Featherlight, follow her to Swiftflight and Skul'vrax will spawn.",
+				description = REVIVE_ELINDYA_FEATHERLIGHT_FOLLOW_HER_TO_SWIFTFLIGHT_AND_DESCRIPTION,
 				crs = { 93654 },	-- Skul'vrax
 				coord = { 60.4, 90.7, VALSHARAH },
 				questID = 38887,
@@ -116,7 +173,7 @@ maproot(BROKEN_ISLES, VALSHARAH, {
 				},
 			}),
 			n(92423, {	-- Theryssia
-				description = "Click on Theryssia's nameplate on the gravestone.",
+				description = CLICK_ON_THERYSSIAS_NAMEPLATE_ON_THE_GRAVESTONE_DESCRIPTION,
 				coord = { 38.0, 52.8, VALSHARAH },
 				questID = 38772,
 				isDaily = IGNORED_VALUE,

@@ -2,10 +2,210 @@
 --      E X P A N S I O N   F E A T U R E S    M O D U L E       --
 -------------------------------------------------------------------
 
+-- Descriptions used by this file.
+local THESE_ARE_THE_RANDOM_REWARDS_YOU_CAN_RECEIVE_DESCRIPTION = createLocalizationString({
+	readable = "These are the random rewards you can receive by completing an Island Expedition or by p...",
+	constant = "THESE_ARE_THE_RANDOM_REWARDS_YOU_CAN_RECEIVE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "These are the random rewards you can receive by completing an Island Expedition or by purchasing the salvage boxes from vendors. It is estimated that winning will give you a higher chance to receive a reward.\n\nIf you receive something not listed here, please screenshot and submit it to our Discord.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "这些是完成海岛探险或从商人处购买打捞箱时可能获得的随机奖励。据估计，获胜会提高获得奖励的几率。\n\n如果你获得了此处未列出的物品，请截图并提交到我们的Discord。",
+		-- TODO: tw = "",
+	},
+});
+local CONTAINS_ROUGHLY_DUBLOONS_MORE_IF_YOU_HAVE_THE_DESCRIPTION = createLocalizationString({
+	readable = "Contains roughly 1-4 dubloons, more if you have the research.",
+	constant = "CONTAINS_ROUGHLY_DUBLOONS_MORE_IF_YOU_HAVE_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Contains roughly 1-4 dubloons, more if you have the research.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "大约包含1-4枚达布隆，如果你拥有相关研究则更多。",
+		-- TODO: tw = "",
+	},
+});
+local CONTAINS_ROUGHLY_DUBLOONS_MORE_IF_YOU_HAVE_THE_88C2B_DESCRIPTION = createLocalizationString({
+	readable = "Contains roughly 5-8 dubloons, more if you have the research.",
+	constant = "CONTAINS_ROUGHLY_DUBLOONS_MORE_IF_YOU_HAVE_THE_88C2B_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Contains roughly 5-8 dubloons, more if you have the research.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "大约包含5-8枚达布隆，如果你拥有相关研究则更多。",
+		-- TODO: tw = "",
+	},
+});
+local CONTAINS_ROUGHLY_DUBLOONS_MORE_IF_YOU_HAVE_THE_1AD7E_DESCRIPTION = createLocalizationString({
+	readable = "Contains roughly 9-12 dubloons, more if you have the research.",
+	constant = "CONTAINS_ROUGHLY_DUBLOONS_MORE_IF_YOU_HAVE_THE_1AD7E_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Contains roughly 9-12 dubloons, more if you have the research.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "大约包含9-12枚达布隆，如果你拥有相关研究则更多。",
+		-- TODO: tw = "",
+	},
+});
+local CFFFF0000TURN_IN_TO_MAGNI_BRONZEBEARD_IN_SILITHUS_FOR_DESCRIPTION = createLocalizationString({
+	readable = "|CFFFF0000Turn in to Magni Bronzebeard in Silithus for Champions of Azeroth rep.",
+	constant = "CFFFF0000TURN_IN_TO_MAGNI_BRONZEBEARD_IN_SILITHUS_FOR_DESCRIPTION",
+	export = true,
+	text = {
+		en = "|CFFFF0000Turn in to Magni Bronzebeard in Silithus for Champions of Azeroth rep.|r",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "|CFFFF0000交给希利苏斯的麦格尼·铜须以提升艾泽拉斯勇士声望。|r",
+		-- TODO: tw = "",
+	},
+});
+local CFFFF0000TURN_IN_TO_KRAGWA_THE_HUGE_IN_NAZMIR_DESCRIPTION = createLocalizationString({
+	readable = "|CFFFF0000Turn in to Krag'wa the Huge in Nazmir for Talanji's Expedition rep.",
+	constant = "CFFFF0000TURN_IN_TO_KRAGWA_THE_HUGE_IN_NAZMIR_DESCRIPTION",
+	export = true,
+	text = {
+		en = "|CFFFF0000Turn in to Krag'wa the Huge in Nazmir for Talanji's Expedition rep.|r",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "|CFFFF0000交给纳兹米尔的巨型神灵克拉格瓦以提升塔兰吉远征队声望。|r",
+		-- TODO: tw = "",
+	},
+});
+local CFFFF0000TURN_IN_TO_JANI_IN_DAZARALOR_FOR_ZANDALARI_DESCRIPTION = createLocalizationString({
+	readable = "|CFFFF0000Turn in to Jani in Dazar'alor for Zandalari Empire rep.",
+	constant = "CFFFF0000TURN_IN_TO_JANI_IN_DAZARALOR_FOR_ZANDALARI_DESCRIPTION",
+	export = true,
+	text = {
+		en = "|CFFFF0000Turn in to Jani in Dazar'alor for Zandalari Empire rep.|r",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "|CFFFF0000交给达萨罗的加尼以提升赞达拉帝国声望。|r",
+		-- TODO: tw = "",
+	},
+});
+local CFFFF0000TURN_IN_TO_VINDICATOR_JAELAANA_IN_BORALUS_FOR_DESCRIPTION = createLocalizationString({
+	readable = "|CFFFF0000Turn in to Vindicator Jaelaana in Boralus for 7th Legion rep.",
+	constant = "CFFFF0000TURN_IN_TO_VINDICATOR_JAELAANA_IN_BORALUS_FOR_DESCRIPTION",
+	export = true,
+	text = {
+		en = "|CFFFF0000Turn in to Vindicator Jaelaana in Boralus for 7th Legion rep.|r",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "|CFFFF0000交给博拉勒斯的守备官耶拉娜以提升第7军团声望。|r",
+		-- TODO: tw = "",
+	},
+});
+local CFFFF0000TURN_IN_TO_RANSA_GREYFEATHER_IN_ZULDAZAR_FOR_DESCRIPTION = createLocalizationString({
+	readable = "|CFFFF0000Turn in to Ransa Greyfeather in Zuldazar for Honorbound rep.",
+	constant = "CFFFF0000TURN_IN_TO_RANSA_GREYFEATHER_IN_ZULDAZAR_FOR_DESCRIPTION",
+	export = true,
+	text = {
+		en = "|CFFFF0000Turn in to Ransa Greyfeather in Zuldazar for Honorbound rep.|r",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "|CFFFF0000交给祖达萨的兰莎·灰羽以提升荣耀战团声望。|r",
+		-- TODO: tw = "",
+	},
+});
+local CFFFF0000TURN_IN_TO_HOARDER_JENA_IN_VOLDUN_FOR_DESCRIPTION = createLocalizationString({
+	readable = "|CFFFF0000Turn in to Hoarder Jena in Vol'dun for Voldunai rep.",
+	constant = "CFFFF0000TURN_IN_TO_HOARDER_JENA_IN_VOLDUN_FOR_DESCRIPTION",
+	export = true,
+	text = {
+		en = "|CFFFF0000Turn in to Hoarder Jena in Vol'dun for Voldunai rep.|r",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "|CFFFF0000交给沃顿的囤宝者杰娜以提升沃顿奈声望。|r",
+		-- TODO: tw = "",
+	},
+});
+local CAN_BE_TURNED_IN_AT_OLD_OR_NEW_DESCRIPTION = createLocalizationString({
+	readable = "Can be turned in at old or new Silithus.",
+	constant = "CAN_BE_TURNED_IN_AT_OLD_OR_NEW_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Can be turned in at old or new Silithus.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "可以在旧希利苏斯或新希利苏斯上交。",
+		-- TODO: tw = "",
+	},
+});
+
 root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 	n(ISLAND_EXPEDITIONS, {
 		n(SCENARIO_COMPLETION, {
-			description = "These are the random rewards you can receive by completing an Island Expedition or by purchasing the salvage boxes from vendors. It is estimated that winning will give you a higher chance to receive a reward.\n\nIf you receive something not listed here, please screenshot and submit it to our Discord.",
+			description = THESE_ARE_THE_RANDOM_REWARDS_YOU_CAN_RECEIVE_DESCRIPTION,
 			groups = bubbleDown({modID = 0}, {
 				i(173950, {	-- Crestfall Salvage
 					modID = 14,
@@ -643,31 +843,31 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 				}),
 				filter(MISC, {
 					i(163611, {	-- Seafarer's Coin Pouch
-						description = "Contains roughly 1-4 dubloons, more if you have the research.",
+						description = CONTAINS_ROUGHLY_DUBLOONS_MORE_IF_YOU_HAVE_THE_DESCRIPTION,
 						groups = {
 							currency(1710),	-- Seafarer's Dubloon
 						},
 					}),
 					i(163612, {	-- Wayfinder's Satchel
-						description = "Contains roughly 5-8 dubloons, more if you have the research.",
+						description = CONTAINS_ROUGHLY_DUBLOONS_MORE_IF_YOU_HAVE_THE_88C2B_DESCRIPTION,
 						groups = {
 							currency(1710),	-- Seafarer's Dubloon
 						},
 					}),
 					i(163613, {	-- Sack of Plunder
-						description = "Contains roughly 9-12 dubloons, more if you have the research.",
+						description = CONTAINS_ROUGHLY_DUBLOONS_MORE_IF_YOU_HAVE_THE_1AD7E_DESCRIPTION,
 						groups = {
 							currency(1710),	-- Seafarer's Dubloon
 						},
 					}),
 					i(163217, {	-- Azeroth's Tear [Both]
-						description = "|CFFFF0000Turn in to Magni Bronzebeard in Silithus for Champions of Azeroth rep.|r",
+						description = CFFFF0000TURN_IN_TO_MAGNI_BRONZEBEARD_IN_SILITHUS_FOR_DESCRIPTION,
 					}),
 					i(163616, {	-- Dented Coin (A)
-						description = "|CFFFF0000Turn in to Cyrus Crestfall in Boralus for Proudmoore Admiralty rep.|r",
+						description = [[~L.CFFFF0000TURN_IN_TO_CYRUS_CRESTFALL_IN_BORALUS_FOR_DESCRIPTION]],
 					}),
 					i(163614, {	-- Exotic Spices (A)
-						description = "|CFFFF0000Turn in to Xun Xun Sweetflower in Drustvar for Order of Embers rep.|r",
+						description = [[~L.CFFFF0000TURN_IN_TO_XUN_XUN_SWEETFLOWER_IN_DRUSTVAR_DESCRIPTION]],
 					}),
 					i(173947, {	-- Glittering Abyssal Conch (A)
 						timeline = { ADDED_8_3_0 },
@@ -676,25 +876,25 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 						timeline = { ADDED_8_3_0 },
 					}),
 					i(163619, {	-- Golden Beetle (H)
-						description = "|CFFFF0000Turn in to Krag'wa the Huge in Nazmir for Talanji's Expedition rep.|r",
+						description = CFFFF0000TURN_IN_TO_KRAGWA_THE_HUGE_IN_NAZMIR_DESCRIPTION,
 					}),
 					i(163620, {	-- Island Flotsam (H)
-						description = "|CFFFF0000Turn in to Jani in Dazar'alor for Zandalari Empire rep.|r",
+						description = CFFFF0000TURN_IN_TO_JANI_IN_DAZARALOR_FOR_ZANDALARI_DESCRIPTION,
 					}),
 					i(163615, {	-- Lost Sea Scroll (A)
-						description = "|CFFFF0000Turn in to Brother Pike in Stormsong Valley for Storm's Wake rep.|r",
+						description = [[~L.CFFFF0000TURN_IN_TO_BROTHER_PIKE_IN_STORMSONG_VALLEY_DESCRIPTION]],
 					}),
 					i(163617, {	-- Rusted Alliance Insignia (A)
-						description = "|CFFFF0000Turn in to Vindicator Jaelaana in Boralus for 7th Legion rep.|r",
+						description = CFFFF0000TURN_IN_TO_VINDICATOR_JAELAANA_IN_BORALUS_FOR_DESCRIPTION,
 					}),
 					i(163621, {	-- Rusted Horde Insignia (H)
-						description = "|CFFFF0000Turn in to Ransa Greyfeather in Zuldazar for Honorbound rep.|r",
+						description = CFFFF0000TURN_IN_TO_RANSA_GREYFEATHER_IN_ZULDAZAR_FOR_DESCRIPTION,
 					}),
 					i(163618, {	-- Shimmering Shell (H)
-						description = "|CFFFF0000Turn in to Hoarder Jena in Vol'dun for Voldunai rep.|r",
+						description = CFFFF0000TURN_IN_TO_HOARDER_JENA_IN_VOLDUN_FOR_DESCRIPTION,
 					}),
 					i(166501, {	-- Soggy Page
-						description = "|CFFFF0000Turn in to Collector Kojo in Stormsong Valley (Alliance) or Zuldazar (Horde) for Tortollan Seekers rep.|r",
+						description = [[~L.CFFFF0000TURN_IN_TO_COLLECTOR_KOJO_IN_STORMSONG_VALLEY_DESCRIPTION]],
 					}),
 					i(173736),	-- Layered Information Kernel of E-steam
 					i(174521),	-- Transferable Kernel of E-steam
@@ -720,7 +920,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 					}),
 					i(163488),	-- Weathered Pamphlet
 					i(163487, {	-- Wriggling Mass
-						description = "Can be turned in at old or new Silithus.",
+						description = CAN_BE_TURNED_IN_AT_OLD_OR_NEW_DESCRIPTION,
 					}),
 				}),
 				filter(MOUNTS, {

@@ -2,6 +2,134 @@
 --   D U N G E O N S  &  R A I D S  M O D U L E    --
 -----------------------------------------------------
 
+-- Descriptions used by this file.
+local TBC_THIS_IS_A_NEW_DUNGEON_ADDED_IN_DESCRIPTION = createLocalizationString({
+	readable = "[TBC] This is a new dungeon added in SoD Phase 7. The current loot table is not accurat...",
+	constant = "TBC_THIS_IS_A_NEW_DUNGEON_ADDED_IN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "[TBC] \nThis is a new dungeon added in SoD Phase 7.\nThe current loot table is not accurate. If you get items not in the boss drop, please report it in Discord #classic-errors.\n\nNOTE: Kharon drop all rewards, please do not report any that are known to be dropped by other bosses but not by Kharon.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "[TBC] \n这是探索赛季第7阶段新增的地下城。\n当前掉落表并不准确。如果你获得了不在首领掉落列表中的物品，请在Discord的#classic-errors频道反馈。\n\n注意：卡戎会掉落所有奖励，请不要反馈任何已知由其他首领掉落但卡戎不掉落的物品。",
+		-- TODO: tw = "",
+	},
+});
+local LOOT_FROM_LVL_ELITE_RED_DRAGON_IN_THE_DESCRIPTION = createLocalizationString({
+	readable = "loot from lvl 60 Elite Red Dragon, in the right side of Wetland.",
+	constant = "LOOT_FROM_LVL_ELITE_RED_DRAGON_IN_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "loot from lvl 60 Elite Red Dragon, in the right side of Wetland.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "由湿地右侧的60级精英红龙掉落。",
+		-- TODO: tw = "",
+	},
+});
+local THESE_ENCHANTS_ARE_LEARNED_FROM_AN_ENCRYPTED_TEXT_DESCRIPTION = createLocalizationString({
+	readable = "These enchants are learned from an Encrypted Text inside Karazhan Crypts. Encrypted Tex...",
+	constant = "THESE_ENCHANTS_ARE_LEARNED_FROM_AN_ENCRYPTED_TEXT_DESCRIPTION",
+	export = true,
+	text = {
+		en = "These enchants are learned from an Encrypted Text inside Karazhan Crypts. Encrypted Texts are found throughout the dungeon and can be decyphered by enchanters and mages using enchanting materials or Comprehension Charms respectively. Once the text is decyphered, it becomes a scroll; click on it to learn the recipe. Although the enchanting recipes are in randomized locations, the materials needed to decypher them are fixed by enchant according to the list below. This is helpful to know so you don't waste materials trying to learn enchants you already have.\n\n1x Nexus Crystal\nEnchant 2H Weapon - Spellblasting\nEnchant Off-Hand - Excellent Spirit\nEnchant Off-Hand - Superior Intellect\n\n1x Large Brilliant Shard\nEnchant Off-Hand - Wisdom\nEnchant Shield - Critical Strike\nEnchant Shield - Excellent Stamina\n\n1x Greater Eternal Essence\nEnchant Cloak - Agility\nEnchant Bracer - Greater Spellpower\nEnchant Gloves - Superior Strength",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "这些附魔可以从卡拉赞墓穴中的“加密文本”处习得。加密文本遍布整个地下城，附魔师和法师可以分别使用附魔材料或“理解护符”来破译。破译后，文本会变成一卷卷轴；点击即可学习配方。虽然附魔配方的位置是随机的，但破译它们所需的材料与附魔的对应关系是固定的，如下表所示。了解这一点很有帮助，这样你就不会浪费材料去学习已经拥有的附魔。\n\n1个连结水晶\n附魔双手武器 - 法术爆破\n附魔副手 - 卓越精神\n附魔副手 - 强效智力\n\n1个大块魔光碎片\n附魔副手 - 智慧\n附魔盾牌 - 爆击\n附魔盾牌 - 卓越耐力\n\n1个强效不灭精华\n附魔披风 - 敏捷\n附魔护腕 - 强效法术强度\n附魔手套 - 强效力量",
+		-- TODO: tw = "",
+	},
+});
+local THERE_ARE_FAILED_APPRENTICES_LOCKED_IN_CELLS_THE_DESCRIPTION = createLocalizationString({
+	readable = "There are 3 Failed Apprentices locked in cells. The Warden can be found patrolling the...",
+	constant = "THERE_ARE_FAILED_APPRENTICES_LOCKED_IN_CELLS_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "There are 3 Failed Apprentices locked in cells. The Warden can be found patrolling the Prison, if you kill him, he drops Portcullis Key. You can use this key to free one of the Failed Apprentices",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "有3名“失败的学徒”被锁在牢房里。典狱官会在监狱区域巡逻，击杀他会掉落“吊闸钥匙”。你可以用这把钥匙解救其中一名失败的学徒。",
+		-- TODO: tw = "",
+	},
+});
+local IN_THE_LIBRARY_USE_THE_TORCH_TO_OPEN_DESCRIPTION = createLocalizationString({
+	readable = "In the Library, use the torch to open the secret room behind the bookshelf. Mage, or Wa...",
+	constant = "IN_THE_LIBRARY_USE_THE_TORCH_TO_OPEN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "In the Library, use the torch to open the secret room behind the bookshelf. Mage, or Warlock should speak to Alfwhit Grigdert. He will spawn a portal and teleport back up to the Dark Rider room. Speak with Alfwhit Grigdert again and the boss will spawn. He will give Mark of the Master, a 25% attackspeed & 25% castspeed for 15minutes, when killed",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在图书馆中，使用火把打开书架后面的密室。法师或术士应与阿尔夫维特·格里德特交谈。他会开启传送门，传送回上方的黑暗骑士房间。前往那里再次与阿尔夫维特·格里德特交谈，首领就会出现。击杀他会获得“大师印记”，在15分钟内提高25%攻击速度和25%施法速度。",
+		-- TODO: tw = "",
+	},
+});
+local PLAYERS_CAN_SUMMON_KHARON_BY_INTERACTING_WITH_DIALOGUES_DESCRIPTION = createLocalizationString({
+	readable = "Players can summon Kharon by interacting with Dialogues of the Dead at his Altar. Kharo...",
+	constant = "PLAYERS_CAN_SUMMON_KHARON_BY_INTERACTING_WITH_DIALOGUES_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Players can summon Kharon by interacting with Dialogues of the Dead at his Altar.\n\nKharon's loots are special, as it will loot an item from the loot table of all dungeon bosses, including the Opera, plus Kharon's own loots.\nKharon's exclusive loot is ilv86, which has an additional random 1 of 6 Enchantments",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "玩家可以在卡戎的祭坛处与“亡者对话”互动来召唤他。\n\n卡戎的掉落机制很特别。他会从其他首领（包括歌剧院）的掉落池中随机掉落一件物品，另有自己的专属掉落。\n卡戎的专属战利品物品等级为86，并且会额外随机附带6种附魔中的1种。",
+		-- TODO: tw = "",
+	},
+});
+local TO_SUMMON_THE_DARK_RIDER_BOSS_YOU_WILL_DESCRIPTION = createLocalizationString({
+	readable = "To summon the Dark Rider Boss, you will need to collect 3 Mysterious Relics - a Staff,...",
+	constant = "TO_SUMMON_THE_DARK_RIDER_BOSS_YOU_WILL_DESCRIPTION",
+	export = true,
+	text = {
+		en = "To summon the Dark Rider Boss, you will need to collect 3 Mysterious Relics - a Staff, Sword, and Scythe. Once you have these you can use them to summon Dark Rider in the Prison",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "要召唤黑暗骑士首领，你需要收集3件神秘圣物——一根法杖、一把剑和一把镰刀。集齐后，你可以在监狱中使用它们召唤黑暗骑士。",
+		-- TODO: tw = "",
+	},
+});
+
 APPRENTICE = createHeader({
 	readable = "Apprentice",
 	text = {
@@ -62,7 +190,7 @@ local OPERA_OF_MALEDICTION = createHeader({
 });
 
 instanceroot(2875, applyclassicphase(SOD_PHASE_SEVEN, {	-- Karazhan Crypts
-	description = "[TBC] \nThis is a new dungeon added in SoD Phase 7.\nThe current loot table is not accurate. If you get items not in the boss drop, please report it in Discord #classic-errors.\n\nNOTE: Kharon drop all rewards, please do not report any that are known to be dropped by other bosses but not by Kharon.",
+	description = TBC_THIS_IS_A_NEW_DUNGEON_ADDED_IN_DESCRIPTION,
 	zoneTextAreaID = 16074,	-- Karazhan Crypts
 	sourceQuest = 86970,
 	coord = { 39.8, 73.6, DEADWIND_PASS },
@@ -143,7 +271,7 @@ instanceroot(2875, applyclassicphase(SOD_PHASE_SEVEN, {	-- Karazhan Crypts
 				groups = {
 					i(236002),	-- List of Components
 					objective(1, {	-- 0/1 Flame of Life
-						description = "loot from lvl 60 Elite Red Dragon, in the right side of Wetland.",
+						description = LOOT_FROM_LVL_ELITE_RED_DRAGON_IN_THE_DESCRIPTION,
 						provider = { "i", 235789 },	-- Flame of Life (QI!)
 						crs = {
 							1045,	-- Red Dragonspawn
@@ -185,7 +313,7 @@ instanceroot(2875, applyclassicphase(SOD_PHASE_SEVEN, {	-- Karazhan Crypts
 				n(PROFESSIONS, {
 					prof(ENCHANTING, {
 						n(238270, {	-- Encrypted Text
-							description = "These enchants are learned from an Encrypted Text inside Karazhan Crypts. Encrypted Texts are found throughout the dungeon and can be decyphered by enchanters and mages using enchanting materials or Comprehension Charms respectively. Once the text is decyphered, it becomes a scroll; click on it to learn the recipe. Although the enchanting recipes are in randomized locations, the materials needed to decypher them are fixed by enchant according to the list below. This is helpful to know so you don't waste materials trying to learn enchants you already have.\n\n1x Nexus Crystal\nEnchant 2H Weapon - Spellblasting\nEnchant Off-Hand - Excellent Spirit\nEnchant Off-Hand - Superior Intellect\n\n1x Large Brilliant Shard\nEnchant Off-Hand - Wisdom\nEnchant Shield - Critical Strike\nEnchant Shield - Excellent Stamina\n\n1x Greater Eternal Essence\nEnchant Cloak - Agility\nEnchant Bracer - Greater Spellpower\nEnchant Gloves - Superior Strength",
+							description = THESE_ENCHANTS_ARE_LEARNED_FROM_AN_ENCRYPTED_TEXT_DESCRIPTION,
 							groups = {
 								r(1219577),	-- Enchant Off-Hand - Superior Intellect
 								r(1219578),	-- Enchant Off-Hand - Excellent Spirit
@@ -242,7 +370,7 @@ instanceroot(2875, applyclassicphase(SOD_PHASE_SEVEN, {	-- Karazhan Crypts
 					i(236712),	-- Bracers of Undead Slaying
 				}),
 				n(APPRENTICE , {	-- Apprentice
-					description = "There are 3 Failed Apprentices locked in cells. The Warden can be found patrolling the Prison, if you kill him, he drops Portcullis Key. You can use this key to free one of the Failed Apprentices",
+					description = THERE_ARE_FAILED_APPRENTICES_LOCKED_IN_CELLS_THE_DESCRIPTION,
 					groups = {
 						n(238560, {		-- The Warden
 							i(237011),	-- Portcullis Key
@@ -301,11 +429,11 @@ instanceroot(2875, applyclassicphase(SOD_PHASE_SEVEN, {	-- Karazhan Crypts
 					i(235882),	-- Clattering Steps
 				}),
 				n(238678, {	--Unk'omon <The Winged Sorrow>
-					description = "In the Library, use the torch to open the secret room behind the bookshelf. Mage, or Warlock should speak to Alfwhit Grigdert. He will spawn a portal and teleport back up to the Dark Rider room. Speak with Alfwhit Grigdert again and the boss will spawn. He will give Mark of the Master, a 25% attackspeed & 25% castspeed for 15minutes, when killed",
+					description = IN_THE_LIBRARY_USE_THE_TORCH_TO_OPEN_DESCRIPTION,
 					-- Nothing worth listining. Drops Felcloth, Demonic Rune, a sack of gems, random BoE greens/blues, and has a chance of dropping Sanctified armor
 				}),
 				n(237439, {	-- Kharon			(2)
-					description = "Players can summon Kharon by interacting with Dialogues of the Dead at his Altar.\n\nKharon's loots are special, as it will loot an item from the loot table of all dungeon bosses, including the Opera, plus Kharon's own loots.\nKharon's exclusive loot is ilv86, which has an additional random 1 of 6 Enchantments",
+					description = PLAYERS_CAN_SUMMON_KHARON_BY_INTERACTING_WITH_DIALOGUES_DESCRIPTION,
 					groups = {
 						i(235874),	-- Cultist's Handwraps
 						i(236642),	-- Mender's Handwraps
@@ -318,7 +446,7 @@ instanceroot(2875, applyclassicphase(SOD_PHASE_SEVEN, {	-- Karazhan Crypts
 					},
 				}),
 				n(238365, {	-- Dark Rider		(4)
-					description = "To summon the Dark Rider Boss, you will need to collect 3 Mysterious Relics - a Staff, Sword, and Scythe. Once you have these you can use them to summon Dark Rider in the Prison",
+					description = TO_SUMMON_THE_DARK_RIDER_BOSS_YOU_WILL_DESCRIPTION,
 					cost = {
 						{ "i", 236878, 1 },	-- Mysterious Relic (Sword)
 						{ "i", 236879, 1 },	-- Mysterious Relic (Staff)

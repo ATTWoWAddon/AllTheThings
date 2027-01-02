@@ -349,7 +349,7 @@ maproot(MAP.KALIMDOR, MAP.DARNASSUS, {
 				groups = {
 					objective(1, {	-- 0/1 Sethir's Journal
 						provider = { "i", 7737 },	-- Sethir's Journal
-						description = "This item can only be pickpocketed.",
+						description = [[~L.THIS_ITEM_CAN_ONLY_BE_PICKPOCKETED_DESCRIPTION]],
 						coord = { 37.6, 22.2, MAP.TELDRASSIL },
 						cr = 6909,	-- Sethir the Ancient
 					}),

@@ -1,12 +1,87 @@
 ---------------------------------------------------
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
+
+-- Descriptions used by this file.
+local PATROLS_IN_THE_AREA_DESCRIPTION = createLocalizationString({
+	readable = "Patrols in the area.",
+	constant = "PATROLS_IN_THE_AREA_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Patrols in the area.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在该区域巡逻。",
+		-- TODO: tw = "",
+	},
+});
+local PATROLS_ON_THE_ROAD_DESCRIPTION = createLocalizationString({
+	readable = "Patrols on the road.",
+	constant = "PATROLS_ON_THE_ROAD_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Patrols on the road.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在道路上巡逻。",
+		-- TODO: tw = "",
+	},
+});
+local PATROLLING_THE_PATH_FROM_THE_BASE_TO_THE_DESCRIPTION = createLocalizationString({
+	readable = "Patrolling the path from the base to the top.",
+	constant = "PATROLLING_THE_PATH_FROM_THE_BASE_TO_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Patrolling the path from the base to the top.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在从基地通往顶部的路径上巡逻。",
+		-- TODO: tw = "",
+	},
+});
+local FLIES_AROUND_THE_AREA_DESCRIPTION = createLocalizationString({
+	readable = "Flies around the area.",
+	constant = "FLIES_AROUND_THE_AREA_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Flies around the area.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在该区域周围飞行。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(KHAZ_ALGAR, AZJ_KAHET, {
 	n(RARES, sharedData({
 		isDaily = true,
 	}, {
 		n(216042, {	-- Cha'tak
-			description = "Inside the cave, behind the waterfall.",
+			description = [[~L.INSIDE_THE_CAVE_BEHIND_THE_WATERFALL_DESCRIPTION]],
 			coord = { 70.7, 21.4, AZJ_KAHET },
 			questID = 81704,
 			groups = {
@@ -36,7 +111,7 @@ maproot(KHAZ_ALGAR, AZJ_KAHET, {
 			},
 		}),
 		n(216050, {	-- Harvester Qixt
-			description = "Patrols in the area.",
+			description = PATROLS_IN_THE_AREA_DESCRIPTION,
 			questID = 82036,
 			coords = {
 				{ 62.4, 86.4, AZJ_KAHET_LOWER},	-- Start
@@ -64,7 +139,7 @@ maproot(KHAZ_ALGAR, AZJ_KAHET, {
 			},
 		}),
 		n(221327, {	-- Kaheti Silk Hauler
-			description = "Patrols on the road.",
+			description = PATROLS_ON_THE_ROAD_DESCRIPTION,
 			coords = {
 				{ 65.2, 18.9, AZJ_KAHET },	-- Start
 				{ 63.2, 25.2, AZJ_KAHET },	-- Mid
@@ -99,7 +174,7 @@ maproot(KHAZ_ALGAR, AZJ_KAHET, {
 			},
 		}),
 		n(216052, {	-- Skirmisher Sa'zryk
-			description = "Patrolling the path from the base to the top.",
+			description = PATROLLING_THE_PATH_FROM_THE_BASE_TO_THE_DESCRIPTION,
 			coords = {
 					{ 61.3, 7.6, AZJ_KAHET },
 					{ 62.9, 4.8, AZJ_KAHET },
@@ -217,7 +292,7 @@ maproot(KHAZ_ALGAR, AZJ_KAHET, {
 			},
 		}),
 		n(216037, {	-- Vilewing
-			description = "Flies around the area.",
+			description = FLIES_AROUND_THE_AREA_DESCRIPTION,
 			coord = { 36.6, 44.3, AZJ_KAHET },
 			questID = 81700,
 			groups = {

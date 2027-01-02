@@ -1,6 +1,603 @@
 ---------------------------------------------------------------
 --     N E V E R    I M P L E M E N T E D    M O D U L E     --
 ---------------------------------------------------------------
+
+-- Descriptions used by this file.
+local AREA_NAZMIR_DESCRIPTION = createLocalizationString({
+	readable = "Area: Nazmir",
+	constant = "AREA_NAZMIR_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Area: |cFFf09f26Nazmir|r",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "区域：|cFFf09f26纳兹米尔|r",
+		-- TODO: tw = "",
+	},
+});
+local AREA_ZULDAZAR_DESCRIPTION = createLocalizationString({
+	readable = "Area: Zuldazar",
+	constant = "AREA_ZULDAZAR_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Area: |cFFf09f26Zuldazar|r",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "区域：|cFFf09f26祖达萨|r",
+		-- TODO: tw = "",
+	},
+});
+local AREA_TIRAGARDE_SOUND_DESCRIPTION = createLocalizationString({
+	readable = "Area: Tiragarde Sound",
+	constant = "AREA_TIRAGARDE_SOUND_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Area: |cFFf09f26Tiragarde Sound|r",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "区域：|cFFf09f26提拉加德海峡|r",
+		-- TODO: tw = "",
+	},
+});
+local TYPE_ACCOUNT_DESCRIPTION = createLocalizationString({
+	readable = "Type: Account",
+	constant = "TYPE_ACCOUNT_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Type: |cFFf09f26Account|r",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "类型：|cFFf09f26账号|r",
+		-- TODO: tw = "",
+	},
+});
+local AREA_DRUSTVAR_DESCRIPTION = createLocalizationString({
+	readable = "Area: Drustvar",
+	constant = "AREA_DRUSTVAR_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Area: |cFFf09f26Drustvar|r",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "区域：|cFFf09f26德鲁斯瓦|r",
+		-- TODO: tw = "",
+	},
+});
+local CATEGORY_HERBALISM_DESCRIPTION = createLocalizationString({
+	readable = "Category: Herbalism",
+	constant = "CATEGORY_HERBALISM_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Category: |cFFf09f26Herbalism|r",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "分类：|cFFf09f26草药学|r",
+		-- TODO: tw = "",
+	},
+});
+local CATEGORY_MINING_DESCRIPTION = createLocalizationString({
+	readable = "Category: Mining",
+	constant = "CATEGORY_MINING_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Category: |cFFf09f26Mining|r",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "分类：|cFFf09f26采矿|r",
+		-- TODO: tw = "",
+	},
+});
+local CATEGORY_JEWELCRAFTING_DESCRIPTION = createLocalizationString({
+	readable = "Category: Jewelcrafting",
+	constant = "CATEGORY_JEWELCRAFTING_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Category: |cFFf09f26Jewelcrafting|r",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "分类：|cFFf09f26珠宝加工|r",
+		-- TODO: tw = "",
+	},
+});
+local TYPE_DUNGEON_CATEGORY_JEWELCRAFTING_DESCRIPTION = createLocalizationString({
+	readable = "Type: Dungeon Category: Jewelcrafting",
+	constant = "TYPE_DUNGEON_CATEGORY_JEWELCRAFTING_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Type: |cFFf09f26Dungeon|r\nCategory: |cFFf09f26Jewelcrafting|r",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "类型：|cFFf09f26地下城|r\n分类：|cFFf09f26珠宝加工|r",
+		-- TODO: tw = "",
+	},
+});
+local CATEGORY_INSCRIPTION_DESCRIPTION = createLocalizationString({
+	readable = "Category: Inscription",
+	constant = "CATEGORY_INSCRIPTION_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Category: |cFFf09f26Inscription|r",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "分类：|cFFf09f26铭文|r",
+		-- TODO: tw = "",
+	},
+});
+local TYPE_DUNGEON_CATEGORY_BLACKSMITHING_DESCRIPTION = createLocalizationString({
+	readable = "Type: Dungeon Category: Blacksmithing",
+	constant = "TYPE_DUNGEON_CATEGORY_BLACKSMITHING_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Type: |cFFf09f26Dungeon|r\nCategory: |cFFf09f26Blacksmithing|r",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "类型：|cFFf09f26地下城|r\n分类：|cFFf09f26锻造|r",
+		-- TODO: tw = "",
+	},
+});
+local CATEGORY_WARFRONTS_DESCRIPTION = createLocalizationString({
+	readable = "Category: Warfronts",
+	constant = "CATEGORY_WARFRONTS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Category: |cFFf09f26Warfronts|r",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "分类：|cFFf09f26战争前线|r",
+		-- TODO: tw = "",
+	},
+});
+local TYPE_GROUP_CATEGORY_WARFRONTS_DESCRIPTION = createLocalizationString({
+	readable = "Type: Group Category: Warfronts",
+	constant = "TYPE_GROUP_CATEGORY_WARFRONTS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Type: |cFFf09f26Group|r\nCategory: |cFFf09f26Warfronts|r",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "类型：|cFFf09f26组队|r\n分类：|cFFf09f26战争前线|r",
+		-- TODO: tw = "",
+	},
+});
+local AREA_HALL_OF_COMMUNION_DESCRIPTION = createLocalizationString({
+	readable = "Area: Hall of Communion",
+	constant = "AREA_HALL_OF_COMMUNION_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Area: |cFFf09f26Hall of Communion|r",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "区域：|cFFf09f26共融大厅|r",
+		-- TODO: tw = "",
+	},
+});
+local CATEGORY_MAGHAR_ORC_DESCRIPTION = createLocalizationString({
+	readable = "Category: Mag'har Orc",
+	constant = "CATEGORY_MAGHAR_ORC_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Category: |cFFf09f26Mag'har Orc|r",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "分类：|cFFf09f26玛格汉兽人|r",
+		-- TODO: tw = "",
+	},
+});
+local CATEGORY_ISLAND_EXPEDITIONS_DESCRIPTION = createLocalizationString({
+	readable = "Category: Island Expeditions",
+	constant = "CATEGORY_ISLAND_EXPEDITIONS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Category: |cFFf09f26Island Expeditions|r",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "分类：|cFFf09f26海岛探险|r",
+		-- TODO: tw = "",
+	},
+});
+local CATEGORY_HORDE_WAR_CAMPAIGN_DESCRIPTION = createLocalizationString({
+	readable = "Category: Horde War Campaign",
+	constant = "CATEGORY_HORDE_WAR_CAMPAIGN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Category: |cFFf09f26Horde War Campaign|r",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "分类：|cFFf09f26部落战争战役|r",
+		-- TODO: tw = "",
+	},
+});
+local CATEGORY_HALLOWS_END_DESCRIPTION = createLocalizationString({
+	readable = "Category: Hallow's End",
+	constant = "CATEGORY_HALLOWS_END_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Category: |cFFf09f26Hallow's End|r",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "分类：|cFFf09f26万圣节|r",
+		-- TODO: tw = "",
+	},
+});
+local AREA_ARATHI_HIGHLANDS_DESCRIPTION = createLocalizationString({
+	readable = "Area: Arathi Highlands",
+	constant = "AREA_ARATHI_HIGHLANDS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Area: |cFFf09f26Arathi Highlands|r",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "区域：|cFFf09f26阿拉希高地|r",
+		-- TODO: tw = "",
+	},
+});
+local CATEGORY_ALLIANCE_WAR_CAMPAIGN_DESCRIPTION = createLocalizationString({
+	readable = "Category: Alliance War Campaign",
+	constant = "CATEGORY_ALLIANCE_WAR_CAMPAIGN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Category: |cFFf09f26Alliance War Campaign|r",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "分类：|cFFf09f26联盟战争战役|r",
+		-- TODO: tw = "",
+	},
+});
+local CATEGORY_ENGINEERING_DESCRIPTION = createLocalizationString({
+	readable = "Category: Engineering",
+	constant = "CATEGORY_ENGINEERING_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Category: |cFFf09f26Engineering|r",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "分类：|cFFf09f26工程学|r",
+		-- TODO: tw = "",
+	},
+});
+local AREA_TRUESHOT_LODGE_DESCRIPTION = createLocalizationString({
+	readable = "Area: Trueshot Lodge",
+	constant = "AREA_TRUESHOT_LODGE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Area: |cFFf09f26Trueshot Lodge|r",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "区域：|cFFf09f26神射手营地|r",
+		-- TODO: tw = "",
+	},
+});
+local AREA_NAZJATAR_DESCRIPTION = createLocalizationString({
+	readable = "Area: Nazjatar",
+	constant = "AREA_NAZJATAR_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Area: |cFFf09f26Nazjatar|r",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "区域：|cFFf09f26纳沙塔尔|r",
+		-- TODO: tw = "",
+	},
+});
+local TYPE_GROUP_AREA_MECHAGON_DESCRIPTION = createLocalizationString({
+	readable = "Type: Group Area: Mechagon",
+	constant = "TYPE_GROUP_AREA_MECHAGON_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Type: |cFFf09f26Group|r\nArea: |cFFf09f26Mechagon|r",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "类型：|cFFf09f26组队|r\n区域：|cFFf09f26麦卡贡|r",
+		-- TODO: tw = "",
+	},
+});
+local CATEGORY_QUESTFALL_DESCRIPTION = createLocalizationString({
+	readable = "Category: Questfall",
+	constant = "CATEGORY_QUESTFALL_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Category: |cFFf09f26Questfall|r",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "分类：|cFFf09f26任务瀑布|r",
+		-- TODO: tw = "",
+	},
+});
+local AREA_ASHRAN_DESCRIPTION = createLocalizationString({
+	readable = "Area: Ashran",
+	constant = "AREA_ASHRAN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Area: |cFFf09f26Ashran|r",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "区域：|cFFf09f26阿什兰|r",
+		-- TODO: tw = "",
+	},
+});
+local AREA_PROTOTYPE_DESCRIPTION = createLocalizationString({
+	readable = "Area: Prototype",
+	constant = "AREA_PROTOTYPE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Area: |cFFf09f26Prototype|r",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "区域：|cFFf09f26原型|r",
+		-- TODO: tw = "",
+	},
+});
+local AREA_ULDUM_DESCRIPTION = createLocalizationString({
+	readable = "Area: Uldum",
+	constant = "AREA_ULDUM_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Area: |cFFf09f26Uldum|r",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "区域：|cFFf09f26奥丹姆|r",
+		-- TODO: tw = "",
+	},
+});
+local AREA_CRUCIBLE_OF_STORMS_DESCRIPTION = createLocalizationString({
+	readable = "Area: Crucible of Storms",
+	constant = "AREA_CRUCIBLE_OF_STORMS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Area: |cFFf09f26Crucible of Storms|r",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "区域：|cFFf09f26风暴熔炉|r",
+		-- TODO: tw = "",
+	},
+});
+local CATEGORY_FREE_T_SHIRT_DAY_DESCRIPTION = createLocalizationString({
+	readable = "Category: Free T-Shirt Day",
+	constant = "CATEGORY_FREE_T_SHIRT_DAY_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Category: |cFFf09f26Free T-Shirt Day|r",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "分类：|cFFf09f26免费T恤日|r",
+		-- TODO: tw = "",
+	},
+});
+local AREA_KORTHIA_DESCRIPTION = createLocalizationString({
+	readable = "Area: Korthia",
+	constant = "AREA_KORTHIA_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Area: |cFFf09f26Korthia|r",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "区域：|cFFf09f26刻希亚|r",
+		-- TODO: tw = "",
+	},
+});
+local CATEGORY_THE_ARCHIVISTS_CODEX_DESCRIPTION = createLocalizationString({
+	readable = "Category: The Archivists' Codex",
+	constant = "CATEGORY_THE_ARCHIVISTS_CODEX_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Category: |cFFf09f26The Archivists' Codex|r",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "分类：|cFFf09f26档案员卷宗|r",
+		-- TODO: tw = "",
+	},
+});
+local AREA_BASTION_DESCRIPTION = createLocalizationString({
+	readable = "Area: Bastion",
+	constant = "AREA_BASTION_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Area: |cFFf09f26Bastion|r",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "区域：|cFFf09f26晋升堡垒|r",
+		-- TODO: tw = "",
+	},
+});
+
 root(ROOTS.NeverImplemented, n(QUESTS, {
 	expansion(EXPANSION.CLASSIC, {
 		-- 1.x.x
@@ -3267,7 +3864,7 @@ root(ROOTS.NeverImplemented, n(QUESTS, {
 			q(51708),	-- Warfang Hold Quest Template
 			-- Unsorted
 			q(47246, {	-- Remnants of the Damned
-				description = "Area: |cFFf09f26Nazmir|r",
+				description = AREA_NAZMIR_DESCRIPTION,
 				races = HORDE_ONLY,
 				lvl = 20,
 			}),
@@ -3276,26 +3873,26 @@ root(ROOTS.NeverImplemented, n(QUESTS, {
 				lvl = 255,
 			}),
 			q(47529, {
-				description = "Area: |cFFf09f26Nazmir|r",
+				description = AREA_NAZMIR_DESCRIPTION,
 				races = HORDE_ONLY,
 				lvl = 20,
 			}),
 			q(47588, {
-				description = "Area: |cFFf09f26Zuldazar|r",
+				description = AREA_ZULDAZAR_DESCRIPTION,
 				lvl = 10,
 			}),
 			q(47695, {
-				description = "Area: |cFFf09f26Tiragarde Sound|r",
+				description = AREA_TIRAGARDE_SOUND_DESCRIPTION,
 				races = ALLIANCE_ONLY,
 				lvl = 10,
 			}),
 			q(47894, {
-				description = "Area: |cFFf09f26Tiragarde Sound|r",
+				description = AREA_TIRAGARDE_SOUND_DESCRIPTION,
 				races = ALLIANCE_ONLY,
 				lvl = 10,
 			}),
 			q(48023, {	-- Orders Received
-				description = "Area: |cFFf09f26Nazmir|r",
+				description = AREA_NAZMIR_DESCRIPTION,
 				races = HORDE_ONLY,
 				lvl = 20,
 				groups = {
@@ -3303,25 +3900,25 @@ root(ROOTS.NeverImplemented, n(QUESTS, {
 				},
 			}),
 			q(48086, {
-				description = "Area: |cFFf09f26Nazmir|r",
+				description = AREA_NAZMIR_DESCRIPTION,
 				races = HORDE_ONLY,
 				lvl = 20,
 			}),
 			q(48104, {
-				description = "Area: |cFFf09f26Tiragarde Sound|r",
+				description = AREA_TIRAGARDE_SOUND_DESCRIPTION,
 				races = ALLIANCE_ONLY,
 				lvl = 10,
 			}),
 			q(48176, {
-				description = "Area: |cFFf09f26Zuldazar|r",
+				description = AREA_ZULDAZAR_DESCRIPTION,
 				races = HORDE_ONLY,
 				lvl = 10,
 			}),
 			q(48237, {
-				description = "Type: |cFFf09f26Account|r",
+				description = TYPE_ACCOUNT_DESCRIPTION,
 			}),
 			q(48515, {	-- Silver Blades
-				description = "Area: |cFFf09f26Drustvar|r",
+				description = AREA_DRUSTVAR_DESCRIPTION,
 				races = ALLIANCE_ONLY,
 				lvl = 20,
 				groups = {
@@ -3329,7 +3926,7 @@ root(ROOTS.NeverImplemented, n(QUESTS, {
 				},
 			}),
 			q(48604, {	-- Home Again, Home Again
-				description = "Area: |cFFf09f26Drustvar|r",
+				description = AREA_DRUSTVAR_DESCRIPTION,
 				races = ALLIANCE_ONLY,
 				lvl = 20,
 				groups = {
@@ -3337,38 +3934,38 @@ root(ROOTS.NeverImplemented, n(QUESTS, {
 				},
 			}),
 			q(48653, {	-- A Bejeweled Prison
-				description = "Area: |cFFf09f26Nazmir|r",
+				description = AREA_NAZMIR_DESCRIPTION,
 				qs = 152655,	-- Restored Eye of Obsidian (QS!)
 				cost = {{ "i", 152656, 5 },},	-- Eye of Obsidian Fragment
 				races = HORDE_ONLY,
 				lvl = 20,
 			}),
 			q(48759, {
-				description = "Category: |cFFf09f26Herbalism|r",
+				description = CATEGORY_HERBALISM_DESCRIPTION,
 				lvl = 10,
 			}),
 			q(48760, {
-				description = "Category: |cFFf09f26Herbalism|r",
+				description = CATEGORY_HERBALISM_DESCRIPTION,
 				lvl = 10,
 			}),
 			q(48765, {
-				description = "Category: |cFFf09f26Herbalism|r",
+				description = CATEGORY_HERBALISM_DESCRIPTION,
 				lvl = 10,
 			}),
 			q(48766, {
-				description = "Category: |cFFf09f26Herbalism|r",
+				description = CATEGORY_HERBALISM_DESCRIPTION,
 				lvl = 10,
 			}),
 			q(48771, {
-				description = "Category: |cFFf09f26Herbalism|r",
+				description = CATEGORY_HERBALISM_DESCRIPTION,
 				lvl = 10,
 			}),
 			q(48772, {
-				description = "Category: |cFFf09f26Herbalism|r",
+				description = CATEGORY_HERBALISM_DESCRIPTION,
 				lvl = 10,
 			}),
 			q(48808, {	-- Thesis Statement
-				description = "Area: |cFFf09f26Drustvar|r",
+				description = AREA_DRUSTVAR_DESCRIPTION,
 				races = ALLIANCE_ONLY,
 				lvl = 20,
 				groups = {
@@ -3376,74 +3973,74 @@ root(ROOTS.NeverImplemented, n(QUESTS, {
 				},
 			}),
 			q(48905, {	-- Unappreciated Scrolls
-				description = "Area: |cFFf09f26Nazmir|r",
+				description = AREA_NAZMIR_DESCRIPTION,
 				lvl = 20,
 				groups = {
 					i(152864),	-- Tortollan Scroll (QI!)
 				},
 			}),
 			q(48913, {
-				description = "Category: |cFFf09f26Mining|r",
+				description = CATEGORY_MINING_DESCRIPTION,
 				lvl = 10,
 			}),
 			q(48914, {
-				description = "Category: |cFFf09f26Mining|r",
+				description = CATEGORY_MINING_DESCRIPTION,
 				lvl = 10,
 			}),
 			q(48915, {
-				description = "Category: |cFFf09f26Mining|r",
+				description = CATEGORY_MINING_DESCRIPTION,
 				lvl = 10,
 			}),
 			q(48916, {
-				description = "Category: |cFFf09f26Mining|r",
+				description = CATEGORY_MINING_DESCRIPTION,
 				lvl = 10,
 			}),
 			q(48917, {
-				description = "Category: |cFFf09f26Mining|r",
+				description = CATEGORY_MINING_DESCRIPTION,
 				lvl = 10,
 			}),
 			q(48918, {
-				description = "Category: |cFFf09f26Mining|r",
+				description = CATEGORY_MINING_DESCRIPTION,
 				lvl = 10,
 			}),
 			q(48919, {
-				description = "Category: |cFFf09f26Mining|r",
+				description = CATEGORY_MINING_DESCRIPTION,
 				lvl = 10,
 			}),
 			q(48920, {
-				description = "Category: |cFFf09f26Mining|r",
+				description = CATEGORY_MINING_DESCRIPTION,
 				lvl = 10,
 			}),
 			q(48921, {
-				description = "Category: |cFFf09f26Mining|r",
+				description = CATEGORY_MINING_DESCRIPTION,
 				lvl = 10,
 			}),
 			q(48922, {
-				description = "Category: |cFFf09f26Mining|r",
+				description = CATEGORY_MINING_DESCRIPTION,
 				lvl = 10,
 			}),
 			q(48923, {
-				description = "Category: |cFFf09f26Mining|r",
+				description = CATEGORY_MINING_DESCRIPTION,
 				lvl = 10,
 			}),
 			q(48924, {
-				description = "Category: |cFFf09f26Mining|r",
+				description = CATEGORY_MINING_DESCRIPTION,
 				lvl = 10,
 			}),
 			q(48925, {
-				description = "Category: |cFFf09f26Mining|r",
+				description = CATEGORY_MINING_DESCRIPTION,
 				lvl = 10,
 			}),
 			q(48926, {
-				description = "Category: |cFFf09f26Mining|r",
+				description = CATEGORY_MINING_DESCRIPTION,
 				lvl = 10,
 			}),
 			q(48927, {
-				description = "Category: |cFFf09f26Mining|r",
+				description = CATEGORY_MINING_DESCRIPTION,
 				lvl = 10,
 			}),
 			q(48949, {	-- Weeds of the Mire
-				description = "Area: |cFFf09f26Nazmir|r",
+				description = AREA_NAZMIR_DESCRIPTION,
 				races = HORDE_ONLY,
 				lvl = 20,
 				groups = {
@@ -3451,12 +4048,12 @@ root(ROOTS.NeverImplemented, n(QUESTS, {
 				},
 			}),
 			q(48950, {
-				description = "Area: |cFFf09f26Nazmir|r",
+				description = AREA_NAZMIR_DESCRIPTION,
 				races = HORDE_ONLY,
 				lvl = 20,
 			}),
 			q(49073, {	-- Ritualistic Denial
-				description = "Area: |cFFf09f26Nazmir|r",
+				description = AREA_NAZMIR_DESCRIPTION,
 				races = HORDE_ONLY,
 				lvl = 20,
 				groups = {
@@ -3464,12 +4061,12 @@ root(ROOTS.NeverImplemented, n(QUESTS, {
 				},
 			}),
 			q(49123, {
-				description = "Area: |cFFf09f26Nazmir|r",
+				description = AREA_NAZMIR_DESCRIPTION,
 				races = HORDE_ONLY,
 				lvl = 20,
 			}),
 			q(49124, {	-- Tortollan Rescue
-				description = "Area: |cFFf09f26Nazmir|r",
+				description = AREA_NAZMIR_DESCRIPTION,
 				races = HORDE_ONLY,
 				lvl = 20,
 				groups = {
@@ -3477,61 +4074,61 @@ root(ROOTS.NeverImplemented, n(QUESTS, {
 				},
 			}),
 			q(49375, {
-				description = "Area: |cFFf09f26Nazmir|r",
+				description = AREA_NAZMIR_DESCRIPTION,
 			}),
 			q(49376, {
-				description = "Area: |cFFf09f26Nazmir|r",
+				description = AREA_NAZMIR_DESCRIPTION,
 				races = HORDE_ONLY,
 				lvl = 20,
 			}),
 			q(49381, {
-				description = "Area: |cFFf09f26Nazmir|r",
+				description = AREA_NAZMIR_DESCRIPTION,
 				races = HORDE_ONLY,
 				lvl = 20,
 			}),
 			q(49408, {
-				description = "Area: |cFFf09f26Tiragarde Sound|r",
+				description = AREA_TIRAGARDE_SOUND_DESCRIPTION,
 				races = ALLIANCE_ONLY,
 				lvl = 10,
 			}),
 			q(49449, {
-				description = "Category: |cFFf09f26Herbalism|r",
+				description = CATEGORY_HERBALISM_DESCRIPTION,
 				lvl = 10,
 			}),
 			q(49455, {
-				description = "Category: |cFFf09f26Herbalism|r",
+				description = CATEGORY_HERBALISM_DESCRIPTION,
 				lvl = 10,
 			}),
 			q(49456, {
-				description = "Category: |cFFf09f26Herbalism|r",
+				description = CATEGORY_HERBALISM_DESCRIPTION,
 				lvl = 10,
 			}),
 			q(49457, {
-				description = "Category: |cFFf09f26Herbalism|r",
+				description = CATEGORY_HERBALISM_DESCRIPTION,
 				lvl = 10,
 			}),
 			q(49458, {
-				description = "Category: |cFFf09f26Herbalism|r",
+				description = CATEGORY_HERBALISM_DESCRIPTION,
 				lvl = 10,
 			}),
 			q(49459, {
-				description = "Category: |cFFf09f26Herbalism|r",
+				description = CATEGORY_HERBALISM_DESCRIPTION,
 				lvl = 10,
 			}),
 			q(49460, {
-				description = "Category: |cFFf09f26Herbalism|r",
+				description = CATEGORY_HERBALISM_DESCRIPTION,
 				lvl = 10,
 			}),
 			q(49461, {
-				description = "Category: |cFFf09f26Herbalism|r",
+				description = CATEGORY_HERBALISM_DESCRIPTION,
 				lvl = 10,
 			}),
 			q(49462, {
-				description = "Category: |cFFf09f26Herbalism|r",
+				description = CATEGORY_HERBALISM_DESCRIPTION,
 				lvl = 10,
 			}),
 			q(49464, {	-- Saurolisk Tails
-				description = "Area: |cFFf09f26Tiragarde Sound|r",
+				description = AREA_TIRAGARDE_SOUND_DESCRIPTION,
 				races = ALLIANCE_ONLY,
 				lvl = 10,
 				groups = {
@@ -3539,57 +4136,57 @@ root(ROOTS.NeverImplemented, n(QUESTS, {
 				},
 			}),
 			q(49578, {
-				description = "Category: |cFFf09f26Jewelcrafting|r",
+				description = CATEGORY_JEWELCRAFTING_DESCRIPTION,
 				races = ALLIANCE_ONLY,
 				lvl = 10,
 			}),
 			q(49579, {
-				description = "Category: |cFFf09f26Jewelcrafting|r",
+				description = CATEGORY_JEWELCRAFTING_DESCRIPTION,
 				races = ALLIANCE_ONLY,
 				lvl = 10,
 			}),
 			q(49580, {
-				description = "Category: |cFFf09f26Jewelcrafting|r",
+				description = CATEGORY_JEWELCRAFTING_DESCRIPTION,
 				races = ALLIANCE_ONLY,
 				lvl = 10,
 			}),
 			q(49590, {
-				description = "Type: |cFFf09f26Dungeon|r\nCategory: |cFFf09f26Jewelcrafting|r",
+				description = TYPE_DUNGEON_CATEGORY_JEWELCRAFTING_DESCRIPTION,
 				races = HORDE_ONLY,
 				lvl = 50,
 			}),
 			q(49591, {
-				description = "Category: |cFFf09f26Jewelcrafting|r",
+				description = CATEGORY_JEWELCRAFTING_DESCRIPTION,
 				races = HORDE_ONLY,
 				lvl = 50,
 			}),
 			q(49592, {
-				description = "Category: |cFFf09f26Jewelcrafting|r",
+				description = CATEGORY_JEWELCRAFTING_DESCRIPTION,
 				races = HORDE_ONLY,
 				lvl = 50,
 			}),
 			q(49593, {
-				description = "Category: |cFFf09f26Jewelcrafting|r",
+				description = CATEGORY_JEWELCRAFTING_DESCRIPTION,
 				races = HORDE_ONLY,
 				lvl = 10,
 			}),
 			q(49594, {
-				description = "Category: |cFFf09f26Jewelcrafting|r",
+				description = CATEGORY_JEWELCRAFTING_DESCRIPTION,
 				races = HORDE_ONLY,
 				lvl = 10,
 			}),
 			q(49595, {
-				description = "Category: |cFFf09f26Jewelcrafting|r",
+				description = CATEGORY_JEWELCRAFTING_DESCRIPTION,
 				races = HORDE_ONLY,
 				lvl = 10,
 			}),
 			q(49596, {
-				description = "Type: |cFFf09f26Dungeon|r\nCategory: |cFFf09f26Jewelcrafting|r",
+				description = TYPE_DUNGEON_CATEGORY_JEWELCRAFTING_DESCRIPTION,
 				races = HORDE_ONLY,
 				lvl = 50,
 			}),
 			q(49597, {	-- REUSE ME
-				description = "Category: |cFFf09f26Jewelcrafting|r",
+				description = CATEGORY_JEWELCRAFTING_DESCRIPTION,
 				races = HORDE_ONLY,
 				lvl = 50,
 				-- groups = {
@@ -3597,12 +4194,12 @@ root(ROOTS.NeverImplemented, n(QUESTS, {
 				-- },
 			}),
 			q(49598, {
-				description = "Category: |cFFf09f26Jewelcrafting|r",
+				description = CATEGORY_JEWELCRAFTING_DESCRIPTION,
 				races = HORDE_ONLY,
 				lvl = 50,
 			}),
 			q(49661, {	-- Locally Sourced Eggs
-				description = "Area: |cFFf09f26Tiragarde Sound|r",
+				description = AREA_TIRAGARDE_SOUND_DESCRIPTION,
 				races = ALLIANCE_ONLY,
 				lvl = 10,
 				groups = {
@@ -3610,59 +4207,59 @@ root(ROOTS.NeverImplemented, n(QUESTS, {
 				},
 			}),
 			q(49875, {
-				description = "Category: |cFFf09f26Inscription|r",
+				description = CATEGORY_INSCRIPTION_DESCRIPTION,
 				races = ALLIANCE_ONLY,
 				lvl = 10,
 			}),
 			q(49880, {
-				description = "Category: |cFFf09f26Inscription|r",
+				description = CATEGORY_INSCRIPTION_DESCRIPTION,
 				races = ALLIANCE_ONLY,
 				lvl = 10,
 			}),
 			q(49945, {
-				description = "Category: |cFFf09f26Inscription|r",
+				description = CATEGORY_INSCRIPTION_DESCRIPTION,
 				races = HORDE_ONLY,
 				lvl = 10,
 			}),
 			q(49947, {
-				description = "Category: |cFFf09f26Inscription|r",
+				description = CATEGORY_INSCRIPTION_DESCRIPTION,
 				races = HORDE_ONLY,
 				lvl = 10,
 			}),
 			q(49948, {
-				description = "Category: |cFFf09f26Inscription|r",
+				description = CATEGORY_INSCRIPTION_DESCRIPTION,
 				races = HORDE_ONLY,
 				lvl = 10,
 			}),
 			q(49952, {
-				description = "Area: |cFFf09f26Nazmir|r",
+				description = AREA_NAZMIR_DESCRIPTION,
 				races = HORDE_ONLY,
 				lvl = 20,
 			}),
 			q(49991, {
-				description = "Area: |cFFf09f26Zuldazar|r",
+				description = AREA_ZULDAZAR_DESCRIPTION,
 				races = HORDE_ONLY,
 				lvl = 10,
 			}),
 			q(50084, {
-				description = "Area: |cFFf09f26Nazmir|r",
+				description = AREA_NAZMIR_DESCRIPTION,
 				races = HORDE_ONLY,
 				lvl = 20,
 			}),
 			q(50273, {	-- Atal'Dazar: Locking Horns
-				description = "Type: |cFFf09f26Dungeon|r\nCategory: |cFFf09f26Blacksmithing|r",
+				description = TYPE_DUNGEON_CATEGORY_BLACKSMITHING_DESCRIPTION,
 				lvl = 10,
 				groups = {
 					i(156920),	-- The Golden Horn of Rezan (QI!)
 				},
 			}),
 			q(50321, {
-				description = "Area: |cFFf09f26Nazmir|r",
+				description = AREA_NAZMIR_DESCRIPTION,
 				races = HORDE_ONLY,
 				lvl = 20,
 			}),
 			q(50326, {
-				description = "Category: |cFFf09f26Warfronts|r",
+				description = CATEGORY_WARFRONTS_DESCRIPTION,
 				lvl = 50,
 				groups = {
 					i(150733, {	-- Scroll of Town Portal
@@ -3673,17 +4270,17 @@ root(ROOTS.NeverImplemented, n(QUESTS, {
 				},
 			}),
 			q(50350, {
-				description = "Area: |cFFf09f26Tiragarde Sound|r",
+				description = AREA_TIRAGARDE_SOUND_DESCRIPTION,
 				races = ALLIANCE_ONLY,
 				lvl = 10,
 			}),
 			q(50375, {
-				description = "Area: |cFFf09f26Zuldazar|r",
+				description = AREA_ZULDAZAR_DESCRIPTION,
 				races = HORDE_ONLY,
 				lvl = 10,
 			}),
 			q(50377, {
-				description = "Area: |cFFf09f26Zuldazar|r",
+				description = AREA_ZULDAZAR_DESCRIPTION,
 				races = HORDE_ONLY,
 				lvl = 10,
 			}),
@@ -3691,7 +4288,7 @@ root(ROOTS.NeverImplemented, n(QUESTS, {
 				lvl = 30,
 			}),
 			q(50632, {	-- Battlefield Scavenging
-				description = "Type: |cFFf09f26Group|r\nCategory: |cFFf09f26Warfronts|r",
+				description = TYPE_GROUP_CATEGORY_WARFRONTS_DESCRIPTION,
 				races = HORDE_ONLY,
 				lvl = 50,
 				groups = {
@@ -3718,7 +4315,7 @@ root(ROOTS.NeverImplemented, n(QUESTS, {
 			q(50670, {
 			}),
 			q(50709, {
-				description = "Category: |cFFf09f26Warfronts|r",
+				description = CATEGORY_WARFRONTS_DESCRIPTION,
 				races = HORDE_ONLY,
 				isDaily = 1,
 				lvl = 50,
@@ -3731,7 +4328,7 @@ root(ROOTS.NeverImplemented, n(QUESTS, {
 				},
 			}),
 			q(50764, {
-				description = "Category: |cFFf09f26Warfronts|r",
+				description = CATEGORY_WARFRONTS_DESCRIPTION,
 				races = HORDE_ONLY,
 				isDaily = 1,
 				lvl = 50,
@@ -3755,7 +4352,7 @@ root(ROOTS.NeverImplemented, n(QUESTS, {
 				-- },
 			}),
 			q(51068, {	-- Raiding Their Stores
-				description = "Type: |cFFf09f26Group|r\nCategory: |cFFf09f26Warfronts|r",
+				description = TYPE_GROUP_CATEGORY_WARFRONTS_DESCRIPTION,
 				races = HORDE_ONLY,
 				lvl = 50,
 				groups = {
@@ -3786,7 +4383,7 @@ root(ROOTS.NeverImplemented, n(QUESTS, {
 				},
 			}),
 			q(51070, {	-- Raiding the Boulderfist
-				description = "Type: |cFFf09f26Group|r\nCategory: |cFFf09f26Warfronts|r",
+				description = TYPE_GROUP_CATEGORY_WARFRONTS_DESCRIPTION,
 				races = HORDE_ONLY,
 				lvl = 50,
 				groups = {
@@ -3794,7 +4391,7 @@ root(ROOTS.NeverImplemented, n(QUESTS, {
 				},
 			}),
 			q(51086, {	-- Break's Over (QI!)
-				description = "Category: |cFFf09f26Warfronts|r",
+				description = CATEGORY_WARFRONTS_DESCRIPTION,
 				races = HORDE_ONLY,
 				lvl = 50,
 				groups = {
@@ -3813,7 +4410,7 @@ root(ROOTS.NeverImplemented, n(QUESTS, {
 				-- },
 			}),
 			q(51344, {	-- To Matters at Hand
-				description = "Area: |cFFf09f26Hall of Communion|r",
+				description = AREA_HALL_OF_COMMUNION_DESCRIPTION,
 				races = HORDE_ONLY,
 				lvl = 10,
 				-- groups = {
@@ -3821,7 +4418,7 @@ root(ROOTS.NeverImplemented, n(QUESTS, {
 				-- },
 			}),
 			q(51425, {
-				description = "Category: |cFFf09f26Warfronts|r",
+				description = CATEGORY_WARFRONTS_DESCRIPTION,
 				races = ALLIANCE_ONLY,
 				lvl = 50,
 				groups = {
@@ -3833,12 +4430,12 @@ root(ROOTS.NeverImplemented, n(QUESTS, {
 				},
 			}),
 			q(51535, {
-				description = "Category: |cFFf09f26Mag'har Orc|r",
+				description = CATEGORY_MAGHAR_ORC_DESCRIPTION,
 				races = HORDE_ONLY,
 				lvl = 50,
 			}),
 			q(51567, {
-				description = "Category: |cFFf09f26Island Expeditions|r",
+				description = CATEGORY_ISLAND_EXPEDITIONS_DESCRIPTION,
 				lvl = 10,
 			}),
 			q(51703, {
@@ -3848,17 +4445,17 @@ root(ROOTS.NeverImplemented, n(QUESTS, {
 				lvl = 10,
 			}),
 			q(52012, {
-				description = "Category: |cFFf09f26Horde War Campaign|r",
+				description = CATEGORY_HORDE_WAR_CAMPAIGN_DESCRIPTION,
 				races = HORDE_ONLY,
 				lvl = 50,
 			}),
 			q(52440, {
-				description = "Category: |cFFf09f26Warfronts|r",
+				description = CATEGORY_WARFRONTS_DESCRIPTION,
 				races = ALLIANCE_ONLY,
 				lvl = 50,
 			}),
 			q(52467, {	-- Battlefield Scavenging
-				description = "Type: |cFFf09f26Group|r\nCategory: |cFFf09f26Warfronts|r",
+				description = TYPE_GROUP_CATEGORY_WARFRONTS_DESCRIPTION,
 				races = ALLIANCE_ONLY,
 				lvl = 50,
 				groups = {
@@ -3883,7 +4480,7 @@ root(ROOTS.NeverImplemented, n(QUESTS, {
 				},
 			}),
 			q(52468, {	-- Raiding Their Stores
-				description = "Type: |cFFf09f26Group|r\nCategory: |cFFf09f26Warfronts|r",
+				description = TYPE_GROUP_CATEGORY_WARFRONTS_DESCRIPTION,
 				races = ALLIANCE_ONLY,
 				lvl = 50,
 				groups = {
@@ -3914,7 +4511,7 @@ root(ROOTS.NeverImplemented, n(QUESTS, {
 				},
 			}),
 			q(52497, {	-- Raiding the Boulderfist
-				description = "Type: |cFFf09f26Group|r\nCategory: |cFFf09f26Warfronts|r",
+				description = TYPE_GROUP_CATEGORY_WARFRONTS_DESCRIPTION,
 				races = ALLIANCE_ONLY,
 				lvl = 50,
 				groups = {
@@ -3922,14 +4519,14 @@ root(ROOTS.NeverImplemented, n(QUESTS, {
 				},
 			}),
 			q(52991, {	-- [REMOVED]
-				description = "Category: |cFFf09f26Hallow's End|r",
+				description = CATEGORY_HALLOWS_END_DESCRIPTION,
 				lvl = 10,
 				groups = {
 					i(162972),	-- Bloody Apple (QI!)
 				},
 			}),
 			q(53080, {
-				description = "Category: |cFFf09f26Warfronts|r",
+				description = CATEGORY_WARFRONTS_DESCRIPTION,
 				races = ALLIANCE_ONLY,
 				isDaily = 1,
 				lvl = 50,
@@ -3942,69 +4539,69 @@ root(ROOTS.NeverImplemented, n(QUESTS, {
 				},
 			}),
 			q(53146, {
-				description = "Area: |cFFf09f26Arathi Highlands|r",
+				description = AREA_ARATHI_HIGHLANDS_DESCRIPTION,
 				races = ALLIANCE_ONLY,
 				lvl = 50,
 			}),
 			q(53148, {
-				description = "Area: |cFFf09f26Arathi Highlands|r",
+				description = AREA_ARATHI_HIGHLANDS_DESCRIPTION,
 				races = HORDE_ONLY,
 				lvl = 50,
 			}),
 			q(53149, {
-				description = "Area: |cFFf09f26Arathi Highlands|r",
+				description = AREA_ARATHI_HIGHLANDS_DESCRIPTION,
 				races = ALLIANCE_ONLY,
 				lvl = 50,
 			}),
 			q(53150, {
-				description = "Area: |cFFf09f26Arathi Highlands|r",
+				description = AREA_ARATHI_HIGHLANDS_DESCRIPTION,
 				races = HORDE_ONLY,
 				lvl = 50,
 			}),
 			q(53162, {
-				description = "Area: |cFFf09f26Arathi Highlands|r",
+				description = AREA_ARATHI_HIGHLANDS_DESCRIPTION,
 				races = ALLIANCE_ONLY,
 				lvl = 50,
 			}),
 			q(53173, {
-				description = "Area: |cFFf09f26Arathi Highlands|r",
+				description = AREA_ARATHI_HIGHLANDS_DESCRIPTION,
 				races = HORDE_ONLY,
 				lvl = 50,
 			}),
 			q(53179, {
-				description = "Area: |cFFf09f26Arathi Highlands|r",
+				description = AREA_ARATHI_HIGHLANDS_DESCRIPTION,
 				races = ALLIANCE_ONLY,
 				lvl = 50,
 			}),
 			q(53190, {
-				description = "Area: |cFFf09f26Arathi Highlands|r",
+				description = AREA_ARATHI_HIGHLANDS_DESCRIPTION,
 				races = HORDE_ONLY,
 				lvl = 50,
 			}),
 			q(53192, {
-				description = "Area: |cFFf09f26Arathi Highlands|r",
+				description = AREA_ARATHI_HIGHLANDS_DESCRIPTION,
 				races = ALLIANCE_ONLY,
 				lvl = 50,
 			}),
 			q(53193, {
-				description = "Area: |cFFf09f26Arathi Highlands|r",
+				description = AREA_ARATHI_HIGHLANDS_DESCRIPTION,
 				races = HORDE_ONLY,
 				lvl = 50,
 			}),
 			q(53199, {
-				description = "Area: |cFFf09f26Zuldazar|r",
+				description = AREA_ZULDAZAR_DESCRIPTION,
 				lvl = 50,
 			}),
 			q(53358, {
 				lvl = 10,
 			}),
 			q(53413, {
-				description = "Category: |cFFf09f26Warfronts|r",
+				description = CATEGORY_WARFRONTS_DESCRIPTION,
 				races = ALLIANCE_ONLY,
 				lvl = 50,
 			}),
 			q(53415, {
-				description = "Category: |cFFf09f26Warfronts|r",
+				description = CATEGORY_WARFRONTS_DESCRIPTION,
 				races = HORDE_ONLY,
 				lvl = 50,
 			}),
@@ -4690,12 +5287,12 @@ root(ROOTS.NeverImplemented, n(QUESTS, {
 		expansion(EXPANSION.BFA, patch(1,0), {
 			-- Unsorted
 			q(53987, {
-				description = "Category: |cFFf09f26Horde War Campaign|r",
+				description = CATEGORY_HORDE_WAR_CAMPAIGN_DESCRIPTION,
 				races = HORDE_ONLY,
 				lvl = 50,
 			}),
 			q(54210, {
-				description = "Category: |cFFf09f26Alliance War Campaign|r",
+				description = CATEGORY_ALLIANCE_WAR_CAMPAIGN_DESCRIPTION,
 				races = ALLIANCE_ONLY,
 				lvl = 50,
 			}),
@@ -4799,21 +5396,21 @@ root(ROOTS.NeverImplemented, n(QUESTS, {
 		expansion(EXPANSION.BFA, patch(1,5), {
 			-- Unsorted
 			q(53787, {
-				description = "Category: |cFFf09f26Engineering|r",
+				description = CATEGORY_ENGINEERING_DESCRIPTION,
 				lvl = 50,
 			}),
 			q(53943, {
-				description = "Category: |cFFf09f26Engineering|r",
+				description = CATEGORY_ENGINEERING_DESCRIPTION,
 				races = ALLIANCE_ONLY,
 				lvl = 50,
 			}),
 			q(53953, {
-				description = "Category: |cFFf09f26Brawler's Guild|r",
+				description = [[~L.CATEGORY_BRAWLERS_GUILD_DESCRIPTION]],
 				races = HORDE_ONLY,
 				lvl = 60,
 			}),
 			q(54957, {
-				description = "Area: |cFFf09f26Trueshot Lodge|r",
+				description = AREA_TRUESHOT_LODGE_DESCRIPTION,
 				lvl = 50,
 			}),
 			q(55667, {
@@ -4917,11 +5514,11 @@ root(ROOTS.NeverImplemented, n(QUESTS, {
 				lvl = 50,
 			}),
 			q(54941, {
-				description = "Area: |cFFf09f26Nazjatar|r",
+				description = AREA_NAZJATAR_DESCRIPTION,
 				lvl = 50,
 			}),
 			q(55111, {
-				description = "Area: |cFFf09f26Nazjatar|r",
+				description = AREA_NAZJATAR_DESCRIPTION,
 				lvl = 50,
 				groups = {
 					i(169444, {	-- Creature Compendium: Zanj'ir Naga
@@ -4930,190 +5527,190 @@ root(ROOTS.NeverImplemented, n(QUESTS, {
 				},
 			}),
 			q(55224, {
-				description = "Area: |cFFf09f26Nazjatar|r",
+				description = AREA_NAZJATAR_DESCRIPTION,
 				isDaily = 1,
 				lvl = 50,
 				_drop = { "g" },
 			}),
 			q(55225, {
-				description = "Area: |cFFf09f26Nazjatar|r",
+				description = AREA_NAZJATAR_DESCRIPTION,
 				isDaily = 1,
 				lvl = 50,
 			}),
 			q(55226, {
-				description = "Area: |cFFf09f26Nazjatar|r",
+				description = AREA_NAZJATAR_DESCRIPTION,
 				isDaily = 1,
 				lvl = 50,
 			}),
 			q(55483, {
-				description = "Area: |cFFf09f26Nazjatar|r",
+				description = AREA_NAZJATAR_DESCRIPTION,
 				races = HORDE_ONLY,
 				lvl = 50,
 			}),
 			q(55484, {
-				description = "Area: |cFFf09f26Nazjatar|r",
+				description = AREA_NAZJATAR_DESCRIPTION,
 				races = HORDE_ONLY,
 				lvl = 50,
 			}),
 			q(55487, {
-				description = "Area: |cFFf09f26Nazjatar|r",
+				description = AREA_NAZJATAR_DESCRIPTION,
 				races = HORDE_ONLY,
 				lvl = 50,
 			}),
 			q(55523, {
-				description = "Area: |cFFf09f26Nazjatar|r",
+				description = AREA_NAZJATAR_DESCRIPTION,
 				lvl = 50,
 			}),
 			q(55524, {
-				description = "Area: |cFFf09f26Nazjatar|r",
+				description = AREA_NAZJATAR_DESCRIPTION,
 				lvl = 50,
 			}),
 			q(55525, {
-				description = "Area: |cFFf09f26Nazjatar|r",
+				description = AREA_NAZJATAR_DESCRIPTION,
 				lvl = 50,
 			}),
 			q(55526, {
-				description = "Area: |cFFf09f26Nazjatar|r",
+				description = AREA_NAZJATAR_DESCRIPTION,
 				lvl = 50,
 			}),
 			q(55527, {
-				description = "Area: |cFFf09f26Nazjatar|r",
+				description = AREA_NAZJATAR_DESCRIPTION,
 				lvl = 50,
 			}),
 			q(55722, {
-				description = "Area: |cFFf09f26Nazjatar|r",
+				description = AREA_NAZJATAR_DESCRIPTION,
 				isDaily = 1,
 				lvl = 50,
 			}),
 			q(55788, {
-				description = "Area: |cFFf09f26Nazjatar|r",
+				description = AREA_NAZJATAR_DESCRIPTION,
 				isDaily = 1,
 				lvl = 50,
 			}),
 			q(55802, {
-				description = "Area: |cFFf09f26Nazjatar|r",
+				description = AREA_NAZJATAR_DESCRIPTION,
 				isDaily = 1,
 				lvl = 50,
 			}),
 			q(55803, {
-				description = "Area: |cFFf09f26Nazjatar|r",
+				description = AREA_NAZJATAR_DESCRIPTION,
 				isDaily = 1,
 				lvl = 50,
 			}),
 			q(55804, {
-				description = "Area: |cFFf09f26Nazjatar|r",
+				description = AREA_NAZJATAR_DESCRIPTION,
 				isDaily = 1,
 				lvl = 50,
 			}),
 			q(55805, {
-				description = "Area: |cFFf09f26Nazjatar|r",
+				description = AREA_NAZJATAR_DESCRIPTION,
 				isDaily = 1,
 				lvl = 50,
 			}),
 			q(55806, {
-				description = "Area: |cFFf09f26Nazjatar|r",
+				description = AREA_NAZJATAR_DESCRIPTION,
 				isDaily = 1,
 				lvl = 50,
 			}),
 			q(55807, {
-				description = "Area: |cFFf09f26Nazjatar|r",
+				description = AREA_NAZJATAR_DESCRIPTION,
 				isDaily = 1,
 				lvl = 50,
 			}),
 			q(55808, {
-				description = "Area: |cFFf09f26Nazjatar|r",
+				description = AREA_NAZJATAR_DESCRIPTION,
 				isDaily = 1,
 				lvl = 50,
 			}),
 			q(55809, {
-				description = "Area: |cFFf09f26Nazjatar|r",
+				description = AREA_NAZJATAR_DESCRIPTION,
 				isDaily = 1,
 				lvl = 50,
 			}),
 			q(55826, {
-				description = "Area: |cFFf09f26Nazjatar|r",
+				description = AREA_NAZJATAR_DESCRIPTION,
 				isDaily = 1,
 				lvl = 50,
 			}),
 			q(55835, {
-				description = "Area: |cFFf09f26Nazjatar|r",
+				description = AREA_NAZJATAR_DESCRIPTION,
 				isDaily = 1,
 				lvl = 50,
 			}),
 			q(55838, {
-				description = "Area: |cFFf09f26Nazjatar|r",
+				description = AREA_NAZJATAR_DESCRIPTION,
 				isDaily = 1,
 				lvl = 50,
 			}),
 			q(55839, {
-				description = "Area: |cFFf09f26Nazjatar|r",
+				description = AREA_NAZJATAR_DESCRIPTION,
 				isDaily = 1,
 				lvl = 50,
 			}),
 			q(55840, {
-				description = "Area: |cFFf09f26Nazjatar|r",
+				description = AREA_NAZJATAR_DESCRIPTION,
 				isDaily = 1,
 				lvl = 50,
 			}),
 			q(55841, {
-				description = "Area: |cFFf09f26Nazjatar|r",
+				description = AREA_NAZJATAR_DESCRIPTION,
 				isDaily = 1,
 				lvl = 50,
 			}),
 			q(55842, {
-				description = "Area: |cFFf09f26Nazjatar|r",
+				description = AREA_NAZJATAR_DESCRIPTION,
 				isDaily = 1,
 				lvl = 50,
 			}),
 			q(55843, {
-				description = "Area: |cFFf09f26Nazjatar|r",
+				description = AREA_NAZJATAR_DESCRIPTION,
 				isDaily = 1,
 				lvl = 50,
 			}),
 			q(55844, {
-				description = "Area: |cFFf09f26Nazjatar|r",
+				description = AREA_NAZJATAR_DESCRIPTION,
 				isDaily = 1,
 				lvl = 50,
 			}),
 			q(56080, {
-				description = "Area: |cFFf09f26Nazjatar|r",
+				description = AREA_NAZJATAR_DESCRIPTION,
 				lvl = 50,
 			}),
 			q(56081, {
-				description = "Area: |cFFf09f26Nazjatar|r",
+				description = AREA_NAZJATAR_DESCRIPTION,
 				lvl = 50,
 			}),
 			q(56138, {
-				description = "Type: |cFFf09f26Group|r\nArea: |cFFf09f26Mechagon|r",
+				description = TYPE_GROUP_AREA_MECHAGON_DESCRIPTION,
 				lvl = 50,
 			}),
 			q(56406, {
-				description = "Area: |cFFf09f26Nazjatar|r",
+				description = AREA_NAZJATAR_DESCRIPTION,
 				repeatable = 1,
 				lvl = 50,
 			}),
 			q(56409, {
-				description = "Area: |cFFf09f26Nazjatar|r",
+				description = AREA_NAZJATAR_DESCRIPTION,
 				repeatable = 1,
 				lvl = 50,
 			}),
 			q(56411, {
-				description = "Area: |cFFf09f26Nazjatar|r",
+				description = AREA_NAZJATAR_DESCRIPTION,
 				repeatable = 1,
 				lvl = 50,
 			}),
 			q(56412, {
-				description = "Area: |cFFf09f26Nazjatar|r",
+				description = AREA_NAZJATAR_DESCRIPTION,
 				repeatable = 1,
 				lvl = 50,
 			}),
 			q(56415, {
-				description = "Area: |cFFf09f26Nazjatar|r",
+				description = AREA_NAZJATAR_DESCRIPTION,
 				repeatable = 1,
 				lvl = 50,
 			}),
 			q(56416, {
-				description = "Area: |cFFf09f26Nazjatar|r",
+				description = AREA_NAZJATAR_DESCRIPTION,
 				repeatable = 1,
 				lvl = 50,
 			}),
@@ -5357,10 +5954,10 @@ root(ROOTS.NeverImplemented, n(QUESTS, {
 			q(58089),	-- Test Quest
 			-- Unsorted
 			q(54052, {
-				description = "Category: |cFFf09f26Questfall|r",
+				description = CATEGORY_QUESTFALL_DESCRIPTION,
 			}),
 			q(56622, {
-				description = "Area: |cFFf09f26Ashran|r",
+				description = AREA_ASHRAN_DESCRIPTION,
 				races = HORDE_ONLY,
 				lvl = 60,
 				groups = {
@@ -5371,7 +5968,7 @@ root(ROOTS.NeverImplemented, n(QUESTS, {
 				},
 			}),
 			q(56623, {
-				description = "Area: |cFFf09f26Ashran|r",
+				description = AREA_ASHRAN_DESCRIPTION,
 				races = ALLIANCE_ONLY,
 				lvl = 60,
 				groups = {
@@ -5382,11 +5979,11 @@ root(ROOTS.NeverImplemented, n(QUESTS, {
 				},
 			}),
 			q(57308, {
-				description = "Type: |cFFf09f26PvP|r\nCategory: |cFFf09f26Korrak's Revenge|r",
+				description = [[~L.TYPE_PVP_CATEGORY_KORRAKS_REVENGE_DESCRIPTION]],
 				lvl = 10,
 			}),
 			q(57319, {
-				description = "Type: |cFFf09f26PvP|r\nCategory: |cFFf09f26Korrak's Revenge|r",
+				description = [[~L.TYPE_PVP_CATEGORY_KORRAKS_REVENGE_DESCRIPTION]],
 				lvl = 10,
 			}),
 			-- tools
@@ -5452,33 +6049,33 @@ root(ROOTS.NeverImplemented, n(QUESTS, {
 			q(57874),	-- Visions of a Dark Destiny
 			-- Unsorted
 			q(55036, {
-				description = "Area: |cFFf09f26Prototype|r",
+				description = AREA_PROTOTYPE_DESCRIPTION,
 				lvl = 50,
 			}),
 			q(55037, {
-				description = "Area: |cFFf09f26Prototype|r",
+				description = AREA_PROTOTYPE_DESCRIPTION,
 				lvl = 50,
 			}),
 			q(57022, {
-				description = "Area: |cFFf09f26Uldum|r",
+				description = AREA_ULDUM_DESCRIPTION,
 				lvl = 50,
 			}),
 			q(57155, {
-				description = "Area: |cFFf09f26Crucible of Storms|r",
+				description = AREA_CRUCIBLE_OF_STORMS_DESCRIPTION,
 				races = ALLIANCE_ONLY,
 				lvl = 50,
 			}),
 			q(57156, {
-				description = "Area: |cFFf09f26Crucible of Storms|r",
+				description = AREA_CRUCIBLE_OF_STORMS_DESCRIPTION,
 				races = HORDE_ONLY,
 				lvl = 50,
 			}),
 			q(57370, {
-				description = "Area: |cFFf09f26Uldum|r",
+				description = AREA_ULDUM_DESCRIPTION,
 				lvl = 50,
 			}),
 			q(57371, {
-				description = "Area: |cFFf09f26Uldum|r",
+				description = AREA_ULDUM_DESCRIPTION,
 				lvl = 50,
 			}),
 			q(58703),	--
@@ -5671,7 +6268,7 @@ root(ROOTS.NeverImplemented, n(QUESTS, {
 		-- 8.x.x
 		n(P8xx, {
 			q(54168, {
-				description = "Category: |cFFf09f26Free T-Shirt Day|r",
+				description = CATEGORY_FREE_T_SHIRT_DAY_DESCRIPTION,
 				races = HORDE_ONLY,
 				repeatable = 1,
 				isDaily = 1,
@@ -6885,15 +7482,15 @@ root(ROOTS.NeverImplemented, n(QUESTS, {
 			q(63432),
 			q(63729),
 			q(63862, {
-				description = "Area: |cFFf09f26Korthia|r",
+				description = AREA_KORTHIA_DESCRIPTION,
 				lvl = 60,
 			}),
 			q(63946, {
-				description = "Category: |cFFf09f26The Archivists' Codex|r",
+				description = CATEGORY_THE_ARCHIVISTS_CODEX_DESCRIPTION,
 				lvl = 60,
 			}),
 			q(64569, {
-				description = "Area: |cFFf09f26Bastion|r",
+				description = AREA_BASTION_DESCRIPTION,
 				lvl = 60,
 			}),
 			-- Quest from Unsorted

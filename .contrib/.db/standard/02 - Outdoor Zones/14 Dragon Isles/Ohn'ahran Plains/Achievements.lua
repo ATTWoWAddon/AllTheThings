@@ -2,6 +2,80 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local ONLY_AVAILABLE_WHILE_THE_DAILY_QUEST_COUNTING_ARGALI_DESCRIPTION = createLocalizationString({
+	readable = "Only available while the Daily Quest Counting Argali(66698) is up.",
+	constant = "ONLY_AVAILABLE_WHILE_THE_DAILY_QUEST_COUNTING_ARGALI_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Only available while the Daily Quest Counting Argali(66698) is up.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "仅在每日任务数绒羊(66698)开放期间可用。",
+		-- TODO: tw = "",
+	},
+});
+local ONLY_AVAILABLE_WHERE_CAMP_IS_AT_DESCRIPTION = createLocalizationString({
+	readable = "Only available where camp is at.",
+	constant = "ONLY_AVAILABLE_WHERE_CAMP_IS_AT_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Only available where camp is at.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "仅在营地所在位置可用。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_GOOD_BAKAR_WONT_SHOW_UP_UNTIL_YOU_DESCRIPTION = createLocalizationString({
+	readable = "This good bakar won't show up until you start The Trouble with Taivan.",
+	constant = "THIS_GOOD_BAKAR_WONT_SHOW_UP_UNTIL_YOU_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This good bakar won't show up until you start |cffffff00The Trouble with Taivan|r.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "这只乖巴卡尔在你开始|cffffff00泰瓦恩的纷扰|r之前不会出现。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_GOOD_LARGE_BAKAR_WILL_BE_UNAVAILABLE_TO_DESCRIPTION = createLocalizationString({
+	readable = "This good (large) bakar will be unavailable to pet until completing Taivan's Purpose.",
+	constant = "THIS_GOOD_LARGE_BAKAR_WILL_BE_UNAVAILABLE_TO_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This good (large) bakar will be unavailable to pet until completing |cffffff00Taivan's Purpose|r.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在完成|cffffff00泰瓦恩的使命|r之前，无法抚摸这只乖（大）巴卡尔。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(DRAGON_ISLES, OHNAHRAN_PLAINS, {
 	timeline = { ADDED_10_0_2_LAUNCH },
 	groups = {
@@ -184,7 +258,7 @@ maproot(DRAGON_ISLES, OHNAHRAN_PLAINS, {
 					coord = { 85.1, 22.5, OHNAHRAN_PLAINS },
 				}),
 				crit(55321, {	-- Ellam
-					description = "Only available while the Daily Quest Counting Argali(66698) is up.",
+					description = ONLY_AVAILABLE_WHILE_THE_DAILY_QUEST_COUNTING_ARGALI_DESCRIPTION,
 					crs = { 187667 },	-- Ellam
 					coord = { 76.7, 30.5, OHNAHRAN_PLAINS },
 				}),
@@ -197,7 +271,7 @@ maproot(DRAGON_ISLES, OHNAHRAN_PLAINS, {
 					coord = { 83.9, 25.9, OHNAHRAN_PLAINS },
 				}),
 				crit(55327, {	-- Hugo
-					description = "Only available where camp is at.",
+					description = ONLY_AVAILABLE_WHERE_CAMP_IS_AT_DESCRIPTION,
 					crs = { 189377 },	-- Hugo
 					coord = { 70.6, 63.6, OHNAHRAN_PLAINS },
 				}),
@@ -224,12 +298,12 @@ maproot(DRAGON_ISLES, OHNAHRAN_PLAINS, {
 				crit(55347, {	-- Soyoo
 					crs = { 197514 },	-- Soyoo
 					coord = { 71.6, 49.7, OHNAHRAN_PLAINS },
-					description = "This good bakar won't show up until you start |cffffff00The Trouble with Taivan|r.",
+					description = THIS_GOOD_BAKAR_WONT_SHOW_UP_UNTIL_YOU_DESCRIPTION,
 				}),
 				crit(55325, {	-- Taivan
 					crs = { 197518 },	-- Taivan
 					coord = { 61.8, 38.7, OHNAHRAN_PLAINS },
-					description = "This good (large) bakar will be unavailable to pet until completing |cffffff00Taivan's Purpose|r.",
+					description = THIS_GOOD_LARGE_BAKAR_WILL_BE_UNAVAILABLE_TO_DESCRIPTION,
 				}),
 				crit(55318, {	-- Tseg
 					crs = { 189276 },	-- Tseg

@@ -1350,7 +1350,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.ELWYNN_FOREST, {
 						},
 					}),
 					i(1191, {	-- Bag of Marbles
-						description = "One of the single best PvE defensive cooldowns. Choose your targets wisely... Save for Patchwerk!",
+						description = [[~L.ONE_OF_THE_SINGLE_BEST_PVE_DEFENSIVE_COOLDOWNS_DESCRIPTION]],
 					}),
 				},
 			}),
@@ -1951,7 +1951,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.ELWYNN_FOREST, {
 				},
 			}),
 			n(844, {	-- Antonio Perelli <Traveling Salesman>
-				description = "This vendor travels in a big circuit from Elwynn Forest (stopping in Goldshire) to Westfall (stopping in Sentinel Hill) to Duskwood (stopping in Darkshire) to Redridge Mountains (stopping in Lakeshire) and then back to Elwynn Forest. If you cannot find him in this zone, check one of the other three.",
+				description = [[~L.THIS_VENDOR_TRAVELS_IN_A_BIG_CIRCUIT_FROM_DESCRIPTION]],
 				coords = {
 					{ 19.6, 60.6, MAP.DUSKWOOD },
 					{ 50.8, 66.6, MAP.DUSKWOOD },
@@ -2189,7 +2189,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.ELWYNN_FOREST, {
 				cr = 248278,	-- Croaky
 			}),
 			i(247883, {	-- Crude Wax Effigy
-				description = "You can continue to Disenchant these to level your enchanting well beyond skill level 40.",
+				description = [[~L.YOU_CAN_CONTINUE_TO_DISENCHANT_THESE_TO_LEVEL_DESCRIPTION]],
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				cr = 476,	-- Kobold Geomancer
 			}),

@@ -3,6 +3,63 @@
 -----------------------------------------------------
 
 ------ Encounter Constants ------
+
+-- Descriptions used by this file.
+local THE_REVIVAL_CATALYST_IS_A_SYSTEM_THAT_LETS_CE69E_DESCRIPTION = createLocalizationString({
+	readable = "The Revival Catalyst is a system that lets you convert non-set items from the Aberrus R...",
+	constant = "THE_REVIVAL_CATALYST_IS_A_SYSTEM_THAT_LETS_CE69E_DESCRIPTION",
+	export = true,
+	text = {
+		en = "The Revival Catalyst is a system that lets you convert non-set items from the Aberrus Raid into your class' Tier Transmog Set.\n\nThe catalyst is in Tyrhold in Thaldraszus, Dragon Isles.\n\nMake sure to equip your item first before converting it.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "复兴化生台是一个系统，可让你把亚贝鲁斯团队副本中的非套装物品转化为你职业的套装幻化。\n\n化生台位于巨龙群岛索德拉苏斯的提尔要塞。\n\n转化前请务必先装备好你的物品。",
+		-- TODO: tw = "",
+	},
+});
+local YOU_NEED_TO_FIND_AN_EVOKER_WHO_IS_DESCRIPTION = createLocalizationString({
+	readable = "You need to find an Evoker who is doing this quest.",
+	constant = "YOU_NEED_TO_FIND_AN_EVOKER_WHO_IS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "You need to find an Evoker who is doing this quest.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "你需要找到一名正在做此任务的唤魔师。",
+		-- TODO: tw = "",
+	},
+});
+local MAY_DROP_FROM_OPEN_WORLD_CONTENT_WORLD_BOSSES_DESCRIPTION = createLocalizationString({
+	readable = "May drop from open world content. World Bosses drop 10 and rares drop 3.",
+	constant = "MAY_DROP_FROM_OPEN_WORLD_CONTENT_WORLD_BOSSES_DESCRIPTION",
+	export = true,
+	text = {
+		en = "May drop from open world content. World Bosses drop 10 and rares drop 3.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "可能从户外世界内容中掉落。世界首领掉落 10 个，稀有怪物掉落 3 个。",
+		-- TODO: tw = "",
+	},
+});
+
 local KAZZARA = 2522;
 local AMALGAMATION = 2529;
 local EXPERIMENTS = 2530;
@@ -296,7 +353,7 @@ local TIMELINE_LFR = { ADDED_10_1_0, REMOVED_11_0_2, ADDED_12_0_5 }
 -- The upgrade track must sit on the Catalyst object itself: the runtime lookup selects by catalystID, finds the node carrying the matching trackID, then pops its Class headers.
 local RevivalCatalyst = function(upgradeTrackID, groups)
 	return o(382621, {	-- Revival Catalyst Console
-		description = "The Revival Catalyst is a system that lets you convert non-set items from the Aberrus Raid into your class' Tier Transmog Set.\n\nThe catalyst is in Tyrhold in Thaldraszus, Dragon Isles.\n\nMake sure to equip your item first before converting it.",
+		description = THE_REVIVAL_CATALYST_IS_A_SYSTEM_THAT_LETS_CE69E_DESCRIPTION,
 		coord = { 60.6, 53.8, THALDRASZUS },
 		modelScale = 4,
 		catalystID = 6,	-- ItemBonus.Value_0 DF:S2
@@ -321,7 +378,7 @@ root(ROOTS.Instances, expansion(EXPANSION.DF, {
 		groups = {
 			header(HEADERS.Item, 204177, {	-- Nasz'uro, the Unbound Legacy
 				i(204274, {	-- Ancient Memories
-					description = "You need to find an Evoker who is doing this quest.",
+					description = YOU_NEED_TO_FIND_AN_EVOKER_WHO_IS_DESCRIPTION,
 					groups = {
 						r(407161, {	-- Immaculate Coalescing Dracothyst
 							requireSkill = JEWELCRAFTING,
@@ -338,7 +395,7 @@ root(ROOTS.Instances, expansion(EXPANSION.DF, {
 					},
 				}),
 				i(205257, {	-- Temporal Vestigial
-					description = "May drop from open world content. World Bosses drop 10 and rares drop 3.",
+					description = MAY_DROP_FROM_OPEN_WORLD_CONTENT_WORLD_BOSSES_DESCRIPTION,
 				}),
 				n(QUESTS, bubbleDownSelf({
 					races = { DRACTHYR_ALLIANCE, DRACTHYR_HORDE },

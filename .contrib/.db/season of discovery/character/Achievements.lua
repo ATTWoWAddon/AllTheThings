@@ -27,8 +27,7 @@ root(ROOTS.Character, n(ACHIEVEMENTS, {
 	ach(16),	-- Did Somebody Order a Knuckle Sandwich?
 	ach(2716),	-- Dual Talent Specialization
 	applyclassicphase(PHASE_THREE_DMF_CARDS, ach(2336, {	-- Insane in the Membrane
-		description =
-			"Insane in the Membrane is a Feat of Strength that rewards the title <The Insane>. This feat requires you to become honored with the Bloodsail Buccaneers and exalted with the Steamwheedle Cartel (Booty Bay, Everlook, Gadgetzan, Ratchet), Ravenholdt, Darkmoon Faire, and the Shen'dralar. After Cataclysm it does not require that all of these reputation levels be reached at the same time, however, prior to that you must have them all at the same time. Raising reputation with these factions is typically very difficult, time-consuming, and costly.",
+		description = [[~L.INSANE_IN_THE_MEMBRANE_IS_A_FEAT_OF_DESCRIPTION]],
 	})),
 	ach(6),	-- Level 10
 	ach(7),	-- Level 20

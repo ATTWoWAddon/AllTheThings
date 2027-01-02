@@ -3,13 +3,13 @@
 -----------------------------------------------------
 root(ROOTS.WorldDrops, {
 	pickpocketing(true, {
-		description = "A Rogue can use their Pick Pocket skill to steal the following items from mobs of a specific area.",
+		description = [[~L.A_ROGUE_CAN_USE_THEIR_PICK_POCKET_SKILL_DESCRIPTION]],
 		groups = {
 			i(6150, {	-- A Frayed Knot
-				description = "Can be pickpocketed from Classic humanoids.",
+				description = [[~L.CAN_BE_PICKPOCKETED_FROM_CLASSIC_HUMANOIDS_DESCRIPTION]],
 			}),
 			i(5373, {	-- Lucky Charm
-				description = "While there's no evidence to suggest that having this item will make the thing you want drop for you, Crieve totally got his second binding after only 97 weeks of Baron Geddon with this bad boy in his bags. Without it, it'd probably have been more than that!",
+				description = [[~L.WHILE_THERES_NO_EVIDENCE_TO_SUGGEST_THAT_HAVING_DESCRIPTION]],
 			}),
 		},
 	}),

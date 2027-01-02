@@ -2,6 +2,584 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local PROTIP_BEGIN_WITH_THE_WILD_HATCHLINGS_FOUND_UNDER_DESCRIPTION = createLocalizationString({
+	readable = "Protip: Begin with the Wild Hatchlings found under the header for 'Order of the Cloud S...",
+	constant = "PROTIP_BEGIN_WITH_THE_WILD_HATCHLINGS_FOUND_UNDER_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Protip: Begin with the Wild Hatchlings found under the header for 'Order of the Cloud Serpent' as they only appears as primary pets. Battling them requires being Exalted with said faction.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "小贴士：先从“云端翔龙骑士团”标题下的野生雏龙开始，因为它们只作为主宠出现。与它们对战需要在该阵营达到崇拜声望。",
+		-- TODO: tw = "",
+	},
+});
+local CAN_BE_FOUND_ON_THE_RIVERSIDE_DESCRIPTION = createLocalizationString({
+	readable = "Can be found on the riverside.",
+	constant = "CAN_BE_FOUND_ON_THE_RIVERSIDE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Can be found on the riverside.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "可在河边找到。",
+		-- TODO: tw = "",
+	},
+});
+local CAN_ONLY_BE_FOUND_AS_PRIMARY_PETS_AT_DESCRIPTION = createLocalizationString({
+	readable = "Can only be found as primary pets at the given location. Otherwise found as secondary p...",
+	constant = "CAN_ONLY_BE_FOUND_AS_PRIMARY_PETS_AT_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Can only be found as primary pets at the given location. Otherwise found as secondary pet on Timeless Isle.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "只能在给定位置作为主宠找到。此外可在永恒岛作为副宠找到。",
+		-- TODO: tw = "",
+	},
+});
+local COMMONLY_FOUND_THROUGHOUT_THE_ZONE_DESCRIPTION = createLocalizationString({
+	readable = "Commonly found throughout the zone.",
+	constant = "COMMONLY_FOUND_THROUGHOUT_THE_ZONE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Commonly found throughout the zone.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在整个区域内都很常见。",
+		-- TODO: tw = "",
+	},
+});
+local CAN_BE_FOUND_ON_MULTIPLE_LOCATIONS_IN_SOUTHERN_DESCRIPTION = createLocalizationString({
+	readable = "Can be found on multiple locations in southern half of Jade Forest, but only a few spaw...",
+	constant = "CAN_BE_FOUND_ON_MULTIPLE_LOCATIONS_IN_SOUTHERN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Can be found on multiple locations in southern half of Jade Forest, but only a few spawns at each. Use a macro to find them. Otherwise found as secondary pet.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "可在翡翠林南半部的多个位置找到，但每处只有少量刷新。可使用宏来寻找。此外也可作为副宠找到。",
+		-- TODO: tw = "",
+	},
+});
+local CAN_BE_FOUND_THROUGHOUT_THE_ZONE_BUT_THEY_DESCRIPTION = createLocalizationString({
+	readable = "Can be found throughout the zone, but they are few and far between. Otherwise found as...",
+	constant = "CAN_BE_FOUND_THROUGHOUT_THE_ZONE_BUT_THEY_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Can be found throughout the zone, but they are few and far between. Otherwise found as secondary pet.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "可在整个区域内找到，但非常稀少。此外也可作为副宠找到。",
+		-- TODO: tw = "",
+	},
+});
+local CAN_ONLY_BE_FOUND_AS_PRIMARY_PET_AT_DESCRIPTION = createLocalizationString({
+	readable = "Can only be found as primary pet at the given location. Otherwise found as secondary pet.",
+	constant = "CAN_ONLY_BE_FOUND_AS_PRIMARY_PET_AT_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Can only be found as primary pet at the given location. Otherwise found as secondary pet.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "只能在给定位置作为主宠找到。此外可作为副宠找到。",
+		-- TODO: tw = "",
+	},
+});
+local CAN_ONLY_BE_FOUND_AS_PRIMARY_PET_AT_431F1_DESCRIPTION = createLocalizationString({
+	readable = "Can only be found as primary pet at the given locations. Otherwise found as secondary pet.",
+	constant = "CAN_ONLY_BE_FOUND_AS_PRIMARY_PET_AT_431F1_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Can only be found as primary pet at the given locations. Otherwise found as secondary pet.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "只能在给定的各个位置作为主宠找到。此外可作为副宠找到。",
+		-- TODO: tw = "",
+	},
+});
+local CAN_BE_FOUND_AROUND_THE_BODY_OF_WATER_DESCRIPTION = createLocalizationString({
+	readable = "Can be found around the body of water between Paw'don Village and Krasarang Wilds.",
+	constant = "CAN_BE_FOUND_AROUND_THE_BODY_OF_WATER_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Can be found around the body of water between Paw'don Village and Krasarang Wilds.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "可在坡东村与卡桑琅丛林之间的水域周围找到。",
+		-- TODO: tw = "",
+	},
+});
+local CAN_BE_FOUND_AROUND_THE_BODY_OF_WATER_79B64_DESCRIPTION = createLocalizationString({
+	readable = "Can be found around the body of water between Paw'don Village and Krasarang Wilds. Resp...",
+	constant = "CAN_BE_FOUND_AROUND_THE_BODY_OF_WATER_79B64_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Can be found around the body of water between Paw'don Village and Krasarang Wilds. Respawns after some minutes as long as their Silfang Otter parent is still alive. Only a few spawns as primary pets, but common as secondary pets.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "可在坡东村与卡桑琅丛林之间的水域周围找到。只要其银牙水獭亲本仍然存活，数分钟后就会重新刷新。作为主宠只有少量刷新，但作为副宠很常见。",
+		-- TODO: tw = "",
+	},
+});
+local CAN_BE_FOUND_AROUND_THE_TEMPLE_OF_THE_DESCRIPTION = createLocalizationString({
+	readable = "Can be found around the Temple of the Jade Serpent.",
+	constant = "CAN_BE_FOUND_AROUND_THE_TEMPLE_OF_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Can be found around the Temple of the Jade Serpent.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "可在青龙寺周围找到。",
+		-- TODO: tw = "",
+	},
+});
+local IT_WILL_ONLY_APPEAR_TO_ALCHEMISTS_WHO_DONT_DESCRIPTION = createLocalizationString({
+	readable = "It will only appear to alchemists who don't yet know the recipe. May require Pandaria A...",
+	constant = "IT_WILL_ONLY_APPEAR_TO_ALCHEMISTS_WHO_DONT_DESCRIPTION",
+	export = true,
+	text = {
+		en = "It will only appear to alchemists who don't yet know the recipe. May require Pandaria Alchemy 50.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "它只会对尚未学会该配方的炼金术士出现。可能需要潘达利亚炼金术50点。",
+		-- TODO: tw = "",
+	},
+});
+local CASTER_GIVE_THIS_ONE_A_STAFF_DESCRIPTION = createLocalizationString({
+	readable = "CASTER: Give this one a staff.",
+	constant = "CASTER_GIVE_THIS_ONE_A_STAFF_DESCRIPTION",
+	export = true,
+	text = {
+		en = "CASTER: Give this one a staff.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "法系：给这位一把法杖。",
+		-- TODO: tw = "",
+	},
+});
+local TANK_GIVE_THIS_ONE_A_SHIELD_DESCRIPTION = createLocalizationString({
+	readable = "TANK: Give this one a shield.",
+	constant = "TANK_GIVE_THIS_ONE_A_SHIELD_DESCRIPTION",
+	export = true,
+	text = {
+		en = "TANK: Give this one a shield.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "坦克：给这位一面盾牌。",
+		-- TODO: tw = "",
+	},
+});
+local DPS_GIVE_THIS_ONE_A_DAGGER_DESCRIPTION = createLocalizationString({
+	readable = "DPS: Give this one a dagger.",
+	constant = "DPS_GIVE_THIS_ONE_A_DAGGER_DESCRIPTION",
+	export = true,
+	text = {
+		en = "DPS: Give this one a dagger.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "输出：给这位一把匕首。",
+		-- TODO: tw = "",
+	},
+});
+local HEALER_GIVE_THIS_ONE_A_BOOK_DESCRIPTION = createLocalizationString({
+	readable = "HEALER: Give this one a book.",
+	constant = "HEALER_GIVE_THIS_ONE_A_BOOK_DESCRIPTION",
+	export = true,
+	text = {
+		en = "HEALER: Give this one a book.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "治疗：给这位一本书。",
+		-- TODO: tw = "",
+	},
+});
+local AUTOMATICALLY_GIVEN_WHEN_PREREQUISITES_HAVE_BEEN_FULFILLED_DESCRIPTION = createLocalizationString({
+	readable = "Automatically given when prerequisites have been fulfilled.",
+	constant = "AUTOMATICALLY_GIVEN_WHEN_PREREQUISITES_HAVE_BEEN_FULFILLED_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Automatically given when prerequisites have been fulfilled.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "满足前置条件后自动获得。",
+		-- TODO: tw = "",
+	},
+});
+local MUST_BE_ON_OR_HAVE_COMPLETED_THE_DOUBLE_DESCRIPTION = createLocalizationString({
+	readable = "Must be on or have completed The Double Hozen Dare to see this quest. If you completed...",
+	constant = "MUST_BE_ON_OR_HAVE_COMPLETED_THE_DOUBLE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Must be on or have completed |cFFFFD700The Double Hozen Dare|r to see this quest. If you completed it without picking up this quest, you can find An Windfur running around Dawn's Blossom, rather than in the forest near the Lair of the Jade Witch.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "必须正在进行或已完成|cFFFFD700双猢狲挑战|r才能看到此任务。如果你完成它时没有接取此任务，可以在晨芳园周围找到四处奔跑的风毛安，而不是在玉巫婆巢穴附近的森林里。",
+		-- TODO: tw = "",
+	},
+});
+local IF_YOU_GREATLY_OVERLEVEL_MOP_CONTENT_YOU_MIGHT_DESCRIPTION = createLocalizationString({
+	readable = "If you greatly overlevel MoP content, you might need to use the toy Soft Foam Sword or...",
+	constant = "IF_YOU_GREATLY_OVERLEVEL_MOP_CONTENT_YOU_MIGHT_DESCRIPTION",
+	export = true,
+	text = {
+		en = "If you greatly overlevel MoP content, you might need to use the toy Soft Foam Sword or Whole-Body Shrinka.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "如果你等级远超熊猫人之谜内容，可能需要使用玩具软泡沫剑或全身缩小器。",
+		-- TODO: tw = "",
+	},
+});
+local DO_NOT_REACT_IMMEDIATELY_TO_THE_VISUAL_CUE_DESCRIPTION = createLocalizationString({
+	readable = "Do NOT react immediately to the visual cue. Wait for the pupils to react and then do th...",
+	constant = "DO_NOT_REACT_IMMEDIATELY_TO_THE_VISUAL_CUE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Do NOT react immediately to the visual cue. Wait for the pupils to react and then do the move. If you go too quickly, you won't get credit.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "不要一看到视觉提示就立刻做出反应。先等其他学员做出动作，再跟着做。如果操作太快，将不会获得进度。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_HORDE_QUEST_IS_NOW_COMPLETABLE_AS_ALLIANCE_DESCRIPTION = createLocalizationString({
+	readable = "This Horde quest is now completable as Alliance, be ware it requires visiting the hosti...",
+	constant = "THIS_HORDE_QUEST_IS_NOW_COMPLETABLE_AS_ALLIANCE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This Horde quest is now completable as Alliance, be ware it requires visiting the hostile Honeydew Village.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "这个部落任务现在联盟也可以完成，但请注意需要前往敌对的蜜露村。",
+		-- TODO: tw = "",
+	},
+});
+local PLAYERS_WHO_HAVE_NOT_COMPLETED_VASHJIR_WILL_RECEIVE_DESCRIPTION = createLocalizationString({
+	readable = "Players who have not completed Vashj'ir will receive this version of The Art of War.",
+	constant = "PLAYERS_WHO_HAVE_NOT_COMPLETED_VASHJIR_WILL_RECEIVE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Players who have not completed Vashj'ir will receive this version of The Art of War.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "尚未完成瓦丝琪尔任务的玩家会接到此版本的“战争的艺术”。",
+		-- TODO: tw = "",
+	},
+});
+local PLAYERS_WHO_HAVE_COMPLETED_VASHJIR_WILL_RECEIVE_THIS_DESCRIPTION = createLocalizationString({
+	readable = "Players who have completed Vashj'ir will receive this version of The Art of War.",
+	constant = "PLAYERS_WHO_HAVE_COMPLETED_VASHJIR_WILL_RECEIVE_THIS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Players who have completed Vashj'ir will receive this version of The Art of War.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "已完成瓦丝琪尔任务的玩家会接到此版本的“战争的艺术”。",
+		-- TODO: tw = "",
+	},
+});
+local UNLOCKS_FOR_HORDE_AFTER_COMPLETING_THIS_ALLIANCE_QUEST_DESCRIPTION = createLocalizationString({
+	readable = "Unlocks for Horde after completing this alliance quest.",
+	constant = "UNLOCKS_FOR_HORDE_AFTER_COMPLETING_THIS_ALLIANCE_QUEST_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Unlocks for Horde after completing this alliance quest.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "完成这个联盟任务后对部落解锁。",
+		-- TODO: tw = "",
+	},
+});
+local INSIDE_GREENSTONE_QUARRY_AT_THE_LOWER_LEVEL_ENTRANCE_DESCRIPTION = createLocalizationString({
+	readable = "Inside Greenstone Quarry at the lower level. Entrance at (46.1, 29.1).",
+	constant = "INSIDE_GREENSTONE_QUARRY_AT_THE_LOWER_LEVEL_ENTRANCE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Inside Greenstone Quarry at the lower level. Entrance at (46.1, 29.1).",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在绿石采石场的下层。入口位于(46.1, 29.1)。",
+		-- TODO: tw = "",
+	},
+});
+local FOUND_UNDERWATER_IN_A_SHIP_CLICK_THE_CHEST_DESCRIPTION = createLocalizationString({
+	readable = "Found underwater in a ship, click the chest floating inside the slime.",
+	constant = "FOUND_UNDERWATER_IN_A_SHIP_CLICK_THE_CHEST_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Found underwater in a ship, click the chest floating inside the slime.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在水下的一艘船里找到，点击漂浮在黏液中的箱子。",
+		-- TODO: tw = "",
+	},
+});
+local LEANING_UPRIGHT_AGAINST_THE_WALL_DESCRIPTION = createLocalizationString({
+	readable = "Leaning upright against the wall.",
+	constant = "LEANING_UPRIGHT_AGAINST_THE_WALL_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Leaning upright against the wall.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "直立斜靠在墙边。",
+		-- TODO: tw = "",
+	},
+});
+local UP_AGAINST_THE_WOODEN_FENCE_POST_ON_THE_DESCRIPTION = createLocalizationString({
+	readable = "Up against the wooden fence post on the rocky terrain with its back to the wall.",
+	constant = "UP_AGAINST_THE_WOODEN_FENCE_POST_ON_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Up against the wooden fence post on the rocky terrain with its back to the wall.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "背靠墙壁，紧挨着岩石地面上的木栅栏柱。",
+		-- TODO: tw = "",
+	},
+});
+local LOCATED_IN_THE_WISHING_FOUNTAIN_DESCRIPTION = createLocalizationString({
+	readable = "Located in the wishing fountain.",
+	constant = "LOCATED_IN_THE_WISHING_FOUNTAIN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Located in the wishing fountain.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "位于许愿池中。",
+		-- TODO: tw = "",
+	},
+});
+local GLIMMERING_IN_THE_EAST_SIDE_OF_THE_POND_DESCRIPTION = createLocalizationString({
+	readable = "Glimmering in the east side of the pond underwater between the lantern and the stone wall.",
+	constant = "GLIMMERING_IN_THE_EAST_SIDE_OF_THE_POND_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Glimmering in the east side of the pond underwater between the lantern and the stone wall.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在水下池塘东侧、灯笼与石墙之间微微闪光。",
+		-- TODO: tw = "",
+	},
+});
+local LOCATED_UNDERWATER_IN_A_BOAT_DESCRIPTION = createLocalizationString({
+	readable = "Located underwater in a boat.",
+	constant = "LOCATED_UNDERWATER_IN_A_BOAT_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Located underwater in a boat.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "位于水下的一艘小船里。",
+		-- TODO: tw = "",
+	},
+});
+local LOCATED_IN_A_CAVE_DESCRIPTION = createLocalizationString({
+	readable = "Located in a cave.",
+	constant = "LOCATED_IN_A_CAVE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Located in a cave.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "位于一个洞穴中。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(PANDARIA, {
 	applyclassicphase(MOP_PHASE_ONE, m(THE_JADE_FOREST, {
 		lore = "The Jade Forest is a zone located in eastern Pandaria, bordering the Valley of the Four Winds at the southwest and Kun-Lai Summit at the northwest. The heart of the Pandaren Empire, it is a lush rainforest with statuesque stone spires, prominent with the pandaren architecture.",
@@ -24,21 +602,21 @@ maproot(PANDARIA, {
 				}),
 			}),
 			battlepets({
-				description = "Protip: Begin with the Wild Hatchlings found under the header for 'Order of the Cloud Serpent' as they only appears as primary pets. Battling them requires being Exalted with said faction.",
+				description = PROTIP_BEGIN_WITH_THE_WILD_HATCHLINGS_FOUND_UNDER_DESCRIPTION,
 				groups = {
 					pet(380, {	-- Bucktooth Flapper (PET!)
-						description = "Can be found on the riverside.",
+						description = CAN_BE_FOUND_ON_THE_RIVERSIDE_DESCRIPTION,
 						coords = {
 							{ 34.4, 47.6, THE_JADE_FOREST },
 							{ 56.8, 84.6, THE_JADE_FOREST },
 						},
 					}),
 					pet(562, {	-- Coral Adder (PET!)
-						description = "Can only be found as primary pets at the given location. Otherwise found as secondary pet on Timeless Isle.",
+						description = CAN_ONLY_BE_FOUND_AS_PRIMARY_PETS_AT_DESCRIPTION,
 						coord = { 66.2, 86.4, THE_JADE_FOREST },	-- Moonwater Retreat
 					}),
 					pet(564, {	-- Emerald Turtle (PET!)
-						description = "Can be found on the riverside.",
+						description = CAN_BE_FOUND_ON_THE_RIVERSIDE_DESCRIPTION,
 						coord = { 45.7, 64.8, THE_JADE_FOREST },
 					}),
 					pet(569, {	-- Garden Frog (PET!)
@@ -48,13 +626,13 @@ maproot(PANDARIA, {
 						coord = { 53.6, 45.2, THE_JADE_FOREST },
 					}),
 					pet(571, {	-- Grove Viper (PET!)
-						description = "Commonly found throughout the zone.",
+						description = COMMONLY_FOUND_THROUGHOUT_THE_ZONE_DESCRIPTION,
 					}),
 					pet(699, {	-- Jumping Spider (PET!)
-						description = "Commonly found throughout the zone.",
+						description = COMMONLY_FOUND_THROUGHOUT_THE_ZONE_DESCRIPTION,
 					}),
 					pet(565, {	-- Jungle Darter (PET!)
-						description = "Can be found on multiple locations in southern half of Jade Forest, but only a few spawns at each. Use a macro to find them. Otherwise found as secondary pet.",
+						description = CAN_BE_FOUND_ON_MULTIPLE_LOCATIONS_IN_SOUTHERN_DESCRIPTION,
 						coords = {
 							{ 44.8, 93.9, THE_JADE_FOREST },	-- Garrosh'ar Point
 							{ 50.9, 84.3, THE_JADE_FOREST },	-- Paw'don Village, east of
@@ -66,16 +644,16 @@ maproot(PANDARIA, {
 						},
 					}),
 					pet(702, {	-- Leopard Tree Frog (PET!)
-						description = "Commonly found throughout the zone.",
+						description = COMMONLY_FOUND_THROUGHOUT_THE_ZONE_DESCRIPTION,
 					}),
 					pet(570, {	-- Masked Tanuki (PET!)
-						description = "Can be found throughout the zone, but they are few and far between. Otherwise found as secondary pet.",
+						description = CAN_BE_FOUND_THROUGHOUT_THE_ZONE_BUT_THEY_DESCRIPTION,
 					}),
 					pet(703, {	-- Masked Tanuki Pup (PET!)
-						description = "Can be found throughout the zone, but they are few and far between. Otherwise found as secondary pet.",
+						description = CAN_BE_FOUND_THROUGHOUT_THE_ZONE_BUT_THEY_DESCRIPTION,
 					}),
 					pet(566, {	-- Mirror Strider (PET!)
-						description = "Can be found on the riverside.",
+						description = CAN_BE_FOUND_ON_THE_RIVERSIDE_DESCRIPTION,
 						coords = {
 							{ 32.6, 45.4, THE_JADE_FOREST },
 							{ 40.6, 53.4, THE_JADE_FOREST },
@@ -83,22 +661,22 @@ maproot(PANDARIA, {
 						},
 					}),
 					pet(573, {	-- Sandy Petrel (PET!)
-						description = "Can only be found as primary pet at the given location. Otherwise found as secondary pet.",
+						description = CAN_ONLY_BE_FOUND_AS_PRIMARY_PET_AT_DESCRIPTION,
 						coord = { 66.8, 28.0, THE_JADE_FOREST },	-- Windward Isle
 					}),
 					pet(754, {	-- Shrine Fly (PET!)
-						description = "Can only be found as primary pet at the given locations. Otherwise found as secondary pet.",
+						description = CAN_ONLY_BE_FOUND_AS_PRIMARY_PET_AT_431F1_DESCRIPTION,
 						coords = {
 							{ 33.4, 50.6, THE_JADE_FOREST },
 							{ 36.6, 58.6, THE_JADE_FOREST },
 						},
 					}),
 					pet(711, {	-- Sifang Otter (PET!)
-						description = "Can be found around the body of water between Paw'don Village and Krasarang Wilds.",
+						description = CAN_BE_FOUND_AROUND_THE_BODY_OF_WATER_DESCRIPTION,
 						coord = { 38.8, 90.0, THE_JADE_FOREST },
 					}),
 					pet(712, {	-- Sifang Otter Pup (PET!)
-						description = "Can be found around the body of water between Paw'don Village and Krasarang Wilds. Respawns after some minutes as long as their Silfang Otter parent is still alive. Only a few spawns as primary pets, but common as secondary pets.",
+						description = CAN_BE_FOUND_AROUND_THE_BODY_OF_WATER_79B64_DESCRIPTION,
 						coord = { 38.8, 90.0, THE_JADE_FOREST },
 					}),
 					pet(568, {	-- Silkbead Snail (PET!)
@@ -108,7 +686,7 @@ maproot(PANDARIA, {
 						coord = { 69.2, 30.0, THE_JADE_FOREST },	-- Windward Isle
 					}),
 					pet(567, {	-- Temple Snake (PET!)
-						description = "Can be found around the Temple of the Jade Serpent.",
+						description = CAN_BE_FOUND_AROUND_THE_TEMPLE_OF_THE_DESCRIPTION,
 						coord = { 55.0, 56.6, THE_JADE_FOREST },	-- Temple of the Jade Serpent
 					}),
 				},
@@ -293,7 +871,7 @@ maproot(PANDARIA, {
 			n(PROFESSIONS, {
 				prof(ALCHEMY, {
 					o(211424, {	-- Alchemy Scroll
-						description = "It will only appear to alchemists who don't yet know the recipe. May require Pandaria Alchemy 50.",
+						description = IT_WILL_ONLY_APPEAR_TO_ALCHEMISTS_WHO_DONT_DESCRIPTION,
 						coord = { 49.7, 54.4, THE_JADE_FOREST },
 						groups = {
 							recipe(114769),	-- Flask of Spring Blossoms
@@ -548,16 +1126,16 @@ maproot(PANDARIA, {
 							coord = { 59.2, 83.4, THE_JADE_FOREST },
 						}),
 						n(56591, {	-- Pearlfin Aqualyte (Staff)
-							description = "CASTER: Give this one a staff.",
+							description = CASTER_GIVE_THIS_ONE_A_STAFF_DESCRIPTION,
 						}),
 						n(54959, {	-- Pearlfin Aqualyte (Shield)
-							description = "TANK: Give this one a shield.",
+							description = TANK_GIVE_THIS_ONE_A_SHIELD_DESCRIPTION,
 						}),
 						n(56592, {	-- Pearlfin Aqualyte (Daggers)
-							description = "DPS: Give this one a dagger.",
+							description = DPS_GIVE_THIS_ONE_A_DAGGER_DESCRIPTION,
 						}),
 						n(56585, {	-- Pearlfin Aqualyte (Book)
-							description = "HEALER: Give this one a book.",
+							description = HEALER_GIVE_THIS_ONE_A_BOOK_DESCRIPTION,
 						}),
 					},
 				}),
@@ -831,7 +1409,7 @@ maproot(PANDARIA, {
 					},
 				}),
 				q(29901, {	-- Anduin's Decision
-					description = "Automatically given when prerequisites have been fulfilled.",
+					description = AUTOMATICALLY_GIVEN_WHEN_PREREQUISITES_HAVE_BEEN_FULFILLED_DESCRIPTION,
 					sourceQuests = {
 						29900,	-- An Ancient Legend
 						29899,	-- Rest in Peace
@@ -1211,7 +1789,7 @@ maproot(PANDARIA, {
 					},
 				}),
 				q(29717, {	-- Down Kitty!
-					description = "Must be on or have completed |cFFFFD700The Double Hozen Dare|r to see this quest. If you completed it without picking up this quest, you can find An Windfur running around Dawn's Blossom, rather than in the forest near the Lair of the Jade Witch.",
+					description = MUST_BE_ON_OR_HAVE_COMPLETED_THE_DOUBLE_DESCRIPTION,
 					sourceQuest = 31230,	-- Welcome to Dawn's Blossom
 					qg = 55274,	-- An Windfur
 					coord = { 38.4, 46.2, THE_JADE_FOREST },	-- coordinates for the middle of the area where the quest is picked up. not adding secondary Dawn's Blossom coordinates because i don't want it to look like you pick up both quests in town initially (description should suffice, since you only pick it up in town under specific circumstances)
@@ -2218,7 +2796,7 @@ maproot(PANDARIA, {
 				}),
 				q(29755, {	-- Pei-Back
 					-- #if AFTER WOD
-					description = "If you greatly overlevel MoP content, you might need to use the toy Soft Foam Sword or Whole-Body Shrinka.",
+					description = IF_YOU_GREATLY_OVERLEVEL_MOP_CONTENT_YOU_MIGHT_DESCRIPTION,
 					-- #endif
 					sourceQuest = 29754,	-- To Bridge Earth and Sky
 					provider = { "o", 214903 },	-- The Tan-Chao
@@ -2245,7 +2823,7 @@ maproot(PANDARIA, {
 					coord = { 41.6, 28.3, THE_JADE_FOREST },
 					groups = {
 						objective(1, {	-- 0/12 Practice Strikes completed
-							description = "Do NOT react immediately to the visual cue. Wait for the pupils to react and then do the move. If you go too quickly, you won't get credit.",
+							description = DO_NOT_REACT_IMMEDIATELY_TO_THE_VISUAL_CUE_DESCRIPTION,
 							provider = { "n", 55199 },	-- Tian Instructor
 							coord = { 41.4, 27.8, THE_JADE_FOREST },
 						}),
@@ -2312,7 +2890,7 @@ maproot(PANDARIA, {
 					-- #if BEFORE 10.2.7
 					races = HORDE_ONLY,
 					-- #else
-					description = "This Horde quest is now completable as Alliance, be ware it requires visiting the hostile Honeydew Village.",
+					description = THIS_HORDE_QUEST_IS_NOW_COMPLETABLE_AS_ALLIANCE_DESCRIPTION,
 					-- #endif
 					groups = {
 						objective(1, {	-- 0/6 Barrel of Honeybrew
@@ -2842,11 +3420,11 @@ maproot(PANDARIA, {
 					},
 				}),
 				warchiefscommand(q(29611, {	-- The Art of War (Nobody)
-					description = "Players who have not completed Vashj'ir will receive this version of The Art of War.",
+					description = PLAYERS_WHO_HAVE_NOT_COMPLETED_VASHJIR_WILL_RECEIVE_DESCRIPTION,
 					races = HORDE_ONLY,
 				})),
 				warchiefscommand(q(29612, {	-- The Art of War (Veteran)
-					description = "Players who have completed Vashj'ir will receive this version of The Art of War.",
+					description = PLAYERS_WHO_HAVE_COMPLETED_VASHJIR_WILL_RECEIVE_THIS_DESCRIPTION,
 					races = HORDE_ONLY,
 				})),
 				q(29933, {	-- The Bees' Knees
@@ -3509,7 +4087,7 @@ maproot(PANDARIA, {
 						i(90376),	-- Barricade-Breaker Cudgel
 						i(90382),	-- Captain Rogers' Polite Knocking Stick
 						i(90331, {	-- Face Smasher Warhammer
-							description = "Unlocks for Horde after completing this alliance quest.",
+							description = UNLOCKS_FOR_HORDE_AFTER_COMPLETING_THIS_ALLIANCE_QUEST_DESCRIPTION,
 						}),
 						i(90377),	-- Fogcutter Staff
 						i(90379),	-- Mystic Perpetual Motion Mace
@@ -3826,7 +4404,7 @@ maproot(PANDARIA, {
 				}),
 				o(213364, {	-- Ancient Pandaren Mining Pick
 					questID = 31399,
-					description = "Inside Greenstone Quarry at the lower level. Entrance at (46.1, 29.1).",
+					description = INSIDE_GREENSTONE_QUARRY_AT_THE_LOWER_LEVEL_ENTRANCE_DESCRIPTION,
 					coords = {
 						{ 33.52, 78.04, THE_JADE_FOREST_GREENSTONE_QUARRY_2 },
 						{ 37.95, 13.75, THE_JADE_FOREST_GREENSTONE_QUARRY_2 },
@@ -3855,7 +4433,7 @@ maproot(PANDARIA, {
 					coord = { 24.6, 53.2, THE_JADE_FOREST },
 				}),
 				o(587264, {	-- Golden Cloud Serpent Treasure Chest
-					description = "Found underwater in a ship, click the chest floating inside the slime.",
+					description = FOUND_UNDERWATER_IN_A_SHIP_CLICK_THE_CHEST_DESCRIPTION,
 					sourceQuest = 92581,	-- Last Light
 					questID = 93042,
 					coord = { 57.6, 15.7, THE_JADE_FOREST },
@@ -3871,7 +4449,7 @@ maproot(PANDARIA, {
 						{ 42.01, 17.56, THE_JADE_FOREST },
 						{ 42.97, 11.63, THE_JADE_FOREST },
 					},
-					description = "Leaning upright against the wall.",
+					description = LEANING_UPRIGHT_AGAINST_THE_WALL_DESCRIPTION,
 					groups = {
 						i(86198),	-- Hammer of Ten Thunders
 					},
@@ -3882,14 +4460,14 @@ maproot(PANDARIA, {
 				n(64272, {	-- Jade Warrior Statue
 					questID = 31307,
 					coord = { 39.26, 46.65, THE_JADE_FOREST },
-					description = "Up against the wooden fence post on the rocky terrain with its back to the wall.",
+					description = UP_AGAINST_THE_WOODEN_FENCE_POST_ON_THE_DESCRIPTION,
 					groups = {
 						i(86199),	-- Jade-Infused Blade
 					},
 				}),
 				o(213368, {	-- Lucky Pandaren Coin
 					questID = 31401,
-					description = "Located in the wishing fountain.",
+					description = LOCATED_IN_THE_WISHING_FOUNTAIN_DESCRIPTION,
 					coord = { 31.96, 27.76, THE_JADE_FOREST },
 					groups = {
 						i(85781),	-- Lucky Pandaren Coin
@@ -3898,7 +4476,7 @@ maproot(PANDARIA, {
 				o(213363, {	-- Wodin's Mantid Shanker
 					questID = 31397,
 					coord = { 39.41, 7.23, THE_JADE_FOREST },
-					description = "Glimmering in the east side of the pond underwater between the lantern and the stone wall.",
+					description = GLIMMERING_IN_THE_EAST_SIDE_OF_THE_POND_DESCRIPTION,
 					groups = {
 						i(85776),	-- Wodin's Mantid Shanker
 					},
@@ -3916,7 +4494,7 @@ maproot(PANDARIA, {
 				}),
 				o(213362, {	-- Ship's Locker
 					questID = 31396,	-- Ship's Locker
-					description = "Located underwater in a boat.",
+					description = LOCATED_UNDERWATER_IN_A_BOAT_DESCRIPTION,
 					coord = { 50.88, 99.74, THE_JADE_FOREST },	-- Can't use Uncharted Sea MapID, plots the point incorrectly.
 				}),
 				o(213333, {	-- Spirit Binders
@@ -3925,7 +4503,7 @@ maproot(PANDARIA, {
 				o(214337, {	-- Stash of Gems
 					questID = 31866,
 					coord = { 62.4, 27.5, THE_JADE_FOREST },
-					description = "Located in a cave.",
+					description = LOCATED_IN_A_CAVE_DESCRIPTION,
 				}),
 				o(215799, {	-- The Emperor's Burden - Part 1
 					coord = { 47.0, 45.1, THE_JADE_FOREST },

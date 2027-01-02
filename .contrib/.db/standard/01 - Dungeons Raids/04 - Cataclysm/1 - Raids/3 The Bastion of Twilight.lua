@@ -2,6 +2,26 @@
 --   D U N G E O N S  &  R A I D S  M O D U L E    --
 -----------------------------------------------------
 
+-- Descriptions used by this file.
+local THIS_ENCOUNTER_CAN_BE_BUGGY_TO_SOLO_STAND_DESCRIPTION = createLocalizationString({
+	readable = "This encounter can be buggy to solo. Stand in Sinestra's melee range, only leave for at...",
+	constant = "THIS_ENCOUNTER_CAN_BE_BUGGY_TO_SOLO_STAND_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This encounter can be buggy to solo. Stand in Sinestra's melee range, only leave for attacking the Pulsing Twilight Eggs when Sinestra have removed their damage protection.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "这场战斗在单刷时可能会出现故障。站在希奈丝特拉的近战范围内，只有在希奈丝特拉解除了脉动的暮光龙蛋的伤害保护时，才离开去攻击它们。",
+		-- TODO: tw = "",
+	},
+});
+
 root(ROOTS.Instances, expansion(EXPANSION.CATA, {
 	applyclassicphase(CATA_PHASE_ONE, inst(72, {	-- The Bastion of Twilight
 		mapID = 294,
@@ -285,7 +305,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CATA, {
 				e(168, {	-- Sinestra
 					creatureID = 45213,
 					-- #if AFTER 6.0.3
-					description = "This encounter can be buggy to solo. Stand in Sinestra's melee range, only leave for attacking the Pulsing Twilight Eggs when Sinestra have removed their damage protection.",
+					description = THIS_ENCOUNTER_CAN_BE_BUGGY_TO_SOLO_STAND_DESCRIPTION,
 					-- #endif
 					groups = {
 						un(REMOVED_FROM_GAME, ach(5313)),	-- I Can't Hear You Over the Sound of How Awesome I Am

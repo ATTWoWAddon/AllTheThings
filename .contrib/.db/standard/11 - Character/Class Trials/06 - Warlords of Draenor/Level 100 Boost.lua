@@ -1,11 +1,32 @@
 -------------------------------------------
 --    C H A R A C T E R   M O D U L E    --
 -------------------------------------------
+
+-- Descriptions used by this file.
+local THESE_WERE_OBTAINED_BY_BOOSTING_A_CHARACTER_TO_DESCRIPTION = createLocalizationString({
+	readable = "These were obtained by boosting a character to Level 100 for each class and specializat...",
+	constant = "THESE_WERE_OBTAINED_BY_BOOSTING_A_CHARACTER_TO_DESCRIPTION",
+	export = true,
+	text = {
+		en = "These were obtained by boosting a character to Level 100 for each class and specialization.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "这些是通过将每个职业和专精的角色直升至100级获得的。",
+		-- TODO: tw = "",
+	},
+});
+
 root(ROOTS.Character, n(CLASS_TRIAL, {
 	expansion(EXPANSION.WOD, {
 		header(HEADERS.Achievement, 9060, {
 			-- Note: [As of August 16, 2018 Level 100 Boost became Level 100 Class Trial]
-			description = "These were obtained by boosting a character to Level 100 for each class and specialization.",
+			description = THESE_WERE_OBTAINED_BY_BOOSTING_A_CHARACTER_TO_DESCRIPTION,
 			timeline = { ADDED_6_2_0, REMOVED_7_3_5 },
 			lvl = 100,
 			groups = {

@@ -2,6 +2,26 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local COORDS_REPRESENT_RELATIVE_BOUNDS_OF_THE_AREA_DESCRIPTION = createLocalizationString({
+	readable = "Coords represent relative bounds of the area.",
+	constant = "COORDS_REPRESENT_RELATIVE_BOUNDS_OF_THE_AREA_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Coords represent relative bounds of the area.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "坐标表示该区域的相对边界范围。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(KUL_TIRAS, DRUSTVAR, {
 	timeline = { ADDED_8_0_1 },
 	groups = {
@@ -18,7 +38,7 @@ maproot(KUL_TIRAS, DRUSTVAR, {
 				cr = 135541,	-- Bilgewater Incinerator
 			}),
 			n(137468, {	-- Gorging Raven
-				description = "Coords represent relative bounds of the area.",
+				description = COORDS_REPRESENT_RELATIVE_BOUNDS_OF_THE_AREA_DESCRIPTION,
 				coords = {
 					{ 25.8, 19.8, DRUSTVAR },
 					{ 24.2, 30.4, DRUSTVAR },

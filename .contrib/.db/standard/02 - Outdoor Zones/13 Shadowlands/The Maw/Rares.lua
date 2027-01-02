@@ -2,6 +2,350 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local DROPS_FROM_NUMEROUS_RARES_ELITES_AND_NAMED_MOBS_DESCRIPTION = createLocalizationString({
+	readable = "Drops from numerous rares, elites, and named mobs in The Maw and Korthia.",
+	constant = "DROPS_FROM_NUMEROUS_RARES_ELITES_AND_NAMED_MOBS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Drops from numerous rares, elites, and named mobs in The Maw and Korthia.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "由噬渊和刻希亚的众多稀有生物、精英以及具名怪物掉落。",
+		-- TODO: tw = "",
+	},
+});
+local REQUIRES_PLAYERS_TO_SUMMON_DESCRIPTION = createLocalizationString({
+	readable = "Requires 4 players to summon.",
+	constant = "REQUIRES_PLAYERS_TO_SUMMON_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Requires 4 players to summon.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "需要4名玩家才能召唤。",
+		-- TODO: tw = "",
+	},
+});
+local THE_ASSAULT_SUPPLY_CARRIAGE_STARTS_IN_KORTHIA_MOVES_DESCRIPTION = createLocalizationString({
+	readable = "The Assault Supply Carriage starts in Korthia, moves to the northeastern bridge out of...",
+	constant = "THE_ASSAULT_SUPPLY_CARRIAGE_STARTS_IN_KORTHIA_MOVES_DESCRIPTION",
+	export = true,
+	text = {
+		en = "The Assault Supply Carriage starts in Korthia, moves to the northeastern bridge out of the Beastwarrens, and then finishes its supply run to the current covenant assault.\n\nWhen the carriage makes it to the bridge, the Carriage Crusher spawns. You can hop into the carriage to heal it and yourself.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "突袭补给马车从刻希亚出发，驶向野兽密径东北方向的桥梁，然后继续沿补给路线前往当前的盟约突袭地点。\n\n当马车抵达桥上时，马车碾压者会刷新。你可以跳上马车，为它和你自己恢复生命值。",
+		-- TODO: tw = "",
+	},
+});
+local SPAWNS_OUTSIDE_THE_TREMACULUM_WHEN_THE_VENTHYR_ASSAULT_DESCRIPTION = createLocalizationString({
+	readable = "Spawns outside the Tremaculum when the Venthyr assault is active and inside the Tremacu...",
+	constant = "SPAWNS_OUTSIDE_THE_TREMACULUM_WHEN_THE_VENTHYR_ASSAULT_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Spawns outside the Tremaculum when the Venthyr assault is active and inside the Tremaculum at all other times.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "当温西尔突袭激活时，它刷新在特玛库伦外围；其他时候则刷新在特玛库伦内部。",
+		-- TODO: tw = "",
+	},
+});
+local COORDINATES_ARE_FOR_A_TELEPORTATION_PAD_THAT_WILL_DESCRIPTION = createLocalizationString({
+	readable = "Coordinates are for a teleportation pad that will take you to the rare's platform.",
+	constant = "COORDINATES_ARE_FOR_A_TELEPORTATION_PAD_THAT_WILL_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Coordinates are for a teleportation pad that will take you to the rare's platform.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "坐标指向一个传送台，它会将你传送到该稀有生物的平台。",
+		-- TODO: tw = "",
+	},
+});
+local IF_THE_CAGE_IS_LOCKED_ENTER_THE_BUILDING_DESCRIPTION = createLocalizationString({
+	readable = "If the cage is locked, enter the building to the left of the rare at 63.3, 43.6. There...",
+	constant = "IF_THE_CAGE_IS_LOCKED_ENTER_THE_BUILDING_DESCRIPTION",
+	export = true,
+	text = {
+		en = "If the cage is locked, enter the building to the left of the rare at |cFFFFFFFF63.3, 43.6|r. There is a lever on the wall on either side of the room at the bottom of the stairs, inside the alcoves.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "如果笼子锁着，请进入位于坐标|cFFFFFFFF63.3, 43.6|r的稀有生物左侧的建筑。在楼梯底部房间两侧的墙壁凹室里，各有一个拉杆。",
+		-- TODO: tw = "",
+	},
+});
+local WILL_NOT_SPAWN_DURING_NECROLORD_ASSAULT_DESCRIPTION = createLocalizationString({
+	readable = "Will not spawn during Necrolord assault.",
+	constant = "WILL_NOT_SPAWN_DURING_NECROLORD_ASSAULT_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Will not spawn during Necrolord assault.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在通灵领主突袭期间不会刷新。",
+		-- TODO: tw = "",
+	},
+});
+local TO_SUMMON_THE_MOB_KILL_AGONIZING_SHADES_NEAR_DESCRIPTION = createLocalizationString({
+	readable = "To summon the mob, kill Agonizing Shades near the dark floating orb.",
+	constant = "TO_SUMMON_THE_MOB_KILL_AGONIZING_SHADES_NEAR_DESCRIPTION",
+	export = true,
+	text = {
+		en = "To summon the mob, kill Agonizing Shades near the dark floating orb.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "要召唤该怪物，请在黑色漂浮宝珠附近击杀苦痛幽影。",
+		-- TODO: tw = "",
+	},
+});
+local SUMMONED_USING_DOMINATIONS_CALLING_DESCRIPTION = createLocalizationString({
+	readable = "Summoned using Domination's Calling.",
+	constant = "SUMMONED_USING_DOMINATIONS_CALLING_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Summoned using |cff0070ddDomination's Calling|r.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "使用|cff0070dd统御者的呼唤|r召唤。",
+		-- TODO: tw = "",
+	},
+});
+local IT_SPAWNS_IN_THE_CRUCIBLE_OF_THE_DAMNED_DESCRIPTION = createLocalizationString({
+	readable = "It spawns in the Crucible of the Damned with a zonewide announcement: An earsplitting w...",
+	constant = "IT_SPAWNS_IN_THE_CRUCIBLE_OF_THE_DAMNED_DESCRIPTION",
+	export = true,
+	text = {
+		en = "It spawns in the Crucible of the Damned with a zonewide announcement: |cFFff8040An earsplitting whinny echoes across the Maw as the Fallen Charger begins its ride.|r\n\nIt either runs (A) through the Tremaculum, south past Ve'nari's Refuge, and down the eastern side of the Beastwarrens or (B) down the western side of Zovaal's Cauldron, past Perdition Hold, and down the western side of the Beastwarrens.\n\nIf it makes it all the way to Korthia, it despawns with another zonewide announcement: |cFFff8040Fallen Charger releases a final mournful whinny as it fades away.|r",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "它会在罪人锻炉刷新，并伴随一条全区域公告：|cFFff8040一声刺耳的嘶鸣响彻噬渊，堕落战马开始了它的疾驰。|r\n\n它要么（甲）穿过特玛库伦，向南经过威·娜莉的庇护所，再沿野兽密径东侧前进；要么（乙）沿佐瓦尔的坩埚西侧、经过破灭堡，再沿野兽密径西侧前进。\n\n如果它一路抵达刻希亚，就会在另一条全区域公告中消失：|cFFff8040堕落战马发出一声最后的悲鸣，随即消散无踪。|r",
+		-- TODO: tw = "",
+	},
+});
+local FLIES_ALONG_THE_GAP_BETWEEN_ISLANDS_DESCRIPTION = createLocalizationString({
+	readable = "Flies along the gap between islands.",
+	constant = "FLIES_ALONG_THE_GAP_BETWEEN_ISLANDS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Flies along the gap between islands.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在岛屿之间的空隙上方飞行。",
+		-- TODO: tw = "",
+	},
+});
+local SPAWNS_NEXT_TO_THE_HERALD_OF_LOSS_WHEN_DESCRIPTION = createLocalizationString({
+	readable = "Spawns next to the Herald of Loss when the Night Fae assault is active.",
+	constant = "SPAWNS_NEXT_TO_THE_HERALD_OF_LOSS_WHEN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Spawns next to the Herald of Loss when the Night Fae assault is active.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "当法夜突袭激活时，它会在失落使者旁边刷新。",
+		-- TODO: tw = "",
+	},
+});
+local COLLECT_EURYDEAS_NECKLACE_AND_OFFER_IT_TO_OROPHEA_DESCRIPTION = createLocalizationString({
+	readable = "Collect Eurydea's Necklace and offer it to Orophea.",
+	constant = "COLLECT_EURYDEAS_NECKLACE_AND_OFFER_IT_TO_OROPHEA_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Collect Eurydea's Necklace and offer it to Orophea.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "收集欧律狄亚的项链，并将其献给奥罗菲娅。",
+		-- TODO: tw = "",
+	},
+});
+local CLICK_THE_RUNES_IN_THE_CORRECT_ORDER_DESCRIPTION = createLocalizationString({
+	readable = "Click the runes in the correct order.",
+	constant = "CLICK_THE_RUNES_IN_THE_CORRECT_ORDER_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Click the runes in the correct order.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "按照正确的顺序点击符文。",
+		-- TODO: tw = "",
+	},
+});
+local CLICK_1ST_DESCRIPTION = createLocalizationString({
+	readable = "Click 1st.",
+	constant = "CLICK_1ST_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Click 1st.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "点击第1个。",
+		-- TODO: tw = "",
+	},
+});
+local CLICK_2ND_DESCRIPTION = createLocalizationString({
+	readable = "Click 2nd.",
+	constant = "CLICK_2ND_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Click 2nd.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "点击第2个。",
+		-- TODO: tw = "",
+	},
+});
+local CLICK_3RD_DESCRIPTION = createLocalizationString({
+	readable = "Click 3rd.",
+	constant = "CLICK_3RD_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Click 3rd.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "点击第3个。",
+		-- TODO: tw = "",
+	},
+});
+local KILL_ALL_OF_YLVA_AND_GUARMS_CHILDREN_AND_DESCRIPTION = createLocalizationString({
+	readable = "Kill all of Ylva and Guarm's children, and then kill the rare. You must be within range...",
+	constant = "KILL_ALL_OF_YLVA_AND_GUARMS_CHILDREN_AND_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Kill all of Ylva and Guarm's children, and then kill the rare. You must be within range of the baby guarm when they die to get the debuff.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "击杀伊尔瓦和高姆的所有幼崽，然后击杀该稀有生物。幼崽死亡时，你必须处于其范围内，才能获得减益效果。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_IS_NOT_CONSUMED_UPON_USE_DESCRIPTION = createLocalizationString({
+	readable = "This is NOT consumed upon use.",
+	constant = "THIS_IS_NOT_CONSUMED_UPON_USE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This is NOT consumed upon use.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "使用后不会消耗。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(SHADOWLANDS, THE_MAW, {
 	timeline = { ADDED_9_0_2_LAUNCH },
 	groups = {
@@ -10,7 +354,7 @@ maproot(SHADOWLANDS, THE_MAW, {
 		}, {
 			n(COMMON_BOSS_DROPS, {
 				i(184395, {	-- Fallen Adventurer's Cache
-					description = "Drops from numerous rares, elites, and named mobs in The Maw and Korthia.",
+					description = DROPS_FROM_NUMEROUS_RARES_ELITES_AND_NAMED_MOBS_DESCRIPTION,
 					crs = {
 						169102,	-- Agonix
 						170301,	-- Apholeias, Herald of Loss
@@ -80,7 +424,7 @@ maproot(SHADOWLANDS, THE_MAW, {
 				},
 			}),
 			n(170301, {	-- Apholeias, Herald of Loss
-				description = "Requires 4 players to summon.",
+				description = REQUIRES_PLAYERS_TO_SUMMON_DESCRIPTION,
 				coord = { 19.6, 42.0, THE_MAW },
 				questID = 60788,
 				groups = {
@@ -97,7 +441,7 @@ maproot(SHADOWLANDS, THE_MAW, {
 				},
 			}),
 			n(180246, {	-- Carriage Crusher
-				description = "The Assault Supply Carriage starts in Korthia, moves to the northeastern bridge out of the Beastwarrens, and then finishes its supply run to the current covenant assault.\n\nWhen the carriage makes it to the bridge, the Carriage Crusher spawns. You can hop into the carriage to heal it and yourself.",
+				description = THE_ASSAULT_SUPPLY_CARRIAGE_STARTS_IN_KORTHIA_MOVES_DESCRIPTION,
 				crs = {
 					180182,	-- Assault Supply Carriage
 					180181,	-- Wicklick [Vignette]
@@ -112,7 +456,7 @@ maproot(SHADOWLANDS, THE_MAW, {
 				},
 			}),
 			n(171317, {	-- Conjured Death
-				description = "Spawns outside the Tremaculum when the Venthyr assault is active and inside the Tremaculum at all other times.",
+				description = SPAWNS_OUTSIDE_THE_TREMACULUM_WHEN_THE_VENTHYR_ASSAULT_DESCRIPTION,
 				coords = {
 					{ 27.8, 13.2, THE_MAW },
 					{ 28.6, 19.4, THE_MAW },	-- Venthyr assault spawnpoint
@@ -131,7 +475,7 @@ maproot(SHADOWLANDS, THE_MAW, {
 				},
 			}),
 			n(160770, {	-- Darithis the Bleak
-				description = "At the back of the cave.",
+				description = [[~L.AT_THE_BACK_OF_THE_CAVE_DESCRIPTION]],
 				coord = { 59.3, 51.9, THE_MAW },
 				questID = 62281,
 				groups = {
@@ -151,7 +495,7 @@ maproot(SHADOWLANDS, THE_MAW, {
 				},
 			}),
 			n(162452, {	-- Dartanos
-				description = "Coordinates are for a teleportation pad that will take you to the rare's platform.",
+				description = COORDINATES_ARE_FOR_A_TELEPORTATION_PAD_THAT_WILL_DESCRIPTION,
 				coord = { 27.5, 17.3, THE_MAW },
 				questID = 63373,
 				groups = {
@@ -171,7 +515,7 @@ maproot(SHADOWLANDS, THE_MAW, {
 				},
 			}),
 			n(179779, {	-- Deomen the Vortex
-				description = "If the cage is locked, enter the building to the left of the rare at |cFFFFFFFF63.3, 43.6|r. There is a lever on the wall on either side of the room at the bottom of the stairs, inside the alcoves.",
+				description = IF_THE_CAGE_IS_LOCKED_ENTER_THE_BUILDING_DESCRIPTION,
 				crs = { 179791 },	-- Deomen the Vortex (while in cage)
 				coord = { 61.3, 41.3, THE_MAW },
 				questID = 64251,
@@ -182,7 +526,7 @@ maproot(SHADOWLANDS, THE_MAW, {
 				},
 			}),
 			n(170711, {	-- Dolos
-				description = "Will not spawn during Necrolord assault.",
+				description = WILL_NOT_SPAWN_DURING_NECROLORD_ASSAULT_DESCRIPTION,
 				coord = { 28.6, 60.6, THE_MAW },
 				questID = 60909,
 				groups = {
@@ -190,7 +534,7 @@ maproot(SHADOWLANDS, THE_MAW, {
 				},
 			}),
 			n(158314, {	-- Drifting Sorrow
-				description = "To summon the mob, kill Agonizing Shades near the dark floating orb.",
+				description = TO_SUMMON_THE_MOB_KILL_AGONIZING_SHADES_NEAR_DESCRIPTION,
 				coord = { 32.0, 21.7, THE_MAW },
 				questID = 63372,
 				groups = {
@@ -208,7 +552,7 @@ maproot(SHADOWLANDS, THE_MAW, {
 				},
 			}),
 			n(169827, {	-- Ekphoras, Herald of Grief
-				description = "Requires 4 players to summon.",
+				description = REQUIRES_PLAYERS_TO_SUMMON_DESCRIPTION,
 				coord = { 42.2, 21.0, THE_MAW },
 				questID = 60666,
 				groups = {
@@ -227,7 +571,7 @@ maproot(SHADOWLANDS, THE_MAW, {
 				},
 			}),
 			n(170303, {	-- Exos, Herald of Domination
-				description = "Summoned using |cff0070ddDomination's Calling|r.",
+				description = SUMMONED_USING_DOMINATIONS_CALLING_DESCRIPTION,
 				coord = { 21.0, 70.2, THE_MAW },
 				questID = 62260,
 				cost = { { "i", 182329, 1 } },	-- 1x Domination's Calling
@@ -240,7 +584,7 @@ maproot(SHADOWLANDS, THE_MAW, {
 				},
 			}),
 			n(179460, {	-- Fallen Charger
-				description = "It spawns in the Crucible of the Damned with a zonewide announcement: |cFFff8040An earsplitting whinny echoes across the Maw as the Fallen Charger begins its ride.|r\n\nIt either runs (A) through the Tremaculum, south past Ve'nari's Refuge, and down the eastern side of the Beastwarrens or (B) down the western side of Zovaal's Cauldron, past Perdition Hold, and down the western side of the Beastwarrens.\n\nIf it makes it all the way to Korthia, it despawns with another zonewide announcement: |cFFff8040Fallen Charger releases a final mournful whinny as it fades away.|r",
+				description = IT_SPAWNS_IN_THE_CRUCIBLE_OF_THE_DAMNED_DESCRIPTION,
 				questID = 64164,
 				groups = {
 					i(186659),	-- Fallen Charger (MOUNT!)
@@ -264,7 +608,7 @@ maproot(SHADOWLANDS, THE_MAW, {
 				},
 			}),
 			n(175012, {	-- Ikras the Devourer
-				description = "Flies along the gap between islands.",
+				description = FLIES_ALONG_THE_GAP_BETWEEN_ISLANDS_DESCRIPTION,
 				coord = { 35.6, 52.2, THE_MAW },
 				questID = 62788,
 				groups = {
@@ -290,7 +634,7 @@ maproot(SHADOWLANDS, THE_MAW, {
 				},
 			}),
 			n(162849, {	-- Morguliax <Lord of Decapitation>
-				description = "Spawns next to the Herald of Loss when the Night Fae assault is active.",
+				description = SPAWNS_NEXT_TO_THE_HERALD_OF_LOSS_WHEN_DESCRIPTION,
 				coords = {
 					{ 16.6, 50.6, THE_MAW },
 					{ 19.0, 43.8, THE_MAW },	-- Night Fae assault spawnpoint
@@ -340,7 +684,7 @@ maproot(SHADOWLANDS, THE_MAW, {
 				},
 			}),
 			n(172577, {	-- Orophea
-				description = "Collect Eurydea's Necklace and offer it to Orophea.",
+				description = COLLECT_EURYDEAS_NECKLACE_AND_OFFER_IT_TO_OROPHEA_DESCRIPTION,
 				coord = { 23.6, 21.6, THE_MAW },
 				questID = 61519,
 				groups = {
@@ -356,7 +700,7 @@ maproot(SHADOWLANDS, THE_MAW, {
 				},
 			}),
 			n(175821, {	-- Ratgusher <10,000 Mawrats in a Suit of Armor>
-				description = "Inside the cave.",
+				description = [[~L.INSIDE_THE_CAVE_DESCRIPTION]],
 				coord = { 20.8, 39.1, THE_MAW },
 				questID = 63388,
 				groups = {
@@ -374,7 +718,7 @@ maproot(SHADOWLANDS, THE_MAW, {
 				},
 			}),
 			n(172521, {	-- Sanngror the Torturer
-				description = "Inside the cave.",
+				description = [[~L.INSIDE_THE_CAVE_DESCRIPTION]],
 				coords = {
 					{ 55.8, 67.5, THE_MAW },
 					{ 55.7, 67.6, THE_MAW },
@@ -396,7 +740,7 @@ maproot(SHADOWLANDS, THE_MAW, {
 				},
 			}),
 			n(172524, {	-- Skittering Broodmother
-				description = "Inside the cave.",
+				description = [[~L.INSIDE_THE_CAVE_DESCRIPTION]],
 				coords = {
 					-- #if BEFORE 9.1.0
 					{ 59.2, 79.9, THE_MAW },	-- pre-9.1
@@ -441,7 +785,7 @@ maproot(SHADOWLANDS, THE_MAW, {
 				},
 			}),
 			n(170302, {	-- Talaporas, Herald of Pain
-				description = "Requires 4 players to summon.",
+				description = REQUIRES_PLAYERS_TO_SUMMON_DESCRIPTION,
 				coord = { 28.6, 12.6, THE_MAW },
 				questID = 60789,
 				groups = {
@@ -475,19 +819,19 @@ maproot(SHADOWLANDS, THE_MAW, {
 				},
 			}),
 			n(173086, {	-- Valis the Cruel
-				description = "Click the runes in the correct order.",
+				description = CLICK_THE_RUNES_IN_THE_CORRECT_ORDER_DESCRIPTION,
 				coord = { 40.8, 59.8, THE_MAW },
 				questID = 63387,
 				groups = {
 					i(186632),	-- Rune Covered Bindings
 					n(174810, {	-- Rune of Cruelty (1)
-						description = "Click 1st.",
+						description = CLICK_1ST_DESCRIPTION,
 					}),
 					n(174811, {	-- Rune of Cruelty (2)
-						description = "Click 2nd.",
+						description = CLICK_2ND_DESCRIPTION,
 					}),
 					n(174812, {	-- Rune of Cruelty (3)
-						description = "Click 3rd.",
+						description = CLICK_3RD_DESCRIPTION,
 					}),
 					bo(61728, true),	-- Valis bonus objective
 				},
@@ -505,7 +849,7 @@ maproot(SHADOWLANDS, THE_MAW, {
 				timeline = { ADDED_9_1_0 },
 				groups = {
 					ach(14943, {	-- Guarmageddon
-						description = "Kill all of Ylva and Guarm's children, and then kill the rare. You must be within range of the baby guarm when they die to get the debuff.",
+						description = KILL_ALL_OF_YLVA_AND_GUARMS_CHILDREN_AND_DESCRIPTION,
 							crs = {
 								177441,	-- Frekki
 								177422,	-- Girs
@@ -532,7 +876,7 @@ maproot(SHADOWLANDS, THE_MAW, {
 				},
 			}),
 			i(182329, {	-- Domination's Calling
-				description = "This is NOT consumed upon use.",
+				description = THIS_IS_NOT_CONSUMED_UPON_USE_DESCRIPTION,
 				cost = {
 					{ "i", 182328, 1 },	-- Dominion Etching: Grief
 					{ "i", 182327, 1 },	-- Dominion Etching: Loss

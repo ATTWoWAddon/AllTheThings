@@ -1,3 +1,41 @@
+-- Descriptions used by this file.
+local THIS_PET_CAN_BE_FOUND_AROUND_THE_CAVERNS_DESCRIPTION = createLocalizationString({
+	readable = "This pet can be found around the Caverns of Time entrance and the pathway leading to th...",
+	constant = "THIS_PET_CAN_BE_FOUND_AROUND_THE_CAVERNS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This pet can be found around the Caverns of Time entrance and the pathway leading to the main chamber.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "这种宠物可以在时光之穴入口周围以及通往主厅的道路上找到。",
+		-- TODO: tw = "",
+	},
+});
+local THE_QUESTGIVER_CAN_BE_FOUND_WALKING_AROUND_THE_DESCRIPTION = createLocalizationString({
+	readable = "The questgiver can be found walking around the Caverns of Time.",
+	constant = "THE_QUESTGIVER_CAN_BE_FOUND_WALKING_AROUND_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "The questgiver can be found walking around the Caverns of Time.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "任务给予者会在时光之穴附近四处走动。",
+		-- TODO: tw = "",
+	},
+});
+
 ---------------------------------------------------
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
@@ -18,7 +56,7 @@ maproot(KALIMDOR, CAVERNS_OF_TIME, {
 	groups = {
 		battlepets({ ADDED_5_1_0 }, {
 			pet(1161, {	-- Infinite Whelpling (PET!)
-				description = "This pet can be found around the Caverns of Time entrance and the pathway leading to the main chamber.",
+				description = THIS_PET_CAN_BE_FOUND_AROUND_THE_CAVERNS_DESCRIPTION,
 			}),
 		}),
 		-- #if AFTER TBC
@@ -44,7 +82,7 @@ maproot(KALIMDOR, CAVERNS_OF_TIME, {
 				lvl = lvlsquish(66, 66, 15),
 			})),
 			applyclassicphase(TBC_PHASE_TWO, q(10445, {	-- The Vials of Eternity
-				description = "The questgiver can be found walking around the Caverns of Time.",
+				description = THE_QUESTGIVER_CAN_BE_FOUND_WALKING_AROUND_THE_DESCRIPTION,
 				qgs = {
 					19935,	-- Soridormi
 					19936,	-- Arazmodu
@@ -72,7 +110,7 @@ maproot(KALIMDOR, CAVERNS_OF_TIME, {
 				},
 			})),
 			applyclassicphase(TBC_PHASE_TWO, q(13432, {	-- The Vials of Eternity
-				description = "The questgiver can be found walking around the Caverns of Time.",
+				description = THE_QUESTGIVER_CAN_BE_FOUND_WALKING_AROUND_THE_DESCRIPTION,
 				altQuests = { 10445 },	-- The Vials of Eternity (legacy version)
 				qgs = {
 					19935,	-- Soridormi

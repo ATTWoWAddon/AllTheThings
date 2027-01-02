@@ -3,6 +3,27 @@
 -----------------------------------------------------
 
 ------ Encounter Constants ------
+
+-- Descriptions used by this file.
+local GATHER_OF_THESE_HARPOONS_AND_THEN_BRING_HIM_DESCRIPTION = createLocalizationString({
+	readable = "Gather 3 of these harpoons and then bring him down in one go by clicking each of the la...",
+	constant = "GATHER_OF_THESE_HARPOONS_AND_THEN_BRING_HIM_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Gather 3 of these harpoons and then bring him down in one go by clicking each of the launchers.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "收集3支这种鱼叉，然后依次点击每个发射器，一口气将他击落。",
+		-- TODO: tw = "",
+	},
+});
+
 local SVALA = 641;
 local GORTOK = 642;
 local SKADI = 643;
@@ -196,7 +217,7 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_O
 					i(37068),	-- Berserker's Sabatons
 					i(37069),	-- Dragonflayer Seer's Bindings
 					i(37372, {	-- Harpoon
-						description = "Gather 3 of these harpoons and then bring him down in one go by clicking each of the launchers.",
+						description = GATHER_OF_THESE_HARPOONS_AND_THEN_BRING_HIM_DESCRIPTION,
 						cr = 26692,	-- Ymirjar Harpooner
 					}),
 					i(37070),	-- Tundra Wolf Boots
@@ -282,7 +303,7 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_O
 			Difficulty(DIFFICULTY.DUNGEON.MULTI.NORMAL_HEROIC).AddGroups({
 				n(ZONE_DROPS, {
 					i(37372, {	-- Harpoon
-						description = "Gather 3 of these harpoons and then bring him down in one go by clicking each of the launchers.",
+						description = GATHER_OF_THESE_HARPOONS_AND_THEN_BRING_HIM_DESCRIPTION,
 						cr = 26692,	-- Ymirjar Harpooner
 					}),
 				}),

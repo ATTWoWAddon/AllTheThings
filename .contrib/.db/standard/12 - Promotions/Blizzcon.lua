@@ -2,6 +2,152 @@
 --        P R O M O T I O N S   M O D U L E        --
 -----------------------------------------------------
 
+-- Descriptions used by this file.
+local RECEIVED_AFTER_BUYING_THE_BLIZZCON_COLLECTION_LEGENDARY_PACK_DESCRIPTION = createLocalizationString({
+	readable = "Received after buying the Blizzcon 2023 Collection: Legendary Pack.",
+	constant = "RECEIVED_AFTER_BUYING_THE_BLIZZCON_COLLECTION_LEGENDARY_PACK_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Received after buying the Blizzcon 2023 Collection: Legendary Pack.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "购买 2023 暴雪嘉年华收藏包：传奇礼包后可获得。",
+		-- TODO: tw = "",
+	},
+});
+local RECEIVED_AFTER_BUYING_THE_BLIZZCON_COLLECTION_EPIC_PACK_DESCRIPTION = createLocalizationString({
+	readable = "Received after buying the Blizzcon 2023 Collection: Epic Pack.",
+	constant = "RECEIVED_AFTER_BUYING_THE_BLIZZCON_COLLECTION_EPIC_PACK_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Received after buying the Blizzcon 2023 Collection: Epic Pack.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "购买 2023 暴雪嘉年华收藏包：史诗礼包后可获得。",
+		-- TODO: tw = "",
+	},
+});
+local RECEIVED_AFTER_BUYING_THE_BLIZZCON_WORLD_OF_WARCRAFT_DESCRIPTION = createLocalizationString({
+	readable = "Received after buying the Blizzcon 2026 World of Warcraft Bundle.",
+	constant = "RECEIVED_AFTER_BUYING_THE_BLIZZCON_WORLD_OF_WARCRAFT_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Received after buying the Blizzcon 2026 World of Warcraft Bundle.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "购买 2026 暴雪嘉年华《魔兽世界》礼包后可获得。",
+		-- TODO: tw = "",
+	},
+});
+local RECEIVED_AFTER_BUYING_THE_BLIZZCON_ULTIMATE_BUNDLE_DESCRIPTION = createLocalizationString({
+	readable = "Received after buying the Blizzcon 2026 Ultimate Bundle.",
+	constant = "RECEIVED_AFTER_BUYING_THE_BLIZZCON_ULTIMATE_BUNDLE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Received after buying the Blizzcon 2026 Ultimate Bundle.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "购买 2026 暴雪嘉年华终极礼包后可获得。",
+		-- TODO: tw = "",
+	},
+});
+local WATCH_ANY_ELIGIBLE_WORLD_OF_WARCRAFT_STREAM_ON_DESCRIPTION = createLocalizationString({
+	readable = "Watch any eligible World of Warcraft stream on Twitch.tv from September 12th at 9:30 am...",
+	constant = "WATCH_ANY_ELIGIBLE_WORLD_OF_WARCRAFT_STREAM_ON_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Watch any eligible World of Warcraft stream on Twitch.tv from September 12th at 9:30 am PDT to September 27th at 10:00 am PDT or on the official World of Warcraft YouTube channel from September 12th at 9:30 am PDT until September 13 at 7:00 pm PDT for 4 hours to receive this item.\n\nYour Twitch/Youtube account has to be connected with your Battle.net Account & you have to redeem the drop on Youtube/Twitch before receiving it in your in-game collection as gift.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在太平洋夏令时间 9 月 12 日上午 9:30 至 9 月 27 日上午 10:00 期间，在 Twitch.tv 观看任意符合条件的《魔兽世界》直播，或在太平洋夏令时间 9 月 12 日上午 9:30 至 9 月 13 日晚上 7:00 期间，在《魔兽世界》官方 YouTube 频道观看直播，累计满 4 小时即可获得此物品。\n\n您的 Twitch/YouTube 账号必须与战网账号关联，并且必须在 YouTube/Twitch 上领取掉宝，之后该物品才会作为礼物发放到您的游戏内收藏中。",
+		-- TODO: tw = "",
+	},
+});
+local WATCH_ANY_ELIGIBLE_WORLD_OF_WARCRAFT_STREAM_ON_EDDD1_DESCRIPTION = createLocalizationString({
+	readable = "Watch any eligible World of Warcraft stream on Twitch.tv from September 12th at 9:30 am...",
+	constant = "WATCH_ANY_ELIGIBLE_WORLD_OF_WARCRAFT_STREAM_ON_EDDD1_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Watch any eligible World of Warcraft stream on Twitch.tv from September 12th at 9:30 am PDT to September 27th at 10:00 am PDT or on the official World of Warcraft YouTube channel from September 12th at 9:30 am PDT until September 13 at 7:00 pm PDT for 8 hours to receive this item.\n\nYour Twitch/Youtube account has to be connected with your Battle.net Account & you have to redeem the drop on Youtube/Twitch before receiving it in your in-game collection as gift.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在太平洋夏令时间 9 月 12 日上午 9:30 至 9 月 27 日上午 10:00 期间，在 Twitch.tv 观看任意符合条件的《魔兽世界》直播，或在太平洋夏令时间 9 月 12 日上午 9:30 至 9 月 13 日晚上 7:00 期间，在《魔兽世界》官方 YouTube 频道观看直播，累计满 8 小时即可获得此物品。\n\n您的 Twitch/YouTube 账号必须与战网账号关联，并且必须在 YouTube/Twitch 上领取掉宝，之后该物品才会作为礼物发放到您的游戏内收藏中。",
+		-- TODO: tw = "",
+	},
+});
+local WATCH_ANY_ELIGIBLE_WORLD_OF_WARCRAFT_STREAM_ON_4218F_DESCRIPTION = createLocalizationString({
+	readable = "Watch any eligible World of Warcraft stream on Twitch.tv from September 12th at 9:30 am...",
+	constant = "WATCH_ANY_ELIGIBLE_WORLD_OF_WARCRAFT_STREAM_ON_4218F_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Watch any eligible World of Warcraft stream on Twitch.tv from September 12th at 9:30 am PDT to September 27th at 10:00 am PDT or on the official World of Warcraft YouTube channel from September 12th at 9:30 am PDT until September 13 at 7:00 pm PDT for 12 hours to receive this item.\n\nYour Twitch/Youtube account has to be connected with your Battle.net Account & you have to redeem the drop on Youtube/Twitch before receiving it in your in-game collection as gift.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在太平洋夏令时间 9 月 12 日上午 9:30 至 9 月 27 日上午 10:00 期间，在 Twitch.tv 观看任意符合条件的《魔兽世界》直播，或在太平洋夏令时间 9 月 12 日上午 9:30 至 9 月 13 日晚上 7:00 期间，在《魔兽世界》官方 YouTube 频道观看直播，累计满 12 小时即可获得此物品。\n\n您的 Twitch/YouTube 账号必须与战网账号关联，并且必须在 YouTube/Twitch 上领取掉宝，之后该物品才会作为礼物发放到您的游戏内收藏中。",
+		-- TODO: tw = "",
+	},
+});
+local AVAILABLE_FROM_CAPSULE_GACHAPON_MACHINES_ON_THE_BLIZZCON_DESCRIPTION = createLocalizationString({
+	readable = "Available from capsule gachapon machines on the Blizzcon floor.",
+	constant = "AVAILABLE_FROM_CAPSULE_GACHAPON_MACHINES_ON_THE_BLIZZCON_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Available from capsule gachapon machines on the Blizzcon floor.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "可在暴雪嘉年华现场的扭蛋机处获得。",
+		-- TODO: tw = "",
+	},
+});
+
 local BLIZZCON = createHeader({
 	readable = "BlizzCon",
 	icon = [[~_.asset("Promotion_Blizzcon")]],
@@ -202,17 +348,17 @@ root(ROOTS.Promotions, n(BLIZZCON, bubbleDown({ u = REMOVED_FROM_GAME }, {
 
 	-- Blizzcon 2023 Collection
 	mount(358072, {	-- Bound Blizzard (MOUNT!)
-		description = "Received after buying the Blizzcon 2023 Collection: Legendary Pack.",
+		description = RECEIVED_AFTER_BUYING_THE_BLIZZCON_COLLECTION_LEGENDARY_PACK_DESCRIPTION,
 		timeline = { ADDED_10_1_7, REMOVED_10_2_5 },
 		u = REAL_MONEY,
 	}),
 	i(210042, {	-- Chilling Celebration Banner (TOY!)
-		description = "Received after buying the Blizzcon 2023 Collection: Epic Pack.",
+		description = RECEIVED_AFTER_BUYING_THE_BLIZZCON_COLLECTION_EPIC_PACK_DESCRIPTION,
 		timeline = { ADDED_10_1_7, REMOVED_10_2_5 },
 		u = REAL_MONEY,
 	}),
 	pet(3579, {	-- Ysergle The Dreamurk (PET!)
-		description = "Received after buying the Blizzcon 2023 Collection: Epic Pack.",
+		description = RECEIVED_AFTER_BUYING_THE_BLIZZCON_COLLECTION_EPIC_PACK_DESCRIPTION,
 		timeline = { ADDED_10_1_7, REMOVED_10_2_5 },
 		u = REAL_MONEY,
 	}),
@@ -223,38 +369,38 @@ root(ROOTS.Promotions, n(BLIZZCON, bubbleDown({ u = REMOVED_FROM_GAME }, {
 
 	-- Blizzcon 2026 Collection
 	iensemble(276872, {	-- Ensemble: Garb of the Dawnfire Phoenix (COSMETIC!)
-		description = "Received after buying the Blizzcon 2026 World of Warcraft Bundle.",
+		description = RECEIVED_AFTER_BUYING_THE_BLIZZCON_WORLD_OF_WARCRAFT_DESCRIPTION,
 		timeline = { ADDED_12_0_7, "removed 12.1.0.69933" },
 		u = REAL_MONEY,
 	}),
 	i(274150, {	-- Murk'atath (PET!)
-		description = "Received after buying the Blizzcon 2026 Ultimate Bundle.",
+		description = RECEIVED_AFTER_BUYING_THE_BLIZZCON_ULTIMATE_BUNDLE_DESCRIPTION,
 		timeline = { ADDED_12_0_7, "removed 12.1.0.69933" },
 		u = REAL_MONEY,
 	}),
 	i(276873, {	-- Perch of the Dawnfire Phoenix (DECOR!)
-		description = "Received after buying the Blizzcon 2026 World of Warcraft Bundle.",
+		description = RECEIVED_AFTER_BUYING_THE_BLIZZCON_WORLD_OF_WARCRAFT_DESCRIPTION,
 		timeline = { ADDED_12_0_7, "removed 12.1.0.69933" },
 		u = REAL_MONEY,
 	}),
 	i(274260, {	-- Rabbit'ath (MOUNT!)
-		description = "Received after buying the Blizzcon 2026 World of Warcraft Bundle.",
+		description = RECEIVED_AFTER_BUYING_THE_BLIZZCON_WORLD_OF_WARCRAFT_DESCRIPTION,
 		timeline = { ADDED_12_0_7, "removed 12.1.0.69933" },
 		u = REAL_MONEY,
 	}),
 	-- 2 Hours: 200x Trader's Tender
 	i(263303, {	-- Cuddly Blue Grrgle (DECOR!)
-		description = "Watch any eligible World of Warcraft stream on Twitch.tv from September 12th at 9:30 am PDT to September 27th at 10:00 am PDT or on the official World of Warcraft YouTube channel from September 12th at 9:30 am PDT until September 13 at 7:00 pm PDT for 4 hours to receive this item.\n\nYour Twitch/Youtube account has to be connected with your Battle.net Account & you have to redeem the drop on Youtube/Twitch before receiving it in your in-game collection as gift.",
+		description = WATCH_ANY_ELIGIBLE_WORLD_OF_WARCRAFT_STREAM_ON_DESCRIPTION,
 		timeline = { ADDED_12_1_0, "removed 12.1.0.69933" },
 		u = IGNORED_VALUE,
 	}),
 	i(263449, {	-- Fluffy Comfy Flying Quilt (MOUNT!)
-		description = "Watch any eligible World of Warcraft stream on Twitch.tv from September 12th at 9:30 am PDT to September 27th at 10:00 am PDT or on the official World of Warcraft YouTube channel from September 12th at 9:30 am PDT until September 13 at 7:00 pm PDT for 8 hours to receive this item.\n\nYour Twitch/Youtube account has to be connected with your Battle.net Account & you have to redeem the drop on Youtube/Twitch before receiving it in your in-game collection as gift.",
+		description = WATCH_ANY_ELIGIBLE_WORLD_OF_WARCRAFT_STREAM_ON_EDDD1_DESCRIPTION,
 		timeline = { ADDED_12_1_0, "removed 12.1.0.69933" },
 		u = IGNORED_VALUE,
 	}),
 	i(279590, {	-- Venomous Champion's Illustrious Banner (TOY!)
-		description = "Watch any eligible World of Warcraft stream on Twitch.tv from September 12th at 9:30 am PDT to September 27th at 10:00 am PDT or on the official World of Warcraft YouTube channel from September 12th at 9:30 am PDT until September 13 at 7:00 pm PDT for 12 hours to receive this item.\n\nYour Twitch/Youtube account has to be connected with your Battle.net Account & you have to redeem the drop on Youtube/Twitch before receiving it in your in-game collection as gift.",
+		description = WATCH_ANY_ELIGIBLE_WORLD_OF_WARCRAFT_STREAM_ON_4218F_DESCRIPTION,
 		timeline = { ADDED_12_1_0, "removed 12.1.0.69933" },
 		u = IGNORED_VALUE,
 	}),
@@ -264,17 +410,17 @@ root(ROOTS.Promotions, n(BLIZZCON, bubbleDown({ u = REMOVED_FROM_GAME }, {
 		groups = { i(281107, { u = IGNORED_VALUE }) },	-- BlizzCon Doormat (DECOR!)
 	}),
 	i(278231, {	-- Aquatic Clockwork Quacker (PET!)
-		description = "Available from capsule gachapon machines on the Blizzcon floor.",
+		description = AVAILABLE_FROM_CAPSULE_GACHAPON_MACHINES_ON_THE_BLIZZCON_DESCRIPTION,
 		timeline = { ADDED_12_1_0, "removed 12.1.0.69875" },
 		u = REAL_MONEY,
 	}),
 	i(278230, {	-- Classic Clockwork Quacker (PET!)
-		description = "Available from capsule gachapon machines on the Blizzcon floor.",
+		description = AVAILABLE_FROM_CAPSULE_GACHAPON_MACHINES_ON_THE_BLIZZCON_DESCRIPTION,
 		timeline = { ADDED_12_1_0, "removed 12.1.0.69875" },
 		u = REAL_MONEY,
 	}),
 	i(278688, {	-- Skipper (PET!)
-		description = "Available from capsule gachapon machines on the Blizzcon floor.",
+		description = AVAILABLE_FROM_CAPSULE_GACHAPON_MACHINES_ON_THE_BLIZZCON_DESCRIPTION,
 		timeline = { ADDED_12_1_0, "removed 12.1.0.69875" },
 		u = REAL_MONEY,
 	}),

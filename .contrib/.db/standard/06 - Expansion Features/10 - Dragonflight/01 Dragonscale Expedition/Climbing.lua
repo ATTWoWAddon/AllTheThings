@@ -2,6 +2,26 @@
 --      E X P A N S I O N   F E A T U R E S    M O D U L E       --
 -------------------------------------------------------------------
 
+-- Descriptions used by this file.
+local ONLY_AVAILABLE_WHEN_WORLD_QUEST_IS_ACTIVE_DESCRIPTION = createLocalizationString({
+	readable = "Only available when world quest is active.",
+	constant = "ONLY_AVAILABLE_WHEN_WORLD_QUEST_IS_ACTIVE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Only available when world quest is active.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "仅在世界任务激活时可用。",
+		-- TODO: tw = "",
+	},
+});
+
 local CLIMBING = createHeader({
 	readable = "Climbing",
 	icon = 4562583,
@@ -25,7 +45,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 				------ RENOWN 6 ------
 				q(69855, {	-- A Climber's Calling
 					-- #if BEFORE 10.2.6
-					description = "Spawns Anywhere on Dragon Isles.",
+					description = [[~L.SPAWNS_ANYWHERE_ON_DRAGON_ISLES_DESCRIPTION]],
 					-- #endif
 					provider = { "n", 196643 },	-- Doc Nanners
 					-- #if AFTER 10.2.6
@@ -77,7 +97,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 					coord = { 22.0, 95.1, THE_WAKING_SHORES },
 					groups = {
 						n(187077, {	-- Cymre Brightblade
-							description = "Only available when world quest is active.",
+							description = ONLY_AVAILABLE_WHEN_WORLD_QUEST_IS_ACTIVE_DESCRIPTION,
 							coord = { 22.8, 95.0, THE_WAKING_SHORES },
 							groups = {
 								i(202085, {	-- Bugbiter Tortoise (PET!)

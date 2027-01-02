@@ -2,6 +2,26 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local TAKE_THIS_TO_TALAN_THE_ANTIQUARY_IN_ORIBOS_DESCRIPTION = createLocalizationString({
+	readable = "Take this to Ta'lan the Antiquary in Oribos (The Broker's Den) (51.3, 43.0).",
+	constant = "TAKE_THIS_TO_TALAN_THE_ANTIQUARY_IN_ORIBOS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Take this to Ta'lan the Antiquary in Oribos (The Broker's Den) |cffffffff(51.3, 43.0)|r.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "把这个交给奥利波斯（掮客之巢）的古物学家塔兰 |cffffffff(51.3, 43.0)|r。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(SHADOWLANDS, BASTION, {
 	n(VENDORS, {
 		n(160470, {	-- Adjutant Nikos <Ascended Quartermaster>
@@ -161,7 +181,7 @@ maproot(SHADOWLANDS, BASTION, {
 			coord = { 33.4, 36.4, BASTION },
 			groups = {
 				i(180972, {	-- Pristine Vuline Pelt
-					description = "Take this to Ta'lan the Antiquary in Oribos (The Broker's Den) |cffffffff(51.3, 43.0)|r.",
+					description = TAKE_THIS_TO_TALAN_THE_ANTIQUARY_IN_ORIBOS_DESCRIPTION,
 				}),
 				i(183786),	-- Happiness Bird
 			},

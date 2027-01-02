@@ -2,6 +2,26 @@
 --      E X P A N S I O N   F E A T U R E S    M O D U L E       --
 -------------------------------------------------------------------
 
+-- Descriptions used by this file.
+local PROFESSOR_PUTRICIDES_LOST_JOURNAL_DROPS_FROM_GHOULS_SUMMONED_DESCRIPTION = createLocalizationString({
+	readable = "\"Professor Putricide's Lost Journal\" drops from ghouls summoned by your Apocalypse or A...",
+	constant = "PROFESSOR_PUTRICIDES_LOST_JOURNAL_DROPS_FROM_GHOULS_SUMMONED_DESCRIPTION",
+	export = true,
+	text = {
+		en = "\"Professor Putricide's Lost Journal\" drops from ghouls summoned by your Apocalypse or Army of the Dead spells anywhere in the world. If this is checked off as completed, you will be eligible to enter the trap door in Putricide's room under the Green Slime Pipe. You do not have to interact with the book to be eligible.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "“普崔塞德教授遗失的日记”由你的“天启”或“亡者大军”法术在世界各地召唤出的食尸鬼掉落。如果此项被勾选为已完成，你就有资格进入普崔塞德房间内绿色黏液管道下方的活板门。你不需要与日记互动即可获得资格。",
+		-- TODO: tw = "",
+	},
+});
+
 root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 	n(CLASS_HALL, {
 		cl(DEATHKNIGHT, bubbleDownSelf({ classes = { DEATHKNIGHT } }, {
@@ -40,7 +60,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 						n(111093, {	-- Stitchwork
 							questID = 44188,	-- Hidden Tracking
 							maps = { ICECROWN_CITADEL, 187, 188, 189, 190, 191, 192, 193 },	-- Icecrown Citadel
-							description = "\"Professor Putricide's Lost Journal\" drops from ghouls summoned by your Apocalypse or Army of the Dead spells anywhere in the world. If this is checked off as completed, you will be eligible to enter the trap door in Putricide's room under the Green Slime Pipe. You do not have to interact with the book to be eligible.",
+							description = PROFESSOR_PUTRICIDES_LOST_JOURNAL_DROPS_FROM_GHOULS_SUMMONED_DESCRIPTION,
 							groups = {
 								i(139548, {	-- The Bonereaper's Hook
 									artifact(404),	-- Apocalypse
@@ -245,7 +265,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							coord = { 52.3, 34.5, DEADWIND_PASS },
 						}),
 						q(40934, {	-- The Dark Riders (Good)
-							description = "Obtainable if you are good to Revil Kost",
+							description = [[~L.OBTAINABLE_IF_YOU_ARE_GOOD_TO_REVIL_KOST_DESCRIPTION]],
 							sourceQuest = 40933,	-- A Grisly Task
 							provider = { "n", 100812 },	-- Revil Kost
 							coord = { 49.4, 74.6, DEADWIND_PASS },
@@ -261,7 +281,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							},
 						}),
 						q(40986, {	-- The Dark Riders (Bad)
-							description = "Obtainable if you attack Revil Kost",
+							description = [[~L.OBTAINABLE_IF_YOU_ATTACK_REVIL_KOST_DESCRIPTION]],
 							sourceQuest = 40933,	-- A Grisly Task
 							provider = { "n", 100812 },	-- Revil Kost
 							coord = { 49.4, 74.6, DEADWIND_PASS },
@@ -277,7 +297,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							},
 						}),
 						q(40935, {	-- The Call of Vengeance (Good)
-							description = "Obtainable if you are good to Revil Kost",
+							description = [[~L.OBTAINABLE_IF_YOU_ARE_GOOD_TO_REVIL_KOST_DESCRIPTION]],
 							sourceQuest = 40934,	-- The Dark Riders (Good)
 							provider = { "n", 101282 },	-- Revil Kost
 							coord = { 68.4, 27.0, 46 },	-- Karazhan Catacombs
@@ -289,7 +309,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							},
 						}),
 						q(40987, {	-- The Call of Vengeance (Bad)
-							description = "Obtainable if you attack Revil Kost",
+							description = [[~L.OBTAINABLE_IF_YOU_ATTACK_REVIL_KOST_DESCRIPTION]],
 							sourceQuest = 40986,	-- The Dark Riders (Bad)
 							provider = { "n", 101282 },	-- Revil Kost
 							coord = { 68.4, 27.0, 46 },	-- Karazhan Catacombs

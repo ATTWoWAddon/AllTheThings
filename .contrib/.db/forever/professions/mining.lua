@@ -141,7 +141,7 @@ profession(MINING, {
 		-- ____________________________________________
 		-- Gold
 		o(1734, {	-- Gold Vein
-			description = "Gold Vein is a rare spawn in place of Iron Deposits and Mithril Deposits.",
+			description = [[~L.GOLD_VEIN_IS_A_RARE_SPAWN_IN_PLACE_DESCRIPTION]],
 			learnedAt = 155,
 			maps = {
 				MAP.ARATHI_HIGHLANDS,

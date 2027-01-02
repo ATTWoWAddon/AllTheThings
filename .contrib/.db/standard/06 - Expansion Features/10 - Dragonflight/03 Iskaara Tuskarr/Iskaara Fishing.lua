@@ -2,6 +2,98 @@
 --      E X P A N S I O N   F E A T U R E S    M O D U L E       --
 -------------------------------------------------------------------
 
+-- Descriptions used by this file.
+local OBTAINED_FROM_FISHING_IN_PRISMATIC_LEAPER_SCHOOLS_OVERHEATED_DESCRIPTION = createLocalizationString({
+	readable = "Obtained from fishing in Prismatic Leaper Schools, Overheated Magma Thresher Pools or D...",
+	constant = "OBTAINED_FROM_FISHING_IN_PRISMATIC_LEAPER_SCHOOLS_OVERHEATED_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Obtained from fishing in Prismatic Leaper Schools, Overheated Magma Thresher Pools or Deep Ice Fishing Holes.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "通过在棱彩跃鱼鱼群、过热的岩浆长尾鲨池或深冰钓鱼洞中钓鱼获得。",
+		-- TODO: tw = "",
+	},
+});
+local OBTAINED_FROM_RARES_SUMMONED_BY_USING_OMINOUS_CONCH_DESCRIPTION = createLocalizationString({
+	readable = "Obtained from Rares summoned by using Ominous Conch at Large Lunker Sightings.",
+	constant = "OBTAINED_FROM_RARES_SUMMONED_BY_USING_OMINOUS_CONCH_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Obtained from Rares summoned by using Ominous Conch at Large Lunker Sightings.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在大型大鱼出没处使用不祥海螺召唤出的稀有怪物掉落。",
+		-- TODO: tw = "",
+	},
+});
+local OBTAINED_FROM_FULL_TUSKARR_FISHING_NETS_DESCRIPTION = createLocalizationString({
+	readable = "Obtained from Full Tuskarr Fishing Nets.",
+	constant = "OBTAINED_FROM_FULL_TUSKARR_FISHING_NETS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Obtained from Full Tuskarr Fishing Nets.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "从装满的海象人渔网中获得。",
+		-- TODO: tw = "",
+	},
+});
+local NEAR_LANDING_POINTS_FOR_ALLIANCE_HORDE_IN_THE_DESCRIPTION = createLocalizationString({
+	readable = "Near landing points for Alliance/Horde in The Waking Shores. Rough coordinates.",
+	constant = "NEAR_LANDING_POINTS_FOR_ALLIANCE_HORDE_IN_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Near landing points for Alliance/Horde in The Waking Shores. Rough coordinates.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "位于觉醒海岸的联盟/部落登陆点附近。坐标为粗略估计。",
+		-- TODO: tw = "",
+	},
+});
+local USED_TO_CRAFT_ISKAARAN_HARPOON_DESCRIPTION = createLocalizationString({
+	readable = "Used to craft Iskaaran Harpoon.",
+	constant = "USED_TO_CRAFT_ISKAARAN_HARPOON_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Used to craft Iskaaran Harpoon.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "用于制作伊斯卡拉鱼叉。",
+		-- TODO: tw = "",
+	},
+});
+
 local ISKAARA_FISHING = createHeader({
 	readable = "Iskaara Fishing",
 	icon = 1911518,
@@ -81,7 +173,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 				------ RENOWN 4 ------
 				q(70941, {	-- Fishing Holes
 					-- #if BEFORE 10.2.6
-					description = "Spawns Anywhere on Dragon Isles.",
+					description = [[~L.SPAWNS_ANYWHERE_ON_DRAGON_ISLES_DESCRIPTION]],
 					-- #endif
 					provider = { "n", 197631 },	-- Rowie
 					coord = { 45.8, 55.2, VALDRAKKEN },
@@ -95,7 +187,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 				------ RENOWN 5 ------
 				q(71230, {	-- Tuskarr Fishing Gear
 					-- #if BEFORE 10.2.6
-					description = "Spawns Anywhere on Dragon Isles.",
+					description = [[~L.SPAWNS_ANYWHERE_ON_DRAGON_ISLES_DESCRIPTION]],
 					-- #endif
 					provider = { "n", 197631 },	-- Rowie
 					coord = { 45.8, 55.2, VALDRAKKEN },
@@ -491,7 +583,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 				},
 				groups = {
 					i(200082, {	-- Battered Imbu-made Net
-						description = "Obtained from fishing in Prismatic Leaper Schools, Overheated Magma Thresher Pools or Deep Ice Fishing Holes.",
+						description = OBTAINED_FROM_FISHING_IN_PRISMATIC_LEAPER_SCHOOLS_OVERHEATED_DESCRIPTION,
 						providers = {
 							{ "o", 377938 },	-- Prismatic Leaper School
 							{ "o", 382180 },	-- Overheated Magma Thresher Pool
@@ -499,7 +591,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 						},
 					}),
 					i(200080, {	-- Draconium Nugget
-						description = "Obtained from fishing in Prismatic Leaper Schools, Overheated Magma Thresher Pools or Deep Ice Fishing Holes.",
+						description = OBTAINED_FROM_FISHING_IN_PRISMATIC_LEAPER_SCHOOLS_OVERHEATED_DESCRIPTION,
 						providers = {
 							{ "o", 377938 },	-- Prismatic Leaper School
 							{ "o", 382180 },	-- Overheated Magma Thresher Pool
@@ -507,7 +599,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 						},
 					}),
 					i(200081, {	-- Hardened Seavine
-						description = "Obtained from fishing in Prismatic Leaper Schools, Overheated Magma Thresher Pools or Deep Ice Fishing Holes.",
+						description = OBTAINED_FROM_FISHING_IN_PRISMATIC_LEAPER_SCHOOLS_OVERHEATED_DESCRIPTION,
 						providers = {
 							{ "o", 377938 },	-- Prismatic Leaper School
 							{ "o", 382180 },	-- Overheated Magma Thresher Pool
@@ -515,7 +607,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 						},
 					}),
 					i(200083, {	-- Irontree Branch
-						description = "Obtained from fishing in Prismatic Leaper Schools, Overheated Magma Thresher Pools or Deep Ice Fishing Holes.",
+						description = OBTAINED_FROM_FISHING_IN_PRISMATIC_LEAPER_SCHOOLS_OVERHEATED_DESCRIPTION,
 						providers = {
 							{ "o", 377938 },	-- Prismatic Leaper School
 							{ "o", 382180 },	-- Overheated Magma Thresher Pool
@@ -523,7 +615,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 						},
 					}),
 					i(200086, {	-- Khaz'gorite-Infused Resin
-						description = "Obtained from Rares summoned by using Ominous Conch at Large Lunker Sightings.",
+						description = OBTAINED_FROM_RARES_SUMMONED_BY_USING_OMINOUS_CONCH_DESCRIPTION,
 						providers = {
 							{ "n", 193706 },	-- Snufflegust
 							{ "n", 197411 },	-- Astray Splasher
@@ -535,7 +627,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 						},
 					}),
 					i(200085, {	-- Khaz'gorite Wire
-						description = "Obtained from Full Tuskarr Fishing Nets.",
+						description = OBTAINED_FROM_FULL_TUSKARR_FISHING_NETS_DESCRIPTION,
 						providers = {
 							{ "o", 382071 },	-- Full Fishing Net
 							{ "o", 379314 },	-- Full Fishing Net
@@ -543,7 +635,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 						},
 					}),
 					i(200084, {	-- Salinated Serevite
-						description = "Obtained from fishing in Prismatic Leaper Schools, Overheated Magma Thresher Pools or Deep Ice Fishing Holes.",
+						description = OBTAINED_FROM_FISHING_IN_PRISMATIC_LEAPER_SCHOOLS_OVERHEATED_DESCRIPTION,
 						providers = {
 							{ "o", 377938 },	-- Prismatic Leaper School
 							{ "o", 382180 },	-- Overheated Magma Thresher Pool
@@ -557,7 +649,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 					}),
 					o(381514, {	-- Sea-Polished Basalt
 						-- i didn't save the coords, and wowhead doesn't know about it. probably need some fine-tuning and additional spawn locations, then remove description
-						description = "Near landing points for Alliance/Horde in The Waking Shores. Rough coordinates.",
+						description = NEAR_LANDING_POINTS_FOR_ALLIANCE_HORDE_IN_THE_DESCRIPTION,
 						coords = {
 							{ 80.0, 27.0, THE_WAKING_SHORES },
 						},
@@ -566,7 +658,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 						},
 					}),
 					o(381512, {	-- Wooden Pole
-						description = "Used to craft Iskaaran Harpoon.",
+						description = USED_TO_CRAFT_ISKAARAN_HARPOON_DESCRIPTION,
 						coords = {
 							{ 12.1, 41.2, THE_AZURE_SPAN },
 							{ 15.6, 44.6, THE_AZURE_SPAN },

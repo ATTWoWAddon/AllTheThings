@@ -1,6 +1,117 @@
 -----------------------------------------------------
 --       P R O F E S S I O N S   M O D U L E       --
 -----------------------------------------------------
+
+-- Descriptions used by this file.
+local REQUIRES_KUL_TIRAN_LEATHERWORKING_DESCRIPTION = createLocalizationString({
+	readable = "Requires 150 Kul Tiran Leatherworking.",
+	constant = "REQUIRES_KUL_TIRAN_LEATHERWORKING_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Requires 150 Kul Tiran Leatherworking.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "需要150点库尔提拉斯制皮技能。",
+		-- TODO: tw = "",
+	},
+});
+local REQUIRES_ZANDALARI_LEATHERWORKING_DESCRIPTION = createLocalizationString({
+	readable = "Requires 150 Zandalari Leatherworking.",
+	constant = "REQUIRES_ZANDALARI_LEATHERWORKING_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Requires 150 Zandalari Leatherworking.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "需要150点赞达拉制皮技能。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_QUEST_CAN_ONLY_BE_PICKED_UP_PRIOR_3B9EE_DESCRIPTION = createLocalizationString({
+	readable = "This quest can only be picked up PRIOR to learning Dragon Isles Leatherworking.",
+	constant = "THIS_QUEST_CAN_ONLY_BE_PICKED_UP_PRIOR_3B9EE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This quest can only be picked up PRIOR to learning Dragon Isles Leatherworking.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "此任务只能在学会巨龙群岛制皮之前接取。",
+		-- TODO: tw = "",
+	},
+});
+local FIX_THE_DRUM_BY_INTERACTING_WITH_IT_WAIT_DESCRIPTION = createLocalizationString({
+	readable = "Fix the drum by interacting with it, wait for the little Tuskarr to finish dancing, the...",
+	constant = "FIX_THE_DRUM_BY_INTERACTING_WITH_IT_WAIT_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Fix the drum by interacting with it, wait for the little Tuskarr to finish dancing, then you can loot the treasure.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "与鼓互动将其修好，等小海象人跳完舞，你就可以拾取宝藏。",
+		-- TODO: tw = "",
+	},
+});
+local DROPS_FROM_ANY_PROTO_DRAKE_COORDINATES_LINK_TO_DESCRIPTION = createLocalizationString({
+	readable = "Drops from any Proto Drake. Coordinates link to the spot(s) we found best.",
+	constant = "DROPS_FROM_ANY_PROTO_DRAKE_COORDINATES_LINK_TO_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Drops from any Proto Drake.\nCoordinates link to the spot(s) we found best.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "任何始祖幼龙都会掉落。\n坐标链接指向我们发现的最佳地点。",
+		-- TODO: tw = "",
+	},
+});
+local DROPS_FROM_ANY_SYLVERN_OR_VORQUIN_COORDINATES_LINK_DESCRIPTION = createLocalizationString({
+	readable = "Drops from any Sylvern or Vorquin. Coordinates link to the spot(s) we found best.",
+	constant = "DROPS_FROM_ANY_SYLVERN_OR_VORQUIN_COORDINATES_LINK_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Drops from any Sylvern or Vorquin.\nCoordinates link to the spot(s) we found best.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "任何希尔文或沃昆都会掉落。\n坐标链接指向我们发现的最佳地点。",
+		-- TODO: tw = "",
+	},
+});
+
 root(ROOTS.Professions, prof(LEATHERWORKING, bubbleDownSelf({ requireSkill = LEATHERWORKING }, {
 	n(ACHIEVEMENTS, timelineSelf({ timeline = { ADDED_10_1_7 } }, {
 		ach(18884),	-- A Test of Scale IV
@@ -197,7 +308,7 @@ root(ROOTS.Professions, prof(LEATHERWORKING, bubbleDownSelf({ requireSkill = LEA
 	expansion(EXPANSION.WOD, {
 		n(QUESTS, {
 			q(36176, {	-- A Call for Huntsman
-				description = "This item can drop from any Draenor mob.",
+				description = [[~L.THIS_ITEM_CAN_DROP_FROM_ANY_DRAENOR_MOB_DESCRIPTION]],
 				provider = { "n", 75043 },	-- Karnoth
 				qs = 114877,	-- Dirty Note (QS!)
 				timeline = { ADDED_6_0_2 },
@@ -213,7 +324,7 @@ root(ROOTS.Professions, prof(LEATHERWORKING, bubbleDownSelf({ requireSkill = LEA
 				races = ALLIANCE_ONLY,
 			}),
 			q(36505, {	-- A Warrior's Shroud
-				description = "This item can drop from any Draenor mob.",
+				description = [[~L.THIS_ITEM_CAN_DROP_FROM_ANY_DRAENOR_MOB_DESCRIPTION]],
 				qs = 116173,	-- Tattered Frostwolf Shroud (QS!)
 				timeline = { ADDED_6_0_2 },
 				maps = {
@@ -883,14 +994,14 @@ root(ROOTS.Professions, prof(LEATHERWORKING, bubbleDownSelf({ requireSkill = LEA
 			}),
 				------ Tools of Trade Questline ------
 			q(55227, {	-- The Aeonian Artisan
-				description = "Requires 150 Kul Tiran Leatherworking.",
+				description = REQUIRES_KUL_TIRAN_LEATHERWORKING_DESCRIPTION,
 				provider = { "n", 136063 },	-- Cassandra Brennor
 				coord = { 75.5, 12.6, BORALUS },
 				timeline = { ADDED_8_1_5 },
 				races = ALLIANCE_ONLY,
 			}),
 			q(53995, {	-- The Tauren Tanner
-				description = "Requires 150 Zandalari Leatherworking.",
+				description = REQUIRES_ZANDALARI_LEATHERWORKING_DESCRIPTION,
 				provider = { "n", 122698 },	-- Xanjo
 				coord = { 44.1, 34.6, DAZARALOR },
 				timeline = { ADDED_8_1_5 },
@@ -1110,7 +1221,7 @@ root(ROOTS.Professions, prof(LEATHERWORKING, bubbleDownSelf({ requireSkill = LEA
 		})),
 		n(QUESTS, {
 			q(70362, {	-- Dragon Isles Leatherworking
-				description = "This quest can only be picked up PRIOR to learning Dragon Isles Leatherworking.",
+				description = THIS_QUEST_CAN_ONLY_BE_PICKED_UP_PRIOR_3B9EE_DESCRIPTION,
 				provider = { "n", 192048 },	-- Deirdre Flemmin
 				coord = { 76.6, 34.7, THE_WAKING_SHORES },
 				lockCriteria = { 1, "spellID", 366249 },	-- Dragon Isles Leatherworking
@@ -1262,7 +1373,7 @@ root(ROOTS.Professions, prof(LEATHERWORKING, bubbleDownSelf({ requireSkill = LEA
 			}),
 		})),
 		filter(RECIPES, {
-			description = "These are learned by specialization.",
+			description = [[~L.THESE_ARE_LEARNED_BY_SPECIALIZATION_DESCRIPTION]],
 			groups = sharedData({ cost = {{ "c", PROFESSION_KNOWLEDGE.DF.LEATHERWORKING, 1 }} }, {
 				r(375125),	-- Bow of the Dragon Hunters
 				r(375159),	-- Fang Adornments
@@ -1373,7 +1484,7 @@ root(ROOTS.Professions, prof(LEATHERWORKING, bubbleDownSelf({ requireSkill = LEA
 				},
 			}),
 			o(380554, {	-- Well-Danced Drum
-				description = "Fix the drum by interacting with it, wait for the little Tuskarr to finish dancing, then you can loot the treasure.",
+				description = FIX_THE_DRUM_BY_INTERACTING_WITH_IT_WAIT_DESCRIPTION,
 				questID = 70269,
 				coord = { 12.5, 49.4, THE_AZURE_SPAN },
 				groups = {
@@ -1397,7 +1508,7 @@ root(ROOTS.Professions, prof(LEATHERWORKING, bubbleDownSelf({ requireSkill = LEA
 			i(198613),	-- Leatherworking Designs
 			q(74113, {	-- DF Inscription Order: Leatherworking
 				name = "DF Inscription Order: Leatherworking",
-				description = "Requires a crafting order from Inscription.",
+				description = [[~L.REQUIRES_A_CRAFTING_ORDER_FROM_INSCRIPTION_DESCRIPTION]],
 				provider = { "i", 194700 },	-- Draconic Treatise on Leatherworking
 			}),
 			q(66384, {	-- DF Weekly Leatherworking Knowledgepoint #1
@@ -1410,7 +1521,7 @@ root(ROOTS.Professions, prof(LEATHERWORKING, bubbleDownSelf({ requireSkill = LEA
 			}),
 			q(70522, {	-- DF Weekly Leatherworking Knowledgepoint #3
 				name = "DF Leatherworking Drop #1: Proto Drake",
-				description = "Drops from any Proto Drake.\nCoordinates link to the spot(s) we found best.",
+				description = DROPS_FROM_ANY_PROTO_DRAKE_COORDINATES_LINK_TO_DESCRIPTION,
 				provider = { "i", 198975 },	-- Ossified Hide
 				coords = {
 					{ 80.6, 33.8, THE_WAKING_SHORES },
@@ -1426,7 +1537,7 @@ root(ROOTS.Professions, prof(LEATHERWORKING, bubbleDownSelf({ requireSkill = LEA
 			}),
 			q(70523, {	-- DF Weekly Leatherworking Knowledgepoint #4
 				name = "DF Leatherworking Drop #2: Sylvern&Vorquin",
-				description = "Drops from any Sylvern or Vorquin.\nCoordinates link to the spot(s) we found best.",
+				description = DROPS_FROM_ANY_SYLVERN_OR_VORQUIN_COORDINATES_LINK_DESCRIPTION,
 				provider = { "i", 198976 },	-- Exceedingly Soft Skin
 				coords = {
 					{ 36.6, 72.8, THALDRASZUS },
@@ -1491,7 +1602,7 @@ root(ROOTS.Professions, prof(LEATHERWORKING, bubbleDownSelf({ requireSkill = LEA
 			}),
 		}),
 		filter(RECIPES, {
-			description = "These are learned by specialization.",
+			description = [[~L.THESE_ARE_LEARNED_BY_SPECIALIZATION_DESCRIPTION]],
 			groups = sharedData({ cost = {{ "c", PROFESSION_KNOWLEDGE.TWW.LEATHERWORKING, 1 }} }, {
 				r(441460),	-- Blessed Weapon Grip
 				r(441065),	-- Glyph-Etched Binding
@@ -1582,7 +1693,7 @@ root(ROOTS.Professions, prof(LEATHERWORKING, bubbleDownSelf({ requireSkill = LEA
 			i(228778),	-- Algari Leatherworker's Journal
 			q(83732, {	-- TWW Inscription Order: Leatherworking
 				name = "TWW Inscription Order: Leatherworking",
-				description = "Requires a crafting order from Inscription.",
+				description = [[~L.REQUIRES_A_CRAFTING_ORDER_FROM_INSCRIPTION_DESCRIPTION]],
 				provider = { "i", 222549 },	-- Algari Treatise on Leatherworking
 			}),
 			q(83267, {	-- TWW Weekly Leatherworking Knowledgepoint #1
@@ -1666,7 +1777,7 @@ root(ROOTS.Professions, prof(LEATHERWORKING, bubbleDownSelf({ requireSkill = LEA
 			}),
 		}),
 		filter(RECIPES, {
-			description = "These are learned by specialization.",
+			description = [[~L.THESE_ARE_LEARNED_BY_SPECIALIZATION_DESCRIPTION]],
 			groups = sharedData({ cost = {{ "c", PROFESSION_KNOWLEDGE.MID.LEATHERWORKING, 1 }} }, {
 				r(1237545),	-- Blood Knight's Armor Kit
 				r(1237579),	-- Devouring Banding
@@ -1755,7 +1866,7 @@ root(ROOTS.Professions, prof(LEATHERWORKING, bubbleDownSelf({ requireSkill = LEA
 			i(263459),	-- Thalassian Leatherworker's Journal
 			q(95134, {	-- MID Inscription Order: Leatherworking
 				name = "MID Inscription Order: Leatherworking",
-				description = "Requires a crafting order from Inscription.",
+				description = [[~L.REQUIRES_A_CRAFTING_ORDER_FROM_INSCRIPTION_DESCRIPTION]],
 				provider = { "i", 245758 },	-- Thalassian Treatise on Leatherworking
 			}),
 			q(93540, {	-- MID Weekly Leatherworking Knowledgepoint #1

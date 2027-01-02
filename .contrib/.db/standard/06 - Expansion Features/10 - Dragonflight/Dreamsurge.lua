@@ -3,6 +3,45 @@
 ---------------------------------------------------
 
 -- Most Dreambound Item only turns into a single other Item
+
+-- Descriptions used by this file.
+local CAN_BE_FOUND_IN_DREAMSURGE_ZONE_INTERACT_WITH_DESCRIPTION = createLocalizationString({
+	readable = "Can be found in Dreamsurge zone, interact with it to start event, kill all npcs that ca...",
+	constant = "CAN_BE_FOUND_IN_DREAMSURGE_ZONE_INTERACT_WITH_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Can be found in Dreamsurge zone, interact with it to start event, kill all npcs that came out and portal is closed.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "可在梦境涌动区域找到，与其互动会开启事件，击杀所有出现的非玩家角色后，传送门会关闭。",
+		-- TODO: tw = "",
+	},
+});
+local PER_WQ_PER_RARE_KILL_IN_ZONE_WHERE_DESCRIPTION = createLocalizationString({
+	readable = "10 per WQ, 25 per rare kill in zone where Dreamsurge is active",
+	constant = "PER_WQ_PER_RARE_KILL_IN_ZONE_WHERE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "10 per WQ, 25 per rare kill in zone where Dreamsurge is active",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "每个世界任务10个，在梦境涌动激活的区域每击杀一个稀有怪物可获得25个。",
+		-- TODO: tw = "",
+	},
+});
+
 local function DreamboundBOA(itemID, vendorItemID)
 	local i = i(itemID);
 	i.sym = {{"select","itemID",vendorItemID}};
@@ -153,7 +192,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 					},
 				}),
 				n(206825, {	-- Waking Dream
-					description = "Can be found in Dreamsurge zone, interact with it to start event, kill all npcs that came out and portal is closed.",
+					description = CAN_BE_FOUND_IN_DREAMSURGE_ZONE_INTERACT_WITH_DESCRIPTION,
 					maps = { THALDRASZUS, THE_WAKING_SHORES, OHNAHRAN_PLAINS, THE_AZURE_SPAN },	-- otherwise too many coords
 					questID = 78273,
 					isDaily = true,
@@ -168,7 +207,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 				},
 				groups = {
 					i(DREAMSURGE_COALESCENCE, {
-						description = "10 per WQ, 25 per rare kill in zone where Dreamsurge is active",
+						description = PER_WQ_PER_RARE_KILL_IN_ZONE_WHERE_DESCRIPTION,
 					}),
 					i(192807, {	-- Renewed Magmammoth (MOUNT!)
 						cost = { { "i", 209419, 20 } },	-- 20x Charred Elemental Remains

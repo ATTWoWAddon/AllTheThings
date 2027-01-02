@@ -2,6 +2,224 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local TO_GET_THIS_QUEST_YOU_MUST_FIND_A_DESCRIPTION = createLocalizationString({
+	readable = "To get this quest, you must find a small envelope near a mailbox in Broken Isles Dalara...",
+	constant = "TO_GET_THIS_QUEST_YOU_MUST_FIND_A_DESCRIPTION",
+	export = true,
+	text = {
+		en = "To get this quest, you must find a small envelope near a mailbox in Broken Isles Dalaran. It can spawn in multiple places and has a long respawn timer. If you don't want to wait, you can try to find Lost Mail for sale on the Auction House.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "要接到此任务，你必须在破碎群岛达拉然的邮箱附近找到一个小信封。它会在多个位置刷新，且刷新时间很长。如果你不想等待，可以尝试在拍卖行购买遗失的邮件。",
+		-- TODO: tw = "",
+	},
+});
+local IF_YOU_DONT_WANT_TO_CAMP_OUT_TO_DESCRIPTION = createLocalizationString({
+	readable = "If you don't want to camp out to start the questline, you can try to find Lost Mail for...",
+	constant = "IF_YOU_DONT_WANT_TO_CAMP_OUT_TO_DESCRIPTION",
+	export = true,
+	text = {
+		en = "If you don't want to camp out to start the questline, you can try to find Lost Mail for sale on the Auction House. (Players who complete the questline will get a piece of mail that can be traded or sold.)",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "如果你不想蹲守来开启任务线，可以尝试在拍卖行购买遗失的邮件。（完成该任务线的玩家会获得一封可以交易或出售的邮件。）",
+		-- TODO: tw = "",
+	},
+});
+local AFTER_TURNING_IN_THE_LOST_MAIL_TO_MADAM_DESCRIPTION = createLocalizationString({
+	readable = "After turning in the Lost Mail to Madam Goya in the Underbelly, you'll receive a letter...",
+	constant = "AFTER_TURNING_IN_THE_LOST_MAIL_TO_MADAM_DESCRIPTION",
+	export = true,
+	text = {
+		en = "After turning in the Lost Mail to Madam Goya in the Underbelly, you'll receive a letter from the Postmaster instructing you to report for duty!  Use the Mail Tube at the coordinates provided to head down to the mail room.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "向达拉然下水道的吉娅夫人交还遗失的邮件后，你会收到邮政长寄来的信，要求你报到！使用所给坐标处的邮件管道前往下方的收发室。",
+		-- TODO: tw = "",
+	},
+});
+local AFTER_YOU_FINISH_PERFORMING_MENIAL_TASKS_FOR_JOHNNY_DESCRIPTION = createLocalizationString({
+	readable = "After you finish performing menial tasks for Johnny Awesome, you'll receive another let...",
+	constant = "AFTER_YOU_FINISH_PERFORMING_MENIAL_TASKS_FOR_JOHNNY_DESCRIPTION",
+	export = true,
+	text = {
+		en = "After you finish performing menial tasks for Johnny Awesome, you'll receive another letter from the Postmaster requesting your presence in the mail room.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在帮强尼·超棒完成琐碎工作后，你会收到邮政长的另一封信，要求你前往收发室。",
+		-- TODO: tw = "",
+	},
+});
+local ONCE_YOUVE_DONE_THE_LAST_QUEST_YOU_CAN_DESCRIPTION = createLocalizationString({
+	readable = "Once you've done the last quest, you can speak to the Postmaster again to offer more as...",
+	constant = "ONCE_YOUVE_DONE_THE_LAST_QUEST_YOU_CAN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Once you've done the last quest, you can speak to the Postmaster again to offer more assistance sorting letters.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "完成最后一个任务后，你可以再次与邮政长交谈，提出帮忙分拣更多信件。",
+		-- TODO: tw = "",
+	},
+});
+local YOU_CAN_START_THIS_QUEST_BY_GOING_TO_DESCRIPTION = createLocalizationString({
+	readable = "You can start this quest by going to Dalaran (Legion) and talking to Archivist Elysiana...",
+	constant = "YOU_CAN_START_THIS_QUEST_BY_GOING_TO_DESCRIPTION",
+	export = true,
+	text = {
+		en = "You can start this quest by going to Dalaran (Legion) and talking to Archivist Elysiana in The Violet Citadel.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "你可以前往达拉然（军团再临），在紫罗兰城堡与档案员艾丽西亚交谈来开始此任务。",
+		-- TODO: tw = "",
+	},
+});
+local TO_STABILIZE_THE_PORTAL_ACTIVATE_FOLLOWING_RUNES_DREGLA_DESCRIPTION = createLocalizationString({
+	readable = "To stabilize the portal, activate following runes: Dregla, Taam, and Talar.",
+	constant = "TO_STABILIZE_THE_PORTAL_ACTIVATE_FOLLOWING_RUNES_DREGLA_DESCRIPTION",
+	export = true,
+	text = {
+		en = "To stabilize the portal, activate following runes: Dregla, Taam, and Talar.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "要稳定传送门，请激活以下符文：德雷格拉、泰姆和塔拉尔。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_QUEST_IS_OFFERED_AFTER_PLACING_YOUR_2ND_DESCRIPTION = createLocalizationString({
+	readable = "This quest is offered after placing your 2nd Pillar of Creation in Dalaran after the NP...",
+	constant = "THIS_QUEST_IS_OFFERED_AFTER_PLACING_YOUR_2ND_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This quest is offered after placing your 2nd Pillar of Creation in Dalaran after the NPC dialogue has finished, if you have not quested in Legion zones other than the ones you've chosen previously.\n\nIf your Scouting Map is gone and/or you cannot complete this quest, you can Party Sync to pick up the quest 'Stormheim' from Archmage Landon at 30,40 in Stormheim to fulfil the quest requirements.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在非玩家角色对话结束后，将你的第2座创世之柱放置在达拉然后，如果你没有在你之前所选区域以外的军团再临区域做过任务，就会向你提供此任务。\n\n如果你的侦察地图不见了，和/或你无法完成此任务，可以借助小队同步，在风暴峡湾的30,40处从大法师兰登那里接取任务“风暴峡湾”，以满足任务要求。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_QUEST_IS_OFFERED_AFTER_PLACING_YOUR_4TH_DESCRIPTION = createLocalizationString({
+	readable = "This quest is offered after placing your 4th Pillar of Creation in Dalaran after the NP...",
+	constant = "THIS_QUEST_IS_OFFERED_AFTER_PLACING_YOUR_4TH_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This quest is offered after placing your 4th Pillar of Creation in Dalaran after the NPC dialogue has finished, if you have not quested in Legion zones other than the ones you've chosen previously.\n\nIf your Scouting Map is gone and/or you cannot complete this quest, you can Party Sync to pick up the quest 'Stormheim' from Archmage Landon at 30,40 in Stormheim to fulfil the quest requirements.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在非玩家角色对话结束后，将你的第4座创世之柱放置在达拉然后，如果你没有在你之前所选区域以外的军团再临区域做过任务，就会向你提供此任务。\n\n如果你的侦察地图不见了，和/或你无法完成此任务，可以借助小队同步，在风暴峡湾的30,40处从大法师兰登那里接取任务“风暴峡湾”，以满足任务要求。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_QUEST_IS_OFFERED_AFTER_PLACING_YOUR_1ST_DESCRIPTION = createLocalizationString({
+	readable = "This quest is offered after placing your 1st Pillar of Creation in Dalaran after the NP...",
+	constant = "THIS_QUEST_IS_OFFERED_AFTER_PLACING_YOUR_1ST_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This quest is offered after placing your 1st Pillar of Creation in Dalaran after the NPC dialogue has finished, if you have not quested in Legion zones other than the one you've chosen previously.\n\nIf your Scouting Map is gone and/or you cannot complete this quest, you can Party Sync to pick up the quest 'Stormheim' from Archmage Landon at 30,40 in Stormheim to fulfil the quest requirements.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在非玩家角色对话结束后，将你的第1座创世之柱放置在达拉然后，如果你没有在你之前所选区域以外的军团再临区域做过任务，就会向你提供此任务。\n\n如果你的侦察地图不见了，和/或你无法完成此任务，可以借助小队同步，在风暴峡湾的30,40处从大法师兰登那里接取任务“风暴峡湾”，以满足任务要求。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_QUEST_IS_OFFERED_AFTER_PLACING_YOUR_3RD_DESCRIPTION = createLocalizationString({
+	readable = "This quest is offered after placing your 3rd Pillar of Creation in Dalaran after the NP...",
+	constant = "THIS_QUEST_IS_OFFERED_AFTER_PLACING_YOUR_3RD_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This quest is offered after placing your 3rd Pillar of Creation in Dalaran after the NPC dialogue has finished, if you have not quested in Legion zones other than the ones you've chosen previously.\n\nIf your Scouting Map is gone and/or you cannot complete this quest, you can Party Sync to pick up the quest 'Stormheim' from Archmage Landon at 30,40 in Stormheim to fulfil the quest requirements.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在非玩家角色对话结束后，将你的第3座创世之柱放置在达拉然后，如果你没有在你之前所选区域以外的军团再临区域做过任务，就会向你提供此任务。\n\n如果你的侦察地图不见了，和/或你无法完成此任务，可以借助小队同步，在风暴峡湾的30,40处从大法师兰登那里接取任务“风暴峡湾”，以满足任务要求。",
+		-- TODO: tw = "",
+	},
+});
+local THE_QUEST_IS_AUTOMATICALLY_ACQUIRED_WHEN_PLAYERS_CHOOSE_DESCRIPTION = createLocalizationString({
+	readable = "The quest is automatically acquired when players choose Highmountain from their Command...",
+	constant = "THE_QUEST_IS_AUTOMATICALLY_ACQUIRED_WHEN_PLAYERS_CHOOSE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "The quest is automatically acquired when players choose Highmountain from their Command Map in their order hall.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "当玩家在职业大厅的指挥地图上选择至高岭时，会自动获得该任务。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(BROKEN_ISLES, LEGION_DALARAN, {
 	n(QUESTS, {
 		header(HEADERS.Quest, 64237, {	-- Gurgl and the Bandit
@@ -55,15 +273,15 @@ maproot(BROKEN_ISLES, LEGION_DALARAN, {
 			timeline = { ADDED_7_2_5 },
 			groups = {
 				q(41368, {	-- Lost Mail
-					description = "To get this quest, you must find a small envelope near a mailbox in Broken Isles Dalaran. It can spawn in multiple places and has a long respawn timer. If you don't want to wait, you can try to find Lost Mail for sale on the Auction House.",
+					description = TO_GET_THIS_QUEST_YOU_MUST_FIND_A_DESCRIPTION,
 					qs = 134859,	-- Lost Mail (QS!)
 				}),
 				q(41411, {	-- Lost Mail
-					description = "If you don't want to camp out to start the questline, you can try to find Lost Mail for sale on the Auction House. (Players who complete the questline will get a piece of mail that can be traded or sold.)",
+					description = IF_YOU_DONT_WANT_TO_CAMP_OUT_TO_DESCRIPTION,
 					qs = 135479,	-- Lost Mail (QS!)
 				}),
 				q(46278, {	-- Return to Sender
-					description = "After turning in the Lost Mail to Madam Goya in the Underbelly, you'll receive a letter from the Postmaster instructing you to report for duty!  Use the Mail Tube at the coordinates provided to head down to the mail room.",
+					description = AFTER_TURNING_IN_THE_LOST_MAIL_TO_MADAM_DESCRIPTION,
 					sourceQuests = { 41368, 41411 },	-- Lost Mail
 					qg = 103976,	-- The Postmaster
 					coord = { 33.0, 31.7, LEGION_DALARAN },
@@ -104,7 +322,7 @@ maproot(BROKEN_ISLES, LEGION_DALARAN, {
 					coord = { 68.6, 73.1, FERALAS },
 				}),
 				q(50247, {	-- The Mail Must Flow
-					description = "After you finish performing menial tasks for Johnny Awesome, you'll receive another letter from the Postmaster requesting your presence in the mail room.",
+					description = AFTER_YOU_FINISH_PERFORMING_MENIAL_TASKS_FOR_JOHNNY_DESCRIPTION,
 					sourceQuest = 41395,	-- Due Reward
 					qg = 103976,	-- The Postmaster
 					timeline = { ADDED_7_3_5 },
@@ -112,7 +330,7 @@ maproot(BROKEN_ISLES, LEGION_DALARAN, {
 				}),
 				ach(12431, {	-- Post Haste
 					sourceQuest = 50247,	-- The Mail Must Flow
-					description = "Once you've done the last quest, you can speak to the Postmaster again to offer more assistance sorting letters.",
+					description = ONCE_YOUVE_DONE_THE_LAST_QUEST_YOU_CAN_DESCRIPTION,
 					timeline = { ADDED_7_3_5 },
 					groups = {
 						i(156721),	-- Mailemental (PET!)
@@ -124,7 +342,7 @@ maproot(BROKEN_ISLES, LEGION_DALARAN, {
 				}),
 				ach(12439, {	-- Priority Mail
 					sourceQuest = 50247,	-- The Mail Must Flow
-					description = "Once you've done the last quest, you can speak to the Postmaster again to offer more assistance sorting letters.",
+					description = ONCE_YOUVE_DONE_THE_LAST_QUEST_YOU_CAN_DESCRIPTION,
 					timeline = { ADDED_7_3_5 },
 					groups = { title(372) },	-- Postmaster <Name>
 				}),
@@ -521,14 +739,14 @@ maproot(BROKEN_ISLES, LEGION_DALARAN, {
 			classes = { MONK },
 		}),
 		q(40717, {	-- Calling of the Council [A]
-			description = "You can start this quest by going to Dalaran (Legion) and talking to Archivist Elysiana in The Violet Citadel.",
+			description = YOU_CAN_START_THIS_QUEST_BY_GOING_TO_DESCRIPTION,
 			sourceQuests = { 46734 },	-- Assault on Broken Shore	-- TODO: confirm sourceQuests
 			provider = { "n", 114550 },	-- Khadgar's Upgraded Servant
 			-- coord = { },
 			races = ALLIANCE_ONLY,
 		}),
 		q(40718, {	-- Calling of the Council [H]
-			description = "You can start this quest by going to Dalaran (Legion) and talking to Archivist Elysiana in The Violet Citadel.",
+			description = YOU_CAN_START_THIS_QUEST_BY_GOING_TO_DESCRIPTION,
 			sourceQuests = { 46734 },	-- Assault on Broken Shore	-- TODO: confirm sourceQuests
 			provider = { "n", 114550 },	-- Khadgar's Upgraded Servant
 			-- coord = { },
@@ -570,7 +788,7 @@ maproot(BROKEN_ISLES, LEGION_DALARAN, {
 			coord = { 41.0, 26.2, LEGION_DALARAN },
 		}),
 		q(45125, {	-- Dabbling in the Demonic
-			description = "To stabilize the portal, activate following runes: Dregla, Taam, and Talar.",
+			description = TO_STABILIZE_THE_PORTAL_ACTIVATE_FOLLOWING_RUNES_DREGLA_DESCRIPTION,
 			sourceQuest = 45916,	-- The Acolyte Imperiled
 			qg = 116714,	-- Ritssyn Flamescowl
 			coord = { 57.9, 72.6, AEGWYNNS_GALLERY },
@@ -949,7 +1167,7 @@ maproot(BROKEN_ISLES, LEGION_DALARAN, {
 			},
 		}),
 		q(44547, {	-- Isle Hopping
-			description = "This quest is offered after placing your 2nd Pillar of Creation in Dalaran after the NPC dialogue has finished, if you have not quested in Legion zones other than the ones you've chosen previously.\n\nIf your Scouting Map is gone and/or you cannot complete this quest, you can Party Sync to pick up the quest 'Stormheim' from Archmage Landon at 30,40 in Stormheim to fulfil the quest requirements.",
+			description = THIS_QUEST_IS_OFFERED_AFTER_PLACING_YOUR_2ND_DESCRIPTION,
 			sourceQuests = {
 				42454,	-- The Hammer of Khaz'goroth
 				43349,	-- The Aegis of Aggramar
@@ -1067,7 +1285,7 @@ maproot(BROKEN_ISLES, LEGION_DALARAN, {
 			},
 		}),
 		q(44549, {	-- Master of the Isles
-			description = "This quest is offered after placing your 4th Pillar of Creation in Dalaran after the NPC dialogue has finished, if you have not quested in Legion zones other than the ones you've chosen previously.\n\nIf your Scouting Map is gone and/or you cannot complete this quest, you can Party Sync to pick up the quest 'Stormheim' from Archmage Landon at 30,40 in Stormheim to fulfil the quest requirements.",
+			description = THIS_QUEST_IS_OFFERED_AFTER_PLACING_YOUR_4TH_DESCRIPTION,
 			sourceQuests = {
 				42454,	-- The Hammer of Khaz'goroth
 				43349,	-- The Aegis of Aggramar
@@ -1149,7 +1367,7 @@ maproot(BROKEN_ISLES, LEGION_DALARAN, {
 			classes = { ROGUE },
 		}),
 		q(44545, {	-- Pressing the Assault
-			description = "This quest is offered after placing your 1st Pillar of Creation in Dalaran after the NPC dialogue has finished, if you have not quested in Legion zones other than the one you've chosen previously.\n\nIf your Scouting Map is gone and/or you cannot complete this quest, you can Party Sync to pick up the quest 'Stormheim' from Archmage Landon at 30,40 in Stormheim to fulfil the quest requirements.",
+			description = THIS_QUEST_IS_OFFERED_AFTER_PLACING_YOUR_1ST_DESCRIPTION,
 			sourceQuests = {
 				42454,	-- The Hammer of Khaz'goroth
 				43349,	-- The Aegis of Aggramar
@@ -1273,7 +1491,7 @@ maproot(BROKEN_ISLES, LEGION_DALARAN, {
 			},
 		}),
 		q(44548, {	-- Scouring What Remains
-			description = "This quest is offered after placing your 3rd Pillar of Creation in Dalaran after the NPC dialogue has finished, if you have not quested in Legion zones other than the ones you've chosen previously.\n\nIf your Scouting Map is gone and/or you cannot complete this quest, you can Party Sync to pick up the quest 'Stormheim' from Archmage Landon at 30,40 in Stormheim to fulfil the quest requirements.",
+			description = THIS_QUEST_IS_OFFERED_AFTER_PLACING_YOUR_3RD_DESCRIPTION,
 			sourceQuests = {
 				42454,	-- The Hammer of Khaz'goroth
 				43349,	-- The Aegis of Aggramar
@@ -1482,7 +1700,7 @@ maproot(BROKEN_ISLES, LEGION_DALARAN, {
 			timeline = { ADDED_7_2_0, REMOVED_8_0_1 },
 		}),
 		q(39733, {	-- The Lone Mountain
-			description = "The quest is automatically acquired when players choose Highmountain from their Command Map in their order hall.",
+			description = THE_QUEST_IS_AUTOMATICALLY_ACQUIRED_WHEN_PLAYERS_CHOOSE_DESCRIPTION,
 			isBreadcrumb = true,
 		}),
 		q(47793, {	-- The Spoiled Sample

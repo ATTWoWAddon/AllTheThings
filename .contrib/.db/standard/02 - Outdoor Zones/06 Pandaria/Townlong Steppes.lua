@@ -2,6 +2,296 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local CAN_BE_FOUND_ON_MANY_LOCATIONS_THROUGH_TOWNLONG_DESCRIPTION = createLocalizationString({
+	readable = "Can be found on many locations through Townlong Steppes and Dread Wastes, even as secon...",
+	constant = "CAN_BE_FOUND_ON_MANY_LOCATIONS_THROUGH_TOWNLONG_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Can be found on many locations through Townlong Steppes and Dread Wastes, even as secondary pets. You can often find multiple of them around the listed coords.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "可在螳螂高原和恐惧废土的许多地方找到，甚至可能作为次级宠物出现。在所列坐标附近常常能发现多只。",
+		-- TODO: tw = "",
+	},
+});
+local CAN_COMMONLY_BE_FOUND_THROUGH_THE_ZONE_DESCRIPTION = createLocalizationString({
+	readable = "Can commonly be found through the zone.",
+	constant = "CAN_COMMONLY_BE_FOUND_THROUGH_THE_ZONE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Can commonly be found through the zone.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在该区域各处都很常见。",
+		-- TODO: tw = "",
+	},
+});
+local CAN_BE_FOUND_NEAR_TREES_THROUGH_THE_ZONE_DESCRIPTION = createLocalizationString({
+	readable = "Can be found near trees through the zone. This is exclusively a primary pet, it will no...",
+	constant = "CAN_BE_FOUND_NEAR_TREES_THROUGH_THE_ZONE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Can be found near trees through the zone. This is exclusively a primary pet, it will not appear as a secondary pet!",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "可在该区域各处的树木附近找到。它只会作为主要宠物出现，不会作为次级宠物出现！",
+		-- TODO: tw = "",
+	},
+});
+local CAN_BE_FOUND_NEAR_TREES_THROUGH_THE_ZONE_F779F_DESCRIPTION = createLocalizationString({
+	readable = "Can be found near trees through the zone.",
+	constant = "CAN_BE_FOUND_NEAR_TREES_THROUGH_THE_ZONE_F779F_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Can be found near trees through the zone.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "可在该区域各处的树木附近找到。",
+		-- TODO: tw = "",
+	},
+});
+local RESPAWNS_AFTER_SOME_MINUTES_AS_LONG_AS_THEIR_8A47C_DESCRIPTION = createLocalizationString({
+	readable = "Respawns after some minutes as long as their Mongoose parent is still alive. Can be fou...",
+	constant = "RESPAWNS_AFTER_SOME_MINUTES_AS_LONG_AS_THEIR_8A47C_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Respawns after some minutes as long as their Mongoose parent is still alive. Can be found near trees through the zone, as well as secondary pets.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "只要它们的獴父母还活着，数分钟后便会重新刷新。可在该区域各处的树木附近找到，也可能作为次级宠物出现。",
+		-- TODO: tw = "",
+	},
+});
+local IF_THIS_QUEST_IS_BUGGED_AND_THE_SHOTS_DESCRIPTION = createLocalizationString({
+	readable = "If this quest is bugged and the shots just goes through the targets, know that the expl...",
+	constant = "IF_THIS_QUEST_IS_BUGGED_AND_THE_SHOTS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "If this quest is bugged and the shots just goes through the targets, know that the explosion at maximum range will do damage.\n\nOn the cliffside there are three trees on front left side, in front of the trunk bridge. Aim for the centre of the rightmost tree and spam-shot until all 50 are killed and you enter phase 2.\n\nWhile you still are in the shooting mode, go brew yourself a cup of coffee or something. Voress'thallik will progress to it's next phase after 10 minutes, which is a normal encounter.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "如果这个任务出现漏洞，射击直接穿过目标，你要知道射击在最大射程处爆炸仍会造成伤害。\n\n在悬崖边，原木桥前方偏左的位置有三棵树。瞄准最右边那棵树的中心，不断射击，直到50个目标全部被击杀并进入第2阶段。\n\n当你仍处于射击模式时，不妨去给自己泡杯咖啡什么的。沃雷斯萨利克会在10分钟后进入下一阶段，届时将是一场普通战斗。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_QUEST_IS_NOT_ALWAYS_AVAILABLE_DUE_TO_DESCRIPTION = createLocalizationString({
+	readable = "This quest is not always available due to zone phasing issues.",
+	constant = "THIS_QUEST_IS_NOT_ALWAYS_AVAILABLE_DUE_TO_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This quest is not always available due to zone phasing issues.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "由于区域位面问题，这个任务并非始终可以接取。",
+		-- TODO: tw = "",
+	},
+});
+local ONLY_AVAILABLE_WHEN_YAUNGOL_THEMED_DAILIES_ARE_AVAILABLE_DESCRIPTION = createLocalizationString({
+	readable = "Only available when Yaungol themed dailies are available.",
+	constant = "ONLY_AVAILABLE_WHEN_YAUNGOL_THEMED_DAILIES_ARE_AVAILABLE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Only available when |cFFFFD700Yaungol|r themed dailies are available.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "仅当|cFFFFD700野牛人|r主题的日常任务开放时才可接取。",
+		-- TODO: tw = "",
+	},
+});
+local ONLY_AVAILABLE_WHEN_MANTID_THEMED_DAILIES_ARE_AVAILABLE_DESCRIPTION = createLocalizationString({
+	readable = "Only available when Mantid themed dailies are available.",
+	constant = "ONLY_AVAILABLE_WHEN_MANTID_THEMED_DAILIES_ARE_AVAILABLE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Only available when |cFFFFD700Mantid|r themed dailies are available.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "仅当|cFFFFD700螳螂妖|r主题的日常任务开放时才可接取。",
+		-- TODO: tw = "",
+	},
+});
+local ONLY_AVAILABLE_WHEN_MOGU_THEMED_DAILIES_ARE_AVAILABLE_DESCRIPTION = createLocalizationString({
+	readable = "Only available when Mogu themed dailies are available.",
+	constant = "ONLY_AVAILABLE_WHEN_MOGU_THEMED_DAILIES_ARE_AVAILABLE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Only available when |cFFFFD700Mogu|r themed dailies are available.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "仅当|cFFFFD700魔古|r主题的日常任务开放时才可接取。",
+		-- TODO: tw = "",
+	},
+});
+local YOU_WILL_COMPLETE_THE_OBJECTIVE_OF_THIS_QUEST_DESCRIPTION = createLocalizationString({
+	readable = "You will complete the objective of this quest while completing the other quests around...",
+	constant = "YOU_WILL_COMPLETE_THE_OBJECTIVE_OF_THIS_QUEST_DESCRIPTION",
+	export = true,
+	text = {
+		en = "You will complete the objective of this quest while completing the other quests around Sik'vess, including 'The Sha of Hatred'. However, when you return to the quest giver to turn in this one and 'Thinning the Sik'thik' you will find that the storyline ends there with no further quests or directions. More quests can be found at coordinate 49.1, 71.3 in Shado-Pan Garrison.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "你会在完成希克维斯周围的其他任务（包括“恨之煞”）时顺便完成这个任务的目标。然而，当你回到任务给予者处交付这个任务和“削减希克提克”时，你会发现故事线到此为止，不再有后续任务或指引。更多任务可以在影踪派驻地坐标49.1, 71.3处找到。",
+		-- TODO: tw = "",
+	},
+});
+local MIGHT_NOT_BE_OBTAINABLE_UNTIL_YOU_COMPLETE_HEROS_09096_DESCRIPTION = createLocalizationString({
+	readable = "Might not be obtainable until you complete Hero's Call: Townlong Steppes.",
+	constant = "MIGHT_NOT_BE_OBTAINABLE_UNTIL_YOU_COMPLETE_HEROS_09096_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Might not be obtainable until you complete Hero's Call: Townlong Steppes.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在你完成“英雄的召唤：螳螂高原”之前，可能无法接取。",
+		-- TODO: tw = "",
+	},
+});
+local MIGHT_NOT_BE_OBTAINABLE_UNTIL_YOU_COMPLETE_WARCHIEFS_DESCRIPTION = createLocalizationString({
+	readable = "Might not be obtainable until you complete Warchief's Commands: Townlong Steppes.",
+	constant = "MIGHT_NOT_BE_OBTAINABLE_UNTIL_YOU_COMPLETE_WARCHIEFS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Might not be obtainable until you complete Warchief's Commands: Townlong Steppes.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在你完成“大酋长的命令：螳螂高原”之前，可能无法接取。",
+		-- TODO: tw = "",
+	},
+});
+local LOCATED_IN_THE_CATACOMBS_DESCRIPTION = createLocalizationString({
+	readable = "Located in the catacombs.",
+	constant = "LOCATED_IN_THE_CATACOMBS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Located in the catacombs.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "位于地下墓穴中。",
+		-- TODO: tw = "",
+	},
+});
+local ENTRANCE_IS_AT_THERE_ARE_POSSIBLE_SPAWN_POINTS_DESCRIPTION = createLocalizationString({
+	readable = "Entrance is at 32.6 61.8. There are 4 possible spawn points.",
+	constant = "ENTRANCE_IS_AT_THERE_ARE_POSSIBLE_SPAWN_POINTS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Entrance is at |cFFFFD70032.6 61.8|r. There are 4 possible spawn points.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "入口位于|cFFFFD70032.6 61.8|r。共有4个可能的刷新点。",
+		-- TODO: tw = "",
+	},
+});
+local LOCATED_ALL_AROUND_KRIVESS_DESCRIPTION = createLocalizationString({
+	readable = "Located all around Kri'vess.",
+	constant = "LOCATED_ALL_AROUND_KRIVESS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Located all around Kri'vess.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "分布在克里维斯周围各处。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(PANDARIA, TOWNLONG_STEPPES, {
 	lore = "Townlong Steppes is relatively small zone located in northwestern Pandaria. The main story that is played out here involves aiding the Shado-Pan on their pursuit against the Sha of Hatred, and aiding them in fending off the Osul yaungol and the aggressive mantid coming from the south.",
 	icon = 618796,
@@ -76,24 +366,24 @@ maproot(PANDARIA, TOWNLONG_STEPPES, {
 		}),
 		battlepets({
 			pet(732, {	-- Amber Moth (PET!)
-				description = "Can be found on many locations through Townlong Steppes and Dread Wastes, even as secondary pets. You can often find multiple of them around the listed coords.",
+				description = CAN_BE_FOUND_ON_MANY_LOCATIONS_THROUGH_TOWNLONG_DESCRIPTION,
 				coords = {
 					{ 48.8, 78.2, TOWNLONG_STEPPES },	-- Sik'vess Lair
 					{ 66.8, 80.6, TOWNLONG_STEPPES },	-- Dusklight Hollow
 				},
 			}),
 			pet(733, {	-- Grassland Hopper (PET!)
-				description = "Can commonly be found through the zone.",
+				description = CAN_COMMONLY_BE_FOUND_THROUGH_THE_ZONE_DESCRIPTION,
 			}),
 			pet(680, {	-- Kuitan Mongoose (PET!)
 				-- Danny Donkey: Reportedly this pet only spawned in groups with other Mongoose pets during early MoP. Not accunting for this here.
-				description = "Can be found near trees through the zone. This is exclusively a primary pet, it will not appear as a secondary pet!",
+				description = CAN_BE_FOUND_NEAR_TREES_THROUGH_THE_ZONE_DESCRIPTION,
 			}),
 			pet(737, {	-- Mongoose (PET!)
-				description = "Can be found near trees through the zone.",
+				description = CAN_BE_FOUND_NEAR_TREES_THROUGH_THE_ZONE_F779F_DESCRIPTION,
 			}),
 			pet(739, {	-- Mongoose Pup (PET!)
-				description = "Respawns after some minutes as long as their Mongoose parent is still alive. Can be found near trees through the zone, as well as secondary pets.",
+				description = RESPAWNS_AFTER_SOME_MINUTES_AS_LONG_AS_THEIR_8A47C_DESCRIPTION,
 			}),
 			pet(740, {	-- Yakrat (PET!)
 				coords = {
@@ -726,7 +1016,7 @@ maproot(PANDARIA, TOWNLONG_STEPPES, {
 				coord = { 53.9, 86.9, TOWNLONG_STEPPES },
 			}),
 			q(30978, {	-- Hostile Skies
-				description = "If this quest is bugged and the shots just goes through the targets, know that the explosion at maximum range will do damage.\n\nOn the cliffside there are three trees on front left side, in front of the trunk bridge. Aim for the centre of the rightmost tree and spam-shot until all 50 are killed and you enter phase 2.\n\nWhile you still are in the shooting mode, go brew yourself a cup of coffee or something. Voress'thallik will progress to it's next phase after 10 minutes, which is a normal encounter.",
+				description = IF_THIS_QUEST_IS_BUGGED_AND_THE_SHOTS_DESCRIPTION,
 				sourceQuests = { 30899 },	-- In Skilled Hands
 				qg = 61020,	-- Hawkmaster Nurong
 				coord = { 51.6, 87.2, TOWNLONG_STEPPES },
@@ -1169,7 +1459,7 @@ maproot(PANDARIA, TOWNLONG_STEPPES, {
 				},
 			}),
 			q(30933, {	-- Seeking Father
-				description = "This quest is not always available due to zone phasing issues.",
+				description = THIS_QUEST_IS_NOT_ALWAYS_AVAILABLE_DUE_TO_DESCRIPTION,
 				sourceQuest = 30932,	-- Father's Footsteps
 				qg = 65341,	-- Ku-Mo
 				coord = { 48.6, 71.0, TOWNLONG_STEPPES },
@@ -1386,25 +1676,25 @@ maproot(PANDARIA, TOWNLONG_STEPPES, {
 				},
 			}),
 			q(31127, {	-- The Challenger's Ring: Chao the Voice
-				description = "Only available when |cFFFFD700Yaungol|r themed dailies are available.",
+				description = ONLY_AVAILABLE_WHEN_YAUNGOL_THEMED_DAILIES_ARE_AVAILABLE_DESCRIPTION,
 				qg = 63009,	-- Master Snowdrift
 				coord = { 49.5, 70.5, TOWNLONG_STEPPES },
 				minReputation = { FACTION_SHADO_PAN, HONORED },
 			}),
 			q(31220, {	-- The Challenger's Ring: Hawkmaster Nurong
-				description = "Only available when |cFFFFD700Mantid|r themed dailies are available.",
+				description = ONLY_AVAILABLE_WHEN_MANTID_THEMED_DAILIES_ARE_AVAILABLE_DESCRIPTION,
 				qg = 63614,	-- Ling of the Six Pools
 				coord = { 49.0, 71.3, TOWNLONG_STEPPES },
 				minReputation = { FACTION_SHADO_PAN, HONORED },
 			}),
 			q(31128, {	-- The Challenger's Ring: Lao-Chin the Iron Belly
-				description = "Only available when |cFFFFD700Yaungol|r themed dailies are available.",
+				description = ONLY_AVAILABLE_WHEN_YAUNGOL_THEMED_DAILIES_ARE_AVAILABLE_DESCRIPTION,
 				qg = 63009,	-- Master Snowdrift
 				coord = { 49.5, 70.5, TOWNLONG_STEPPES },
 				minReputation = { FACTION_SHADO_PAN, REVERED },
 			}),
 			q(31038, {	-- The Challenger's Ring: Snow Blossom
-				description = "Only available when |cFFFFD700Mogu|r themed dailies are available.",
+				description = ONLY_AVAILABLE_WHEN_MOGU_THEMED_DAILIES_ARE_AVAILABLE_DESCRIPTION,
 				qg = 62304,	-- Ban Bearheart
 				coord = { 49.0, 70.4, TOWNLONG_STEPPES },
 				minReputation = { FACTION_SHADO_PAN, HONORED },
@@ -1420,13 +1710,13 @@ maproot(PANDARIA, TOWNLONG_STEPPES, {
 				},
 			}),
 			q(31221, {	-- The Challenger's Ring: Tenwu of the Red Smoke
-				description = "Only available when |cFFFFD700Mantid|r themed dailies are available.",
+				description = ONLY_AVAILABLE_WHEN_MANTID_THEMED_DAILIES_ARE_AVAILABLE_DESCRIPTION,
 				qg = 63614,	-- Ling of the Six Pools
 				coord = { 49.0, 71.3, TOWNLONG_STEPPES },
 				minReputation = { FACTION_SHADO_PAN, REVERED },
 			}),
 			q(31104, {	-- The Challenger's Ring: Yalia Sagewhisper
-				description = "Only available when |cFFFFD700Mogu|r themed dailies are available.",
+				description = ONLY_AVAILABLE_WHEN_MOGU_THEMED_DAILIES_ARE_AVAILABLE_DESCRIPTION,
 				qg = 62304,	-- Ban Bearheart
 				coord = { 49.0, 70.4, TOWNLONG_STEPPES },
 				minReputation = { FACTION_SHADO_PAN, REVERED },
@@ -1710,7 +2000,7 @@ maproot(PANDARIA, TOWNLONG_STEPPES, {
 				},
 			}),
 			q(31688, {	-- The Search for Restless Leng
-				description = "You will complete the objective of this quest while completing the other quests around Sik'vess, including 'The Sha of Hatred'. However, when you return to the quest giver to turn in this one and 'Thinning the Sik'thik' you will find that the storyline ends there with no further quests or directions. More quests can be found at coordinate 49.1, 71.3 in Shado-Pan Garrison.",
+				description = YOU_WILL_COMPLETE_THE_OBJECTIVE_OF_THIS_QUEST_DESCRIPTION,
 				sourceQuest = 31065,	-- Buried Beneath
 				qg = 62278,	-- Rensai Oakhide
 				coord = { 53.9, 78.1, TOWNLONG_STEPPES },
@@ -1750,7 +2040,7 @@ maproot(PANDARIA, TOWNLONG_STEPPES, {
 			}),
 			q(31386, {	-- The Shado-Pan Offensive (A)
 				-- #if AFTER 7.3.5
-				description = "Might not be obtainable until you complete Hero's Call: Townlong Steppes.",
+				description = MIGHT_NOT_BE_OBTAINABLE_UNTIL_YOU_COMPLETE_HEROS_09096_DESCRIPTION,
 				-- #endif
 				qg = 64030,	-- Lao Lang
 				coord = { 84.4, 61.6, VALE_OF_ETERNAL_BLOSSOMS },
@@ -1759,7 +2049,7 @@ maproot(PANDARIA, TOWNLONG_STEPPES, {
 			}),
 			q(31388, {	-- The Shado-Pan Offensive (H)
 				-- #if AFTER 7.3.5
-				description = "Might not be obtainable until you complete Warchief's Commands: Townlong Steppes.",
+				description = MIGHT_NOT_BE_OBTAINABLE_UNTIL_YOU_COMPLETE_WARCHIEFS_DESCRIPTION,
 				-- #endif
 				qg = 64002,	-- Sang-Bo
 				coord = { 63.0, 21.2, VALE_OF_ETERNAL_BLOSSOMS },
@@ -2112,7 +2402,7 @@ maproot(PANDARIA, TOWNLONG_STEPPES, {
 			}),
 			n(66900, {	-- Huggalon the Heart Watcher
 				coord = { 65.6, 23.8, TOWNLONG_STEPPES_NIUZAO_CATACOMBS },
-				description = "Located in the catacombs.",
+				description = LOCATED_IN_THE_CATACOMBS_DESCRIPTION,
 				groups = {
 					i(90067),	-- B. F. F. Necklace (TOY!)
 				},
@@ -2225,12 +2515,12 @@ maproot(PANDARIA, TOWNLONG_STEPPES, {
 					{ 56.5, 64.7, TOWNLONG_STEPPES_NIUZAO_CATACOMBS },
 					{ 64.9, 21.5, TOWNLONG_STEPPES_NIUZAO_CATACOMBS },
 				},
-				description = "Entrance is at |cFFFFD70032.6 61.8|r. There are 4 possible spawn points.",
+				description = ENTRANCE_IS_AT_THERE_ARE_POSSIBLE_SPAWN_POINTS_DESCRIPTION,
 				groups = { i(86516) },	-- Fragment of Dread
 			}),
 			o(213959, {	-- Hardened Sap of Kri'vess
 				questID = 31424,
-				description = "Located all around Kri'vess.",
+				description = LOCATED_ALL_AROUND_KRIVESS_DESCRIPTION,
 				coord = { 53.9, 58.4, TOWNLONG_STEPPES },
 				groups = {
 					i(86517),	-- Hardened Sap of Kri'vess

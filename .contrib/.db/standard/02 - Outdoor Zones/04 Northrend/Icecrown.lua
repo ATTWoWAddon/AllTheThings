@@ -2,6 +2,80 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local ON_THE_SKYBREAKER_DESCRIPTION = createLocalizationString({
+	readable = "On the Skybreaker.",
+	constant = "ON_THE_SKYBREAKER_DESCRIPTION",
+	export = true,
+	text = {
+		en = "On the Skybreaker.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在破天号上。",
+		-- TODO: tw = "",
+	},
+});
+local FOR_THOSE_THAT_DIDNT_KNOW_THIS_QUEST_LINE_DESCRIPTION = createLocalizationString({
+	readable = "For those that didn't know, this quest line was a dedication to a one Brad Bridenbecker...",
+	constant = "FOR_THOSE_THAT_DIDNT_KNOW_THIS_QUEST_LINE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "For those that didn't know, this quest line was a dedication to a one Brad Bridenbecker, brother to Rob Bridenbecker VP of Online Technologies. Brad had suffered from cancer and was an avid WoW player. His brother requested some memorial be set up for his brother and Chris Metzen, along with others, thought up this quest line to immortalize his battle with cancer within our beloved fantasy realm.\n\nHats off to you, Blizzard, Chris Metzen, and the whole Bridenbecker family. As a childhood cancer survivor myself, you have my utmost respect and loyalty to your honor and vision. You've truly epitomized the struggle of one going through the sickness, the battle, in the most accurate way possible, and bring honor to all of us who have suffered, and have watched those who have suffered, the same battle.\n\nLok'tar, brother Brad. Lok'tar.\n\n—Fellwing on Wowhead",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "或许还有人不知道，这条任务线是为了纪念一位名叫布拉德·布里登贝克尔的人，他是暴雪在线技术副总裁罗布·布里登贝克尔的兄弟。布拉德罹患癌症，也是一位狂热的《魔兽世界》玩家。他的兄弟请求为他设立某种纪念，于是克里斯·梅森等人构思了这条任务线，让他在我们深爱的奇幻世界中与癌症抗争的故事永垂不朽。\n\n向你们致敬，暴雪、克里斯·梅森以及整个布里登贝克尔家族。作为一个童年癌症幸存者，我对你们的荣誉与愿景致以最崇高的敬意和忠诚。你们以最准确的方式，真切刻画了一个人经历病痛、与之抗争的过程，为所有曾遭受过这场苦难、以及目睹过他人遭受同样苦难的人带来了荣耀。\n\n为了胜利，布拉德兄弟。为了胜利。\n\n——费尔温，来自 Wowhead",
+		-- TODO: tw = "",
+	},
+});
+local ON_ORGRIMS_HAMMER_DESCRIPTION = createLocalizationString({
+	readable = "On Orgrim's Hammer.",
+	constant = "ON_ORGRIMS_HAMMER_DESCRIPTION",
+	export = true,
+	text = {
+		en = "On Orgrim's Hammer.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在奥格瑞玛之锤上。",
+		-- TODO: tw = "",
+	},
+});
+local MUST_BE_IN_INTELLIGENCE_GATHERING_TO_LOOT_THE_DESCRIPTION = createLocalizationString({
+	readable = "Must be in Intelligence Gathering to loot the quest item from a chest.",
+	constant = "MUST_BE_IN_INTELLIGENCE_GATHERING_TO_LOOT_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Must be in |cFFFFD700Intelligence Gathering|r to loot the quest item from a chest.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "必须正在做|cFFFFD700情报收集|r，才能从箱子中拾取任务物品。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 	m(ICECROWN, {
 		lore = "Icecrown is a zone intended for level 25+ players to quest in, as well as return to at max level for the Argent Tournament, a daily quest hub that has many vanity rewards. Icecrown, composed literally of solid ice, is home to the Frozen Throne and Icecrown Citadel. The Lich King's presence can be felt across the zone, with the Argent Crusade and Ebon Blade battling all sorts of Scourge horrors. There are also quest chains covering the Scarlet Onslaught's final outpost, as well as the presence of the corrupted Vrykul.",
@@ -146,7 +220,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 							timeline = { REMOVED_7_0_3_LAUNCH },
 							-- Wouter NOTE: in MoP Classic, this started dropping in Phase 2 (Landfall) already
 							-- #if BEFORE 5.5.3
-							description = "This is not supposed to be in the game until Phase 4 and doesn't work yet, keep it in your bank until then.",
+							description = [[~L.THIS_IS_NOT_SUPPOSED_TO_BE_IN_THE_DESCRIPTION]],
 							-- #endif
 						})),
 					},
@@ -202,7 +276,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 			}),
 			n(QUESTS, {
 				q(13286, {	-- ...All the Help We Can Get.
-					description = "On the Skybreaker.",
+					description = ON_THE_SKYBREAKER_DESCRIPTION,
 					sourceQuest = 13231,	-- The Broken Front
 					qg = 30344,	-- High Captain Justin Bartlett
 					races = ALLIANCE_ONLY,
@@ -231,7 +305,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					races = HORDE_ONLY,
 				}),
 				q(13068, {	-- A Tale of Valor
-					description = "For those that didn't know, this quest line was a dedication to a one Brad Bridenbecker, brother to Rob Bridenbecker VP of Online Technologies. Brad had suffered from cancer and was an avid WoW player. His brother requested some memorial be set up for his brother and Chris Metzen, along with others, thought up this quest line to immortalize his battle with cancer within our beloved fantasy realm.\n\nHats off to you, Blizzard, Chris Metzen, and the whole Bridenbecker family. As a childhood cancer survivor myself, you have my utmost respect and loyalty to your honor and vision. You've truly epitomized the struggle of one going through the sickness, the battle, in the most accurate way possible, and bring honor to all of us who have suffered, and have watched those who have suffered, the same battle.\n\nLok'tar, brother Brad. Lok'tar.\n\n—Fellwing on Wowhead",
+					description = FOR_THOSE_THAT_DIDNT_KNOW_THIS_QUEST_LINE_DESCRIPTION,
 					sourceQuest = 13141,	-- The Battle For Crusaders' Pinnacle
 					qg = 31044,	-- Highlord Tirion Fordring
 					coord = { 79.7, 71.7, ICECROWN },
@@ -265,7 +339,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					races = HORDE_ONLY,
 				}),
 				q(13294, {	-- Against the Giants (A)
-					description = "On the Skybreaker.",
+					description = ON_THE_SKYBREAKER_DESCRIPTION,
 					sourceQuest = 13287,	-- Poke and Prod
 					qg = 29799,	-- Thassarian
 					races = ALLIANCE_ONLY,
@@ -280,7 +354,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					},
 				}),
 				q(13277, {	-- Against the Giants (H)
-					description = "On Orgrim's Hammer.",
+					description = ON_ORGRIMS_HAMMER_DESCRIPTION,
 					sourceQuest = 13237,	-- Poke and Prod
 					qg = 29795,	-- Koltira Deathweaver
 					races = HORDE_ONLY,
@@ -356,7 +430,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					coord = { 44.0, 24.5, ICECROWN },
 				}),
 				q(13363, {	-- Argent Aid
-					description = "On Orgrim's Hammer.",
+					description = ON_ORGRIMS_HAMMER_DESCRIPTION,
 					sourceQuest = 13362,	-- Knowledge is a Terrible Burden
 					qg = 29795,	-- Koltira Deathweaver
 					races = HORDE_ONLY,
@@ -428,7 +502,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					},
 				}),
 				q(13295, {	-- Basic Chemistry (A)
-					description = "On the Skybreaker.",
+					description = ON_THE_SKYBREAKER_DESCRIPTION,
 					sourceQuest = 13294,	-- Against the Giants
 					qg = 29799,	-- Thassarian
 					races = ALLIANCE_ONLY,
@@ -439,7 +513,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					},
 				}),
 				q(13279, {	-- Basic Chemistry (H)
-					description = "On Orgrim's Hammer.",
+					description = ON_ORGRIMS_HAMMER_DESCRIPTION,
 					sourceQuest = 13277,	-- Against the Giants
 					qg = 29795,	-- Koltira Deathweaver
 					races = HORDE_ONLY,
@@ -492,13 +566,13 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					_drop = { "g" },	-- Runic Healing Potion
 				}),
 				q(13335, {	-- Before the Gate of Horror (A)
-					description = "On the Skybreaker.",
+					description = ON_THE_SKYBREAKER_DESCRIPTION,
 					sourceQuest = 13337,	-- The Ironwall Rampart
 					qg = 29799,	-- Thassarian
 					races = ALLIANCE_ONLY,
 				}),
 				q(13329, {	-- Before the Gate of Horror (H)
-					description = "On Orgrim's Hammer.",
+					description = ON_ORGRIMS_HAMMER_DESCRIPTION,
 					sourceQuest = 13312,	-- The Ironwall Rampart
 					qg = 29795,	-- Koltira Deathweaver
 					races = HORDE_ONLY,
@@ -510,7 +584,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					isBreadcrumb = true,
 				}),
 				q(13313, {	-- Blinding the Eyes in the Sky
-					description = "On Orgrim's Hammer.",
+					description = ON_ORGRIMS_HAMMER_DESCRIPTION,
 					sourceQuest = 13306,	-- Raise the Barricades
 					qg = 30824,	-- Sky-Reaver Korm Blackscar
 					races = HORDE_ONLY,
@@ -531,7 +605,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					},
 				}),
 				q(13336, {	-- Blood of the Chosen (A)
-					description = "On the Skybreaker.",
+					description = ON_THE_SKYBREAKER_DESCRIPTION,
 					sourceQuest = 13225,	-- The Skybreaker
 					qg = 32302,	-- Knight-Captain Drosche
 					maxReputation = { FACTION_VALIANCE_EXPEDITION, EXALTED },
@@ -539,7 +613,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					isDaily = true,
 				}),
 				q(13330, {	-- Blood of the Chosen (H)
-					description = "On Orgrim's Hammer.",
+					description = ON_ORGRIMS_HAMMER_DESCRIPTION,
 					sourceQuest = 13224,	-- Orgrim's Hammer
 					qg = 32301,	-- Warbringer Davos Rioht
 					maxReputation = { FACTION_WARSONG_OFFENSIVE, EXALTED },
@@ -547,7 +621,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					isDaily = true,
 				}),
 				q(13334, {	-- Bloodspattered Banners (A)
-					description = "On the Skybreaker.",
+					description = ON_THE_SKYBREAKER_DESCRIPTION,
 					sourceQuest = 13332,	-- Raise the Barricades
 					qg = 29799,	-- Thassarian
 					races = ALLIANCE_ONLY,
@@ -567,7 +641,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					},
 				}),
 				q(13307, {	-- Bloodspattered Banners (H)
-					description = "On Orgrim's Hammer.",
+					description = ON_ORGRIMS_HAMMER_DESCRIPTION,
 					sourceQuest = 13306,	-- Raise the Barricades
 					qg = 29795,	-- Koltira Deathweaver
 					races = HORDE_ONLY,
@@ -593,7 +667,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					races = HORDE_ONLY,
 				}),
 				q(13291, {	-- Borrowed Technology
-					description = "On the Skybreaker.",
+					description = ON_THE_SKYBREAKER_DESCRIPTION,
 					sourceQuest = 13290,	-- Your Attention, Please
 					qg = 30345,	-- Chief Engineer Boltwrench
 					races = ALLIANCE_ONLY,
@@ -646,21 +720,21 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					},
 				}),
 				q(13320, {	-- Cannot Reproduce (A)
-					description = "On the Skybreaker.",
+					description = ON_THE_SKYBREAKER_DESCRIPTION,
 					sourceQuest = 13315,	-- Sneak Preview
 					qg = 29799,	-- Thassarian
 					races = ALLIANCE_ONLY,
 					qi = 44251,	-- Partitioned Flask (PQI!)
 				}),
 				q(13355, {	-- Cannot Reproduce (H)
-					description = "On Orgrim's Hammer.",
+					description = ON_ORGRIMS_HAMMER_DESCRIPTION,
 					sourceQuest = 13351,	-- Sneak Preview
 					qg = 29795,	-- Koltira Deathweaver
 					races = HORDE_ONLY,
 					qi = 44251,	-- Partitioned Flask (PQI!)
 				}),
 				q(13333, {	-- Capture More Dispatches
-					description = "On the Skybreaker.",
+					description = ON_THE_SKYBREAKER_DESCRIPTION,
 					sourceQuest = 13314,	-- Get the Message
 					qg = 29799,	-- Thassarian
 					maxReputation = { FACTION_VALIANCE_EXPEDITION, EXALTED },
@@ -676,7 +750,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					},
 				}),
 				q(13319, {	-- Chain of Command (A)
-					description = "On the Skybreaker.",
+					description = ON_THE_SKYBREAKER_DESCRIPTION,
 					sourceQuest = 13315,	-- Sneak Preview
 					qg = 29799,	-- Thassarian
 					races = ALLIANCE_ONLY,
@@ -688,7 +762,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					},
 				}),
 				q(13354, {	-- Chain of Command (H)
-					description = "On Orgrim's Hammer.",
+					description = ON_ORGRIMS_HAMMER_DESCRIPTION,
 					sourceQuests = {
 						13351,	-- Sneak Preview
 						-- TODO:  confirm below:
@@ -704,19 +778,19 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					},
 				}),
 				q(13298, {	-- Coprous the Defiled (A)
-					description = "On the Skybreaker.",
+					description = ON_THE_SKYBREAKER_DESCRIPTION,
 					sourceQuest = 13294,	-- Against the Giants
 					qg = 29799,	-- Thassarian
 					races = ALLIANCE_ONLY,
 				}),
 				q(13278, {	-- Coprous the Defiled (H)
-					description = "On Orgrim's Hammer.",
+					description = ON_ORGRIMS_HAMMER_DESCRIPTION,
 					sourceQuest = 13277,	-- Against the Giants
 					qg = 29795,	-- Koltira Deathweaver
 					races = HORDE_ONLY,
 				}),
 				q(13349, {	-- Cradle of the Frostbrood
-					description = "On Orgrim's Hammer.",
+					description = ON_ORGRIMS_HAMMER_DESCRIPTION,
 					sourceQuest = 13348,	-- Futility
 					qg = 29795,	-- Koltira Deathweaver
 					races = HORDE_ONLY,
@@ -891,7 +965,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					},
 				}),
 				q(13318, {	-- Drag and Drop (A)
-					description = "On the Skybreaker.",
+					description = ON_THE_SKYBREAKER_DESCRIPTION,
 					sourceQuest = 13315,	-- Sneak Preview
 					qg = 29799,	-- Thassarian
 					races = ALLIANCE_ONLY,
@@ -906,7 +980,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					},
 				}),
 				q(13323, {	-- Drag and Drop (A) (daily)
-					description = "On the Skybreaker.",
+					description = ON_THE_SKYBREAKER_DESCRIPTION,
 					sourceQuest = 13318,	-- Drag and Drop
 					qg = 29799,	-- Thassarian
 					races = ALLIANCE_ONLY,
@@ -922,7 +996,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					},
 				}),
 				q(13352, {	-- Drag and Drop (H)
-					description = "On Orgrim's Hammer.",
+					description = ON_ORGRIMS_HAMMER_DESCRIPTION,
 					sourceQuest = 13351,	-- Sneak Preview
 					qg = 29795,	-- Koltira Deathweaver
 					races = HORDE_ONLY,
@@ -937,7 +1011,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					},
 				}),
 				q(13353, {	-- Drag and Drop (H) (daily)
-					description = "On Orgrim's Hammer.",
+					description = ON_ORGRIMS_HAMMER_DESCRIPTION,
 					sourceQuest = 13352,	-- Drag and Drop
 					qg = 29795,	-- Koltira Deathweaver
 					races = HORDE_ONLY,
@@ -1007,13 +1081,13 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					},
 				}),
 				q(13386, {	-- Exploiting an Opening
-					description = "On the Skybreaker.",
+					description = ON_THE_SKYBREAKER_DESCRIPTION,
 					sourceQuest = 13225,	-- The Skybreaker
 					qg = 29799,	-- Thassarian
 					races = ALLIANCE_ONLY,
 				}),
 				q(13393, {	-- Field Repairs (A)
-					description = "On the Skybreaker.",
+					description = ON_THE_SKYBREAKER_DESCRIPTION,
 					sourceQuest = 13392,	-- Return to the Surface
 					qg = 29799,	-- Thassarian
 					races = ALLIANCE_ONLY,
@@ -1026,7 +1100,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					},
 				}),
 				q(13304, {	-- Field Repairs (H)
-					description = "On Orgrim's Hammer.",
+					description = ON_ORGRIMS_HAMMER_DESCRIPTION,
 					sourceQuest = 13282,	-- Return to the Surface
 					qg = 29795,	-- Koltira Deathweaver
 					races = HORDE_ONLY,
@@ -1128,7 +1202,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					},
 				}),
 				q(13314, {	-- Get the Message
-					description = "On the Skybreaker.",
+					description = ON_THE_SKYBREAKER_DESCRIPTION,
 					sourceQuest = 13332,	-- Raise the Barricades
 					qg = 30344,	-- High Captain Justin Bartlett
 					races = ALLIANCE_ONLY,
@@ -1142,19 +1216,19 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					},
 				}),
 				q(13296, {	-- Get to Ymirheim! (A)
-					description = "On the Skybreaker.",
+					description = ON_THE_SKYBREAKER_DESCRIPTION,
 					sourceQuest = 13225,	-- The Skybreaker
 					qg = 30345,	-- Chief Engineer Boltwrench
 					races = ALLIANCE_ONLY,
 				}),
 				q(13293, {	-- Get to Ymirheim! (H)
-					description = "On Orgrim's Hammer.",
+					description = ON_ORGRIMS_HAMMER_DESCRIPTION,
 					sourceQuest = 13224,	-- Orgrim's Hammer
 					qg = 30825,	-- Chief Engineer Copperclaw
 					races = HORDE_ONLY,
 				}),
 				q(13238, {	-- Good For Something?
-					description = "On Orgrim's Hammer.",
+					description = ON_ORGRIMS_HAMMER_DESCRIPTION,
 					sourceQuests = {
 						13230,	-- Avenge Me!
 						13228,	-- The Broken Front
@@ -1445,7 +1519,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					},
 				}),
 				q(12887, {	-- It's All Fun and Games (A)
-					description = "On the Skybreaker.",
+					description = ON_THE_SKYBREAKER_DESCRIPTION,
 					qg = 29799,	-- Thassarian
 					races = ALLIANCE_ONLY,
 					groups = {
@@ -1455,7 +1529,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					},
 				}),
 				q(12892, {	-- It's All Fun and Games (H)
-					description = "On Orgrim's Hammer.",
+					description = ON_ORGRIMS_HAMMER_DESCRIPTION,
 					qg = 29795,	-- Koltira Deathweaver
 					races = HORDE_ONLY,
 					groups = {
@@ -1474,31 +1548,31 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					qi = 43259,	-- Jagged Shard (PQI!)
 				}),
 				q(13341, {	-- Joining the Assault (A)
-					description = "On the Skybreaker.",
+					description = ON_THE_SKYBREAKER_DESCRIPTION,
 					sourceQuest = 13225,	-- The Skybreaker
 					qg = 32302,	-- Knight-Captain Drosche
 					races = ALLIANCE_ONLY,
 				}),
 				q(13340, {	-- Joining the Assault (H)
-					description = "On Orgrim's Hammer.",
+					description = ON_ORGRIMS_HAMMER_DESCRIPTION,
 					sourceQuest = 13224,	-- Orgrim's Hammer
 					qg = 31240,	-- Warbringer Davos Rioht
 					races = HORDE_ONLY,
 				}),
 				q(13226, {	-- Judgment Day Comes! (A)
-					description = "On the Skybreaker.",
+					description = ON_THE_SKYBREAKER_DESCRIPTION,
 					qg = 31259,	-- Absalan the Pious
 					races = ALLIANCE_ONLY,
 					isBreadcrumb = true,
 				}),
 				q(13227, {	-- Judgment Day Comes! (H)
-					description = "On Orgrim's Hammer.",
+					description = ON_ORGRIMS_HAMMER_DESCRIPTION,
 					qg = 31261,	-- Brother Keltan
 					races = HORDE_ONLY,
 					isBreadcrumb = true,
 				}),
 				q(13331, {	-- Keeping the Alliance Blind
-					description = "On Orgrim's Hammer.",
+					description = ON_ORGRIMS_HAMMER_DESCRIPTION,
 					sourceQuest = 13313,	-- Blinding the Eyes in the Sky
 					qg = 30824,	-- Sky-Reaver Korm Blackscar
 					maxReputation = { FACTION_WARSONG_OFFENSIVE, EXALTED },
@@ -1619,7 +1693,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					},
 				}),
 				q(13234, {	-- Make Them Pay!
-					description = "On Orgrim's Hammer.",
+					description = ON_ORGRIMS_HAMMER_DESCRIPTION,
 					sourceQuests = {
 						13230,	-- Avenge Me!
 						13228,	-- The Broken Front
@@ -1653,7 +1727,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					},
 				}),
 				q(13345, {	-- Need More Info (A)
-					description = "On the Skybreaker.",
+					description = ON_THE_SKYBREAKER_DESCRIPTION,
 					sourceQuest = 13318,	-- Drag and Drop
 					qg = 29799,	-- Thassarian
 					races = ALLIANCE_ONLY,
@@ -1681,7 +1755,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					},
 				}),
 				q(13366, {	-- Need More Info (H)
-					description = "On Orgrim's Hammer.",
+					description = ON_ORGRIMS_HAMMER_DESCRIPTION,
 					sourceQuest = 13352,	-- Drag and Drop
 					qg = 29795,	-- Koltira Deathweaver
 					races = HORDE_ONLY,
@@ -1709,7 +1783,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					},
 				}),
 				q(13297, {	-- Neutralizing the Plague (A)
-					description = "On the Skybreaker.",
+					description = ON_THE_SKYBREAKER_DESCRIPTION,
 					sourceQuest = 13295,	-- Basic Chemistry
 					qg = 29799,	-- Thassarian
 					races = ALLIANCE_ONLY,
@@ -1728,7 +1802,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					},
 				}),
 				q(13281, {	-- Neutralizing the Plague (H)
-					description = "On Orgrim's Hammer.",
+					description = ON_ORGRIMS_HAMMER_DESCRIPTION,
 					sourceQuest = 13279,	-- Basic Chemistry
 					qg = 29795,	-- Koltira Deathweaver
 					races = HORDE_ONLY,
@@ -1771,13 +1845,13 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					},
 				}),
 				pvp(q(13233, {	-- No Mercy!
-					description = "On the Skybreaker.",
+					description = ON_THE_SKYBREAKER_DESCRIPTION,
 					qg = 30344,	-- High Captain Justin Bartlett
 					races = ALLIANCE_ONLY,
 					isDaily = true,
 				})),
 				q(13346, {	-- No Rest For The Wicked (A)
-					description = "On the Skybreaker.",
+					description = ON_THE_SKYBREAKER_DESCRIPTION,
 					sourceQuest = 13345,	-- Need More Info
 					qg = 29799,	-- Thassarian
 					races = ALLIANCE_ONLY,
@@ -1813,7 +1887,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					},
 				}),
 				q(13350, {	-- No Rest For The Wicked (A) (daily)
-					description = "On the Skybreaker.",
+					description = ON_THE_SKYBREAKER_DESCRIPTION,
 					sourceQuest = 13346,	-- No Rest For The Wicked
 					qg = 29799,	-- Thassarian
 					races = ALLIANCE_ONLY,
@@ -1846,7 +1920,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					},
 				}),
 				q(13367, {	-- No Rest For The Wicked (H)
-					description = "On Orgrim's Hammer.",
+					description = ON_ORGRIMS_HAMMER_DESCRIPTION,
 					sourceQuest = 13366,	-- Need More Info
 					qg = 29795,	-- Koltira Deathweaver
 					races = HORDE_ONLY,
@@ -1882,7 +1956,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					},
 				}),
 				q(13368, {	-- No Rest For The Wicked (H) (daily)
-					description = "On Orgrim's Hammer.",
+					description = ON_ORGRIMS_HAMMER_DESCRIPTION,
 					sourceQuest = 13367,	-- No Rest For The Wicked
 					qg = 29795,	-- Koltira Deathweaver
 					races = HORDE_ONLY,
@@ -1915,7 +1989,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					},
 				}),
 				q(13342, {	-- Not a Bug (A)
-					description = "On the Skybreaker.",
+					description = ON_THE_SKYBREAKER_DESCRIPTION,
 					sourceQuest = 13318,	-- Drag and Drop
 					qg = 29799,	-- Thassarian
 					races = ALLIANCE_ONLY,
@@ -1928,14 +2002,14 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					},
 				}),
 				q(13344, {	-- Not a Bug (A) (daily)
-					description = "On the Skybreaker.",
+					description = ON_THE_SKYBREAKER_DESCRIPTION,
 					sourceQuest = 13342,	-- Not a Bug
 					qg = 29799,	-- Thassarian
 					races = ALLIANCE_ONLY,
 					isDaily = true,
 				}),
 				q(13358, {	-- Not a Bug (H)
-					description = "On Orgrim's Hammer.",
+					description = ON_ORGRIMS_HAMMER_DESCRIPTION,
 					sourceQuest = 13352,	-- Drag and Drop
 					qg = 29795,	-- Koltira Deathweaver
 					races = HORDE_ONLY,
@@ -1948,7 +2022,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					},
 				}),
 				q(13365, {	-- Not a Bug (H) (daily)
-					description = "On Orgrim's Hammer.",
+					description = ON_ORGRIMS_HAMMER_DESCRIPTION,
 					sourceQuest = 13358,	-- Not a Bug
 					qg = 29795,	-- Koltira Deathweaver
 					races = HORDE_ONLY,
@@ -2008,7 +2082,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					coord = { 44.0, 24.5, ICECROWN },
 				}),
 				q(13287, {	-- Poke and Prod (A)
-					description = "On the Skybreaker.",
+					description = ON_THE_SKYBREAKER_DESCRIPTION,
 					sourceQuest = 13286,	-- All the Help We Can Get.
 					qg = 29799,	-- Thassarian
 					races = ALLIANCE_ONLY,
@@ -2019,7 +2093,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					},
 				}),
 				q(13237, {	-- Poke and Prod (H)
-					description = "On Orgrim's Hammer.",
+					description = ON_ORGRIMS_HAMMER_DESCRIPTION,
 					sourceQuest = 13260,	-- Takes One to Know One
 					qg = 29795,	-- Koltira Deathweaver
 					races = HORDE_ONLY,
@@ -2089,7 +2163,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					},
 				}),
 				q(13332, {	-- Raise the Barricades (A)
-					description = "On the Skybreaker.",
+					description = ON_THE_SKYBREAKER_DESCRIPTION,
 					sourceQuest = 13345,	-- Need More Info
 					qg = 29799,	-- Thassarian
 					races = ALLIANCE_ONLY,
@@ -2100,7 +2174,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					},
 				}),
 				q(13306, {	-- Raise the Barricades (H)
-					description = "On Orgrim's Hammer.",
+					description = ON_ORGRIMS_HAMMER_DESCRIPTION,
 					sourceQuest = 13366,	-- Need More Info
 					qg = 29795,	-- Koltira Deathweaver
 					races = HORDE_ONLY,
@@ -2144,7 +2218,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					},
 				}),
 				q(13321, {	-- Retest Now (A)
-					description = "On the Skybreaker.",
+					description = ON_THE_SKYBREAKER_DESCRIPTION,
 					sourceQuest = 13320,	-- Cannot Reproduce
 					qg = 30345,	-- Chief Engineer Boltwrench
 					races = ALLIANCE_ONLY,
@@ -2163,7 +2237,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					},
 				}),
 				q(13322, {	-- Retest Now (A) (daily)
-					description = "On the Skybreaker.",
+					description = ON_THE_SKYBREAKER_DESCRIPTION,
 					sourceQuest = 13321,	-- Retest Now
 					qg = 30345,	-- Chief Engineer Boltwrench
 					races = ALLIANCE_ONLY,
@@ -2176,7 +2250,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					},
 				}),
 				q(13356, {	-- Retest Now (H)
-					description = "On Orgrim's Hammer.",
+					description = ON_ORGRIMS_HAMMER_DESCRIPTION,
 					sourceQuest = 13355,	-- Cannot Reproduce
 					qg = 30825,	-- Chief Engineer Copperclaw
 					races = HORDE_ONLY,
@@ -2213,7 +2287,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					},
 				}),
 				q(13357, {	-- Retest Now (H) (daily)
-					description = "On Orgrim's Hammer.",
+					description = ON_ORGRIMS_HAMMER_DESCRIPTION,
 					sourceQuest = 13356,	-- Retest Now
 					qg = 30825,	-- Chief Engineer Copperclaw
 					races = HORDE_ONLY,
@@ -2365,7 +2439,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					},
 				}),
 				q(13339, {	-- Shatter the Shards (A)
-					description = "On the Skybreaker.",
+					description = ON_THE_SKYBREAKER_DESCRIPTION,
 					sourceQuest = 13335,	-- Before the Gate of Horror
 					qg = 29799,	-- Thassarian
 					races = ALLIANCE_ONLY,
@@ -2391,7 +2465,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					},
 				}),
 				q(13328, {	-- Shatter the Shards (H)
-					description = "On Orgrim's Hammer.",
+					description = ON_ORGRIMS_HAMMER_DESCRIPTION,
 					sourceQuest = 13329,	-- Before the Gate of Horror
 					qg = 29795,	-- Koltira Deathweaver
 					races = HORDE_ONLY,
@@ -2424,7 +2498,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					isDaily = true,
 				}),
 				q(13397, {	-- Sindragosa's Fall
-					description = "On the Skybreaker.",
+					description = ON_THE_SKYBREAKER_DESCRIPTION,
 					sourceQuest = 13396,	-- Futility
 					qg = 29799,	-- Thassarian
 					races = ALLIANCE_ONLY,
@@ -2449,7 +2523,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					},
 				}),
 				q(13300, {	-- Slaves to Saronite (A)
-					description = "On the Skybreaker.",
+					description = ON_THE_SKYBREAKER_DESCRIPTION,
 					sourceQuest = 13225,	-- The Skybreaker
 					qg = 31259,	-- Absalan the Pious
 					maxReputation = { FACTION_ARGENT_CRUSADE, EXALTED },
@@ -2457,7 +2531,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					isDaily = true,
 				}),
 				q(13302, {	-- Slaves to Saronite (H)
-					description = "On Orgrim's Hammer.",
+					description = ON_ORGRIMS_HAMMER_DESCRIPTION,
 					sourceQuest = 13224,	-- Orgrim's Hammer
 					qg = 31261,	-- Brother Keltan
 					maxReputation = { FACTION_ARGENT_CRUSADE, EXALTED },
@@ -2465,13 +2539,13 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					isDaily = true,
 				}),
 				q(13315, {	-- Sneak Preview (A)
-					description = "On the Skybreaker.",
+					description = ON_THE_SKYBREAKER_DESCRIPTION,
 					sourceQuest = 13288,	-- That's Abominable!
 					qg = 29799,	-- Thassarian
 					races = ALLIANCE_ONLY,
 				}),
 				q(13351, {	-- Sneak Preview (H)
-					description = "On Orgrim's Hammer.",
+					description = ON_ORGRIMS_HAMMER_DESCRIPTION,
 					sourceQuest = 13264,	-- That's Abominable!
 					qg = 29795,	-- Koltira Deathweaver
 					races = HORDE_ONLY,
@@ -2500,7 +2574,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					coord = { 54.1, 71.1, ICECROWN },
 				}),
 				q(13260, {	-- Takes One to Know One
-					description = "On Orgrim's Hammer.",
+					description = ON_ORGRIMS_HAMMER_DESCRIPTION,
 					sourceQuests = {
 						13230,	-- Avenge Me!
 						13228,	-- The Broken Front
@@ -2509,7 +2583,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					races = HORDE_ONLY,
 				}),
 				q(13288, {	-- That's Abominable! (A)
-					description = "On the Skybreaker.",
+					description = ON_THE_SKYBREAKER_DESCRIPTION,
 					sourceQuest = 13287,	-- Poke and Prod
 					qg = 29799,	-- Thassarian
 					races = ALLIANCE_ONLY,
@@ -2530,7 +2604,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					},
 				}),
 				q(13289, {	-- That's Abominable! (A) (daily)
-					description = "On the Skybreaker.",
+					description = ON_THE_SKYBREAKER_DESCRIPTION,
 					sourceQuest = 13288,	-- That's Abominable!
 					qg = 29799,	-- Thassarian
 					timeline = { REMOVED_4_1_0 },
@@ -2550,7 +2624,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					},
 				}),
 				q(13264, {	-- That's Abominable! (H)
-					description = "On Orgrim's Hammer.",
+					description = ON_ORGRIMS_HAMMER_DESCRIPTION,
 					sourceQuest = 13237,	-- Poke and Prod
 					qg = 29795,	-- Koltira Deathweaver
 					races = HORDE_ONLY,
@@ -2571,7 +2645,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					},
 				}),
 				q(13276, {	-- That's Abominable! (H) (daily)
-					description = "On Orgrim's Hammer.",
+					description = ON_ORGRIMS_HAMMER_DESCRIPTION,
 					sourceQuest = 13264,	-- That's Abominable!
 					qg = 29795,	-- Koltira Deathweaver
 					races = HORDE_ONLY,
@@ -2672,13 +2746,13 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					qi = 44790,	-- Emerald Acorn (PQI!)
 				}),
 				q(13231, {	-- The Broken Front (A)
-					description = "On the Skybreaker.",
+					description = ON_THE_SKYBREAKER_DESCRIPTION,
 					sourceQuest = 13225,	-- The Skybreaker
 					qg = 30344,	-- High Captain Justin Bartlett
 					races = ALLIANCE_ONLY,
 				}),
 				q(13228, {	-- The Broken Front (H)
-					description = "On Orgrim's Hammer.",
+					description = ON_ORGRIMS_HAMMER_DESCRIPTION,
 					sourceQuest = 13224,	-- Orgrim's Hammer
 					qg = 30824,	-- Sky-Reaver Korm Blackscar
 					races = HORDE_ONLY,
@@ -2738,13 +2812,13 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					},
 				}),
 				q(12839, {	-- The Grand (Admiral's) Plan
-					description = "Must be in |cFFFFD700Intelligence Gathering|r to loot the quest item from a chest.",
+					description = MUST_BE_IN_INTELLIGENCE_GATHERING_TO_LOOT_THE_DESCRIPTION,
 					sourceQuest = 12838,	-- Intelligence Gathering	-- NOTE: this isn't actually a sourceQuest, but you must have it to start this one
 					qs = 40666,	-- Note from the Grand Admiral (QS!)
 					coord = { 9.2, 41.0, ICECROWN },
 				}),
 				q(13338, {	-- The Guardians of Corp'rethar (A)
-					description = "On the Skybreaker.",
+					description = ON_THE_SKYBREAKER_DESCRIPTION,
 					sourceQuest = 13335,	-- Before the Gate of Horror
 					qg = 29799,	-- Thassarian
 					races = ALLIANCE_ONLY,
@@ -2760,7 +2834,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					},
 				}),
 				q(13316, {	-- The Guardians of Corp'rethar (H)
-					description = "On Orgrim's Hammer.",
+					description = ON_ORGRIMS_HAMMER_DESCRIPTION,
 					sourceQuest = 13329,	-- Before the Gate of Horror
 					qg = 29795,	-- Koltira Deathweaver
 					races = HORDE_ONLY,
@@ -2800,7 +2874,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					},
 				}),
 				q(13337, {	-- The Ironwall Rampart (A)
-					description = "On the Skybreaker.",
+					description = ON_THE_SKYBREAKER_DESCRIPTION,
 					sourceQuest = 13332,	-- Raise the Barricades
 					qg = 29799,	-- Thassarian
 					races = ALLIANCE_ONLY,
@@ -2812,7 +2886,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					},
 				}),
 				q(13312, {	-- The Ironwall Rampart (H)
-					description = "On Orgrim's Hammer.",
+					description = ON_ORGRIMS_HAMMER_DESCRIPTION,
 					sourceQuest = 13306,	-- Raise the Barricades
 					qg = 29795,	-- Koltira Deathweaver
 					races = HORDE_ONLY,
@@ -2975,7 +3049,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					},
 				}),
 				q(12898, {	-- The Shadow Vault (A)
-					description = "On the Skybreaker.",
+					description = ON_THE_SKYBREAKER_DESCRIPTION,
 					sourceQuest = 12896,	-- If He Cannot Be Turned
 					qg = 29799,	-- Thassarian
 					races = ALLIANCE_ONLY,
@@ -2986,7 +3060,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					},
 				}),
 				q(12899, {	-- The Shadow Vault (H)
-					description = "On Orgrim's Hammer.",
+					description = ON_ORGRIMS_HAMMER_DESCRIPTION,
 					sourceQuest = 12897,	-- If He Cannot Be Turned
 					qg = 29795,	-- Koltira Deathweaver
 					races = HORDE_ONLY,
@@ -3003,7 +3077,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					races = ALLIANCE_ONLY,
 				}),
 				q(13292, {	-- The Solution Solution
-					description = "On the Skybreaker.",
+					description = ON_THE_SKYBREAKER_DESCRIPTION,
 					sourceQuest = 13291,	-- Borrowed Technology
 					qg = 30345,	-- Chief Engineer Boltwrench
 					races = ALLIANCE_ONLY,
@@ -3198,7 +3272,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					},
 				}),
 				q(13402, {	-- Tirion's Help
-					description = "On the Skybreaker.",
+					description = ON_THE_SKYBREAKER_DESCRIPTION,
 					sourceQuest = 13401,	-- Knowledge is a Terrible Burden
 					qg = 29799,	-- Thassarian
 					races = ALLIANCE_ONLY,
@@ -3264,7 +3338,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					isDaily = true,
 				}),
 				q(13239, {	-- Volatility
-					description = "On Orgrim's Hammer.",
+					description = ON_ORGRIMS_HAMMER_DESCRIPTION,
 					sourceQuest = 13238,	-- Sky-Reaver Korm Blackscar
 					qg = 30825,	-- Chief Engineer Copperclaw
 					races = HORDE_ONLY,
@@ -3298,7 +3372,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					},
 				}),
 				q(13261, {	-- Volatility (daily)
-					description = "On Orgrim's Hammer.",
+					description = ON_ORGRIMS_HAMMER_DESCRIPTION,
 					sourceQuest = 13239,	-- Volatility
 					qg = 30825,	-- Chief Engineer Copperclaw
 					races = HORDE_ONLY,
@@ -3413,7 +3487,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					},
 				}),
 				q(13290, {	-- Your Attention, Please
-					description = "On the Skybreaker.",
+					description = ON_THE_SKYBREAKER_DESCRIPTION,
 					sourceQuest = 13231,	-- The Broken Front
 					qg = 30344,	-- High Captain Justin Bartlett
 					races = ALLIANCE_ONLY,

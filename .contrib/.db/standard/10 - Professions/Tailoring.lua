@@ -1,6 +1,189 @@
 -----------------------------------------------------
 --       P R O F E S S I O N S   M O D U L E       --
 -----------------------------------------------------
+
+-- Descriptions used by this file.
+local UPON_FINISHING_THIS_QUEST_YOU_WILL_BECOME_A_EA3C4_DESCRIPTION = createLocalizationString({
+	readable = "Upon finishing this quest, you will become a Mooncloth Tailor.",
+	constant = "UPON_FINISHING_THIS_QUEST_YOU_WILL_BECOME_A_EA3C4_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Upon finishing this quest, you will become a Mooncloth Tailor.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "完成此任务后，你将成为月布裁缝。",
+		-- TODO: tw = "",
+	},
+});
+local UPON_FINISHING_THIS_QUEST_YOU_WILL_BECOME_A_27BCB_DESCRIPTION = createLocalizationString({
+	readable = "Upon finishing this quest, you will become a Shadoweave Tailor.",
+	constant = "UPON_FINISHING_THIS_QUEST_YOU_WILL_BECOME_A_27BCB_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Upon finishing this quest, you will become a Shadoweave Tailor.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "完成此任务后，你将成为暗纹裁缝。",
+		-- TODO: tw = "",
+	},
+});
+local UPON_FINISHING_THIS_QUEST_YOU_WILL_BECOME_A_53059_DESCRIPTION = createLocalizationString({
+	readable = "Upon finishing this quest, you will become a Spellfire Tailor.",
+	constant = "UPON_FINISHING_THIS_QUEST_YOU_WILL_BECOME_A_53059_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Upon finishing this quest, you will become a Spellfire Tailor.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "完成此任务后，你将成为魔焰裁缝。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_TRADER_HAS_A_CHANCE_TO_SPAWN_FROM_DESCRIPTION = createLocalizationString({
+	readable = "This Trader has a ~20% chance to spawn from closing a Time Rift via the Synchronous Thr...",
+	constant = "THIS_TRADER_HAS_A_CHANCE_TO_SPAWN_FROM_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This Trader has a ~20% chance to spawn from closing a Time Rift via the Synchronous Thread (Battle for Azeroth Tailor Only item).\nBest Zone to farm Time Rifts is Nazjatar.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "通过同步之线（仅限《争霸艾泽拉斯》裁缝的物品）关闭时光裂隙时，该商人有约 20% 的几率出现。\n刷时光裂隙的最佳区域是纳沙塔尔。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_QUEST_CAN_ONLY_BE_PICKED_UP_PRIOR_3EC0F_DESCRIPTION = createLocalizationString({
+	readable = "This quest can only be picked up PRIOR to learning Dragon Isles Tailoring.",
+	constant = "THIS_QUEST_CAN_ONLY_BE_PICKED_UP_PRIOR_3EC0F_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This quest can only be picked up PRIOR to learning Dragon Isles Tailoring.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "此任务只能在学会巨龙群岛裁缝之前接取。",
+		-- TODO: tw = "",
+	},
+});
+local ABOVE_THE_ROSTRUM_OF_TRANSFORMATION_ON_A_LEDGE_DESCRIPTION = createLocalizationString({
+	readable = "Above the Rostrum of Transformation, on a ledge.",
+	constant = "ABOVE_THE_ROSTRUM_OF_TRANSFORMATION_ON_A_LEDGE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Above the Rostrum of Transformation, on a ledge.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在化形讲坛上方的一处岩架上。",
+		-- TODO: tw = "",
+	},
+});
+local INTERACT_WITH_THE_LOOM_AND_COMPLETE_THE_MINIGAME_DESCRIPTION = createLocalizationString({
+	readable = "Interact with the loom and complete the minigame to be awarded this treasure.",
+	constant = "INTERACT_WITH_THE_LOOM_AND_COMPLETE_THE_MINIGAME_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Interact with the loom and complete the minigame to be awarded this treasure.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "与织布机互动并完成小游戏，即可获得这份宝藏。",
+		-- TODO: tw = "",
+	},
+});
+local INTERACT_WITH_THE_CATNIP_FROND_GATHER_CATNIP_LEAVES_DESCRIPTION = createLocalizationString({
+	readable = "Interact with the Catnip Frond, gather 5 Catnip Leaves and throw them at the Playful Pr...",
+	constant = "INTERACT_WITH_THE_CATNIP_FROND_GATHER_CATNIP_LEAVES_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Interact with the Catnip Frond, gather 5 Catnip Leaves and throw them at the Playful Prowler. Then the treasure will appear.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "与猫薄荷叶簇互动，收集 5 片猫薄荷叶并投向嬉戏的潜行者。然后宝藏就会出现。",
+		-- TODO: tw = "",
+	},
+});
+local DROPS_FROM_ANY_BEASTLIKE_HUMANOID_COORDINATES_LINK_TO_DESCRIPTION = createLocalizationString({
+	readable = "Drops from any beastlike Humanoid. Coordinates link to the spot(s) we found best.",
+	constant = "DROPS_FROM_ANY_BEASTLIKE_HUMANOID_COORDINATES_LINK_TO_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Drops from any beastlike Humanoid.\nCoordinates link to the spot(s) we found best.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "可以从任何类野兽的人型生物身上掉落。\n坐标链接指向我们认为最佳的刷新点。",
+		-- TODO: tw = "",
+	},
+});
+local DROPS_FROM_ANY_OHNAHRAN_HUMANOID_COORDINATES_LINK_TO_DESCRIPTION = createLocalizationString({
+	readable = "Drops from any Ohn'ahran Humanoid. Coordinates link to the spot(s) we found best.",
+	constant = "DROPS_FROM_ANY_OHNAHRAN_HUMANOID_COORDINATES_LINK_TO_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Drops from any Ohn'ahran Humanoid.\nCoordinates link to the spot(s) we found best.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "可以从任何欧恩哈拉人型生物身上掉落。\n坐标链接指向我们认为最佳的刷新点。",
+		-- TODO: tw = "",
+	},
+});
+
 local EMBROIDERED_DEEP_SEA_SATIN = 158378;
 root(ROOTS.Professions, prof(TAILORING, bubbleDownSelf({ requireSkill = TAILORING }, {
 	n(ACHIEVEMENTS, timelineSelf({ timeline = { ADDED_10_1_7 } }, {
@@ -49,7 +232,7 @@ root(ROOTS.Professions, prof(TAILORING, bubbleDownSelf({ requireSkill = TAILORIN
 			timeline = { ADDED_2_0_5, REMOVED_4_0_3 },
 			groups = {
 				q(10831, {	-- Becoming a Mooncloth Tailor
-					description = "Upon finishing this quest, you will become a Mooncloth Tailor.",
+					description = UPON_FINISHING_THIS_QUEST_YOU_WILL_BECOME_A_EA3C4_DESCRIPTION,
 					altQuests = {
 						-- 10831,	-- Becoming a Mooncloth Tailor
 						10833,	-- Becoming a Shadoweave Tailor
@@ -78,7 +261,7 @@ root(ROOTS.Professions, prof(TAILORING, bubbleDownSelf({ requireSkill = TAILORIN
 					},
 				}),
 				q(10833, {	-- Becoming a Shadoweave Tailor
-					description = "Upon finishing this quest, you will become a Shadoweave Tailor.",
+					description = UPON_FINISHING_THIS_QUEST_YOU_WILL_BECOME_A_27BCB_DESCRIPTION,
 					altQuests = {
 						10831,	-- Becoming a Mooncloth Tailor
 						-- 10833,	-- Becoming a Shadoweave Tailor
@@ -98,7 +281,7 @@ root(ROOTS.Professions, prof(TAILORING, bubbleDownSelf({ requireSkill = TAILORIN
 					},
 				}),
 				q(10832, {	-- Becoming a Spellfire Tailor
-					description = "Upon finishing this quest, you will become a Spellfire Tailor.",
+					description = UPON_FINISHING_THIS_QUEST_YOU_WILL_BECOME_A_53059_DESCRIPTION,
 					altQuests = {
 						10831,	-- Becoming a Mooncloth Tailor
 						10833,	-- Becoming a Shadoweave Tailor
@@ -160,7 +343,7 @@ root(ROOTS.Professions, prof(TAILORING, bubbleDownSelf({ requireSkill = TAILORIN
 	expansion(EXPANSION.WOD, {
 		n(QUESTS, {
 			q(36236, {	-- The Cryptic Tome of Tailoring
-				description = "This item can drop from any Draenor mob.",
+				description = [[~L.THIS_ITEM_CAN_DROP_FROM_ANY_DRAENOR_MOB_DESCRIPTION]],
 				qs = 114972,	-- Cryptic Tome of Tailoring (QS!)
 				timeline = { ADDED_6_0_2 },
 				maps = {
@@ -175,7 +358,7 @@ root(ROOTS.Professions, prof(TAILORING, bubbleDownSelf({ requireSkill = TAILORIN
 				races = ALLIANCE_ONLY,
 			}),
 			q(36301, {	-- Trega's Tailoring Kit
-				description = "This item can drop from any Draenor mob.",
+				description = [[~L.THIS_ITEM_CAN_DROP_FROM_ANY_DRAENOR_MOB_DESCRIPTION]],
 				qs = 114973,	-- Frostwolf Tailoring Kit (QS!)
 				timeline = { ADDED_6_0_2 },
 				maps = {
@@ -776,7 +959,7 @@ root(ROOTS.Professions, prof(TAILORING, bubbleDownSelf({ requireSkill = TAILORIN
 			}),
 		})),
 		header(HEADERS.Item, 164733, {	-- Synchronous Thread
-			description = "This Trader has a ~20% chance to spawn from closing a Time Rift via the Synchronous Thread (Battle for Azeroth Tailor Only item).\nBest Zone to farm Time Rifts is Nazjatar.",
+			description = THIS_TRADER_HAS_A_CHANCE_TO_SPAWN_FROM_DESCRIPTION,
 			providers = {
 				{ "i", 164733 },	-- Synchronous Thread
 				{ "n", 151903 },	-- Time-Lost Trader
@@ -917,7 +1100,7 @@ root(ROOTS.Professions, prof(TAILORING, bubbleDownSelf({ requireSkill = TAILORIN
 		})),
 		n(QUESTS, {
 			q(72249, {	-- Dragon Isles Tailoring
-				description = "This quest can only be picked up PRIOR to learning Dragon Isles Tailoring.",
+				description = THIS_QUEST_CAN_ONLY_BE_PICKED_UP_PRIOR_3EC0F_DESCRIPTION,
 				provider = { "n", 192565 },	-- Zayn Starmaker <Tailoring Trainer>
 				coord = { 75.8, 33.2, THE_WAKING_SHORES },
 				lockCriteria = { 1,
@@ -926,7 +1109,7 @@ root(ROOTS.Professions, prof(TAILORING, bubbleDownSelf({ requireSkill = TAILORIN
 				},
 			}),
 			q(70366, {	-- Dragon Isles Tailoring
-				description = "This quest can only be picked up PRIOR to learning Dragon Isles Tailoring.",
+				description = THIS_QUEST_CAN_ONLY_BE_PICKED_UP_PRIOR_3EC0F_DESCRIPTION,
 				provider = { "n", 191894 },	-- Krillonn
 				coord = { 61.3, 70.1, THE_WAKING_SHORES },
 				lockCriteria = { 1,
@@ -942,7 +1125,7 @@ root(ROOTS.Professions, prof(TAILORING, bubbleDownSelf({ requireSkill = TAILORIN
 			}),
 			q(70260, {	-- Hidden Profession Master Tailoring
 				name = "Hidden Profession Master: Tailoring",
-				description = "Above the Rostrum of Transformation, on a ledge.",
+				description = ABOVE_THE_ROSTRUM_OF_TRANSFORMATION_ON_A_LEDGE_DESCRIPTION,
 				provider = { "n", 194845 },	-- Elysa Raywinder
 				coord = { 27.9,45.6, VALDRAKKEN },
 			}),
@@ -1061,7 +1244,7 @@ root(ROOTS.Professions, prof(TAILORING, bubbleDownSelf({ requireSkill = TAILORIN
 			}),
 		})),
 		filter(RECIPES, {
-			description = "These are learned by specialization.",
+			description = [[~L.THESE_ARE_LEARNED_BY_SPECIALIZATION_DESCRIPTION]],
 			groups = sharedData({ cost = {{ "c", PROFESSION_KNOWLEDGE.DF.TAILORING, 1 }}, }, {
 				r(376556),	-- Azureweave Bolt
 				r(376502),	-- Azureweave Mantle
@@ -1092,7 +1275,7 @@ root(ROOTS.Professions, prof(TAILORING, bubbleDownSelf({ requireSkill = TAILORIN
 				},
 			}),
 			o(380763, {	-- Ancient Dragonweave Loom
-				description = "Interact with the loom and complete the minigame to be awarded this treasure.",
+				description = INTERACT_WITH_THE_LOOM_AND_COMPLETE_THE_MINIGAME_DESCRIPTION,
 				questID = 70372,
 				coord = { 58.6, 45.8, THALDRASZUS },
 				groups = {
@@ -1175,7 +1358,7 @@ root(ROOTS.Professions, prof(TAILORING, bubbleDownSelf({ requireSkill = TAILORIN
 				groups = { i(198688) },	-- Catnip Leaf
 			}),
 			o(380608, {	-- Silky Surprise
-				description = "Interact with the Catnip Frond, gather 5 Catnip Leaves and throw them at the Playful Prowler. Then the treasure will appear.",
+				description = INTERACT_WITH_THE_CATNIP_FROND_GATHER_CATNIP_LEAVES_DESCRIPTION,
 				questID = 70303,
 				coord = { 66.1, 52.9, OHNAHRAN_PLAINS },
 				crs = { 194873 },	-- Playful Prowler
@@ -1208,7 +1391,7 @@ root(ROOTS.Professions, prof(TAILORING, bubbleDownSelf({ requireSkill = TAILORIN
 			i(198609),	-- Tailoring Examples
 			q(74115, {	-- DF Inscription Order: Tailoring
 				name = "DF Inscription Order: Tailoring",
-				description = "Requires a crafting order from Inscription.",
+				description = [[~L.REQUIRES_A_CRAFTING_ORDER_FROM_INSCRIPTION_DESCRIPTION]],
 				provider = { "i", 194698 },	-- Draconic Treatise on Tailoring
 			}),
 			q(66386, {	-- DF Weekly Tailoring Knowledgepoint #1
@@ -1221,7 +1404,7 @@ root(ROOTS.Professions, prof(TAILORING, bubbleDownSelf({ requireSkill = TAILORIN
 			}),
 			q(70525, {	-- DF Weekly Tailoring Knowledgepoint #3
 				name = "DF Tailoring Drop #1: Beast Humanoid",
-				description = "Drops from any beastlike Humanoid.\nCoordinates link to the spot(s) we found best.",
+				description = DROPS_FROM_ANY_BEASTLIKE_HUMANOID_COORDINATES_LINK_TO_DESCRIPTION,
 				provider = { "i", 198978 },	-- Stupidly Effective Stitchery
 				coords = {
 					{ 56.6, 29.2, THALDRASZUS },
@@ -1234,7 +1417,7 @@ root(ROOTS.Professions, prof(TAILORING, bubbleDownSelf({ requireSkill = TAILORIN
 			}),
 			q(70524, {	-- DF Weekly Tailoring Knowledgepoint #4
 				name = "DF Tailoring Drop #2: Ohn'ahran Humanoid",
-				description = "Drops from any Ohn'ahran Humanoid.\nCoordinates link to the spot(s) we found best.",
+				description = DROPS_FROM_ANY_OHNAHRAN_HUMANOID_COORDINATES_LINK_TO_DESCRIPTION,
 				provider = { "i", 198977 },	-- Ohn'arhan Weave
 				coords = {
 					{ 87.0, 51.4, OHNAHRAN_PLAINS },
@@ -1289,7 +1472,7 @@ root(ROOTS.Professions, prof(TAILORING, bubbleDownSelf({ requireSkill = TAILORIN
 			}),
 		}),
 		filter(RECIPES, {
-			description = "These are learned by specialization.",
+			description = [[~L.THESE_ARE_LEARNED_BY_SPECIALIZATION_DESCRIPTION]],
 			groups = sharedData({ cost = {{ "c", PROFESSION_KNOWLEDGE.TWW.TAILORING, 1 }} }, {
 				r(446940),	-- Consecrated Cloak
 				r(446939),	-- Consecrated Cord
@@ -1385,7 +1568,7 @@ root(ROOTS.Professions, prof(TAILORING, bubbleDownSelf({ requireSkill = TAILORIN
 			i(228779),	-- Algari Tailor's Notebook
 			q(83735, {	-- TWW Inscription Order: Tailoring
 				name = "TWW Inscription Order: Tailoring",
-				description = "Requires a crafting order from Inscription.",
+				description = [[~L.REQUIRES_A_CRAFTING_ORDER_FROM_INSCRIPTION_DESCRIPTION]],
 				provider = { "i", 222547 },	-- Algari Treatise on Tailoring
 			}),
 			q(83270, {	-- TWW Weekly Tailoring Knowledgepoint #1
@@ -1463,7 +1646,7 @@ root(ROOTS.Professions, prof(TAILORING, bubbleDownSelf({ requireSkill = TAILORIN
 			}),
 		}),
 		filter(RECIPES, {
-			description = "These are learned by specialization.",
+			description = [[~L.THESE_ARE_LEARNED_BY_SPECIALIZATION_DESCRIPTION]],
 			groups = sharedData({ cost = {{ "c", PROFESSION_KNOWLEDGE.MID.TAILORING, 1 }} }, {
 				r(1228950),	-- Adherent's Silken Shroud
 				r(1227926),	-- Arcanoweave Bolt
@@ -1551,7 +1734,7 @@ root(ROOTS.Professions, prof(TAILORING, bubbleDownSelf({ requireSkill = TAILORIN
 			i(263460),	-- Thalassian Tailor's Notebook
 			q(95137, {	-- MID Inscription Order: Tailoring
 				name = "MID Inscription Order: Tailoring",
-				description = "Requires a crafting order from Inscription.",
+				description = [[~L.REQUIRES_A_CRAFTING_ORDER_FROM_INSCRIPTION_DESCRIPTION]],
 				provider = { "i", 245756 },	-- Thalassian Treatise on Tailoring
 			}),
 			q(93543, {	-- MID Weekly Tailoring Knowledgepoint #1

@@ -2,11 +2,121 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local THIS_EVENT_IS_AVAILABLE_EVERY_SATURDAY_DESCRIPTION = createLocalizationString({
+	readable = "This event is available every Saturday.",
+	constant = "THIS_EVENT_IS_AVAILABLE_EVERY_SATURDAY_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This event is available every Saturday.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "此事件每周六可用。",
+		-- TODO: tw = "",
+	},
+});
+local NIBBLING_MINNOW_ARATHOR_HAMMERFISH_QUEENS_LUREBACK_DESCRIPTION = createLocalizationString({
+	readable = "Nibbling Minnow, Arathor Hammerfish, Queen's Lureback",
+	constant = "NIBBLING_MINNOW_ARATHOR_HAMMERFISH_QUEENS_LUREBACK_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Nibbling Minnow, Arathor Hammerfish, Queen's Lureback",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "轻吻鲦鱼、阿拉索锤头鲨、女王鮟鱇",
+		-- TODO: tw = "",
+	},
+});
+local BISMUTH_BITTERLING_WHISPERING_STARGAZER_REGAL_DOTTYBACK_DESCRIPTION = createLocalizationString({
+	readable = "Bismuth Bitterling, Whispering Stargazer, Regal Dottyback",
+	constant = "BISMUTH_BITTERLING_WHISPERING_STARGAZER_REGAL_DOTTYBACK_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Bismuth Bitterling, Whispering Stargazer, Regal Dottyback",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "铋鳑鲏、低语观星鲑、皇家拟雀鲷",
+		-- TODO: tw = "",
+	},
+});
+local BLOODY_PERCH_ROARING_ANGLERSEEKER_SPIKED_SEA_RAVEN_DESCRIPTION = createLocalizationString({
+	readable = "Bloody Perch, Roaring Anglerseeker, Spiked Sea Raven",
+	constant = "BLOODY_PERCH_ROARING_ANGLERSEEKER_SPIKED_SEA_RAVEN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Bloody Perch, Roaring Anglerseeker, Spiked Sea Raven",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "血红鲈、咆哮的渔夫寻猎者、尖刺绒杜父鱼",
+		-- TODO: tw = "",
+	},
+});
+local DILLY_DALLY_DACE_DORNISH_PIKE_AZJ_KAHET_SLUM_DESCRIPTION = createLocalizationString({
+	readable = "Dilly-Dally Dace, Dornish Pike, Azj-Kahet Slum Shark",
+	constant = "DILLY_DALLY_DACE_DORNISH_PIKE_AZJ_KAHET_SLUM_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Dilly-Dally Dace, Dornish Pike, Azj-Kahet Slum Shark",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "拖沓鲦、多恩梭鱼、艾基-卡赫特陋巷鲨",
+		-- TODO: tw = "",
+	},
+});
+local CRYSTALLINE_STURGEON_SPECULAR_RAINBOWFISH_SANGUINE_DOGFISH_DESCRIPTION = createLocalizationString({
+	readable = "Crystalline Sturgeon, Specular Rainbowfish, Sanguine Dogfish",
+	constant = "CRYSTALLINE_STURGEON_SPECULAR_RAINBOWFISH_SANGUINE_DOGFISH_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Crystalline Sturgeon, Specular Rainbowfish, Sanguine Dogfish",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "晶脉鲟、高光虹鱼、血色狗鲨",
+		-- TODO: tw = "",
+	},
+});
+
 local DERBY_MARK = 3055;
 
 maproot(KHAZ_ALGAR, HALLOWFALL, {
 	header(HEADERS.Quest, 82778, {	-- Hallowfall Fishing Derby
-		description = "This event is available every Saturday.",
+		description = THIS_EVENT_IS_AVAILABLE_EVERY_SATURDAY_DESCRIPTION,
 		icon = 6012052,
 		requireSkill = FISHING,
 		groups = {
@@ -19,7 +129,7 @@ maproot(KHAZ_ALGAR, HALLOWFALL, {
 				isWeekly = true,
 			}, {
 				q(82778, {	-- Hallowfall Fishing Derby
-					description = "Nibbling Minnow, Arathor Hammerfish, Queen's Lureback",
+					description = NIBBLING_MINNOW_ARATHOR_HAMMERFISH_QUEENS_LUREBACK_DESCRIPTION,
 					provider = { "n", 226846 },	-- Captain Oathmyt
 					coord = { 44.2, 61.4, HALLOWFALL },
 					groups = {
@@ -27,7 +137,7 @@ maproot(KHAZ_ALGAR, HALLOWFALL, {
 					},
 				}),
 				q(83529, {	-- Hallowfall Fishing Derby
-					description = "Bismuth Bitterling, Whispering Stargazer, Regal Dottyback",
+					description = BISMUTH_BITTERLING_WHISPERING_STARGAZER_REGAL_DOTTYBACK_DESCRIPTION,
 					provider = { "n", 226846 },	-- Captain Oathmyt
 					coord = { 44.2, 61.4, HALLOWFALL },
 					groups = {
@@ -35,7 +145,7 @@ maproot(KHAZ_ALGAR, HALLOWFALL, {
 					},
 				}),
 				q(83530, {	-- Hallowfall Fishing Derby
-					description = "Bloody Perch, Roaring Anglerseeker, Spiked Sea Raven",
+					description = BLOODY_PERCH_ROARING_ANGLERSEEKER_SPIKED_SEA_RAVEN_DESCRIPTION,
 					provider = { "n", 226846 },	-- Captain Oathmyt
 					coord = { 44.2, 61.4, HALLOWFALL },
 					groups = {
@@ -43,7 +153,7 @@ maproot(KHAZ_ALGAR, HALLOWFALL, {
 					},
 				}),
 				q(83531, {	-- Hallowfall Fishing Derby
-					description = "Dilly-Dally Dace, Dornish Pike, Azj-Kahet Slum Shark",
+					description = DILLY_DALLY_DACE_DORNISH_PIKE_AZJ_KAHET_SLUM_DESCRIPTION,
 					provider = { "n", 226846 },	-- Captain Oathmyt
 					coord = { 44.2, 61.4, HALLOWFALL },
 					groups = {
@@ -51,7 +161,7 @@ maproot(KHAZ_ALGAR, HALLOWFALL, {
 					},
 				}),
 				q(83532, {	-- Hallowfall Fishing Derby
-					description = "Crystalline Sturgeon, Specular Rainbowfish, Sanguine Dogfish",
+					description = CRYSTALLINE_STURGEON_SPECULAR_RAINBOWFISH_SANGUINE_DOGFISH_DESCRIPTION,
 					provider = { "n", 226846 },	-- Captain Oathmyt
 					coord = { 44.2, 61.4, HALLOWFALL },
 					groups = {

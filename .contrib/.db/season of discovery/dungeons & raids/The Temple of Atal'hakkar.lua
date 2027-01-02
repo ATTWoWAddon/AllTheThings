@@ -2,6 +2,296 @@
 --   D U N G E O N S  &  R A I D S  M O D U L E    --
 -----------------------------------------------------
 
+-- Descriptions used by this file.
+local THIS_INSTANCE_WAS_CONVERTED_FROM_A_NORMAL_DIFFICULTY_8AC1E_DESCRIPTION = createLocalizationString({
+	readable = "This instance was converted from a normal difficulty dungeon into a 20-player raid inst...",
+	constant = "THIS_INSTANCE_WAS_CONVERTED_FROM_A_NORMAL_DIFFICULTY_8AC1E_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This instance was converted from a normal difficulty dungeon into a 20-player raid instance.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "这个副本已从普通难度的地下城转变为20人团队副本。",
+		-- TODO: tw = "",
+	},
+});
+local RIP_GUZU_DEMON_GO_WATCH_THE_FALL_OF_DESCRIPTION = createLocalizationString({
+	readable = "RIP Guzu <Demon>. Go watch 'The Fall of Guzu' by Hurricane on YouTube for context!",
+	constant = "RIP_GUZU_DEMON_GO_WATCH_THE_FALL_OF_DESCRIPTION",
+	export = true,
+	text = {
+		en = "RIP Guzu <Demon>.\n\nGo watch 'The Fall of Guzu' by Hurricane on YouTube for context!",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "愿古兹安息 <恶魔>。\n\n去看看YouTube上飓风制作的《古兹的陨落》吧，有助于了解背景！",
+		-- TODO: tw = "",
+	},
+});
+local ATALALARION_HAS_THREE_MAIN_ABILITIES_THE_PRIMARY_DANGER_DESCRIPTION = createLocalizationString({
+	readable = "Atal'alarion has three main abilities. The primary danger on this boss is the Pillars o...",
+	constant = "ATALALARION_HAS_THREE_MAIN_ABILITIES_THE_PRIMARY_DANGER_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Atal'alarion has three main abilities.\n\nThe primary danger on this boss is the Pillars of Might stacking 5% damage buff. To remove this, use his Demolishing Smash to get knocked back into the pillars from Pillars of Might. The player bodies will then destroy the pillars and reduce the stacking damage buff. Spreading out around the boss helps to minimize the total movement required to destroy every pillar.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "阿塔拉利安有三个主要技能。\n\n这场首领战的主要危险来自“力量之柱”叠加的5%伤害增益。要移除它，利用他的“毁灭猛击”让自己被击退到“力量之柱”的柱子上。玩家的身体会撞毁柱子，从而降低叠加的伤害增益。围绕首领分散站位，有助于减少摧毁所有柱子所需的总移动距离。",
+		-- TODO: tw = "",
+	},
+});
+local KITE_THE_BOSS_THROUGH_THE_CORRIDOR_PLAYERS_SHOULD_DESCRIPTION = createLocalizationString({
+	readable = "Kite the boss through the corridor. Players should focus on continuously moving between...",
+	constant = "KITE_THE_BOSS_THROUGH_THE_CORRIDOR_PLAYERS_SHOULD_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Kite the boss through the corridor.\n\nPlayers should focus on continuously moving between Gunk casts to avoid the poison pools. Gunk must be cleansed ASAP.\n\nThe boss will gain speed from Slime Time throughout the fight, to stop this: kill the Atal'ai Slab, Atal'ai Mask, Atal'ai Candle, and Atal'ai Drum objects which are located along the corridor. Ideally, have the melee focus on this to avoid getting Devoured themselves.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "沿着走廊风筝首领。\n\n玩家应专注于在“黏浆”施放的间隔中不断移动，以避开毒池。“黏浆”必须尽快驱散。\n\n首领会在整场战斗中通过“黏液时刻”获得速度；要阻止这一点，请击杀沿走廊分布的阿塔莱石板、阿塔莱面具、阿塔莱蜡烛和阿塔莱鼓。理想情况下让近战职业负责这些物品，以免他们自己被“吞噬”。",
+		-- TODO: tw = "",
+	},
+});
+local THE_ATALAI_DEFENDERS_ARE_THE_THIRD_BOSS_ENCOUNTER_DESCRIPTION = createLocalizationString({
+	readable = "The Atal'ai Defenders are the third boss encounter in The Temple of Atal'Hakkar. Gasher...",
+	constant = "THE_ATALAI_DEFENDERS_ARE_THE_THIRD_BOSS_ENCOUNTER_DESCRIPTION",
+	export = true,
+	text = {
+		en = "The Atal'ai Defenders are the third boss encounter in The Temple of Atal'Hakkar.\n\nGasher & Mijan's abilities are the most threatening.\n\nOnce killed, each boss will respawn as an undead. Do not attack them, instead use Shackle Undead and Freezing Trap to CC them.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "阿塔莱防御者是阿塔哈卡神庙的第三个首领战。\n\n加什尔和米詹的技能最具威胁。\n\n被击杀后，每个首领都会以亡灵形态复活。不要攻击他们，而应使用“束缚亡灵”和“冰冻陷阱”控制他们。",
+		-- TODO: tw = "",
+	},
+});
+local FERVOR_CAN_CAUSE_HIM_TO_DEAL_A_LOT_DESCRIPTION = createLocalizationString({
+	readable = "Fervor can cause him to deal a lot of damage, focus him down fast; if needed, the tank...",
+	constant = "FERVOR_CAN_CAUSE_HIM_TO_DEAL_A_LOT_DESCRIPTION",
+	export = true,
+	text = {
+		en = "|cffff0000Fervor|r can cause him to deal a lot of damage, focus him down fast; if needed, the tank can run away from Gasher while still in range of casters to minimize the damage taken if Gasher gets high stacks.\n\nSpinning Axes - Spawns spinning axes around him, this deals minor cleave damage.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "|cffff0000狂热|r会让他造成大量伤害，应尽快集火将他击杀；如有需要，当加什尔身上的层数较高时，坦克可以远离加什尔，但仍保持在施法者射程内，以尽量减少受到的伤害。\n\n旋转飞斧 - 在他周围生成旋转的飞斧，造成少量的顺劈伤害。",
+		-- TODO: tw = "",
+	},
+});
+local CURSE_OF_BLOOD_DISPELLABLE_CURSE_WHICH_INCREASES_A_DESCRIPTION = createLocalizationString({
+	readable = "Curse of Blood - Dispellable curse which increases a player's damage taken. This can be...",
+	constant = "CURSE_OF_BLOOD_DISPELLABLE_CURSE_WHICH_INCREASES_A_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Curse of Blood - Dispellable curse which increases a player's damage taken. This can be interrupted.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "鲜血诅咒 - 可驱散的诅咒，会使玩家受到的伤害提高。该技能可以打断。",
+		-- TODO: tw = "",
+	},
+});
+local DEMORALIZING_SHOUT_INTERRUPTABLE_AOE_DEBUFF_WHICH_REDUCES_PLAYER_DESCRIPTION = createLocalizationString({
+	readable = "Demoralizing Shout - Interruptable AoE debuff which reduces player's attack power by 40.",
+	constant = "DEMORALIZING_SHOUT_INTERRUPTABLE_AOE_DEBUFF_WHICH_REDUCES_PLAYER_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Demoralizing Shout - Interruptable AoE debuff which reduces player's attack power by 40.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "挫志怒吼 - 可打断的范围减益，使玩家的攻击强度降低40。",
+		-- TODO: tw = "",
+	},
+});
+local MIJANS_ATALAI_SERPENT_TOTEMS_SHOULD_BE_INTERRUPTED_AND_DESCRIPTION = createLocalizationString({
+	readable = "Mijan's Atal'ai Serpent Totems should be interrupted and killed asap in order to minimi...",
+	constant = "MIJANS_ATALAI_SERPENT_TOTEMS_SHOULD_BE_INTERRUPTED_AND_DESCRIPTION",
+	export = true,
+	text = {
+		en = "|cffff0000Mijan's Atal'ai Serpent Totems|r should be interrupted and killed asap in order to minimize damage taken. These can deal a fair bit of damage if they happen to focus the same player.\n\nRenew - Interruptable self heal ability, make sure to have someone focused on kicking this to increase kill time.\n\nThorns - Dispellable self thorns buff, should be removed to minimize melee players' damage taken.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "|cffff0000米詹的阿塔莱毒蛇图腾|r应尽快打断并击杀，以尽量减少受到的伤害。如果它们集中攻击同一名玩家，可能会造成相当高的伤害。\n\n恢复 - 可打断的自我治疗技能，务必安排专人负责打断，以加快击杀速度。\n\n荆棘术 - 可驱散的自身荆棘增益效果，应予驱散，以减少近战玩家受到的伤害。",
+		-- TODO: tw = "",
+	},
+});
+local CHAIN_LIGHTNING_INCREASES_DAMAGE_WHICH_EACH_SUBSEQUENT_HIT_DESCRIPTION = createLocalizationString({
+	readable = "Chain lightning increases damage which each subsequent hit, this can be interrupted.",
+	constant = "CHAIN_LIGHTNING_INCREASES_DAMAGE_WHICH_EACH_SUBSEQUENT_HIT_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Chain lightning increases damage which each subsequent hit, this can be interrupted.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "闪电链的伤害会随着每次后续命中而提高，该技能可以打断。",
+		-- TODO: tw = "",
+	},
+});
+local FRAILTY_REDUCES_ALL_ATTRIBUTES_OF_NEARBY_ENEMIES_BY_DESCRIPTION = createLocalizationString({
+	readable = "Frailty - Reduces all attributes of nearby enemies by 10 for 1 min. Can be dispelled.",
+	constant = "FRAILTY_REDUCES_ALL_ATTRIBUTES_OF_NEARBY_ENEMIES_BY_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Frailty - Reduces all attributes of nearby enemies by 10 for 1 min. Can be dispelled.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "虚弱 - 使附近敌人的所有属性降低10，持续1分钟。可驱散。",
+		-- TODO: tw = "",
+	},
+});
+local THE_BOSSES_CAST_ACID_BREATH_SO_YOU_SHOULD_DESCRIPTION = createLocalizationString({
+	readable = "The bosses cast Acid Breath, so you should two tank this fight. DPS Dreamscythe to 80%...",
+	constant = "THE_BOSSES_CAST_ACID_BREATH_SO_YOU_SHOULD_DESCRIPTION",
+	export = true,
+	text = {
+		en = "The bosses cast Acid Breath, so you should two tank this fight. DPS Dreamscythe to 80% and Weaver to 60%. Avoid facing either boss into the raid.\n\nFor positioning, you really want to avoid getting knocked back into both the outside poison pool which surrounds the boss arena, as well as the middle pit which will cause you to die from fall damage by either of the wing buffet abilities. To avoid the pit you should either stand next to it so that you get knocked back parallel to it; or stand right against it to get knocked over to the opposite side of it. Doing either, depending on what's easier for you at that moment, will gain you uptime on casting.\n\nIdeally, have all of the damage dealers focusing a single boss as the bosses share health pools. This way you'll be focusing a fully debuffed target.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "两名首领都会施放酸液吐息，所以这场战斗需要两名坦克。将梦镰的生命值打到80%，将织梦者的生命值打到60%。不要让任何一名首领面向团队。\n\n站位方面，一定要避免被击退到环绕首领场地的外侧毒池中，也要避免掉进中央的深坑——被任一首领的翼击击退进坑都会让你摔死。要避开深坑，你可以站在坑边，让自己被平行于坑的方向击退；或者紧贴着坑站立，让自己被击退到坑的另一侧。两种方法视当下哪种更方便，都能让你多出施法时间。\n\n理想情况下，让所有伤害输出集中攻击同一个首领，因为两名首领共享生命值。这样你集火的就会是一个挂满减益的目标。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_FIGHT_HAS_TWO_DIFFERENT_VERSIONS_WHICH_ROTATE_DESCRIPTION = createLocalizationString({
+	readable = "This fight has two different versions which rotate every week. One where Ogom the Wretc...",
+	constant = "THIS_FIGHT_HAS_TWO_DIFFERENT_VERSIONS_WHICH_ROTATE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This fight has two different versions which rotate every week.\n\nOne where Ogom the Wretched dies first, making Jammal'an the Prophet the main boss.\n Mass Penance is a spoopy mechanic.\n\nThe other where Jammal'an the Prophet dies first, making Ogom the Wretched the main boss.\n Avoid Consecration.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "这场战斗有两种版本，每周轮换。\n\n一种是可憎的奥戈姆先死，预言者迦玛兰成为主要首领。\n 群体苦修是个很吓人的机制。\n\n另一种是预言者迦玛兰先死，可憎的奥戈姆成为主要首领。\n 避开奉献。",
+		-- TODO: tw = "",
+	},
+});
+local KEEP_THE_BOSS_STATIONARY_TO_AVOID_THE_FRONTAL_DESCRIPTION = createLocalizationString({
+	readable = "Keep the boss stationary to avoid the frontal Corrupted Breath and Backfire from the ta...",
+	constant = "KEEP_THE_BOSS_STATIONARY_TO_AVOID_THE_FRONTAL_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Keep the boss stationary to avoid the frontal Corrupted Breath and Backfire from the tail. Tanks swap every 2-3 stacks. Big heals for Dreamer's Lament ability!\n\nAt 80%, Hazzas will cast Animate Flame which will summon elementals. Stack & nuke them. They also drop fire on the floor. You can use the fire to avoid being sent downstairs to Morphaz during Lucid Dreaming.\n\nAt 30%, Hazzas will cast Lucid Dreaming again and then begin casting Eternal Slumber. You must bear the damage check and the cast will be canceled.\n\nDodge Falling Rocks.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "让首领保持原地不动，以避开正面的腐化吐息和尾部的反冲。坦克每2-3层换坦。哀梦者技能需要强力治疗！\n\n生命值降到80%时，哈扎斯会施放活化烈焰召唤元素生物。集中站位并迅速击杀它们。它们还会在地上留下火焰。你可以利用这些火焰来避免在清醒梦境期间被送到下层的莫法兹那里。\n\n生命值降到30%时，哈扎斯会再次施放清醒梦境，然后开始施放永恒沉睡。必须在读条结束前打出足够的伤害，才能取消这次施法。\n\n躲开落石。",
+		-- TODO: tw = "",
+	},
+});
+local THE_BOSS_CASTS_CORROSIVE_BREATH_AND_HAS_A_DESCRIPTION = createLocalizationString({
+	readable = "The boss casts Corrosive Breath and has a tail sweep. Tanks should swap after each brea...",
+	constant = "THE_BOSS_CASTS_CORROSIVE_BREATH_AND_HAS_A_DESCRIPTION",
+	export = true,
+	text = {
+		en = "The boss casts Corrosive Breath and has a tail sweep. Tanks should swap after each breath.\n\nDispel Lethargic Poison. Interrupt Bellowing Roar!\n\nWhen the boss casts Deep Slumber, you'll want everyone to stack close to the boss so that when the boss casts Waking Nightmare, everyone can jump into the pool and get afflicted and then move out asap to avoid getting CC'd again.\n\nAt 70%, the boss will summon two Lumbering Dreamwalkers. Kill them and interrupt their Deep Slumber casts. Kill any whelplings that spawn.\n\nAt 40%, he'll repeat this and then summon two Nightmare Scalebanes. These cast Acid Rain that can be interrupted, so the raid should spread out to avoid this.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "首领施放腐蚀吐息，还会扫尾。坦克应在每次吐息后换坦。\n\n驱散昏睡毒药。打断怒吼咆哮！\n\n当首领施放深度沉睡时，所有人应尽量靠近首领集合，这样在首领施放惊醒梦魇时，大家可以跳进水池被感染，然后尽快离开，以免再次被控制。\n\n生命值降到70%时，首领将召唤两个笨重的踏梦者。击杀它们并打断它们的深度沉睡施法。击杀任何生成的雏龙。\n\n生命值降到40%时，他会重复这一过程，然后召唤两个梦魇鳞魔。它们会施放可打断的酸雨，因此团队应分散站位以避开。",
+		-- TODO: tw = "",
+	},
+});
+local HAVE_ALL_THE_RANGED_STACKED_AND_THEN_KILL_DESCRIPTION = createLocalizationString({
+	readable = "Have all the ranged stacked and then kill the four Atal'ai Ritualists. Once Hakkari Blo...",
+	constant = "HAVE_ALL_THE_RANGED_STACKED_AND_THEN_KILL_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Have all the ranged stacked and then kill the four Atal'ai Ritualists.\n\nOnce Hakkari Bloodkeeper casts Bubbling Blood, move out of it. He'll occasionally cast Spirit Chains, move out of the group before getting dispelled. (it will spread otherwise) Frightsome Howl should be dispelled immediately.\n\nAfter 33 seconds the Bloodkeeper will resurrect Hakkar and pass on some of the damage dealt to him during that time.\n\nDecurse Curse of Tongues, and dispel the Insanity mind control that'll happen once in a while.\n\nThe boss will occasionally cast Corrupted Blood, afflicted players should move out of the raid as fast as they can, and move to the front of the boss (away from the tank) to then get hit by Drain Blood. This will dispel the debuff. Move back afterwards and then kill the boss.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "让所有远程职业集中站位，然后击杀四名阿塔莱仪祭师。\n\n哈卡莱守血者施放沸腾之血后，立即离开其范围。他偶尔会施放灵魂锁链，被驱散前先离开人群（否则会扩散）。骇人嚎叫应立即驱散。\n\n33秒后，守血者会复活哈卡，并将这段时间内对他造成的一部分伤害转移过去。\n\n解除语言诅咒，并驱散偶尔出现的疯狂精神控制。\n\n首领会偶尔施放堕落之血，受影响的玩家应尽快离开团队，移动到首领正面（远离坦克），让吸取血液击中自己。这会驱散该减益。之后回到原位，然后击杀首领。",
+		-- TODO: tw = "",
+	},
+});
+
 local ATALAI_DEFENDERS = createHeader({
 	readable = "Atal'ai Defenders",
 	icon = 134177,
@@ -209,7 +499,7 @@ instanceroot(237, {	-- The Temple of Atal'hakkar
 				},
 			}),
 			q(3512, {	-- In Eranikus' Own Words
-				description = "This quest chain seems to be an incomplete one as there is no follow-up. Still an interesting quest chain as most people do not know about it. It essentially details how Eranikus is not actually dead and likely prepares the player for the Opening of AQ quest chain that does involve Eranikus once again.",
+				description = [[~L.THIS_QUEST_CHAIN_SEEMS_TO_BE_AN_INCOMPLETE_DESCRIPTION]],
 				sourceQuest = 3374,	-- The Essence of Eranikus [Part 2]
 				qg = 5353,	-- Itharius
 				coord = { 13.7, 71.7, SWAMP_OF_SORROWS },
@@ -237,7 +527,7 @@ instanceroot(237, {	-- The Temple of Atal'hakkar
 							{ "i", 6288 },	-- Atal'ai Tablet
 							{ "o", 37099 },	-- Atal'ai Tablet
 						},
-						description = "Scattered around the inside and outside of the instance.",
+						description = [[~L.SCATTERED_AROUND_THE_INSIDE_AND_OUTSIDE_OF_THE_DESCRIPTION]],
 					}),
 					i(1490),	-- Guardian Talisman
 				},
@@ -272,7 +562,7 @@ instanceroot(237, {	-- The Temple of Atal'hakkar
 				},
 			})),
 			q(3373, {	-- The Essence of Eranikus
-				description = "Interact with the Essence Font located in the back corner of the room after you defeat Eranikus to turn in this quest and loot the Essence of Eranikus.",
+				description = [[~L.INTERACT_WITH_THE_ESSENCE_FONT_LOCATED_IN_THE_DESCRIPTION]],
 				provider = { "o", 148512 },	-- Essence Font
 				qs = 10454,	-- Essence of Eranikus (QS!)
 				lvl = 48,
@@ -281,7 +571,7 @@ instanceroot(237, {	-- The Temple of Atal'hakkar
 				},
 			}),
 			q(3374, {	-- The Essence of Eranikus [Part 2]
-				description = "You get the Oathstone by talking to Itharius, at the cave in the SW part of Swamp of Sorrows. You must have the Chained Essence first.",
+				description = [[~L.YOU_GET_THE_OATHSTONE_BY_TALKING_TO_ITHARIUS_DESCRIPTION]],
 				sourceQuest = 3373,	-- The Essence of Eranikus
 				qg = 5353,	-- Itharius
 				provider = { "i", 10589 },	-- Oathstone of Ysera's Dragonflight
@@ -405,7 +695,7 @@ instanceroot(237, {	-- The Temple of Atal'hakkar
 			},
 		}),
 		o(148832, {	-- Atal'ai Statue
-			description = "Go to the Pit of Refuse.\n\nClear all of the trash as you travel around the circular platform. You'll notice balconies that dip out and overlook the center of the pit. Essentially, once it's all cleared, each of your party members should spread out and be assigned to a balcony with an Atal'ai Shrine. The shrines must be clicked in a specific order:\n\n    South (Bottom)\n    North (Top)\n    Southwest (Bottom Left)\n    Southeast (Bottom Right)\n    Northwest (Top Left)\n    Northeast (Top Right)\n\nOnce a statue has been clicked in the correct sequence, it'll turn green. If not, the person attempting to activate will gain a curse.",
+			description = [[~L.GO_TO_THE_PIT_OF_REFUSE_CLEAR_ALL_DESCRIPTION]],
 			groups = {
 				q(3447, {	-- Secret of the Circle
 					sourceQuest = 3444,	-- The Stone Circle
@@ -422,7 +712,7 @@ instanceroot(237, {	-- The Temple of Atal'hakkar
 					},
 				}),
 				n(8580, {	-- Atal'alarion
-					description = "Summoned by activating the Atal'ai Statues in the proper order.",
+					description = [[~L.SUMMONED_BY_ACTIVATING_THE_ATALAI_STATUES_IN_THE_DESCRIPTION]],
 					groups = {
 						i(22444),	-- Putrid Vine
 						i(10799),	-- Headspike
@@ -455,8 +745,7 @@ instanceroot(237, {	-- The Temple of Atal'hakkar
 				8443,	-- Avatar of Hakkar
 				8440,	-- Shade of Hakkar
 			},
-			description =
-				"Requires the use of the Egg of Hakkar or Yeh'kinya's Scroll to summon.\n\nOnce you start the fight, the room will fill with a variety of creatures. You need to kill the 4 Wind Serpents that appear, and loot the blood off of them, and use it to douse one of the fires in each corner of the room.\n\nEvery time you douse a fire, a dragonkin will walk in and start channeling a spell on Hakkar. Do not let them complete this channel.\n\nThe boss spawns after all 4 flames are doused.",
+			description = [[~L.REQUIRES_THE_USE_OF_THE_EGG_OF_HAKKAR_DESCRIPTION]],
 			cost = {
 				{ "i", 10465, 1 },	-- Egg of Hakkar
 				{ "i", 10818, 1 },	-- Yeh'kinya's Scroll
@@ -484,7 +773,7 @@ instanceroot(237, {	-- The Temple of Atal'hakkar
 			i(10807),	-- Kilt of the Atal'ai Prophet
 		}),
 		e(459, {	-- Wardens of the Dream
-			description = "These four dragons come in pairs. You can tank them away from each other if you pull the one that's behind the other one and get really lucky.",
+			description = [[~L.THESE_FOUR_DRAGONS_COME_IN_PAIRS_YOU_CAN_DESCRIPTION]],
 			crs = {
 				5721,	-- Dreamscythe
 				5722,	-- Hazzas
@@ -518,7 +807,7 @@ instanceroot(237, {	-- The Temple of Atal'hakkar
 		}),
 		})),
 		applyclassicphase(SOD_PHASE_THREE, d(DIFFICULTY.SOD.PLAYER20, {
-			description = "This instance was converted from a normal difficulty dungeon into a 20-player raid instance.",
+			description = THIS_INSTANCE_WAS_CONVERTED_FROM_A_NORMAL_DIFFICULTY_8AC1E_DESCRIPTION,
 			timeline = { ADDED_1_15_2 },
 			lvl = 50,
 			groups = {
@@ -758,7 +1047,7 @@ instanceroot(237, {	-- The Temple of Atal'hakkar
 									{ "i", 6288 },	-- Atal'ai Tablet
 									{ "o", 37099 },	-- Atal'ai Tablet
 								},
-								description = "Scattered around the inside and outside of the instance.",
+								description = [[~L.SCATTERED_AROUND_THE_INSIDE_AND_OUTSIDE_OF_THE_DESCRIPTION]],
 							}),
 							i(1490),	-- Guardian Talisman
 						},
@@ -893,7 +1182,7 @@ instanceroot(237, {	-- The Temple of Atal'hakkar
 						},
 					}),
 					q(82102, {	-- The Essence of Eranikus
-						description = "Interact with the Essence Font located in the back corner of the room after you defeat Eranikus to turn in this quest and loot the Essence of Eranikus.",
+						description = [[~L.INTERACT_WITH_THE_ESSENCE_FONT_LOCATED_IN_THE_DESCRIPTION]],
 						provider = { "o", 148512 },	-- Essence Font
 						qs = 221475,	-- Essence of Eranikus (QS!)
 						lvl = 50,
@@ -1053,10 +1342,10 @@ instanceroot(237, {	-- The Temple of Atal'hakkar
 					}),
 				}),
 				n(222290, {	-- Unfortunate Adventurer
-					description = "RIP Guzu <Demon>.\n\nGo watch 'The Fall of Guzu' by Hurricane on YouTube for context!",
+					description = RIP_GUZU_DEMON_GO_WATCH_THE_FALL_OF_DESCRIPTION,
 				}),
 				n(218624, {	-- Atal'alarion <Guardian of the Idol>
-					description = "Atal'alarion has three main abilities.\n\nThe primary danger on this boss is the Pillars of Might stacking 5% damage buff. To remove this, use his Demolishing Smash to get knocked back into the pillars from Pillars of Might. The player bodies will then destroy the pillars and reduce the stacking damage buff. Spreading out around the boss helps to minimize the total movement required to destroy every pillar.",
+					description = ATALALARION_HAS_THREE_MAIN_ABILITIES_THE_PRIMARY_DANGER_DESCRIPTION,
 					groups = {
 						i(220567),	-- Bloodied Headspike
 						i(220580),	-- Madness of the Avatar
@@ -1074,7 +1363,7 @@ instanceroot(237, {	-- The Temple of Atal'hakkar
 					},
 				}),
 				n(218819, {	-- Festering Rotslime
-					description = "Kite the boss through the corridor.\n\nPlayers should focus on continuously moving between Gunk casts to avoid the poison pools. Gunk must be cleansed ASAP.\n\nThe boss will gain speed from Slime Time throughout the fight, to stop this: kill the Atal'ai Slab, Atal'ai Mask, Atal'ai Candle, and Atal'ai Drum objects which are located along the corridor. Ideally, have the melee focus on this to avoid getting Devoured themselves.",
+					description = KITE_THE_BOSS_THROUGH_THE_CORRIDOR_PLAYERS_SHOULD_DESCRIPTION,
 					groups = {
 						i(220569),	-- Blistering Ragehammer
 						i(220571),	-- Stinging Longbow
@@ -1093,10 +1382,10 @@ instanceroot(237, {	-- The Temple of Atal'hakkar
 					},
 				}),
 				n(ATALAI_DEFENDERS, {
-					description = "The Atal'ai Defenders are the third boss encounter in The Temple of Atal'Hakkar.\n\nGasher & Mijan's abilities are the most threatening.\n\nOnce killed, each boss will respawn as an undead. Do not attack them, instead use Shackle Undead and Freezing Trap to CC them.",
+					description = THE_ATALAI_DEFENDERS_ARE_THE_THIRD_BOSS_ENCOUNTER_DESCRIPTION,
 					groups = {
 						n(221637, {	-- Gasher
-							description = "|cffff0000Fervor|r can cause him to deal a lot of damage, focus him down fast; if needed, the tank can run away from Gasher while still in range of casters to minimize the damage taken if Gasher gets high stacks.\n\nSpinning Axes - Spawns spinning axes around him, this deals minor cleave damage.",
+							description = FERVOR_CAN_CAUSE_HIM_TO_DEAL_A_LOT_DESCRIPTION,
 							groups = {
 								i(220674),	-- Debased Stealthblade
 								i(220591),	-- Mijan's Restorative Rod
@@ -1115,25 +1404,25 @@ instanceroot(237, {	-- The Temple of Atal'hakkar
 							},
 						}),
 						n(218922, {	-- Hukku
-							description = "Curse of Blood - Dispellable curse which increases a player's damage taken. This can be interrupted.",
+							description = CURSE_OF_BLOOD_DISPELLABLE_CURSE_WHICH_INCREASES_A_DESCRIPTION,
 						}),
 						n(221638, {	-- Loro
-							description = "Demoralizing Shout - Interruptable AoE debuff which reduces player's attack power by 40.",
+							description = DEMORALIZING_SHOUT_INTERRUPTABLE_AOE_DEBUFF_WHICH_REDUCES_PLAYER_DESCRIPTION,
 						}),
 						n(218868, {	-- Mijan
-							description = "|cffff0000Mijan's Atal'ai Serpent Totems|r should be interrupted and killed asap in order to minimize damage taken. These can deal a fair bit of damage if they happen to focus the same player.\n\nRenew - Interruptable self heal ability, make sure to have someone focused on kicking this to increase kill time.\n\nThorns - Dispellable self thorns buff, should be removed to minimize melee players' damage taken.",
+							description = MIJANS_ATALAI_SERPENT_TOTEMS_SHOULD_BE_INTERRUPTED_AND_DESCRIPTION,
 						}),
 						n(221639, {	-- Zolo
-							description = "Chain lightning increases damage which each subsequent hit, this can be interrupted.",
+							description = CHAIN_LIGHTNING_INCREASES_DAMAGE_WHICH_EACH_SUBSEQUENT_HIT_DESCRIPTION,
 						}),
 						n(221640, {	-- Zul'Lor
-							description = "Frailty - Reduces all attributes of nearby enemies by 10 for 1 min. Can be dispelled.",
+							description = FRAILTY_REDUCES_ALL_ATTRIBUTES_OF_NEARBY_ENEMIES_BY_DESCRIPTION,
 						}),
 					},
 				}),
 				n(220833, {	-- Dreamscythe
 					provider = { "n", 220864 },	-- Weaver
-					description = "The bosses cast Acid Breath, so you should two tank this fight. DPS Dreamscythe to 80% and Weaver to 60%. Avoid facing either boss into the raid.\n\nFor positioning, you really want to avoid getting knocked back into both the outside poison pool which surrounds the boss arena, as well as the middle pit which will cause you to die from fall damage by either of the wing buffet abilities. To avoid the pit you should either stand next to it so that you get knocked back parallel to it; or stand right against it to get knocked over to the opposite side of it. Doing either, depending on what's easier for you at that moment, will gain you uptime on casting.\n\nIdeally, have all of the damage dealers focusing a single boss as the bosses share health pools. This way you'll be focusing a fully debuffed target.",
+					description = THE_BOSSES_CAST_ACID_BREATH_SO_YOU_SHOULD_DESCRIPTION,
 					groups = {
 						i(220584),	-- Flamebreath Blade
 						i(220587),	-- Sacrificial Dream Dagger
@@ -1152,7 +1441,7 @@ instanceroot(237, {	-- The Temple of Atal'hakkar
 				}),
 				n(218721, {	-- Jammal'an the Prophet
 					provider = { "n", 218718 },	-- Ogom the Wretched
-					description = "This fight has two different versions which rotate every week.\n\nOne where Ogom the Wretched dies first, making Jammal'an the Prophet the main boss.\n Mass Penance is a spoopy mechanic.\n\nThe other where Jammal'an the Prophet dies first, making Ogom the Wretched the main boss.\n Avoid Consecration.",
+					description = THIS_FIGHT_HAS_TWO_DIFFERENT_VERSIONS_WHICH_ROTATE_DESCRIPTION,
 					groups = {
 						i(220576),	-- Axe of the Atal'ai Executioner
 						i(220575),	-- Eater of the Damned
@@ -1172,7 +1461,7 @@ instanceroot(237, {	-- The Temple of Atal'hakkar
 				}),
 				n(221943, {	-- Hazzas
 					provider = { "n", 221942 },	-- Morphaz
-					description = "Keep the boss stationary to avoid the frontal Corrupted Breath and Backfire from the tail. Tanks swap every 2-3 stacks. Big heals for Dreamer's Lament ability!\n\nAt 80%, Hazzas will cast Animate Flame which will summon elementals. Stack & nuke them. They also drop fire on the floor. You can use the fire to avoid being sent downstairs to Morphaz during Lucid Dreaming.\n\nAt 30%, Hazzas will cast Lucid Dreaming again and then begin casting Eternal Slumber. You must bear the damage check and the cast will be canceled.\n\nDodge Falling Rocks.",
+					description = KEEP_THE_BOSS_STATIONARY_TO_AVOID_THE_FRONTAL_DESCRIPTION,
 					groups = {
 						i(220596),	-- Ancient Divining Rod
 						i(220965),	-- Scalebane Greataxe
@@ -1192,7 +1481,7 @@ instanceroot(237, {	-- The Temple of Atal'hakkar
 					},
 				}),
 				n(218571, {	-- Shade of Eranikus
-					description = "The boss casts Corrosive Breath and has a tail sweep. Tanks should swap after each breath.\n\nDispel Lethargic Poison. Interrupt Bellowing Roar!\n\nWhen the boss casts Deep Slumber, you'll want everyone to stack close to the boss so that when the boss casts Waking Nightmare, everyone can jump into the pool and get afflicted and then move out asap to avoid getting CC'd again.\n\nAt 70%, the boss will summon two Lumbering Dreamwalkers. Kill them and interrupt their Deep Slumber casts. Kill any whelplings that spawn.\n\nAt 40%, he'll repeat this and then summon two Nightmare Scalebanes. These cast Acid Rain that can be interrupted, so the raid should spread out to avoid this.",
+					description = THE_BOSS_CASTS_CORROSIVE_BREATH_AND_HAS_A_DESCRIPTION,
 					groups = {
 						i(221475),	-- Essence of Eranikus
 						i(220585),	-- Degraded Dire Nail
@@ -1211,7 +1500,7 @@ instanceroot(237, {	-- The Temple of Atal'hakkar
 					},
 				}),
 				n(221394, {	-- Avatar of Hakkar
-					description = "Have all the ranged stacked and then kill the four Atal'ai Ritualists.\n\nOnce Hakkari Bloodkeeper casts Bubbling Blood, move out of it. He'll occasionally cast Spirit Chains, move out of the group before getting dispelled. (it will spread otherwise) Frightsome Howl should be dispelled immediately.\n\nAfter 33 seconds the Bloodkeeper will resurrect Hakkar and pass on some of the damage dealt to him during that time.\n\nDecurse Curse of Tongues, and dispel the Insanity mind control that'll happen once in a while.\n\nThe boss will occasionally cast Corrupted Blood, afflicted players should move out of the raid as fast as they can, and move to the front of the boss (away from the tank) to then get hit by Drain Blood. This will dispel the debuff. Move back afterwards and then kill the boss.",
+					description = HAVE_ALL_THE_RANGED_STACKED_AND_THEN_KILL_DESCRIPTION,
 					groups = {
 						i(221346),	-- Scapula of the Fallen Avatar (A)
 						i(221363),	-- Scapula of the Fallen Avatar (H)

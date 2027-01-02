@@ -2,6 +2,26 @@
 --      E X P A N S I O N   F E A T U R E S    M O D U L E       --
 -------------------------------------------------------------------
 
+-- Descriptions used by this file.
+local PATS_ALONG_THE_ROAD_BETWEEN_THE_CROSSROADS_AND_DESCRIPTION = createLocalizationString({
+	readable = "Pats along the road between The Crossroads and Ratchet.",
+	constant = "PATS_ALONG_THE_ROAD_BETWEEN_THE_CROSSROADS_AND_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Pats along the road between The Crossroads and Ratchet.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在十字路口与棘齿城之间的道路上巡逻。",
+		-- TODO: tw = "",
+	},
+});
+
 root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 	n(ISLAND_EXPEDITIONS, {
 		n(AZERITE_ESSENCES, {
@@ -222,7 +242,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 				coord = { 47.8, 68.8, BURNING_STEPPES },	-- TODO: Verify map/npc id
 			}),
 			q(53172, {	-- Venture Co. Business Plan
-				description = "Pats along the road between The Crossroads and Ratchet.",
+				description = PATS_ALONG_THE_ROAD_BETWEEN_THE_CROSSROADS_AND_DESCRIPTION,
 				provider = { "n", 3658 },	-- Lizzarik
 				qs = 163479,	-- Venture Co. Business Plan (QS!)
 				coords = {

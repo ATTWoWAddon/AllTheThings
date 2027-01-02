@@ -151,7 +151,7 @@ instanceroot(230, {	-- Dire Maul
 		}),
 		n(QUESTS, {
 			q(1193, {	-- A Broken Trap
-				description = "Use the items on the Broken Trap to trap Guard Slip'kik. It takes a few seconds to finish fixing the trap.\n\nYou must activate this trap in order to do the Tribute Run.",
+				description = [[~L.USE_THE_ITEMS_ON_THE_BROKEN_TRAP_TO_DESCRIPTION]],
 				provider = { "o", 179485 },	-- Broken Trap
 				maps = GORDOK_COMMONS_MAPS,
 				repeatable = true,
@@ -166,7 +166,7 @@ instanceroot(230, {	-- Dire Maul
 				},
 			}),
 			q(27118, {	-- A Broken Trap
-				description = "You must trap Guard Slip'kik in order to qualify for the full Tribute loot table.",
+				description = [[~L.YOU_MUST_TRAP_GUARD_SLIPKIK_IN_ORDER_TO_DESCRIPTION]],
 				provider = { "o", 179485 },	-- Broken Trap
 				maps = GORDOK_COMMONS_MAPS,
 				repeatable = true,
@@ -175,7 +175,7 @@ instanceroot(230, {	-- Dire Maul
 			q(5527, {	-- A Reliquary of Purity
 				qg = 11801,	-- Rabine Saturna
 				coord = { 51.7, 45.1, MAP.MOONGLADE },
-				description = "The character must first visit Dire Maul, so that the Moonglade NPC will offer a conversation that unlocks the quest.",
+				description = [[~L.THE_CHARACTER_MUST_FIRST_VISIT_DIRE_MAUL_SO_DESCRIPTION]],
 				maps = { MAP.SILITHUS },
 				lvl = 56,
 				groups = {
@@ -327,7 +327,7 @@ instanceroot(230, {	-- Dire Maul
 				lvl = 54,
 			}),
 			q(5525, {	-- Free Knot!
-				description = "Freeing him gets you access to his Cache.\n\nNOTE: Do not free him until after you have finished your Tribute Run!",
+				description = [[~L.FREEING_HIM_GETS_YOU_ACCESS_TO_HIS_CACHE_DESCRIPTION]],
 				qg = 14338,	-- Knot Thimblejack
 				maps = GORDOK_COMMONS_MAPS,
 				lvl = 54,
@@ -338,7 +338,7 @@ instanceroot(230, {	-- Dire Maul
 				},
 			}),
 			q(7429, {	-- Free Knot! (Repeatable)
-				description = "Freeing him gets you access to his Cache.\n\nNOTE: Do not free him until after you have finished your Tribute Run!",
+				description = [[~L.FREEING_HIM_GETS_YOU_ACCESS_TO_HIS_CACHE_DESCRIPTION]],
 				sourceQuest = 5525,	-- Free Knot!
 				qg = 14338,	-- Knot Thimblejack
 				maxReputation = { FACTION_STEAMWHEEDLE_CARTEL, EXALTED },
@@ -615,7 +615,7 @@ instanceroot(230, {	-- Dire Maul
 					}),
 					--]]
 					i(18258, {	-- Gordok Ogre Suit
-						description = "Before using this, clear the trash before Captain Kromcrush. Tell your group to stay back while you talk to Kromcrush with this disguise on. If they aggro him, your group will fail the Tribute Run.",
+						description = [[~L.BEFORE_USING_THIS_CLEAR_THE_TRASH_BEFORE_CAPTAIN_DESCRIPTION]],
 					}),
 				},
 			}),
@@ -643,7 +643,7 @@ instanceroot(230, {	-- Dire Maul
 				},
 			}),
 			q(5528, {	-- The Gordok Taste Test
-				description = "With Stomper Kreeg left alive, kill |cFFFFD700King Gordok|r to become king, and then return to the courtyard.\n\nHe sells these items after you have completed the quest and if you are Friendly with him.",
+				description = [[~L.WITH_STOMPER_KREEG_LEFT_ALIVE_KILL_KING_GORDOK_DESCRIPTION]],
 				qg = 14322,	-- Stomper Kreeg <The Drunk>
 				maps = GORDOK_COMMONS_MAPS,
 				lvl = 56,
@@ -698,7 +698,7 @@ instanceroot(230, {	-- Dire Maul
 				},
 			}),
 			q(7703, {	-- Unfinished Gordok Business
-				description = "Kill |cFFFFD700King Gordok|r, and then return to the courtyard.",
+				description = [[~L.KILL_KING_GORDOK_AND_THEN_RETURN_TO_THE_DESCRIPTION]],
 				qg = 14325,	-- Captain Kromcrush
 				maps = merge(WARPWOOD_QUARTER_MAPS, GORDOK_COMMONS_MAPS, CAPITAL_GARDENS_MAPS),
 				lvl = 60,
@@ -749,7 +749,7 @@ instanceroot(230, {	-- Dire Maul
 		}),
 		n(COMMON_BOSS_DROPS, {
 			provider = { "o", 179547 },	-- A Dusty Tome
-			description = "The following items can drop from any boss in Dire Maul and also from Dusty Tomes on the ground.",
+			description = [[~L.THE_FOLLOWING_ITEMS_CAN_DROP_FROM_ANY_BOSS_DESCRIPTION]],
 			maps = ALL_DIREMAUL_MAPS,
 			groups = {
 				i(18357),	-- Codex of Defense
@@ -769,7 +769,7 @@ instanceroot(230, {	-- Dire Maul
 			groups = {
 				i(18365, {	-- A Thoroughly Read Copy of "Nat Pagle's Guide to Extreme Anglin'."
 					lore = "This item is utterly worthless, however there was a rumor that this item could be used to obtain the original Ashbringer via fishing.",
-					description = "This can be found in various places throughout all the wings of Dire Maul.\n\n North: Southwest corner of Guard Fengus's courtyard or next to King Gordok and Cho'Rush the Observer.\n\n East: Eastern wall of the garden, the ledge above the garden, next to Lethtendris, or next to Alzzin the Wildshaper.\n\n West: By the southern generator in Immol'thar's room.",
+					description = [[~L.THIS_CAN_BE_FOUND_IN_VARIOUS_PLACES_THROUGHOUT_DESCRIPTION]],
 				}),
 			},
 		}),
@@ -831,10 +831,10 @@ instanceroot(230, {	-- Dire Maul
 					}),
 				}),
 				n(14354, {	-- Pusillin
-					description = "Talk to him and then chase him. Eventually he will go up a ramp and become killable.",
+					description = [[~L.TALK_TO_HIM_AND_THEN_CHASE_HIM_EVENTUALLY_DESCRIPTION]],
 					groups = {
 						i(18249, {	-- Crescent Key
-							description = "This key is required to enter the Gordok Commons and Capital Gardens.",
+							description = [[~L.THIS_KEY_IS_REQUIRED_TO_ENTER_THE_GORDOK_DESCRIPTION]],
 						}),
 						i(18267),	-- Recipe: Runn Tum Tuber Surprise (RECIPE!)
 						i(18261),	-- Book of Incantations
@@ -891,10 +891,10 @@ instanceroot(230, {	-- Dire Maul
 					},
 				}),
 				n(11491, {	-- Old Ironbark
-					description = "Talk to him for him to break down the door.",
+					description = [[~L.TALK_TO_HIM_FOR_HIM_TO_BREAK_DOWN_DESCRIPTION]],
 				}),
 				n(16097, {	-- Isalien
-					description = "This boss can be summoned using items from the |cff3399ff(Dungeon Set 2 questline)|r.\nSummon Location: Alzzin the Wildshaper's room.",
+					description = [[~L.THIS_BOSS_CAN_BE_SUMMONED_USING_ITEMS_FROM_DESCRIPTION]],
 					cost = {{ "i", 22050, 1 }},	-- Brazier of Beckoning [Isalien]
 					attunement = { { "i", 22057 } },	-- Brazier of Invocation
 					groups = {
@@ -918,7 +918,7 @@ instanceroot(230, {	-- Dire Maul
 					creatureID = 11492,
 					groups = {
 						i(18501, {	-- Felvine Shard
-							description = "Spawns under the vines near the last boss in Dire Maul East.",
+							description = [[~L.SPAWNS_UNDER_THE_VINES_NEAR_THE_LAST_BOSS_DESCRIPTION]],
 							provider = { "o", 179559 },	-- Felvine Shard
 						}),
 						i(18321),	-- Energetic Rod
@@ -942,7 +942,7 @@ instanceroot(230, {	-- Dire Maul
 			groups = {
 				n(ZONE_DROPS, {
 					i(18250, {	-- Gordok Shackle Key
-						description = "NOTE: Do NOT Free Knot if you are doing a Tribute Run. He runs away.",
+						description = [[~L.NOTE_DO_NOT_FREE_KNOT_IF_YOU_ARE_DESCRIPTION]],
 						crs = {
 							14325,	-- Captain Kromcrush
 							14321,	-- Guard Fengus
@@ -958,7 +958,7 @@ instanceroot(230, {	-- Dire Maul
 					}),
 				}),
 				n(COMMON_BOSS_DROPS, {
-					description = "The following items can drop from any of the guards.",
+					description = [[~L.THE_FOLLOWING_ITEMS_CAN_DROP_FROM_ANY_OF_DESCRIPTION]],
 					crs = {
 						14326,	-- Guard Mol'dar
 						14321,	-- Guard Fengus
@@ -977,7 +977,7 @@ instanceroot(230, {	-- Dire Maul
 				}),
 				e(411, {	-- Guard Mol'dar
 					creatureID = 14326,
-					description = "If you do not have a way to open the inner door, you can kill him for the Inner Door Key.\n\nDoing so will invalidate your Tribute Run.",
+					description = [[~L.IF_YOU_DO_NOT_HAVE_A_WAY_TO_DESCRIPTION]],
 					groups = {
 						i(18268),	-- Gordok Inner Door Key
 						i(18493),	-- Bulky Iron Spaulders
@@ -992,7 +992,7 @@ instanceroot(230, {	-- Dire Maul
 					groups = {
 						i(18425),	-- Kreeg's Mug
 						n(VENDORS, {
-							description = "After becoming the king, you can come back to Kreeg to buy some drinks.",
+							description = [[~L.AFTER_BECOMING_THE_KING_YOU_CAN_COME_BACK_DESCRIPTION]],
 							groups = {
 								i(18287),	-- Evermurky
 								i(18269),	-- Gordok Green Grog
@@ -1004,7 +1004,7 @@ instanceroot(230, {	-- Dire Maul
 				}),
 				e(413, {	-- Guard Fengus
 					creatureID = 14321,
-					description = "Avoid him and loot his chest for a key to open the door.",
+					description = [[~L.AVOID_HIM_AND_LOOT_HIS_CHEST_FOR_A_DESCRIPTION]],
 					groups = {
 						i(18266, {	-- Gordok Courtyard Key
 							provider = { "o", 179516 },	-- Fengus's Chest
@@ -1040,14 +1040,14 @@ instanceroot(230, {	-- Dire Maul
 					},
 				}),
 				o(179499, {	-- Ogre Tannin Basket
-					description = "Beware! Looting the Ogre Tannin will cause a Gordok Bushwacker to spawn. Quote is homage to the movie The Silence of the Lambs.\n\n'NO! It puts the tannin in the basket, or it gets the mallet again!'",
+					description = [[~L.BEWARE_LOOTING_THE_OGRE_TANNIN_WILL_CAUSE_A_DESCRIPTION]],
 					groups = {
 						i(18240),	-- Ogre Tannin
 					},
 				}),
 				e(415, {	-- Captain Kromcrush
 					creatureID = 14325,
-					description = "In order to get to this boss, you must use the Inner Door Key or have an engineer open the door using a Seaforium Charge.\n\nUse the Gordok Ogre Suit to skip him. (talk to him)",
+					description = [[~L.IN_ORDER_TO_GET_TO_THIS_BOSS_YOU_DESCRIPTION]],
 					cost = {
 						{ "i", 18268, 1 },	-- Gordok Inner Door Key
 						{ "i", 18258, 1 },	-- Gordok Ogre Suit
@@ -1084,7 +1084,7 @@ instanceroot(230, {	-- Dire Maul
 					},
 				}),
 				o(179564, {	-- Gordok Tribute Chest
-					description = "Speak with Mizzle after killing |cFFFFD700King Gordok|r to spawn the Tribute Chest.\n\nA full Tribute Run (5 items) requires leaving all bosses alive except King Gordok, and also requires activating the Frost Trap & fooling Kromcrush with the Ogre Suit, granted by the Goblin near the trap.",
+					description = [[~L.SPEAK_WITH_MIZZLE_AFTER_KILLING_KING_GORDOK_TO_DESCRIPTION]],
 					provider = { "n", 14353 },	-- Mizzle the Crafty
 					modelScale = 3,
 					groups = {
@@ -1255,7 +1255,7 @@ instanceroot(230, {	-- Dire Maul
 					},
 				}),
 				n(14506, {	-- Lord Hel'nurath
-					description = "|cff3399ffSTEP 1:|r Find a Warlock that is on or has completed Dreadsteed of Xoroth.\n|cff3399ffSTEP 2:|r Warlock buys Xorothian Glyphs, Black Lodestone & J'eevee's Jar from Gorzeeki Wildeyes. (Burning Steppes - 12.4, 31.6)\n|cff3399ffSTEP 3:|r Kill Immol'thar.\n|cff3399ffSTEP 4:|r Warlock uses J'eevee's Jar while standing on platform summoning Wheel of the Black March, Doomsday Candle, & Bell of Dethmoora.\n|cff3399ffSTEP 5:|r Kill stuff & use Black Lodestone to keep 3 artifacts active, this requires soul shards to do.\n|cff3399ffSTEP 6:|r Once creatures stop spawning, use Xorothian Glyphs to summon the dreadsteed.\n|cff3399ffSTEP 7:|r Kill Lord Hel'nurath & collect loot.",
+					description = [[~L.STEP_FIND_A_WARLOCK_THAT_IS_ON_OR_DESCRIPTION]],
 					sourceQuest = 7631,	-- Dreadsteed of Xoroth
 					cost = {
 						{ "i", 18670, 1 },	-- Xorothian Glyphs
@@ -1270,10 +1270,10 @@ instanceroot(230, {	-- Dire Maul
 					},
 				}),
 				n(16032, {	-- Falrin Treeshaper <House of Shen'dralar>
-					description = "Found in the Dire Maul Library.",
+					description = [[~L.FOUND_IN_THE_DIRE_MAUL_LIBRARY_DESCRIPTION]],
 					groups = {
 						n(SPECIAL, {
-							description = "Available if a specific Quest (9015) has been completed.",
+							description = [[~L.AVAILABLE_IF_A_SPECIFIC_QUEST_HAS_BEEN_COMPLETED_DESCRIPTION]],
 							sourceQuest = 9015,	-- The Challenge
 							groups = {
 								i(21986),	-- Banner of Provocation
@@ -1285,7 +1285,7 @@ instanceroot(230, {	-- Dire Maul
 					creatureID = 11486,
 					groups = {
 						i(18336, {	-- Gauntlet of Gordok Might
-							description = "In the corner of the room that the Prince is in, next to the bookshelves, there is a small chest on the ground that contains the gauntlet. You must kill the Prince in order for the chest to be interactable.",
+							description = [[~L.IN_THE_CORNER_OF_THE_ROOM_THAT_THE_DESCRIPTION]],
 							provider = { "o", 179545 },	-- The Prince's Chest
 						}),
 						i(18375),	-- Bracers of the Eclipse

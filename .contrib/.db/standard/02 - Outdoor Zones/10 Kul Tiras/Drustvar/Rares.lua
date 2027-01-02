@@ -2,6 +2,44 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local INTERACT_WITH_OBVIOUSLY_SAFE_CHEST_TO_SPAWN_THIS_DESCRIPTION = createLocalizationString({
+	readable = "Interact with \"Obviously Safe Chest\" to spawn this mob.",
+	constant = "INTERACT_WITH_OBVIOUSLY_SAFE_CHEST_TO_SPAWN_THIS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Interact with \"Obviously Safe Chest\" to spawn this mob.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "与“显然很安全的宝箱”互动，以刷新此怪物。",
+		-- TODO: tw = "",
+	},
+});
+local KILLING_IDEJ_THE_WISE_WILL_CAUSE_TAPTAF_TO_DESCRIPTION = createLocalizationString({
+	readable = "Killing Idej the Wise will cause Taptaf to spawn and give you the quest.",
+	constant = "KILLING_IDEJ_THE_WISE_WILL_CAUSE_TAPTAF_TO_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Killing Idej the Wise will cause Taptaf to spawn and give you the quest.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "击杀睿智的迪爵后，会刷新帕菲并给予你任务。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(KUL_TIRAS, DRUSTVAR, {
 	timeline = { ADDED_8_0_1 },
 	groups = {
@@ -77,7 +115,7 @@ maproot(KUL_TIRAS, DRUSTVAR, {
 				},
 			}),
 			n(129805, {	-- Beshol
-				description = "Interact with \"Obviously Safe Chest\" to spawn this mob.",
+				description = INTERACT_WITH_OBVIOUSLY_SAFE_CHEST_TO_SPAWN_THIS_DESCRIPTION,
 				provider = { "o", 278432 },	-- Obviously Safe Chest
 				questID = 49481,
 				coord = { 50.61, 30.01, DRUSTVAR },
@@ -275,7 +313,7 @@ maproot(KUL_TIRAS, DRUSTVAR, {
 				coord = { 65.0, 83.2, DRUSTVAR },
 				groups = {
 					q(52061, {	-- Taptaf the Pig!
-						description = "Killing Idej the Wise will cause Taptaf to spawn and give you the quest.",
+						description = KILLING_IDEJ_THE_WISE_WILL_CAUSE_TAPTAF_TO_DESCRIPTION,
 						provider = { "n", 139380 },	-- Taptaf
 						coord = { 65.0, 83.2, DRUSTVAR },
 						groups = {

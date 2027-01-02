@@ -1,3 +1,131 @@
+-- Descriptions used by this file.
+local THIS_PET_HAS_VERY_FEW_SPAWN_POINTS_AND_DESCRIPTION = createLocalizationString({
+	readable = "This pet has very few spawn points and may be easier to find as a second pet, but is so...",
+	constant = "THIS_PET_HAS_VERY_FEW_SPAWN_POINTS_AND_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This pet has very few spawn points and may be easier to find as a second pet, but is sometimes around Gadgetzan. 'Rare' kittens are not easy to come across.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "这种宠物的刷新点极少，作为第二只宠物可能更容易找到，但有时会在加基森附近出没。“稀有”小猫并不常见。",
+		-- TODO: tw = "",
+	},
+});
+local MOST_COMMONLY_FOUND_ON_BEACHES_OR_NEAR_THE_DESCRIPTION = createLocalizationString({
+	readable = "Most commonly found on beaches or near the ocean.",
+	constant = "MOST_COMMONLY_FOUND_ON_BEACHES_OR_NEAR_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Most commonly found on beaches or near the ocean.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "最常见于海滩或海洋附近。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_WILD_PET_CAN_BE_FOUND_IN_THE_DESCRIPTION = createLocalizationString({
+	readable = "This wild pet can be found in The Gaping Chasm and The Noxious Lair in Tanaris. It only...",
+	constant = "THIS_WILD_PET_CAN_BE_FOUND_IN_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This wild pet can be found in The Gaping Chasm and The Noxious Lair in Tanaris. It only spawns during sandstorms.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "这种野生宠物可在塔纳利斯的大裂口和剧毒巢穴找到。它只在沙尘暴期间刷新。",
+		-- TODO: tw = "",
+	},
+});
+local IF_CHEST_DISAPPEARS_FOR_YOU_GO_TO_ZIDORMI_DESCRIPTION = createLocalizationString({
+	readable = "If chest disappears for you, go to Zidormi in Uldum and ask her to return you back in t...",
+	constant = "IF_CHEST_DISAPPEARS_FOR_YOU_GO_TO_ZIDORMI_DESCRIPTION",
+	export = true,
+	text = {
+		en = "If chest disappears for you, go to Zidormi in Uldum and ask her to return you back in time.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "如果宝箱在你这里消失，请前往奥丹姆找希多尔米，请她把你送回过去。",
+		-- TODO: tw = "",
+	},
+});
+local THE_CAPTAINS_CHEST_IS_FOUND_IN_THE_CAPTAINS_62425_DESCRIPTION = createLocalizationString({
+	readable = "The Captain's Chest is found in the captains quarters in one of the two ships harboured...",
+	constant = "THE_CAPTAINS_CHEST_IS_FOUND_IN_THE_CAPTAINS_62425_DESCRIPTION",
+	export = true,
+	text = {
+		en = "The Captain's Chest is found in the captains quarters in one of the two ships harboured at Lost Rigger's Cove, and is one of two sources for Southsea Lamp. It only be opened by a Captain's Key, an uncommon item contained in Pirate's Footlockers, which are commonly found on Southsea Pirates and Southsea Swashbucklers within the enclosure at Lost Rigger's Cove.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "船长的箱子位于落帆海湾停泊的两艘船之一的船长室中，是南海之灯的两种来源之一。它只能用船长钥匙打开，这是一件优秀品质的物品，装在海盗的手提箱中，而海盗的手提箱常见于落帆海湾围栏内的南海海盗和南海亡命徒身上。",
+		-- TODO: tw = "",
+	},
+});
+local SOME_ITEMS_MAY_REQUIRE_YOU_TO_BUY_SPECIFIC_DESCRIPTION = createLocalizationString({
+	readable = "Some items may require you to buy specific class ensembles to unlock every item from th...",
+	constant = "SOME_ITEMS_MAY_REQUIRE_YOU_TO_BUY_SPECIFIC_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Some items may require you to buy specific class ensembles to unlock every item from the vendor. Shift Rightclick the item to see which ensemble.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "有些物品可能需要你购买特定的职业套装才能解锁商人的所有物品。按住Shift右键点击物品可查看需要哪套套装。",
+		-- TODO: tw = "",
+	},
+});
+local THE_PIRATES_FOOTLOCKER_IS_ONE_OF_TWO_SOURCES_DESCRIPTION = createLocalizationString({
+	readable = "The Pirate's Footlocker is one of two sources for Southsea Lamp, and is commonly found...",
+	constant = "THE_PIRATES_FOOTLOCKER_IS_ONE_OF_TWO_SOURCES_DESCRIPTION",
+	export = true,
+	text = {
+		en = "The Pirate's Footlocker is one of two sources for Southsea Lamp, and is commonly found on Southsea Pirates and Southsea Swashbucklers within the enclosure at Lost Rigger's Cove.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "海盗的手提箱是南海之灯的两种来源之一，常见于落帆海湾围栏内的南海海盗和南海亡命徒身上。",
+		-- TODO: tw = "",
+	},
+});
+
 ---------------------------------------------------
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
@@ -956,13 +1084,13 @@ maproot(KALIMDOR, TANARIS, {
 			groups = {
 				pet(430),	-- Gold Beetle (PET!)
 				pet(491, {	-- Sand Kitten (PET!)
-					description = "This pet has very few spawn points and may be easier to find as a second pet, but is sometimes around Gadgetzan. 'Rare' kittens are not easy to come across.",
+					description = THIS_PET_HAS_VERY_FEW_SPAWN_POINTS_AND_DESCRIPTION,
 				}),
 				pet(560, {	-- Sea Gull (PET!)
-					description = "Most commonly found on beaches or near the ocean.",
+					description = MOST_COMMONLY_FOUND_ON_BEACHES_OR_NEAR_THE_DESCRIPTION,
 				}),
 				pet(494, {	-- Silithid Hatchling (PET!)
-					description = "This wild pet can be found in The Gaping Chasm and The Noxious Lair in Tanaris. It only spawns during sandstorms.",
+					description = THIS_WILD_PET_CAN_BE_FOUND_IN_THE_DESCRIPTION,
 				}),
 				pet(492),	-- Stinkbug (PET!)
 				pet(432),	-- Stripe-Tailed Scorpid (PET!)
@@ -1691,7 +1819,7 @@ maproot(KALIMDOR, TANARIS, {
 				},
 			}),
 			q(351, {	-- Find OOX-17/TN!
-				description = "The item that starts this quest can be found as a zone drop in Tanaris or in Zul'Farrak.",
+				description = [[~L.THE_ITEM_THAT_STARTS_THIS_QUEST_CAN_BE_DESCRIPTION]],
 				qs = 8623,	-- OOX-17/TN Distress Beacon (QS!)
 				lvl = lvlsquish(43, 43, 15),
 			}),
@@ -2864,7 +2992,7 @@ maproot(KALIMDOR, TANARIS, {
 				},
 			}),
 			q(25566, {	-- The Secrets of Uldum (A)
-				description = "If chest disappears for you, go to Zidormi in Uldum and ask her to return you back in time.",
+				description = IF_CHEST_DISAPPEARS_FOR_YOU_GO_TO_ZIDORMI_DESCRIPTION,
 				sourceQuest = 25420,	-- Ancient Obstacles
 				qg = 40109,	-- Prospector Gunstan
 				coord = { 40.1, 77.0, TANARIS },
@@ -2872,7 +3000,7 @@ maproot(KALIMDOR, TANARIS, {
 				races = ALLIANCE_ONLY,
 			}),
 			q(25069, {	-- The Secrets of Uldum (H)
-				description = "If chest disappears for you, go to Zidormi in Uldum and ask her to return you back in time.",
+				description = IF_CHEST_DISAPPEARS_FOR_YOU_GO_TO_ZIDORMI_DESCRIPTION,
 				sourceQuest = 25017,	-- Ancient Obstacles
 				qg = 38922,	-- Examiner Andoren Dawnrise
 				coord = { 33.2, 77.0, TANARIS },
@@ -3495,11 +3623,10 @@ maproot(KALIMDOR, TANARIS, {
 		}),
 		n(TREASURES, {
 			o(142184, {	-- Captain's Chest
-				description =
 					-- #if AFTER CATA
-					"The Captain's Chest is found in the captains quarters in one of the two ships harboured at Lost Rigger's Cove, and is one of two sources for Southsea Lamp. It only be opened by a Captain's Key, an uncommon item contained in Pirate's Footlockers, which are commonly found on Southsea Pirates and Southsea Swashbucklers within the enclosure at Lost Rigger's Cove.",
+					description = THE_CAPTAINS_CHEST_IS_FOUND_IN_THE_CAPTAINS_62425_DESCRIPTION,
 					-- #else
-					"The Captain's Chest is found in the captains quarters in one of the two ships harboured at Lost Rigger's Cove, and is one of three sources for Southsea Lamp. It only be opened by a Captain's Key, an uncommon item contained in Pirate's Footlockers, which are commonly found on Southsea mobs around Lost Rigger's Cove.",
+					description = [[~L.THE_CAPTAINS_CHEST_IS_FOUND_IN_THE_CAPTAINS_DESCRIPTION]],
 					-- #endif
 				coords = {
 					{ 76.5, 45.8, TANARIS },
@@ -3564,7 +3691,7 @@ maproot(KALIMDOR, TANARIS, {
 			}),
 			n(40216, {	-- Blazzek the Biter <Vicious Gladiator>
 				coord = { 51.6, 28.0, TANARIS },
-				description = "Some items may require you to buy specific class ensembles to unlock every item from the vendor. Shift Rightclick the item to see which ensemble.",
+				description = SOME_ITEMS_MAY_REQUIRE_YOU_TO_BUY_SPECIFIC_DESCRIPTION,
 				sym = {{"sub", "pvp_gear_base", EXPANSION.CATA, SEASON_VICIOUS, PVP_GLADIATOR },{"merge"},{"pop"}},	-- Vicious Gladiator's Set
 			}),
 			-- #endif
@@ -3731,7 +3858,7 @@ maproot(KALIMDOR, TANARIS, {
 			}),
 			n(14743, {	-- Jhordy Lapforge <Engineer>
 				requireSkill = GNOMISH_ENGINEERING,
-				description = "Gnomish Engineers can speak to Jhordy to learn the recipe.",
+				description = [[~L.GNOMISH_ENGINEERS_CAN_SPEAK_TO_JHORDY_TO_LEARN_DESCRIPTION]],
 				coords = {
 					-- #if AFTER CATA
 					{ 52.2, 27.8, TANARIS },
@@ -3769,7 +3896,7 @@ maproot(KALIMDOR, TANARIS, {
 				coord = { 52.4, 28.3, TANARIS },
 				groups = {
 					n(SPECIAL, {
-						description = "Available if a specific Quest (8977/8978) has been completed.",
+						description = [[~L.AVAILABLE_IF_A_SPECIFIC_QUEST_HAS_BEEN_COMPLETED_5F337_DESCRIPTION]],
 						sourceQuests = {
 							8978,	-- Return to Mokvar
 							8977,	-- Return to Deliana
@@ -3801,7 +3928,7 @@ maproot(KALIMDOR, TANARIS, {
 			n(20278, {	-- Vixton Pinchwhistle <Bloodthirsty Gladiator>
 				coord = { 51.6, 28.0, TANARIS },
 				-- #if AFTER 7.3.5
-				description = "Some items may require you to buy specific class ensembles to unlock every item from the vendor. Shift Rightclick the item to see which ensemble.",
+				description = SOME_ITEMS_MAY_REQUIRE_YOU_TO_BUY_SPECIFIC_DESCRIPTION,
 				-- #endif
 				sym = {{"sub", "pvp_gear_base", EXPANSION.CATA, SEASON_VICIOUS, PVP_HONOR },{"merge"},{"pop"}},	-- Bloodthirsty Gladiator's Set
 			}),
@@ -3836,7 +3963,7 @@ maproot(KALIMDOR, TANARIS, {
 				-- #endif
 			}),
 			i(8623, {	-- OOX-17/TN Distress Beacon
-				description = "This item has a chance to drop from any creature in Tanaris and Zul'Farrak.",
+				description = [[~L.THIS_ITEM_HAS_A_CHANCE_TO_DROP_FROM_1B6E6_DESCRIPTION]],
 			}),
 			i(72028, {	-- Pattern: Tough Scorpid Boots (RECIPE!)
 				timeline = { ADDED_4_3_0 },
@@ -3911,7 +4038,7 @@ maproot(KALIMDOR, TANARIS, {
 			}),
 			i(9276, {	-- Pirate's Footlocker
 				-- #if AFTER 4.0.3
-				description = "The Pirate's Footlocker is one of two sources for Southsea Lamp, and is commonly found on Southsea Pirates and Southsea Swashbucklers within the enclosure at Lost Rigger's Cove.",
+				description = THE_PIRATES_FOOTLOCKER_IS_ONE_OF_TWO_SOURCES_DESCRIPTION,
 				-- #endif
 				crs = {
 					-- #if BEFORE 4.0.3
@@ -3938,7 +4065,7 @@ maproot(KALIMDOR, TANARIS, {
 					}),
 					-- #endif
 					i(9249, {	-- Captain's Key
-						description = "Unlocks the Captain's Chest located in one of the ships harboured at Lost Rigger's Cove.",
+						description = [[~L.UNLOCKS_THE_CAPTAINS_CHEST_LOCATED_IN_ONE_OF_DESCRIPTION]],
 					}),
 					i(9359),	-- Southsea Lamp (Patch 9.1.5: Renamed from 'Wirt's Third Leg')
 				},

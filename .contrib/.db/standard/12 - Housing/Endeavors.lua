@@ -2,6 +2,332 @@
 --      H O U S I N G    M O D U L E       --
 ---------------------------------------------
 
+-- Descriptions used by this file.
+local ONCE_YOUVE_PURCHASED_THIS_ITEM_YOU_CAN_TALK_DESCRIPTION = createLocalizationString({
+	readable = "Once you've purchased this item, you can talk to Hesta Forlath in Midnight Silvermoon C...",
+	constant = "ONCE_YOUVE_PURCHASED_THIS_ITEM_YOU_CAN_TALK_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Once you've purchased this item, you can talk to Hesta Forlath in Midnight Silvermoon City (/att n:252916) to purchase paintings.\n\nYou can safely delete this item.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "购买此物品后，你可以与《至暗之夜》版本银月城中的赫斯塔·福拉斯（/att n:252916）交谈来购买画作。\n\n你可以放心删除此物品。",
+		-- TODO: tw = "",
+	},
+});
+local THERE_ARE_HIDDEN_SOUVENIRS_THAT_YOU_MUST_FIND_DESCRIPTION = createLocalizationString({
+	readable = "There are 60 'hidden' Souvenirs that you must find in your neighborhood. You can find t...",
+	constant = "THERE_ARE_HIDDEN_SOUVENIRS_THAT_YOU_MUST_FIND_DESCRIPTION",
+	export = true,
+	text = {
+		en = "There are 60 'hidden' Souvenirs that you must find in your neighborhood. You can find them yourself or you can ask 'Taggi' to activate minimap locations of the Souvenirs already found by your neighbors.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "你的街区里有60个“隐藏”纪念品等你去发现。你可以自己寻找，也可以请“塔吉”激活小地图上你邻居已经找到的纪念品位置。",
+		-- TODO: tw = "",
+	},
+});
+local THE_ONLY_WAY_TO_GET_THIS_SOUVENIR_IS_DESCRIPTION = createLocalizationString({
+	readable = "The only way to get this Souvenir is to be extremely precise in your 'landing' on the p...",
+	constant = "THE_ONLY_WAY_TO_GET_THIS_SOUVENIR_IS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "The only way to get this Souvenir is to be extremely precise in your 'landing' on the plank JUST above it or switching your Flight Style.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "获得这个纪念品的唯一方法，是极其精准地“降落”在它正上方的木板上，或者切换你的飞行风格。",
+		-- TODO: tw = "",
+	},
+});
+local POP_THE_BALLOON_INSIDE_THE_TOY_VENDORS_SHOP_DESCRIPTION = createLocalizationString({
+	readable = "Pop the Balloon inside the Toy Vendor's Shop.",
+	constant = "POP_THE_BALLOON_INSIDE_THE_TOY_VENDORS_SHOP_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Pop the Balloon inside the Toy Vendor's Shop.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "戳破玩具商人商店里的气球。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_SOUVENIR_WILL_APPEAR_AT_THE_WATERFALL_AT_DESCRIPTION = createLocalizationString({
+	readable = "This Souvenir will appear at the Waterfall at Stoneveli Ridge and will flow down with t...",
+	constant = "THIS_SOUVENIR_WILL_APPEAR_AT_THE_WATERFALL_AT_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This Souvenir will appear at the Waterfall at Stoneveli Ridge and will flow down with the water. It will despawn once it washes ashore and a Tortollan kid takes it.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "这个纪念品会出现在斯通维利山脊的瀑布处，并随水流向下漂流。它一旦被冲上岸并被一只始祖龟小孩拿走，就会消失。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_SOUVENIR_REQUIRES_USAGE_OF_A_WATER_BASED_DESCRIPTION = createLocalizationString({
+	readable = "This Souvenir requires usage of a water-based AoE spell, such as Druid's Efflorescence,...",
+	constant = "THIS_SOUVENIR_REQUIRES_USAGE_OF_A_WATER_BASED_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This Souvenir requires usage of a water-based AoE spell, such as Druid's Efflorescence, Shaman's Surging Totem or Mage's Blizzard, on the 'Suspiciously Dry Soil'.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "这个纪念品需要你对“可疑的干燥土壤”使用水系范围法术，例如德鲁伊的百花齐放、萨满祭司的涌动图腾或法师的暴风雪。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_SOUVENIR_CAN_BE_FOUND_IN_THE_BACK_DESCRIPTION = createLocalizationString({
+	readable = "This Souvenir can be found in the back of Kirt's Public Carriage.",
+	constant = "THIS_SOUVENIR_CAN_BE_FOUND_IN_THE_BACK_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This Souvenir can be found in the back of Kirt's Public Carriage.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "这个纪念品可以在基特的公共马车后部找到。",
+		-- TODO: tw = "",
+	},
+});
+local ON_A_TURTLE_WHO_MAY_WADDLE_AROUND_A_DESCRIPTION = createLocalizationString({
+	readable = "On a turtle who may waddle around a bit...",
+	constant = "ON_A_TURTLE_WHO_MAY_WADDLE_AROUND_A_DESCRIPTION",
+	export = true,
+	text = {
+		en = "On a turtle who may waddle around a bit...",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在一只可能会四处摇摇晃晃走动的乌龟身上……",
+		-- TODO: tw = "",
+	},
+});
+local AREA_WIDE_SPAWN_IF_YOU_DONT_SEE_THE_DESCRIPTION = createLocalizationString({
+	readable = "Area wide spawn. If you don't see the Souvenir, do as the area vignette states: 'Stay a...",
+	constant = "AREA_WIDE_SPAWN_IF_YOU_DONT_SEE_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Area wide spawn. If you don't see the Souvenir, do as the area vignette states: 'Stay a While and Glisten'. Sit in middle Beach Chair and Relax. Nearby geyser will spit out the Souvenir... Eventually...",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "区域范围内刷新。如果没有看到纪念品，请按照该区域小插曲的提示：“稍坐片刻，聆听波光”。坐到中间的沙滩椅上并放松。附近的间歇泉会喷出纪念品……最终会的……",
+		-- TODO: tw = "",
+	},
+});
+local THIS_SOUVENIR_CAN_BE_FOUND_FLYING_AROUND_THE_DESCRIPTION = createLocalizationString({
+	readable = "This Souvenir can be found flying around the neighborhood on the back of a Kite. Crash...",
+	constant = "THIS_SOUVENIR_CAN_BE_FOUND_FLYING_AROUND_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This Souvenir can be found flying around the neighborhood on the back of a Kite. Crash into the Kite with your Flying Mount to force it to land on the ground.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "该纪念品可在社区上空找到，它正待在风筝背上四处飞行。骑乘飞行坐骑撞向风筝，迫使它降落到地面。",
+		-- TODO: tw = "",
+	},
+});
+local READ_SCROLL_OF_THE_SALTY_SOUVENIR_EAST_AT_DESCRIPTION = createLocalizationString({
+	readable = "Read 'Scroll of the Salty Souvenir: East' at this location. You can buy the scroll from...",
+	constant = "READ_SCROLL_OF_THE_SALTY_SOUVENIR_EAST_AT_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Read 'Scroll of the Salty Souvenir: East' at this location. You can buy the scroll from Rada at the center of your Neighborhood.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在此处阅读《咸味纪念品卷轴：东》。你可以在社区中心的拉达处购买该卷轴。",
+		-- TODO: tw = "",
+	},
+});
+local READ_SCROLL_OF_THE_SALTY_SOUVENIR_WEST_AT_DESCRIPTION = createLocalizationString({
+	readable = "Read 'Scroll of the Salty Souvenir: West' at this location. You can buy the scroll from...",
+	constant = "READ_SCROLL_OF_THE_SALTY_SOUVENIR_WEST_AT_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Read 'Scroll of the Salty Souvenir: West' at this location. You can buy the scroll from Rada at the center of your Neighborhood.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在此处阅读《咸味纪念品卷轴：西》。你可以在社区中心的拉达处购买该卷轴。",
+		-- TODO: tw = "",
+	},
+});
+local READ_SCROLL_OF_THE_SALTY_SOUVENIR_SOUTH_AT_DESCRIPTION = createLocalizationString({
+	readable = "Read 'Scroll of the Salty Souvenir: South' at this location. You can buy the scroll fro...",
+	constant = "READ_SCROLL_OF_THE_SALTY_SOUVENIR_SOUTH_AT_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Read 'Scroll of the Salty Souvenir: South' at this location. You can buy the scroll from Rada at the center of your Neighborhood.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在此处阅读《咸味纪念品卷轴：南》。你可以在社区中心的拉达处购买该卷轴。",
+		-- TODO: tw = "",
+	},
+});
+local READ_THE_SCROLL_TO_LEARN_HOW_OPERATE_THE_DESCRIPTION = createLocalizationString({
+	readable = "Read the scroll to learn how operate the ladders. When you approach the ladders, you wi...",
+	constant = "READ_THE_SCROLL_TO_LEARN_HOW_OPERATE_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Read the scroll to learn how operate the ladders. When you approach the ladders, you will get an 'Extra Action Button'. Use it.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "阅读卷轴以了解如何操作梯子。靠近梯子时，你会获得一个“额外动作按钮”。使用它即可。",
+		-- TODO: tw = "",
+	},
+});
+local SOUVENIR_IS_HIDDEN_INSIDE_SHARKS_MOUNT_DESCRIPTION = createLocalizationString({
+	readable = "Souvenir is hidden inside Shark's mount.",
+	constant = "SOUVENIR_IS_HIDDEN_INSIDE_SHARKS_MOUNT_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Souvenir is hidden inside Shark's mount.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "纪念品藏在鲨鱼的坐骑体内。",
+		-- TODO: tw = "",
+	},
+});
+local INSIDE_THE_HOUSE_OP_TOP_OF_THE_SHELF_DESCRIPTION = createLocalizationString({
+	readable = "Inside the house, op top of the shelf left of the entrance.",
+	constant = "INSIDE_THE_HOUSE_OP_TOP_OF_THE_SHELF_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Inside the house, op top of the shelf left of the entrance.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在屋内，入口左侧架子的顶部。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_SOUVENIR_CAN_BE_FOUND_IN_THE_BACK_8338E_DESCRIPTION = createLocalizationString({
+	readable = "This Souvenir can be found in the back of Communal Cart.",
+	constant = "THIS_SOUVENIR_CAN_BE_FOUND_IN_THE_BACK_8338E_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This Souvenir can be found in the back of Communal Cart.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "该纪念品可在公共推车的后部找到。",
+		-- TODO: tw = "",
+	},
+});
+local UNDER_THE_BARTENDER_IN_THE_BODY_OF_THE_DESCRIPTION = createLocalizationString({
+	readable = "Under the bartender, in the body of the ship.",
+	constant = "UNDER_THE_BARTENDER_IN_THE_BODY_OF_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Under the bartender, in the body of the ship.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在酒保下方，位于船体内部。",
+		-- TODO: tw = "",
+	},
+});
+
 local ENDEAVOR = createHeader({
 	readable = "Endeavor",
 	icon = 134495,
@@ -604,7 +930,7 @@ root(ROOTS.Housing, n(ENDEAVOR, {
 					i_DecorCoupons(253599, 15),	-- Artisanal Display Tent (DECOR!)
 					-- Reach the fourth milestone of the endeavor
 					i(253802, {	-- Deed of Patronage
-						description = "Once you've purchased this item, you can talk to Hesta Forlath in Midnight Silvermoon City (/att n:252916) to purchase paintings.\n\nYou can safely delete this item.",
+						description = ONCE_YOUVE_PURCHASED_THIS_ITEM_YOU_CAN_TALK_DESCRIPTION,
 						cost = { { "c", COMMUNITY_COUPONS, 30 } },
 					}),
 				},
@@ -628,12 +954,12 @@ root(ROOTS.Housing, n(ENDEAVOR, {
 			groups = {
 				n(ACHIEVEMENTS, {
 					ach(63605, {	-- Souvenir Seeker, Founder's Point (Automated)
-						description = "There are 60 'hidden' Souvenirs that you must find in your neighborhood. You can find them yourself or you can ask 'Taggi' to activate minimap locations of the Souvenirs already found by your neighbors.",
+						description = THERE_ARE_HIDDEN_SOUVENIRS_THAT_YOU_MUST_FIND_DESCRIPTION,
 						cr = 272031,	-- Taggi <Chief Hider>
 						coord = { 52.0, 38.2, FOUNDERS_POINT },
 					}),
 					ach(63441, {	-- Souvenir Seeker, Razorwind Shores (Automated)
-						description = "There are 60 'hidden' Souvenirs that you must find in your neighborhood. You can find them yourself or you can ask 'Taggi' to activate minimap locations of the Souvenirs already found by your neighbors.",
+						description = THERE_ARE_HIDDEN_SOUVENIRS_THAT_YOU_MUST_FIND_DESCRIPTION,
 						cr = 272031,	-- Taggi <Chief Hider>
 						coord = { 54.6, 57.7, RAZORWIND_SHORES },
 					}),
@@ -690,7 +1016,7 @@ root(ROOTS.Housing, n(ENDEAVOR, {
 						coord = { 64.4, 51.1, FOUNDERS_POINT },
 					}),
 					n(266687, {	-- Secret Souvenir (14)
-						description = "In an underwater cave.",
+						description = [[~L.IN_AN_UNDERWATER_CAVE_DESCRIPTION]],
 						coords = {
 							{ 64.6, 57.6, FOUNDERS_POINT },	-- Cave Entrance
 							{ 67.3, 57.7, FOUNDERS_POINT },	-- Secret Souvenir
@@ -715,7 +1041,7 @@ root(ROOTS.Housing, n(ENDEAVOR, {
 						coord = { 47.3, 61.8, FOUNDERS_POINT },
 					}),
 					n(266694, {	-- Secret Souvenir (21)
-						description = "The only way to get this Souvenir is to be extremely precise in your 'landing' on the plank JUST above it or switching your Flight Style.",
+						description = THE_ONLY_WAY_TO_GET_THIS_SOUVENIR_IS_DESCRIPTION,
 						coord = { 46.7, 59.0, FOUNDERS_POINT },
 					}),
 					n(266695, {	-- Secret Souvenir (22)
@@ -731,7 +1057,7 @@ root(ROOTS.Housing, n(ENDEAVOR, {
 						coord = { 37.7, 57.0, FOUNDERS_POINT },
 					}),
 					n(266699, {	-- Secret Souvenir (26)
-						description = "Pop the Balloon inside the Toy Vendor's Shop.",
+						description = POP_THE_BALLOON_INSIDE_THE_TOY_VENDORS_SHOP_DESCRIPTION,
 						coord = { 42.1, 43.0, FOUNDERS_POINT },
 						cr = 270647,	-- Balloon
 					}),
@@ -808,7 +1134,7 @@ root(ROOTS.Housing, n(ENDEAVOR, {
 						coord = { 57.1, 38.8, FOUNDERS_POINT },
 					}),
 					n(266724, {	-- Secret Souvenir (51)
-						description = "This Souvenir will appear at the Waterfall at Stoneveli Ridge and will flow down with the water. It will despawn once it washes ashore and a Tortollan kid takes it.",
+						description = THIS_SOUVENIR_WILL_APPEAR_AT_THE_WATERFALL_AT_DESCRIPTION,
 						coords = {
 							{ 61.9, 43.9, FOUNDERS_POINT },	-- Waterfall, Start point
 							{ 55.3, 50.3, FOUNDERS_POINT },	-- Bridge, Mid point
@@ -816,17 +1142,17 @@ root(ROOTS.Housing, n(ENDEAVOR, {
 						},
 					}),
 					n(266725, {	-- Secret Souvenir (52)
-						description = "This Souvenir requires usage of a water-based AoE spell, such as Druid's Efflorescence, Shaman's Surging Totem or Mage's Blizzard, on the 'Suspiciously Dry Soil'.",	-- This is bull$#!+
+						description = THIS_SOUVENIR_REQUIRES_USAGE_OF_A_WATER_BASED_DESCRIPTION,	-- This is bull$#!+
 						cr = 272966,	-- Suspiciously Dry Soil
 						coord = { 39.1, 31.3, FOUNDERS_POINT },
 					}),
 					n(266726, {	-- Secret Souvenir (53)
-						description = "This Souvenir can be found in the back of Kirt's Public Carriage.",
+						description = THIS_SOUVENIR_CAN_BE_FOUND_IN_THE_BACK_DESCRIPTION,
 						cr = 242053,	-- Public Carriage
 						maps = { FOUNDERS_POINT },
 					}),
 					n(266727, {	-- Secret Souvenir (54)
-						description = "On a turtle who may waddle around a bit...",
+						description = ON_A_TURTLE_WHO_MAY_WADDLE_AROUND_A_DESCRIPTION,
 						cr = 270576,
 						coords = {
 							{ 48.0, 53.8, FOUNDERS_POINT },
@@ -837,11 +1163,11 @@ root(ROOTS.Housing, n(ENDEAVOR, {
 						},
 					}),
 					n(266728, {	-- Secret Souvenir (55)
-						description = "Area wide spawn. If you don't see the Souvenir, do as the area vignette states: 'Stay a While and Glisten'. Sit in middle Beach Chair and Relax. Nearby geyser will spit out the Souvenir... Eventually...",
+						description = AREA_WIDE_SPAWN_IF_YOU_DONT_SEE_THE_DESCRIPTION,
 						coord = { 36.8, 46.8, FOUNDERS_POINT },
 					}),
 					n(266729, {	-- Secret Souvenir (56)
-						description = "This Souvenir can be found flying around the neighborhood on the back of a Kite. Crash into the Kite with your Flying Mount to force it to land on the ground.",
+						description = THIS_SOUVENIR_CAN_BE_FOUND_FLYING_AROUND_THE_DESCRIPTION,
 						cr = 270577,	-- Seeker's Kite
 						maps = { FOUNDERS_POINT },
 					}),
@@ -849,17 +1175,17 @@ root(ROOTS.Housing, n(ENDEAVOR, {
 						coord = { 62.1, 82.2, FOUNDERS_POINT },
 					}),
 					n(266731, {	-- Secret Souvenir (58)
-						description = "Read 'Scroll of the Salty Souvenir: East' at this location. You can buy the scroll from Rada at the center of your Neighborhood.",
+						description = READ_SCROLL_OF_THE_SALTY_SOUVENIR_EAST_AT_DESCRIPTION,
 						cost = { { "i", 276747, 1 } },	-- Scroll of the Salty Souvenir: East
 						coords = { 77.5, 54.0, FOUNDERS_POINT },
 					}),
 					n(266732, {	-- Secret Souvenir (59)
-						description = "Read 'Scroll of the Salty Souvenir: West' at this location. You can buy the scroll from Rada at the center of your Neighborhood.",
+						description = READ_SCROLL_OF_THE_SALTY_SOUVENIR_WEST_AT_DESCRIPTION,
 						cost = { { "i", 276748, 1 } },	-- Scroll of the Salty Souvenir: West
 						coord = { 19.6, 42.6, FOUNDERS_POINT },
 					}),
 					n(266734, {	-- Secret Souvenir (60)
-						description = "Read 'Scroll of the Salty Souvenir: South' at this location. You can buy the scroll from Rada at the center of your Neighborhood.",
+						description = READ_SCROLL_OF_THE_SALTY_SOUVENIR_SOUTH_AT_DESCRIPTION,
 						cost = { { "i", 276749, 1 } },	-- Scroll of the Salty Souvenir: South
 						coords = { 55.8, 85.1, FOUNDERS_POINT },
 					}),
@@ -901,7 +1227,7 @@ root(ROOTS.Housing, n(ENDEAVOR, {
 						coord = { 69.0, 76.0, RAZORWIND_SHORES },
 					}),
 					n(266624, {	-- Secret Souvenir (12)
-						description = "Read the scroll to learn how operate the ladders. When you approach the ladders, you will get an 'Extra Action Button'. Use it.",
+						description = READ_THE_SCROLL_TO_LEARN_HOW_OPERATE_THE_DESCRIPTION,
 						provider = { "o", 656134 },	-- No Wrong Rung: A Quick Start Guide to Laddering
 						coord = { 62.2, 90.2, RAZORWIND_SHORES },
 					}),
@@ -909,7 +1235,7 @@ root(ROOTS.Housing, n(ENDEAVOR, {
 						coord = { 61.5, 89.9, RAZORWIND_SHORES },
 					}),
 					n(266626, {	-- Secret Souvenir (14)
-						description = "Souvenir is hidden inside Shark's mount.",
+						description = SOUVENIR_IS_HIDDEN_INSIDE_SHARKS_MOUNT_DESCRIPTION,
 						coord = { 54.5, 81.6, RAZORWIND_SHORES },
 					}),
 					n(266627, {	-- Secret Souvenir (15)
@@ -928,7 +1254,7 @@ root(ROOTS.Housing, n(ENDEAVOR, {
 						coord = { 43.7, 50.7, RAZORWIND_SHORES },
 					}),
 					n(266632, {	-- Secret Souvenir (20)
-						description = "Inside the cave, behind the waterfall.",
+						description = [[~L.INSIDE_THE_CAVE_BEHIND_THE_WATERFALL_DESCRIPTION]],
 						coords = {
 							{ 39.9, 57.9, RAZORWIND_SHORES },	-- Cave Entrance
 							{ 39.3, 57.8, RAZORWIND_SHORES },	-- Secret Souvenir
@@ -959,7 +1285,7 @@ root(ROOTS.Housing, n(ENDEAVOR, {
 						coord = { 51.1, 89.9, RAZORWIND_SHORES },
 					}),
 					n(266641, {	-- Secret Souvenir (29)
-						description = "Inside the house, op top of the shelf left of the entrance.",
+						description = INSIDE_THE_HOUSE_OP_TOP_OF_THE_SHELF_DESCRIPTION,
 						coord = { 64.1, 69.5, RAZORWIND_SHORES },
 					}),
 					n(266642, {	-- Secret Souvenir (30)
@@ -1026,7 +1352,7 @@ root(ROOTS.Housing, n(ENDEAVOR, {
 						coord = { 53.5, 54.5, RAZORWIND_SHORES },
 					}),
 					n(266663, {	-- Secret Souvenir (51)
-						description = "This Souvenir will appear at the Waterfall at Stoneveli Ridge and will flow down with the water. It will despawn once it washes ashore and a Tortollan kid takes it.",
+						description = THIS_SOUVENIR_WILL_APPEAR_AT_THE_WATERFALL_AT_DESCRIPTION,
 						coords = {
 							{ 54.9, 42.8, RAZORWIND_SHORES },	-- Waterfall, Start point
 							{ 56.0, 51.1, RAZORWIND_SHORES },	-- Waterfall, 2/4 point
@@ -1035,45 +1361,45 @@ root(ROOTS.Housing, n(ENDEAVOR, {
 						},
 					}),
 					n(266664, {	-- Secret Souvenir (52)
-						description = "This Souvenir requires usage of a water-based AoE spell, such as Druid's Efflorescence, Shaman's Surging Totem or Mage's Blizzard, on the 'Suspiciously Dry Soil'.",	-- This is bull$#!+
+						description = THIS_SOUVENIR_REQUIRES_USAGE_OF_A_WATER_BASED_DESCRIPTION,	-- This is bull$#!+
 						cr = 272966,	-- Suspiciously Dry Soil
 						coord = { 47.2, 59.7, RAZORWIND_SHORES },
 					}),
 					n(266665, {	-- Secret Souvenir (53)
-						description = "This Souvenir can be found in the back of Communal Cart.",
+						description = THIS_SOUVENIR_CAN_BE_FOUND_IN_THE_BACK_8338E_DESCRIPTION,
 						cr = 256645,	-- Communal Cart
 						maps = { RAZORWIND_SHORES },
 					}),
 					n(266666, {	-- Secret Souvenir (54)
-						description = "On a turtle who may waddle around a bit...",
+						description = ON_A_TURTLE_WHO_MAY_WADDLE_AROUND_A_DESCRIPTION,
 						coords = { 67.8, 55.5, RAZORWIND_SHORES },
 						cr = 266840,	-- Turtle
 					}),
 					n(266667, {	-- Secret Souvenir (55)
-						description = "Area wide spawn. If you don't see the Souvenir, do as the area vignette states: 'Stay a While and Glisten'. Sit in middle Beach Chair and Relax. Nearby geyser will spit out the Souvenir... Eventually...",
+						description = AREA_WIDE_SPAWN_IF_YOU_DONT_SEE_THE_DESCRIPTION,
 						coord = { 52.6, 73.1, RAZORWIND_SHORES },
 					}),
 					n(266668, {	-- Secret Souvenir (56)
-						description = "This Souvenir can be found flying around the neighborhood on the back of a Kite. Crash into the Kite with your Flying Mount to force it to land on the ground.",
+						description = THIS_SOUVENIR_CAN_BE_FOUND_FLYING_AROUND_THE_DESCRIPTION,
 						cr = 267939,	-- Seeker's Kite
 						maps = { RAZORWIND_SHORES },
 					}),
 					n(266669, {	-- Secret Souvenir (57)
-						description = "Under the bartender, in the body of the ship.",
+						description = UNDER_THE_BARTENDER_IN_THE_BODY_OF_THE_DESCRIPTION,
 						coord = { 39.2, 73.8, RAZORWIND_SHORES },
 					}),
 					n(266670, {	-- Secret Souvenir (58)
-						description = "Read 'Scroll of the Salty Souvenir: East' at this location. You can buy the scroll from Rada at the center of your Neighborhood.",
+						description = READ_SCROLL_OF_THE_SALTY_SOUVENIR_EAST_AT_DESCRIPTION,
 						cost = { { "i", 276747, 1 } },	-- Scroll of the Salty Souvenir: East
 						coords = { 75.2, 48.4, RAZORWIND_SHORES },
 					}),
 					n(266671, {	-- Secret Souvenir (59)
-						description = "Read 'Scroll of the Salty Souvenir: West' at this location. You can buy the scroll from Rada at the center of your Neighborhood.",
+						description = READ_SCROLL_OF_THE_SALTY_SOUVENIR_WEST_AT_DESCRIPTION,
 						cost = { { "i", 276748, 1 } },	-- Scroll of the Salty Souvenir: West
 						coord = { 26.3, 33.3, RAZORWIND_SHORES },
 					}),
 					n(266672, {	-- Secret Souvenir (60)
-						description = "Read 'Scroll of the Salty Souvenir: South' at this location. You can buy the scroll from Rada at the center of your Neighborhood.",
+						description = READ_SCROLL_OF_THE_SALTY_SOUVENIR_SOUTH_AT_DESCRIPTION,
 						cost = { { "i", 276749, 1 } },	-- Scroll of the Salty Souvenir: South
 						coords = { 56.1, 95.0, RAZORWIND_SHORES },
 					}),

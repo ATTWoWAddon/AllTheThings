@@ -1,12 +1,33 @@
 -------------------------------------------
 --    C H A R A C T E R   M O D U L E    --
 -------------------------------------------
+
+-- Descriptions used by this file.
+local THESE_WERE_OBTAINED_BY_CREATING_A_LEVEL_CLASS_CEDE9_DESCRIPTION = createLocalizationString({
+	readable = "These were obtained by creating a Level 90 Class Trial or boosting a character to Level...",
+	constant = "THESE_WERE_OBTAINED_BY_CREATING_A_LEVEL_CLASS_CEDE9_DESCRIPTION",
+	export = true,
+	text = {
+		en = "These were obtained by creating a Level 90 Class Trial or boosting a character to Level 90 for each class and specialization.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "这些是通过为每个职业和专精创建90级职业试玩角色或将角色直升至90级获得的。",
+		-- TODO: tw = "",
+	},
+});
+
 root(ROOTS.Character, n(CLASS_TRIAL, {
 	expansion(EXPANSION.WOD, bubbleDown({ u = REAL_MONEY }, {
 		header(HEADERS.Achievement, 6193, {
 			-- Note: [As of patch 6.0.1 Level 90 Boost does reward this gear instead]
 			-- Note: [As of --Date--(when this became class trial) you obtain the old Level 90 Boost Gear]
-			description = "These were obtained by creating a Level 90 Class Trial or boosting a character to Level 90 for each class and specialization.",
+			description = THESE_WERE_OBTAINED_BY_CREATING_A_LEVEL_CLASS_CEDE9_DESCRIPTION,
 			timeline = { ADDED_6_0_2, REMOVED_7_0_3 },
 			lvl = 90,
 			groups = {

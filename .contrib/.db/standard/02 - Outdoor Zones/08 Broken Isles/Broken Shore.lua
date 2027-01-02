@@ -2,6 +2,188 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local AVAILABLE_FOR_BLACKSMITHING_LEATHERWORKING_AND_TAILORING_PROFESS_DESCRIPTION = createLocalizationString({
+	readable = "Available for Blacksmithing, Leatherworking, and Tailoring Professions. You must turn i...",
+	constant = "AVAILABLE_FOR_BLACKSMITHING_LEATHERWORKING_AND_TAILORING_PROFESS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Available for Blacksmithing, Leatherworking, and Tailoring Professions.\n\nYou must turn in the Commendation before this quest becomes available.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "可供锻造、制皮和裁缝专业技能接取。\n\n你必须先上交嘉奖令，此任务才会开放。",
+		-- TODO: tw = "",
+	},
+});
+local USE_A_NETHER_PORTAL_DISRUPTOR_TO_SPAWN_A_DESCRIPTION = createLocalizationString({
+	readable = "Use a Nether Portal Disruptor to spawn a rare elite mob while the Nether Disruptor is u...",
+	constant = "USE_A_NETHER_PORTAL_DISRUPTOR_TO_SPAWN_A_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Use a Nether Portal Disruptor to spawn a rare elite mob while the Nether Disruptor is up. You can summon and kill up to 50 rares this way per day.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在虚空干扰器激活期间，使用虚空传送门干扰器召唤一只稀有精英怪物。每天可通过此方式召唤并击杀最多50只稀有精英。",
+		-- TODO: tw = "",
+	},
+});
+local USE_AN_UNCOMMON_BEACON_AND_THEN_EMPOWER_THE_DESCRIPTION = createLocalizationString({
+	readable = "Use an uncommon beacon and then empower the portal using a rare beacon to occasionally...",
+	constant = "USE_AN_UNCOMMON_BEACON_AND_THEN_EMPOWER_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Use an uncommon beacon and then empower the portal using a rare beacon to occasionally spawn a rare mob specific to the type of beacon you used.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "使用一个优秀信标，然后用精良信标强化传送门，偶尔会刷新与你所用信标类型对应的特定稀有怪物。",
+		-- TODO: tw = "",
+	},
+});
+local WHILE_UNDER_THE_SENTINAX_KILL_MOBS_TO_HAVE_DESCRIPTION = createLocalizationString({
+	readable = "While under the Sentinax, kill mobs to have them sometimes drop uncommon beacons. Once...",
+	constant = "WHILE_UNDER_THE_SENTINAX_KILL_MOBS_TO_HAVE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "While under the Sentinax, kill mobs to have them sometimes drop uncommon beacons. Once a portal is open, the mobs summoned can additionally very rarely drop rare quality beacons used to empower the portal.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在森提纳克斯号下方时，击杀怪物有时会掉落优秀信标。一旦传送门开启，召唤出的怪物还有极低几率额外掉落精良品质的信标，用于强化传送门。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_FISHERFRIEND_NPC_IS_LOCATED_AT_ON_DEADWOOD_DESCRIPTION = createLocalizationString({
+	readable = "This Fisherfriend NPC is located at: 33.9, 49.8 on Deadwood Landing. The Fisherfriend N...",
+	constant = "THIS_FISHERFRIEND_NPC_IS_LOCATED_AT_ON_DEADWOOD_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This Fisherfriend NPC is located at: |cFFFFFFFF33.9, 49.8|r on Deadwood Landing.\n\nThe Fisherfriend NPC's will not always be up and only one is up at any given time. You will have to either travel to the zone, ask a friend or check group finder to see if they are up.\n\nWhen fishing for the item for this particular fisherfriend make sure that you are close enough so that you receive the buff |cFFFFD700Something's Fishy|r, otherwise you won't be able to receive the turn-in items or the boss that is summoned.\n\nIt is recommended to be in a group in order to be able to reach Best Friend the quickest.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "该渔友非玩家角色位于：|cFFFFFFFF33.9, 49.8|r，在枯木码头。\n\n渔友非玩家角色不会始终出现，任意时间只会刷新其中一位。你需要亲自前往该区域、询问朋友，或查看队伍查找器来确认他们是否出现。\n\n当为这位特定的渔友钓鱼获取物品时，请确保你离得足够近，以便获得|cFFFFD700垂钓之乐|r增益效果，否则你将无法获得可上交的物品，也无法召唤首领。\n\n建议组队进行，以便尽快达到“挚友”等级。",
+		-- TODO: tw = "",
+	},
+});
+local IN_ADDITION_TO_THE_PREREQUISITE_QUESTS_LISTED_YOU_DESCRIPTION = createLocalizationString({
+	readable = "In addition to the prerequisite quests listed, you must complete your class's Order Hal...",
+	constant = "IN_ADDITION_TO_THE_PREREQUISITE_QUESTS_LISTED_YOU_DESCRIPTION",
+	export = true,
+	text = {
+		en = "In addition to the prerequisite quests listed, you must complete your class's Order Hall Campaign to pick up this quest.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "除了列出的前置任务外，你还必须完成本职业的职业大厅战役，才能接取此任务。",
+		-- TODO: tw = "",
+	},
+});
+local USE_THE_ASSOCIATED_PORTAL_STONE_TO_SUMMON_EACH_DESCRIPTION = createLocalizationString({
+	readable = "Use the associated Portal-Stone to summon each of these rare elites.",
+	constant = "USE_THE_ASSOCIATED_PORTAL_STONE_TO_SUMMON_EACH_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Use the associated Portal-Stone to summon each of these rare elites.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "使用对应的传送门石，召唤这些稀有精英中的每一位。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_MOUNT_IS_ONLY_AVAILABLE_TO_WARLOCKS_WHO_DESCRIPTION = createLocalizationString({
+	readable = "This mount is only available to warlocks who have completed The Wrathsteed of Xoroth qu...",
+	constant = "THIS_MOUNT_IS_ONLY_AVAILABLE_TO_WARLOCKS_WHO_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This mount is only available to warlocks who have completed |cFFFFD700The Wrathsteed of Xoroth|r quest from the class mount campaign. \nOnce completed you can kill Lord Hel'Nurath for a 100% chance at getting the mount skin.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "该坐骑仅限完成了职业坐骑战役中|cFFFFD700索洛斯的愤怒战马|r任务的术士获得。 \n完成任务后，你可以击杀赫尔努拉斯领主，有100%的几率获得该坐骑外观。",
+		-- TODO: tw = "",
+	},
+});
+local KISS_HER_DURING_THE_WHERE_THERE_IS_A_DESCRIPTION = createLocalizationString({
+	readable = "/kiss her during the Where There is a Whip... WQ.",
+	constant = "KISS_HER_DURING_THE_WHERE_THERE_IS_A_DESCRIPTION",
+	export = true,
+	text = {
+		en = "/kiss her during the Where There is a Whip... WQ.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在“哪里有鞭子……”世界任务期间，选中她后输入 /kiss。",
+		-- TODO: tw = "",
+	},
+});
+local CAN_BE_USED_TO_SUMMON_RARE_ELITE_MOBS_DESCRIPTION = createLocalizationString({
+	readable = "Can be used to summon rare elite mobs from Unstable Nether Portals while the Nether Dis...",
+	constant = "CAN_BE_USED_TO_SUMMON_RARE_ELITE_MOBS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Can be used to summon rare elite mobs from Unstable Nether Portals while the Nether Disruptor is up. You can only kill 50 elites per day. It is consumed on use.\n\nCan be bought or sold on the Auction House.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "可在虚空干扰器激活期间用于从不稳定的虚空传送门中召唤稀有精英怪物。每天只能击杀50只精英。使用后消耗。\n\n可以在拍卖行购买或出售。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(BROKEN_ISLES, BROKEN_SHORE, {
 	icon = 1408999,
 	lore = "The Broken Shore was introduced to the campaign in Patch 7.2 with World Quests, Armies of Legionfall reputation, Nethershards, and a new dungeon and raid.",
@@ -278,7 +460,7 @@ maproot(BROKEN_ISLES, BROKEN_SHORE, {
 						},
 					}),
 					q(46804, {	-- Fashion History and a Philosophy of Style
-						description = "Available for Blacksmithing, Leatherworking, and Tailoring Professions.\n\nYou must turn in the Commendation before this quest becomes available.",
+						description = AVAILABLE_FOR_BLACKSMITHING_LEATHERWORKING_AND_TAILORING_PROFESS_DESCRIPTION,
 						sourceQuest = 46774,	-- The Nether Disruptor
 						provider = { "n", 120221 },	-- Eliezer Hammerbeard
 						coord = { 41.1, 59.3, BROKEN_SHORE },
@@ -288,7 +470,7 @@ maproot(BROKEN_ISLES, BROKEN_SHORE, {
 				}),
 				n(120751, {	-- Unstable Nether Portal
 					questID = 47700,	-- triggers after killing your 50 elites for the day
-					description = "Use a Nether Portal Disruptor to spawn a rare elite mob while the Nether Disruptor is up. You can summon and kill up to 50 rares this way per day.",
+					description = USE_A_NETHER_PORTAL_DISRUPTOR_TO_SPAWN_A_DESCRIPTION,
 					coords = {
 						{ 68.5, 26.0, BROKEN_SHORE },
 						{ 36.0, 23.5, BROKEN_SHORE },
@@ -393,7 +575,7 @@ maproot(BROKEN_ISLES, BROKEN_SHORE, {
 			timeline = { ADDED_7_2_0 },
 			groups = {
 				n(RARES, {
-					description = "Use an uncommon beacon and then empower the portal using a rare beacon to occasionally spawn a rare mob specific to the type of beacon you used.",
+					description = USE_AN_UNCOMMON_BEACON_AND_THEN_EMPOWER_THE_DESCRIPTION,
 					groups = {
 						n(COMMON_BOSS_DROPS, {
 							crs = {
@@ -505,7 +687,7 @@ maproot(BROKEN_ISLES, BROKEN_SHORE, {
 					},
 				}),
 				n(ZONE_DROPS, {
-					description = "While under the Sentinax, kill mobs to have them sometimes drop uncommon beacons. Once a portal is open, the mobs summoned can additionally very rarely drop rare quality beacons used to empower the portal.",
+					description = WHILE_UNDER_THE_SENTINAX_KILL_MOBS_TO_HAVE_DESCRIPTION,
 					groups = {
 						i(146906, { _drop = { "spellID" }, }),	-- Sentinax Beacon of Carnage
 						i(146903, { _drop = { "spellID" }, }),	-- Sentinax Beacon of Domination
@@ -612,7 +794,7 @@ maproot(BROKEN_ISLES, BROKEN_SHORE, {
 					faction(FACTION_IMPUS, {	-- Impus
 						creatureID = 120460,
 						coord = { 33.9, 49.8, BROKEN_SHORE },
-						description = "This Fisherfriend NPC is located at: |cFFFFFFFF33.9, 49.8|r on Deadwood Landing.\n\nThe Fisherfriend NPC's will not always be up and only one is up at any given time. You will have to either travel to the zone, ask a friend or check group finder to see if they are up.\n\nWhen fishing for the item for this particular fisherfriend make sure that you are close enough so that you receive the buff |cFFFFD700Something's Fishy|r, otherwise you won't be able to receive the turn-in items or the boss that is summoned.\n\nIt is recommended to be in a group in order to be able to reach Best Friend the quickest.",
+						description = THIS_FISHERFRIEND_NPC_IS_LOCATED_AT_ON_DEADWOOD_DESCRIPTION,
 						requireSkill = FISHING,
 						groups = {
 							i(146963, {	-- Desecrated Seaweed
@@ -764,7 +946,7 @@ maproot(BROKEN_ISLES, BROKEN_SHORE, {
 					coord = { 44.6, 63.2, BROKEN_SHORE },
 				}),
 				q(47137, {	-- Champions of Legionfall
-					description = "In addition to the prerequisite quests listed, you must complete your class's Order Hall Campaign to pick up this quest.",
+					description = IN_ADDITION_TO_THE_PREREQUISITE_QUESTS_LISTED_YOU_DESCRIPTION,
 					sourceQuests = {
 						-- #IF AFTER 9.1.5
 						46734,	-- Assault on Broken Shore
@@ -1362,7 +1544,7 @@ maproot(BROKEN_ISLES, BROKEN_SHORE, {
 			timeline = { ADDED_7_2_0 },
 			groups = {
 				header(HEADERS.Achievement, 11841, {	-- Naxt Victim
-					description = "Use the associated Portal-Stone to summon each of these rare elites.",
+					description = USE_THE_ASSOCIATED_PORTAL_STONE_TO_SUMMON_EACH_DESCRIPTION,
 					groups = {
 						n(COMMON_BOSS_DROPS, {
 							crs = {
@@ -1500,7 +1682,7 @@ maproot(BROKEN_ISLES, BROKEN_SHORE, {
 					coord = { 45.0, 51.3, BROKEN_SHORE },
 					groups = {
 						i(142233, {	-- Netherlord's Accursed Wrathsteed (MOUNT!)
-							description = "This mount is only available to warlocks who have completed |cFFFFD700The Wrathsteed of Xoroth|r quest from the class mount campaign. \nOnce completed you can kill Lord Hel'Nurath for a 100% chance at getting the mount skin.",
+							description = THIS_MOUNT_IS_ONLY_AVAILABLE_TO_WARLOCKS_WHO_DESCRIPTION,
 							sourceQuests = { 46243 },	-- The Wrathsteed of Xoroth
 							classes = { WARLOCK },
 						}),
@@ -1554,7 +1736,7 @@ maproot(BROKEN_ISLES, BROKEN_SHORE, {
 			timeline = { ADDED_7_2_0 },
 			groups = {
 				n(118403, {	-- Syaith <Loaner Demon>
-					description = "/kiss her during the Where There is a Whip... WQ.",
+					description = KISS_HER_DURING_THE_WHERE_THERE_IS_A_DESCRIPTION,
 					coord = { 49.0, 55.8, BROKEN_SHORE },
 					groups = {
 						i(147120),	-- Technique: Grimoire of the Shadow Succubus (RECIPE!)
@@ -1749,7 +1931,7 @@ maproot(BROKEN_ISLES, BROKEN_SHORE, {
 								cost = { { "c", 1226, 2500 } },	-- 2,500x Nethershard
 							}),
 							i(147775, {	-- Nether Portal Disruptor
-								description = "Can be used to summon rare elite mobs from Unstable Nether Portals while the Nether Disruptor is up. You can only kill 50 elites per day. It is consumed on use.\n\nCan be bought or sold on the Auction House.",
+								description = CAN_BE_USED_TO_SUMMON_RARE_ELITE_MOBS_DESCRIPTION,
 								cost = { { "c", 1226, 250 } },	-- 250x Nethershard
 							}),
 							i(146659, {	-- Nethershard Essence

@@ -2,6 +2,98 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local DIALOGUE_BECOMES_AVAILABLE_AFTER_ACCEPTING_THE_PATH_OF_DESCRIPTION = createLocalizationString({
+	readable = "Dialogue becomes available after accepting 'The Path of the Amani' (86653).",
+	constant = "DIALOGUE_BECOMES_AVAILABLE_AFTER_ACCEPTING_THE_PATH_OF_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Dialogue becomes available after accepting 'The Path of the Amani' (86653).",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "接受“阿曼尼之路”（86653）后解锁对话。",
+		-- TODO: tw = "",
+	},
+});
+local DIALOGUE_BECOMES_AVAILABLE_AFTER_ACCEPTING_SHADEBASIN_WATCH_DESCRIPTION = createLocalizationString({
+	readable = "Dialogue becomes available after accepting 'Shadebasin Watch' (86657).",
+	constant = "DIALOGUE_BECOMES_AVAILABLE_AFTER_ACCEPTING_SHADEBASIN_WATCH_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Dialogue becomes available after accepting 'Shadebasin Watch' (86657).",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "接受“影盆岗哨”（86657）后解锁对话。",
+		-- TODO: tw = "",
+	},
+});
+local DIALOGUE_BECOMES_AVAILABLE_DURING_BROKEN_BRIDGES_DESCRIPTION = createLocalizationString({
+	readable = "Dialogue becomes available during 'Broken Bridges' (91062).",
+	constant = "DIALOGUE_BECOMES_AVAILABLE_DURING_BROKEN_BRIDGES_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Dialogue becomes available during 'Broken Bridges' (91062).",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在“桥断情伤”（91062）期间解锁对话。",
+		-- TODO: tw = "",
+	},
+});
+local YOU_CAN_GET_THIS_BREADCRUMB_QUEST_FROM_YOUR_DESCRIPTION = createLocalizationString({
+	readable = "You can get this Breadcrumb Quest from your Adventure Journal.",
+	constant = "YOU_CAN_GET_THIS_BREADCRUMB_QUEST_FROM_YOUR_DESCRIPTION",
+	export = true,
+	text = {
+		en = "You can get this Breadcrumb Quest from your Adventure Journal.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "你可以从冒险指南中获得这个引导任务。",
+		-- TODO: tw = "",
+	},
+});
+local DIALOGUE_BECOMES_AVAILABLE_AFTER_COMPLETING_DEAD_END_DESCRIPTION = createLocalizationString({
+	readable = "Dialogue becomes available after completing 'Dead End' (93012).",
+	constant = "DIALOGUE_BECOMES_AVAILABLE_AFTER_COMPLETING_DEAD_END_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Dialogue becomes available after completing 'Dead End' (93012).",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "完成“走向绝路”（93012）后解锁对话。",
+		-- TODO: tw = "",
+	},
+});
+
 local A_FIERY_BLAST_FROM_THE_PAST = createHeader({
 	readable = "A Fiery Blast from the Past",
 	icon = 6119038,
@@ -295,7 +387,7 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.ZULAMAN, {
 				------ Stay awhile and listen ------
 				hqt(91060, {	-- Stay awhile and listen: Loa Speaker Kinduru
 					name = "Stay awhile and listen: Loa Speaker Kinduru",
-					description = "Dialogue becomes available after accepting 'The Path of the Amani' (86653).",
+					description = DIALOGUE_BECOMES_AVAILABLE_AFTER_ACCEPTING_THE_PATH_OF_DESCRIPTION,
 					sourceQuests = { 86652 },	-- Left in the Shadows
 					provider = { "n", 244479 },	-- Loa Speaker Kinduru
 					coord = { 43.8, 68.4, MAP.MIDNIGHT.ZULAMAN },
@@ -410,7 +502,7 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.ZULAMAN, {
 				------ Stay awhile and listen ------
 				hqt(92125, {	-- Stay awhile and listen: Zul'jarra
 					name = "Stay awhile and listen: Zul'jarra",
-					description = "Dialogue becomes available after accepting 'Shadebasin Watch' (86657).",
+					description = DIALOGUE_BECOMES_AVAILABLE_AFTER_ACCEPTING_SHADEBASIN_WATCH_DESCRIPTION,
 					sourceQuests = { 86809 },	-- Test of Conviction
 					provider = { "n", 236141 },	-- Zul'jarra
 					coord = { 52.4, 81.0, MAP.MIDNIGHT.ZULAMAN },
@@ -652,7 +744,7 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.ZULAMAN, {
 				------ Stay awhile and listen ------
 				hqt(92108, {	-- Stay awhile and listen: Zul'jan
 					name = "Stay awhile and listen: Zul'jan",
-					description = "Dialogue becomes available during 'Broken Bridges' (91062).",
+					description = DIALOGUE_BECOMES_AVAILABLE_DURING_BROKEN_BRIDGES_DESCRIPTION,
 					sourceQuests = { 86693 },	-- De Legend of Hash'ey
 					provider = { "n", 245646 },	-- Zul'jan
 					coord = { 51.3, 54.4, MAP.MIDNIGHT.ZULAMAN },
@@ -2267,7 +2359,7 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.ZULAMAN, {
 				header(HEADERS.AchCriteria, 62413.01, {	-- Legacy of the Amani
 				-- #endif
 					q(92897, {	-- The Preparations Are Complete
-						description = "You can get this Breadcrumb Quest from your Adventure Journal.",
+						description = YOU_CAN_GET_THIS_BREADCRUMB_QUEST_FROM_YOUR_DESCRIPTION,
 						--sourceQuest = 90867,	-- From Darkness, Light (Exo Note: This should be correct as the story picks up after the main campaign)
 						isBreadcrumb = true,
 					}),
@@ -2464,7 +2556,7 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.ZULAMAN, {
 					------ Stay awhile and listen ------
 					hqt(92898, {	-- Stay awhile and listen: Zul'jara
 						name = "Stay awhile and listen: Zul'jara",
-						description = "Dialogue becomes available after completing 'Dead End' (93012).",
+						description = DIALOGUE_BECOMES_AVAILABLE_AFTER_COMPLETING_DEAD_END_DESCRIPTION,
 						sourceQuest = 93012,	-- Dead End
 						qg = 253848,	-- Zul'jarra
 						coord = { 43.8, 68.4, MAP.MIDNIGHT.ZULAMAN },

@@ -2,6 +2,278 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local PROVIDES_THE_ALLIANCE_BATTLE_PET_QUESTLINE_THE_QUESTS_DESCRIPTION = createLocalizationString({
+	readable = "Provides the Alliance Battle Pet questline, the quests are given in the following order...",
+	constant = "PROVIDES_THE_ALLIANCE_BATTLE_PET_QUESTLINE_THE_QUESTS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Provides the Alliance Battle Pet questline, the quests are given in the following order:\n\n1. The initial quests touring southern Eastern Kingdoms\n2. 'Battle Pet Tamers: Eastern Kingdoms' + 'Battle Pet Tamers: Kalimdor'\n3. 'Grand Master Lydia Accoste' + 'Grand Master Trixxy'\n4. 'Battle Pet Tamers: Outland'\n5. 'Grand Master Antari'\n6. 'Battle Pet Tamers: Northrend'\n7. 'Grand Master Payne'\n8. 'Battle Pet Tamers: Cataclysm'\n9. 'Grand Master Obalis'\n10. 'Battle Pet Tamers: Pandaria'\n11. 'Grand Master Aki'\n\nNew quests might not be given until the daily reset.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "提供联盟宠物对战任务线，任务按以下顺序给予：\n\n1. 游览东部王国南部的初始任务\n2. “宠物训练师：东部王国”+“宠物训练师：卡利姆多”\n3. “宗师莉迪亚·阿科斯特”+“宗师崔克西”\n4. “宠物训练师：外域”\n5. “宗师安塔里”\n6. “宠物训练师：诺森德”\n7. “宗师佩恩”\n8. “宠物训练师：大灾变”\n9. “宗师奥巴利斯”\n10. “宠物训练师：潘达利亚”\n11. “宗师阿基”\n\n新任务可能要等到每日重置后才会给予。",
+		-- TODO: tw = "",
+	},
+});
+local PROVIDES_THE_ALLIANCE_BATTLE_PET_QUESTLINE_THE_QUESTS_52364_DESCRIPTION = createLocalizationString({
+	readable = "Provides the Alliance Battle Pet questline, the quests are given in the following order...",
+	constant = "PROVIDES_THE_ALLIANCE_BATTLE_PET_QUESTLINE_THE_QUESTS_52364_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Provides the Alliance Battle Pet questline, the quests are given in the following order:\n\n1. The initial quests touring southern Eastern Kingdoms\n2. 'Battle Pet Tamers: Eastern Kingdoms' + 'Battle Pet Tamers: Kalimdor'\n3. 'Grand Master Lydia Accoste' + 'Grand Master Trixxy'\n4. 'Battle Pet Tamers: Outland'\n5. 'Grand Master Antari'\n6. 'Battle Pet Tamers: Northrend'\n7. 'Grand Master Payne'\n8. 'Battle Pet Tamers: Cataclysm'\n9. 'Grand Master Obalis'\n10. 'Battle Pet Tamers: Pandaria'\n11. 'Grand Master Aki'\n\nYou might have to tinker with Chromie time on low-level character to obtain these account-wide quests, and new quest might not be given until the daily reset.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "提供联盟宠物对战任务线，任务按以下顺序给予：\n\n1. 游览东部王国南部的初始任务\n2. “宠物训练师：东部王国”+“宠物训练师：卡利姆多”\n3. “宗师莉迪亚·阿科斯特”+“宗师崔克西”\n4. “宠物训练师：外域”\n5. “宗师安塔里”\n6. “宠物训练师：诺森德”\n7. “宗师佩恩”\n8. “宠物训练师：大灾变”\n9. “宗师奥巴利斯”\n10. “宠物训练师：潘达利亚”\n11. “宗师阿基”\n\n你可能需要在低等级角色上调整克罗米时间线才能获得这些账号通用的任务，而且新任务可能要等到每日重置后才会给予。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_QUEST_IS_AUTOMATICALLY_OFFERED_DESCRIPTION = createLocalizationString({
+	readable = "This quest is automatically offered.",
+	constant = "THIS_QUEST_IS_AUTOMATICALLY_OFFERED_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This quest is automatically offered.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "此任务会自动提供。",
+		-- TODO: tw = "",
+	},
+});
+local IF_THIS_QUEST_IS_NOT_AUTOMATICALLY_OFFERED_YOU_DESCRIPTION = createLocalizationString({
+	readable = "If this quest is not automatically offered, you can try picking it up from a War Board,...",
+	constant = "IF_THIS_QUEST_IS_NOT_AUTOMATICALLY_OFFERED_YOU_DESCRIPTION",
+	export = true,
+	text = {
+		en = "If this quest is not automatically offered, you can try picking it up from a War Board, or taking the boat from Stormwind to Boralus.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "如果此任务没有自动提供，你可以尝试从战争公告板接取，或从暴风城坐船前往伯拉勒斯。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_QUEST_GETS_MARKED_AS_COMPLETED_WHEN_YOU_CCB45_DESCRIPTION = createLocalizationString({
+	readable = "This quest gets marked as completed when you complete the quest 'Dungar Longdrink' (263...",
+	constant = "THIS_QUEST_GETS_MARKED_AS_COMPLETED_WHEN_YOU_CCB45_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This quest gets marked as completed when you complete the quest 'Dungar Longdrink' (26395).",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "完成“杜加尔·朗德瑞克”（26395）任务后，此任务会被标记为已完成。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_QUEST_IS_AUTOMATICALLY_OFFERED_TO_ALLIANCE_PLAYERS_DESCRIPTION = createLocalizationString({
+	readable = "This quest is automatically offered to Alliance players upon reaching the specified level.",
+	constant = "THIS_QUEST_IS_AUTOMATICALLY_OFFERED_TO_ALLIANCE_PLAYERS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This quest is automatically offered to Alliance players upon reaching the specified level.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "联盟玩家达到指定等级时会自动获得此任务。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_QUEST_IS_AUTOMATICALLY_GRANTED_TO_PANDAREN_UPON_DESCRIPTION = createLocalizationString({
+	readable = "This quest is automatically granted to Pandaren upon reaching the specified level.",
+	constant = "THIS_QUEST_IS_AUTOMATICALLY_GRANTED_TO_PANDAREN_UPON_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This quest is automatically granted to Pandaren upon reaching the specified level.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "熊猫人达到指定等级时会自动获得此任务。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_ITEM_IS_STILL_AVAILABLE_IN_THE_GHOSTLANDS_DESCRIPTION = createLocalizationString({
+	readable = "This item is still available in the Ghostlands for Blood Elf Mages, originally only ava...",
+	constant = "THIS_ITEM_IS_STILL_AVAILABLE_IN_THE_GHOSTLANDS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This item is still available in the Ghostlands for Blood Elf Mages, originally only available to the Alliance in Stormwind.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "血精灵法师仍可在幽魂之地获得此物品，最初仅联盟玩家可在暴风城获得。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_ITEM_IS_STILL_AVAILABLE_IN_EVERSONG_WOODS_DESCRIPTION = createLocalizationString({
+	readable = "This item is still available in Eversong Woods for Horde Mages.",
+	constant = "THIS_ITEM_IS_STILL_AVAILABLE_IN_EVERSONG_WOODS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This item is still available in Eversong Woods for Horde Mages.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "部落法师仍可在永歌森林获得此物品。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_QUEST_GETS_MARKED_AS_COMPLETED_WHEN_YOU_FFFC4_DESCRIPTION = createLocalizationString({
+	readable = "This quest gets marked as completed when you complete the quest 'Return to Argus' (2639...",
+	constant = "THIS_QUEST_GETS_MARKED_AS_COMPLETED_WHEN_YOU_FFFC4_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This quest gets marked as completed when you complete the quest 'Return to Argus' (26396) in Elwynn Forest.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "完成艾尔文森林中的“返回阿古斯身边”（26396）任务后，此任务会被标记为已完成。",
+		-- TODO: tw = "",
+	},
+});
+local IN_ORDER_TO_GET_THIS_YOU_MUST_DO_DESCRIPTION = createLocalizationString({
+	readable = "In order to get this you must do the scenario 'Battle for Broken Shore' and on Stage 6...",
+	constant = "IN_ORDER_TO_GET_THIS_YOU_MUST_DO_DESCRIPTION",
+	export = true,
+	text = {
+		en = "In order to get this you must do the scenario 'Battle for Broken Shore' and on Stage 6 search for a pile of ash titled 'Ashes of a Fallen Crusader' to retrieve the item. You will then go to 85, 69 in Elywnn Forest located at the Eastvale Logging Camp. From there you will go to the bedroom on the second floor to talk to Alaina. After talking to her leave (log or swap zones) and then come back to her to retrieve the item.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "要获得此物品，你必须完成场景战役“破碎海滩之战”，并在第6阶段寻找名为“陨落十字军的骨灰”的一堆骨灰来拾取物品。然后前往艾尔文森林东谷伐木场的坐标（85, 69），到二楼卧室与阿莱娜交谈。与她交谈后离开（登出或切换区域），再回来找她即可拾取物品。",
+		-- TODO: tw = "",
+	},
+});
+local EMOTE_TIRED_AT_HIM_TO_GET_THE_TOY_DESCRIPTION = createLocalizationString({
+	readable = "Emote /tired at him to get the toy. Horde players can do this, too!",
+	constant = "EMOTE_TIRED_AT_HIM_TO_GET_THE_TOY_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Emote |cFFFFFFFF/tired|r at him to get the toy. Horde players can do this, too!",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "对他使用表情|cFFFFFFFF/tired|r即可获得玩具。部落玩家也可以这样做！",
+		-- TODO: tw = "",
+	},
+});
+local BLIZZARD_STRIKES_AGAIN_IN_ORDER_TO_TRANSMOG_THESE_DESCRIPTION = createLocalizationString({
+	readable = "Blizzard strikes again. In order to transmog these, you need to have the original title...",
+	constant = "BLIZZARD_STRIKES_AGAIN_IN_ORDER_TO_TRANSMOG_THESE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Blizzard strikes again. In order to transmog these, you need to have the original title associated with the gear. However, you can still collect them even if you've never had the title.\n\nThese items will require a refresh/reload to register as collected, and it's highly recommended that you keep them in your bank/void storage for later. You'll likely randomly lose credit for them and have to re-equip them to remind the game they exist.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "暴雪又搞事了。要幻化这些物品，你需要拥有与该装备关联的原始头衔。不过，即使你从未获得过该头衔，仍然可以收集它们。\n\n这些物品需要刷新/重载后才会登记为已收集，强烈建议你以后把它们保留在银行/虚空仓库中。你很可能会随机失去它们的收集记录，必须重新装备它们才能让游戏记起它们的存在。",
+		-- TODO: tw = "",
+	},
+});
+local THE_VENDOR_WANDERS_AROUND_STORMWIND_AT_RANDOM_TIMES_DESCRIPTION = createLocalizationString({
+	readable = "The vendor wanders around Stormwind at random times. He is not always available.",
+	constant = "THE_VENDOR_WANDERS_AROUND_STORMWIND_AT_RANDOM_TIMES_DESCRIPTION",
+	export = true,
+	text = {
+		en = "The vendor wanders around Stormwind at random times. He is not always available.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "该商人在随机时间游荡于暴风城各处，并非一直都在。",
+		-- TODO: tw = "",
+	},
+});
+local APPEARS_IN_STORMWIND_AFTER_WAR_OF_THORNS_DESCRIPTION = createLocalizationString({
+	readable = "Appears in Stormwind after War of Thorns.",
+	constant = "APPEARS_IN_STORMWIND_AFTER_WAR_OF_THORNS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Appears in Stormwind after War of Thorns.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在荆棘之战后出现于暴风城。",
+		-- TODO: tw = "",
+	},
+});
+
 local JEWELCRAFTING_AWARD_GROUPS = {
 	currency(361),	-- Illustrious Jewelcrafter's Token
 };
@@ -118,11 +390,10 @@ maproot(EASTERN_KINGDOMS, STORMWIND_CITY, {
 			n(63596, {	-- Audrey Burnhep
 				coord = { 69.2, 25.0, STORMWIND_CITY },
 				timeline = { ADDED_5_0_4 },
-				description =
 					-- #if BEFORE 9.0.3
-					"Provides the Alliance Battle Pet questline, the quests are given in the following order:\n\n1. The initial quests touring southern Eastern Kingdoms\n2. 'Battle Pet Tamers: Eastern Kingdoms' + 'Battle Pet Tamers: Kalimdor'\n3. 'Grand Master Lydia Accoste' + 'Grand Master Trixxy'\n4. 'Battle Pet Tamers: Outland'\n5. 'Grand Master Antari'\n6. 'Battle Pet Tamers: Northrend'\n7. 'Grand Master Payne'\n8. 'Battle Pet Tamers: Cataclysm'\n9. 'Grand Master Obalis'\n10. 'Battle Pet Tamers: Pandaria'\n11. 'Grand Master Aki'\n\nNew quests might not be given until the daily reset.",
+					description = PROVIDES_THE_ALLIANCE_BATTLE_PET_QUESTLINE_THE_QUESTS_DESCRIPTION,
 					-- #else
-					"Provides the Alliance Battle Pet questline, the quests are given in the following order:\n\n1. The initial quests touring southern Eastern Kingdoms\n2. 'Battle Pet Tamers: Eastern Kingdoms' + 'Battle Pet Tamers: Kalimdor'\n3. 'Grand Master Lydia Accoste' + 'Grand Master Trixxy'\n4. 'Battle Pet Tamers: Outland'\n5. 'Grand Master Antari'\n6. 'Battle Pet Tamers: Northrend'\n7. 'Grand Master Payne'\n8. 'Battle Pet Tamers: Cataclysm'\n9. 'Grand Master Obalis'\n10. 'Battle Pet Tamers: Pandaria'\n11. 'Grand Master Aki'\n\nYou might have to tinker with Chromie time on low-level character to obtain these account-wide quests, and new quest might not be given until the daily reset.",
+					description = PROVIDES_THE_ALLIANCE_BATTLE_PET_QUESTLINE_THE_QUESTS_52364_DESCRIPTION,
 					-- #endif
 				races = ALLIANCE_ONLY,
 				groups = {
@@ -135,7 +406,7 @@ maproot(EASTERN_KINGDOMS, STORMWIND_CITY, {
 			}),
 			-- Infamous Breadcrumbs, these are offered at the end of the training quests in each of the starter zones. Can't find any info on which one is appropriate to which map, so this is going to need to be something figured out on an entirely new account that has done none of the pet battle quests
 			q(32008, {	-- Audrey Burnhep
-				description = "|CFFFF0000Do not under any circumstances abandon this quest, you cannot reobtain it.|r",
+				description = [[~L.CFFFF0000DO_NOT_UNDER_ANY_CIRCUMSTANCES_ABANDON_THIS_QUEST_DESCRIPTION]],
 				qg = 63596,	-- Audrey Burnhep
 				coord = { 69.2, 25.0, STORMWIND_CITY },
 				timeline = { ADDED_5_0_4 },
@@ -897,7 +1168,7 @@ maproot(EASTERN_KINGDOMS, STORMWIND_CITY, {
 				lvl = 25,
 			}),
 			q(62250, {	-- A New Adventure Awaits
-				description = "This quest is automatically offered upon reaching the specified level while in Chromie Time.",
+				description = [[~L.THIS_QUEST_IS_AUTOMATICALLY_OFFERED_UPON_REACHING_THE_DESCRIPTION]],
 				timeline = { CREATED_9_0_2, ADDED_10_0_2 },
 				races = ALLIANCE_ONLY,
 				lockCriteria = { 1, "lvl", 61 },	-- either level or some HQT probably locks this... good luck
@@ -1056,7 +1327,7 @@ maproot(EASTERN_KINGDOMS, STORMWIND_CITY, {
 				},
 			}),
 			q(58496, {	-- An Unwelcome Advisor
-				description = "This quest is automatically offered.",
+				description = THIS_QUEST_IS_AUTOMATICALLY_OFFERED_DESCRIPTION,
 				provider = { "o", 369893 },	-- Urgent Missive
 				coord = { 68.1, 22.4, BORALUS },	-- Urgent Missive
 				timeline = { ADDED_8_3_0 },
@@ -1194,7 +1465,7 @@ maproot(EASTERN_KINGDOMS, STORMWIND_CITY, {
 				-- #endif
 			}),
 			q(53370, {	-- Battle for Azeroth: Hour of Reckoning [SL+] / Hour of Reckoning
-				description = "If this quest is not automatically offered, you can try picking it up from a War Board, or taking the boat from Stormwind to Boralus.",
+				description = IF_THIS_QUEST_IS_NOT_AUTOMATICALLY_OFFERED_YOU_DESCRIPTION,
 				qg = 144095,	-- Master Mathias Shaw
 				timeline = { ADDED_8_0_1, REMOVED_9_0_1 },
 				races = ALLIANCE_ONLY,
@@ -1580,7 +1851,7 @@ maproot(EASTERN_KINGDOMS, STORMWIND_CITY, {
 			}),
 			q(6261, {	-- Dungar Longdrink
 				-- #if AFTER 4.0.3
-				description = "This quest gets marked as completed when you complete the quest 'Dungar Longdrink' (26395).",
+				description = THIS_QUEST_GETS_MARKED_AS_COMPLETED_WHEN_YOU_CCB45_DESCRIPTION,
 				-- #endif
 				sourceQuest = 6281,	-- Continue to Stormwind
 				qg = 1323,	-- Osric Strang
@@ -1790,7 +2061,7 @@ maproot(EASTERN_KINGDOMS, STORMWIND_CITY, {
 				lvl = 56,
 			}),
 			q(27675, {	-- Forged Documents
-				description = "After creating Forged Documents with Inscription, search the city for an NPC to accept them - the quest can end in a variety of different places.",
+				description = [[~L.AFTER_CREATING_FORGED_DOCUMENTS_WITH_INSCRIPTION_SEARCH_THE_DESCRIPTION]],
 				qs = 62056,	-- Forged Documents (QS!)
 				timeline = { ADDED_4_0_3 },
 				requireSkill = INSCRIPTION,
@@ -2106,7 +2377,7 @@ maproot(EASTERN_KINGDOMS, STORMWIND_CITY, {
 				},
 			}),
 			q(32675, {	-- I Believe You Can Fly
-				description = "This quest is automatically offered to Alliance players upon reaching the specified level.",
+				description = THIS_QUEST_IS_AUTOMATICALLY_OFFERED_TO_ALLIANCE_PLAYERS_DESCRIPTION,
 				timeline = { ADDED_5_2_0, REMOVED_10_1_5 },
 				races = ALLIANCE_ONLY,
 				lockCriteria = { 1,
@@ -2292,7 +2563,7 @@ maproot(EASTERN_KINGDOMS, STORMWIND_CITY, {
 				lvl = 20,
 			}),
 			q(32665, {	-- Learn To Ride
-				description = "This quest is automatically granted to Pandaren upon reaching the specified level.",
+				description = THIS_QUEST_IS_AUTOMATICALLY_GRANTED_TO_PANDAREN_UPON_DESCRIPTION,
 				timeline = { ADDED_5_2_0, REMOVED_10_1_5 },
 				races = { PANDAREN_ALLIANCE },
 				lockCriteria = { 1,
@@ -2427,7 +2698,7 @@ maproot(EASTERN_KINGDOMS, STORMWIND_CITY, {
 				groups = {
 					i(7509, {	-- Manaweave Robe
 						-- #if AFTER 4.0.3
-						description = "This item is still available in the Ghostlands for Blood Elf Mages, originally only available to the Alliance in Stormwind.",
+						description = THIS_ITEM_IS_STILL_AVAILABLE_IN_THE_GHOSTLANDS_DESCRIPTION,
 						-- #endif
 						-- Item is still available in the Ghostlands for Horde, but removed from this source.
 					}),
@@ -2555,13 +2826,13 @@ maproot(EASTERN_KINGDOMS, STORMWIND_CITY, {
 					}),
 					i(7508, {	-- Ley Orb
 						-- #if AFTER 4.0.3
-						description = "This item is still available in Eversong Woods for Horde Mages.",
+						description = THIS_ITEM_IS_STILL_AVAILABLE_IN_EVERSONG_WOODS_DESCRIPTION,
 						-- #endif
 						-- Item is still available in the Eversong Woods for Horde, but removed from this source.
 					}),
 					i(9513, {	-- Ley Staff
 						-- #if AFTER 4.0.3
-						description = "This item is still available in Eversong Woods for Horde Mages.",
+						description = THIS_ITEM_IS_STILL_AVAILABLE_IN_EVERSONG_WOODS_DESCRIPTION,
 						-- #endif
 						-- Item is still available in the Eversong Woods for Horde, but removed from this source.
 					}),
@@ -2855,7 +3126,7 @@ maproot(EASTERN_KINGDOMS, STORMWIND_CITY, {
 			}),
 			q(6285, {	-- Return to Lewis
 				-- #if AFTER 4.0.3
-				description = "This quest gets marked as completed when you complete the quest 'Return to Argus' (26396) in Elwynn Forest.",
+				description = THIS_QUEST_GETS_MARKED_AS_COMPLETED_WHEN_YOU_FFFC4_DESCRIPTION,
 				-- #endif
 				sourceQuest = 6261,	-- Dungar Longdrink
 				qg = 352,	-- Dungar Longdrink <Gryphon Master>
@@ -3110,7 +3381,7 @@ maproot(EASTERN_KINGDOMS, STORMWIND_CITY, {
 						coord = { 42.0, 42.0, BROKEN_ISLES},
 						groups = {
 							i(139389, {	-- Charred Locket
-								description = "In order to get this you must do the scenario 'Battle for Broken Shore' and on Stage 6 search for a pile of ash titled 'Ashes of a Fallen Crusader' to retrieve the item. You will then go to 85, 69 in Elywnn Forest located at the Eastvale Logging Camp. From there you will go to the bedroom on the second floor to talk to Alaina. After talking to her leave (log or swap zones) and then come back to her to retrieve the item.",
+								description = IN_ORDER_TO_GET_THIS_YOU_MUST_DO_DESCRIPTION,
 								groups = {
 									o(252069, {	-- Alaina's Belongings
 										coord = { 85.6, 69.7, ELWYNN_FOREST },
@@ -3460,7 +3731,7 @@ maproot(EASTERN_KINGDOMS, STORMWIND_CITY, {
 				lvl = 28,
 			}),
 			q(1447, {	-- The Missing Diplomat (8/17)
-				description = "Dashel Stonefist will spawn 2 level 26 adds to fight alongside him.",
+				description = [[~L.DASHEL_STONEFIST_WILL_SPAWN_LEVEL_ADDS_TO_FIGHT_DESCRIPTION]],
 				sourceQuest = 1246,	-- The Missing Diplomat (7/17)
 				qg = 4961,	-- Dashel Stonefist
 				coords = {
@@ -3551,7 +3822,7 @@ maproot(EASTERN_KINGDOMS, STORMWIND_CITY, {
 					}),
 					i(9367, {	-- Plans: Golden Scale Gauntlets (RECIPE!)
 						-- #if BEFORE 4.0.3
-						description = "This item can be sold on the Neutral Auction House to Horde Blacksmiths for a... nominal fee.\n\nOnly naturally accessible to Alliance Blacksmiths.",
+						description = [[~L.THIS_ITEM_CAN_BE_SOLD_ON_THE_NEUTRAL_DESCRIPTION]],
 						-- #endif
 						timeline = { REMOVED_4_0_3 },
 					}),
@@ -3966,7 +4237,7 @@ maproot(EASTERN_KINGDOMS, STORMWIND_CITY, {
 				lvl = 20,
 				groups = {
 					objective(1, {	-- Diagnosis Complete
-						description = "Type /lay to lie down to be examined.",
+						description = [[~L.TYPE_LAY_TO_LIE_DOWN_TO_BE_EXAMINED_DESCRIPTION]],
 					}),
 				},
 			}),
@@ -4162,7 +4433,7 @@ maproot(EASTERN_KINGDOMS, STORMWIND_CITY, {
 							{ "o", 103628 },	-- Ur's Treatise on Shadow Magic
 						},
 						coord = { 79.0, 37.6, REDRIDGE_MOUNTAINS },
-						description = "Located in one of the bookshelves at the top of the tower.",
+						description = [[~L.LOCATED_IN_ONE_OF_THE_BOOKSHELVES_AT_THE_DESCRIPTION]],
 					}),
 				},
 			}),
@@ -4215,7 +4486,7 @@ maproot(EASTERN_KINGDOMS, STORMWIND_CITY, {
 						coord = { 26.0, 22.0, ASHENVALE },
 					}),
 					i(190308, {	-- 0/1 Burning Torch
-						description = "You can light the torch using a campfire. If you don't have the cooking skill (or mats), you can go to the campfire near Talen at 15,31. Once lit, toss the torch on to the Archaeologist's Cart.",
+						description = [[~L.YOU_CAN_LIGHT_THE_TORCH_USING_A_CAMPFIRE_DESCRIPTION]],
 						providers = {
 							{ "i", 190307 },	-- Unlit Torch
 							{ "o", createCustomObject({	-- Unlit Torch [Couldn't find the proper objectID, so I faked it.]
@@ -4338,7 +4609,7 @@ maproot(EASTERN_KINGDOMS, STORMWIND_CITY, {
 				},
 			}),
 			n(112958, {	-- Soulare of Andorhal
-				description = "Emote |cFFFFFFFF/tired|r at him to get the toy. Horde players can do this, too!",
+				description = EMOTE_TIRED_AT_HIM_TO_GET_THE_TOY_DESCRIPTION,
 				coord = { 38.1, 64.4, STORMWIND_CITY },
 				timeline = { ADDED_7_0_3 },
 				groups = {
@@ -4723,7 +4994,7 @@ maproot(EASTERN_KINGDOMS, STORMWIND_CITY, {
 			})),
 			n(12777, {	-- Captain Dirgehammer <Armor Quartermaster>
 				-- #if BEFORE TBC
-				description = "Found within the Champion's Hall.",
+				description = [[~L.FOUND_WITHIN_THE_CHAMPIONS_HALL_DESCRIPTION]],
 				-- #else
 				coord = { 75.0, 67.5, STORMWIND_CITY },
 				-- #endif
@@ -4885,7 +5156,7 @@ maproot(EASTERN_KINGDOMS, STORMWIND_CITY, {
 			-- 34079: Captain O'Neal <Jewelcrafting Quartermaster> (Wrath season 2?)
 			n(12782, {	-- Captain O'Neal <Weapons Quartermaster>
 				-- #if BEFORE WRATH
-				description = "Found within the Champion's Hall.",
+				description = [[~L.FOUND_WITHIN_THE_CHAMPIONS_HALL_DESCRIPTION]],
 				-- #endif
 				timeline = { REMOVED_3_0_2 },
 				-- #if BEFORE 3.0.2.8970
@@ -5256,7 +5527,7 @@ maproot(EASTERN_KINGDOMS, STORMWIND_CITY, {
 					{ 73.0, 37.0, STORMWIND_CITY },	-- Pig and Whistle Tavern
 					-- #endif
 				},
-				description = "Elly is walking around in the Tavern.",
+				description = [[~L.ELLY_IS_WALKING_AROUND_IN_THE_TAVERN_DESCRIPTION]],
 				races = ALLIANCE_ONLY,
 				sym = {{ "select", "itemID",
 					1179,	-- Ice Cold Milk
@@ -5294,7 +5565,7 @@ maproot(EASTERN_KINGDOMS, STORMWIND_CITY, {
 				races = ALLIANCE_ONLY,
 				groups = TIER_THIRTEEN_GROUPS,
 				-- #if AFTER 4.3.0
-				description = "Sells gear related to Cataclysm raid tier 13 (Dragon Soul).",
+				description = [[~L.SELLS_GEAR_RELATED_TO_CATACLYSM_RAID_TIER_DRAGON_DESCRIPTION]],
 				-- #endif
 			}),
 			n(1303, {	-- Felicia Gump <Herbalism Supplier>
@@ -5806,7 +6077,7 @@ maproot(EASTERN_KINGDOMS, STORMWIND_CITY, {
 			-- #endif
 			n(12784, {	-- Lieutenant Jackspring <Legacy Weapon Quartermaster> [WRATH+] / Lieutenant Jackspring <Weapons Quartermaster>
 				-- #if NOT ANYCLASSIC
-				description = "Blizzard strikes again. In order to transmog these, you need to have the original title associated with the gear. However, you can still collect them even if you've never had the title.\n\nThese items will require a refresh/reload to register as collected, and it's highly recommended that you keep them in your bank/void storage for later. You'll likely randomly lose credit for them and have to re-equip them to remind the game they exist.",
+				description = BLIZZARD_STRIKES_AGAIN_IN_ORDER_TO_TRANSMOG_THESE_DESCRIPTION,
 				-- #endif
 				coords = {
 					-- #if AFTER WRATH
@@ -5836,7 +6107,7 @@ maproot(EASTERN_KINGDOMS, STORMWIND_CITY, {
 				-- #if AFTER WRATH
 				coord = { 76.2, 65.6, STORMWIND_CITY },
 				-- #else
-				description = "Found within the Champion's Hall.",
+				description = [[~L.FOUND_WITHIN_THE_CHAMPIONS_HALL_DESCRIPTION]],
 				-- #endif
 				races = ALLIANCE_ONLY,
 				groups = pvp({
@@ -5976,7 +6247,7 @@ maproot(EASTERN_KINGDOMS, STORMWIND_CITY, {
 			-- #endif
 			n(8666, {	-- Lil Timmy <Boy with kittens>
 				-- #if AFTER WRATH
-				description = "The vendor wanders around Stormwind at random times. He is not always available.",
+				description = THE_VENDOR_WANDERS_AROUND_STORMWIND_AT_RANDOM_TIMES_DESCRIPTION,
 				-- #else
 				coord = { 64.0, 38.0, STORMWIND_CITY },
 				-- #endif
@@ -5996,11 +6267,10 @@ maproot(EASTERN_KINGDOMS, STORMWIND_CITY, {
 					{ 55.6, 58.8, STORMWIND_CITY },
 					-- #endif
 				},
-				description =
 					-- #if BEFORE 10.1
-					"This NPC is only available on July 4th (US) or September 30th (EU).",
+					description = [[~L.THIS_NPC_IS_ONLY_AVAILABLE_ON_JULY_4TH_136FA_DESCRIPTION]],
 					-- #else
-					"This NPC is only available on July 4th.",
+					description = [[~L.THIS_NPC_IS_ONLY_AVAILABLE_ON_JULY_4TH_DESCRIPTION]],
 					-- #endif
 				races = ALLIANCE_ONLY,
 				groups = {
@@ -6205,7 +6475,7 @@ maproot(EASTERN_KINGDOMS, STORMWIND_CITY, {
 			-- #if BEFORE TWW
 			-- #if AFTER 8.0.1
 			n(50307, {	-- Lord Candren <Gilneas Quartermaster>
-				description = "Appears in Stormwind after War of Thorns.",
+				description = APPEARS_IN_STORMWIND_AFTER_WAR_OF_THORNS_DESCRIPTION,
 				coord = { 56.1, 13.2, STORMWIND_CITY },
 				races = ALLIANCE_ONLY,
 				groups = bubbleDownClassicRep(FACTION_GILNEAS, {
@@ -6246,7 +6516,7 @@ maproot(EASTERN_KINGDOMS, STORMWIND_CITY, {
 				races = ALLIANCE_ONLY,
 				groups = TIER_TWELVE_GROUPS,
 				-- #if AFTER 4.2.0
-				description = "Sells gear related to Cataclysm raid tier 12 (Firelands) as well as Baradin Hold.",
+				description = [[~L.SELLS_GEAR_RELATED_TO_CATACLYSM_RAID_TIER_FIRELANDS_DESCRIPTION]],
 				-- #endif
 			}),
 			n(1287, {	-- Marda Weller <Weapons Merchant>
@@ -6315,7 +6585,7 @@ maproot(EASTERN_KINGDOMS, STORMWIND_CITY, {
 			}),
 			n(12781, {	-- Master Sergeant Biggins <Accessories Quartermaster> [WRATH+] / Master Sergeant Biggins <Officer Accessories Quartermaster>
 				-- #if BEFORE TBC
-				description = "Found within the Champion's Hall.",
+				description = [[~L.FOUND_WITHIN_THE_CHAMPIONS_HALL_DESCRIPTION]],
 				-- #else
 				coord = { 75.2, 66.8, STORMWIND_CITY },
 				-- #endif
@@ -6608,7 +6878,7 @@ maproot(EASTERN_KINGDOMS, STORMWIND_CITY, {
 				},
 			}),
 			n(167429, {	-- Quartermaster Richter
-				description = "Only sells items once the achievement |cffebae34Exile's Reach|r [14222] is completed.",
+				description = [[~L.ONLY_SELLS_ITEMS_ONCE_THE_ACHIEVEMENT_EXILES_REACH_DESCRIPTION]],
 				coord = { 79.5, 69.0, STORMWIND_CITY },
 				timeline = { ADDED_9_0_1 },
 				races = ALLIANCE_ONLY,
@@ -6879,7 +7149,7 @@ maproot(EASTERN_KINGDOMS, STORMWIND_CITY, {
 				},
 			}),
 			n(256071, {	-- Solelo <Traveling Book Shop>
-				description = "Not all items are sold each day.",
+				description = [[~L.NOT_ALL_ITEMS_ARE_SOLD_EACH_DAY_DESCRIPTION]],
 				coord = { 49.4, 80.8, STORMWIND_CITY },
 				timeline = { ADDED_11_2_7 },
 				races = ALLIANCE_ONLY,
@@ -6980,7 +7250,7 @@ maproot(EASTERN_KINGDOMS, STORMWIND_CITY, {
 				timeline = { ADDED_4_3_0 },
 				races = ALLIANCE_ONLY,
 				groups = TIER_ELEVEN_GROUPS,
-				description = "Sells gear related to Cataclysm raid tier 11 (Throne of the Four Winds, Blackwing Descent, and Bastion of Twilight) as well as Baradin Hold.",
+				description = [[~L.SELLS_GEAR_RELATED_TO_CATACLYSM_RAID_TIER_THRONE_DESCRIPTION]],
 			}),
 			n(50524, {	-- Travis Nichols <Hot Coffee Vendor>
 				coord = { 69.4, 65.4, STORMWIND_CITY },
@@ -6989,7 +7259,7 @@ maproot(EASTERN_KINGDOMS, STORMWIND_CITY, {
 				groups = { i(33042) },	-- Black Coffee
 			}),
 			n(261231, {	-- Tuuran <Promotional Decor Resupply>
-				description = "This Vendor sells additional copies of the Promotional Decor only to players that have obtained it when the Promotion was active.",
+				description = [[~L.THIS_VENDOR_SELLS_ADDITIONAL_COPIES_OF_THE_PROMOTIONAL_DESCRIPTION]],
 				coord = { 48.5, 58.8, STORMWIND_CITY },
 				races = ALLIANCE_ONLY,
 				timeline = { ADDED_12_0_0 },

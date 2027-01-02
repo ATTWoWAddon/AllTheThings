@@ -1,3 +1,509 @@
+-- Descriptions used by this file.
+local CAN_BE_FOUND_SPREAD_THROUGH_THE_ZONE_AROUND_DESCRIPTION = createLocalizationString({
+	readable = "Can be found spread through the zone around the snowline, and as secondary pets.",
+	constant = "CAN_BE_FOUND_SPREAD_THROUGH_THE_ZONE_AROUND_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Can be found spread through the zone around the snowline, and as secondary pets.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "可在区域内雪线一带散布找到，也会作为副宠出现。",
+		-- TODO: tw = "",
+	},
+});
+local RESPAWNS_AFTER_SOME_MINUTES_AS_LONG_AS_THEIR_DESCRIPTION = createLocalizationString({
+	readable = "Respawns after some minutes as long as their Alpine Foxling parent is still alive. Can...",
+	constant = "RESPAWNS_AFTER_SOME_MINUTES_AS_LONG_AS_THEIR_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Respawns after some minutes as long as their Alpine Foxling parent is still alive. Can be found spread through the zone around the snowline, and common as secondary pets.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "只要其高山狐崽亲本仍然存活，数分钟后就会重新刷新。可在区域内雪线一带散布找到，作为副宠也很常见。",
+		-- TODO: tw = "",
+	},
+});
+local CAN_BE_FOUND_THROUGH_THE_SNOWY_VALLEYS_OF_DESCRIPTION = createLocalizationString({
+	readable = "Can be found through the snowy valleys of Kun-Lai Summit. This is a very good pet in Pv...",
+	constant = "CAN_BE_FOUND_THROUGH_THE_SNOWY_VALLEYS_OF_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Can be found through the snowy valleys of Kun-Lai Summit.\n\nThis is a very good pet in PvE, but is breed-dependent. You may want to capture multiple breeds.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "可在昆莱山的雪山山谷中找到。\n\n它在玩家对环境中是非常优秀的宠物，但取决于品种。你可能想多捕捉几个品种。",
+		-- TODO: tw = "",
+	},
+});
+local COMMONLY_FOUND_IN_GROUPS_OF_THREE_THROUGH_THE_DESCRIPTION = createLocalizationString({
+	readable = "Commonly found in groups of three through the grassy plains of Kun-Lai Summit.",
+	constant = "COMMONLY_FOUND_IN_GROUPS_OF_THREE_THROUGH_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Commonly found in groups of three through the grassy plains of Kun-Lai Summit.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "常以三只一组出现在昆莱山的草原上。",
+		-- TODO: tw = "",
+	},
+});
+local CAN_BE_FOUND_THROUGH_THE_SNOWY_VALLEYS_OF_2938E_DESCRIPTION = createLocalizationString({
+	readable = "Can be found through the snowy valleys of Kun-Lai Summit.",
+	constant = "CAN_BE_FOUND_THROUGH_THE_SNOWY_VALLEYS_OF_2938E_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Can be found through the snowy valleys of Kun-Lai Summit.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "可在昆莱山的雪山山谷中找到。",
+		-- TODO: tw = "",
+	},
+});
+local CAN_SOMETIMES_BE_FOUND_AS_A_PRIMARY_PET_DESCRIPTION = createLocalizationString({
+	readable = "Can sometimes be found as a primary pet at the given coords. Otherwise common as a seco...",
+	constant = "CAN_SOMETIMES_BE_FOUND_AS_A_PRIMARY_PET_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Can sometimes be found as a primary pet at the given coords. Otherwise common as a secondary pet through the zone.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "有时可在给定坐标作为主宠找到。此外在整个区域作为副宠很常见。",
+		-- TODO: tw = "",
+	},
+});
+local CAN_BE_FOUND_SPREAD_THROUGH_THE_GRASSY_PLAINS_DESCRIPTION = createLocalizationString({
+	readable = "Can be found spread through the grassy plains of Kun-Lai Summit, and common as secondar...",
+	constant = "CAN_BE_FOUND_SPREAD_THROUGH_THE_GRASSY_PLAINS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Can be found spread through the grassy plains of Kun-Lai Summit, and common as secondary pets.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "可在昆莱山的草原上散布找到，作为副宠也很常见。",
+		-- TODO: tw = "",
+	},
+});
+local RESPAWNS_AFTER_SOME_MINUTES_AS_LONG_AS_THEIR_E62A1_DESCRIPTION = createLocalizationString({
+	readable = "Respawns after some minutes as long as their Tolai Hare parent is still alive. Can be f...",
+	constant = "RESPAWNS_AFTER_SOME_MINUTES_AS_LONG_AS_THEIR_E62A1_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Respawns after some minutes as long as their Tolai Hare parent is still alive. Can be found spread through the grassy plains of Kun-Lai Summit, and common as secondary pets.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "只要其托莱兔亲本仍然存活，数分钟后就会重新刷新。可在昆莱山的草原上散布找到，作为副宠也很常见。",
+		-- TODO: tw = "",
+	},
+});
+local USE_THE_TONGUE_OF_BA_SHON_DESCRIPTION = createLocalizationString({
+	readable = "Use The Tongue of Ba-Shon.",
+	constant = "USE_THE_TONGUE_OF_BA_SHON_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Use |cFFFFD700The Tongue of Ba-Shon|r.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "使用|cFFFFD700巴什恩之舌|r。",
+		-- TODO: tw = "",
+	},
+});
+local MIGHT_NOT_BE_OBTAINABLE_UNTIL_YOU_COMPLETE_HEROS_DESCRIPTION = createLocalizationString({
+	readable = "Might not be obtainable until you complete Hero's Call-/Warchief's Commands: Townlong S...",
+	constant = "MIGHT_NOT_BE_OBTAINABLE_UNTIL_YOU_COMPLETE_HEROS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Might not be obtainable until you complete Hero's Call-/Warchief's Commands: Townlong Steppes.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "可能需要完成英雄的召唤/酋长的命令：螳螂高原后才能获得。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_VERSION_BECOMES_AVAILABLE_IF_YOU_ABANDON_THE_DESCRIPTION = createLocalizationString({
+	readable = "This version becomes available if you abandon the first version.",
+	constant = "THIS_VERSION_BECOMES_AVAILABLE_IF_YOU_ABANDON_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This version becomes available if you abandon the first version.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "如果放弃第一个版本，则可以接到此版本。",
+		-- TODO: tw = "",
+	},
+});
+local AUTOMATICALLY_GRANTED_AFTER_COMPLETING_THE_CRITERIA_FOR_IN_DESCRIPTION = createLocalizationString({
+	readable = "Automatically granted after completing the criteria for In Tents Channeling.",
+	constant = "AUTOMATICALLY_GRANTED_AFTER_COMPLETING_THE_CRITERIA_FOR_IN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Automatically granted after completing the criteria for |cFFFFD700In Tents Channeling|r.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "完成|cFFFFD700帐内引导|r的条件后自动获得。",
+		-- TODO: tw = "",
+	},
+});
+local ONLY_AVAILABLE_IF_YOU_ABANDON_THE_ORIGINAL_VERSION_DESCRIPTION = createLocalizationString({
+	readable = "Only available if you abandon the original version of the quest.",
+	constant = "ONLY_AVAILABLE_IF_YOU_ABANDON_THE_ORIGINAL_VERSION_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Only available if you abandon the original version of the quest.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "仅当你放弃该任务的原始版本后才可获得。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_QUEST_NEEDS_TO_BE_ACCEPTED_FROM_THE_DESCRIPTION = createLocalizationString({
+	readable = "This quest needs to be accepted from the 'Adventure Guide'.",
+	constant = "THIS_QUEST_NEEDS_TO_BE_ACCEPTED_FROM_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This quest needs to be accepted from the 'Adventure Guide'.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "此任务需要从“冒险指南”中接受。",
+		-- TODO: tw = "",
+	},
+});
+local ENTRANCE_IS_AT_DESCRIPTION = createLocalizationString({
+	readable = "Entrance is at 63.94 49.84.",
+	constant = "ENTRANCE_IS_AT_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Entrance is at |cFFFFD70063.94 49.84|r.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "入口位于|cFFFFD70063.94 49.84|r。",
+		-- TODO: tw = "",
+	},
+});
+local CAVE_ENTRANCE_IS_AT_GO_DOWN_AND_TO_DESCRIPTION = createLocalizationString({
+	readable = "Cave entrance is at 52.8 71.3, go down and to the section with water, it is in a rock....",
+	constant = "CAVE_ENTRANCE_IS_AT_GO_DOWN_AND_TO_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Cave entrance is at |cFFFFD70052.8 71.3|r, go down and to the section with water, it is in a rock. Might take some time to spawn.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "洞穴入口位于|cFFFFD70052.8 71.3|r，下去后前往有水的那片区域，它在一块岩石中。可能需要等一段时间才会刷新。",
+		-- TODO: tw = "",
+	},
+});
+local INSIDE_MO_MOS_CAVE_DESCRIPTION = createLocalizationString({
+	readable = "Inside Mo-Mo's Cave",
+	constant = "INSIDE_MO_MOS_CAVE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Inside Mo-Mo's Cave",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在莫莫的洞穴内",
+		-- TODO: tw = "",
+	},
+});
+local CAVE_ENTRANCE_IS_AT_THIS_CHEST_MIGHT_BE_DESCRIPTION = createLocalizationString({
+	readable = "Cave entrance is at 73.2, 73.6. This chest might be personal loot and obey rules based...",
+	constant = "CAVE_ENTRANCE_IS_AT_THIS_CHEST_MIGHT_BE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Cave entrance is at 73.2, 73.6. This chest might be personal loot and obey rules based on your current Spec, NOT your Loot Spec.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "洞穴入口位于73.2, 73.6。这个箱子可能是个人拾取，并遵循基于你当前专精的规则，而非你的拾取专精。",
+		-- TODO: tw = "",
+	},
+});
+local RECOMMENDED_TO_BE_AN_AGILITY_DPS_SPEC_HUNTER_DESCRIPTION = createLocalizationString({
+	readable = "Recommended to be an Agility DPS Spec (Hunter/Rogue) to guarantee this item.",
+	constant = "RECOMMENDED_TO_BE_AN_AGILITY_DPS_SPEC_HUNTER_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Recommended to be an Agility DPS Spec (Hunter/Rogue) to guarantee this item.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "推荐使用敏捷输出专精（猎人/潜行者）以确保获得此物品。",
+		-- TODO: tw = "",
+	},
+});
+local RECOMMENDED_TO_BE_IN_AN_INTELLECT_DPS_SPEC_DESCRIPTION = createLocalizationString({
+	readable = "Recommended to be in an Intellect DPS Spec (Mage/Warlock) to guarantee this item.",
+	constant = "RECOMMENDED_TO_BE_IN_AN_INTELLECT_DPS_SPEC_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Recommended to be in an Intellect DPS Spec (Mage/Warlock) to guarantee this item.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "推荐使用智力输出专精（法师/术士）以确保获得此物品。",
+		-- TODO: tw = "",
+	},
+});
+local RECOMMENDED_TO_BE_IN_A_STRENGTH_DPS_SPEC_DESCRIPTION = createLocalizationString({
+	readable = "Recommended to be in a Strength DPS Spec to guarantee this item.",
+	constant = "RECOMMENDED_TO_BE_IN_A_STRENGTH_DPS_SPEC_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Recommended to be in a Strength DPS Spec to guarantee this item.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "推荐使用力量输出专精以确保获得此物品。",
+		-- TODO: tw = "",
+	},
+});
+local RECOMMENDED_TO_BE_IN_A_HEALER_SPEC_TO_DESCRIPTION = createLocalizationString({
+	readable = "Recommended to be in a Healer Spec to guarantee this item.",
+	constant = "RECOMMENDED_TO_BE_IN_A_HEALER_SPEC_TO_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Recommended to be in a Healer Spec to guarantee this item.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "推荐使用治疗专精以确保获得此物品。",
+		-- TODO: tw = "",
+	},
+});
+local RECOMMENDED_TO_BE_IN_A_STRENGTH_TANK_SPEC_DESCRIPTION = createLocalizationString({
+	readable = "Recommended to be in a Strength Tank Spec to guarantee this item.",
+	constant = "RECOMMENDED_TO_BE_IN_A_STRENGTH_TANK_SPEC_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Recommended to be in a Strength Tank Spec to guarantee this item.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "推荐使用力量坦克专精以确保获得此物品。",
+		-- TODO: tw = "",
+	},
+});
+local ENTRANCE_IS_AT_EFBF0_DESCRIPTION = createLocalizationString({
+	readable = "Entrance is at 59.5 52.9.",
+	constant = "ENTRANCE_IS_AT_EFBF0_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Entrance is at |cFFFFD70059.5 52.9|r.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "入口位于|cFFFFD70059.5 52.9|r。",
+		-- TODO: tw = "",
+	},
+});
+local AT_THE_NORTH_END_OF_THE_CIRCULAR_ROOM_DESCRIPTION = createLocalizationString({
+	readable = "At the north end of the circular room at the back of the cave.",
+	constant = "AT_THE_NORTH_END_OF_THE_CIRCULAR_ROOM_DESCRIPTION",
+	export = true,
+	text = {
+		en = "At the north end of the circular room at the back of the cave.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在洞穴深处圆形房间的北端。",
+		-- TODO: tw = "",
+	},
+});
+local THE_SCROLL_IS_IN_THE_FIRST_BIG_ROOM_DESCRIPTION = createLocalizationString({
+	readable = "The scroll is in the first big room.",
+	constant = "THE_SCROLL_IS_IN_THE_FIRST_BIG_ROOM_DESCRIPTION",
+	export = true,
+	text = {
+		en = "The scroll is in the first big room.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "卷轴在第一个大房间里。",
+		-- TODO: tw = "",
+	},
+});
+local BEST_FARMED_BY_DOING_THE_BURLAP_GRIND_QUEST_DESCRIPTION = createLocalizationString({
+	readable = "Best farmed by doing The Burlap Grind quest. This can take more than a few hundred kill...",
+	constant = "BEST_FARMED_BY_DOING_THE_BURLAP_GRIND_QUEST_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Best farmed by doing The Burlap Grind quest. This can take more than a few hundred kills to drop.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "建议在进行“粗麻碾压者”任务期间刷取。可能需要击杀数百只猢狲才会掉落。",
+		-- TODO: tw = "",
+	},
+});
+local DANCE_WITH_GRANDPA_GRUMPLEFLOOT_TO_RECEIVE_THE_KNOCKOFF_DESCRIPTION = createLocalizationString({
+	readable = "Dance with Grandpa Grumplefloot to receive the Knockoff Grumplefloot.",
+	constant = "DANCE_WITH_GRANDPA_GRUMPLEFLOOT_TO_RECEIVE_THE_KNOCKOFF_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Dance with Grandpa Grumplefloot to receive the Knockoff Grumplefloot.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "与咕噜笛爷爷共舞即可获得山寨咕噜笛。",
+		-- TODO: tw = "",
+	},
+});
+
 ---------------------------------------------------
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
@@ -56,10 +562,10 @@ maproot(PANDARIA, KUN_LAI_SUMMIT, {
 		}),
 		battlepets({
 			pet(724, {	-- Alpine Foxling (PET!)
-				description = "Can be found spread through the zone around the snowline, and as secondary pets.",
+				description = CAN_BE_FOUND_SPREAD_THROUGH_THE_ZONE_AROUND_DESCRIPTION,
 			}),
 			pet(725, {	-- Alpine Foxling Kit (PET!)
-				description = "Respawns after some minutes as long as their Alpine Foxling parent is still alive. Can be found spread through the zone around the snowline, and common as secondary pets.",
+				description = RESPAWNS_AFTER_SOME_MINUTES_AS_LONG_AS_THEIR_DESCRIPTION,
 				coords = {
 					{ 40.0, 68.2, KUN_LAI_SUMMIT },	-- Shado Li Basin by Kota Basecamp
 					{ 39.2, 82.1, KUN_LAI_SUMMIT },	-- Kota Peak by Tallmug's Camp
@@ -67,28 +573,28 @@ maproot(PANDARIA, KUN_LAI_SUMMIT, {
 				},
 			}),
 			pet(1166, {	-- Kun-Lai Runt (PET!)
-				description = "Can be found through the snowy valleys of Kun-Lai Summit.\n\nThis is a very good pet in PvE, but is breed-dependent. You may want to capture multiple breeds.",
+				description = CAN_BE_FOUND_THROUGH_THE_SNOWY_VALLEYS_OF_DESCRIPTION,
 				timeline = { ADDED_5_1_0 },
 			}),
 			pet(726, {	-- Plains Monitor (PET!)
-				description = "Commonly found in groups of three through the grassy plains of Kun-Lai Summit.",
+				description = COMMONLY_FOUND_IN_GROUPS_OF_THREE_THROUGH_THE_DESCRIPTION,
 			}),
 			pet(727, {	-- Prairie Mouse (PET!)
-				description = "Commonly found in groups of three through the grassy plains of Kun-Lai Summit.",
+				description = COMMONLY_FOUND_IN_GROUPS_OF_THREE_THROUGH_THE_DESCRIPTION,
 			}),
 			pet(679, {	-- Summit Kid (PET!)
-				description = "Can be found through the snowy valleys of Kun-Lai Summit.",
+				description = CAN_BE_FOUND_THROUGH_THE_SNOWY_VALLEYS_OF_2938E_DESCRIPTION,
 				coord = { 35.5, 56.6, KUN_LAI_SUMMIT },	-- Winter's Blossom, north of
 			}),
 			pet(728, {	-- Szechuan Chicken (PET!)
-				description = "Can sometimes be found as a primary pet at the given coords. Otherwise common as a secondary pet through the zone.",
+				description = CAN_SOMETIMES_BE_FOUND_AS_A_PRIMARY_PET_DESCRIPTION,
 				coord = { 60.0, 86.6, KUN_LAI_SUMMIT },
 			}),
 			pet(729, {	-- Tolai Hare (PET!)
-				description = "Can be found spread through the grassy plains of Kun-Lai Summit, and common as secondary pets.",
+				description = CAN_BE_FOUND_SPREAD_THROUGH_THE_GRASSY_PLAINS_DESCRIPTION,
 			}),
 			pet(730, {	-- Tolai Hare Pup (PET!)
-				description = "Respawns after some minutes as long as their Tolai Hare parent is still alive. Can be found spread through the grassy plains of Kun-Lai Summit, and common as secondary pets.",
+				description = RESPAWNS_AFTER_SOME_MINUTES_AS_LONG_AS_THEIR_E62A1_DESCRIPTION,
 				coords = {
 					{ 44.2, 79.9, KUN_LAI_SUMMIT },	-- The Yaungol Advance
 					{ 44.0, 70.4, KUN_LAI_SUMMIT },	-- Kota Basecamp, east of
@@ -97,7 +603,7 @@ maproot(PANDARIA, KUN_LAI_SUMMIT, {
 				},
 			}),
 			pet(731, {	-- Zooey Snake (PET)
-				description = "Can be found spread through the grassy plains of Kun-Lai Summit, and common as secondary pets.",
+				description = CAN_BE_FOUND_SPREAD_THROUGH_THE_GRASSY_PLAINS_DESCRIPTION,
 			}),
 		}),
 		explorationHeader({
@@ -468,7 +974,7 @@ maproot(PANDARIA, KUN_LAI_SUMMIT, {
 				},
 			}),
 			q(30796, {	-- An End to Everything
-				description = "Use |cFFFFD700The Tongue of Ba-Shon|r.",
+				description = USE_THE_TONGUE_OF_BA_SHON_DESCRIPTION,
 				sourceQuest = 30795,	-- Staying Connected
 				qg = 61297,	-- Image of Lorewalker Cho
 				coord = { 57.3, 48.0, KUN_LAI_SUMMIT },
@@ -612,7 +1118,7 @@ maproot(PANDARIA, KUN_LAI_SUMMIT, {
 			}),
 			q(31695, {	-- Beyond the Wall
 				-- #if AFTER 7.3.5
-				description = "Might not be obtainable until you complete Hero's Call-/Warchief's Commands: Townlong Steppes.",
+				description = MIGHT_NOT_BE_OBTAINABLE_UNTIL_YOU_COMPLETE_HEROS_DESCRIPTION,
 				-- #endif
 				sourceQuests = {
 					30660,	-- The Ordo Warbringer (A)
@@ -1810,7 +2316,7 @@ maproot(PANDARIA, KUN_LAI_SUMMIT, {
 				coord = { 48.1, 49.0, KUN_LAI_SUMMIT },
 			}),
 			q(31306, {	-- Seeker's Folly
-				description = "This version becomes available if you abandon the first version.",
+				description = THIS_VERSION_BECOMES_AVAILABLE_IF_YOU_ABANDON_THE_DESCRIPTION,
 				sourceQuest = 30683,	-- One Traveler's Misfortune
 				qg = 60180,	-- Lucky Bluestring
 				coord = { 48.0, 49.1, KUN_LAI_SUMMIT },
@@ -2120,7 +2626,7 @@ maproot(PANDARIA, KUN_LAI_SUMMIT, {
 				coord = { 71.6, 70.2, KUN_LAI_SUMMIT },
 			}),
 			q(30660, {	-- The Ordo Warbringer (A)
-				description = "Automatically granted after completing the criteria for |cFFFFD700In Tents Channeling|r.",
+				description = AUTOMATICALLY_GRANTED_AFTER_COMPLETING_THE_CRITERIA_FOR_IN_DESCRIPTION,
 				sourceQuest = 30652,	-- In Tents Channeling
 				races = ALLIANCE_ONLY,
 				groups = {
@@ -2141,7 +2647,7 @@ maproot(PANDARIA, KUN_LAI_SUMMIT, {
 				},
 			}),
 			q(30662, {	-- The Ordo Warbringer (A)
-				description = "Only available if you abandon the original version of the quest.",
+				description = ONLY_AVAILABLE_IF_YOU_ABANDON_THE_ORIGINAL_VERSION_DESCRIPTION,
 				sourceQuest = 30652,	-- In Tents Channeling
 				qg = 59441,	-- Admiral Taylor
 				coord = { 53.9, 83.4, KUN_LAI_SUMMIT },
@@ -2164,7 +2670,7 @@ maproot(PANDARIA, KUN_LAI_SUMMIT, {
 				},
 			}),
 			q(30661, {	-- The Ordo Warbringer (H)
-				description = "Automatically granted after completing the criteria for |cFFFFD700In Tents Channeling|r.",
+				description = AUTOMATICALLY_GRANTED_AFTER_COMPLETING_THE_CRITERIA_FOR_IN_DESCRIPTION,
 				sourceQuest = 30657,	-- In Tents Channeling
 				races = HORDE_ONLY,
 				groups = {
@@ -2185,7 +2691,7 @@ maproot(PANDARIA, KUN_LAI_SUMMIT, {
 				},
 			}),
 			q(30663, {	-- The Ordo Warbringer (H)
-				description = "Only available if you abandon the original version of the quest.",
+				description = ONLY_AVAILABLE_IF_YOU_ABANDON_THE_ORIGINAL_VERSION_DESCRIPTION,
 				sourceQuest = 30657,	-- In Tents Channeling
 				qg = 59442,	-- General Nazgrim
 				coord = { 62.4, 80.4, KUN_LAI_SUMMIT },
@@ -2281,7 +2787,7 @@ maproot(PANDARIA, KUN_LAI_SUMMIT, {
 				},
 			}),
 			q(38936, {	-- The Road to Kun-Lai (Adventure guide)
-				description = "This quest needs to be accepted from the 'Adventure Guide'.",
+				description = THIS_QUEST_NEEDS_TO_BE_ACCEPTED_FROM_THE_DESCRIPTION,
 				isBreadcrumb = true,
 				timeline = { ADDED_6_2_0 },
 				groups = {
@@ -2820,7 +3326,7 @@ maproot(PANDARIA, KUN_LAI_SUMMIT, {
 		}),
 		n(TREASURES, {
 			o(214438, {	-- Ancient Mogu Tablet
-				description = "Entrance is at |cFFFFD70063.94 49.84|r.",
+				description = ENTRANCE_IS_AT_DESCRIPTION,
 				questID = 31420,
 				coord = { 64.2, 45.2, KUN_LAI_SUMMIT },
 				groups = {
@@ -2832,7 +3338,7 @@ maproot(PANDARIA, KUN_LAI_SUMMIT, {
 				coord = { 49.5, 59.4, KUN_LAI_SUMMIT },
 			}),
 			o(213768, {	-- Hozen Warrior Spear
-				description = "Cave entrance is at |cFFFFD70052.8 71.3|r, go down and to the section with water, it is in a rock. Might take some time to spawn.",
+				description = CAVE_ENTRANCE_IS_AT_GO_DOWN_AND_TO_DESCRIPTION,
 				questID = 31413,
 				coords = {
 					{ 52.8, 71.3, KUN_LAI_SUMMIT },	-- Cave entrance
@@ -2858,7 +3364,7 @@ maproot(PANDARIA, KUN_LAI_SUMMIT, {
 			}),
 			o(214407, {	-- Mo-Mo's Treasure Chest
 				coord = { 47.8, 73.5, KUN_LAI_SUMMIT },
-				description = "Inside Mo-Mo's Cave",
+				description = INSIDE_MO_MOS_CAVE_DESCRIPTION,
 				questID = 31868,
 			}),
 			o(213438, {	-- Ren Yun the Blind
@@ -2875,25 +3381,25 @@ maproot(PANDARIA, KUN_LAI_SUMMIT, {
 				coord = { 74.5, 83.5, KUN_LAI_SUMMIT },
 			}),
 			o(213751, {	-- Sprite's Cloth Chest
-				description = "Cave entrance is at 73.2, 73.6. This chest might be personal loot and obey rules based on your current Spec, NOT your Loot Spec.",
+				description = CAVE_ENTRANCE_IS_AT_THIS_CHEST_MIGHT_BE_DESCRIPTION,
 				coord = { 74.6, 74.8, 381 },
 				modelScale = 1.5,
 				questID = 31412,
 				groups = {
 					i(86223, {	-- Agile Sprite Cloak
-						description = "Recommended to be an Agility DPS Spec (Hunter/Rogue) to guarantee this item.",	-- verified 2021-10-21 Hunter(Surv)
+						description = RECOMMENDED_TO_BE_AN_AGILITY_DPS_SPEC_HUNTER_DESCRIPTION,	-- verified 2021-10-21 Hunter(Surv)
 					}),
 					i(86222, {	-- Precise Sprite Cloak
-						description = "Recommended to be in an Intellect DPS Spec (Mage/Warlock) to guarantee this item.",	-- verified 2021-10-18 Mage(Frost)
+						description = RECOMMENDED_TO_BE_IN_AN_INTELLECT_DPS_SPEC_DESCRIPTION,	-- verified 2021-10-18 Mage(Frost)
 					}),
 					i(86225, {	-- Strong Sprite Cloak
-						description = "Recommended to be in a Strength DPS Spec to guarantee this item.",	-- verified 2021-10-22 DK(Unholy)
+						description = RECOMMENDED_TO_BE_IN_A_STRENGTH_DPS_SPEC_DESCRIPTION,	-- verified 2021-10-22 DK(Unholy)
 					}),
 					i(86221, {	-- Wise Sprite Cloak
-						description = "Recommended to be in a Healer Spec to guarantee this item.",	-- verified ?? Shaman(Resto)
+						description = RECOMMENDED_TO_BE_IN_A_HEALER_SPEC_TO_DESCRIPTION,	-- verified ?? Shaman(Resto)
 					}),
 					i(86224, {	-- Steadfast Sprite Cape
-						description = "Recommended to be in a Strength Tank Spec to guarantee this item.",	-- verified 2021-10-18 Paladin(Prot)
+						description = RECOMMENDED_TO_BE_IN_A_STRENGTH_TANK_SPEC_DESCRIPTION,	-- verified 2021-10-18 Paladin(Prot)
 					}),
 				},
 			}),
@@ -2916,7 +3422,7 @@ maproot(PANDARIA, KUN_LAI_SUMMIT, {
 				},
 			}),
 			o(213770, {	-- Stolen Sprite Treasure
-				description = "Entrance is at |cFFFFD70059.5 52.9|r.",
+				description = ENTRANCE_IS_AT_EFBF0_DESCRIPTION,
 				questID = 31415,	-- Stolen Sprite Treasure
 				coord = { 41.6, 44.1, 380 },	-- Howlingwind Cavern
 			}),
@@ -2935,7 +3441,7 @@ maproot(PANDARIA, KUN_LAI_SUMMIT, {
 				},
 			}),
 			o(213328, {	-- The Defiant
-				description = "At the north end of the circular room at the back of the cave.",
+				description = AT_THE_NORTH_END_OF_THE_CIRCULAR_ROOM_DESCRIPTION,
 				coords = {
 					{ 73.2, 94.6, KUN_LAI_SUMMIT },	-- entrance
 					{ 54.9, 16.9, 434 },	-- actual object
@@ -2955,7 +3461,7 @@ maproot(PANDARIA, KUN_LAI_SUMMIT, {
 			}),
 			o(213331, {	-- Valley of the Emperors (Kun-Lai Summit)
 				coord = { 53.0, 46.58, KUN_LAI_SUMMIT },
-				description = "The scroll is in the first big room."
+				description = THE_SCROLL_IS_IN_THE_FIRST_BIG_ROOM_DESCRIPTION
 			}),
 			o(213511, {	-- Victory in Kun-Lai
 				coord = { 63.1, 40.8, KUN_LAI_SUMMIT },
@@ -4497,13 +5003,12 @@ maproot(PANDARIA, KUN_LAI_SUMMIT, {
 			applyclassicphase(MOP_PHASE_ESCALATION, i(97980, {	-- Hozen-Fur Fuse (QI!)
 				timeline = { ADDED_5_3_0, REMOVED_7_0_3_LAUNCH },
 				-- Wouter NOTE: in MoP Classic, this started dropping in Phase 2 (Landfall) already
-				description =
 					-- #if BEFORE 5.5.3
-					"This is not supposed to be in the game until Phase 4 and doesn't work yet, keep it in your bank until then.",
+					description = [[~L.THIS_IS_NOT_SUPPOSED_TO_BE_IN_THE_DESCRIPTION]],
 					-- #elseif BEFORE LEGION
-					"Best farmed by doing The Burlap Grind quest. This can take more than a few hundred kills to drop.",
+					description = BEST_FARMED_BY_DOING_THE_BURLAP_GRIND_QUEST_DESCRIPTION,
 					-- #else
-					nil,
+					description = nil,
 					-- #endif
 				crs = {
 					60742,	-- Broketooth Leaper
@@ -4515,7 +5020,7 @@ maproot(PANDARIA, KUN_LAI_SUMMIT, {
 				},
 			})),
 			applyclassicphase(MOP_PHASE_ESCALATION, i(97978, {	-- Knockoff Grumplefloot (QI!)
-				description = "Dance with Grandpa Grumplefloot to receive the Knockoff Grumplefloot.",
+				description = DANCE_WITH_GRANDPA_GRUMPLEFLOOT_TO_RECEIVE_THE_KNOCKOFF_DESCRIPTION,
 				coord = { 65.0, 60.0, KUN_LAI_SUMMIT },
 				timeline = { ADDED_5_3_0, REMOVED_7_0_3_LAUNCH },
 			})),

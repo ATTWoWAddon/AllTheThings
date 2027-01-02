@@ -2,6 +2,80 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local YOU_MUST_HAVE_THE_PRISMATIC_SNAPDRAGON_MOUNT_BEFORE_51BA9_DESCRIPTION = createLocalizationString({
+	readable = "You must have the Prismatic Snapdragon Mount before this can drop.",
+	constant = "YOU_MUST_HAVE_THE_PRISMATIC_SNAPDRAGON_MOUNT_BEFORE_51BA9_DESCRIPTION",
+	export = true,
+	text = {
+		en = "You must have the Prismatic Snapdragon Mount before this can drop.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "必须先拥有棱彩毒鳍龙坐骑，才会掉落。",
+		-- TODO: tw = "",
+	},
+});
+local ON_THE_2ND_FLOOR_AT_THE_BASE_OF_DESCRIPTION = createLocalizationString({
+	readable = "On the 2nd floor, at the base of the ceiling. It has a large interact range, you can re...",
+	constant = "ON_THE_2ND_FLOOR_AT_THE_BASE_OF_DESCRIPTION",
+	export = true,
+	text = {
+		en = "On the 2nd floor, at the base of the ceiling. It has a large interact range, you can reach it from the railing.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在 2 楼天花板根部。它的交互范围很大，从栏杆处就能触及。",
+		-- TODO: tw = "",
+	},
+});
+local REQUIRES_A_BUFF_FROM_THE_RADIANT_CITRINE_LAYING_DESCRIPTION = createLocalizationString({
+	readable = "Requires a buff from the Radiant Citrine laying on the ground in the middle room in the...",
+	constant = "REQUIRES_A_BUFF_FROM_THE_RADIANT_CITRINE_LAYING_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Requires a buff from the Radiant Citrine laying on the ground in the middle room in the back of the Forgotten Vault. With the granted buff you can obtain this treasure in the left room.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "需要获得遗忘宝库深处中间房间地面上的光辉黄水晶所赋予的增益效果。获得该增益后，即可在左侧房间取得这件宝藏。",
+		-- TODO: tw = "",
+	},
+});
+local ON_THE_2ND_FLOOR_IN_THE_BACK_CORNER_DESCRIPTION = createLocalizationString({
+	readable = "On the 2nd floor, in the back corner by the wall.",
+	constant = "ON_THE_2ND_FLOOR_IN_THE_BACK_CORNER_DESCRIPTION",
+	export = true,
+	text = {
+		en = "On the 2nd floor, in the back corner by the wall.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在 2 楼靠墙的后方角落。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(KHAZ_ALGAR, SIREN_ISLE, {
 	n(TREASURES, {
 		o_repeated({	-- Runed Storm Cache:CollectedThings
@@ -36,7 +110,7 @@ maproot(KHAZ_ALGAR, SIREN_ISLE, {
 			-- description = "Requires a character to have completed the Dipping a Toe quest at least once in order for chests to spawn on the map.",
 			groups = {
 				i(233501, {	-- Sandy Snapdragon Treat (CI!)
-					description = "You must have the Prismatic Snapdragon Mount before this can drop.",
+					description = YOU_MUST_HAVE_THE_PRISMATIC_SNAPDRAGON_MOUNT_BEFORE_51BA9_DESCRIPTION,
 				}),
 				i(234231),	-- Technique: Glyph of the Admiral's Pistol Shot (RECIPE!)
 				o(494499),	-- Seafarer's Cache
@@ -70,7 +144,7 @@ maproot(KHAZ_ALGAR, SIREN_ISLE, {
 			},
 		}),
 		o(505505, {	-- Iron Mining Pick
-			description = "In cave.",
+			description = [[~L.IN_CAVE_DESCRIPTION]],
 			coord = { 37.0, 53.1, SIREN_ISLE },
 			questID = 87446,
 			lockCriteria = { 1, "sourceID", 231404 },
@@ -86,7 +160,7 @@ maproot(KHAZ_ALGAR, SIREN_ISLE, {
 			},
 		}),
 		o(505506, {	-- Minnow's Favorite Blade
-			description = "On the 2nd floor, at the base of the ceiling. It has a large interact range, you can reach it from the railing.",
+			description = ON_THE_2ND_FLOOR_AT_THE_BASE_OF_DESCRIPTION,
 			coord = { 39.3, 53.8, SIREN_ISLE },
 			questID = 86767,
 			groups = {
@@ -100,7 +174,7 @@ maproot(KHAZ_ALGAR, SIREN_ISLE, {
 			},
 		}),
 		o(505476, {	-- Stone Carver's Scramseax
-			description = "Requires a buff from the Radiant Citrine laying on the ground in the middle room in the back of the Forgotten Vault. With the granted buff you can obtain this treasure in the left room.",
+			description = REQUIRES_A_BUFF_FROM_THE_RADIANT_CITRINE_LAYING_DESCRIPTION,
 			coords = {
 				{ 32.2, 79.3, 2375 },	-- Radiant Citrine
 				{ 26.5, 23.4, 2375 },	-- Treasure
@@ -111,7 +185,7 @@ maproot(KHAZ_ALGAR, SIREN_ISLE, {
 			},
 		}),
 		o(500697, {	-- Well Loved Squeaky Toy
-			description = "On the 2nd floor, in the back corner by the wall.",
+			description = ON_THE_2ND_FLOOR_IN_THE_BACK_CORNER_DESCRIPTION,
 			coord = { 39.3, 54.2, SIREN_ISLE },
 			groups = {
 				i(233027),	-- Well Loved Squeaky Toy

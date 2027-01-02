@@ -2,6 +2,98 @@
 --   D U N G E O N S  &  R A I D S  M O D U L E    --
 -----------------------------------------------------
 
+-- Descriptions used by this file.
+local THE_RARE_CREATURES_ONLY_SPAWN_IF_A_ROGUE_DESCRIPTION = createLocalizationString({
+	readable = "The Rare Creatures only spawn if a Rogue enters the instance alone while on the quest T...",
+	constant = "THE_RARE_CREATURES_ONLY_SPAWN_IF_A_ROGUE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "The Rare Creatures only spawn if a Rogue enters the instance alone while on the quest The Horn of Xelthos.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "只有当一名潜行者在进行“泽尔索斯之角”任务时独自进入副本，稀有生物才会生成。",
+		-- TODO: tw = "",
+	},
+});
+local FOUND_SHORTLY_AFTER_BARON_SILVERLAINE_HEAD_UP_THE_DESCRIPTION = createLocalizationString({
+	readable = "Found shortly after Baron Silverlaine. Head up the stairs behind the boss, and take a r...",
+	constant = "FOUND_SHORTLY_AFTER_BARON_SILVERLAINE_HEAD_UP_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Found shortly after Baron Silverlaine.\nHead up the stairs behind the boss, and take a right, Gefell should be in a room up the stairs around the corner.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在击败希尔瓦兰男爵后不久即可找到。\n从首领身后的楼梯上去，然后右转，格费尔应该就在拐角处上楼后的一个房间里。",
+		-- TODO: tw = "",
+	},
+});
+local JUST_AFTER_THE_KITCHEN_IN_BARON_SILVERLAINES_ROOM_DESCRIPTION = createLocalizationString({
+	readable = "Just after the Kitchen in Baron Silverlaine's room.",
+	constant = "JUST_AFTER_THE_KITCHEN_IN_BARON_SILVERLAINES_ROOM_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Just after the Kitchen in Baron Silverlaine's room.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "就在厨房之后，位于希尔瓦兰男爵的房间内。",
+		-- TODO: tw = "",
+	},
+});
+local ONCE_YOUVE_GOTTEN_BOTH_OF_THE_HALF_KEYS_DESCRIPTION = createLocalizationString({
+	readable = "Once you've gotten both of the half keys from pick pocketing the npcs, combine them and...",
+	constant = "ONCE_YOUVE_GOTTEN_BOTH_OF_THE_HALF_KEYS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Once you've gotten both of the half keys from pick pocketing the npcs, combine them and bring the twin key to the ornamented chest in the stables.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "从那些角色身上偷取到两把半钥匙后，将它们合成为一把双生钥匙，然后带到马厩里带雕饰的宝箱处。",
+		-- TODO: tw = "",
+	},
+});
+local MINUTES_OR_SO_AFTER_YOU_TURN_IN_THE_DESCRIPTION = createLocalizationString({
+	readable = "15 minutes or so after you turn in the first part of the Horn of Xelthos, you'll receiv...",
+	constant = "MINUTES_OR_SO_AFTER_YOU_TURN_IN_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "15 minutes or so after you turn in the first part of the Horn of Xelthos, you'll receive another mail from C and be able to loot the rune from the dead drop outside of SFK.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在交付“泽尔索斯之角”的第一部分约15分钟后，你会收到C的另一封邮件，然后就能从影牙城堡外的藏匿点拾取符文。",
+		-- TODO: tw = "",
+	},
+});
+
 instanceroot(64, {	-- Shadowfang Keep
 	lore = "During the Third War, the wizards of the Kirin Tor battled against the undead armies of the Scourge. When the wizards of Dalaran died in battle, they would rise soon after - adding their former might to the growing Scourge. Frustrated by their lack of progress (and against the advice of his peers) the Archmage, Arugal elected to summon extra-dimensional entities to bolster Dalaran's diminishing ranks. Arugal's summoning brought the ravenous worgen into the world of Azeroth. The feral wolf-men slaughtered not only the Scourge, but quickly turned on the wizards themselves. The worgen sieged the keep of the noble, Baron Silverlaine. Situated above the tiny hamlet of Pyrewood, the keep quickly fell into shadow and ruin. Driven mad with guilt, Arugal adopted the worgen as his children and retreated to the newly dubbed 'Shadowfang Keep'. It's said he still resides there, protected by his massive pet, Fenrus - and haunted by the vengeful ghost of Baron Silverlaine.",
 	zoneTextAreaID = 209,	-- Shadowfang Keep
@@ -20,15 +112,15 @@ instanceroot(64, {	-- Shadowfang Keep
 	lvl = 14,
 	groups = {
 		pickpocketing({
-			description = "The Rare Creatures only spawn if a Rogue enters the instance alone while on the quest The Horn of Xelthos.",
+			description = THE_RARE_CREATURES_ONLY_SPAWN_IF_A_ROGUE_DESCRIPTION,
 			groups = {
 				applyclassicphase(SOD_PHASE_ONE, i(210212, {	-- Brother's Half-Key
-					description = "Found shortly after Baron Silverlaine.\nHead up the stairs behind the boss, and take a right, Gefell should be in a room up the stairs around the corner.",
+					description = FOUND_SHORTLY_AFTER_BARON_SILVERLAINE_HEAD_UP_THE_DESCRIPTION,
 					classes = { ROGUE },
 					cr = 211764,	-- Gefell
 				})),
 				applyclassicphase(SOD_PHASE_ONE, i(210213, {	-- Sister's Half-Key
-					description = "Just after the Kitchen in Baron Silverlaine's room.",
+					description = JUST_AFTER_THE_KITCHEN_IN_BARON_SILVERLAINES_ROOM_DESCRIPTION,
 					classes = { ROGUE },
 					cr = 211765,	-- Gemela
 				})),
@@ -73,12 +165,12 @@ instanceroot(64, {	-- Shadowfang Keep
 							{ "i", 210212 },	-- Brother's Half-Key
 							{ "i", 210213 },	-- Sister's Half-Key
 						},
-						description = "Once you've gotten both of the half keys from pick pocketing the npcs, combine them and bring the twin key to the ornamented chest in the stables.",
+						description = ONCE_YOUVE_GOTTEN_BOTH_OF_THE_HALF_KEYS_DESCRIPTION,
 					}),
 				},
 			})),
 			applyclassicphase(SOD_PHASE_ONE, q(78307, {	-- The Horn of Xelthos (2/2)
-				description = "15 minutes or so after you turn in the first part of the Horn of Xelthos, you'll receive another mail from C and be able to loot the rune from the dead drop outside of SFK.",
+				description = MINUTES_OR_SO_AFTER_YOU_TURN_IN_THE_DESCRIPTION,
 				sourceQuest = 78261,	-- The Horn of Xelthos (1/2)
 				provider = { "o", 410369 },	-- Dead Drop
 				coord = { 47.1, 71.1, SILVERPINE_FOREST },
@@ -104,7 +196,7 @@ instanceroot(64, {	-- Shadowfang Keep
 							{ "i", 6283 },	-- The Book of Ur
 							{ "o", 36738 },	-- The Book of Ur
 						},
-						description = "Can be found on a bookshelf in the circular room with Fenrus.",
+						description = [[~L.CAN_BE_FOUND_ON_A_BOOKSHELF_IN_THE_DESCRIPTION]],
 					}),
 					i(4534),	-- Steel-Clasped Bracers
 					i(6335),	-- Grizzled Boots
@@ -206,7 +298,7 @@ instanceroot(64, {	-- Shadowfang Keep
 			})),
 			n(RARES, {
 				n(3872, {	-- Deathsworn Captain
-					description = "Can be found in place of a Tormented Officer patrolling the outdoor wall section just after the boss Commander Springvale.",
+					description = [[~L.CAN_BE_FOUND_IN_PLACE_OF_A_TORMENTED_DESCRIPTION]],
 					groups = {
 						i(6641),	-- Haunting Blade
 						i(6642),	-- Phantom Armor

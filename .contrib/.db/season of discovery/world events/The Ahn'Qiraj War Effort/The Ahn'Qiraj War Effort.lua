@@ -44,7 +44,7 @@ root(ROOTS.WorldEvents, n(THE_AHNQIRAJ_WAR_EFFORT,
 				races = ALLIANCE_ONLY,
 				groups = {
 					q(8811, {	-- One Commendation Signet (1/2) [Stormwind]
-						description = "Grants 5 reputation with Stormwind",
+						description = [[~L.GRANTS_REPUTATION_WITH_STORMWIND_DESCRIPTION]],
 						qgs = {
 							15766,	-- Officer Maloof <Stormwind Commendations> [SW]
 							15735,	-- Stormwind Commendation Officer [IF]
@@ -62,7 +62,7 @@ root(ROOTS.WorldEvents, n(THE_AHNQIRAJ_WAR_EFFORT,
 						},
 					}),
 					q(8830, {	-- One Commendation Signet (2/2) [Stormwind]
-						description = "Grants 5 reputation with Stormwind",
+						description = [[~L.GRANTS_REPUTATION_WITH_STORMWIND_DESCRIPTION]],
 						sourceQuest = 8811,	-- One Commendation Signet (1/2) [Stormwind]
 						qgs = {
 							15766,	-- Officer Maloof <Stormwind Commendations> [SW]
@@ -81,7 +81,7 @@ root(ROOTS.WorldEvents, n(THE_AHNQIRAJ_WAR_EFFORT,
 						},
 					}),
 					q(8812, {	-- One Commendation Signet (1/2) [Ironforge]
-						description = "Grants 5 reputation with Ironforge",
+						description = [[~L.GRANTS_REPUTATION_WITH_IRONFORGE_DESCRIPTION]],
 						qgs = {
 							15764,	-- Officer Ironbeard <Ironforge Commendations> [IF]
 							15734,	-- Ironforge Commendation Officer [IF]
@@ -99,7 +99,7 @@ root(ROOTS.WorldEvents, n(THE_AHNQIRAJ_WAR_EFFORT,
 						},
 					}),
 					q(8834, {	-- One Commendation Signet (2/2) [Ironforge]
-						description = "Grants 5 reputation with Ironforge",
+						description = [[~L.GRANTS_REPUTATION_WITH_IRONFORGE_DESCRIPTION]],
 						sourceQuest = 8812,	-- One Commendation Signet (1/2) [Ironforge]
 						qgs = {
 							15764,	-- Officer Ironbeard <Ironforge Commendations> [IF]
@@ -118,7 +118,7 @@ root(ROOTS.WorldEvents, n(THE_AHNQIRAJ_WAR_EFFORT,
 						},
 					}),
 					q(8813, {	-- One Commendation Signet (1/2) [Darnassus]
-						description = "Grants 5 reputation with Darnassus",
+						description = [[~L.GRANTS_REPUTATION_WITH_DARNASSUS_DESCRIPTION]],
 						qgs = {
 							15762,	-- Officer Lunalight <Darnassus Commendations> [Darn]
 							15731,	-- Darnassus Commendation Officer [IF]
@@ -136,7 +136,7 @@ root(ROOTS.WorldEvents, n(THE_AHNQIRAJ_WAR_EFFORT,
 						},
 					}),
 					q(8836, {	-- One Commendation Signet (2/2) [Darnassus]
-						description = "Grants 5 reputation with Darnassus",
+						description = [[~L.GRANTS_REPUTATION_WITH_DARNASSUS_DESCRIPTION]],
 						sourceQuest = 8813,	-- One Commendation Signet (1/2) [Darnassus]
 						qgs = {
 							15762,	-- Officer Lunalight <Darnassus Commendations> [Darn]
@@ -155,7 +155,7 @@ root(ROOTS.WorldEvents, n(THE_AHNQIRAJ_WAR_EFFORT,
 						},
 					}),
 					q(8814, {	-- One Commendation Signet (1/2) [Gnomeregan]
-						description = "Grants 5 reputation with Gnomeregan",
+						description = [[~L.GRANTS_REPUTATION_WITH_GNOMEREGAN_DESCRIPTION]],
 						qgs = {
 							15733,	-- Gnomeregan Commendation Officer [IF]
 							15763,	-- Officer Porterhouse <Gnomeregan Commendations> [IF]
@@ -173,7 +173,7 @@ root(ROOTS.WorldEvents, n(THE_AHNQIRAJ_WAR_EFFORT,
 						},
 					}),
 					q(8838, {	-- One Commendation Signet (2/2) [Gnomeregan]
-						description = "Grants 5 reputation with Gnomeregan",
+						description = [[~L.GRANTS_REPUTATION_WITH_GNOMEREGAN_DESCRIPTION]],
 						sourceQuest = 8814,	-- One Commendation Signet (1/2) [Gnomeregan]
 						qgs = {
 							15733,	-- Gnomeregan Commendation Officer [IF]
@@ -192,7 +192,7 @@ root(ROOTS.WorldEvents, n(THE_AHNQIRAJ_WAR_EFFORT,
 						},
 					}),
 					q(8819, {	-- Ten Commendation Signets (1/2) [Stormwind]
-						description = "Grants 150 reputation with Stormwind",
+						description = [[~L.GRANTS_REPUTATION_WITH_STORMWIND_FD71E_DESCRIPTION]],
 						qgs = {
 							15766,	-- Officer Maloof <Stormwind Commendations> [SW]
 							15735,	-- Stormwind Commendation Officer [IF]
@@ -210,7 +210,7 @@ root(ROOTS.WorldEvents, n(THE_AHNQIRAJ_WAR_EFFORT,
 						},
 					}),
 					q(8831, {	-- Ten Commendation Signets (2/2) [Stormwind]
-						description = "Grants 150 reputation with Stormwind",
+						description = [[~L.GRANTS_REPUTATION_WITH_STORMWIND_FD71E_DESCRIPTION]],
 						sourceQuest = 8819,	-- Ten Commendation Signets (1/2) [Stormwind]
 						qgs = {
 							15766,	-- Officer Maloof <Stormwind Commendations> [SW]
@@ -229,7 +229,7 @@ root(ROOTS.WorldEvents, n(THE_AHNQIRAJ_WAR_EFFORT,
 						},
 					}),
 					q(8820, {	-- Ten Commendation Signets (1/2) [Ironforge]
-						description = "Grants 150 reputation with Ironforge",
+						description = [[~L.GRANTS_REPUTATION_WITH_IRONFORGE_C6A4E_DESCRIPTION]],
 						qgs = {
 							15764,	-- Officer Ironbeard <Ironforge Commendations> [IF]
 							15734,	-- Ironforge Commendation Officer [IF]
@@ -247,7 +247,7 @@ root(ROOTS.WorldEvents, n(THE_AHNQIRAJ_WAR_EFFORT,
 						},
 					}),
 					q(8835, {	-- Ten Commendation Signets (2/2) [Ironforge]
-						description = "Grants 150 reputation with Ironforge",
+						description = [[~L.GRANTS_REPUTATION_WITH_IRONFORGE_C6A4E_DESCRIPTION]],
 						sourceQuest = 8820,	-- Ten Commendation Signets (1/2) [Ironforge]
 						qgs = {
 							15764,	-- Officer Ironbeard <Ironforge Commendations> [IF]
@@ -266,7 +266,7 @@ root(ROOTS.WorldEvents, n(THE_AHNQIRAJ_WAR_EFFORT,
 						},
 					}),
 					q(8821, {	-- Ten Commendation Signets (1/2) [Darnassus]
-						description = "Grants 150 reputation with Darnassus",
+						description = [[~L.GRANTS_REPUTATION_WITH_DARNASSUS_21BCD_DESCRIPTION]],
 						qgs = {
 							15762,	-- Officer Lunalight <Darnassus Commendations> [Darn]
 							15731,	-- Darnassus Commendation Officer [IF]
@@ -284,7 +284,7 @@ root(ROOTS.WorldEvents, n(THE_AHNQIRAJ_WAR_EFFORT,
 						},
 					}),
 					q(8837, {	-- Ten Commendation Signets (2/2) [Darnassus]
-						description = "Grants 150 reputation with Darnassus",
+						description = [[~L.GRANTS_REPUTATION_WITH_DARNASSUS_21BCD_DESCRIPTION]],
 						sourceQuest = 8821,	-- Ten Commendation Signets (1/2) [Darnassus]
 						qgs = {
 							15762,	-- Officer Lunalight <Darnassus Commendations> [Darn]
@@ -303,7 +303,7 @@ root(ROOTS.WorldEvents, n(THE_AHNQIRAJ_WAR_EFFORT,
 						},
 					}),
 					q(8822, {	-- Ten Commendation Signets (1/2) [Gnomeregan]
-						description = "Grants 150 reputation with Gnomeregan",
+						description = [[~L.GRANTS_REPUTATION_WITH_GNOMEREGAN_09695_DESCRIPTION]],
 						qgs = {
 							15733,	-- Gnomeregan Commendation Officer [IF]
 							15763,	-- Officer Porterhouse <Gnomeregan Commendations> [IF]
@@ -321,7 +321,7 @@ root(ROOTS.WorldEvents, n(THE_AHNQIRAJ_WAR_EFFORT,
 						},
 					}),
 					q(8839, {	-- Ten Commendation Signets (2/2) [Gnomeregan]
-						description = "Grants 150 reputation with Gnomeregan",
+						description = [[~L.GRANTS_REPUTATION_WITH_GNOMEREGAN_09695_DESCRIPTION]],
 						sourceQuest = 8822,	-- Ten Commendation Signets (1/2) [Gnomeregan]
 						qgs = {
 							15733,	-- Gnomeregan Commendation Officer [IF]
@@ -818,7 +818,7 @@ root(ROOTS.WorldEvents, n(THE_AHNQIRAJ_WAR_EFFORT,
 				races = HORDE_ONLY,
 				groups = {
 					q(8815, {	-- One Commendation Signet (1/2) [Orgrimmar]
-						description = "Grants 5 reputation with Orgrimmar",
+						description = [[~L.GRANTS_REPUTATION_WITH_ORGRIMMAR_DESCRIPTION]],
 						qgs = {
 							15765,	-- Officer Redblade <Orgrimmar Commendations> [ORG]
 							15736,	-- Orgrimmar Commendation Officer [ORG]
@@ -836,7 +836,7 @@ root(ROOTS.WorldEvents, n(THE_AHNQIRAJ_WAR_EFFORT,
 						},
 					}),
 					q(8840, {	-- One Commendation Signet (2/2) [Orgrimmar]
-						description = "Grants 5 reputation with Orgrimmar",
+						description = [[~L.GRANTS_REPUTATION_WITH_ORGRIMMAR_DESCRIPTION]],
 						sourceQuest = 8815,	-- One Commendation Signet (1/2) [Orgrimmar]
 						qgs = {
 							15765,	-- Officer Redblade <Orgrimmar Commendations> [ORG]
@@ -855,7 +855,7 @@ root(ROOTS.WorldEvents, n(THE_AHNQIRAJ_WAR_EFFORT,
 						},
 					}),
 					q(8816, {	-- One Commendation Signet (1/2) [Undercity]
-						description = "Grants 5 reputation with Undercity",
+						description = [[~L.GRANTS_REPUTATION_WITH_UNDERCITY_DESCRIPTION]],
 						qgs = {
 							15764,	-- Officer Gothena <Undercity Commendations> [UC]
 							15734,	-- Undercity Commendation Officer [ORG]
@@ -873,7 +873,7 @@ root(ROOTS.WorldEvents, n(THE_AHNQIRAJ_WAR_EFFORT,
 						},
 					}),
 					q(8832, {	-- One Commendation Signet (2/2) [Undercity]
-						description = "Grants 5 reputation with Undercity",
+						description = [[~L.GRANTS_REPUTATION_WITH_UNDERCITY_DESCRIPTION]],
 						sourceQuest = 8816,	-- One Commendation Signet (1/2) [Undercity]
 						qgs = {
 							15764,	-- Officer Gothena <Undercity Commendations> [UC]
@@ -892,7 +892,7 @@ root(ROOTS.WorldEvents, n(THE_AHNQIRAJ_WAR_EFFORT,
 						},
 					}),
 					q(8817, {	-- One Commendation Signet (1/2) [Thunder Bluff]
-						description = "Grants 5 reputation with Thunder Bluff",
+						description = [[~L.GRANTS_REPUTATION_WITH_THUNDER_BLUFF_DESCRIPTION]],
 						qgs = {
 							15767,	-- Officer Thunderstrider <Thunder Bluff Commendations> [TB]
 							15739,	-- Thunder Bluff Commendation Officer [ORG]
@@ -910,7 +910,7 @@ root(ROOTS.WorldEvents, n(THE_AHNQIRAJ_WAR_EFFORT,
 						},
 					}),
 					q(8842, {	-- One Commendation Signet (2/2) [Thunder Bluff]
-						description = "Grants 5 reputation with Thunder Bluff",
+						description = [[~L.GRANTS_REPUTATION_WITH_THUNDER_BLUFF_DESCRIPTION]],
 						sourceQuest = 8817,	-- One Commendation Signet (1/2) [Thunder Bluff]
 						qgs = {
 							15767,	-- Officer Thunderstrider <Thunder Bluff Commendations> [TB]
@@ -929,7 +929,7 @@ root(ROOTS.WorldEvents, n(THE_AHNQIRAJ_WAR_EFFORT,
 						},
 					}),
 					q(8818, {	-- One Commendation Signet (1/2) [Darkspear]
-						description = "Grants 5 reputation with Darkspear",
+						description = [[~L.GRANTS_REPUTATION_WITH_DARKSPEAR_DESCRIPTION]],
 						qgs = {
 							15733,	-- Darkspear Commendation Officer [ORG]
 							15761,	-- Officer Vu'Shalay <Darkspear Commendations> [ORG]
@@ -947,7 +947,7 @@ root(ROOTS.WorldEvents, n(THE_AHNQIRAJ_WAR_EFFORT,
 						},
 					}),
 					q(8844, {	-- One Commendation Signet (2/2) [Darkspear]
-						description = "Grants 5 reputation with Darkspear",
+						description = [[~L.GRANTS_REPUTATION_WITH_DARKSPEAR_DESCRIPTION]],
 						sourceQuest = 8818,	-- One Commendation Signet (1/2) [Darkspear]
 						qgs = {
 							15733,	-- Darkspear Commendation Officer [ORG]
@@ -966,7 +966,7 @@ root(ROOTS.WorldEvents, n(THE_AHNQIRAJ_WAR_EFFORT,
 						},
 					}),
 					q(8823, {	-- Ten Commendation Signets (1/2) [Orgrimmar]
-						description = "Grants 150 reputation with Orgrimmar",
+						description = [[~L.GRANTS_REPUTATION_WITH_ORGRIMMAR_7F399_DESCRIPTION]],
 						qgs = {
 							15765,	-- Officer Redblade <Orgrimmar Commendations> [ORG]
 							15736,	-- Orgrimmar Commendation Officer [ORG]
@@ -984,7 +984,7 @@ root(ROOTS.WorldEvents, n(THE_AHNQIRAJ_WAR_EFFORT,
 						},
 					}),
 					q(8841, {	-- Ten Commendation Signets (2/2) [Orgrimmar]
-						description = "Grants 150 reputation with Orgrimmar",
+						description = [[~L.GRANTS_REPUTATION_WITH_ORGRIMMAR_7F399_DESCRIPTION]],
 						sourceQuest = 8823,	-- Ten Commendation Signets (1/2) [Orgrimmar]
 						qgs = {
 							15765,	-- Officer Redblade <Orgrimmar Commendations> [ORG]
@@ -1003,7 +1003,7 @@ root(ROOTS.WorldEvents, n(THE_AHNQIRAJ_WAR_EFFORT,
 						},
 					}),
 					q(8824, {	-- Ten Commendation Signets (1/2) [Undercity]
-						description = "Grants 150 reputation with Undercity",
+						description = [[~L.GRANTS_REPUTATION_WITH_UNDERCITY_27465_DESCRIPTION]],
 						qgs = {
 							15764,	-- Officer Gothena <Undercity Commendations> [UC]
 							15734,	-- Undercity Commendation Officer [ORG]
@@ -1021,7 +1021,7 @@ root(ROOTS.WorldEvents, n(THE_AHNQIRAJ_WAR_EFFORT,
 						},
 					}),
 					q(8833, {	-- Ten Commendation Signets (2/2) [Undercity]
-						description = "Grants 150 reputation with Undercity",
+						description = [[~L.GRANTS_REPUTATION_WITH_UNDERCITY_27465_DESCRIPTION]],
 						sourceQuest = 8824,	-- Ten Commendation Signets (1/2) [Undercity]
 						qgs = {
 							15764,	-- Officer Gothena <Undercity Commendations> [UC]
@@ -1040,7 +1040,7 @@ root(ROOTS.WorldEvents, n(THE_AHNQIRAJ_WAR_EFFORT,
 						},
 					}),
 					q(8825, {	-- Ten Commendation Signets (1/2) [Thunder Bluff]
-						description = "Grants 150 reputation with Thunder Bluff",
+						description = [[~L.GRANTS_REPUTATION_WITH_THUNDER_BLUFF_084FF_DESCRIPTION]],
 						qgs = {
 							15767,	-- Officer Thunderstrider <Thunder Bluff Commendations> [TB]
 							15739,	-- Thunder Bluff Commendation Officer [ORG]
@@ -1058,7 +1058,7 @@ root(ROOTS.WorldEvents, n(THE_AHNQIRAJ_WAR_EFFORT,
 						},
 					}),
 					q(8843, {	-- Ten Commendation Signets (2/2) [Thunder Bluff]
-						description = "Grants 150 reputation with Thunder Bluff",
+						description = [[~L.GRANTS_REPUTATION_WITH_THUNDER_BLUFF_084FF_DESCRIPTION]],
 						sourceQuest = 8825,	-- Ten Commendation Signets (1/2) [Thunder Bluff]
 						qgs = {
 							15767,	-- Officer Thunderstrider <Thunder Bluff Commendations> [TB]
@@ -1077,7 +1077,7 @@ root(ROOTS.WorldEvents, n(THE_AHNQIRAJ_WAR_EFFORT,
 						},
 					}),
 					q(8826, {	-- Ten Commendation Signets (1/2) [Darkspear]
-						description = "Grants 150 reputation with Darkspear",
+						description = [[~L.GRANTS_REPUTATION_WITH_DARKSPEAR_EABD5_DESCRIPTION]],
 						qgs = {
 							15733,	-- Darkspear Commendation Officer [ORG]
 							15761,	-- Officer Vu'Shalay <Darkspear Commendations> [ORG]
@@ -1095,7 +1095,7 @@ root(ROOTS.WorldEvents, n(THE_AHNQIRAJ_WAR_EFFORT,
 						},
 					}),
 					q(8845, {	-- Ten Commendation Signets (2/2) [Darkspear]
-						description = "Grants 150 reputation with Darkspear",
+						description = [[~L.GRANTS_REPUTATION_WITH_DARKSPEAR_EABD5_DESCRIPTION]],
 						sourceQuest = 8826,	-- Ten Commendation Signets (1/2) [Darkspear]
 						qgs = {
 							15733,	-- Darkspear Commendation Officer [ORG]
@@ -1622,19 +1622,19 @@ root(ROOTS.WorldEvents, n(THE_AHNQIRAJ_WAR_EFFORT,
 					races = HORDE_ONLY,
 				}),
 				i(21509, {	-- Ahn'Qiraj War Effort Supplies [Level 10]
-					description = "Contains a random assortment of common and uncommon quality items between levels 10-12.",
+					description = [[~L.CONTAINS_A_RANDOM_ASSORTMENT_OF_COMMON_AND_UNCOMMON_DESCRIPTION]],
 				}),
 				i(21510, {	-- Ahn'Qiraj War Effort Supplies [Level 20]
-					description = "Contains a random assortment of common, uncommon, and rare quality items between levels 20-22.",
+					description = [[~L.CONTAINS_A_RANDOM_ASSORTMENT_OF_COMMON_UNCOMMON_AND_DESCRIPTION]],
 				}),
 				i(21511, {	-- Ahn'Qiraj War Effort Supplies [Level 30]
-					description = "Contains a random assortment of common, uncommon, and rare quality items between levels 30-32.",
+					description = [[~L.CONTAINS_A_RANDOM_ASSORTMENT_OF_COMMON_UNCOMMON_AND_EDBB3_DESCRIPTION]],
 				}),
 				i(21512, {	-- Ahn'Qiraj War Effort Supplies [Level 40]
-					description = "Contains a random assortment of common, uncommon, and rare quality items between levels 40-42.",
+					description = [[~L.CONTAINS_A_RANDOM_ASSORTMENT_OF_COMMON_UNCOMMON_AND_EEA9F_DESCRIPTION]],
 				}),
 				i(21513, {	-- Ahn'Qiraj War Effort Supplies [Level 50]
-					description = "Contains a random assortment of common, uncommon, and rare quality items between levels 50-52.",
+					description = [[~L.CONTAINS_A_RANDOM_ASSORTMENT_OF_COMMON_UNCOMMON_AND_A5161_DESCRIPTION]],
 				}),
 			}),
 		},

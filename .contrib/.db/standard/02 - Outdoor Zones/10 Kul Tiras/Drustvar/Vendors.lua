@@ -2,6 +2,62 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local IN_ORDER_TO_UNLOCK_THIS_VENDOR_YOU_WILL_DESCRIPTION = createLocalizationString({
+	readable = "In order to unlock this vendor you will need to buy 10 \"Tirasreli Gourmet Chocolate\", t...",
+	constant = "IN_ORDER_TO_UNLOCK_THIS_VENDOR_YOU_WILL_DESCRIPTION",
+	export = true,
+	text = {
+		en = "In order to unlock this vendor you will need to buy 10 \"Tirasreli Gourmet Chocolate\", then find the tree house at his coords and click on the chest twice.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "要解锁此商人，你需要购买10份“提拉斯雷利精品巧克力”，然后在他所在坐标处找到树屋，并点击箱子两次。",
+		-- TODO: tw = "",
+	},
+});
+local DEFEAT_COTTONTAIL_MATRON_LOCATED_AT_FOR_THIS_ITEM_DESCRIPTION = createLocalizationString({
+	readable = "Defeat Cottontail Matron (located at 52.2, 46.8) for this item to appear on the vendor.",
+	constant = "DEFEAT_COTTONTAIL_MATRON_LOCATED_AT_FOR_THIS_ITEM_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Defeat Cottontail Matron (located at 52.2, 46.8) for this item to appear on the vendor.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "击败棉尾兔母兽（位于52.2, 46.8）后，此物品才会出现在商人处。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_GIVES_YOUR_HUNTERS_PET_A_GHOSTLY_APPEARANCE_DESCRIPTION = createLocalizationString({
+	readable = "This gives your hunter's pet a ghostly appearance for 30 minutes.",
+	constant = "THIS_GIVES_YOUR_HUNTERS_PET_A_GHOSTLY_APPEARANCE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This gives your hunter's pet a ghostly appearance for 30 minutes.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "这会使你的猎人宠物获得幽灵般的外表，持续30分钟。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(KUL_TIRAS, DRUSTVAR, {
 	timeline = { ADDED_8_0_1 },
 	groups = {
@@ -45,11 +101,11 @@ maproot(KUL_TIRAS, DRUSTVAR, {
 				},
 			}),
 			n(142197, {	-- Nigel Rifthold <Adventurer's Society>
-				description = "In order to unlock this vendor you will need to buy 10 \"Tirasreli Gourmet Chocolate\", then find the tree house at his coords and click on the chest twice.",
+				description = IN_ORDER_TO_UNLOCK_THIS_VENDOR_YOU_WILL_DESCRIPTION,
 				coord = { 52.2, 31.6, DRUSTVAR },
 				groups = {
 					i(163493, {	-- Frenzied Cottontail (PET!)
-						description = "Defeat Cottontail Matron (located at 52.2, 46.8) for this item to appear on the vendor.",
+						description = DEFEAT_COTTONTAIL_MATRON_LOCATED_AT_FOR_THIS_ITEM_DESCRIPTION,
 						cost = { { "i", POLISHED_PET_CHARM, 300 } },
 					}),
 					i(163510, {	-- Crimson Frog (PET!)
@@ -76,7 +132,7 @@ maproot(KUL_TIRAS, DRUSTVAR, {
 					}, {	-- Friendly
 					}, {	-- Honored
 						i(163205, {	-- Ghostly Pet Biscuit
-							description = "This gives your hunter's pet a ghostly appearance for 30 minutes.",
+							description = THIS_GIVES_YOUR_HUNTERS_PET_A_GHOSTLY_APPEARANCE_DESCRIPTION,
 							filterID = CONSUMABLES,
 						}),
 						i(162329, {	-- Schematic: AZ3-R1-T3 Orthogonal Optics [Rank 2] (RECIPE!)

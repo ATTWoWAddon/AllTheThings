@@ -2,6 +2,26 @@
 --   D U N G E O N S  &  R A I D S  M O D U L E    --
 -----------------------------------------------------
 
+-- Descriptions used by this file.
+local DROPS_FROM_NAGA_IN_ANY_BROKEN_ISLES_ZONE_DESCRIPTION = createLocalizationString({
+	readable = "Drops from Naga in any Broken Isles zone. Recommended to farm the Naga before the first...",
+	constant = "DROPS_FROM_NAGA_IN_ANY_BROKEN_ISLES_ZONE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Drops from Naga in any Broken Isles zone. Recommended to farm the Naga before the first Boss in the Eye of Azshara Dungeon.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "由破碎群岛任意区域的娜迦掉落。建议刷艾萨拉之眼地下城第一个首领前的娜迦。",
+		-- TODO: tw = "",
+	},
+});
+
 root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 	inst(716, {	-- Eye of Azshara
 		mapID = 713,
@@ -12,7 +32,7 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 				i(137726),	-- Schematic: Leystone Buoy (RECIPE!)
 				prof(INSCRIPTION, {
 					i(141051, {	-- Technique: Glyph of the Trident (RECIPE!)
-						description = "Drops from Naga in any Broken Isles zone. Recommended to farm the Naga before the first Boss in the Eye of Azshara Dungeon.",
+						description = DROPS_FROM_NAGA_IN_ANY_BROKEN_ISLES_ZONE_DESCRIPTION,
 					}),
 				}),
 			}),

@@ -2,11 +2,49 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local YOU_WILL_NEED_LIGHTFORGED_WARFRAME_TO_UNBLOCK_THE_DESCRIPTION = createLocalizationString({
+	readable = "You will need Lightforged Warframe to unblock the rocks.",
+	constant = "YOU_WILL_NEED_LIGHTFORGED_WARFRAME_TO_UNBLOCK_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "You will need |cFFFFD700Lightforged Warframe|r to unblock the rocks.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "你需要|cFFFFD700光铸机甲|r才能移开堵路的岩石。",
+		-- TODO: tw = "",
+	},
+});
+local YOU_WILL_NEED_LIGHTS_JUDGEMENT_TO_UNBLOCK_THE_DESCRIPTION = createLocalizationString({
+	readable = "You will need Light's Judgement to unblock the rocks.",
+	constant = "YOU_WILL_NEED_LIGHTS_JUDGEMENT_TO_UNBLOCK_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "You will need |cFFFFD700Light's Judgement|r to unblock the rocks.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "你需要|cFFFFD700圣光的裁决|r才能移开堵路的岩石。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(BROKEN_ISLES, ARGUS, KROKUUN, {
 	n(TREASURES, {
 		o(276490, {	-- Krokul Emergency Cache
 			questID = 48884,
-			description = "You will need |cFFFFD700Lightforged Warframe|r to unblock the rocks.",
+			description = YOU_WILL_NEED_LIGHTFORGED_WARFRAME_TO_UNBLOCK_THE_DESCRIPTION,
 			coord = { 50.7, 75.3, KROKUUN },
 			groups = {
 				i(153304),	-- Oronaar Miner's Dredger
@@ -14,12 +52,12 @@ maproot(BROKEN_ISLES, ARGUS, KROKUUN, {
 		}),
 		o(276489, {	-- Legion Tower Chest
 			questID = 48885,
-			description = "You will need |cFFFFD700Light's Judgement|r to unblock the rocks.",
+			description = YOU_WILL_NEED_LIGHTS_JUDGEMENT_TO_UNBLOCK_THE_DESCRIPTION,
 			coord = { 62.8, 37.6, KROKUUN },
 		}),
 		o(277343, {	-- Long-Lost Augari Treasure
 			questID = 49154,
-			description = "Use |cFFFFD700Shroud of Arcane Echoes|r to open the chest.",
+			description = [[~L.USE_SHROUD_OF_ARCANE_ECHOES_TO_OPEN_THE_DESCRIPTION]],
 			coord = { 75.1, 69.8, KROKUUN },
 			groups = {
 				i(153284),	-- Augari Wakener's Treads
@@ -27,12 +65,12 @@ maproot(BROKEN_ISLES, ARGUS, KROKUUN, {
 		}),
 		o(276491, {	-- Lost Krokul Chest
 			questID = 48886,
-			description = "You will need |cFFFFD700Light's Judgement|r to unblock the rocks.",
+			description = YOU_WILL_NEED_LIGHTS_JUDGEMENT_TO_UNBLOCK_THE_DESCRIPTION,
 			coord = { 48.5, 58.9, KROKUUN },
 		}),
 		o(277344, {	-- Precious Augari Keepsakes
 			questID = 49156,
-			description = "Use |cFFFFD700Shroud of Arcane Echoes|r to open the chest.",
+			description = [[~L.USE_SHROUD_OF_ARCANE_ECHOES_TO_OPEN_THE_DESCRIPTION]],
 			coord = { 55.9, 74.2, KROKUUN },
 			groups = {
 				i(153283),	-- Augari Wakener's Vestments

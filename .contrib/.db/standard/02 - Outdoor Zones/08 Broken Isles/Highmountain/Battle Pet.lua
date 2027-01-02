@@ -2,6 +2,116 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local FOUND_INSIDE_NELTHARIONS_VAULT_COORD_IS_ENTRANCE_DESCRIPTION = createLocalizationString({
+	readable = "Found inside Neltharion's Vault. Coord is entrance.",
+	constant = "FOUND_INSIDE_NELTHARIONS_VAULT_COORD_IS_ENTRANCE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Found inside Neltharion's Vault. Coord is entrance.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "位于奈萨里安的宝库内。坐标为入口位置。",
+		-- TODO: tw = "",
+	},
+});
+local FOUND_ON_THE_NORTHERN_COASTLINE_OF_HIGHMOUNTAIN_DESCRIPTION = createLocalizationString({
+	readable = "Found on the northern coastline of Highmountain.",
+	constant = "FOUND_ON_THE_NORTHERN_COASTLINE_OF_HIGHMOUNTAIN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Found on the northern coastline of Highmountain.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "可在至高岭的北部海岸线上找到。",
+		-- TODO: tw = "",
+	},
+});
+local FOUND_IN_ROCKCRAWLER_CHASM_AND_MUCKSNOUT_DEN_SOMETHING_DESCRIPTION = createLocalizationString({
+	readable = "Found in Rockcrawler Chasm and Mucksnout Den. Something is making the critter form of t...",
+	constant = "FOUND_IN_ROCKCRAWLER_CHASM_AND_MUCKSNOUT_DEN_SOMETHING_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Found in Rockcrawler Chasm and Mucksnout Den. Something is making the critter form of this pet unattackable, so this pet may be hard to come across.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "可在岩爬者裂谷和泥鼻洞穴中找到。该宠物的小动物形态不知为何无法被攻击，因此可能很难遇到这只宠物。",
+		-- TODO: tw = "",
+	},
+});
+local FOUND_IN_THE_BLIND_MARSHLANDS_AND_IN_FARONAAR_DESCRIPTION = createLocalizationString({
+	readable = "Found in the Blind Marshlands and in Faronaar (in a small area under the 'F' on the map.)",
+	constant = "FOUND_IN_THE_BLIND_MARSHLANDS_AND_IN_FARONAAR_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Found in the Blind Marshlands and in Faronaar (in a small area under the 'F' on the map.)",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "可在盲沼和法罗纳尔找到（位于地图上法罗纳尔地名首字母下方的一小块区域内）。",
+		-- TODO: tw = "",
+	},
+});
+local FOUND_IN_THE_SNOWY_AREA_OF_HIGHMOUNTAIN_BY_DESCRIPTION = createLocalizationString({
+	readable = "Found in the snowy area of Highmountain by Frosthoof Watch.",
+	constant = "FOUND_IN_THE_SNOWY_AREA_OF_HIGHMOUNTAIN_BY_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Found in the snowy area of Highmountain by Frosthoof Watch.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "可在至高岭霜蹄岗哨附近的雪地区域找到。",
+		-- TODO: tw = "",
+	},
+});
+local BUY_SMOKED_ELDERHORN_FROM_MARIUS_FELBANE_IN_HIGHMOUNTAIN_DESCRIPTION = createLocalizationString({
+	readable = "1. Buy Smoked Elderhorn from Marius Felbane in Highmountain. 2. Kill Snowfeather Matria...",
+	constant = "BUY_SMOKED_ELDERHORN_FROM_MARIUS_FELBANE_IN_HIGHMOUNTAIN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "1. Buy Smoked Elderhorn from Marius Felbane in Highmountain.\n2. Kill Snowfeather Matriarch.\n3. /target Orphaned Snowfeather\n4. Feed Orphaned Snowfeather Smoked Elderhorn.\n5. Enjoy new Snowfeather Hatchling|r",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "1. 在至高岭从马里斯·邪祸处购买熏制长角鹿肉。\n2. 击杀雪羽母鸟。\n3. /target 失怙的雪羽龙\n4. 给失怙的雪羽龙喂食熏制长角鹿肉。\n5. 享受你的新雪羽雏鸟吧！|r",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(BROKEN_ISLES, HIGHMOUNTAIN, {
 	petbattle(filter(BATTLE_PETS, {
 		sym = {{"select","speciesID",
@@ -18,17 +128,17 @@ maproot(BROKEN_ISLES, HIGHMOUNTAIN, {
 		groups = {
 			pet(1743),	-- Black-Footed Fox Kit (PET!)
 			pet(1726, {	-- Burrow Spiderling (PET!)
-				description = "Found inside Neltharion's Vault. Coord is entrance.",
+				description = FOUND_INSIDE_NELTHARIONS_VAULT_COORD_IS_ENTRANCE_DESCRIPTION,
 				coord = { 44.6, 72.4, HIGHMOUNTAIN },
 			}),
 			pet(1775, {	-- Coralback Fiddler (PET!)
-				description = "Found on the northern coastline of Highmountain.",
+				description = FOUND_ON_THE_NORTHERN_COASTLINE_OF_HIGHMOUNTAIN_DESCRIPTION,
 			}),
 			pet(1761, {	-- Echo Batling (PET!)
-				description = "Found in Rockcrawler Chasm and Mucksnout Den. Something is making the critter form of this pet unattackable, so this pet may be hard to come across.",
+				description = FOUND_IN_ROCKCRAWLER_CHASM_AND_MUCKSNOUT_DEN_SOMETHING_DESCRIPTION,
 			}),
 			pet(1731, {	-- Felspider (PET!)
-				description = "Found in the Blind Marshlands and in Faronaar (in a small area under the 'F' on the map.)",
+				description = FOUND_IN_THE_BLIND_MARSHLANDS_AND_IN_FARONAAR_DESCRIPTION,
 			}),
 			pet(569, {	-- Garden Frog (PET!)
 				coord = { 43.0, 59.8, HIGHMOUNTAIN },
@@ -41,14 +151,14 @@ maproot(BROKEN_ISLES, HIGHMOUNTAIN, {
 				coord = { 47.8, 30.6, HIGHMOUNTAIN },
 			}),
 			pet(1776, {	-- Mudshell Conch (PET!)
-				description = "Found on the northern coastline of Highmountain.",
+				description = FOUND_ON_THE_NORTHERN_COASTLINE_OF_HIGHMOUNTAIN_DESCRIPTION,
 			}),
 			pet(1714, {	-- Northern Hawk Owl (PET!)
-				description = "Found in the snowy area of Highmountain by Frosthoof Watch.",
+				description = FOUND_IN_THE_SNOWY_AREA_OF_HIGHMOUNTAIN_BY_DESCRIPTION,
 			}),
 			pet(1763),	-- Spiketail Beaver (PET!)
 			header(HEADERS.NPC, 115784, {	-- Snowfeather Hatchling
-				description = "1. Buy Smoked Elderhorn from Marius Felbane in Highmountain.\n2. Kill Snowfeather Matriarch.\n3. /target Orphaned Snowfeather\n4. Feed Orphaned Snowfeather Smoked Elderhorn.\n5. Enjoy new Snowfeather Hatchling|r",
+				description = BUY_SMOKED_ELDERHORN_FROM_MARIUS_FELBANE_IN_HIGHMOUNTAIN_DESCRIPTION,
 				crs = { 115737 },	-- Orphaned Snowfeather
 				timeline = { ADDED_7_1_0 },
 				groups = {

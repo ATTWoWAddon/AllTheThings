@@ -2,6 +2,224 @@
 --      E X P A N S I O N   F E A T U R E S    M O D U L E       --
 -------------------------------------------------------------------
 
+-- Descriptions used by this file.
+local THIS_IS_THE_ALREADY_USED_VERSION_OF_THE_DESCRIPTION = createLocalizationString({
+	readable = "This is the already-used version of the mirror.",
+	constant = "THIS_IS_THE_ALREADY_USED_VERSION_OF_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This is the already-used version of the mirror.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "这是镜子的已使用版本。",
+		-- TODO: tw = "",
+	},
+});
+local SOME_REWARDS_DROP_FROM_THE_NON_EXTRAVAGANT_TRIBUTE_DESCRIPTION = createLocalizationString({
+	readable = "Some rewards drop from the non-Extravagant tribute chests, but targeting the Extravagan...",
+	constant = "SOME_REWARDS_DROP_FROM_THE_NON_EXTRAVAGANT_TRIBUTE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Some rewards drop from the non-Extravagant tribute chests, but targeting the Extravagant tribute from Elated guests is the best way to get rare loot.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "部分奖励会从非奢华贡品宝箱中掉落，但选择欣喜若狂的宾客送来的奢华贡品，是获得稀有掉落的最佳方式。",
+		-- TODO: tw = "",
+	},
+});
+local TO_SUMMON_THIS_MOB_YOU_NEED_TO_COLLECT_DESCRIPTION = createLocalizationString({
+	readable = "To summon this mob, you need to collect Anima-Infused Water from Sika's tribute, which...",
+	constant = "TO_SUMMON_THIS_MOB_YOU_NEED_TO_COLLECT_DESCRIPTION",
+	export = true,
+	text = {
+		en = "To summon this mob, you need to collect |cFF1eff00Anima-Infused Water|r from Sika's tribute, which makes water buckets appear around the Ember Court. Use the |cFFFFFFFFTraditional|r decorations, and when the candles start fires you can douse them with the water. Put out enough fires, and the rare will spawn.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "要召唤此怪物，你需要从西卡的贡品中收集|cFF1eff00心能灌注之水|r，这会使水桶出现在灰烬王庭各处。使用|cFFFFFFFF传统风格|r装饰，当蜡烛起火时，你可以用水将它们浇灭。扑灭足够多的火后，稀有怪物就会刷新。",
+		-- TODO: tw = "",
+	},
+});
+local AVAILABLE_AFTER_PURCHASING_STAFF_STAGE_CREW_DESCRIPTION = createLocalizationString({
+	readable = "Available after purchasing Staff: Stage Crew.",
+	constant = "AVAILABLE_AFTER_PURCHASING_STAFF_STAGE_CREW_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Available after purchasing Staff: Stage Crew.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "购买“员工：舞台工作人员”后开放。",
+		-- TODO: tw = "",
+	},
+});
+local AVAILABLE_AFTER_PURCHASING_STAFF_WAITERS_DESCRIPTION = createLocalizationString({
+	readable = "Available after purchasing Staff: Waiters.",
+	constant = "AVAILABLE_AFTER_PURCHASING_STAFF_WAITERS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Available after purchasing Staff: Waiters.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "购买“员工：侍者”后开放。",
+		-- TODO: tw = "",
+	},
+});
+local AVAILABLE_AFTER_PURCHASING_BUILDING_GUARDHOUSE_DESCRIPTION = createLocalizationString({
+	readable = "Available after purchasing Building: Guardhouse.",
+	constant = "AVAILABLE_AFTER_PURCHASING_BUILDING_GUARDHOUSE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Available after purchasing Building: Guardhouse.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "购买“建筑：警卫室”后开放。",
+		-- TODO: tw = "",
+	},
+});
+local PURCHASE_A_NECKLACE_OF_DREDBAT_FANGS_FROM_TATRU_DESCRIPTION = createLocalizationString({
+	readable = "1. Purchase a Necklace of Dredbat Fangs from Ta'tru in Revendreth (51.1, 78.8). The pri...",
+	constant = "PURCHASE_A_NECKLACE_OF_DREDBAT_FANGS_FROM_TATRU_DESCRIPTION",
+	export = true,
+	text = {
+		en = "1. Purchase a |cFFFFFFFFNecklace of Dredbat Fangs|r from Ta'tru in Revendreth (|cFFFFFFFF51.1, 78.8|r). The price of this item changes each week.\n\n2. Exchange the necklace for an |cFFFFFFFFAquamarine Cartel Chit|r from Ta'lan the Antiquary in the Broker's Den in Oribos (|cFFFFFFFF51.6, 44.6|r).\n\n3. Exchange the chit for a |cFFFFFFFFTeregeer Crystal|r from Acquirer Ta'gosh in the Ring of Fates in Oribos (|cFFFFFFFF61.7, 72.0|r).\n\n4. Return to Revendreth and exchange the crystal for the |cFFFFFFFFPreserved Berries|r from Ta'ruca (|cFFFFFFFF51.1, 78.5|r).",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "1. 在雷文德斯的塔·特鲁处（|cFFFFFFFF51.1, 78.8|r）购买|cFFFFFFFF惧蝠尖牙项链|r。该物品的价格每周都会变化。\n\n2. 在奥利波斯掮客巢穴的古董商塔·兰处（|cFFFFFFFF51.6, 44.6|r），用项链兑换|cFFFFFFFF海蓝石卡特尔凭证|r。\n\n3. 在奥利波斯命运之环的收购者塔·戈什处（|cFFFFFFFF61.7, 72.0|r），用凭证兑换|cFFFFFFFF特雷吉尔水晶|r。\n\n4. 返回雷文德斯，在塔·鲁卡处（|cFFFFFFFF51.1, 78.5|r）用水晶兑换|cFFFFFFFF蜜渍浆果|r。",
+		-- TODO: tw = "",
+	},
+});
+local INVITATION_GRANDMASTER_VOLE_CAN_BE_PURCHASED_FROM_LADY_DESCRIPTION = createLocalizationString({
+	readable = "Invitation: Grandmaster Vole can be purchased from Lady Ilinca above Sinfall.",
+	constant = "INVITATION_GRANDMASTER_VOLE_CAN_BE_PURCHASED_FROM_LADY_DESCRIPTION",
+	export = true,
+	text = {
+		en = "|cFF1eff00Invitation: Grandmaster Vole|r can be purchased from Lady Ilinca above Sinfall.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "|cFF1eff00邀请函：宗师沃尔|r可从堕罪堡上方的伊琳卡女士处购买。",
+		-- TODO: tw = "",
+	},
+});
+local SUMMON_YOUR_DREDGER_BUTLER_FROM_THE_PET_JOURNAL_DESCRIPTION = createLocalizationString({
+	readable = "Summon your Dredger Butler from the Pet Journal.",
+	constant = "SUMMON_YOUR_DREDGER_BUTLER_FROM_THE_PET_JOURNAL_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Summon your |cFF006211Dredger Butler|r from the Pet Journal.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "从宠物手册中召唤你的|cFF006211石仆管家|r。",
+		-- TODO: tw = "",
+	},
+});
+local TO_GET_RENDLE_AND_CUDGELFACES_RSVP_YOU_NEED_DESCRIPTION = createLocalizationString({
+	readable = "To get Rendle and Cudgelface's RSVP, you need to do one of the Sootible Hat quests. If...",
+	constant = "TO_GET_RENDLE_AND_CUDGELFACES_RSVP_YOU_NEED_DESCRIPTION",
+	export = true,
+	text = {
+		en = "To get Rendle and Cudgelface's RSVP, you need to do one of the Sootible Hat quests. If you want to collect the |cffffff00Rendle's Big Day|r criteria more quickly, you can abandon the RSVP quest and pick it up again to complete more Sootible Hat quests.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "要获得伦德尔和棒槌脸的应邀回复，你需要完成一个“煤烟帽”任务。如果你想更快地完成|cffffff00伦德尔的大日子|r的条件，可以放弃应邀回复任务后重新接取，从而完成更多“煤烟帽”任务。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_IS_INTENDED_TO_BE_PURCHASED_ON_A_DESCRIPTION = createLocalizationString({
+	readable = "This is intended to be purchased on a 'Main' Venthyr character to send to 'Alt' Venthyr...",
+	constant = "THIS_IS_INTENDED_TO_BE_PURCHASED_ON_A_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This is intended to be purchased on a 'Main' Venthyr character to send to 'Alt' Venthyr characters to get a head-start on Ember Court progress.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "这是为了让“主号”温西尔角色购买后寄给“小号”温西尔角色，以便提前推进灰烬王庭进度。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_IS_INTENDED_TO_BE_PURCHASED_ON_A_65E65_DESCRIPTION = createLocalizationString({
+	readable = "This is intended to be purchased on a 'Main' Venthyr character for personal use, or to...",
+	constant = "THIS_IS_INTENDED_TO_BE_PURCHASED_ON_A_65E65_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This is intended to be purchased on a 'Main' Venthyr character for personal use, or to send to 'Alt' Venthyr characters to get a head-start on Ember Court progress.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "这是为了让“主号”温西尔角色购买后自用，或寄给“小号”温西尔角色，以便提前推进灰烬王庭进度。",
+		-- TODO: tw = "",
+	},
+});
+
 local ALEXANDROS_GROUP = {
 	i(181300),	-- Gruesome Flayedwing (MOUNT!)
 	i(181325),	-- Marrowfused Dagger
@@ -553,7 +771,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 							i(182211),	-- Stone Brick
 							i(182195),	-- Vanity Mirror before use
 							i(182210, {	-- Vanity Mirror after use
-								description = "This is the already-used version of the mirror.",
+								description = THIS_IS_THE_ALREADY_USED_VERSION_OF_THE_DESCRIPTION,
 							}),
 							-- Guests mood status
 							i(181341);	-- Alexandros Mograine
@@ -814,7 +1032,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 							}),
 						})),
 						n(SCENARIO_COMPLETION, {
-							description = "Some rewards drop from the non-Extravagant tribute chests, but targeting the Extravagant tribute from Elated guests is the best way to get rare loot.",	-- typically a few pieces will drop from the regular/medium chests, but it appears to be the same loot that drops from Extravagant chests - just listing the Extravagant chest for source and duplication reduction, especially since some pieces drop from multiple guests' chests
+							description = SOME_REWARDS_DROP_FROM_THE_NON_EXTRAVAGANT_TRIBUTE_DESCRIPTION,	-- typically a few pieces will drop from the regular/medium chests, but it appears to be the same loot that drops from Extravagant chests - just listing the Extravagant chest for source and duplication reduction, especially since some pieces drop from multiple guests' chests
 							groups = {
 								o(356697, {	-- Alexandros Mograine's Extravagant Tribute
 									crs = { 171833 },	-- Alexandros Mograine <The Ashbringer>
@@ -827,7 +1045,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 									}),
 								}),
 								n(165686, {	-- Ashen Amalgamation
-									description = "To summon this mob, you need to collect |cFF1eff00Anima-Infused Water|r from Sika's tribute, which makes water buckets appear around the Ember Court. Use the |cFFFFFFFFTraditional|r decorations, and when the candles start fires you can douse them with the water. Put out enough fires, and the rare will spawn.",
+									description = TO_SUMMON_THIS_MOB_YOU_NEED_TO_COLLECT_DESCRIPTION,
 									groups = {
 										i(183107),	-- Char (PET!)
 									},
@@ -1184,7 +1402,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 									},
 								}),
 								q(61738, {	-- Ember Court: Lost Chalice Band
-									description = "Available after purchasing Staff: Stage Crew.",
+									description = AVAILABLE_AFTER_PURCHASING_STAFF_STAGE_CREW_DESCRIPTION,
 									provider = { "n", 173173 },	-- Caretaker Tedo
 									coord = { 55.1, 43.7, REVENDRETH },
 									minReputation = { FACTION_THE_EMBER_COURT, HONORED },
@@ -1280,7 +1498,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 									},
 								}),
 								q(61406, {	-- Ember Court: Mushroom Surprise!
-									description = "Available after purchasing Staff: Waiters.",
+									description = AVAILABLE_AFTER_PURCHASING_STAFF_WAITERS_DESCRIPTION,
 									provider = { "n", 168429 },	-- Melody Madcap
 									coord = { 40.2, 41.2, MALDRAXXUS },
 									qi = 181828,	-- Disgusting Foraging Bag (PQI!)
@@ -1361,7 +1579,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 									},
 								}),
 								q(61402, {	-- Ember Court: Stoneborn Reserves
-									description = "Available after purchasing Building: Guardhouse.",
+									description = AVAILABLE_AFTER_PURCHASING_BUILDING_GUARDHOUSE_DESCRIPTION,
 									provider = { "n", 172502 },	-- Chelra the Bladewall
 									coord = { 26.5, 29.1, REVENDRETH },
 									groups = {
@@ -1492,7 +1710,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 									},
 								}),
 								q(61401, {	-- Ember Court: Venthyr Volunteers
-									description = "Available after purchasing Building: Guardhouse.",
+									description = AVAILABLE_AFTER_PURCHASING_BUILDING_GUARDHOUSE_DESCRIPTION,
 									provider = { "n", 172614 },	-- Nadjia the Mistblade
 									coord = { 60.9, 39.5, REVENDRETH },
 									groups = {
@@ -1908,7 +2126,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 									},
 								}),
 								q(61129, {	-- RSVP: Droman Aliothe
-									description = "1. Purchase a |cFFFFFFFFNecklace of Dredbat Fangs|r from Ta'tru in Revendreth (|cFFFFFFFF51.1, 78.8|r). The price of this item changes each week.\n\n2. Exchange the necklace for an |cFFFFFFFFAquamarine Cartel Chit|r from Ta'lan the Antiquary in the Broker's Den in Oribos (|cFFFFFFFF51.6, 44.6|r).\n\n3. Exchange the chit for a |cFFFFFFFFTeregeer Crystal|r from Acquirer Ta'gosh in the Ring of Fates in Oribos (|cFFFFFFFF61.7, 72.0|r).\n\n4. Return to Revendreth and exchange the crystal for the |cFFFFFFFFPreserved Berries|r from Ta'ruca (|cFFFFFFFF51.1, 78.5|r).",
+									description = PURCHASE_A_NECKLACE_OF_DREDBAT_FANGS_FROM_TATRU_DESCRIPTION,
 									provider = { "n", 160894 },	-- Droman Aliothe
 									coord = { 60.1, 53.8, ARDENWEALD },
 									cost = {
@@ -1925,7 +2143,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 									},
 								}),
 								q(61092, {	-- RSVP: Grandmaster Vole
-									description = "|cFF1eff00Invitation: Grandmaster Vole|r can be purchased from Lady Ilinca above Sinfall.",
+									description = INVITATION_GRANDMASTER_VOLE_CAN_BE_PURCHASED_FROM_LADY_DESCRIPTION,
 									provider = { "n", 163019 },	-- Grandmaster Vole
 									coord = { 52.8, 49.2, MALDRAXXUS },
 									minReputation = { FACTION_THE_EMBER_COURT, FRIENDLY },
@@ -2132,7 +2350,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 							icon = 3750313,
 							groups = {
 								q(62177, {	-- A Memorable Look
-									description = "Summon your |cFF006211Dredger Butler|r from the Pet Journal.",
+									description = SUMMON_YOUR_DREDGER_BUTLER_FROM_THE_PET_JOURNAL_DESCRIPTION,
 									sourceQuests = { 61763 },	-- Dredging Up an Assistant
 									provider = { "n", 172854 },	-- Dredger Butler
 									groups = {
@@ -2142,7 +2360,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 									},
 								}),
 								q(62174, {	-- A Proper Cover
-									description = "Summon your |cFF006211Dredger Butler|r from the Pet Journal.",
+									description = SUMMON_YOUR_DREDGER_BUTLER_FROM_THE_PET_JOURNAL_DESCRIPTION,
 									sourceQuests = { 61763 },	-- Dredging Up an Assistant
 									provider = { "n", 172854 },	-- Dredger Butler
 									groups = {
@@ -2152,7 +2370,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 									},
 								}),
 								q(62206, {	-- Ardenweald Etiquette
-									description = "Summon your |cFF006211Dredger Butler|r from the Pet Journal.",
+									description = SUMMON_YOUR_DREDGER_BUTLER_FROM_THE_PET_JOURNAL_DESCRIPTION,
 									sourceQuests = { 61763 },	-- Dredging Up an Assistant
 									provider = { "i", 183861 },	-- The Winter Cycle: A Collection of Ardenweald Etiquettes and Parables
 									groups = {
@@ -2162,7 +2380,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 									},
 								}),
 								q(62207, {	-- Bastion Etiquette
-									description = "Summon your |cFF006211Dredger Butler|r from the Pet Journal.",
+									description = SUMMON_YOUR_DREDGER_BUTLER_FROM_THE_PET_JOURNAL_DESCRIPTION,
 									sourceQuests = { 61763 },	-- Dredging Up an Assistant
 									provider = { "i", 183863 },	-- The Proper Path and Etiquette for Aspirants
 									groups = {
@@ -2172,7 +2390,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 									},
 								}),
 								q(64340, {	-- Bewitching
-									description = "Summon your |cFF006211Dredger Butler|r from the Pet Journal.",
+									description = SUMMON_YOUR_DREDGER_BUTLER_FROM_THE_PET_JOURNAL_DESCRIPTION,
 									sourceQuests = { 61763 },	-- Dredging Up an Assistant
 									provider = { "n", 172854 },	-- Dredger Butler
 									groups = {
@@ -2182,7 +2400,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 									},
 								}),
 								q(62178, {	-- Black Muck Dye
-									description = "Summon your |cFF006211Dredger Butler|r from the Pet Journal.",
+									description = SUMMON_YOUR_DREDGER_BUTLER_FROM_THE_PET_JOURNAL_DESCRIPTION,
 									sourceQuests = { 61763 },	-- Dredging Up an Assistant
 									provider = { "n", 172854 },	-- Dredger Butler
 									repeatable = true,
@@ -2193,7 +2411,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 									},
 								}),
 								q(62179, {	-- Blue Muck Dye
-									description = "Summon your |cFF006211Dredger Butler|r from the Pet Journal.",
+									description = SUMMON_YOUR_DREDGER_BUTLER_FROM_THE_PET_JOURNAL_DESCRIPTION,
 									sourceQuests = { 61763 },	-- Dredging Up an Assistant
 									provider = { "n", 172854 },	-- Dredger Butler
 									repeatable = true,
@@ -2214,12 +2432,12 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 									},
 								}),
 								q(61764, {	-- Dredging up a Name
-									description = "Summon your |cFF006211Dredger Butler|r from the Pet Journal.",
+									description = SUMMON_YOUR_DREDGER_BUTLER_FROM_THE_PET_JOURNAL_DESCRIPTION,
 									sourceQuests = { 62361 },	-- Introductions are in Order
 									provider = { "n", 172854 },	-- Dredger Butler
 								}),
 								q(62985, {	-- Dredging up a New Look
-									description = "Summon your |cFF006211Dredger Butler|r from the Pet Journal.",
+									description = SUMMON_YOUR_DREDGER_BUTLER_FROM_THE_PET_JOURNAL_DESCRIPTION,
 									sourceQuests = { 61764 },	-- Dredging up a Name
 									provider = { "n", 172854 },	-- Dredger Butler
 									-- you dye your Dredger Butler's clothes blue here, but you don't get achievement credit until you do the "Blue Muck Dye" quest. the questID for it triggers when completing this, but doesn't count for the achievement. thanks, blizz!
@@ -2241,7 +2459,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 									},
 								}),
 								q(62180, {	-- Green Muck Dye
-									description = "Summon your |cFF006211Dredger Butler|r from the Pet Journal.",
+									description = SUMMON_YOUR_DREDGER_BUTLER_FROM_THE_PET_JOURNAL_DESCRIPTION,
 									sourceQuests = { 61763 },	-- Dredging Up an Assistant
 									provider = { "n", 172854 },	-- Dredger Butler
 									repeatable = true,
@@ -2267,7 +2485,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 									},
 								}),
 								q(62173, {	-- Long Sleeved Doublet
-									description = "Summon your |cFF006211Dredger Butler|r from the Pet Journal.",
+									description = SUMMON_YOUR_DREDGER_BUTLER_FROM_THE_PET_JOURNAL_DESCRIPTION,
 									sourceQuests = { 61763 },	-- Dredging Up an Assistant
 									provider = { "n", 172854 },	-- Dredger Butler
 									-- repeatable = true,
@@ -2278,7 +2496,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 									},
 								}),
 								q(62175, {	-- Looking Fabulous
-									description = "Summon your |cFF006211Dredger Butler|r from the Pet Journal.",
+									description = SUMMON_YOUR_DREDGER_BUTLER_FROM_THE_PET_JOURNAL_DESCRIPTION,
 									sourceQuests = { 61763 },	-- Dredging Up an Assistant
 									provider = { "n", 172854 },	-- Dredger Butler
 									groups = {
@@ -2288,7 +2506,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 									},
 								}),
 								q(62208, {	-- Maldraxxi Protocols
-									description = "Summon your |cFF006211Dredger Butler|r from the Pet Journal.",
+									description = SUMMON_YOUR_DREDGER_BUTLER_FROM_THE_PET_JOURNAL_DESCRIPTION,
 									sourceQuests = { 61763 },	-- Dredging Up an Assistant
 									provider = { "i", 183860 },	-- The Death March: An Introduction to Maldraxxi Etiquette
 									groups = {
@@ -2298,7 +2516,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 									},
 								}),
 								q(62221, {	-- My Own Death Pony!
-									description = "Summon your |cFF006211Dredger Butler|r from the Pet Journal.",
+									description = SUMMON_YOUR_DREDGER_BUTLER_FROM_THE_PET_JOURNAL_DESCRIPTION,
 									sourceQuests = { 61763 },	-- Dredging Up an Assistant
 									provider = { "n", 172854 },	-- Dredger Butler
 									groups = {
@@ -2319,7 +2537,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 									},
 								}),
 								q(62222, {	-- On Silver Wings
-									description = "Summon your |cFF006211Dredger Butler|r from the Pet Journal.",
+									description = SUMMON_YOUR_DREDGER_BUTLER_FROM_THE_PET_JOURNAL_DESCRIPTION,
 									sourceQuests = { 61763 },	-- Dredging Up an Assistant
 									provider = { "n", 172854 },	-- Dredger Butler
 									groups = {
@@ -2334,7 +2552,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 									coord = { 72.5, 73.2, REVENDRETH },
 								}),
 								q(62172, {	-- Shortsleeved Doublet
-									description = "Summon your |cFF006211Dredger Butler|r from the Pet Journal.",
+									description = SUMMON_YOUR_DREDGER_BUTLER_FROM_THE_PET_JOURNAL_DESCRIPTION,
 									sourceQuests = { 61763 },	-- Dredging Up an Assistant
 									provider = { "n", 172854 },	-- Dredger Butler
 									groups = {
@@ -2344,7 +2562,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 									},
 								}),
 								q(64509, {	-- Stylish Cover
-									description = "Summon your |cFF006211Dredger Butler|r from the Pet Journal.",
+									description = SUMMON_YOUR_DREDGER_BUTLER_FROM_THE_PET_JOURNAL_DESCRIPTION,
 									sourceQuests = { 61763 },	-- Dredging Up an Assistant
 									provider = { "n", 172854 },	-- Dredger Butler
 									groups = {
@@ -2364,7 +2582,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 									},
 								}),
 								q(63765, {	-- Unseen Hero of the Party
-									description = "Summon your |cFF006211Dredger Butler|r from the Pet Journal.",
+									description = SUMMON_YOUR_DREDGER_BUTLER_FROM_THE_PET_JOURNAL_DESCRIPTION,
 									sourceQuests = { 61763 },	-- Dredging Up an Assistant
 									provider = { "n", 172854 },	-- Dredger Butler
 									groups = {
@@ -2374,7 +2592,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 									},
 								}),
 								q(62205, {	-- Venthyr Ettiquette
-									description = "Summon your |cFF006211Dredger Butler|r from the Pet Journal.",
+									description = SUMMON_YOUR_DREDGER_BUTLER_FROM_THE_PET_JOURNAL_DESCRIPTION,
 									sourceQuests = { 61763 },	-- Dredging Up an Assistant
 									provider = { "i", 183862 },	-- A Proper Soiree: A detailed account of Venthyr Etiquette by Theotar
 									groups = {
@@ -2510,7 +2728,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 									},
 								}),
 								q(61059, {	-- RSVP: Rendle and Cudgelface
-									description = "To get Rendle and Cudgelface's RSVP, you need to do one of the Sootible Hat quests. If you want to collect the |cffffff00Rendle's Big Day|r criteria more quickly, you can abandon the RSVP quest and pick it up again to complete more Sootible Hat quests.",
+									description = TO_GET_RENDLE_AND_CUDGELFACES_RSVP_YOU_NEED_DESCRIPTION,
 									sourceQuests = { 61943 },	-- Court Influencer
 									provider = { "n", 171190 },	-- Cudgelface
 									coord = { 61.9, 77.0, SINFALL_DEPTHS },
@@ -2965,7 +3183,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 									i(181523),	-- Staff: Bouncers (EC!)
 									i(182296, {	-- Letter of Note, Premier Party Planner
 										cost = { { "c", 1820, 85 } },	-- 85x Infused Ruby
-										description = "This is intended to be purchased on a 'Main' Venthyr character to send to 'Alt' Venthyr characters to get a head-start on Ember Court progress.",
+										description = THIS_IS_INTENDED_TO_BE_PURCHASED_ON_A_DESCRIPTION,
 									}),
 									i(182973, {	-- Leather Dredger Coif
 										cost = { { "c", 1820, 10 } },	-- 10x Infused Ruby
@@ -2984,11 +3202,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 									}),
 									i(185741, {	-- Restock and Repair, Tips and Tricks for Keeping the Party Going
 										cost = { { "c", 1820, 85 } },	-- 85x Infused Ruby
-										description = "This is intended to be purchased on a 'Main' Venthyr character for personal use, or to send to 'Alt' Venthyr characters to get a head-start on Ember Court progress.",
+										description = THIS_IS_INTENDED_TO_BE_PURCHASED_ON_A_65E65_DESCRIPTION,
 									}),
 									i(181443, {	-- The Party Herald's Party hat (EC!)
 										cost = { { "c", 1820, 85 } },	-- 85x Infused Ruby
-										description = "This is intended to be purchased on a 'Main' Venthyr character to send to 'Alt' Venthyr characters to get a head-start on Ember Court progress.",
+										description = THIS_IS_INTENDED_TO_BE_PURCHASED_ON_A_DESCRIPTION,
 									}),
 								},
 							}),

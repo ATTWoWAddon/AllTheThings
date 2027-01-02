@@ -2,6 +2,26 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local USED_FOR_THE_BOUND_SHADEHOUND_SECRET_MOUNT_ONLY_DESCRIPTION = createLocalizationString({
+	readable = "Used for the Bound Shadehound secret mount. Only available to characters with maxed Ven...",
+	constant = "USED_FOR_THE_BOUND_SHADEHOUND_SECRET_MOUNT_ONLY_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Used for the |cFFb19cd9Bound Shadehound|r secret mount. Only available to characters with maxed Ven'ari reputation.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "用于获取隐藏坐骑|cFFb19cd9被缚的影犬|r。只有威·娜莉声望达到最高的角色才能获得。",
+		-- TODO: tw = "",
+	},
+});
+
 local STYGIA = 1767;
 
 maproot(SHADOWLANDS, THE_MAW, {
@@ -107,7 +127,7 @@ maproot(SHADOWLANDS, THE_MAW, {
 						}),
 					}, {	-- Appreciative
 						i(185350, {	-- Partial Rune Codex
-							description = "Used for the |cFFb19cd9Bound Shadehound|r secret mount. Only available to characters with maxed Ven'ari reputation.",
+							description = USED_FOR_THE_BOUND_SHADEHOUND_SECRET_MOUNT_ONLY_DESCRIPTION,
 							timeline = { ADDED_9_0_5 },
 							cost = { { "c", STYGIA, 2000 } },	-- 2,000x Stygia
 						}),
@@ -115,7 +135,7 @@ maproot(SHADOWLANDS, THE_MAW, {
 							cost = { { "c", STYGIA, 1525 } },
 						}),
 						i(184870, {	-- Stygia Dowser
-							description = "Used for the |cFFb19cd9Bound Shadehound|r secret mount. Only available to characters with maxed Ven'ari reputation.",
+							description = USED_FOR_THE_BOUND_SHADEHOUND_SECRET_MOUNT_ONLY_DESCRIPTION,
 							timeline = { ADDED_9_0_5 },
 							cost = { { "c", STYGIA, 1500 } },
 						}),

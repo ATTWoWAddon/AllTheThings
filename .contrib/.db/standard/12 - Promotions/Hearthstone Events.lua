@@ -2,6 +2,26 @@
 --        P R O M O T I O N S   M O D U L E        --
 -----------------------------------------------------
 
+-- Descriptions used by this file.
+local GRANTED_TO_PLAYERS_WHO_LOGGED_IN_TO_HEARTHSTONE_DESCRIPTION = createLocalizationString({
+	readable = "Granted to Players who logged in to Hearthstone between March 11th 2024 and May 14th 2024.",
+	constant = "GRANTED_TO_PLAYERS_WHO_LOGGED_IN_TO_HEARTHSTONE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Granted to Players who logged in to Hearthstone between March 11th 2024 and May 14th 2024.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "颁发给在 2024 年 3 月 11 日至 2024 年 5 月 14 日期间登录过《炉石传说》的玩家。",
+		-- TODO: tw = "",
+	},
+});
+
 local HEARTHSTONE = createHeader({
 	readable = "Hearthstone",
 	icon = 134414,
@@ -204,7 +224,7 @@ root(ROOTS.Promotions, {
 				},
 			}),
 			i(163186, {	-- Fiery Hearthsteed (MOUNT!)
-				description = "Granted to Players who logged in to Hearthstone between March 11th 2024 and May 14th 2024.",
+				description = GRANTED_TO_PLAYERS_WHO_LOGGED_IN_TO_HEARTHSTONE_DESCRIPTION,
 				u = REMOVED_FROM_GAME,
 			}),
 			n(VENDORS, {

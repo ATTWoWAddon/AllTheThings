@@ -2,6 +2,80 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local CAN_BE_FOUND_IN_AREAS_WHERE_THE_TWILIGHT_79B98_DESCRIPTION = createLocalizationString({
+	readable = "Can be found in areas where the Twilight Hammer have set up camp, Twilight Bulwark and...",
+	constant = "CAN_BE_FOUND_IN_AREAS_WHERE_THE_TWILIGHT_79B98_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Can be found in areas where the Twilight Hammer have set up camp, Twilight Bulwark and Twilight Withering.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "可在暮光之锤设立营地的区域找到：暮光壁垒和暮光凋零地。",
+		-- TODO: tw = "",
+	},
+});
+local THE_SPIRIT_OF_TONY_TWO_TUSK_WILL_APPEAR_DESCRIPTION = createLocalizationString({
+	readable = "The Spirit of Tony Two-Tusk will appear and start haunting you shortly after you comple...",
+	constant = "THE_SPIRIT_OF_TONY_TWO_TUSK_WILL_APPEAR_DESCRIPTION",
+	export = true,
+	text = {
+		en = "The Spirit of Tony Two-Tusk will appear and start haunting you shortly after you complete quest |cFFFFD700Two-Tusk Takedown|r.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "托尼·双牙的灵魂会在你完成|cFFFFD700干掉双牙|r任务后不久出现，并开始纠缠你。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_QUEST_IS_OFFERED_AS_A_REPLACEMENT_TO_DESCRIPTION = createLocalizationString({
+	readable = "This quest is offered as a replacement to To the Withering (28142) if you happen to aba...",
+	constant = "THIS_QUEST_IS_OFFERED_AS_A_REPLACEMENT_TO_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This quest is offered as a replacement to |cFFFFD700To the Withering|r (28142) if you happen to abandon it.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "如果你放弃了|cFFFFD700前往暮光凋零法阵|r（28142），此任务会作为替代任务提供。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_QUEST_POPS_UP_AND_GETS_AUTO_ACCEPTED_DESCRIPTION = createLocalizationString({
+	readable = "This quest pops-up and gets Auto-Accepted when you complete the quest The Elder Crone (...",
+	constant = "THIS_QUEST_POPS_UP_AND_GETS_AUTO_ACCEPTED_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This quest pops-up and gets Auto-Accepted when you complete the quest |cFFFFD700The Elder Crone|r (28140).\nIf you happen to abandon this quest, you can get its replacement, |cFFFFD700To the Withering|r (28143), from Lakota Windsong.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "完成|cFFFFD700巫婆长老|r（28140）后，此任务会弹出并自动接受。\n如果你放弃了此任务，可以从拉科塔·风歌处获得替代任务|cFFFFD700前往暮光凋零法阵|r（28143）。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(KALIMDOR, THOUSAND_NEEDLES, {
 	lore =
 		-- #if AFTER CATA
@@ -44,7 +118,7 @@ maproot(KALIMDOR, THOUSAND_NEEDLES, {
 			}},
 			groups = {
 				pet(505, {	-- Twilight Iguana (PET!)
-					description = "Can be found in areas where the Twilight Hammer have set up camp, Twilight Bulwark and Twilight Withering.",
+					description = CAN_BE_FOUND_IN_AREAS_WHERE_THE_TWILIGHT_79B98_DESCRIPTION,
 					coords = {
 						{ 55.8, 61.6, THOUSAND_NEEDLES },
 						{ 33.8, 58.4, THOUSAND_NEEDLES },
@@ -264,7 +338,7 @@ maproot(KALIMDOR, THOUSAND_NEEDLES, {
 				},
 			}),
 			q(4881, {	-- Assassination Plot
-				description = "The item that starts this quest is dropped by Galak Messengers.",
+				description = [[~L.THE_ITEM_THAT_STARTS_THIS_QUEST_IS_DROPPED_DESCRIPTION]],
 				qs = 12564,	-- Assassination Note (QS!)
 				coord = { 21.2, 32.0, THOUSAND_NEEDLES },
 				timeline = { REMOVED_4_0_3 },
@@ -360,7 +434,7 @@ maproot(KALIMDOR, THOUSAND_NEEDLES, {
 				lvl = 30,
 				groups = {
 					i(5178, {	-- Air Totem
-						description = "You must keep this in your bags forever.",
+						description = [[~L.YOU_MUST_KEEP_THIS_IN_YOUR_BAGS_FOREVER_DESCRIPTION]],
 					}),
 				},
 			}),
@@ -373,7 +447,7 @@ maproot(KALIMDOR, THOUSAND_NEEDLES, {
 				lvl = 30,
 				groups = {
 					i(5178, {	-- Air Totem
-						description = "You must keep this in your bags forever.",
+						description = [[~L.YOU_MUST_KEEP_THIS_IN_YOUR_BAGS_FOREVER_DESCRIPTION]],
 					}),
 				},
 			}),
@@ -934,7 +1008,7 @@ maproot(KALIMDOR, THOUSAND_NEEDLES, {
 				groups = {
 					objective(1, {	-- Secret phrase found
 						provider = { "n", 6626 },	-- "Plucky" Johnson
-						description = "Target Plucky and then use /beckon at him.",
+						description = [[~L.TARGET_PLUCKY_AND_THEN_USE_BECKON_AT_HIM_DESCRIPTION]],
 						coord = { 79.6, 75.6, THOUSAND_NEEDLES },
 					}),
 				},
@@ -1223,7 +1297,7 @@ maproot(KALIMDOR, THOUSAND_NEEDLES, {
 				},
 			}),
 			q(25660, {	-- Haunted
-				description = "The Spirit of Tony Two-Tusk will appear and start haunting you shortly after you complete quest |cFFFFD700Two-Tusk Takedown|r.",
+				description = THE_SPIRIT_OF_TONY_TWO_TUSK_WILL_APPEAR_DESCRIPTION,
 				sourceQuests = {
 					25627,	-- Two-Tusk Takedown [A]
 					25628,	-- Two-Tusk Takedown [H]
@@ -1927,7 +2001,7 @@ maproot(KALIMDOR, THOUSAND_NEEDLES, {
 				lvl = 25,
 				groups = {
 					objective(1, {	-- Answer Braug Dimspirit's question correctly
-						description = "The answer is Neltharion.",
+						description = [[~L.THE_ANSWER_IS_NELTHARION_DESCRIPTION]],
 					}),
 				},
 			}),
@@ -1949,7 +2023,7 @@ maproot(KALIMDOR, THOUSAND_NEEDLES, {
 				lvl = 25,
 				groups = {
 					objective(1, {	-- Answer Parqual Fintallas' question correctly
-						description = "The answer is Nerzhul.",
+						description = [[~L.THE_ANSWER_IS_NERZHUL_DESCRIPTION]],
 					}),
 				},
 			}),
@@ -2366,7 +2440,7 @@ maproot(KALIMDOR, THOUSAND_NEEDLES, {
 				isBreadcrumb = true,
 			}),
 			q(28143, {	-- To the Withering
-				description = "This quest is offered as a replacement to |cFFFFD700To the Withering|r (28142) if you happen to abandon it.",
+				description = THIS_QUEST_IS_OFFERED_AS_A_REPLACEMENT_TO_DESCRIPTION,
 				sourceQuest = 28140,	-- The Elder Crone
 				qg = 47580,	-- Lakota Windsong
 				coord = { 30.5, 49.3, THOUSAND_NEEDLES },
@@ -2374,7 +2448,7 @@ maproot(KALIMDOR, THOUSAND_NEEDLES, {
 				-- This quest gets marked as completed when you complete 28142
 			}),
 			q(28142, {	-- To the Withering
-				description = "This quest pops-up and gets Auto-Accepted when you complete the quest |cFFFFD700The Elder Crone|r (28140).\nIf you happen to abandon this quest, you can get its replacement, |cFFFFD700To the Withering|r (28143), from Lakota Windsong.",
+				description = THIS_QUEST_POPS_UP_AND_GETS_AUTO_ACCEPTED_DESCRIPTION,
 				sourceQuest = 28140,	-- The Elder Crone
 				coord = { 35.9, 60.7, THOUSAND_NEEDLES },
 				timeline = { ADDED_4_0_3 },
@@ -2617,7 +2691,7 @@ maproot(KALIMDOR, THOUSAND_NEEDLES, {
 				},
 			}),
 			q(1191, {	-- Zamek's Distraction
-				description = "This quest is repeatable, but can only be completed while you have the quest \"Keeping Pace\" in your quest log.",
+				description = [[~L.THIS_QUEST_IS_REPEATABLE_BUT_CAN_ONLY_BE_9D32E_DESCRIPTION]],
 				altQuests = { 1190 },	-- Keeping Pace
 				qg = 4709,	-- Zamek
 				coord = { 79.8, 77.0, THOUSAND_NEEDLES },

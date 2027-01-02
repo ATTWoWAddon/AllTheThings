@@ -2,10 +2,30 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local YOU_NEED_TO_COLLECT_THREE_BONES_FROM_VARIOUS_DESCRIPTION = createLocalizationString({
+	readable = "You need to collect three bones from various locations around the zone. After you have...",
+	constant = "YOU_NEED_TO_COLLECT_THREE_BONES_FROM_VARIOUS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "You need to collect three bones from various locations around the zone. After you have done the initial collection and summoning process, you can always summon the rare.\n\nYou must have |cFFFFFFFFCall of the Devourer|r in your inventory to be able to see the bones.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "你需要在该区域各处收集三块骨头。完成最初的收集和召唤流程后，你随时都可以再次召唤该稀有精英。\n\n你的背包里必须持有|cFFFFFFFF吞噬者的召唤|r，才能看到这些骨头。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(BROKEN_ISLES, ARGUS, ANTORAN_WASTES, {
 	n(QUESTS, {
 		q(49007, {	-- Commander on Deck!
-			description = "Collect |cFFFFFFFFSmashed Portal Generator|r, |cFFFFFFFFConductive Sheath|r, |cFFFFFFFFArc Circuit|r and |cFFFFFFFFPower Cell|r from the elite Demons on the Terminus docks and ship, and combine them to create |cFFFFFFFFVishax's Portal Generator|r.\n\nOnce you create the item you will get a follow-up Quest to power up the portal to the rare.",
+			description = [[~L.COLLECT_SMASHED_PORTAL_GENERATOR_CONDUCTIVE_SHEATH_ARC_CIRCUIT_DESCRIPTION]],
 			qs = 152965,	-- Vishax's Portal Generator (QS!)
 			groups = {
 				objective(1, {	-- 0/1 Use Vishax's Portal
@@ -58,7 +78,7 @@ maproot(BROKEN_ISLES, ARGUS, ANTORAN_WASTES, {
 			},
 		}),
 		q(48870, {	-- The Many-Faced Devourer
-			description = "You need to collect three bones from various locations around the zone. After you have done the initial collection and summoning process, you can always summon the rare.\n\nYou must have |cFFFFFFFFCall of the Devourer|r in your inventory to be able to see the bones.",
+			description = YOU_NEED_TO_COLLECT_THREE_BONES_FROM_VARIOUS_DESCRIPTION,
 			cost = {
 				{ "i", 152993, 1 },	-- Ur'zul Bone
 				{ "i", 152992, 1 },	-- Imp Bone

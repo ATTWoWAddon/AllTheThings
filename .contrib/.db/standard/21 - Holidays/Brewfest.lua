@@ -1,8 +1,230 @@
+-- #if AFTER 2.2.2
+-- Descriptions used by this file.
+local EVERY_HOUR_AT_THE_TOP_OF_THE_HOUR_DESCRIPTION = createLocalizationString({
+	readable = "Every hour at the top of the hour, the public scenario takes place. To take part, first...",
+	constant = "EVERY_HOUR_AT_THE_TOP_OF_THE_HOUR_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Every hour at the top of the hour, the public scenario takes place.\n\nTo take part, first complete the three required tutorial quests:\n1. Gathering the Grub\n2. Brewmaster's Kitchen\n3. Serving with Style.\n\nOnce that's done, speak with the event organizer to choose a role (gather, cook, or serve), and repeatedly complete those tasks to fill a shared progress bar within six minutes.\n\nOnce the six minutes are up, Keggor the Fermented will crash the party. Defeat the boss to end the event.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "每小时整点都会举行公开场景战役。\n\n要参加活动，首先完成三个必需的新手教程任务：\n1. 收集食材包\n2. 酒仙厨房\n3. 服务到位\n\n完成后，与活动组织者交谈以选择角色（采集、烹饪或上菜），并反复完成这些任务，在六分钟内填满共享进度条。\n\n六分钟结束后，发酵者凯格会来砸场。击败这名首领即可结束活动。",
+		-- TODO: tw = "",
+	},
+});
+local GRANTED_FOR_ACHIEVING_A_MINIMUM_OF_SHARED_PROGRESS_DESCRIPTION = createLocalizationString({
+	readable = "Granted for achieving a minimum of 33% shared progress & then killing Keggor at the end...",
+	constant = "GRANTED_FOR_ACHIEVING_A_MINIMUM_OF_SHARED_PROGRESS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Granted for achieving a minimum of 33% shared progress & then killing Keggor at the end of the Brewfest Banquet event.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在美酒节宴会活动结束时达到至少 33% 的共享进度并击败发酵者凯格即可获得。",
+		-- TODO: tw = "",
+	},
+});
+local GRANTED_FOR_ACHIEVING_A_MINIMUM_OF_SHARED_PROGRESS_553DC_DESCRIPTION = createLocalizationString({
+	readable = "Granted for achieving a minimum of 66% shared progress & then killing Keggor at the end...",
+	constant = "GRANTED_FOR_ACHIEVING_A_MINIMUM_OF_SHARED_PROGRESS_553DC_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Granted for achieving a minimum of 66% shared progress & then killing Keggor at the end of the Brewfest Banquet event.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在美酒节宴会活动结束时达到至少 66% 的共享进度并击败发酵者凯格即可获得。",
+		-- TODO: tw = "",
+	},
+});
+local GRANTED_FOR_ACHIEVING_SHARED_PROGRESS_THEN_KILLING_KEGGOR_DESCRIPTION = createLocalizationString({
+	readable = "Granted for achieving 100% shared progress & then killing Keggor at the end of the Brew...",
+	constant = "GRANTED_FOR_ACHIEVING_SHARED_PROGRESS_THEN_KILLING_KEGGOR_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Granted for achieving 100% shared progress & then killing Keggor at the end of the Brewfest Banquet event.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在美酒节宴会活动结束时达到 100% 的共享进度并击败发酵者凯格即可获得。",
+		-- TODO: tw = "",
+	},
+});
+local YOU_CAN_LOOT_THE_KEG_ONCE_A_DAY_DESCRIPTION = createLocalizationString({
+	readable = "You can loot the keg once a day per character by queueing for the encounter in the Dung...",
+	constant = "YOU_CAN_LOOT_THE_KEG_ONCE_A_DAY_DESCRIPTION",
+	export = true,
+	text = {
+		en = "You can loot the keg once a day per character by queueing for the encounter in the Dungeon Finder.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "每个角色每天可以通过在地下城查找器中排队参加该遭遇战，拾取一次酒桶。",
+		-- TODO: tw = "",
+	},
+});
+local MOUSE_OVER_COREN_SPECIAL_LOOT_FOR_A_MINI_DESCRIPTION = createLocalizationString({
+	readable = "Mouse over 'Coren Special Loot' for a mini-guide on how to greatly increase your chance...",
+	constant = "MOUSE_OVER_COREN_SPECIAL_LOOT_FOR_A_MINI_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Mouse over 'Coren Special Loot' for a mini-guide on how to greatly increase your chances of receiving this item.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "将鼠标悬停在“科林特殊战利品”（Coren Special Loot Attempt (Daily Accountwide)）上，即可查看如何大幅提高获得此物品几率的简要指南。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_QUEST_WAS_ONLY_AVAILABLE_DURING_THE_BREWFEST_DESCRIPTION = createLocalizationString({
+	readable = "This quest was only available during the 2009 & 2010 Brewfest. We are unsure if it will...",
+	constant = "THIS_QUEST_WAS_ONLY_AVAILABLE_DURING_THE_BREWFEST_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This quest was only available during the 2009 & 2010 Brewfest. We are unsure if it will be returning during TBC Classic.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "此任务仅在 2009 年和 2010 年美酒节期间开放。我们不确定它是否会在《燃烧的远征》经典怀旧服中回归。",
+		-- TODO: tw = "",
+	},
+});
+local AWARDED_FOR_WINNING_YOU_CAN_PARTICIPATE_AS_MUCH_DESCRIPTION = createLocalizationString({
+	readable = "Awarded for winning, you can participate as much as you can stomach!",
+	constant = "AWARDED_FOR_WINNING_YOU_CAN_PARTICIPATE_AS_MUCH_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Awarded for winning, you can participate as much as you can stomach!",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "获胜即可获得，只要你的肚子撑得住，想参加多少次都可以！",
+		-- TODO: tw = "",
+	},
+});
+local WERE_NOT_SURE_IF_COMPLETING_THIS_AT_THE_DESCRIPTION = createLocalizationString({
+	readable = "We're not sure if completing this at the moment will get you progress on the achievemen...",
+	constant = "WERE_NOT_SURE_IF_COMPLETING_THIS_AT_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "We're not sure if completing this at the moment will get you progress on the achievement during Wrath as it does NOT retain its completion status after acquired.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "我们不确定现在完成它是否能在《巫妖王之怒》期间获得成就进度，因为它在完成后不会保留完成状态。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_QUEST_WAS_ONLY_AVAILABLE_DURING_THE_BREWFEST_C8FCB_DESCRIPTION = createLocalizationString({
+	readable = "This quest was only available during the 2007 Brewfest.",
+	constant = "THIS_QUEST_WAS_ONLY_AVAILABLE_DURING_THE_BREWFEST_C8FCB_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This quest was only available during the 2007 Brewfest.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "此任务仅在 2007 年美酒节期间开放。",
+		-- TODO: tw = "",
+	},
+});
+-- #if AFTER TRANSMOG
+local FILL_UP_THE_STEIN_WITH_ONE_BREW_UNEQUIP_DESCRIPTION = createLocalizationString({
+	readable = "Fill up the stein with one brew, unequip and re-equip the filled stein, and then manual...",
+	constant = "FILL_UP_THE_STEIN_WITH_ONE_BREW_UNEQUIP_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Fill up the stein with one brew, unequip and re-equip the filled stein, and then manually refresh your collection. Once it has registered, move on to the next brew and repeat.\n\nBarleybrew Clear and Thunder 45 can only be found in Dun Morogh, while Small Step Brew and Jungle River Water can be only found in Durotar. Gordok Grog is in both areas. Players can use the opposite faction's kegs; it just requires a little traveling!",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "往酒杯里装满一种酒，卸下再重新装备装满的酒杯，然后手动刷新你的收藏。一旦记录成功，就换下一种酒并重复操作。\n\n清醇麦酒和雷酒45年陈酿只能在丹莫罗找到，而碎步酒和丛林之河只能在杜隆塔尔找到。戈多克烈酒在这两个区域都有。玩家可以使用对立阵营的酒桶；只是需要多走点路！",
+		-- TODO: tw = "",
+	},
+});
+-- #endif
+-- #if AFTER CATA
+local FILL_UP_THE_STEIN_WITH_ONE_BREW_RELOG_DESCRIPTION = createLocalizationString({
+	readable = "Fill up the stein with one brew, relog, and then manually refresh your collection. Once...",
+	constant = "FILL_UP_THE_STEIN_WITH_ONE_BREW_RELOG_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Fill up the stein with one brew, relog, and then manually refresh your collection. Once it has registered, move on to the next brew and repeat.\n\nBarleybrew Clear and Thunder 45 can only be found in Dun Morogh, while Small Step Brew and Jungle River Water can be only found in Durotar. Gordok Grog is in both areas. Players can use the opposite faction's kegs; it just requires a little traveling!",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "往酒杯里装满一种酒，重新登录，然后手动刷新你的收藏。一旦记录成功，就换下一种酒并重复操作。\n\n清醇麦酒和雷酒45年陈酿只能在丹莫罗找到，而碎步酒和丛林之河只能在杜隆塔尔找到。戈多克烈酒在这两个区域都有。玩家可以使用对立阵营的酒桶；只是需要多走点路！",
+		-- TODO: tw = "",
+	},
+});
+-- #endif
+
 --------------------------------------------
 --     H O L I D A Y S  M O D U L E       --
 --------------------------------------------
 
--- #if AFTER 2.2.2
 local BREWFEST_HEADER = createHeader({
 	readable = "Brewfest",
 	constant = "BREWFEST_HEADER",
@@ -280,7 +502,7 @@ local fillstein = function(t)
 	end
 
 	-- #if AFTER CATA
-	t.description = "Fill up the stein with one brew, relog, and then manually refresh your collection. Once it has registered, move on to the next brew and repeat.\n\nBarleybrew Clear and Thunder 45 can only be found in Dun Morogh, while Small Step Brew and Jungle River Water can be only found in Durotar. Gordok Grog is in both areas. Players can use the opposite faction's kegs; it just requires a little traveling!";
+	t.description = FILL_UP_THE_STEIN_WITH_ONE_BREW_RELOG_DESCRIPTION;
 	-- #endif
 	return t;
 end
@@ -566,7 +788,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.BREWFEST, n(BREWFEST_HEADER, {
 			}),
 		}),
 		n(BREWFEST_BANQUET, {
-			description = "Every hour at the top of the hour, the public scenario takes place.\n\nTo take part, first complete the three required tutorial quests:\n1. Gathering the Grub\n2. Brewmaster's Kitchen\n3. Serving with Style.\n\nOnce that's done, speak with the event organizer to choose a role (gather, cook, or serve), and repeatedly complete those tasks to fill a shared progress bar within six minutes.\n\nOnce the six minutes are up, Keggor the Fermented will crash the party. Defeat the boss to end the event.",
+			description = EVERY_HOUR_AT_THE_TOP_OF_THE_HOUR_DESCRIPTION,
 			timeline = { ADDED_11_2_0 },
 			groups = {
 				filter(QUEST_ITEMS, {	-- Items used during the 'cooking' section of the event
@@ -580,11 +802,11 @@ root(ROOTS.Holidays, applyevent(EVENTS.BREWFEST, n(BREWFEST_HEADER, {
 				}),
 				n(EVENT_COMPLETION, {
 					i(243291, {	-- Bag of Brewfest Merchandise (Uncommon) Only Badges
-						description = "Granted for achieving a minimum of 33% shared progress & then killing Keggor at the end of the Brewfest Banquet event.",
+						description = GRANTED_FOR_ACHIEVING_A_MINIMUM_OF_SHARED_PROGRESS_DESCRIPTION,
 						groups = BREWFEST_TOKEN,
 					}),
 					i(243292, {	-- Bag of Brewfest Merchandise (Rare) Only Cosmectics
-						description = "Granted for achieving a minimum of 66% shared progress & then killing Keggor at the end of the Brewfest Banquet event.",
+						description = GRANTED_FOR_ACHIEVING_A_MINIMUM_OF_SHARED_PROGRESS_553DC_DESCRIPTION,
 						groups = {
 							i(279530, {	timeline = { ADDED_12_1_0 } }),	-- Brewer's Purple Belt
 							i(279531, {	timeline = { ADDED_12_1_0 } }),	-- Brewer's Purple Beret
@@ -597,7 +819,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.BREWFEST, n(BREWFEST_HEADER, {
 						},
 					}),
 					i(243293, {	-- Bag of Brewfest Merchandise (Epic) BoE's
-						description = "Granted for achieving 100% shared progress & then killing Keggor at the end of the Brewfest Banquet event.",
+						description = GRANTED_FOR_ACHIEVING_SHARED_PROGRESS_THEN_KILLING_KEGGOR_DESCRIPTION,
 						groups = {
 							i(245950),	-- Dark Iron Portable Forge
 							i(246784),	-- Dark Iron's Ancient Crusher
@@ -672,7 +894,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.BREWFEST, n(BREWFEST_HEADER, {
 		n(23872, {	-- Coren Direbrew
 			-- #if AFTER 3.0.1
 			-- #if BEFORE 10.0.5
-			description = "You can loot the keg once a day per character by queueing for the encounter in the Dungeon Finder.",
+			description = YOU_CAN_LOOT_THE_KEG_ONCE_A_DAY_DESCRIPTION,
 			-- #endif
 			maps = {
 				BLACKROCK_DEPTHS,
@@ -707,7 +929,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.BREWFEST, n(BREWFEST_HEADER, {
 							-- #endif
 						{
 							name = "Coren Special Loot Attempt (Daily Accountwide)",
-							description = "This item is only eligible to drop for the first attempt per day per Warband, but every eligible failed attempt increases the drop chance.\n\nYou can increase your chances by using additional (starter edition) licenses on your Battle.net account. These allow you to queue with up to 5 characters at the same time, by logging into multiple instances of the game simultaneously.",
+							description = [[~L.THIS_ITEM_IS_ONLY_ELIGIBLE_TO_DROP_FOR_DESCRIPTION]],
 							timeline = {
 								-- #if AFTER 11.2.0
 								ADDED_11_2_0,
@@ -719,19 +941,19 @@ root(ROOTS.Holidays, applyevent(EVENTS.BREWFEST, n(BREWFEST_HEADER, {
 							groups = {
 								i(248761, {	-- Brewfest Bomber (MOUNT!)
 									timeline = { ADDED_11_2_0 },
-									description = "Mouse over 'Coren Special Loot' for a mini-guide on how to greatly increase your chances of receiving this item.",
+									description = MOUSE_OVER_COREN_SPECIAL_LOOT_FOR_A_MINI_DESCRIPTION,
 								}),
 								i(208742, {	-- Renewed Proto-Drake: Brewfest Armor (MM!)
 									timeline = { ADDED_10_1_7 },
-									description = "Mouse over 'Coren Special Loot' for a mini-guide on how to greatly increase your chances of receiving this item.",
+									description = MOUSE_OVER_COREN_SPECIAL_LOOT_FOR_A_MINI_DESCRIPTION,
 								}),
 								i(37828, {	-- Great Brewfest Kodo (MOUNT!)
 									timeline = { ADDED_2_2_2 },
-									description = "Mouse over 'Coren Special Loot' for a mini-guide on how to greatly increase your chances of receiving this item.",
+									description = MOUSE_OVER_COREN_SPECIAL_LOOT_FOR_A_MINI_DESCRIPTION,
 								}),
 								i(33977, {	-- Swift Brewfest Ram (MOUNT!)
 									timeline = { ADDED_2_2_2 },
-									description = "Mouse over 'Coren Special Loot' for a mini-guide on how to greatly increase your chances of receiving this item.",
+									description = MOUSE_OVER_COREN_SPECIAL_LOOT_FOR_A_MINI_DESCRIPTION,
 								}),
 							},
 						}),
@@ -1237,7 +1459,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.BREWFEST, n(BREWFEST_HEADER, {
 				}),
 				q(13932, {	-- Another Year, Another Souvenir (A)
 					-- #if BEFORE WRATH
-					description = "This quest was only available during the 2009 & 2010 Brewfest. We are unsure if it will be returning during TBC Classic.",
+					description = THIS_QUEST_WAS_ONLY_AVAILABLE_DURING_THE_BREWFEST_DESCRIPTION,
 					-- #endif
 					sourceQuest = 11318,	-- Now This is Ram Racing... Almost. (A)
 					qg = 24468,	-- Pol Amberstill
@@ -1257,7 +1479,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.BREWFEST, n(BREWFEST_HEADER, {
 				}),
 				q(13931, {	-- Another Year, Another Souvenir (H)
 					-- #if BEFORE WRATH
-					description = "This quest was only available during the 2009 & 2010 Brewfest. We are unsure if it will be returning during TBC Classic.",
+					description = THIS_QUEST_WAS_ONLY_AVAILABLE_DURING_THE_BREWFEST_DESCRIPTION,
 					-- #endif
 					sourceQuest = 11409,	-- Now This is Ram Racing... Almost. (H)
 					qg = 24497,	-- Ram Master Ray
@@ -1526,7 +1748,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.BREWFEST, n(BREWFEST_HEADER, {
 					isYearly = true,
 					groups = appendGroups(BREWFEST_TOKEN, {
 						i(169599, {	-- Chowdown Champion Token
-							description = "Awarded for winning, you can participate as much as you can stomach!",
+							description = AWARDED_FOR_WINNING_YOU_CAN_PARTICIPATE_AS_MUCH_DESCRIPTION,
 						}),
 					}),
 				}),
@@ -1538,7 +1760,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.BREWFEST, n(BREWFEST_HEADER, {
 					isYearly = true,
 					groups = appendGroups(BREWFEST_TOKEN, {
 						i(169599, {	-- Chowdown Champion Token
-							description = "Awarded for winning, you can participate as much as you can stomach!",
+							description = AWARDED_FOR_WINNING_YOU_CAN_PARTICIPATE_AS_MUCH_DESCRIPTION,
 						}),
 					}),
 				}),
@@ -1631,7 +1853,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.BREWFEST, n(BREWFEST_HEADER, {
 				}),
 				q(12278, {	-- Brew of the Month Club (A)
 					-- #if BEFORE 3.0.0
-					description = "We're not sure if completing this at the moment will get you progress on the achievement during Wrath as it does NOT retain its completion status after acquired.",
+					description = WERE_NOT_SURE_IF_COMPLETING_THIS_AT_THE_DESCRIPTION,
 					-- #endif
 					-- #if NOT ANYCLASSIC
 					altQuests = { 12420 },	-- Brew of the Month Club (A) [???]
@@ -1677,7 +1899,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.BREWFEST, n(BREWFEST_HEADER, {
 				-- #endif
 				q(12306, {	-- Brew of the Month Club (H)
 					-- #if BEFORE 3.0.0
-					description = "We're not sure if completing this at the moment will get you progress on the achievement during Wrath as it does NOT retain its completion status after acquired.",
+					description = WERE_NOT_SURE_IF_COMPLETING_THIS_AT_THE_DESCRIPTION,
 					-- #endif
 					-- #if NOT ANYCLASSIC
 					altQuests = { 12421 },	-- Brew of the Month Club (H) [???]
@@ -1915,7 +2137,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.BREWFEST, n(BREWFEST_HEADER, {
 				}),
 				q(11321, {	-- Did Someone Say "Souvenir?" (A)
 					-- #if BEFORE WRATH
-					description = "This quest was only available during the 2007 Brewfest.",
+					description = THIS_QUEST_WAS_ONLY_AVAILABLE_DURING_THE_BREWFEST_C8FCB_DESCRIPTION,
 					-- #endif
 					qg = 24468,	-- Pol Amberstill
 					coords = {
@@ -1934,7 +2156,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.BREWFEST, n(BREWFEST_HEADER, {
 				}),
 				q(11413, {	-- Did Someone Say "Souvenir?" (H)
 					-- #if BEFORE WRATH
-					description = "This quest was only available during the 2007 Brewfest.",
+					description = THIS_QUEST_WAS_ONLY_AVAILABLE_DURING_THE_BREWFEST_C8FCB_DESCRIPTION,
 					-- #endif
 					qg = 24497,	-- Ram Master Ray
 					coords = {
@@ -2405,7 +2627,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.BREWFEST, n(BREWFEST_HEADER, {
 			})),
 			i(169448, {	-- Bottomless Brewfest Stein
 				-- #if AFTER TRANSMOG
-				description = "Fill up the stein with one brew, unequip and re-equip the filled stein, and then manually refresh your collection. Once it has registered, move on to the next brew and repeat.\n\nBarleybrew Clear and Thunder 45 can only be found in Dun Morogh, while Small Step Brew and Jungle River Water can be only found in Durotar. Gordok Grog is in both areas. Players can use the opposite faction's kegs; it just requires a little traveling!",
+				description = FILL_UP_THE_STEIN_WITH_ONE_BREW_UNEQUIP_DESCRIPTION,
 				-- #endif
 				timeline = { ADDED_8_0_1 },
 				groups = {

@@ -2,6 +2,26 @@
 --   D U N G E O N S  &  R A I D S  M O D U L E    --
 -----------------------------------------------------
 
+-- Descriptions used by this file.
+local THIS_QUEST_POPS_UP_WHEN_KILLING_MOBS_IN_DESCRIPTION = createLocalizationString({
+	readable = "This quest pops up when killing mobs in the kitchen. It is unknown for certain if the W...",
+	constant = "THIS_QUEST_POPS_UP_WHEN_KILLING_MOBS_IN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This quest pops up when killing mobs in the kitchen. It is unknown for certain if the World Quest \"Witchy Kitchen\" is required.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在厨房击杀怪物时此任务会弹出。尚不确定是否需要世界任务“维克雷斯庄园：女巫厨房”处于开放状态。",
+		-- TODO: tw = "",
+	},
+});
+
 root(ROOTS.Instances, expansion(EXPANSION.BFA, {
 	inst(1021, {	-- Waycrest Manor
 		coord = { 33.6, 12.6, DRUSTVAR },
@@ -31,7 +51,7 @@ root(ROOTS.Instances, expansion(EXPANSION.BFA, {
 			}),
 			n(QUESTS, {
 				q(50990, {	-- Cutting Edge Poultry Science
-					description = "This quest pops up when killing mobs in the kitchen. It is unknown for certain if the World Quest \"Witchy Kitchen\" is required.",
+					description = THIS_QUEST_POPS_UP_WHEN_KILLING_MOBS_IN_DESCRIPTION,
 					groups = {
 						i(160940),	-- Vengeful Chicken (PET!)
 					},

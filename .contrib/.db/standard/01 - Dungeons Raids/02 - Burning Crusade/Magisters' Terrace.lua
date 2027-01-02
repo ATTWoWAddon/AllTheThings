@@ -3,6 +3,27 @@
 -----------------------------------------------------
 
 ------ Encounter Constants ------
+
+-- Descriptions used by this file.
+local YOU_MUST_COMPLETED_THE_HARD_TO_KILL_QUEST_DESCRIPTION = createLocalizationString({
+	readable = "You must completed the 'Hard to Kill' quest chain on Normal Mode before Heroic Mode bec...",
+	constant = "YOU_MUST_COMPLETED_THE_HARD_TO_KILL_QUEST_DESCRIPTION",
+	export = true,
+	text = {
+		en = "You must completed the 'Hard to Kill' quest chain on Normal Mode before Heroic Mode becomes available.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "必须在普通难度下完成“难以击杀”任务链，英雄难度才会开放。",
+		-- TODO: tw = "",
+	},
+});
+
 local SELIN = 530;
 local VEXALLUS = 531;
 local DELRISSA = 532;
@@ -344,7 +365,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_FIVE,
 				}),
 			}),
 			Difficulty(DIFFICULTY.DUNGEON.HEROIC, {
-				description = "You must completed the 'Hard to Kill' quest chain on Normal Mode before Heroic Mode becomes available.",
+				description = YOU_MUST_COMPLETED_THE_HARD_TO_KILL_QUEST_DESCRIPTION,
 				attunement = { { "q", 11492 } },	-- Hard to Kill
 				lvl = lvlsquish(70, 70, 30),
 			}).AddGroups({

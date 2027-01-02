@@ -2,6 +2,44 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local RECEIVED_AS_A_REWARD_FOR_DOING_A_TEMPLE_DESCRIPTION = createLocalizationString({
+	readable = "Received as a reward for doing a Temple Strike.",
+	constant = "RECEIVED_AS_A_REWARD_FOR_DOING_A_TEMPLE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Received as a reward for doing a Temple Strike.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "完成神庙突袭后作为奖励获得。",
+		-- TODO: tw = "",
+	},
+});
+local RECEIVED_AS_A_REWARD_FOR_DOING_A_TEMPLE_2DBDC_DESCRIPTION = createLocalizationString({
+	readable = "Received as a reward for doing a Temple Incursion.",
+	constant = "RECEIVED_AS_A_REWARD_FOR_DOING_A_TEMPLE_2DBDC_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Received as a reward for doing a Temple Incursion.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "完成神庙入侵后作为奖励获得。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.THE_COILED_ISLE, MAP.MIDNIGHT.VAULTS_OF_ATALUTEK, {
 	n(EVENT_COMPLETION, {
 		i(279345, {	-- Venom-Drenched Sack
@@ -83,10 +121,10 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.THE_COILED_ISLE, MAP.MIDNIGHT.VAUL
 			sym = {{"select","itemID",279345},{"pop"}},
 		}),
 		i(280004, {	-- Corroded Key
-			description = "Received as a reward for doing a Temple Strike."
+			description = RECEIVED_AS_A_REWARD_FOR_DOING_A_TEMPLE_DESCRIPTION
 		}),
 		i(280003, {	-- Excising Knife
-			description = "Received as a reward for doing a Temple Incursion."
+			description = RECEIVED_AS_A_REWARD_FOR_DOING_A_TEMPLE_2DBDC_DESCRIPTION
 		}),
 		i(280006),	-- Spirit Loupe
 	}),

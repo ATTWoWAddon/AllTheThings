@@ -2,6 +2,26 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local WEAKEN_THE_BOSS_BY_DEFEATING_BATTLE_PETS_IN_DESCRIPTION = createLocalizationString({
+	readable = "Weaken the boss by defeating battle pets in the area around. Only Rare version of the b...",
+	constant = "WEAKEN_THE_BOSS_BY_DEFEATING_BATTLE_PETS_IN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Weaken the boss by defeating battle pets in the area around. Only Rare version of the boss gives this pet.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "击败周围区域的对战宠物来削弱首领。只有稀有版本的首领才会掉落这只宠物。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(DRAGON_ISLES, THE_FORBIDDEN_REACH, {
 	timeline = { ADDED_10_0_7 },
 	groups = {
@@ -24,7 +44,7 @@ maproot(DRAGON_ISLES, THE_FORBIDDEN_REACH, {
 					},
 					groups = {
 						i(202412, {	-- Wildfire (PET!)
-							description = "Weaken the boss by defeating battle pets in the area around. Only Rare version of the boss gives this pet.",
+							description = WEAKEN_THE_BOSS_BY_DEFEATING_BATTLE_PETS_IN_DESCRIPTION,
 						}),
 					},
 				})),
@@ -39,7 +59,7 @@ maproot(DRAGON_ISLES, THE_FORBIDDEN_REACH, {
 					},
 					groups = {
 						i(202413, {	-- Vortex (PET!)
-							description = "Weaken the boss by defeating battle pets in the area around. Only Rare version of the boss gives this pet.",
+							description = WEAKEN_THE_BOSS_BY_DEFEATING_BATTLE_PETS_IN_DESCRIPTION,
 						}),
 					},
 				})),
@@ -54,7 +74,7 @@ maproot(DRAGON_ISLES, THE_FORBIDDEN_REACH, {
 					},
 					groups = {
 						i(202407, {	-- Flow (PET!)
-							description = "Weaken the boss by defeating battle pets in the area around. Only Rare version of the boss gives this pet.",
+							description = WEAKEN_THE_BOSS_BY_DEFEATING_BATTLE_PETS_IN_DESCRIPTION,
 						}),
 					},
 				})),
@@ -69,7 +89,7 @@ maproot(DRAGON_ISLES, THE_FORBIDDEN_REACH, {
 					},
 					groups = {
 						i(202411, {	-- Tremblor (PET!)
-							description = "Weaken the boss by defeating battle pets in the area around. Only Rare version of the boss gives this pet.",
+							description = WEAKEN_THE_BOSS_BY_DEFEATING_BATTLE_PETS_IN_DESCRIPTION,
 						}),
 					},
 				})),

@@ -2,9 +2,29 @@
 --      E X P A N S I O N   F E A T U R E S    M O D U L E       --
 -------------------------------------------------------------------
 
+-- Descriptions used by this file.
+local THE_WARLOCK_GREEN_FIRE_IS_A_SPECIAL_VISUAL_DESCRIPTION = createLocalizationString({
+	readable = "The Warlock Green Fire is a special visual effect for Destruction Warlocks. To unlock i...",
+	constant = "THE_WARLOCK_GREEN_FIRE_IS_A_SPECIAL_VISUAL_DESCRIPTION",
+	export = true,
+	text = {
+		en = "The Warlock Green Fire is a special visual effect for Destruction Warlocks. To unlock it you will have to complete a series of warlock-exclusive quests related to the Council of the Black Harvest.\n\nTo start the quest you must first find a Sealed Tome of the Lost Legion from rares on the Isle of Thunder.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "术士绿火是毁灭专精术士的一种特殊视觉效果。要解锁它，你必须完成一系列与黑暗收割议会相关的术士专属任务。\n\n要开始任务，你必须先在雷神岛从稀有怪物身上找到一本失落军团的封印魔典。",
+		-- TODO: tw = "",
+	},
+});
+
 root(ROOTS.ExpansionFeatures, expansion(EXPANSION.MOP, applyclassicphase(MOP_PHASE_RISE_OF_THE_THUNDER_KING, {
 	cl(WARLOCK, {
-		description = "The Warlock Green Fire is a special visual effect for Destruction Warlocks. To unlock it you will have to complete a series of warlock-exclusive quests related to the Council of the Black Harvest.\n\nTo start the quest you must first find a Sealed Tome of the Lost Legion from rares on the Isle of Thunder.",
+		description = THE_WARLOCK_GREEN_FIRE_IS_A_SPECIAL_VISUAL_DESCRIPTION,
 		timeline = { ADDED_5_2_0 },
 		groups = bubbleDown({ classes = { WARLOCK }, lvl = lvlsquish(90, 35, 35) },{
 			n(QUESTS, {

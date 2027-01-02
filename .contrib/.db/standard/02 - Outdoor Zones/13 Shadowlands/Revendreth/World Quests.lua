@@ -1,13 +1,88 @@
 ---------------------------------------------------
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
+
+-- Descriptions used by this file.
+local AFTER_YOU_INITIALLY_DEFEAT_EDGAR_THE_COLLECTOR_AT_DESCRIPTION = createLocalizationString({
+	readable = "After you initially defeat Edgar the Collector at the end of the quest, go behind the b...",
+	constant = "AFTER_YOU_INITIALLY_DEFEAT_EDGAR_THE_COLLECTOR_AT_DESCRIPTION",
+	export = true,
+	text = {
+		en = "After you initially defeat Edgar the Collector at the end of the quest, go behind the building and speak to a dredger named Penkle to get a |cFFFFFFFFCage Key|r.\n\nThe key is used to open the cage next to Penkle, which gives the pet.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "首次在任务结尾击败收藏家埃德加后，前往建筑后方，与一个名叫彭克尔的泥仆交谈，获得一把|cFFFFFFFF笼子钥匙|r。\n\n这把钥匙用于打开彭克尔旁边的笼子，从而获得该宠物。",
+		-- TODO: tw = "",
+	},
+});
+local ONLY_AVAILABLE_WHEN_THE_MUCK_IT_UP_WORLD_DESCRIPTION = createLocalizationString({
+	readable = "Only available when the Muck It Up world quest is active. Loot Primordial Muck from the...",
+	constant = "ONLY_AVAILABLE_WHEN_THE_MUCK_IT_UP_WORLD_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Only available when the |cFFFFD700Muck It Up|r world quest is active. Loot Primordial Muck from the quest mobs and throw it into the mire for a chance to summon the rare.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "仅在|cFFFFD700搅浑水|r世界任务激活时可用。从任务怪物身上拾取原始泥浆并扔进泥潭，有几率召唤该稀有。",
+		-- TODO: tw = "",
+	},
+});
+local AT_THE_END_OF_THE_WORLD_QUEST_YOU_DESCRIPTION = createLocalizationString({
+	readable = "At the end of the world quest, you will receive either an Amalgamation of Sin or an Ama...",
+	constant = "AT_THE_END_OF_THE_WORLD_QUEST_YOU_DESCRIPTION",
+	export = true,
+	text = {
+		en = "At the end of the world quest, you will receive either an |cFFFFFFFFAmalgamation of Sin|r or an |cFF0070ddAmalgamation of Sin|r. The white version summons a guardian elemental, and the blue version will summon the rare.\n\nSo far, there doesn't seem to be a surefire way to get the rare-summoning item.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在世界任务结束时，你将获得一个|cFFFFFFFF罪孽聚合体|r或一个|cFF0070dd罪孽聚合体|r。白色版本会召唤一个元素守卫，蓝色版本则会召唤该稀有。\n\n到目前为止，似乎还没有一种万无一失的方法可以获得召唤该稀有的物品。",
+		-- TODO: tw = "",
+	},
+});
+local ONLY_AVAILABLE_WHEN_THE_SWARMING_SOULS_WORLD_QUEST_DESCRIPTION = createLocalizationString({
+	readable = "Only available when the Swarming Souls world quest is active. When turning Lost Souls i...",
+	constant = "ONLY_AVAILABLE_WHEN_THE_SWARMING_SOULS_WORLD_QUEST_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Only available when the |cFFFFD700Swarming Souls|r world quest is active. When turning Lost Souls in to the Avowed Ritualist, there is a chance to spawn the rare.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "仅在|cFFFFD700蜂拥的灵魂|r世界任务激活时可用。将迷失的灵魂交给宣罪祭师时，有几率生成该稀有。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(SHADOWLANDS, REVENDRETH, {
 	timeline = { ADDED_9_0_2_LAUNCH },
 	groups = {
 		n(WORLD_QUESTS, {
 			n(REWARDS, {
 				i(187858, {	-- Bunny Soul
-					description = "Has a chance to be listed as a reward for players of the 'Night Fae' Covenant from Pet Battle World Quests.\n\nSwitch to Night Fae Covenant, and use '/attwq' to see if it's up!",
+					description = [[~L.HAS_A_CHANCE_TO_BE_LISTED_AS_A_DESCRIPTION]],
 					timeline = { ADDED_9_1_5 },
 				}),
 			}),
@@ -20,7 +95,7 @@ maproot(SHADOWLANDS, REVENDRETH, {
 			q(59904),	-- A Curious Cache
 			q(59905),	-- A Curious Cache
 			q(60655, {	-- A Stolen Stone Fiend
-				description = "After you initially defeat Edgar the Collector at the end of the quest, go behind the building and speak to a dredger named Penkle to get a |cFFFFFFFFCage Key|r.\n\nThe key is used to open the cage next to Penkle, which gives the pet.",
+				description = AFTER_YOU_INITIALLY_DEFEAT_EDGAR_THE_COLLECTOR_AT_DESCRIPTION,
 				crs = { 170189 },	-- Penkle
 				groups = {
 					i(180249),	-- Stone Fiend Tracker (QI!)
@@ -353,7 +428,7 @@ maproot(SHADOWLANDS, REVENDRETH, {
 				}),
 				n(166292, {	-- Bog Beast
 					questID = 59823,
-					description = "Only available when the |cFFFFD700Muck It Up|r world quest is active. Loot Primordial Muck from the quest mobs and throw it into the mire for a chance to summon the rare.",
+					description = ONLY_AVAILABLE_WHEN_THE_MUCK_IT_UP_WORLD_DESCRIPTION,
 					coord = { 35.8, 32.6, REVENDRETH },
 					isDaily = true,
 					groups = {
@@ -425,7 +500,7 @@ maproot(SHADOWLANDS, REVENDRETH, {
 				}),
 				n(170434, {	-- Amalgamation of Sin
 					questID = 60836,
-					description = "At the end of the world quest, you will receive either an |cFFFFFFFFAmalgamation of Sin|r or an |cFF0070ddAmalgamation of Sin|r. The white version summons a guardian elemental, and the blue version will summon the rare.\n\nSo far, there doesn't seem to be a surefire way to get the rare-summoning item.",
+					description = AT_THE_END_OF_THE_WORLD_QUEST_YOU_DESCRIPTION,
 					coord = { 66.0, 33.2, REVENDRETH },
 					cost = { { "i", 180376, 1 } },	-- Amalgamation of Sin
 					isDaily = true,
@@ -482,7 +557,7 @@ maproot(SHADOWLANDS, REVENDRETH, {
 				}),
 				n(170048, {	-- Manifestation of Wrath
 					questID = 60729,
-					description = "Only available when the |cFFFFD700Swarming Souls|r world quest is active. When turning Lost Souls in to the Avowed Ritualist, there is a chance to spawn the rare.",
+					description = ONLY_AVAILABLE_WHEN_THE_SWARMING_SOULS_WORLD_QUEST_DESCRIPTION,
 					coord = { 49.8, 35.0, REVENDRETH },
 					isDaily = true,
 					crs = { 169917 },	-- Avowed Ritualist

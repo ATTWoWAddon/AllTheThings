@@ -1,6 +1,81 @@
 ---------------------------------------------
 --    C R A F T A B L E S   M O D U L E    --
 ---------------------------------------------
+
+-- Descriptions used by this file.
+local REQUIRES_DECAYOLOGY_DESCRIPTION = createLocalizationString({
+	readable = "Requires Decayology.",
+	constant = "REQUIRES_DECAYOLOGY_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Requires Decayology.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "需要腐朽学。",
+		-- TODO: tw = "",
+	},
+});
+local DISCOVERED_ONLY_AFTER_OBTAINING_ALL_GLIMMERS_AND_THEN_DESCRIPTION = createLocalizationString({
+	readable = "Discovered only after obtaining all 5 Glimmers and then disenchanting a Sophic Amalgama...",
+	constant = "DISCOVERED_ONLY_AFTER_OBTAINING_ALL_GLIMMERS_AND_THEN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Discovered only after obtaining all 5 Glimmers and then disenchanting a Sophic Amalgamation. Turn on +HQT Tracking to see which Glimmers you have already disenchanted",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "仅在集齐全部5种微光后，再附魔分解一个哲思融合体才能发现。开启 +HQT 追踪可查看你已分解过哪些微光。",
+		-- TODO: tw = "",
+	},
+});
+local YOU_NEED_TO_ACCUMULATE_POINTS_EACH_PRIMAL_INVOCATION_DESCRIPTION = createLocalizationString({
+	readable = "You need to accumulate 2600 points. Each Primal Invocation Extract gives you a set amou...",
+	constant = "YOU_NEED_TO_ACCUMULATE_POINTS_EACH_PRIMAL_INVOCATION_DESCRIPTION",
+	export = true,
+	text = {
+		en = "You need to accumulate 2600 points. Each Primal Invocation Extract gives you a set amount of points based on its quality:\n\nRank 1: 51 points - (51 extracts)\nRank 2: 100 points - (26 extracts)\nRank 3: 150 points - (18 extracts)\n\nAs Extracts can only be used once every hour, it's recommended to buy 17x Rank 3 extracts, which will give you a total of 2550 points.\nProceed to buy the cheapest one available, no matter what quality it is, it will give you the toy.\nThey all must be used on the same character.\nYou don't need to accumulate the buff for 360 minutes.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "你需要累计2600点。每份原始祈咒提取物根据其品质提供固定点数：\n\n1级：51点 - （51份提取物）\n2级：100点 - （26份提取物）\n3级：150点 - （18份提取物）\n\n由于提取物每小时只能使用一次，建议购买17份3级提取物，总计可获得2550点。\n之后购买最便宜的一种，无论是什么品质，都能让你获得该玩具。\n所有提取物必须在同一角色上使用。\n你不需要让增益持续累计360分钟。",
+		-- TODO: tw = "",
+	},
+});
+local MULTIPLE_WAYS_OF_DISCOVERING_DESCRIPTION = createLocalizationString({
+	readable = "Multiple Ways of Discovering.",
+	constant = "MULTIPLE_WAYS_OF_DISCOVERING_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Multiple Ways of Discovering.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "多种发现途径。",
+		-- TODO: tw = "",
+	},
+});
+
 root(ROOTS.Craftables, expansion(EXPANSION.DF, timelineSelf({ timeline = { ADDED_10_0_2_LAUNCH } }, {
 	i(190456),	-- Artisan's Mettle
 	-- Optional
@@ -98,20 +173,20 @@ root(ROOTS.Craftables, expansion(EXPANSION.DF, timelineSelf({ timeline = { ADDED
 					r(370533),	-- Residual Neural Channeling Agent (RECIPE!)
 					-- Decay
 					r(370521, {	-- Bottled Putrescence (RECIPE!)
-						description = "Requires Decayology.",
+						description = REQUIRES_DECAYOLOGY_DESCRIPTION,
 					}),
 					r(370536, {	-- Delicate Suspension of Spores (RECIPE!)
-						description = "Requires Decayology.",
+						description = REQUIRES_DECAYOLOGY_DESCRIPTION,
 					}),
 					r(370525, {	-- Potion of Chilled Clarity (RECIPE!)
-						description = "Requires Decayology.",
+						description = REQUIRES_DECAYOLOGY_DESCRIPTION,
 					}),
 					r(415810, {	-- Potion of Withering Dreams (RECIPE!)
-						description = "Requires Decayology.",
+						description = REQUIRES_DECAYOLOGY_DESCRIPTION,
 						timeline = { ADDED_10_2_0 },
 					}),
 					r(370528, {	-- Potion of Withering Vitality (RECIPE!)
-						description = "Requires Decayology.",
+						description = REQUIRES_DECAYOLOGY_DESCRIPTION,
 					}),
 				}),
 			},
@@ -125,10 +200,10 @@ root(ROOTS.Craftables, expansion(EXPANSION.DF, timelineSelf({ timeline = { ADDED
 				r(370504),	-- Phial of Elemental Chaos (RECIPE!)
 				-- Decay
 				r(370457, {	-- Iced Phial of Corrupting Rage (RECIPE!)
-					description = "Requires Decayology."
+					description = REQUIRES_DECAYOLOGY_DESCRIPTION
 				}),
 				r(370456, {	-- Phial of Icy Preservation (RECIPE!)
-					description = "Requires Decayology."
+					description = REQUIRES_DECAYOLOGY_DESCRIPTION
 				}),
 			}),
 		}),
@@ -887,7 +962,7 @@ root(ROOTS.Craftables, expansion(EXPANSION.DF, timelineSelf({ timeline = { ADDED
 			requireSkill = ENCHANTING,
 		},{
 			r(391185, {	-- Primal Invocation Extract
-				description = "Discovered only after obtaining all 5 Glimmers and then disenchanting a Sophic Amalgamation. Turn on +HQT Tracking to see which Glimmers you have already disenchanted",
+				description = DISCOVERED_ONLY_AFTER_OBTAINING_ALL_GLIMMERS_AND_THEN_DESCRIPTION,
 				cost = {{"i",200479,1}},	-- 1x Sophic Amalgamation
 				provider = { "s", 13262 },	-- Disenchant
 				sourceQuests = {
@@ -1119,7 +1194,7 @@ root(ROOTS.Craftables, expansion(EXPANSION.DF, timelineSelf({ timeline = { ADDED
 		filter(TOYS, {
 			i(200469),	-- Khadgar's Disenchanting Rod (TOY!)
 			i(200636, {	-- Primal Invocation Quintessence (TOY!)
-				description = "You need to accumulate 2600 points. Each Primal Invocation Extract gives you a set amount of points based on its quality:\n\nRank 1: 51 points - (51 extracts)\nRank 2: 100 points - (26 extracts)\nRank 3: 150 points - (18 extracts)\n\nAs Extracts can only be used once every hour, it's recommended to buy 17x Rank 3 extracts, which will give you a total of 2550 points.\nProceed to buy the cheapest one available, no matter what quality it is, it will give you the toy.\nThey all must be used on the same character.\nYou don't need to accumulate the buff for 360 minutes.",
+				description = YOU_NEED_TO_ACCUMULATE_POINTS_EACH_PRIMAL_INVOCATION_DESCRIPTION,
 				cost = {
 					{ "i", 200618, 51 },	-- 51x Primal Invocation Extract+
 					{ "i", 200633, 26 },	-- 26x Primal Invocation Extract++
@@ -1262,7 +1337,7 @@ root(ROOTS.Craftables, expansion(EXPANSION.DF, timelineSelf({ timeline = { ADDED
 			i(258253),	-- Titanic Tyrhold Fountain (DECOR!)
 		})),
 		n(DISCOVERY, {
-			description = "Multiple Ways of Discovering.",
+			description = MULTIPLE_WAYS_OF_DISCOVERING_DESCRIPTION,
 			groups = {
 				r(382350),	-- Calibrated Safety Switch
 				r(382319),	-- Complicated Cuffs
@@ -1658,7 +1733,7 @@ root(ROOTS.Craftables, expansion(EXPANSION.DF, timelineSelf({ timeline = { ADDED
 		}),
 		filter(RECIPES, {
 			i(34109, {	-- Weather-Beaten Journal (RECIPE!)
-				description = "Can be fished from schools.",
+				description = [[~L.CAN_BE_FISHED_FROM_SCHOOLS_DESCRIPTION]],
 			}),
 		}),
 		i(194967),	-- Aileron Seamoth

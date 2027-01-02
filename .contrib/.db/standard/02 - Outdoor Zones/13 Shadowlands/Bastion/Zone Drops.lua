@@ -2,13 +2,33 @@
 --          Z O N E S       M O D U L E          --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local ONE_OF_THE_BEST_SPOTS_TO_FARM_THOSE_DESCRIPTION = createLocalizationString({
+	readable = "One of the best spots to farm those is in the northwest of Bastion around the World Bos...",
+	constant = "ONE_OF_THE_BEST_SPOTS_TO_FARM_THOSE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "One of the best spots to farm those is in the northwest of Bastion around the World Boss. In the area there are 4 repeatable treasure chests, all of which contain 1 Medallion & can be looted without any daily CD. \n\nCan also drop from any Forsworn enemy.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "刷这些物品的最佳地点之一是晋升堡垒西北部世界首领周围。该区域有4个可重复开启的宝箱，每个都包含1枚徽章，且拾取没有每日冷却时间。\n\n也可以从任何弃誓者敌人身上掉落。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(SHADOWLANDS, BASTION, {
 	timeline = { ADDED_9_0_2_LAUNCH },
 	groups = {
 		n(ZONE_DROPS, {
 			currency(MEDALLION_OF_SERVICE, {
 				customCollect = "SL_COV_KYR",
-				description = "One of the best spots to farm those is in the northwest of Bastion around the World Boss. In the area there are 4 repeatable treasure chests, all of which contain 1 Medallion & can be looted without any daily CD. \n\nCan also drop from any Forsworn enemy.",
+				description = ONE_OF_THE_BEST_SPOTS_TO_FARM_THOSE_DESCRIPTION,
 			}),
 			i(184397, {	-- Lost Featherling (PET!)
 				customCollect = "SL_COV_KYR",

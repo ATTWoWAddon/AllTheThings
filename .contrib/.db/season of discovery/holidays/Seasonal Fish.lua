@@ -35,8 +35,7 @@ root(ROOTS.Holidays, {
 		},
 		groups = {
 			i(13756, {	-- Raw Summer Bass
-				description =
-					"Can be caught in open sea water in Azshara, Tanaris, The Hinterlands, Feralas, and STV from 20th March to 22nd September.",
+				description = [[~L.CAN_BE_CAUGHT_IN_OPEN_SEA_WATER_IN_DESCRIPTION]],
 			}),
 		},
 	})),
@@ -72,8 +71,7 @@ root(ROOTS.Holidays, {
 		},
 		groups = {
 			i(13755, {	-- Winter Squid
-				description =
-					"Can be caught in open sea water in Azshara, Tanaris, The Hinterlands, Feralas, and STV from 23nd September to 20th March.",
+				description = [[~L.CAN_BE_CAUGHT_IN_OPEN_SEA_WATER_IN_A7D0E_DESCRIPTION]],
 			}),
 		},
 	})),

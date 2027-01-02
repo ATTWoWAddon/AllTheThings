@@ -2,6 +2,62 @@
 --     H O L I D A Y S  M O D U L E       --
 --------------------------------------------
 
+-- Descriptions used by this file.
+local WHEN_YOU_SPEAK_WITH_HER_SHE_GIVES_YOU_DESCRIPTION = createLocalizationString({
+	readable = "When you speak with her, she gives you a Pirate Costume buff that lasts for 12 hours.",
+	constant = "WHEN_YOU_SPEAK_WITH_HER_SHE_GIVES_YOU_DESCRIPTION",
+	export = true,
+	text = {
+		en = "When you speak with her, she gives you a Pirate Costume buff that lasts for 12 hours.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "与她交谈时，她会给予你持续12小时的'海盗装束'增益。",
+		-- TODO: tw = "",
+	},
+});
+local HARLAN_SWEETE_CAN_BE_FOUND_IN_FREEHOLD_ON_DESCRIPTION = createLocalizationString({
+	readable = "Harlan Sweete can be found in Freehold on Tiragarde Sound, Kul Tiras.",
+	constant = "HARLAN_SWEETE_CAN_BE_FOUND_IN_FREEHOLD_ON_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Harlan Sweete can be found in Freehold on Tiragarde Sound, Kul Tiras.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "哈兰·斯威提位于库尔提拉斯提拉加德海峡的自由镇。",
+		-- TODO: tw = "",
+	},
+});
+local TO_PURCHASE_THIS_TOY_YOU_MUST_HAVE_EARNED_DESCRIPTION = createLocalizationString({
+	readable = "To purchase this toy, you must have earned the achievement Avast Ye, Admiral.",
+	constant = "TO_PURCHASE_THIS_TOY_YOU_MUST_HAVE_EARNED_DESCRIPTION",
+	export = true,
+	text = {
+		en = "To purchase this toy, you must have earned the achievement |cFFFFD700Avast Ye, Admiral|r.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "要购买这个玩具，你必须先获得|cFFFFD700遵命，船长！|r成就。",
+		-- TODO: tw = "",
+	},
+});
+
 local PIRATES_DAY_HEADER = createHeader({
 	readable = "Pirates' Day",
 	constant = "PIRATES_DAY_HEADER",
@@ -34,7 +90,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.PIRATES_DAY, n(PIRATES_DAY_HEADER, {
 	groups = {
 		-- #if BEFORE 6.0.2.18816
 		n(28048, {	-- Dread Captain DeMeza <Scourge of the South Seas>
-			description = "When you speak with her, she gives you a Pirate Costume buff that lasts for 12 hours.",
+			description = WHEN_YOU_SPEAK_WITH_HER_SHE_GIVES_YOU_DESCRIPTION,
 			coords = {
 				-- #if AFTER CATA
 				{ 40.0, 72.6, THE_CAPE_OF_STRANGLETHORN },
@@ -76,7 +132,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.PIRATES_DAY, n(PIRATES_DAY_HEADER, {
 		-- #if AFTER 6.0.2.18816
 		n(VENDORS, {
 			n(28048, {	-- Dread Captain DeMeza <Scourge of the South Seas>
-				description = "When you speak with her, she gives you a Pirate Costume buff that lasts for 12 hours.",
+				description = WHEN_YOU_SPEAK_WITH_HER_SHE_GIVES_YOU_DESCRIPTION,
 				coord = { 40.0, 72.6, THE_CAPE_OF_STRANGLETHORN },
 				groups = {
 					ach(3457, {	-- The Captain's Booty
@@ -96,7 +152,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.PIRATES_DAY, n(PIRATES_DAY_HEADER, {
 					}),
 					i(138400, {	-- Petey
 						-- #if AFTER TWW
-						description = "Harlan Sweete can be found in Freehold on Tiragarde Sound, Kul Tiras.",
+						description = HARLAN_SWEETE_CAN_BE_FOUND_IN_FREEHOLD_ON_DESCRIPTION,
 						-- #endif
 						timeline = { ADDED_7_0_3 },
 						filterID = CONSUMABLES,	-- Changed from nothing
@@ -112,7 +168,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.PIRATES_DAY, n(PIRATES_DAY_HEADER, {
 				timeline = { ADDED_7_2_5 },
 				groups = {
 					i(150547, {	-- Jolly Roger (TOY!)
-						description = "To purchase this toy, you must have earned the achievement |cFFFFD700Avast Ye, Admiral|r.",
+						description = TO_PURCHASE_THIS_TOY_YOU_MUST_HAVE_EARNED_DESCRIPTION,
 					}),
 				},
 			}),

@@ -2,8 +2,28 @@
 --    G R O U P   F I N D E R   M O D U L E     --
 --------------------------------------------------
 
+-- Descriptions used by this file.
+local REWARDED_FROM_QUEST_WHILE_IN_PARTY_SYNC_DESCRIPTION = createLocalizationString({
+	readable = "Rewarded from Quest while in Party Sync",
+	constant = "REWARDED_FROM_QUEST_WHILE_IN_PARTY_SYNC_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Rewarded from Quest while in Party Sync",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在与队伍成员进行小队同步时完成任务后奖励。",
+		-- TODO: tw = "",
+	},
+});
+
 root(ROOTS.GroupFinder, n(PARTY_SYNC, {
-	description = "Rewarded from Quest while in Party Sync",
+	description = REWARDED_FROM_QUEST_WHILE_IN_PARTY_SYNC_DESCRIPTION,
 	timeline = { ADDED_8_2_5 },
 	groups = {
 		i(171305, {	-- Salvaged Cache of Goods

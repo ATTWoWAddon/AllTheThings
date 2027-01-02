@@ -603,7 +603,7 @@ maproot(MAP.KALIMDOR, MAP.WINTERSPRING, {
 				lvl = 50,
 			}),
 			q(5306, {	-- Snakestone of the Shadow Huntress
-				description = "Upon finishing this quest, you will become a Master Axesmith and be locked out of becoming a Master Hammersmith and Master Swordsmith.",
+				description = [[~L.UPON_FINISHING_THIS_QUEST_YOU_WILL_BECOME_A_F7F85_DESCRIPTION]],
 				altQuests = {
 					5307,	-- Corruption [Master Swordsmith]
 					5305,	-- Sweet Serenity [Master Hammersmith]
@@ -639,7 +639,7 @@ maproot(MAP.KALIMDOR, MAP.WINTERSPRING, {
 				},
 			}),
 			q(5305, {	-- Sweet Serenity
-				description = "Upon finishing this quest, you will become a Master Hammersmith and be locked out of becoming a Master Axesmith and Master Swordsmith.",
+				description = [[~L.UPON_FINISHING_THIS_QUEST_YOU_WILL_BECOME_A_09CD2_DESCRIPTION]],
 				altQuests = {
 					5306,	-- Snakestone of the Shadow Huntress [Master Axesmith]
 					5307,	-- Corruption [Master Swordsmith]
@@ -1207,7 +1207,7 @@ maproot(MAP.KALIMDOR, MAP.WINTERSPRING, {
 				},
 			}),
 			n(14742, {	-- Zap Farflinger <Unbalanced Engineer>
-				description = "Goblin Engineers can speak to Zap to learn the recipe.",
+				description = [[~L.GOBLIN_ENGINEERS_CAN_SPEAK_TO_ZAP_TO_LEARN_DESCRIPTION]],
 				requireSkill = GOBLIN_ENGINEERING,
 				coord = { 61.2, 37.6, MAP.WINTERSPRING },
 				groups = {
@@ -1432,8 +1432,7 @@ maproot(MAP.KALIMDOR, MAP.WINTERSPRING, {
 				},
 			}),
 			i(21383, {	-- Winterfall Spirit Beads
-				description =
-					"Drops commonly from all Winterfall furbolgs, and can be turned in to the NPC named Salfa for Timbermaw Hold reputation. Each turn in requires 5 Winterfall Spirit Beads. Salfa can be found in the westernmost part of the zone, by the entrance to Timbermaw Hold.",
+				description = [[~L.DROPS_COMMONLY_FROM_ALL_WINTERFALL_FURBOLGS_AND_CAN_DESCRIPTION]],
 				crs = {
 					10738,	-- High Chief Winterfall
 					7440,	-- Winterfall Den Watcher

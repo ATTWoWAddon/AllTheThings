@@ -1,3 +1,167 @@
+-- Descriptions used by this file.
+local CAN_BE_FOUND_WITH_GROUPS_OF_ROAMING_DUSTHOOF_DESCRIPTION = createLocalizationString({
+	readable = "Can be found with groups of roaming Dusthoof Giraffe.",
+	constant = "CAN_BE_FOUND_WITH_GROUPS_OF_ROAMING_DUSTHOOF_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Can be found with groups of roaming Dusthoof Giraffe.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "可与成群的游荡尘蹄长颈鹿一起找到。",
+		-- TODO: tw = "",
+	},
+});
+local IN_CASE_EVENT_NOT_STARTING_LOOK_AT_WINDOW_DESCRIPTION = createLocalizationString({
+	readable = "In case event not starting: 1. Look at window. 2. Stand on middle wooden section on the...",
+	constant = "IN_CASE_EVENT_NOT_STARTING_LOOK_AT_WINDOW_DESCRIPTION",
+	export = true,
+	text = {
+		en = "In case event not starting: 1. Look at window. 2. Stand on middle wooden section on the left corner. 3. Take two steps backwards.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "如果事件没有开始：1. 面向窗户。2. 站在左侧角落中间的木板段上。3. 向后退两步。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_QUEST_CAN_ONLY_BE_ACCEPTED_FROM_THE_DESCRIPTION = createLocalizationString({
+	readable = "This quest can only be accepted from the 'Adventure Guide' by a character in Chromie ti...",
+	constant = "THIS_QUEST_CAN_ONLY_BE_ACCEPTED_FROM_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This quest can only be accepted from the 'Adventure Guide' by a character in Chromie timeline: Cataclysm.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "只有处于克罗米时间线：大地的裂变的角色才能从“冒险指南”接取此任务。",
+		-- TODO: tw = "",
+	},
+});
+local THE_ONLY_WAY_TO_DO_BOTH_THIS_AND_DESCRIPTION = createLocalizationString({
+	readable = "The only way to do both this and 'Report to Aubrey' is if you do it before accepting an...",
+	constant = "THE_ONLY_WAY_TO_DO_BOTH_THIS_AND_DESCRIPTION",
+	export = true,
+	text = {
+		en = "The only way to do both this and 'Report to Aubrey' is if you do it before accepting and completing 'Repel Boarders.'",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "要同时完成此任务和“向奥布里报告”，唯一的方法是在接取并完成“击退登船者”之前完成此任务。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_RARE_NPC_IS_FRIENDLY_TO_ALLIANCE_PLAYERS_DESCRIPTION = createLocalizationString({
+	readable = "This Rare NPC is friendly to Alliance players.",
+	constant = "THIS_RARE_NPC_IS_FRIENDLY_TO_ALLIANCE_PLAYERS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This Rare NPC is friendly to Alliance players.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "此稀有非玩家角色对联盟玩家友好。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_ITEM_IS_ONLY_NATURALLY_ACCESSIBLE_TO_HORDE_25C0F_DESCRIPTION = createLocalizationString({
+	readable = "This item is only naturally accessible to Horde players due to the allegiance of the NP...",
+	constant = "THIS_ITEM_IS_ONLY_NATURALLY_ACCESSIBLE_TO_HORDE_25C0F_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This item is only naturally accessible to Horde players due to the allegiance of the NPC that drop this item.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "由于掉落此物品的非玩家角色所属阵营，该物品只有部落玩家能通过正常途径获得。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_ITEM_IS_ONLY_NATURALLY_ACCESSIBLE_TO_HORDE_3992E_DESCRIPTION = createLocalizationString({
+	readable = "This item is only naturally accessible to Horde players due to the allegiance of the NP...",
+	constant = "THIS_ITEM_IS_ONLY_NATURALLY_ACCESSIBLE_TO_HORDE_3992E_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This item is only naturally accessible to Horde players due to the allegiance of the NPC that drop this item. If you were to sell this item on the Neutral AH you might be able to fetch a pretty penny to collectors.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "由于掉落此物品的非玩家角色所属阵营，该物品只有部落玩家能通过正常途径获得。如果你将此物品放到中立拍卖行出售，或许能从收藏家那里卖个好价钱。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_RARE_NPC_IS_FRIENDLY_TO_ALLIANCE_PLAYERS_EC438_DESCRIPTION = createLocalizationString({
+	readable = "This Rare NPC is friendly to Alliance players and functions as a vendor.",
+	constant = "THIS_RARE_NPC_IS_FRIENDLY_TO_ALLIANCE_PLAYERS_EC438_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This Rare NPC is friendly to Alliance players and functions as a vendor.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "此稀有非玩家角色对联盟玩家友好，并充当商人。",
+		-- TODO: tw = "",
+	},
+});
+local ONLY_DROPS_FROM_DIG_RATS_IN_SOUTHERN_BARRENS_DESCRIPTION = createLocalizationString({
+	readable = "Only drops from Dig Rats in Southern Barrens.",
+	constant = "ONLY_DROPS_FROM_DIG_RATS_IN_SOUTHERN_BARRENS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Only drops from Dig Rats in Southern Barrens.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "仅由南贫瘠之地的掘地鼠掉落。",
+		-- TODO: tw = "",
+	},
+});
+
 ---------------------------------------------------
 --         Z O N E S        M O D U L E         --
 ---------------------------------------------------
@@ -85,7 +249,7 @@ maproot(KALIMDOR, SOUTHERN_BARRENS, {
 			}},
 			groups = {
 				pet(475, {	-- Giraffe Calf (PET!)
-					description = "Can be found with groups of roaming Dusthoof Giraffe.",
+					description = CAN_BE_FOUND_WITH_GROUPS_OF_ROAMING_DUSTHOOF_DESCRIPTION,
 				}),
 			},
 		}),
@@ -502,7 +666,7 @@ maproot(KALIMDOR, SOUTHERN_BARRENS, {
 				races = HORDE_ONLY,
 				groups = {
 					objective(1, {	-- 0/1 Go to the Top of the Tower
-						description = "In case event not starting: 1. Look at window. 2. Stand on middle wooden section on the left corner. 3. Take two steps backwards.",
+						description = IN_CASE_EVENT_NOT_STARTING_LOOK_AT_WINDOW_DESCRIPTION,
 						coord = { 40.0, 69.0, SOUTHERN_BARRENS },
 					}),
 					objective(2, {	-- 0/1 Gar'dul "Relieved" of Command
@@ -544,7 +708,7 @@ maproot(KALIMDOR, SOUTHERN_BARRENS, {
 			}),
 			q(25057, {	-- Clap 'Em In Irons
 				-- #if AFTER 7.0.3
-				description = "High-level players may require |cff0070ddSoft Foam Sword|r to lower creature health to 10%.",
+				description = [[~L.HIGH_LEVEL_PLAYERS_MAY_REQUIRE_SOFT_FOAM_SWORD_DESCRIPTION]],
 				-- #endif
 				sourceQuests = {
 					25045,	-- A Line in the Dirt
@@ -948,7 +1112,7 @@ maproot(KALIMDOR, SOUTHERN_BARRENS, {
 			}),
 			heroscall(q(28550, {	-- Hero's Call: Southern Barrens!
 				-- #if NOT ANYCLASSIC
-				description = "This quest can only be accepted from the 'Adventure Guide' by a character in Chromie timeline: Cataclysm.",
+				description = THIS_QUEST_CAN_ONLY_BE_ACCEPTED_FROM_THE_DESCRIPTION,
 				-- #endif
 				maps = { DARNASSUS, THE_EXODAR },	-- Only found in Darnassus & The Exodar in Cataclysm.
 				isBreadcrumb = true,
@@ -1743,7 +1907,7 @@ maproot(KALIMDOR, SOUTHERN_BARRENS, {
 				isBreadcrumb = true,
 			}),
 			q(25197, {	-- The Admiral Won't Back Down
-				description = "The only way to do both this and 'Report to Aubrey' is if you do it before accepting and completing 'Repel Boarders.'",
+				description = THE_ONLY_WAY_TO_DO_BOTH_THIS_AND_DESCRIPTION,
 				sourceQuest = 25191,	-- Survey the Destruction
 				qg = 39322,	-- Horton Gimbleheart
 				coord = { 68.6, 49.0, SOUTHERN_BARRENS },
@@ -2135,7 +2299,7 @@ maproot(KALIMDOR, SOUTHERN_BARRENS, {
 					-- #endif
 				},
 				races = HORDE_ONLY,
-				description = "This Rare NPC is friendly to Alliance players.",
+				description = THIS_RARE_NPC_IS_FRIENDLY_TO_ALLIANCE_PLAYERS_DESCRIPTION,
 			}),
 			n(5849, {	-- Digger Flameforge <Excavation Specialist>
 				coords = {
@@ -2146,16 +2310,15 @@ maproot(KALIMDOR, SOUTHERN_BARRENS, {
 					-- #endif
 				},
 				races = HORDE_ONLY,
-				description = "This Rare NPC is friendly to Alliance players.",
+				description = THIS_RARE_NPC_IS_FRIENDLY_TO_ALLIANCE_PLAYERS_DESCRIPTION,
 				groups = {
 					i(4785, {	-- Brimstone Belt
-						description =
 							-- #if AFTER 10.1.7
-							"This item is only naturally accessible to Horde players due to the allegiance of the NPC that drop this item.",
+							description = THIS_ITEM_IS_ONLY_NATURALLY_ACCESSIBLE_TO_HORDE_25C0F_DESCRIPTION,
 							-- #elseif BEFORE 4.0.3
-							"This item is only naturally accessible to Horde players due to the allegiance of the NPC that drop this item. If you were to sell this item on the Neutral AH you might be able to fetch a pretty penny to collectors.",
+							description = THIS_ITEM_IS_ONLY_NATURALLY_ACCESSIBLE_TO_HORDE_3992E_DESCRIPTION,
 							-- #else
-							nil,
+							description = nil,
 							-- #endif
 						timeline = { EXPANSION_DEFAULT_TIMELINES[EXPANSION.CLASSIC], REMOVED_4_0_3, ADDED_10_1_7 },
 					}),
@@ -2205,16 +2368,15 @@ maproot(KALIMDOR, SOUTHERN_BARRENS, {
 					-- #endif
 				},
 				races = HORDE_ONLY,
-				description = "This Rare NPC is friendly to Alliance players.",
+				description = THIS_RARE_NPC_IS_FRIENDLY_TO_ALLIANCE_PLAYERS_DESCRIPTION,
 				groups = {
 					i(2035, {	-- Sword of the Night Sky
-						description =
 							-- #if AFTER 10.1.7
-							"This item is only naturally accessible to Horde players due to the allegiance of the NPC that drop this item.",
+							description = THIS_ITEM_IS_ONLY_NATURALLY_ACCESSIBLE_TO_HORDE_25C0F_DESCRIPTION,
 							-- #elseif BEFORE 4.0.3
-							"This item is only naturally accessible to Horde players due to the allegiance of the NPC that drop this item. If you were to sell this item on the Neutral AH you might be able to fetch a pretty penny to collectors.",
+							description = THIS_ITEM_IS_ONLY_NATURALLY_ACCESSIBLE_TO_HORDE_3992E_DESCRIPTION,
 							-- #else
-							nil,
+							description = nil,
 							-- #endif
 						timeline = { EXPANSION_DEFAULT_TIMELINES[EXPANSION.CLASSIC], REMOVED_4_0_3, ADDED_10_1_7 },
 					}),
@@ -2229,7 +2391,7 @@ maproot(KALIMDOR, SOUTHERN_BARRENS, {
 					-- #endif
 				},
 				races = HORDE_ONLY,
-				description = "This Rare NPC is friendly to Alliance players and functions as a vendor.",
+				description = THIS_RARE_NPC_IS_FRIENDLY_TO_ALLIANCE_PLAYERS_EC438_DESCRIPTION,
 			}),
 			n(3253, {	-- Silithid Harvester
 				coords = {
@@ -2359,7 +2521,7 @@ maproot(KALIMDOR, SOUTHERN_BARRENS, {
 			i(5051, {	-- Dig Rat
 				coord = { 49.4, 88.2, SOUTHERN_BARRENS },	-- Bael Modan Excavation
 				cr = 3444,	-- Dig Rat
-				description = "Only drops from Dig Rats in Southern Barrens."
+				description = ONLY_DROPS_FROM_DIG_RATS_IN_SOUTHERN_BARRENS_DESCRIPTION
 			}),
 			i(78342, {	-- Plump Dig Rat (RECIPE!)
 				timeline = { ADDED_4_3_0 },
@@ -2432,10 +2594,10 @@ maproot(KALIMDOR, SOUTHERN_BARRENS, {
 				},
 			}),
 			i(6663, {	-- Recipe: Elixir of Giant Growth (RECIPE!)
-				description = "Can drop from any creature in the Barrens.",
+				description = [[~L.CAN_DROP_FROM_ANY_CREATURE_IN_THE_BARRENS_DESCRIPTION]],
 			}),
 			i(6661, {	-- Recipe: Savory Deviate Delight (RECIPE!)
-				description = "Can drop from any creature in the Barrens.",
+				description = [[~L.CAN_DROP_FROM_ANY_CREATURE_IN_THE_BARRENS_DESCRIPTION]],
 			}),
 			i(5052, {	-- Unconscious Dig Rat
 				cr = 3444,	-- Dig Rat

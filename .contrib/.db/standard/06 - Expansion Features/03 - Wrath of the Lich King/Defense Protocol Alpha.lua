@@ -1,3 +1,23 @@
+-- Descriptions used by this file.
+local DEFEATING_THE_FINAL_BOSS_ENCOUNTER_ON_DEFENSE_PROTOCOL_DESCRIPTION = createLocalizationString({
+	readable = "Defeating the final boss encounter on Defense Protocol Alpha will reward 1 Emblem of Co...",
+	constant = "DEFEATING_THE_FINAL_BOSS_ENCOUNTER_ON_DEFENSE_PROTOCOL_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Defeating the final boss encounter on Defense Protocol Alpha will reward 1 Emblem of Conquest and can also drop T7 tokens for helm, spaulders, and leggings.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在防御协议阿尔法下击败最终首领，将奖励 1 枚征服纹章，还可能掉落 T7 头盔、护肩和护腿令牌。",
+		-- TODO: tw = "",
+	},
+});
+
 ---------------------------------------------------
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
@@ -36,7 +56,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WRATH, applyclassicphase(WRATH
 					394437, 412470, 424201,	-- Shadow Rune Buffs
 					394441, 413078, 424205	-- Titan Rune Buffs
 				),
-				description = "Defeating the final boss encounter on Defense Protocol Alpha will reward 1 Emblem of Conquest and can also drop T7 tokens for helm, spaulders, and leggings.",
+				description = DEFEATING_THE_FINAL_BOSS_ENCOUNTER_ON_DEFENSE_PROTOCOL_DESCRIPTION,
 				maps = {
 					AHNKAHET_THE_OLD_KINGDOM,
 					AZJOL_NERUB, AZJOL_NERUB_FLOOR2, AZJOL_NERUB_FLOOR3,

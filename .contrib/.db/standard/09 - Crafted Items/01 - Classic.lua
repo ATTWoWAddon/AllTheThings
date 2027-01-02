@@ -1,6 +1,387 @@
 ---------------------------------------------
 --    C R A F T A B L E S   M O D U L E    --
 ---------------------------------------------
+
+-- Descriptions used by this file.
+local HAS_TO_BE_USED_NEAR_THE_BRAZIER_OF_DESCRIPTION = createLocalizationString({
+	readable = "Has to be used near the 'Brazier of Madness' Toy to receive the 'Succumbed to Madness'...",
+	constant = "HAS_TO_BE_USED_NEAR_THE_BRAZIER_OF_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Has to be used near the 'Brazier of Madness' Toy to receive the 'Succumbed to Madness' Buff.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "必须在“疯狂之缘的火盆”玩具附近使用，才能获得“向疯狂屈服”增益效果。",
+		-- TODO: tw = "",
+	},
+});
+local ICEBELLOW_ANVIL_CAN_BE_FOUND_ON_THE_RIGHT_DESCRIPTION = createLocalizationString({
+	readable = "Icebellow Anvil can be found on the right side of the second room of the Military Quart...",
+	constant = "ICEBELLOW_ANVIL_CAN_BE_FOUND_ON_THE_RIGHT_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Icebellow Anvil can be found on the right side of the second room of the Military Quarter in Naxxramas.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "冰吼铁砧位于纳克萨玛斯军事区第二个房间的右侧。",
+		-- TODO: tw = "",
+	},
+});
+local GHOSTLY_COOKING_FIRE_CAN_BE_FOUND_NEAR_ANY_DESCRIPTION = createLocalizationString({
+	readable = "Ghostly Cooking Fire can be found near any graveyards with Day of the Dead-festivities.",
+	constant = "GHOSTLY_COOKING_FIRE_CAN_BE_FOUND_NEAR_ANY_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Ghostly Cooking Fire can be found near any graveyards with Day of the Dead-festivities.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "可在任何举行亡灵节庆典的墓地附近找到幽灵烹饪火堆。",
+		-- TODO: tw = "",
+	},
+});
+local OBTAINED_FROM_DISENCHANTING_UNCOMMON_GREEN_QUALITY_GEAR_BELOW_DESCRIPTION = createLocalizationString({
+	readable = "Obtained from disenchanting uncommon (green) quality gear below max unscaled ilvl.",
+	constant = "OBTAINED_FROM_DISENCHANTING_UNCOMMON_GREEN_QUALITY_GEAR_BELOW_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Obtained from disenchanting uncommon (green) quality gear below max unscaled ilvl.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "通过分解低于最大未缩放物品等级的绿色（优秀）品质装备获得。",
+		-- TODO: tw = "",
+	},
+});
+local OBTAINED_FROM_DISENCHANTING_UNCOMMON_GREEN_AND_RARE_BLUE_DESCRIPTION = createLocalizationString({
+	readable = "Obtained from disenchanting uncommon (green) and rare (blue) qualities of vanilla gear.",
+	constant = "OBTAINED_FROM_DISENCHANTING_UNCOMMON_GREEN_AND_RARE_BLUE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Obtained from disenchanting uncommon (green) and rare (blue) qualities of vanilla gear.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "通过分解经典旧世的绿色（优秀）和蓝色（精良）品质装备获得。",
+		-- TODO: tw = "",
+	},
+});
+local OBTAINED_FROM_DISENCHANTING_VERY_LOW_ILVL_VANILLA_GEAR_DESCRIPTION = createLocalizationString({
+	readable = "Obtained from disenchanting very low ilvl vanilla gear, or bought from enchanting suppl...",
+	constant = "OBTAINED_FROM_DISENCHANTING_VERY_LOW_ILVL_VANILLA_GEAR_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Obtained from disenchanting very low ilvl vanilla gear, or bought from enchanting suppliers.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "通过分解物品等级极低的经典旧世装备，或从附魔供应商处购买获得。",
+		-- TODO: tw = "",
+	},
+});
+local OBTAINED_FROM_DISENCHANTING_UNCOMMON_GREEN_AND_RARE_BLUE_4A168_DESCRIPTION = createLocalizationString({
+	readable = "Obtained from disenchanting uncommon (green) and rare (blue) qualities of vanilla gear...",
+	constant = "OBTAINED_FROM_DISENCHANTING_UNCOMMON_GREEN_AND_RARE_BLUE_4A168_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Obtained from disenchanting uncommon (green) and rare (blue) qualities of vanilla gear below max unscaled ilvl. You can also buy Lesser Magic Essences from enchanting suppliers and use them to create Greater Magic Essence.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "通过分解低于最大未缩放物品等级的经典旧世绿色（优秀）和蓝色（精良）品质装备获得。也可以从附魔供应商处购买次级魔法精华，并用其制作强效魔法精华。",
+		-- TODO: tw = "",
+	},
+});
+local OBTAINED_FROM_DISENCHANTING_UNCOMMON_GREEN_AND_RARE_BLUE_00FE0_DESCRIPTION = createLocalizationString({
+	readable = "Obtained from disenchanting uncommon (green) and rare (blue) qualities of vanilla gear...",
+	constant = "OBTAINED_FROM_DISENCHANTING_UNCOMMON_GREEN_AND_RARE_BLUE_00FE0_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Obtained from disenchanting uncommon (green) and rare (blue) qualities of vanilla gear below max unscaled ilvl. You can also buy these from enchanting suppliers.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "通过分解低于最大未缩放物品等级的经典旧世绿色（优秀）和蓝色（精良）品质装备获得。也可以从附魔供应商处购买这些物品。",
+		-- TODO: tw = "",
+	},
+});
+local OBTAINED_FROM_DISENCHANTING_ALL_RARE_BLUE_AND_EPIC_46E91_DESCRIPTION = createLocalizationString({
+	readable = "Obtained from disenchanting all rare (blue) and epic (purple) quality vanilla gear.",
+	constant = "OBTAINED_FROM_DISENCHANTING_ALL_RARE_BLUE_AND_EPIC_46E91_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Obtained from disenchanting all rare (blue) and epic (purple) quality vanilla gear.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "通过分解所有经典旧世的蓝色（精良）和紫色（史诗）品质装备获得。",
+		-- TODO: tw = "",
+	},
+});
+local OBTAINED_FROM_DISENCHANTING_ALL_RARE_BLUE_AND_EPIC_15425_DESCRIPTION = createLocalizationString({
+	readable = "Obtained from disenchanting all rare (blue) and epic (purple) quality vanilla gear belo...",
+	constant = "OBTAINED_FROM_DISENCHANTING_ALL_RARE_BLUE_AND_EPIC_15425_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Obtained from disenchanting all rare (blue) and epic (purple) quality vanilla gear below max unscaled ilvl.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "通过分解所有低于最大未缩放物品等级的经典旧世蓝色（精良）和紫色（史诗）品质装备获得。",
+		-- TODO: tw = "",
+	},
+});
+local WHILE_THIS_RECIPE_IS_STILL_AVAILABLE_THE_MATS_DESCRIPTION = createLocalizationString({
+	readable = "While this recipe is still available, the mats required to craft it are not.",
+	constant = "WHILE_THIS_RECIPE_IS_STILL_AVAILABLE_THE_MATS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "While this recipe is still available, the mats required to craft it are not.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "虽然此配方仍然可用，但制作它所需的材料已无法获得。",
+		-- TODO: tw = "",
+	},
+});
+local ARCANE_CRYSTAL_IS_MOST_RELIABLY_OBTAINABLE_FROM_MINING_3425A_DESCRIPTION = createLocalizationString({
+	readable = "Arcane Crystal is most reliably obtainable from mining veins, although the droprate is...",
+	constant = "ARCANE_CRYSTAL_IS_MOST_RELIABLY_OBTAINABLE_FROM_MINING_3425A_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Arcane Crystal is most reliably obtainable from mining veins, although the droprate is low. |CFFFF0000You cannot get it from prospecting.|r",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "奥术水晶最可靠的获取方式是开采矿脉，不过掉率较低。|CFFFF0000无法通过勘探获得。|r",
+		-- TODO: tw = "",
+	},
+});
+local THIS_GEM_IS_MOST_RELIABLY_OBTAINED_FROM_PROSPECTING_DESCRIPTION = createLocalizationString({
+	readable = "This gem is most reliably obtained from prospecting ores with Jewelcrafting. You can al...",
+	constant = "THIS_GEM_IS_MOST_RELIABLY_OBTAINED_FROM_PROSPECTING_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This gem is most reliably obtained from prospecting ores with Jewelcrafting. You can also obtain it from mining veins, although the droprate is low.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "这种宝石最可靠的获取方式是通过珠宝加工勘探矿石。也可以从矿脉中开采获得，不过掉率较低。",
+		-- TODO: tw = "",
+	},
+});
+local THE_FOLLOWING_ITEMS_CAN_BE_GATHERED_BY_SKINNING_D38CD_DESCRIPTION = createLocalizationString({
+	readable = "The following items can be gathered by skinning creatures out in the world. Note that a...",
+	constant = "THE_FOLLOWING_ITEMS_CAN_BE_GATHERED_BY_SKINNING_D38CD_DESCRIPTION",
+	export = true,
+	text = {
+		en = "The following items can be gathered by skinning creatures out in the world.\n\nNote that although Light-/Medium-/Heavy-/Thick-/Rugged Leather is most common to get from skinning, which one you get is depending on two factors:\n\n* Your skill level in Skinning\n\n*The historic level bracket of the creature.\n\nYou will never be able to obtain Heavy Leather from skinning in Dun Morogh, and if you get Light Leather from skinning in Uldaman your skill level is way too low.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "以下物品可以通过对野外的生物剥皮来采集。\n\n请注意，虽然轻皮、中皮、重皮、厚皮和硬甲皮是剥皮最常见的产出，但具体获得哪一种取决于两个因素：\n\n* 你的剥皮技能等级\n\n*该生物的历史等级区间。\n\n在丹莫罗剥皮永远无法获得重皮，而如果你在奥达曼剥皮还获得轻皮，说明你的技能等级远远不够。",
+		-- TODO: tw = "",
+	},
+});
+local BLIZZARD_BEING_BLIZZARD_BLUE_DRAGONSCALE_IS_ONLY_OBTAINABLE_DESCRIPTION = createLocalizationString({
+	readable = "Blizzard being Blizzard, Blue Dragonscale is only obtainable from Chromaggus in Blackwi...",
+	constant = "BLIZZARD_BEING_BLIZZARD_BLUE_DRAGONSCALE_IS_ONLY_OBTAINABLE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Blizzard being Blizzard, Blue Dragonscale is only obtainable from Chromaggus in Blackwing Lair. All other sources are removed.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "暴雪还是那个暴雪，蓝龙鳞片现在只能从黑翼之巢的克洛玛古斯身上获得。其他所有来源都已移除。",
+		-- TODO: tw = "",
+	},
+});
+local CAN_BE_SKINNED_FROM_ELITE_CREATURES_OF_THE_DESCRIPTION = createLocalizationString({
+	readable = "Can be skinned from elite creatures of the Blue Dragonflight, though is a pain to farm...",
+	constant = "CAN_BE_SKINNED_FROM_ELITE_CREATURES_OF_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Can be skinned from elite creatures of the Blue Dragonflight, though is a pain to farm in regards to drop rate.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "可以从蓝龙军团的精英生物身上剥皮获得，不过掉率低得让人刷起来很痛苦。",
+		-- TODO: tw = "",
+	},
+});
+local CAN_BE_SKINNED_FROM_SCORPIDS_IN_SILITHUS_DESCRIPTION = createLocalizationString({
+	readable = "Can be skinned from scorpids in Silithus.",
+	constant = "CAN_BE_SKINNED_FROM_SCORPIDS_IN_SILITHUS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Can be skinned from scorpids in Silithus.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "可以从希利苏斯的蝎子身上剥皮获得。",
+		-- TODO: tw = "",
+	},
+});
+local CAN_BE_SKINNED_FROM_SCORPIDS_IN_THE_LEVEL_DESCRIPTION = createLocalizationString({
+	readable = "Can be skinned from scorpids in the level bracket 50-60.",
+	constant = "CAN_BE_SKINNED_FROM_SCORPIDS_IN_THE_LEVEL_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Can be skinned from scorpids in the level bracket 50-60.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "可以从等级区间50-60的蝎子身上剥皮获得。",
+		-- TODO: tw = "",
+	},
+});
+local BLIZZARD_BEING_BLIZZARD_RED_DRAGONSCALE_IS_ONLY_OBTAINABLE_DESCRIPTION = createLocalizationString({
+	readable = "Blizzard being Blizzard, Red Dragonscale is only obtainable from Chromaggus in Blackwin...",
+	constant = "BLIZZARD_BEING_BLIZZARD_RED_DRAGONSCALE_IS_ONLY_OBTAINABLE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Blizzard being Blizzard, Red Dragonscale is only obtainable from Chromaggus in Blackwing Lair. All other sources are removed.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "暴雪还是那个暴雪，红龙鳞片现在只能从黑翼之巢的克洛玛古斯身上获得。其他所有来源都已移除。",
+		-- TODO: tw = "",
+	},
+});
+local CAN_BE_SKINNED_FROM_ELITE_CREATURES_OF_THE_617EF_DESCRIPTION = createLocalizationString({
+	readable = "Can be skinned from elite creatures of the Red Dragonflight around the world.",
+	constant = "CAN_BE_SKINNED_FROM_ELITE_CREATURES_OF_THE_617EF_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Can be skinned from elite creatures of the Red Dragonflight around the world.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "可以从世界各地的红龙军团精英生物身上剥皮获得。",
+		-- TODO: tw = "",
+	},
+});
+local REQUIRED_FOR_THE_LUCID_NIGHTMARE_RIDDLE_MOUNT_DESCRIPTION = createLocalizationString({
+	readable = "Required for the Lucid Nightmare riddle mount.",
+	constant = "REQUIRED_FOR_THE_LUCID_NIGHTMARE_RIDDLE_MOUNT_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Required for the |cff3399ffLucid Nightmare|r riddle mount.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "这是|cff3399ff清醒的梦魇|r谜题坐骑所需物品。",
+		-- TODO: tw = "",
+	},
+});
+
 root(ROOTS.Craftables, expansion(EXPANSION.CLASSIC, {
 	i(180055, {timeline = { ADDED_9_0_1 }}),	-- Relic of the Past I
 	i(180057, {timeline = { ADDED_9_0_1 }}),	-- Relic of the Past II
@@ -223,7 +604,7 @@ root(ROOTS.Craftables, expansion(EXPANSION.CLASSIC, {
 			applyclassicphase(PHASE_FOUR, i(19931, {	-- Gurubashi Mojo Madness
 				timeline = { REMOVED_4_0_3, ADDED_10_0_7 },
 				-- #if AFTER 10.0.7
-				description = "Has to be used near the 'Brazier of Madness' Toy to receive the 'Succumbed to Madness' Buff.",
+				description = HAS_TO_BE_USED_NEAR_THE_BRAZIER_OF_DESCRIPTION,
 				-- #endif
 			})),
 			i(3577),	-- Gold Bar
@@ -417,7 +798,7 @@ root(ROOTS.Craftables, expansion(EXPANSION.CLASSIC, {
 	prof(BLACKSMITHING, {
 		-- #if BEFORE TBC
 		prof(9788, {	-- Armorsmith
-			description = "These items can only be crafted by Blacksmiths who have completed the Art of the Armorsmith quest chain.",
+			description = [[~L.THESE_ITEMS_CAN_ONLY_BE_CRAFTED_BY_BLACKSMITHS_DESCRIPTION]],
 			groups = {
 				applyclassicphase(PHASE_FOUR_DARKIRON_RECIPES, i(20039)),	-- Dark Iron Boots
 				i(17014),	-- Dark Iron Bracers
@@ -447,10 +828,10 @@ root(ROOTS.Craftables, expansion(EXPANSION.CLASSIC, {
 			},
 		}),
 		prof(9787, {	-- Weaponsmith
-			description = "These items can only be crafted by Blacksmiths who have completed the Way of the Weaponsmith quest chain.",
+			description = [[~L.THESE_ITEMS_CAN_ONLY_BE_CRAFTED_BY_BLACKSMITHS_43C47_DESCRIPTION]],
 			groups = {
 				prof(17041, {	-- Master Axesmith
-					description = "These items can only be crafted by Master Axesmith specialized Weaponsmiths.",
+					description = [[~L.THESE_ITEMS_CAN_ONLY_BE_CRAFTED_BY_MASTER_DESCRIPTION]],
 					groups = {
 						i(12798),	-- Annihilator
 						i(12784),	-- Arcanite Reaper
@@ -460,7 +841,7 @@ root(ROOTS.Craftables, expansion(EXPANSION.CLASSIC, {
 					},
 				}),
 				prof(17040, {	-- Master Hammersmith
-					description = "These items can only be crafted by Master Hammersmith specialized Weaponsmiths.",
+					description = [[~L.THESE_ITEMS_CAN_ONLY_BE_CRAFTED_BY_MASTER_ECF70_DESCRIPTION]],
 					groups = {
 						applyclassicphase(PHASE_THREE_RECIPES, i(19170)),	-- Ebon Hand
 						i(12776, {	-- Enchanted Battlehammer
@@ -475,7 +856,7 @@ root(ROOTS.Craftables, expansion(EXPANSION.CLASSIC, {
 					},
 				}),
 				prof(17039, {	-- Master Swordsmith
-					description = "These items can only be crafted by Master Swordsmith specialized Weaponsmiths.",
+					description = [[~L.THESE_ITEMS_CAN_ONLY_BE_CRAFTED_BY_MASTER_10BB4_DESCRIPTION]],
 					groups = {
 						i(12790, {timeline = { REMOVED_6_0_2, ADDED_7_1_5 }}),	-- Arcanite Champion
 						applyclassicphase(PHASE_THREE_RECIPES, i(19168)),	-- Blackguard
@@ -487,7 +868,7 @@ root(ROOTS.Craftables, expansion(EXPANSION.CLASSIC, {
 					},
 				}),
 				n(WEAPONS, {
-					description = "These can be crafted by any Weaponsmith.",
+					description = [[~L.THESE_CAN_BE_CRAFTED_BY_ANY_WEAPONSMITH_DESCRIPTION]],
 					groups = {
 						applyclassicphase(PHASE_THREE_RECIPES, i(19166)),	-- Black Amnesty
 						applyclassicphase(PHASE_THREE_RECIPES, i(19167)),	-- Blackfury
@@ -597,7 +978,7 @@ root(ROOTS.Craftables, expansion(EXPANSION.CLASSIC, {
 				},
 				sharedData({
 					-- #if AFTER 10.1.5
-					description = "Icebellow Anvil can be found on the right side of the second room of the Military Quarter in Naxxramas."
+					description = ICEBELLOW_ANVIL_CAN_BE_FOUND_ON_THE_RIGHT_DESCRIPTION
 					-- #endif
 				}, {
 					applyclassicphase(PHASE_SIX, i(22671, {timeline = { ADDED_1_11_1, REMOVED_3_0_2, ADDED_10_1_5 }})),	-- Icebane Bracers
@@ -905,7 +1286,7 @@ root(ROOTS.Craftables, expansion(EXPANSION.CLASSIC, {
 		i(3220),	-- Blood Sausage
 		i(5525),	-- Boiled Clams
 		applyclassicphase(WRATH_PHASE_ONE, i(46691, {	-- Bread of the Dead [Day of the Dead]
-			description = "Ghostly Cooking Fire can be found near any graveyards with Day of the Dead-festivities.",
+			description = GHOSTLY_COOKING_FIRE_CAN_BE_FOUND_NEAR_ANY_DESCRIPTION,
 			timeline = { ADDED_3_2_2 },
 		})),
 		i(6290),	-- Brilliant Smallfish
@@ -1018,164 +1399,164 @@ root(ROOTS.Craftables, expansion(EXPANSION.CLASSIC, {
 			i(11176, {	-- Dream Dust (removed in retail)
 				timeline = { REMOVED_7_3_5 },
 				-- #if BEFORE WOD
-				description = "Obtained from disenchanting uncommon (green) quality garments, amulets and rings within the ilvl bracket 46-55.",
+				description = [[~L.OBTAINED_FROM_DISENCHANTING_UNCOMMON_GREEN_QUALITY_GARMENTS_AMUL_DESCRIPTION]],
 				-- #endif
 			}),
 			i(16204, {	-- Legion+: Light Illusion Dust / CLASSIC: Illusion Dust
 				-- #if AFTER 9.0.1
-				description = "Obtained from disenchanting uncommon (green) quality gear below max unscaled ilvl.",
+				description = OBTAINED_FROM_DISENCHANTING_UNCOMMON_GREEN_QUALITY_GEAR_BELOW_DESCRIPTION,
 				-- #elseif BEFORE WOD
-				description = "Obtained from disenchanting uncommon (green) quality garments, amulets and rings within the ilvl bracket 56-65.",
+				description = [[~L.OBTAINED_FROM_DISENCHANTING_UNCOMMON_GREEN_QUALITY_GARMENT_FCF3E_DESCRIPTION]],
 				-- #endif
 			}),
 			i(156930, {	-- Rich Illusion Dust
 				cost = { { "i", 16204, 3 } },	-- 3x Light Illusion Dust
 				timeline = { ADDED_7_3_5 },
 				-- #if AFTER 9.0.1
-				description = "Obtained from disenchanting uncommon (green) and rare (blue) qualities of vanilla gear.",
+				description = OBTAINED_FROM_DISENCHANTING_UNCOMMON_GREEN_AND_RARE_BLUE_DESCRIPTION,
 				-- #endif
 			}),
 			i(11083, {	-- Soul Dust (removed in retail)
 				timeline = { REMOVED_7_3_5 },
 				-- #if BEFORE WOD
-				description = "Obtained from disenchanting uncommon (green) quality garments, amulets, rings, shields and off-hand frills within the ilvl bracket 26-35.",
+				description = [[~L.OBTAINED_FROM_DISENCHANTING_UNCOMMON_GREEN_QUALITY_GARMENT_F5997_DESCRIPTION]],
 				-- #endif
 			}),
 			i(10940, {	-- Strange Dust
 				-- #if AFTER 9.0.1
-				description = "Obtained from disenchanting very low ilvl vanilla gear, or bought from enchanting suppliers.",
+				description = OBTAINED_FROM_DISENCHANTING_VERY_LOW_ILVL_VANILLA_GEAR_DESCRIPTION,
 				-- #elseif BEFORE WOD
-				description = "Obtained from disenchanting uncommon (green) quality garments, amulets, rings, shields and off-hand frills within the ilvl bracket 10-25.",
+				description = [[~L.OBTAINED_FROM_DISENCHANTING_UNCOMMON_GREEN_QUALITY_GARMENT_A836A_DESCRIPTION]],
 				-- #endif
 			}),
 			i(11137, {	-- Vision Dust (removed in retail)
 				timeline = { REMOVED_7_3_5 },
 				-- #if BEFORE WOD
-				description = "Obtained from disenchanting uncommon (green) quality garments, amulets, rings, shields and off-hand frills within the ilvl bracket 36-45.",
+				description = [[~L.OBTAINED_FROM_DISENCHANTING_UNCOMMON_GREEN_QUALITY_GARMENT_F0A61_DESCRIPTION]],
 				-- #endif
 			}),
 			-- Essences:
 			i(11082, {	-- Greater Astral Essence (removed in retail)
 				timeline = { REMOVED_7_3_5 },
 				-- #if BEFORE WOD
-				description = "Obtained from disenchanting uncommon (green) quality garments, amulets, rings, shields and off-hand frills within the ilvl bracket 26-30.",
+				description = [[~L.OBTAINED_FROM_DISENCHANTING_UNCOMMON_GREEN_QUALITY_GARMENT_3BB30_DESCRIPTION]],
 				-- #endif
 			}),
 			i(10998, {	-- Lesser Astral Essence (removed in retail)
 				timeline = { REMOVED_7_3_5 },
 				-- #if BEFORE WOD
-				description = "Obtained from disenchanting uncommon (green) quality garments, amulets, rings, shields and off-hand frills within the ilvl bracket 21-25.",
+				description = [[~L.OBTAINED_FROM_DISENCHANTING_UNCOMMON_GREEN_QUALITY_GARMENT_13221_DESCRIPTION]],
 				-- #endif
 			}),
 			i(16203, {	-- Greater Eternal Essence
 				cost = { { "i", 16202, 3 } },	-- 3x Lesser Eternal Essence
 				-- #if AFTER 9.0.1
-				description = "Obtained from disenchanting uncommon (green) and rare (blue) qualities of vanilla gear.",
+				description = OBTAINED_FROM_DISENCHANTING_UNCOMMON_GREEN_AND_RARE_BLUE_DESCRIPTION,
 				-- #elseif BEFORE WOD
-				description = "Obtained from disenchanting uncommon (green) quality weapons within the ilvl bracket 56-65, except shields and off-hand frills.",
+				description = [[~L.OBTAINED_FROM_DISENCHANTING_UNCOMMON_GREEN_QUALITY_WEAPONS_WITHI_DESCRIPTION]],
 				-- #endif
 			}),
 			i(16202, {	-- Lesser Eternal Essence
 				-- #if AFTER 9.0.1
-				description = "Obtained from disenchanting uncommon (green) and rare (blue) qualities of vanilla gear.",
+				description = OBTAINED_FROM_DISENCHANTING_UNCOMMON_GREEN_AND_RARE_BLUE_DESCRIPTION,
 				-- #elseif BEFORE WOD
-				description = "Obtained from disenchanting all uncommon (green) quality gear within the ilvl bracket 51-55.",
+				description = [[~L.OBTAINED_FROM_DISENCHANTING_ALL_UNCOMMON_GREEN_QUALITY_GEAR_DESCRIPTION]],
 				-- #endif
 			}),
 			i(10939, {	-- Greater Magic Essence
 				cost = { { "i", 10938, 3 } },	-- 3x Lesser Magic Essence
 				-- #if AFTER 9.0.1
-				description = "Obtained from disenchanting uncommon (green) and rare (blue) qualities of vanilla gear below max unscaled ilvl. You can also buy Lesser Magic Essences from enchanting suppliers and use them to create Greater Magic Essence.",
+				description = OBTAINED_FROM_DISENCHANTING_UNCOMMON_GREEN_AND_RARE_BLUE_4A168_DESCRIPTION,
 				-- #elseif BEFORE WOD
-				description = "Obtained from disenchanting uncommon (green) quality weapons within the ilvl bracket 16-30, except shields and off-hand frills.",
+				description = [[~L.OBTAINED_FROM_DISENCHANTING_UNCOMMON_GREEN_QUALITY_WEAPONS_F3832_DESCRIPTION]],
 				-- #endif
 			}),
 			i(10938, {	-- Lesser Magic Essence
 				-- #if AFTER 9.0.1
-				description = "Obtained from disenchanting uncommon (green) and rare (blue) qualities of vanilla gear below max unscaled ilvl. You can also buy these from enchanting suppliers.",
+				description = OBTAINED_FROM_DISENCHANTING_UNCOMMON_GREEN_AND_RARE_BLUE_00FE0_DESCRIPTION,
 				-- #elseif BEFORE WOD
-				description = "Obtained from disenchanting uncommon (green) quality weapons within the ilvl bracket 11-15, except shields and off-hand frills.",
+				description = [[~L.OBTAINED_FROM_DISENCHANTING_UNCOMMON_GREEN_QUALITY_WEAPONS_BD52E_DESCRIPTION]],
 				-- #endif
 			}),
 			i(11135, {	-- Greater Mystic Essence (removed in retail)
 				timeline = { REMOVED_7_3_5 },
 				-- #if BEFORE WOD
-				description = "Obtained from disenchanting all uncommon (green) quality gear within the ilvl bracket 36-40.",
+				description = [[~L.OBTAINED_FROM_DISENCHANTING_ALL_UNCOMMON_GREEN_QUALITY_GEA_4B1DE_DESCRIPTION]],
 				-- #endif
 			}),
 			i(11134, {	-- Lesser Mystic Essence (removed in retail)
 				timeline = { REMOVED_7_3_5 },
 				-- #if BEFORE WOD
-				description = "Obtained from disenchanting all uncommon (green) quality gear within the ilvl bracket 31-35.",
+				description = [[~L.OBTAINED_FROM_DISENCHANTING_ALL_UNCOMMON_GREEN_QUALITY_GEA_3C445_DESCRIPTION]],
 				-- #endif
 			}),
 			i(11175, {	-- Greater Nether Essence (removed in retail)
 				timeline = { REMOVED_7_3_5 },
 				-- #if BEFORE WOD
-				description = "Obtained from disenchanting all uncommon (green) quality gear within the ilvl bracket 46-50.",
+				description = [[~L.OBTAINED_FROM_DISENCHANTING_ALL_UNCOMMON_GREEN_QUALITY_GEA_DF2AB_DESCRIPTION]],
 				-- #endif
 			}),
 			i(11174, {	-- Lesser Nether Essence (removed in retail)
 				timeline = { REMOVED_7_3_5 },
 				-- #if BEFORE WOD
-				description = "Obtained from disenchanting all uncommon (green) quality gear within the ilvl bracket 41-45.",
+				description = [[~L.OBTAINED_FROM_DISENCHANTING_ALL_UNCOMMON_GREEN_QUALITY_GEA_2351B_DESCRIPTION]],
 				-- #endif
 			}),
 			-- Shards and crystals:
 			i(14344, {	-- Large Brilliant Shard
 				-- #if AFTER 9.0.1
-				description = "Obtained from disenchanting all rare (blue) and epic (purple) quality vanilla gear.",
+				description = OBTAINED_FROM_DISENCHANTING_ALL_RARE_BLUE_AND_EPIC_46E91_DESCRIPTION,
 				-- #elseif BEFORE WOD
-				description = "Obtained from disenchanting all rare (blue) quality gear within the ilvl bracket 56-71.",
+				description = [[~L.OBTAINED_FROM_DISENCHANTING_ALL_RARE_BLUE_QUALITY_GEAR_DESCRIPTION]],
 				-- #endif
 			}),
 			i(14343, {	-- Small Brilliant Shard
 				-- #if AFTER 9.0.1
-				description = "Obtained from disenchanting all rare (blue) and epic (purple) quality vanilla gear below max unscaled ilvl.",
+				description = OBTAINED_FROM_DISENCHANTING_ALL_RARE_BLUE_AND_EPIC_15425_DESCRIPTION,
 				-- #elseif BEFORE WOD
-				description = "Obtained from disenchanting all rare (blue) and epic (purple) quality gear within the ilvl bracket 51-55.",
+				description = [[~L.OBTAINED_FROM_DISENCHANTING_ALL_RARE_BLUE_AND_EPIC_DESCRIPTION]],
 				-- #endif
 			}),
 			i(11084, {	-- Large Glimmering Shard (removed in retail)
 				timeline = { REMOVED_7_3_5 },
 				-- #if BEFORE WOD
-				description = "Obtained from disenchanting all rare (blue) quality gear within the ilvl bracket 26-30.",
+				description = [[~L.OBTAINED_FROM_DISENCHANTING_ALL_RARE_BLUE_QUALITY_GEAR_774B7_DESCRIPTION]],
 				-- #endif
 			}),
 			i(10978, {	-- Small Glimmering Shard (removed in retail)
 				timeline = { REMOVED_7_3_5 },
 				-- #if BEFORE WOD
-				description = "Obtained from disenchanting all rare (blue) quality gear within the ilvl bracket 20-25.",
+				description = [[~L.OBTAINED_FROM_DISENCHANTING_ALL_RARE_BLUE_QUALITY_GEAR_F4E86_DESCRIPTION]],
 				-- #endif
 			}),
 			i(11139, {	-- Large Glowing Shard (removed in retail)
 				timeline = { REMOVED_7_3_5 },
 				-- #if BEFORE WOD
-				description = "Obtained from disenchanting all rare (blue) quality gear within the ilvl bracket 36-40.",
+				description = [[~L.OBTAINED_FROM_DISENCHANTING_ALL_RARE_BLUE_QUALITY_GEAR_9E666_DESCRIPTION]],
 				-- #endif
 			}),
 			i(11138, {	-- Small Glowing Shard (removed in retail)
 				timeline = { REMOVED_7_3_5 },
 				-- #if BEFORE WOD
-				description = "Obtained from disenchanting all rare (blue) quality gear within the ilvl bracket 31-35.",
+				description = [[~L.OBTAINED_FROM_DISENCHANTING_ALL_RARE_BLUE_QUALITY_GEAR_F2B23_DESCRIPTION]],
 				-- #endif
 			}),
 			applyclassicphase(PHASE_FIVE, i(20725, {	-- Nexus Crystal (removed in retail)
 				timeline = { REMOVED_7_3_5 },
 				-- #if BEFORE WOD
-				description = "Obtained from disenchanting all epic (purple) quality gear within the ilvl bracket 60-83.",
+				description = [[~L.OBTAINED_FROM_DISENCHANTING_ALL_EPIC_PURPLE_QUALITY_GEAR_DESCRIPTION]],
 				-- #endif
 			})),
 			i(11178, {	-- Large Radiant Shard (removed in retail)
 				timeline = { REMOVED_7_3_5 },
 				-- #if BEFORE WOD
-				description = "Obtained from disenchanting all rare (blue) and epic (purple) quality gear within the ilvl bracket 46-50.",
+				description = [[~L.OBTAINED_FROM_DISENCHANTING_ALL_RARE_BLUE_AND_EPIC_56860_DESCRIPTION]],
 				-- #endif
 			}),
 			i(11177, {	-- Small Radiant Shard (removed in retail)
 				timeline = { REMOVED_7_3_5 },
 				-- #if BEFORE WOD
-				description = "Obtained from disenchanting all rare (blue) and epic (purple) quality gear within the ilvl bracket 41-45.",
+				description = [[~L.OBTAINED_FROM_DISENCHANTING_ALL_RARE_BLUE_AND_EPIC_B172B_DESCRIPTION]],
 				-- #endif
 			}),
 		}),
@@ -1372,7 +1753,7 @@ root(ROOTS.Craftables, expansion(EXPANSION.CLASSIC, {
 	}),
 	prof(ENGINEERING, {
 		prof(GNOMISH_ENGINEERING, {
-			description = "These items can only be crafted by Engineers who have completed the Gnomish Engineering quest chain.",
+			description = [[~L.THESE_ITEMS_CAN_ONLY_BE_CRAFTED_BY_ENGINEERS_DESCRIPTION]],
 			groups = {
 				n(ARMOR, {
 					i(10545, {	-- Gnomish Goggles
@@ -1404,7 +1785,7 @@ root(ROOTS.Craftables, expansion(EXPANSION.CLASSIC, {
 				}),
 				filter(RECIPES, {
 					i(10713, {	-- Plans: Inlaid Mithril Cylinder (RECIPE!)
-						description = "This recipe is crafted by Gnomish Engineers and given to Blacksmiths to learn so that the Blacksmith can craft the item needed by the Engineer.\n\nIf you are missing this recipe, ask a Gnomish Engineer to craft it for you.",
+						description = [[~L.THIS_RECIPE_IS_CRAFTED_BY_GNOMISH_ENGINEERS_AND_DESCRIPTION]],
 					}),
 				}),
 				filter(TOYS, {
@@ -1418,7 +1799,7 @@ root(ROOTS.Craftables, expansion(EXPANSION.CLASSIC, {
 			},
 		}),
 		prof(GOBLIN_ENGINEERING, {
-			description = "These items can only be crafted by Engineers who have completed the Goblin Engineering quest chain.",
+			description = [[~L.THESE_ITEMS_CAN_ONLY_BE_CRAFTED_BY_ENGINEERS_196A1_DESCRIPTION]],
 			groups = {
 				-- #if BEFORE WRATH
 				filter(BATTLE_PETS, {
@@ -1449,7 +1830,7 @@ root(ROOTS.Craftables, expansion(EXPANSION.CLASSIC, {
 				}),
 				filter(RECIPES, {
 					i(10644, {	-- Recipe: Goblin Rocket Fuel (RECIPE!)
-						description = "This recipe is crafted by Goblin Engineers and given to Alchemists to learn so that the Alchemist can craft the item needed by the Engineer.\n\nIf you are missing this recipe, ask a Goblin Engineer to craft it for you.",
+						description = [[~L.THIS_RECIPE_IS_CRAFTED_BY_GOBLIN_ENGINEERS_AND_DESCRIPTION]],
 					}),
 				}),
 				filter(TOYS, {
@@ -1652,7 +2033,7 @@ root(ROOTS.Craftables, expansion(EXPANSION.CLASSIC, {
 	}),
 	-- #endif
 	prof(FISHING, {
-		description = "If you struggle to catch an open water fish in a given zone, try a different spot or a different body of water. There might be local variations of which fish you can reliably catch from a given spot.",
+		description = [[~L.IF_YOU_STRUGGLE_TO_CATCH_AN_OPEN_WATER_DESCRIPTION]],
 		groups = {
 			filter(ONE_HANDED_MACES, {
 				i(6360, {	-- Steelscale Crushfish
@@ -1669,7 +2050,7 @@ root(ROOTS.Craftables, expansion(EXPANSION.CLASSIC, {
 			}),
 			filter(FINGER_F, {
 				i(8350, {	-- The 1 Ring
-					description = "Interestingly enough, you can fish this out of the lava in Ironforge. I guess the gnomes failed their quest...",
+					description = [[~L.INTERESTINGLY_ENOUGH_YOU_CAN_FISH_THIS_OUT_OF_DESCRIPTION]],
 				}),
 			}),
 			filter(HELD_IN_OFF_HAND, sharedData({ collectible = false, }, {
@@ -1881,7 +2262,7 @@ root(ROOTS.Craftables, expansion(EXPANSION.CLASSIC, {
 			}),
 			filter(RECIPES, {
 				i(34109, {	-- Weather-Beaten Journal (RECIPE!)
-					description = "Can be fished from schools.",
+					description = [[~L.CAN_BE_FISHED_FROM_SCHOOLS_DESCRIPTION]],
 					timeline = { ADDED_2_3_0 },
 				}),
 			}),
@@ -2062,7 +2443,7 @@ root(ROOTS.Craftables, expansion(EXPANSION.CLASSIC, {
 				},
 			}),
 			i(13759, {	-- Raw Nightfin Snapper
-				description = "Can be caught in inland waters and waterways during night time: 18:00/6pm to 12:00/12pm server time.",
+				description = [[~L.CAN_BE_CAUGHT_IN_INLAND_WATERS_AND_WATERWAYS_DESCRIPTION]],
 				maps_disp = {
 					-- #if BEFORE 4.0.3
 					DEADWIND_PASS,
@@ -2156,7 +2537,7 @@ root(ROOTS.Craftables, expansion(EXPANSION.CLASSIC, {
 			-- i(13756),	-- Raw Summer Bass: Is properly sourced in 21 - Holidays/Seasonal Fish.lua.
 			i(13760, {	-- Raw Sunscale Salmon
 				maps_disp = { SILITHUS },
-				description = "Can be caught in inland waters and waterways during day time: 06:00/6am to 21:00/9pm server time.",
+				description = [[~L.CAN_BE_CAUGHT_IN_INLAND_WATERS_AND_WATERWAYS_0FD19_DESCRIPTION]],
 			}),
 			i(13889, {	-- Raw Whitescale Salmon
 				maps_disp = {
@@ -2191,7 +2572,7 @@ root(ROOTS.Craftables, expansion(EXPANSION.CLASSIC, {
 		},
 	}),
 	prof(HERBALISM, {
-		description = "It is beneficial to gather all herbs in the area even if you only need specific herbs because the node spawns are often connected.",
+		description = [[~L.IT_IS_BENEFICIAL_TO_GATHER_ALL_HERBS_IN_DESCRIPTION]],
 		groups = {
 			header(HEADERS.Spell, 2366, {	-- Herb Gathering
 				i(8836, {	-- Arthas' Tears
@@ -3121,7 +3502,7 @@ root(ROOTS.Craftables, expansion(EXPANSION.CLASSIC, {
 	prof(LEATHERWORKING, {
 		-- #if BEFORE TBC
 		prof(10656, {	-- Dragonscale Leatherworking
-			description = "These items can only be crafted by Leatherworkers who have completed the associated quest.",
+			description = [[~L.THESE_ITEMS_CAN_ONLY_BE_CRAFTED_BY_LEATHERWORKERS_DESCRIPTION]],
 			groups = {
 				i(16984),	-- Black Dragonscale Boots
 				i(15050),	-- Black Dragonscale Breastplate
@@ -3176,7 +3557,7 @@ root(ROOTS.Craftables, expansion(EXPANSION.CLASSIC, {
 			},
 		}),
 		prof(10658, {	-- Elemental Leatherworking
-			description = "These items can only be crafted by Leatherworkers who have completed the associated quest.",
+			description = [[~L.THESE_ITEMS_CAN_ONLY_BE_CRAFTED_BY_LEATHERWORKERS_DESCRIPTION]],
 			groups = {
 				i(8346),	-- Gauntlets of the Sea
 				i(8348),	-- Helm of Fire
@@ -3230,7 +3611,7 @@ root(ROOTS.Craftables, expansion(EXPANSION.CLASSIC, {
 			},
 		}),
 		prof(10660, {	-- Tribal Leatherworking
-			description = "These items can only be crafted by Leatherworkers who have completed the associated quest.",
+			description = [[~L.THESE_ITEMS_CAN_ONLY_BE_CRAFTED_BY_LEATHERWORKERS_DESCRIPTION]],
 			groups = {
 				i(15073),	-- Chimeric Boots
 				i(15074, {timeline = { REMOVED_4_0_3, ADDED_11_1_5 }}),	-- Chimeric Gloves
@@ -3566,7 +3947,7 @@ root(ROOTS.Craftables, expansion(EXPANSION.CLASSIC, {
 				applyclassicphase(PHASE_FOUR, i(20380, {	-- Dreamscale Breastplate
 					-- #if AFTER 4.0.3
 					-- #if BEFORE 10.1.5
-					description = "While this recipe is still available, the mats required to craft it are not.",
+					description = WHILE_THIS_RECIPE_IS_STILL_AVAILABLE_THE_MATS_DESCRIPTION,
 					-- #endif
 					-- #endif
 					timeline = { REMOVED_4_0_3, ADDED_10_1_5 },
@@ -3628,7 +4009,7 @@ root(ROOTS.Craftables, expansion(EXPANSION.CLASSIC, {
 		-- #endif
 	}),
 	prof(MINING, {
-		description = "Mining veins are usually found on uneven terrain and mountainsides as well as inside caves. It is beneficial to mine all veins in the area even if you only need specific ore because the node spawns are often connected.",
+		description = [[~L.MINING_VEINS_ARE_USUALLY_FOUND_ON_UNEVEN_TERRAIN_DESCRIPTION]],
 		groups = {
 			spell(2575, {	-- Mining
 				groups = appendAllGroups(
@@ -3660,7 +4041,7 @@ root(ROOTS.Craftables, expansion(EXPANSION.CLASSIC, {
 							-- #if AFTER WOD
 							cost = { { "i", 108294, 10 } },	-- 10x Silver Ore Nugget
 							-- #endif
-							description = "Silver Veins is a rare spawn in place of Tin Veins and Iron Deposits.",
+							description = [[~L.SILVER_VEINS_IS_A_RARE_SPAWN_IN_PLACE_DESCRIPTION]],
 						}),
 						i(108294, { timeline = { ADDED_6_0_2 } }),	-- Silver Ore Nugget
 						applyclassicphase(PHASE_FIVE, i(22202)),	-- Small Obsidian Shard
@@ -3690,7 +4071,7 @@ root(ROOTS.Craftables, expansion(EXPANSION.CLASSIC, {
 							-- #if AFTER WOD
 							cost = { { "i", 108299, 10 } },	-- 10x Truesilver Ore Nugget
 							-- #endif
-							description = "Truesilver Deposits is a rare spawn in place of Mithril Deposits and Thorium Veins.",
+							description = [[~L.TRUESILVER_DEPOSITS_IS_A_RARE_SPAWN_IN_PLACE_DESCRIPTION]],
 						}),
 						i(108299, { timeline = { ADDED_6_0_2 } }),	-- Truesilver Ore Nugget
 						-- ____________________________________________
@@ -3715,9 +4096,9 @@ root(ROOTS.Craftables, expansion(EXPANSION.CLASSIC, {
 						-- Misc:
 						i(12363, {	-- Arcane Crystal
 							-- #if AFTER TBC
-							description = "Arcane Crystal is most reliably obtainable from mining veins, although the droprate is low. |CFFFF0000You cannot get it from prospecting.|r",
+							description = ARCANE_CRYSTAL_IS_MOST_RELIABLY_OBTAINABLE_FROM_MINING_3425A_DESCRIPTION,
 							-- #else
-							description = "Arcane Crystal is most reliably obtainable from mining veins, although the droprate is low.",
+							description = [[~L.ARCANE_CRYSTAL_IS_MOST_RELIABLY_OBTAINABLE_FROM_MINING_E9CAA_DESCRIPTION]],
 							-- #endif
 							providers = {
 								-- #if BEFORE CATA
@@ -3727,11 +4108,11 @@ root(ROOTS.Craftables, expansion(EXPANSION.CLASSIC, {
 							},
 						}),
 						i(9262, {	-- Black Vitriol
-							description = "This gem is most reliably obtained from mining veins, although the droprate is 1%.",
+							description = [[~L.THIS_GEM_IS_MOST_RELIABLY_OBTAINED_FROM_MINING_DESCRIPTION]],
 						}),
 						i(11382),	-- Blood of the Mountain
 						i(8150, {	-- Deeprock Salt
-							description = "Can drop from any highlevel earth elemental and construct creatures, and miners can get additional yield from mining the corpse.",
+							description = [[~L.CAN_DROP_FROM_ANY_HIGHLEVEL_EARTH_ELEMENTAL_AND_DESCRIPTION]],
 						}),
 						applyclassicphase(PHASE_FOUR, i(19774, {	-- Souldarite
 							timeline = { REMOVED_4_0_3 }
@@ -3742,9 +4123,9 @@ root(ROOTS.Craftables, expansion(EXPANSION.CLASSIC, {
 					-- Note: The gems are linked to respective ores with provider for prospecting in JEWELCRAFTING > Prospecting.
 					sharedData({
 						-- #if AFTER TBC
-						description = "This gem is most reliably obtained from prospecting ores with Jewelcrafting. You can also obtain it from mining veins, although the droprate is low.",
+						description = THIS_GEM_IS_MOST_RELIABLY_OBTAINED_FROM_PROSPECTING_DESCRIPTION,
 						-- #else
-						description = "This gem is most reliably obtained from mining veins, although the droprate is low.",
+						description = [[~L.THIS_GEM_IS_MOST_RELIABLY_OBTAINED_FROM_MINING_B0CCF_DESCRIPTION]],
 						-- #endif
 					}, {
 						i(7909),	-- Aquamarine
@@ -3787,7 +4168,7 @@ root(ROOTS.Craftables, expansion(EXPANSION.CLASSIC, {
 				i(2841),	-- Bronze Bar
 				i(2840),	-- Copper Bar
 				i(11371, {	-- Dark Iron Bar
-					description = "Learning how to melt Dark Iron Ore from Gloom'rel costs 2 Star Ruby, 20 Gold Bars, and 10 Truesilver Bars.\n\nThe Black Forge can be found in Blackrock Depths, just past the Summoner's Tomb. Head right into The Molten Bridge, and the forge will be on the left side.\nThe Black Anvil can be found by Lord Incendius in the same dungeon.",
+					description = [[~L.LEARNING_HOW_TO_MELT_DARK_IRON_ORE_FROM_DESCRIPTION]],
 				}),
 				applyclassicphase(PHASE_THREE, i(17771)),	-- Enchanted / Elementium Bar
 				-- #if AFTER 3.3.0
@@ -3831,9 +4212,9 @@ root(ROOTS.Craftables, expansion(EXPANSION.CLASSIC, {
 	})),
 	prof(SKINNING, {
 		-- #if NOT ANYCLASSIC
-		description = "The following items can be gathered by skinning creatures out in the world.\n\nNote that although Light-/Medium-/Heavy-/Thick-/Rugged Leather is most common to get from skinning, which one you get is depending on two factors:\n\n* Your skill level in Skinning\n\n*The historic level bracket of the creature.\n\nYou will never be able to obtain Heavy Leather from skinning in Dun Morogh, and if you get Light Leather from skinning in Uldaman your skill level is way too low.",
+		description = THE_FOLLOWING_ITEMS_CAN_BE_GATHERED_BY_SKINNING_D38CD_DESCRIPTION,
 		-- #else
-		description = "The following items can be gathered by skinning creatures out in the world.",
+		description = [[~L.THE_FOLLOWING_ITEMS_CAN_BE_GATHERED_BY_SKINNING_DESCRIPTION]],
 		-- #endif
 		groups = {
 			spell(8613, {	-- Skinning
@@ -3892,7 +4273,7 @@ root(ROOTS.Craftables, expansion(EXPANSION.CLASSIC, {
 				}),
 				-- Base hides:
 				i(4235, {	-- Heavy Hide
-					description = "Is a rare drop in place of Heavy Leather.",
+					description = [[~L.IS_A_RARE_DROP_IN_PLACE_OF_HEAVY_DESCRIPTION]],
 					maps_disp = {
 						DUSTWALLOW_MARSH,
 						TANARIS,
@@ -3903,7 +4284,7 @@ root(ROOTS.Craftables, expansion(EXPANSION.CLASSIC, {
 					},
 					}),
 				i(783, {	-- Light Hide
-					description = "Is a rare drop in place of Light Leather.",
+					description = [[~L.IS_A_RARE_DROP_IN_PLACE_OF_LIGHT_DESCRIPTION]],
 					maps_disp = {
 						DARKSHORE,
 						LOCH_MODAN,
@@ -3916,20 +4297,20 @@ root(ROOTS.Craftables, expansion(EXPANSION.CLASSIC, {
 					},
 				}),
 				i(4232, {	-- Medium Hide
-					description = "Is a rare drop in place of Medium Leather.",
+					description = [[~L.IS_A_RARE_DROP_IN_PLACE_OF_MEDIUM_DESCRIPTION]],
 					maps_disp = {
 						ARATHI_HIGHLANDS,
 						STONETALON_MOUNTAINS,
 					},
 				}),
 				i(8171, {	-- Rugged Hide
-					description = "Is a rare drop in place of Rugged Leather.",
+					description = [[~L.IS_A_RARE_DROP_IN_PLACE_OF_RUGGED_DESCRIPTION]],
 					maps_disp = {
 						BLASTED_LANDS,
 					},
 				}),
 				i(8169, {	-- Thick Hide
-					description = "Is a rare drop in place of Thick Leather.",
+					description = [[~L.IS_A_RARE_DROP_IN_PLACE_OF_THICK_DESCRIPTION]],
 					maps_disp = {
 						BADLANDS,
 						FELWOOD,
@@ -4021,7 +4402,7 @@ root(ROOTS.Craftables, expansion(EXPANSION.CLASSIC, {
 				i(15415, {	-- Blue Dragonscale
 					-- #if AFTER WOD
 					cr = 14020,	-- Chromaggus
-					description = "Blizzard being Blizzard, Blue Dragonscale is only obtainable from Chromaggus in Blackwing Lair. All other sources are removed.",
+					description = BLIZZARD_BEING_BLIZZARD_BLUE_DRAGONSCALE_IS_ONLY_OBTAINABLE_DESCRIPTION,
 					maps_disp = { BLACKWING_LAIR },
 					-- #elseif AFTER CATA
 					crs = {
@@ -4032,7 +4413,7 @@ root(ROOTS.Craftables, expansion(EXPANSION.CLASSIC, {
 					},
 					maps_disp = { BLACKROCK_SPIRE },
 					-- #else
-					description = "Can be skinned from elite creatures of the Blue Dragonflight, though is a pain to farm in regards to drop rate.",
+					description = CAN_BE_SKINNED_FROM_ELITE_CREATURES_OF_THE_DESCRIPTION,
 					coords = {
 						{ 57.2, 65.9, WINTERSPRING },	-- Mazthoril
 						{ 38.0, 75.0, AZSHARA },	-- Lake Mennar
@@ -4045,10 +4426,10 @@ root(ROOTS.Craftables, expansion(EXPANSION.CLASSIC, {
 				}),
 				i(15408, {	-- Heavy Scorpid Scale
 					-- #if AFTER 4.0.3
-					description = "Can be skinned from scorpids in Silithus.",
+					description = CAN_BE_SKINNED_FROM_SCORPIDS_IN_SILITHUS_DESCRIPTION,
 					maps_disp = { SILITHUS },
 					-- #else
-					description = "Can be skinned from scorpids in the level bracket 50-60.",
+					description = CAN_BE_SKINNED_FROM_SCORPIDS_IN_THE_LEVEL_DESCRIPTION,
 					maps_disp = {
 						BURNING_STEPPES,
 						SILITHUS
@@ -4058,7 +4439,7 @@ root(ROOTS.Craftables, expansion(EXPANSION.CLASSIC, {
 				i(15414, {	-- Red Dragonscale
 					-- #if AFTER WOD
 					cr = 14020,	-- Chromaggus
-					description = "Blizzard being Blizzard, Red Dragonscale is only obtainable from Chromaggus in Blackwing Lair. All other sources are removed.",
+					description = BLIZZARD_BEING_BLIZZARD_RED_DRAGONSCALE_IS_ONLY_OBTAINABLE_DESCRIPTION,
 					maps_disp = { BLACKWING_LAIR },
 					-- #elseif AFTER CATA
 					crs = {
@@ -4069,7 +4450,7 @@ root(ROOTS.Craftables, expansion(EXPANSION.CLASSIC, {
 					},
 					maps_disp = { BLACKROCK_SPIRE },
 					-- #else
-					description = "Can be skinned from elite creatures of the Red Dragonflight around the world.",
+					description = CAN_BE_SKINNED_FROM_ELITE_CREATURES_OF_THE_617EF_DESCRIPTION,
 					coord = { 80.0, 48.0, WETLANDS },
 					-- #endif
 				}),
@@ -4294,7 +4675,7 @@ root(ROOTS.Craftables, expansion(EXPANSION.CLASSIC, {
 			i(10023),	-- Shadoweave Gloves
 			i(10025, {	-- Shadoweave Mask
 				-- #if AFTER 7.3.0
-				description = "Required for the |cff3399ffLucid Nightmare|r riddle mount.",
+				description = REQUIRED_FOR_THE_LUCID_NIGHTMARE_RIDDLE_MOUNT_DESCRIPTION,
 				-- #endif
 				timeline = { REMOVED_4_0_3, ADDED_7_3_0 },
 			}),

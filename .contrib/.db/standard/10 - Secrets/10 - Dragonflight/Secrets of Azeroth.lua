@@ -2,6 +2,494 @@
 --     S E C R E T S  M O D U L E       --
 --------------------------------------------
 
+-- Descriptions used by this file.
+local IN_UNDERWATER_CAVE_DESCRIPTION = createLocalizationString({
+	readable = "In underwater cave.",
+	constant = "IN_UNDERWATER_CAVE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "In underwater cave.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在水下洞穴中。",
+		-- TODO: tw = "",
+	},
+});
+local YOU_NEED_THREE_PEOPLE_TO_EACH_CHANNEL_THEIR_DESCRIPTION = createLocalizationString({
+	readable = "You need three people to each channel their 'Torch of Pyrreth' on each small crystal.",
+	constant = "YOU_NEED_THREE_PEOPLE_TO_EACH_CHANNEL_THEIR_DESCRIPTION",
+	export = true,
+	text = {
+		en = "You need three people to each channel their 'Torch of Pyrreth' on each small crystal.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "你需要三个人各自对着每块小水晶引导他们的“派利斯火炬”。",
+		-- TODO: tw = "",
+	},
+});
+local USE_YOUR_TORCH_OF_PYRRETH_NEAR_THE_SNOWMEN_DESCRIPTION = createLocalizationString({
+	readable = "Use your 'Torch of Pyrreth' near the snowmen.",
+	constant = "USE_YOUR_TORCH_OF_PYRRETH_NEAR_THE_SNOWMEN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Use your 'Torch of Pyrreth' near the snowmen.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在雪人附近使用你的“派利斯火炬”。",
+		-- TODO: tw = "",
+	},
+});
+local USE_YOUR_TORCH_OF_PYRRETH_ON_THE_RITUAL_DESCRIPTION = createLocalizationString({
+	readable = "Use your 'Torch of Pyrreth' on the ritual crystal.",
+	constant = "USE_YOUR_TORCH_OF_PYRRETH_ON_THE_RITUAL_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Use your 'Torch of Pyrreth' on the ritual crystal.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "对仪式水晶使用你的“派利斯火炬”。",
+		-- TODO: tw = "",
+	},
+});
+local ON_THE_ISLAND_FLOATING_IN_THE_AIR_DESCRIPTION = createLocalizationString({
+	readable = "On the island floating in the air.",
+	constant = "ON_THE_ISLAND_FLOATING_IN_THE_AIR_DESCRIPTION",
+	export = true,
+	text = {
+		en = "On the island floating in the air.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在漂浮于空中的岛屿上。",
+		-- TODO: tw = "",
+	},
+});
+local TALK_TO_THE_NPC_AT_THE_NORTHERN_WAYPOINT_DESCRIPTION = createLocalizationString({
+	readable = "Talk to the NPC at the northern waypoint to take a ride on the log. At the end, you wil...",
+	constant = "TALK_TO_THE_NPC_AT_THE_NORTHERN_WAYPOINT_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Talk to the NPC at the northern waypoint to take a ride on the log. At the end, you will receive the WHEE! buff which is required to see the Loose Dirt Mound.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "与北边路标处的非玩家角色交谈，然后乘上一段浮木。结束时，你会获得“耶！”增益效果，这是看到松散土堆所必需的。",
+		-- TODO: tw = "",
+	},
+});
+local TAKE_THE_LOG_RIDE_MUST_HAVE_WHEE_BUFF_DESCRIPTION = createLocalizationString({
+	readable = "Take the log ride, must have WHEE! buff for Loose Dirt Mound to be visible.",
+	constant = "TAKE_THE_LOG_RIDE_MUST_HAVE_WHEE_BUFF_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Take the log ride, must have WHEE! buff for Loose Dirt Mound to be visible.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "乘坐原木滑道，必须拥有“耶！”增益效果才能使松散土堆可见。",
+		-- TODO: tw = "",
+	},
+});
+local TALK_TO_KATHOS_AGAIN_TO_GET_A_MYSTERY_DESCRIPTION = createLocalizationString({
+	readable = "Talk to Kathos again to get a Mystery box & open it to receive a Golden Chalice. Delive...",
+	constant = "TALK_TO_KATHOS_AGAIN_TO_GET_A_MYSTERY_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Talk to Kathos again to get a Mystery box & open it to receive a Golden Chalice.\nDeliver the Chalice in the Bank in Valdrakken (58.88 54.09).\nYou can rightclick the quest to place all coordinates.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "再次与卡索斯交谈以获得神秘盒子，打开它即可获得黄金圣杯。\n将圣杯送到瓦德拉肯的银行（58.88 54.09）。\n你可以右键点击任务以标记所有坐标。",
+		-- TODO: tw = "",
+	},
+});
+local DELIVER_THE_TUSKARR_SPEAR_TO_ELDOR_POA_IN_DESCRIPTION = createLocalizationString({
+	readable = "Deliver the Tuskarr Spear to Eldor Poa in Azure Span (12.4 49.2). Deliver the newly rec...",
+	constant = "DELIVER_THE_TUSKARR_SPEAR_TO_ELDOR_POA_IN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Deliver the Tuskarr Spear to Eldor Poa in Azure Span (12.4 49.2).\nDeliver the newly received Shomko Spear to Elder Ko'nani in Dragonblight (48.0 74.8).\nFinally deliver the spear to the Statue in Borean Tundra (33.63 58.45).\nYou can rightclick the quest to place all coordinates.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "将海象人仪式长矛交给碧蓝林海的长老波雅（12.4 49.2）。\n将新获得的桑克的不屈之矛交给龙骨荒野的长者库纳尼（48.0 74.8）。\n最后将长矛交给北风苔原的雕像（33.63 58.45）。\n你可以右键点击任务以标记所有坐标。",
+		-- TODO: tw = "",
+	},
+});
+local SPAWNS_AFTER_USING_SPEAR_AT_STATUE_DESCRIPTION = createLocalizationString({
+	readable = "Spawns after using spear at statue",
+	constant = "SPAWNS_AFTER_USING_SPEAR_AT_STATUE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Spawns after using spear at statue",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在雕像处使用长矛后生成",
+		-- TODO: tw = "",
+	},
+});
+local USE_TOY_TO_ACCEPT_QUEST_FOLLOW_ARROWS_DESCRIPTION = createLocalizationString({
+	readable = "Use Toy to accept quest. Follow arrows.",
+	constant = "USE_TOY_TO_ACCEPT_QUEST_FOLLOW_ARROWS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Use Toy to accept quest. Follow arrows.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "使用玩具接受任务。跟随箭头。",
+		-- TODO: tw = "",
+	},
+});
+local USE_TORCH_OF_PYRRETH_VALDRAKKEN_DESCRIPTION = createLocalizationString({
+	readable = "Use Torch of Pyrreth @ 58.5, 23.6 Valdrakken.",
+	constant = "USE_TORCH_OF_PYRRETH_VALDRAKKEN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Use Torch of Pyrreth @ 58.5, 23.6 Valdrakken.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在瓦德拉肯 58.5, 23.6 处使用派利斯火炬。",
+		-- TODO: tw = "",
+	},
+});
+local USE_THE_IDOL_IT_POINTS_TOWARDS_OBJECTIVES_DESCRIPTION = createLocalizationString({
+	readable = "Use the Idol. It points towards objectives.",
+	constant = "USE_THE_IDOL_IT_POINTS_TOWARDS_OBJECTIVES_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Use the Idol. It points towards objectives.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "使用神像。它会指向目标方向。",
+		-- TODO: tw = "",
+	},
+});
+local MANY_LOCATIONS_EACH_LOCATION_RESPAWNS_AFTER_SECONDS_DESCRIPTION = createLocalizationString({
+	readable = "Many locations, each location respawns after ~60 seconds.",
+	constant = "MANY_LOCATIONS_EACH_LOCATION_RESPAWNS_AFTER_SECONDS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Many locations, each location respawns after ~60 seconds.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "有多个位置，每个位置约 60 秒后重新刷新。",
+		-- TODO: tw = "",
+	},
+});
+local VERY_TINY_ROCKS_MANY_LOCATIONS_USE_IDOL_OF_DESCRIPTION = createLocalizationString({
+	readable = "Very tiny rocks. Many locations. Use Idol of Ohn'ahra to find them.",
+	constant = "VERY_TINY_ROCKS_MANY_LOCATIONS_USE_IDOL_OF_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Very tiny rocks. Many locations. Use Idol of Ohn'ahra to find them.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "非常小的石头。位置很多。使用欧恩哈拉的神像寻找它们。",
+		-- TODO: tw = "",
+	},
+});
+local THERE_ARE_THREE_CLUES_INSIDE_THE_GUARDIANS_LIBRARY_DESCRIPTION = createLocalizationString({
+	readable = "There are three clues inside the Guardian's Library. Pull out your thinking cap to find...",
+	constant = "THERE_ARE_THREE_CLUES_INSIDE_THE_GUARDIANS_LIBRARY_DESCRIPTION",
+	export = true,
+	text = {
+		en = "There are three clues inside the Guardian's Library. Pull out your thinking cap to find all three and the final object.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "守卫者图书馆内有三条线索。拿出你的思考帽，找出全部三条线索以及最终物品。",
+		-- TODO: tw = "",
+	},
+});
+local QUEST_TAKES_PLACE_IN_OLD_KARAZHAN_RAID_DESCRIPTION = createLocalizationString({
+	readable = "Quest takes place in Old Karazhan Raid",
+	constant = "QUEST_TAKES_PLACE_IN_OLD_KARAZHAN_RAID_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Quest takes place in Old Karazhan Raid",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "任务发生在旧卡拉赞团队副本中。",
+		-- TODO: tw = "",
+	},
+});
+local USE_YOUR_IDOL_OF_OHNAHRA_TO_HELP_FIND_DESCRIPTION = createLocalizationString({
+	readable = "Use your Idol of Ohn'ahra to help find the pages. Quest begins automatically once all h...",
+	constant = "USE_YOUR_IDOL_OF_OHNAHRA_TO_HELP_FIND_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Use your Idol of Ohn'ahra to help find the pages.\n\nQuest begins automatically once all have been found.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "使用欧恩哈拉的神像帮助你找到书页。\n\n全部找到后任务会自动开始。",
+		-- TODO: tw = "",
+	},
+});
+local UNLOCK_THE_FIRST_LOCK_BY_USING_YOUR_TORCH_DESCRIPTION = createLocalizationString({
+	readable = "Unlock the first lock by using your torch at all 8 Tyrhold staute.",
+	constant = "UNLOCK_THE_FIRST_LOCK_BY_USING_YOUR_TORCH_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Unlock the first lock by using your torch at all 8 Tyrhold staute.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在全部 8 座提尔要塞雕像处使用火炬以解锁第一道锁。",
+		-- TODO: tw = "",
+	},
+});
+local USE_YOUR_IDOL_AT_EACH_RING_ROOM_LOCATION_DESCRIPTION = createLocalizationString({
+	readable = "Use your idol at each Ring/Room location to find Broken Urn's",
+	constant = "USE_YOUR_IDOL_AT_EACH_RING_ROOM_LOCATION_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Use your idol at each Ring/Room location to find Broken Urn's",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在每个圆环/房间的位置使用神像来寻找破碎的瓮。",
+		-- TODO: tw = "",
+	},
+});
+local ROOM_ON_RING_DESCRIPTION = createLocalizationString({
+	readable = "Room on Ring #1",
+	constant = "ROOM_ON_RING_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Room on Ring #1",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "第 1 环的房间",
+		-- TODO: tw = "",
+	},
+});
+local ROOM_ON_RING_91207_DESCRIPTION = createLocalizationString({
+	readable = "Room on Ring #3",
+	constant = "ROOM_ON_RING_91207_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Room on Ring #3",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "第 3 环的房间",
+		-- TODO: tw = "",
+	},
+});
+local ROOM_ON_RING_403AF_DESCRIPTION = createLocalizationString({
+	readable = "Room on Ring #5",
+	constant = "ROOM_ON_RING_403AF_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Room on Ring #5",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "第 5 环的房间",
+		-- TODO: tw = "",
+	},
+});
+local REQUIRES_PEOPLE_WITH_TORCH_OF_PYRRETH_TO_SUMMON_DESCRIPTION = createLocalizationString({
+	readable = "Requires 3 people with Torch of Pyrreth to summon.",
+	constant = "REQUIRES_PEOPLE_WITH_TORCH_OF_PYRRETH_TO_SUMMON_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Requires 3 people with Torch of Pyrreth to summon.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "需要 3 名拥有派利斯火炬的玩家才能召唤。",
+		-- TODO: tw = "",
+	},
+});
+local TAKES_PEOPLE_SOMEONE_TO_CONTROL_THE_WATER_ELEMENTAL_DESCRIPTION = createLocalizationString({
+	readable = "Takes 4 people. Someone to control the Water Elemental, 3 people to Envelope",
+	constant = "TAKES_PEOPLE_SOMEONE_TO_CONTROL_THE_WATER_ELEMENTAL_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Takes 4 people. Someone to control the Water Elemental, 3 people to Envelope",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "需要 4 人。一人控制水元素，使用技能将另外 3 人依次包入水元素体内。",
+		-- TODO: tw = "",
+	},
+});
+local TAKE_OUT_THE_CANNONS_SO_YOU_CAN_LOOT_DESCRIPTION = createLocalizationString({
+	readable = "Take out the cannons so you can loot.",
+	constant = "TAKE_OUT_THE_CANNONS_SO_YOU_CAN_LOOT_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Take out the cannons so you can loot.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "处理掉火炮，这样你才能拾取战利品。",
+		-- TODO: tw = "",
+	},
+});
+local COMBINE_THE_FIRST_SECOND_AND_THIRD_BOOSTERS_NEAR_DESCRIPTION = createLocalizationString({
+	readable = "Combine the first, second, and third boosters near an Empowered Arcane Forge to reforge...",
+	constant = "COMBINE_THE_FIRST_SECOND_AND_THIRD_BOOSTERS_NEAR_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Combine the first, second, and third boosters near an Empowered\nArcane Forge to reforge and power Mimiron's Jumpjets.\n",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在强化的\n奥术熔炉附近组合第一、第二和第三个推进器，以重铸并为米米尔隆的跳跃喷射装置充能。\n",
+		-- TODO: tw = "",
+	},
+});
+
 local SECRETS_OF_AZEROTH_HEADER = createHeader({
 	readable = "Secrets of Azeroth",
 	constant = "SECRETS_OF_AZEROTH_HEADER",
@@ -51,7 +539,7 @@ end
 
 root(ROOTS.Secrets, expansion(EXPANSION.DF, {
 	n(SECRETS_OF_AZEROTH_HEADER, {
-		description = "***Using Debug Mode is recommended.***\n",
+		description = [[~L.USING_DEBUG_MODE_IS_RECOMMENDED_DESCRIPTION]],
 		timeline = { ADDED_10_1_5 },
 		groups = {
 			n(ACHIEVEMENTS, {
@@ -191,7 +679,7 @@ root(ROOTS.Secrets, expansion(EXPANSION.DF, {
 						{ 43.9, 37.4, THOUSAND_NEEDLES },	-- Cave Entrance
 						{ 42.7, 30.6, THOUSAND_NEEDLES },	-- Loose Dirt Mound
 					},
-					description = "In underwater cave.",
+					description = IN_UNDERWATER_CAVE_DESCRIPTION,
 				}),
 				o(405531, {	-- Loose Dirt Mound
 					questID = 77292,
@@ -201,7 +689,7 @@ root(ROOTS.Secrets, expansion(EXPANSION.DF, {
 					questID = 77290,
 					coord = { 26.2, 68.6, NETHERSTORM },
 					provider = { "i", 208092 },	-- Torch of Pyrreth
-					description = "You need three people to each channel their 'Torch of Pyrreth' on each small crystal.",
+					description = YOU_NEED_THREE_PEOPLE_TO_EACH_CHANNEL_THEIR_DESCRIPTION,
 				}),
 				o(405532, {	-- Loose Dirt Mound
 					questID = 77293,
@@ -211,7 +699,7 @@ root(ROOTS.Secrets, expansion(EXPANSION.DF, {
 					questID = 77296,
 					coord = { 25.2, 71.5, THE_AZURE_SPAN },
 					provider = { "i", 208092 },	-- Torch of Pyrreth
-					description = "Use your 'Torch of Pyrreth' near the snowmen.",
+					description = USE_YOUR_TORCH_OF_PYRRETH_NEAR_THE_SNOWMEN_DESCRIPTION,
 				}),
 				o(405533, {	-- Loose Dirt Mound
 					questID = 77294,
@@ -225,12 +713,12 @@ root(ROOTS.Secrets, expansion(EXPANSION.DF, {
 					questID = 77298,
 					coord = { 64.7, 55.4, BLASTED_LANDS },
 					provider = { "i", 208092 },	-- Torch of Pyrreth
-					description = "Use your 'Torch of Pyrreth' on the ritual crystal.",
+					description = USE_YOUR_TORCH_OF_PYRRETH_ON_THE_RITUAL_DESCRIPTION,
 				}),
 				o(405538, {	-- Loose Dirt Mound
 					questID = 77299,
 					coord = { 57.8, 26.3, NAGRAND },
-					description = "On the island floating in the air.",
+					description = ON_THE_ISLAND_FLOATING_IN_THE_AIR_DESCRIPTION,
 				}),
 				o(410181, {	-- Loose Dirt Mound
 					questID = 78208,
@@ -248,7 +736,7 @@ root(ROOTS.Secrets, expansion(EXPANSION.DF, {
 							{ 36.8, 35.6, GRIZZLY_HILLS },	-- Start of Log Ride
 							{ 20.2, 81.3, GRIZZLY_HILLS },	-- Loose Dirt Mound
 						},
-						description = "Talk to the NPC at the northern waypoint to take a ride on the log. At the end, you will receive the WHEE! buff which is required to see the Loose Dirt Mound.",
+						description = TALK_TO_THE_NPC_AT_THE_NORTHERN_WAYPOINT_DESCRIPTION,
 					},
 					hordeQuestData = {
 						objectID = 409835,
@@ -256,7 +744,7 @@ root(ROOTS.Secrets, expansion(EXPANSION.DF, {
 							{ 35.1, 34.7, GRIZZLY_HILLS },	-- Start of Log Ride
 							{ 10.9, 74.9, GRIZZLY_HILLS },	-- Loose Dirt Mound
 						},
-						description = "Take the log ride, must have WHEE! buff for Loose Dirt Mound to be visible.",
+						description = TAKE_THE_LOG_RIDE_MUST_HAVE_WHEE_BUFF_DESCRIPTION,
 					},
 				}),
 				o(405541, {	-- Loose Dirt Mound
@@ -288,7 +776,7 @@ root(ROOTS.Secrets, expansion(EXPANSION.DF, {
 					-- If someone figures this out, please adjust the quest
 				}),
 				q(77203, {	-- Preserving Rarities
-					description = "Talk to Kathos again to get a Mystery box & open it to receive a Golden Chalice.\nDeliver the Chalice in the Bank in Valdrakken (58.88 54.09).\nYou can rightclick the quest to place all coordinates.",
+					description = TALK_TO_KATHOS_AGAIN_TO_GET_A_MYSTERY_DESCRIPTION,
 					sourceQuests = { 77202 },	-- The Preservationists
 					qg = 206864,	-- Preservationist Kathos
 					coords = {
@@ -303,7 +791,7 @@ root(ROOTS.Secrets, expansion(EXPANSION.DF, {
 					},
 				}),
 				q(76735, {	-- Rise in Relic Theft
-					description = "Deliver the Tuskarr Spear to Eldor Poa in Azure Span (12.4 49.2).\nDeliver the newly received Shomko Spear to Elder Ko'nani in Dragonblight (48.0 74.8).\nFinally deliver the spear to the Statue in Borean Tundra (33.63 58.45).\nYou can rightclick the quest to place all coordinates.",
+					description = DELIVER_THE_TUSKARR_SPEAR_TO_ELDOR_POA_IN_DESCRIPTION,
 					sourceQuests = { 77203 },	-- Preserving Rarities
 					qg = 206864,	-- Preservationist Kathos
 					coords = {
@@ -326,7 +814,7 @@ root(ROOTS.Secrets, expansion(EXPANSION.DF, {
 							cost = { { "i", 207580, 1 } },	-- Shomko's Unyielding Spear
 						}),
 						n(208182, {	-- Crazed Looter
-							description = "Spawns after using spear at statue",
+							description = SPAWNS_AFTER_USING_SPEAR_AT_STATUE_DESCRIPTION,
 							coord = { 33.63, 58.45, BOREAN_TUNDRA },
 							groups = { i(207594) },	-- Looter's Purse
 						}),
@@ -400,7 +888,7 @@ root(ROOTS.Secrets, expansion(EXPANSION.DF, {
 				})),
 				OneTimeAccountLocked(77513,	-- The Tricked-Out Thinking Cap (Account-Wide Lock)
 				q(76504, {	-- The Tricked-Out Thinking Cap
-					description = "Use Toy to accept quest. Follow arrows.",
+					description = USE_TOY_TO_ACCEPT_QUEST_FOLLOW_ARROWS_DESCRIPTION,
 					sourceQuest = 77237,	-- Unfinished Thinking Cap
 					provider = { "n", 207697 },	-- Fangli Hoot
 					coords = {
@@ -483,7 +971,7 @@ root(ROOTS.Secrets, expansion(EXPANSION.DF, {
 				})),
 				OneTimeAccountLocked(77522,	-- The Torch of Pyrreth (Account-Wide Lock)
 				q(77263, {	-- The Torch of Pyrreth
-					description = "Use Torch of Pyrreth @ 58.5, 23.6 Valdrakken.",
+					description = USE_TORCH_OF_PYRRETH_VALDRAKKEN_DESCRIPTION,
 					sourceQuest = 77282,	-- Artifact Secured
 					qg = 206864,	-- Preservationist Kathos
 					coord = { 47.4, 48.1, VALDRAKKEN },
@@ -564,7 +1052,7 @@ root(ROOTS.Secrets, expansion(EXPANSION.DF, {
 				})),
 				OneTimeAccountLocked(77524,	-- Using the Idol (Account-Wide Lock)
 				q(76456, {	-- Using the Idol
-					description = "Use the Idol. It points towards objectives.",
+					description = USE_THE_IDOL_IT_POINTS_TOWARDS_OBJECTIVES_DESCRIPTION,
 					sourceQuest = 77304,	-- An Idol in Hand
 					qg = 206864,	-- Preservationist Kathos
 					coord = { 47.4, 48.1, VALDRAKKEN },
@@ -580,7 +1068,7 @@ root(ROOTS.Secrets, expansion(EXPANSION.DF, {
 						i(206948),	-- A Clue: The Shifting Sands (QI!)
 						-- These Time Lost Fragments spawn all over the Shifting Sands
 						o(404319, {	-- Time-Lost Fragment
-							description = "Many locations, each location respawns after ~60 seconds.",
+							description = MANY_LOCATIONS_EACH_LOCATION_RESPAWNS_AFTER_SECONDS_DESCRIPTION,
 							coords = {
 								{ 57.3, 82.1, THALDRASZUS },
 								{ 58.5, 78.4, THALDRASZUS },
@@ -631,7 +1119,7 @@ root(ROOTS.Secrets, expansion(EXPANSION.DF, {
 					groups = {
 						i(208829),	-- Titan Key Materials List (QI!)
 						o(407691, {	-- Dusty Red Pellets
-							description = "Very tiny rocks. Many locations. Use Idol of Ohn'ahra to find them.",
+							description = VERY_TINY_ROCKS_MANY_LOCATIONS_USE_IDOL_OF_DESCRIPTION,
 							coords = {
 								{ 47.6, 46.2, THE_WAKING_SHORES },
 								{ 47.9, 46.3, THE_WAKING_SHORES },
@@ -716,7 +1204,7 @@ root(ROOTS.Secrets, expansion(EXPANSION.DF, {
 							coord = { 43.3, 48.0, OHNAHRAN_PLAINS },
 						})),
 						o(408939, {	-- Banner Stand
-							description = "In cave.",
+							description = [[~L.IN_CAVE_DESCRIPTION]],
 							questID = 77578,
 							coord = { 42.6, 50.9, OHNAHRAN_PLAINS },
 							cost = { { "i", 209061, 1 } },	-- Ishtaar Rethon's Burial Banner
@@ -749,7 +1237,7 @@ root(ROOTS.Secrets, expansion(EXPANSION.DF, {
 							coord = { 47.2, 64.4, KARAZHAN },
 						}))),
 						o(408980, {	-- Tyr's Legacy
-							description = "There are three clues inside the Guardian's Library. Pull out your thinking cap to find all three and the final object.",
+							description = THERE_ARE_THREE_CLUES_INSIDE_THE_GUARDIANS_LIBRARY_DESCRIPTION,
 							coord = { 33.1, 50.9, KARAZHAN },
 							groups = { i(208889) },	-- Tyr's Legacy (QS!)
 						}),
@@ -757,7 +1245,7 @@ root(ROOTS.Secrets, expansion(EXPANSION.DF, {
 				}),
 				OneTimeAccountLocked(77579,	-- A Legacy of Secrets (Account-Wide Lock)
 				q(77908, {	-- A Legacy of Secrets
-					description = "Quest takes place in Old Karazhan Raid",
+					description = QUEST_TAKES_PLACE_IN_OLD_KARAZHAN_RAID_DESCRIPTION,
 					qs = 208889,	-- Tyr's Legacy (QS!)
 				})),
 
@@ -803,7 +1291,7 @@ root(ROOTS.Secrets, expansion(EXPANSION.DF, {
 				}),
 				OneTimeAccountLocked(77580,	-- A Complete Inventory (Account-Wide Lock)
 				q(77934, {	-- A Complete Inventory
-					description = "Use your Idol of Ohn'ahra to help find the pages.\n\nQuest begins automatically once all have been found.",
+					description = USE_YOUR_IDOL_OF_OHNAHRA_TO_HELP_FIND_DESCRIPTION,
 					sourceQuests = {
 						78053,	-- Auction House Bill of Sale
 						78054,	-- Void Storage Receipt
@@ -883,7 +1371,7 @@ root(ROOTS.Secrets, expansion(EXPANSION.DF, {
 						OneTimeAccountLocked(77308,	-- An Ominous Artifact (Account-Wide Lock)
 						hqt(77974, {
 							name = "First Lock",	-- not sure how else to name this trigger
-							description = "Unlock the first lock by using your torch at all 8 Tyrhold staute.",
+							description = UNLOCK_THE_FIRST_LOCK_BY_USING_YOUR_TORCH_DESCRIPTION,
 							groups = {
 								OneTimeAccountLocked(77308,	-- An Ominous Artifact (Account-Wide Lock)
 								hqt(77964, name(HEADERS.Item, 208092, {	-- Orb #1
@@ -934,42 +1422,42 @@ root(ROOTS.Secrets, expansion(EXPANSION.DF, {
 						OneTimeAccountLocked(77308,	-- An Ominous Artifact (Account-Wide Lock)
 						hqt(77973, {
 							name = "Third Lock",	-- not sure how else to name this trigger
-							description = "Use your idol at each Ring/Room location to find Broken Urn's",
+							description = USE_YOUR_IDOL_AT_EACH_RING_ROOM_LOCATION_DESCRIPTION,
 							groups = {
 								o(409212, {	-- Broken Urn #1
 									provider = { "i", 207730 },	-- Idol of Ohn'ahra
 									coord = { 59.8, 62.3, THALDRASZUS },
-									description = "Room on Ring #1",
+									description = ROOM_ON_RING_DESCRIPTION,
 									groups = { i(208971) },	-- Titan Cube Housing
 								}),
 								o(409211, {	-- Broken Urn #2
 									provider = { "i", 207730 },	-- Idol of Ohn'ahra
 									coord = { 59.9, 54.7, THALDRASZUS },
-									description = "Room on Ring #1",
+									description = ROOM_ON_RING_DESCRIPTION,
 									groups = { i(208970) },	-- Titan Energy Core
 								}),
 								o(409200, {	-- Broken Urn #3
 									provider = { "i", 207730 },	-- Idol of Ohn'ahra
 									coord = { 59.7, 54.9, THALDRASZUS },
-									description = "Room on Ring #3",
+									description = ROOM_ON_RING_91207_DESCRIPTION,
 									groups = { i(208960) },	-- Titan Focusing Crystal
 								}),
 								o(409214, {	-- Broken Urn #4
 									provider = { "i", 207730 },	-- Idol of Ohn'ahra
 									coord = { 59.7, 62.6, THALDRASZUS },
-									description = "Room on Ring #3",
+									description = ROOM_ON_RING_91207_DESCRIPTION,
 									groups = { i(208973) },	-- Large Titan Capacitor
 								}),
 								o(409209, {	-- Broken Urn #5
 									provider = { "i", 207730 },	-- Idol of Ohn'ahra
 									coord = { 62.0, 61.9, THALDRASZUS },
-									description = "Room on Ring #5",
+									description = ROOM_ON_RING_403AF_DESCRIPTION,
 									groups = { i(208967) },	-- Titan Block Key Fragment
 								}),
 								o(409208, {	-- Broken Urn #6
 									provider = { "i", 207730 },	-- Idol of Ohn'ahra
 									coord = { 61.6, 55.1, THALDRASZUS },
-									description = "Room on Ring #5",
+									description = ROOM_ON_RING_403AF_DESCRIPTION,
 									groups = { i(208966) },	-- Titan Block Key Fragment
 								}),
 								i(208969, {	-- Titan Energy Cube
@@ -1073,7 +1561,7 @@ root(ROOTS.Secrets, expansion(EXPANSION.DF, {
 					}),
 					-- leading clues https://www.wowhead.com/item=209781/second-booster-part#comments:id=5680742:reply=1637897
 					n(210398, {	-- Enigma Ward
-						description = "Requires 3 people with Torch of Pyrreth to summon.",
+						description = REQUIRES_PEOPLE_WITH_TORCH_OF_PYRRETH_TO_SUMMON_DESCRIPTION,
 						questID = 78098,
 						coord = { 58.9, 78.1, THE_CAPE_OF_STRANGLETHORN },
 						provider = { "i", 208092 },	-- Torch of Pyrreth
@@ -1081,18 +1569,18 @@ root(ROOTS.Secrets, expansion(EXPANSION.DF, {
 					}),
 					o(409914, {	-- Mimiron's Booster Part
 						questID = 78099,
-						description = "Takes 4 people. Someone to control the Water Elemental, 3 people to Envelope",
+						description = TAKES_PEOPLE_SOMEONE_TO_CONTROL_THE_WATER_ELEMENTAL_DESCRIPTION,
 						coord = { 50.2, 25.7, FELWOOD },
 						groups = { i(209781) },	-- Second Booster Part
 					}),
 					o(408860, {	-- Mimiron's Booster Part
 						questID = 78100,
-						description = "Take out the cannons so you can loot.",
+						description = TAKE_OUT_THE_CANNONS_SO_YOU_CAN_LOOT_DESCRIPTION,
 						coord = { 54.8, 52.1, BLASTED_LANDS },
 						groups = { i(209055) },	-- Third Booster Part
 					}),
 					i(210022, {	-- Mimiron's Jumpjets (MOUNT!)
-						description = "Combine the first, second, and third boosters near an Empowered\nArcane Forge to reforge and power Mimiron's Jumpjets.\n",
+						description = COMBINE_THE_FIRST_SECOND_AND_THIRD_BOOSTERS_NEAR_DESCRIPTION,
 						cost = {
 							{ "i", 208984, 1 },	-- First Booster Part
 							{ "i", 209781, 1 },	-- Second Booster Part

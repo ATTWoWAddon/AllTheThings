@@ -2,6 +2,44 @@
 --   D U N G E O N S  &  R A I D S  M O D U L E    --
 -----------------------------------------------------
 
+-- Descriptions used by this file.
+local JUST_EAST_OF_THE_RING_IN_BLACKROCK_DEPTHS_10A8E_DESCRIPTION = createLocalizationString({
+	readable = "Just east of the Ring in Blackrock Depths is a bridge that leads north over lava. As yo...",
+	constant = "JUST_EAST_OF_THE_RING_IN_BLACKROCK_DEPTHS_10A8E_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Just east of the Ring in Blackrock Depths is a bridge that leads north over lava.\n\nAs you get onto the bridge, look down and to the left; you'll see a friendly Dark Iron Dwarf below you on the base of a pillar. Clear the rest of the mobs ahead of you (Blazing Fireguards and a group of Shadowforge dwarves).\n\nMove to the left side of the bridge near a small brazier. Get onto the railing, hug the rock wall, and jump ahead onto the platform near the wall.\n\nMove to the end of the platform, hugging the wall, and move hard into the rock corner.\n\nTurn with your left shoulder to the wall and run carefully against the wall, until you just fall down into the exposed corner. Drop down onto the rock outcrop below. \n\nTurn left into a small room, where you'll encounter the Rugged Traveler.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在黑石深渊的秩序之环以东有一座桥，向北横跨熔岩。\n\n走上桥后，向左下方看，你会看到一个友好的黑铁矮人，站在下方一根柱子的底座上。先清掉前方其余的怪物（炽热火焰卫士和一群暗炉矮人）。\n\n走到桥左侧靠近一个小火盆处。爬上栏杆，贴着岩壁，向前跳到靠近墙壁的平台上。\n\n贴着墙走到平台尽头，然后用力挤进岩石角落。\n\n让左肩朝向墙壁，贴着墙小心奔跑，直到从缺口处掉进凹角里。落到下方的岩石凸起上。 \n\n向左转进入一个小房间，就会遇到风尘仆仆的旅人。",
+		-- TODO: tw = "",
+	},
+});
+local SPAWNS_AFTER_DEFEATING_HIGH_INTERROGATOR_GERSTAHN_HOUNDMASTER_GR_DESCRIPTION = createLocalizationString({
+	readable = "Spawns after defeating High Interrogator Gerstahn, Houndmaster Grebmar, Ring of Law in...",
+	constant = "SPAWNS_AFTER_DEFEATING_HIGH_INTERROGATOR_GERSTAHN_HOUNDMASTER_GR_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Spawns after defeating High Interrogator Gerstahn, Houndmaster Grebmar, Ring of Law in the Dark Iron Highway.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在击败高阶审问官格斯塔恩、驯犬者格雷布玛，并完成秩序之环后，会在黑铁大道生成。",
+		-- TODO: tw = "",
+	},
+});
+
 local DETENTION_BLOCK = createHeader({
 	readable = "Detention Block",
 	icon = 236718,
@@ -45,7 +83,7 @@ end]];
 instanceroot(228, {	-- Blackrock Depths
 	lore = "Once the capital city of the Dark Iron dwarves, this volcanic labyrinth now serves as the seat of power for Ragnaros the Firelord. Ragnaros has uncovered the secret to creating life from stone and plans to build an army of unstoppable golems to aid him in conquering the whole of Blackrock Mountain. Obsessed with defeating Nefarian and his draconic minions, Ragnaros will go to any extreme to achieve final victory.",
 	zoneTextAreaID = 1584,	-- Blackrock Depths
-	description = "The best route for a full clear is to enter Shadowforge City first time through the Dark Iron Highway. The Detention Block can be cleared whenever.",
+	description = [[~L.THE_BEST_ROUTE_FOR_A_FULL_CLEAR_IS_DESCRIPTION]],
 	mapID = BLACKROCK_DEPTHS,
 	coord = { 39.06, 18.12, BLACKROCK_MOUNTAIN_LEVEL3 },
 	maps = { BLACKROCK_DEPTHS_LEVEL2 },
@@ -78,7 +116,7 @@ instanceroot(228, {	-- Blackrock Depths
 				},
 			}),
 			q(4264, {	-- A Crumpled Up Note
-				description = "After completing the Abandoned Hope quest, kill trash until this item drops for you. If your group has not yet killed the Dark Keeper, they have a fairly high chance to drop this item as well.",
+				description = [[~L.AFTER_COMPLETING_THE_ABANDONED_HOPE_QUEST_KILL_TRASH_DESCRIPTION]],
 				sourceQuest = 4242,	-- Abandoned Hope
 				qs = 11446,	-- A Crumpled Up Note (QS!)
 				races = ALLIANCE_ONLY,
@@ -99,7 +137,7 @@ instanceroot(228, {	-- Blackrock Depths
 				},
 			}),
 			q(4022, {	-- A Taste of Flame (1/2) (A)
-				description = "If you completed the quest 'Trinkets...' in Searing Gorge, you can complete this quest immediately without having to fight the elite dragon by bringing the Black Dragonflight Molt with you.",
+				description = [[~L.IF_YOU_COMPLETED_THE_QUEST_TRINKETS_IN_SEARING_DESCRIPTION]],
 				sourceQuest = 3481,	-- Trinkets...
 				altQuests = { 4023 },	-- A Taste of Flame
 				qg = 9459,	-- Cyrus Therepentous
@@ -162,7 +200,7 @@ instanceroot(228, {	-- Blackrock Depths
 				lvl = 48,
 			}),
 			q(3801, {	-- Dark Iron Legacy (1/2)
-				description = "You must be a ghost in order to interact with this quest giver. He's in the middle of Blackrock Mountain on the floating island on top of his tomb.",
+				description = [[~L.YOU_MUST_BE_A_GHOST_IN_ORDER_TO_DESCRIPTION]],
 				qg = 8888,	-- Franclorn Forgewright
 				maps = { BLACKROCK_MOUNTAIN },
 				lvl = 48,
@@ -213,7 +251,7 @@ instanceroot(228, {	-- Blackrock Depths
 				},
 			}),
 			q(4182, {	-- Dragonkin Menace
-				description = "You should finish this full quest chain up to Marshal Windsor before joining a Blackrock Depths group.",
+				description = [[~L.YOU_SHOULD_FINISH_THIS_FULL_QUEST_CHAIN_UP_DESCRIPTION]],
 				qg = 9562,	-- Helendis Riverhorn
 				coord = { 85.8, 69.0, BURNING_STEPPES },
 				races = ALLIANCE_ONLY,
@@ -234,7 +272,7 @@ instanceroot(228, {	-- Blackrock Depths
 				},
 			}),
 			applyclassicphase(SOD_PHASE_THREE, q(82062, {	-- Ever After
-				description = "Just east of the Ring in Blackrock Depths is a bridge that leads north over lava.\n\nAs you get onto the bridge, look down and to the left; you'll see a friendly Dark Iron Dwarf below you on the base of a pillar. Clear the rest of the mobs ahead of you (Blazing Fireguards and a group of Shadowforge dwarves).\n\nMove to the left side of the bridge near a small brazier. Get onto the railing, hug the rock wall, and jump ahead onto the platform near the wall.\n\nMove to the end of the platform, hugging the wall, and move hard into the rock corner.\n\nTurn with your left shoulder to the wall and run carefully against the wall, until you just fall down into the exposed corner. Drop down onto the rock outcrop below. \n\nTurn left into a small room, where you'll encounter the Rugged Traveler.",
+				description = JUST_EAST_OF_THE_RING_IN_BLACKROCK_DEPTHS_10A8E_DESCRIPTION,
 				qg = 222530,	-- Rugged Traveler
 				lvl = 48,
 				groups = {
@@ -511,7 +549,7 @@ instanceroot(228, {	-- Blackrock Depths
 				lvl = 50,
 			}),
 			q(6501, {	-- The Dragon's Eye
-				description = "Go to Haleh in Winterspring. Use the blue rune on the ground inside the cave to reach her. Don't bother going to Dustwallow Marsh.",
+				description = [[~L.GO_TO_HALEH_IN_WINTERSPRING_USE_THE_BLUE_DESCRIPTION]],
 				sourceQuest = 6403,	-- The Great Masquerade
 				qg = 1748,	-- Highlord Bolvar Fordragon
 				qi = 16662,	-- Fragment of the Dragon's Eye
@@ -539,7 +577,7 @@ instanceroot(228, {	-- Blackrock Depths
 				},
 			}),
 			q(6403, {	-- The Great Masquerade
-				description = "This quest can be solo'd. Do NOT touch anything and let Bolvar take care of the dragons. They do heavy AOE, you will likely die unless you're in a raid group of 20+.",
+				description = [[~L.THIS_QUEST_CAN_BE_SOLOD_DO_NOT_TOUCH_DESCRIPTION]],
 				sourceQuest = 6402,	-- Stormwind Rendezvous
 				qg = 12580,	-- Reginald Windsor
 				coord = { 64.7, 76.8, STORMWIND_CITY },
@@ -718,7 +756,7 @@ instanceroot(228, {	-- Blackrock Depths
 				},
 			}),
 			q(4083, {	-- The Spectral Chalice
-				description = "If you are a miner with 230 skill, speak with Gloom'rel to have him summon the Spectral Chalice.\n\nAfter you deposit the required items, speak to Gloom'rel again to learn how to smelt Dark Iron Ore.",
+				description = [[~L.IF_YOU_ARE_A_MINER_WITH_SKILL_SPEAK_DESCRIPTION]],
 				provider = { "o", 164869 },	-- Spectral Chalice
 				requireSkill = MINING,
 				cr = 9037,	-- Gloom'rel
@@ -832,15 +870,15 @@ instanceroot(228, {	-- Blackrock Depths
 		}),
 		n(TREASURES, {
 			i(11614, {	-- Plans: Dark Iron Mail (RECIPE!)
-				description = "|cFFFFD700Plans: Dark Iron Mail|r can spawn in one of four spots.\n\n|cFFFFFFFFLocation 1:|r Located in the |cFFFFD700West Garrison|r. After going up the ramp from where |cFFFFD700General Angerforge|r is located on your left are some tables. It will be located in the back corner where the Fireguard Destroyer is and two tables in front of it. This table is close to the table that has vases on it that is near the keg.\n\n|cFFFFFFFFLocation 2:|r In |cFFFFD700Golem Lord Argelmach's|r room. When you walk into the room it will be in the back left corner where in between barrels. There will be two barrels to the left and one barrel to the right of it.\n\n|cFFFFFFFFLocation 3:|r In |cFFFFD700The Manufactory|r, on a bench.\n\n|cFFFFFFFFLocation 4:|r After leaving the room with |cFFFFD700Ambassador Flamelash|r you will cross a bridge that leads into the |cFFFFD700Mold Foundry|r. Once you enter the room you will continue straight until you see the ramp. Instead of going down the ramp you will jump off the ledge to the right of the ramp. After landing on the ground you will see the plans located here.",
+				description = [[~L.PLANS_DARK_IRON_MAIL_CAN_SPAWN_IN_ONE_DESCRIPTION]],
 				provider = { "o", 173232 },	-- Blacksmithing Plans
 			}),
 			i(11615, {	-- Plans: Dark Iron Shoulders (RECIPE!)
-				description = "|cFFFFD700Plans: Dark Iron Shoulders|r spawn in one of two spots.\n\n|cFFFFFFFFLocation 1:|r In |cFFFFD700General Angerforge's|r room. They are sitting on the bottom shelf next to the floating crystal.\n\n|cFFFFFFFFLocation 2:|r On the ground in the |cFFFFD700Detention Block|r. After passing Lexlort you will continue down into the room. When you come across the first split into two rooms you will enter the room on the left. They will be located on the seat behind the bench which is located next to the 3 red jugs.",
+				description = [[~L.PLANS_DARK_IRON_SHOULDERS_SPAWN_IN_ONE_OF_DESCRIPTION]],
 				provider = { "o", 173232 },	-- Blacksmithing Plans
 			}),
 			i(18235, {	-- Schematic: Field Repair Bot 74A (RECIPE!)
-				description = "On the floor next to Golem Lord Argelmach.",
+				description = [[~L.ON_THE_FLOOR_NEXT_TO_GOLEM_LORD_ARGELMACH_DESCRIPTION]],
 				provider = { "o", 179552 },	-- Schematic: Field Repair Bot 74A
 			}),
 		}),
@@ -848,7 +886,7 @@ instanceroot(228, {	-- Blackrock Depths
 			n(12944, bubbleDownClassicRep(FACTION_THORIUM_BROTHERHOOD, {	-- Lokhtos Darkbargainer <The Thorium Brotherhood>
 				{	-- Neutral
 					applyclassicphase(SOD_PHASE_FOUR, i(227730, {	-- Thorium Brotherhood Contract
-						description = "With a Sulfuron Ingot in your bags, speak with Lokhtos and click on the new chat option to obtain a Thorium Brotherhood Contract.",
+						description = [[~L.WITH_A_SULFURON_INGOT_IN_YOUR_BAGS_SPEAK_DESCRIPTION]],
 						timeline = { ADDED_1_15_3 },
 						cost = { { "i", 17203, 1 } },	-- Sulfuron Ingot
 						lvl = 60,
@@ -863,7 +901,7 @@ instanceroot(228, {	-- Blackrock Depths
 						timeline = { ADDED_1_15_3 },
 					})),
 					i(18628, {	-- Thorium Brotherhood Contract
-						description = "With a Sulfuron Ingot in your bags, speak with Lokhtos and click on the new chat option to obtain a Thorium Brotherhood Contract.",
+						description = [[~L.WITH_A_SULFURON_INGOT_IN_YOUR_BAGS_SPEAK_DESCRIPTION]],
 						timeline = { REMOVED_1_15_3 },
 						cost = { { "i", 17203, 1 } },	-- Sulfuron Ingot
 						lvl = 60,
@@ -1275,7 +1313,7 @@ instanceroot(228, {	-- Blackrock Depths
 				},
 			}),
 			e(372, {	-- Ring of Law
-				description = "Approaching the center of the ring will start an event, and the High Justice will appear and approach one of the gates and release three waves of non-elite enemies, followed by one of six possible mini-bosses.",
+				description = [[~L.APPROACHING_THE_CENTER_OF_THE_RING_WILL_START_DESCRIPTION]],
 				creatureID = 10096,	-- High Justice Grimstone
 				groups = {
 					n(9031, {	-- Anub'shiah
@@ -1366,7 +1404,7 @@ instanceroot(228, {	-- Blackrock Depths
 						}),
 					}),
 					applyclassicphase(PHASE_FIVE_TIER_ZERO_POINT_FIVE_SETS, n_conditional(16059, {	-- Theldren
-						description = "Requires Banner of Provocation (Dungeon Set 2 Questline) to summon this boss. Loot the grey chest on the grey grate after killing the mobs. You must use the banner before the non-elites are killed.\nSummon Location: Ring of Law.",
+						description = [[~L.REQUIRES_BANNER_OF_PROVOCATION_DUNGEON_SET_QUESTLINE_TO_DESCRIPTION]],
 						providers = {
 							{ "i", 21986 },	-- Banner of Provocation
 							{ "o", 181074 },	-- Arena Spoils
@@ -1387,7 +1425,7 @@ instanceroot(228, {	-- Blackrock Depths
 				},
 			}),
 			applyclassicphase(SOD_PHASE_THREE, n(223265, {	-- Delirious Ancient
-				description = "Spawns after defeating High Interrogator Gerstahn, Houndmaster Grebmar, Ring of Law in the Dark Iron Highway.",
+				description = SPAWNS_AFTER_DEFEATING_HIGH_INTERROGATOR_GERSTAHN_HOUNDMASTER_GR_DESCRIPTION,
 				cost = { { "i", 221418, 1 } },	-- Agamaggan's Roar
 				groups = {
 					i(221271),	-- Ace of Wilds
@@ -1472,11 +1510,11 @@ instanceroot(228, {	-- Blackrock Depths
 				applyclassicphase(PHASE_FIVE, i(22242)),	-- Verek's Leash
 			}),
 			n(9476, {	-- Watchman Doomgrip
-				description = "Watchman Doomgrip spawns once all twelve Relic Coffers have been opened using Relic Coffer Keys that can drop from any Dark Iron mob in the instance. Upon defeating all enemies, a hidden door beneath the Dark Coffer will open allowing access to the Secret Safe as well as the Heart of the Mountain.",
+				description = [[~L.WATCHMAN_DOOMGRIP_SPAWNS_ONCE_ALL_TWELVE_RELIC_COFFERS_DESCRIPTION]],
 				cost = { { "i", 11078, 12 } },	-- Relic Coffer Key
 				groups = {
 					o(160836, {	-- Relic Coffer
-						description = "Relic Coffer Keys can drop from any Dark Iron mob in the instance.",
+						description = [[~L.RELIC_COFFER_KEYS_CAN_DROP_FROM_ANY_DARK_DESCRIPTION]],
 						groups = {
 							i(11946),	-- Fire Opal Necklace
 							i(11945),	-- Dark Iron Ring
@@ -1487,13 +1525,13 @@ instanceroot(228, {	-- Blackrock Depths
 						},
 					}),
 					o(165554, {	-- Heart of the Mountain
-						description = "This spawns after defeating Watchman Doomgrip.",
+						description = [[~L.THIS_SPAWNS_AFTER_DEFEATING_WATCHMAN_DOOMGRIP_DESCRIPTION]],
 						groups = {
 							i(11309),	-- The Heart of the Mountain
 						},
 					}),
 					o(161495, {	-- Secret Safe
-						description = "This spawns after defeating Watchman Doomgrip.",
+						description = [[~L.THIS_SPAWNS_AFTER_DEFEATING_WATCHMAN_DOOMGRIP_DESCRIPTION]],
 						groups = {
 							applyclassicphase(PHASE_FIVE, i(22256)),	-- Mana Shaping Handwraps
 							applyclassicphase(PHASE_FIVE, i(22205)),	-- Black Steel Bindings
@@ -1504,7 +1542,7 @@ instanceroot(228, {	-- Blackrock Depths
 				},
 			}),
 			o(164820, {	-- Dark Keeper Nameplate
-				description = "Inspect the portrait in front of the coffer room. Opening it will tell you the name of the Dark Keeper you need and where he is located. Only one will spawn each reset.\n\n|cff3399ffDark Keepers:|r\n\n|cFFFFD700Dark Keeper Bethek|r spawns inside the vault room as soon as you open the portrait.\n\n|cFFFFD700Dark Keeper Ofgut|r is located in |cFFFFD700General Angerforge's|r room. When you come down the stairs and are looking straight at |cFFFFD700General Angerforge|r, you will see him located directly to the left near the crystal.\n\n|cFFFFD700Dark Keeper Pelver|r is located in |cFFFFD700The Domicile|r. For quicker access, you can take any of the mole machines and click |cFFFFD700Into the Domicile|r and he will be on top of it.\n\n|cFFFFD700Dark Keeper Uggel|r is quite a close walk; go outside the vault room and turn right to the last room. He is near the entrance where all the golems are.\n\n|cFFFFD700Dark Keeper Vorfalk|r is located at the |cFFFFD700Grim Guzzler|r. When you first enter the room after coming from the bridge, he will be located on your right side in the corner (in front of the band's playing spot).\n\n|cFFFFD700Dark Keeper Zimrel|r is located on the second floor of the |cFFFFD700Ring of Law|r. When entering this floor from the |cFFFFD700East Garrison|r (room with the Shadowforge Lock), you will go around to your right and he will be sitting in the middle of the seats.",
+				description = [[~L.INSPECT_THE_PORTRAIT_IN_FRONT_OF_THE_COFFER_DESCRIPTION]],
 				crs = {
 					9438,	-- Dark Keeper Bethek
 					9442,	-- Dark Keeper Ofgut
@@ -1577,7 +1615,7 @@ instanceroot(228, {	-- Blackrock Depths
 			e(380, {	-- Hurley Blackbreath
 				creatureID = 9537,
 				provider = { "o", 164911 },	-- Thunderbrew Lager Keg
-				description = "Break the 3 Thunderbrew Lager Kegs to start the encounter.",
+				description = [[~L.BREAK_THE_THUNDERBREW_LAGER_KEGS_TO_START_THE_DESCRIPTION]],
 				groups = {
 					i(11312),	-- Lost Thunderbrew Recipe
 					i(18044),	-- Hurley's Tankard
@@ -1588,7 +1626,7 @@ instanceroot(228, {	-- Blackrock Depths
 			}),
 			e(9543, {	-- Ribbly Screwspigot
 				creatureID = 9543,
-				description = "Speak to him to start the encounter.",
+				description = [[~L.SPEAK_TO_HIM_TO_START_THE_ENCOUNTER_DESCRIPTION]],
 				groups = {
 					i(11313),	-- Ribbly's Head
 					applyclassicphase(SOD_PHASE_FOUR, i(227901, {	-- Plans: Tempered Dark Iron Plate (RECIPE!)
@@ -1615,7 +1653,7 @@ instanceroot(228, {	-- Blackrock Depths
 			}),
 			e(381, {	-- Phalanx
 				creatureID = 9502,
-				description = "Private Rocknot must be sent into a drunken rage to aggro Phalanx.\nTo do that, give him 6 dark iron ale mugs, which can be bought from Plugger Spazzring.\nRocknot will break one of the kegs, it'll blow the door open and Phalanx will be angry.",
+				description = [[~L.PRIVATE_ROCKNOT_MUST_BE_SENT_INTO_A_DRUNKEN_DESCRIPTION]],
 				groups = {
 					i(11744),	-- Bloodfist
 					i(11743),	-- Rockfist
@@ -1735,7 +1773,7 @@ instanceroot(228, {	-- Blackrock Depths
 				},
 			}),
 			n(8929, {	-- Princess Moira Bronzebeard <Princess of Ironforge> / Thaurissan High Priest
-				description = "In order to be eligible for this loot, you need to have completed The Princess's Surprise or The Princess Saved?. Those quests were removed in 4.0.3, but characters who completed them before then still receive this loot.",
+				description = [[~L.IN_ORDER_TO_BE_ELIGIBLE_FOR_THIS_LOOT_708DE_DESCRIPTION]],
 				sourceQuests = {
 					4363,	-- The Princess's Surprise
 					4004,	-- The Princess Saved?

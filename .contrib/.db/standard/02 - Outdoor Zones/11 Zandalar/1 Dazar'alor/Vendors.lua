@@ -2,6 +2,152 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local RETURN_TO_CFFCC33FFGRIFTAH_AND_TRADE_HIM_THE_CFFFFD700COUNTERFEI_DESCRIPTION = createLocalizationString({
+	readable = "Return to |CFFCC33FFGriftah and trade him the |CFFFFD700Counterfeit Rastakhan Mask in e...",
+	constant = "RETURN_TO_CFFCC33FFGRIFTAH_AND_TRADE_HIM_THE_CFFFFD700COUNTERFEI_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Return to |CFFCC33FFGriftah|r and trade him the |CFFFFD700Counterfeit Rastakhan Mask|r in exchange for the toy |cFFFFFFFF(53.0, 89.9)|r.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "回到|CFFCC33FF格里夫塔|r处，把|CFFFFD700仿制的拉斯塔哈面具|r交给他，换取玩具|cFFFFFFFF(53.0, 89.9)|r。",
+		-- TODO: tw = "",
+	},
+});
+local VISIT_CFFCC33FFTRADER_NOG_AND_TRADE_THEM_THE_CFFFFD700CENTENNIAL_DESCRIPTION = createLocalizationString({
+	readable = "Visit |CFFCC33FFTrader Nog and trade them the |CFFFFD700Centennial Blossom for a |CFFFF...",
+	constant = "VISIT_CFFCC33FFTRADER_NOG_AND_TRADE_THEM_THE_CFFFFD700CENTENNIAL_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Visit |CFFCC33FFTrader Nog|r and trade them the |CFFFFD700Centennial Blossom|r for a |CFFFFD700Preserved Night Elf Head|r |cFFFFFFFF(57.1, 91.4)|r.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "拜访|CFFCC33FF商人诺格|r，把|CFFFFD700百年之花|r交给对方，换取|CFFFFD700保存的暗夜精灵头颅|r|cFFFFFFFF(57.1, 91.4)|r。",
+		-- TODO: tw = "",
+	},
+});
+local TO_GET_THIS_ITEM_YOU_HAVE_TO_JUMP_DESCRIPTION = createLocalizationString({
+	readable = "To get this item you have to jump through the following hoops: Step 1: Purchase a |CFFF...",
+	constant = "TO_GET_THIS_ITEM_YOU_HAVE_TO_JUMP_DESCRIPTION",
+	export = true,
+	text = {
+		en = "To get this item you have to jump through the following hoops:\n\n|cFFFFFFFFStep 1:|r Purchase a |CFFFFD700Sack of \"Discarded\" Hearthstones|r from |CFFCC33FFGriftah|r |cFFFFFFFF[Coords: 53.02, 89.93]|r.\n|cFFFFFFFFStep 2:|r Now visit |CFFCC33FFRakle the Wretched|r and trade him the |CFFFFD700Sack of \"Discarded\" Hearthstones|r to receive a |CFFFFD700Much-Too-Hot-Pepper|r |cFFFFFFFF[Coords: 34.77, 11.58]|r.\n|cFFFFFFFFStep 3:|r Visit |CFFCC33FFTrader Haw'li|r and trade them the |CFFFFD700Much-Too-Hot-Pepper|r for some |CFFFFD700Golden Seeds|r |cFFFFFFFF[Coords: 37.81, 14.72]|r.\n|cFFFFFFFFStep 4:|r Visit |CFFCC33FFGranda Watae|r and trade them the |CFFFFD700Golden Seeds|r for a |CFFFFD700Centennial Blossom|r |cFFFFFFFF[Coords: 42.16, 35.78]|r.\n|cFFFFFFFFStep 5:|r Visit |CFFCC33FFTrader Nog|r and trade them the |CFFFFD700Centennial Blossom|r for a |CFFFFD700Preserved Night Elf Head|r |cFFFFFFFF[Coords: 57.15, 91.47]|r.\n|cFFFFFFFFStep 6:|r Visit |CFFCC33FF\"Black Eye\" Zenru|r and trade them the |CFFFFD700Preserved Night Elf Head|r for a |CFFFFD700Counterfeit Rastakhan Mask|r |cFFFFFFFF[Coords: 53.77, 85.97]|r.\n|cFFFFFFFFStep 7:|r Return back to |CFFCC33FFGriftah|r and you will trade him the |CFFFFD700Counterfeit Rastakhan Mask|r in exchange for the toy |cFFFFFFFF[Coords: 53.02, 89.93]|r.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "要获得这件物品，你必须完成以下步骤：\n\n|cFFFFFFFF步骤 1：|r购买|CFFFFD700一袋“废弃的”炉石|r，可从|CFFCC33FF格里夫塔|r处购得|cFFFFFFFF[坐标：53.02, 89.93]|r。\n|cFFFFFFFF步骤 2：|r现在去拜访|CFFCC33FF卑劣的拉克尔|r，把|CFFFFD700一袋“废弃的”炉石|r交给他，换取|CFFFFD700辣得受不了的辣椒|r|cFFFFFFFF[坐标：34.77, 11.58]|r。\n|cFFFFFFFF步骤 3：|r拜访|CFFCC33FF商人哈乌利|r，用|CFFFFD700辣得受不了的辣椒|r换取一些|CFFFFD700金色种子|r|cFFFFFFFF[坐标：37.81, 14.72]|r。\n|cFFFFFFFF步骤 4：|r拜访|CFFCC33FF格兰达·瓦泰|r，用|CFFFFD700金色种子|r换取|CFFFFD700百年之花|r|cFFFFFFFF[坐标：42.16, 35.78]|r。\n|cFFFFFFFF步骤 5：|r拜访|CFFCC33FF商人诺格|r，用|CFFFFD700百年之花|r换取|CFFFFD700保存的暗夜精灵头颅|r|cFFFFFFFF[坐标：57.15, 91.47]|r。\n|cFFFFFFFF步骤 6：|r拜访|CFFCC33FF“黑眼”曾鲁|r，用|CFFFFD700保存的暗夜精灵头颅|r换取|CFFFFD700仿制的拉斯塔哈面具|r|cFFFFFFFF[坐标：53.77, 85.97]|r。\n|cFFFFFFFF步骤 7：|r回到|CFFCC33FF格里夫塔|r处，把|CFFFFD700仿制的拉斯塔哈面具|r交给他，换取玩具|cFFFFFFFF[坐标：53.02, 89.93]|r。",
+		-- TODO: tw = "",
+	},
+});
+local NOW_VISIT_CFFCC33FFRAKLE_THE_WRETCHED_AND_TRADE_HIM_DESCRIPTION = createLocalizationString({
+	readable = "Now visit |CFFCC33FFRakle the Wretched and trade him the |CFFFFD700Sack of \"Discarded\"...",
+	constant = "NOW_VISIT_CFFCC33FFRAKLE_THE_WRETCHED_AND_TRADE_HIM_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Now visit |CFFCC33FFRakle the Wretched|r and trade him the |CFFFFD700Sack of \"Discarded\" Hearthstones|r to receive a |CFFFFD700Much-Too-Hot-Pepper|r |cFFFFFFFF[Coords: 34.77, 11.58]|r.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "现在去拜访|CFFCC33FF卑劣的拉克尔|r，把|CFFFFD700一袋“废弃的”炉石|r交给他，即可获得|CFFFFD700辣得受不了的辣椒|r|cFFFFFFFF[坐标：34.77, 11.58]|r。",
+		-- TODO: tw = "",
+	},
+});
+local COMPLETE_THE_GET_HEKD_ACHIEVEMENT_FOR_THIS_ITEM_DESCRIPTION = createLocalizationString({
+	readable = "Complete the \"Get Hek'd\" achievement for this item to appear on the vendor.",
+	constant = "COMPLETE_THE_GET_HEKD_ACHIEVEMENT_FOR_THIS_ITEM_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Complete the \"Get Hek'd\" achievement for this item to appear on the vendor.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "完成“被赫克戏弄”成就，此物品才会出现在商人处。",
+		-- TODO: tw = "",
+	},
+});
+local VISIT_CFFCC33FFTRADER_HAWLI_AND_TRADE_THEM_THE_CFFFFD700MUCH_DESCRIPTION = createLocalizationString({
+	readable = "Visit |CFFCC33FFTrader Haw'li and trade them the |CFFFFD700Much-Too-Hot-Pepper for some...",
+	constant = "VISIT_CFFCC33FFTRADER_HAWLI_AND_TRADE_THEM_THE_CFFFFD700MUCH_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Visit |CFFCC33FFTrader Haw'li|r and trade them the |CFFFFD700Much-Too-Hot-Pepper|r for some |CFFFFD700Golden Seeds|r |cFFFFFFFF[Coords: 37.8, 14.7]|r.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "拜访|CFFCC33FF商人哈乌利|r，用|CFFFFD700辣得受不了的辣椒|r换取一些|CFFFFD700金色种子|r|cFFFFFFFF[坐标：37.8, 14.7]|r。",
+		-- TODO: tw = "",
+	},
+});
+local VISIT_CFFCC33FFGRANDA_WATAE_AND_TRADE_THEM_THE_CFFFFD700GOLDEN_DESCRIPTION = createLocalizationString({
+	readable = "Visit |CFFCC33FFGranda Watae and trade them the |CFFFFD700Golden Seeds for a |CFFFFD700...",
+	constant = "VISIT_CFFCC33FFGRANDA_WATAE_AND_TRADE_THEM_THE_CFFFFD700GOLDEN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Visit |CFFCC33FFGranda Watae|r and trade them the |CFFFFD700Golden Seeds|r for a |CFFFFD700Centennial Blossom|r |cFFFFFFFF[Coords: 42.16, 35.78].",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "拜访|CFFCC33FF格兰达·瓦泰|r，用|CFFFFD700金色种子|r换取|CFFFFD700百年之花|r|cFFFFFFFF[坐标：42.16, 35.78]。",
+		-- TODO: tw = "",
+	},
+});
+local VISIT_CFFCC33FF_BLACK_EYE_ZENRU_AND_TRADE_THEM_DESCRIPTION = createLocalizationString({
+	readable = "Visit |CFFCC33FF\"Black Eye\" Zenru and trade them the |CFFFFD700Preserved Night Elf Head...",
+	constant = "VISIT_CFFCC33FF_BLACK_EYE_ZENRU_AND_TRADE_THEM_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Visit |CFFCC33FF\"Black Eye\" Zenru|r and trade them the |CFFFFD700Preserved Night Elf Head|r for a |CFFFFD700Counterfeit Rastakhan Mask|r |cFFFFFFFF[Coords: 53.77, 85.97]|r.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "拜访|CFFCC33FF“黑眼”曾鲁|r，用|CFFFFD700保存的暗夜精灵头颅|r换取|CFFFFD700仿制的拉斯塔哈面具|r|cFFFFFFFF[坐标：53.77, 85.97]|r。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(ZANDALAR, timelineSelf({ timeline = { ADDED_8_0_1 } }, {
 	m(THE_GREAT_SEAL, {
 		n(VENDORS, {
@@ -47,8 +193,8 @@ maproot(ZANDALAR, timelineSelf({ timeline = { ADDED_8_0_1 } }, {
 				races = HORDE_ONLY,
 				groups = {
 					i(156659, {	-- Counterfeit Rastakhan Mask
-						description = "Return to |CFFCC33FFGriftah|r and trade him the |CFFFFD700Counterfeit Rastakhan Mask|r in exchange for the toy |cFFFFFFFF(53.0, 89.9)|r.",
-						groups = { i(156649) },	-- Zandalari Effigy Amulet (TOY!)
+						description = RETURN_TO_CFFCC33FFGRIFTAH_AND_TRADE_HIM_THE_CFFFFD700COUNTERFEI_DESCRIPTION,
+						groups = { i(156649) },	-- Zandalari Effigy Amulet (TOY!)	Note!! We don't mark the item as Horde since Alliance can actually use it
 					}),
 				},
 			}),
@@ -259,7 +405,7 @@ maproot(ZANDALAR, timelineSelf({ timeline = { ADDED_8_0_1 } }, {
 				races = HORDE_ONLY,
 				groups = {
 					i(156652, {	-- Centennial Blossom
-						description = "Visit |CFFCC33FFTrader Nog|r and trade them the |CFFFFD700Centennial Blossom|r for a |CFFFFD700Preserved Night Elf Head|r |cFFFFFFFF(57.1, 91.4)|r.",
+						description = VISIT_CFFCC33FFTRADER_NOG_AND_TRADE_THEM_THE_CFFFFD700CENTENNIAL_DESCRIPTION,
 						groups = {
 							i(156649),	-- Zandalari Effigy Amulet (TOY!)	Note!! We don't mark the item as Horde since Alliance can actually use it
 						},
@@ -281,10 +427,10 @@ maproot(ZANDALAR, timelineSelf({ timeline = { ADDED_8_0_1 } }, {
 					i(156646),	-- Bottled Azerite
 					i(156659, {	-- Counterfeit Rastakhan Mask
 						i(156649, {	-- Zandalari Effigy Amulet (TOY!)
-							description = "To get this item you have to jump through the following hoops:\n\n|cFFFFFFFFStep 1:|r Purchase a |CFFFFD700Sack of \"Discarded\" Hearthstones|r from |CFFCC33FFGriftah|r |cFFFFFFFF[Coords: 53.02, 89.93]|r.\n|cFFFFFFFFStep 2:|r Now visit |CFFCC33FFRakle the Wretched|r and trade him the |CFFFFD700Sack of \"Discarded\" Hearthstones|r to receive a |CFFFFD700Much-Too-Hot-Pepper|r |cFFFFFFFF[Coords: 34.77, 11.58]|r.\n|cFFFFFFFFStep 3:|r Visit |CFFCC33FFTrader Haw'li|r and trade them the |CFFFFD700Much-Too-Hot-Pepper|r for some |CFFFFD700Golden Seeds|r |cFFFFFFFF[Coords: 37.81, 14.72]|r.\n|cFFFFFFFFStep 4:|r Visit |CFFCC33FFGranda Watae|r and trade them the |CFFFFD700Golden Seeds|r for a |CFFFFD700Centennial Blossom|r |cFFFFFFFF[Coords: 42.16, 35.78]|r.\n|cFFFFFFFFStep 5:|r Visit |CFFCC33FFTrader Nog|r and trade them the |CFFFFD700Centennial Blossom|r for a |CFFFFD700Preserved Night Elf Head|r |cFFFFFFFF[Coords: 57.15, 91.47]|r.\n|cFFFFFFFFStep 6:|r Visit |CFFCC33FF\"Black Eye\" Zenru|r and trade them the |CFFFFD700Preserved Night Elf Head|r for a |CFFFFD700Counterfeit Rastakhan Mask|r |cFFFFFFFF[Coords: 53.77, 85.97]|r.\n|cFFFFFFFFStep 7:|r Return back to |CFFCC33FFGriftah|r and you will trade him the |CFFFFD700Counterfeit Rastakhan Mask|r in exchange for the toy |cFFFFFFFF[Coords: 53.02, 89.93]|r.",
+							description = TO_GET_THIS_ITEM_YOU_HAVE_TO_JUMP_DESCRIPTION,
 						}),
 						i(156647, {	-- Sack of "Discarded" Hearthstones
-							description = "Now visit |CFFCC33FFRakle the Wretched|r and trade him the |CFFFFD700Sack of \"Discarded\" Hearthstones|r to receive a |CFFFFD700Much-Too-Hot-Pepper|r |cFFFFFFFF[Coords: 34.77, 11.58]|r.",
+							description = NOW_VISIT_CFFCC33FFRAKLE_THE_WRETCHED_AND_TRADE_HIM_DESCRIPTION,
 						}),
 					}),
 					i(156642),	-- Rastakhan's Eternal Flame Totem
@@ -317,7 +463,7 @@ maproot(ZANDALAR, timelineSelf({ timeline = { ADDED_8_0_1 } }, {
 						cost = { { "i", POLISHED_PET_CHARM, 100 } },
 					}),
 					i(163504, {	-- Child of Jani (PET!)
-						description = "Complete the \"Get Hek'd\" achievement for this item to appear on the vendor.",
+						description = COMPLETE_THE_GET_HEKD_ACHIEVEMENT_FOR_THIS_ITEM_DESCRIPTION,
 						cost = { { "i", POLISHED_PET_CHARM, 100 } },
 					}),
 					i(163705, {	-- Imaginary Gun (TOY!)
@@ -496,7 +642,7 @@ maproot(ZANDALAR, timelineSelf({ timeline = { ADDED_8_0_1 } }, {
 				}),
 			}),
 			n(148080, {	-- Olly <Pet Smuggler>
-				description = "To unlock this vendor, win PvP pet battles until the mission \"A Shady Message\" spawns. Complete the mission, and you'll be able to purchase items from the vendor. It could take 1, 10, 100 or 1,000 PvP pet battles before it spawns.",
+				description = [[~L.TO_UNLOCK_THIS_VENDOR_WIN_PVP_PET_BATTLES_DESCRIPTION]],
 				coord = { 45.51, 86.45, DAZARALOR },
 				races = HORDE_ONLY,
 				groups = {
@@ -526,7 +672,7 @@ maproot(ZANDALAR, timelineSelf({ timeline = { ADDED_8_0_1 } }, {
 				groups = {
 					i(159959),	-- Nylon Thread
 					i(168029, {	-- Pattern: Synchronous Thread
-						description = "This recipe is for relearning the Synchronous Thread after you have completed the Tools of the Trade questline.",
+						description = [[~L.THIS_RECIPE_IS_FOR_RELEARNING_THE_SYNCHRONOUS_THREAD_DESCRIPTION]],
 						sourceQuests = {
 							53881,	-- Cut from the Same Cloth (A)
 							53962,	-- Cut from the Same Cloth (H)
@@ -625,7 +771,7 @@ maproot(ZANDALAR, timelineSelf({ timeline = { ADDED_8_0_1 } }, {
 				races = HORDE_ONLY,
 				groups = {
 					i(156650, {	-- Much-Too-Hot Pepper
-						description = "Visit |CFFCC33FFTrader Haw'li|r and trade them the |CFFFFD700Much-Too-Hot-Pepper|r for some |CFFFFD700Golden Seeds|r |cFFFFFFFF[Coords: 37.8, 14.7]|r.",
+						description = VISIT_CFFCC33FFTRADER_HAWLI_AND_TRADE_THEM_THE_CFFFFD700MUCH_DESCRIPTION,
 						groups = {
 							i(156649),	-- Zandalari Effigy Amulet (TOY!)	Note!! We don't mark the item as Horde since Alliance can actually use it
 						},
@@ -898,18 +1044,18 @@ maproot(ZANDALAR, timelineSelf({ timeline = { ADDED_8_0_1 } }, {
 				coord = { 53.9, 88.9, DAZARALOR },
 				groups = {
 					i(168623, {	-- Biconcavic Lens of the Focusing Iris (Rank 4)
-						description = "Requires completing the achievement |cffffff00Battle for Azeroth Keystone Master|r.\n",
+						description = [[~L.REQUIRES_COMPLETING_THE_ACHIEVEMENT_BATTLE_FOR_AZEROTH_KEYSTONE_DESCRIPTION]],
 						cost = { { "c", 1718, 800 } },	-- 800x Titan Residuum
 						u = REMOVED_FROM_GAME,
 					}),
 					i(168560, {	-- Fetish of the Gilded Catacombs (Rank 4)
-						description = "Requires completing the achievement |cffffff00Battle for Azeroth Keystone Master|r.\n",
+						description = [[~L.REQUIRES_COMPLETING_THE_ACHIEVEMENT_BATTLE_FOR_AZEROTH_KEYSTONE_DESCRIPTION]],
 						cost = { { "c", 1718, 800 } },	-- 800x Titan Residuum
 						classes = TANKS,
 						u = REMOVED_FROM_GAME,
 					}),
 					i(168927, {	-- Seed of Vibrant Blooms (Rank 4)
-						description = "Requires completing the achievement |cffffff00Battle for Azeroth Keystone Master|r.\n",
+						description = [[~L.REQUIRES_COMPLETING_THE_ACHIEVEMENT_BATTLE_FOR_AZEROTH_KEYSTONE_DESCRIPTION]],
 						cost = { { "c", 1718, 800 } },	-- 800x Titan Residuum
 						classes = HEALERS,
 						u = REMOVED_FROM_GAME,
@@ -1005,7 +1151,7 @@ maproot(ZANDALAR, timelineSelf({ timeline = { ADDED_8_0_1 } }, {
 				races = HORDE_ONLY,
 				groups = {
 					i(156651, {	-- Golden Seeds
-						description = "Visit |CFFCC33FFGranda Watae|r and trade them the |CFFFFD700Golden Seeds|r for a |CFFFFD700Centennial Blossom|r |cFFFFFFFF[Coords: 42.16, 35.78].",
+						description = VISIT_CFFCC33FFGRANDA_WATAE_AND_TRADE_THEM_THE_CFFFFD700GOLDEN_DESCRIPTION,
 						groups = {
 							i(156649),	-- Zandalari Effigy Amulet (TOY!)	Note!! We don't mark the item as Horde since Alliance can actually use it
 						},
@@ -1018,7 +1164,7 @@ maproot(ZANDALAR, timelineSelf({ timeline = { ADDED_8_0_1 } }, {
 				races = HORDE_ONLY,
 				groups = {
 					i(156655, {	-- Preserved Night Elf Head
-						description = "Visit |CFFCC33FF\"Black Eye\" Zenru|r and trade them the |CFFFFD700Preserved Night Elf Head|r for a |CFFFFD700Counterfeit Rastakhan Mask|r |cFFFFFFFF[Coords: 53.77, 85.97]|r.",
+						description = VISIT_CFFCC33FF_BLACK_EYE_ZENRU_AND_TRADE_THEM_DESCRIPTION,
 						groups = {
 							i(156649),	-- Zandalari Effigy Amulet (TOY!)	Note!! We don't mark the item as Horde since Alliance can actually use it
 						},

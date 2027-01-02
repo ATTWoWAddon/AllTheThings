@@ -2,6 +2,27 @@
 --  D U N G E O N S  &  R A I D S  M O D U L E    --
 -----------------------------------------------------
 -- Fights with several bosses: the client only knows the names of the bosses, so the name of the fight is a header.
+
+-- Descriptions used by this file.
+local PLAYERS_WHO_COMPLETED_THIS_QUEST_BEFORE_THE_DEC_DESCRIPTION = createLocalizationString({
+	readable = "Players who completed this quest before the Dec 15, 2026 hotfix can claim the Big Baubl...",
+	constant = "PLAYERS_WHO_COMPLETED_THIS_QUEST_BEFORE_THE_DEC_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Players who completed this quest before the Dec 15, 2026 hotfix can claim the Big Bauble Bag from Rix Xizzix <Lost and Found> in Booty Bay.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在 2026年12月15日 热修之前完成此任务的玩家，可以在藏宝海湾找力克希·希基克斯 <失物招领> 领取大饰物袋。",
+		-- TODO: tw = "",
+	},
+});
+
 local COUNCIL_OF_THORNS = createHeader({
 	readable = "Council of Thorns",
 	npcfill = true,
@@ -83,7 +104,7 @@ instanceroot(2981, {	-- Hyjal Summit
 			q(99602, {	-- The Wild King Must Die
 				sourceQuest = 99600,	-- The Darkness Below
 				qg = 278025,	-- Jereman <Wild God>
-				description = "Players who completed this quest before the Dec 15, 2026 hotfix can claim the Big Bauble Bag from Rix Xizzix <Lost and Found> in Booty Bay.",
+				description = PLAYERS_WHO_COMPLETED_THIS_QUEST_BEFORE_THE_DEC_DESCRIPTION,
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				groups = {
 					objective(1, {	-- 0/1 Kill the Wild King

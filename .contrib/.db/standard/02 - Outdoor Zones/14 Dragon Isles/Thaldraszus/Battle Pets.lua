@@ -2,6 +2,26 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local RARE_SPAWN_IN_PLACE_OF_GRIZZLEFUR_CUB_DESCRIPTION = createLocalizationString({
+	readable = "Rare spawn in place of 'Grizzlefur Cub'.",
+	constant = "RARE_SPAWN_IN_PLACE_OF_GRIZZLEFUR_CUB_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Rare spawn in place of 'Grizzlefur Cub'.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "稀有刷新，替代“灰毛幼熊”。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(DRAGON_ISLES, THALDRASZUS, {
 	timeline = { ADDED_10_0_2_LAUNCH },
 	groups = {
@@ -29,7 +49,7 @@ maproot(DRAGON_ISLES, THALDRASZUS, {
 					},
 				}),
 				pet(3352, {	-- Razortooth Bear Cub (PET!)
-					description = "Rare spawn in place of 'Grizzlefur Cub'.",
+					description = RARE_SPAWN_IN_PLACE_OF_GRIZZLEFUR_CUB_DESCRIPTION,
 					coords = {
 						{ 48.4, 56.0, THALDRASZUS },
 						{ 68.6, 52.0, THALDRASZUS },

@@ -3,6 +3,45 @@
 -----------------------------------------------------
 
 ------ Encounter Constants ------
+
+-- Descriptions used by this file.
+local DROPS_COMMONLY_FROM_ALL_UNDERBOG_MOBS_AND_CAN_DESCRIPTION = createLocalizationString({
+	readable = "Drops commonly from all Underbog mobs, and can be turned in to the NPCs named T'shu for...",
+	constant = "DROPS_COMMONLY_FROM_ALL_UNDERBOG_MOBS_AND_CAN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Drops commonly from all Underbog mobs, and can be turned in to the NPCs named T'shu for Sporeggar reputation. Each turn in requires 5 Sanguine Hibiscus. T'shu can be found just inside the Underbog dungeon.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "幽暗沼泽的所有怪物都有较高几率掉落此物品，可以交给名为特舒的非玩家角色以换取孢子村声望。每次上交需要5朵红色木槿。特舒就在幽暗沼泽副本里面。",
+		-- TODO: tw = "",
+	},
+});
+local DROPS_COMMONLY_FROM_ALL_UNDERBOG_MOBS_AND_CAN_DCE14_DESCRIPTION = createLocalizationString({
+	readable = "Drops commonly from all Underbog mobs, and can be turned in to the NPCs named Gzhun'tt...",
+	constant = "DROPS_COMMONLY_FROM_ALL_UNDERBOG_MOBS_AND_CAN_DCE14_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Drops commonly from all Underbog mobs, and can be turned in to the NPCs named Gzhun'tt for Sporeggar reputation. Each turn in requires 5 Sanguine Hibiscus. Gzhun'tt can be found in Sporeggar.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "幽暗沼泽的所有怪物都有较高几率掉落此物品，可以交给名为格尊特的非玩家角色以换取孢子村声望。每次上交需要5朵红色木槿。格尊特位于孢子村。",
+		-- TODO: tw = "",
+	},
+});
+
 local HUNGARFEN = 576;
 local GHAZAN = 577;
 local MUSELEK = 578;
@@ -159,7 +198,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, 
 			Difficulty(DIFFICULTY.DUNGEON.MULTI.NORMAL_HEROIC).AddGroups({
 				n(ZONE_DROPS, {
 					i(24246, {	-- Sanguine Hibiscus
-						description = "Drops commonly from all Underbog mobs, and can be turned in to the NPCs named T'shu for Sporeggar reputation. Each turn in requires 5 Sanguine Hibiscus. T'shu can be found just inside the Underbog dungeon.",
+						description = DROPS_COMMONLY_FROM_ALL_UNDERBOG_MOBS_AND_CAN_DESCRIPTION,
 						provider = { "o", 183385 },	-- Sanguine Hibiscus
 					}),
 				}),
@@ -252,11 +291,10 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, 
 			Difficulty(DIFFICULTY.DUNGEON.MULTI.NORMAL_HEROIC).AddGroups({
 				n(ZONE_DROPS, {
 					i(24246, {	-- Sanguine Hibiscus
-						description =
 							-- #if AFTER 4.3.0
-							"Drops commonly from all Underbog mobs, and can be turned in to the NPCs named T'shu for Sporeggar reputation. Each turn in requires 5 Sanguine Hibiscus. T'shu can be found just inside the Underbog dungeon.",
+							description = DROPS_COMMONLY_FROM_ALL_UNDERBOG_MOBS_AND_CAN_DESCRIPTION,
 							-- #else
-							"Drops commonly from all Underbog mobs, and can be turned in to the NPCs named Gzhun'tt for Sporeggar reputation. Each turn in requires 5 Sanguine Hibiscus. Gzhun'tt can be found in Sporeggar.",
+							description = DROPS_COMMONLY_FROM_ALL_UNDERBOG_MOBS_AND_CAN_DCE14_DESCRIPTION,
 							-- #endif
 						provider = { "o", 183385 },	-- Sanguine Hibiscus
 					}),
@@ -295,7 +333,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, 
 			}),
 			Difficulty(DIFFICULTY.DUNGEON.HEROIC, {
 				-- #if BEFORE 4.2.0
-				description = "You need to have a key to the instance in order to access this mode.",
+				description = [[~L.YOU_NEED_TO_HAVE_A_KEY_TO_THE_DESCRIPTION]],
 				attunement = {
 					{ "i", 30623 },	-- Reservoir Key
 					-- #if ANYCLASSIC

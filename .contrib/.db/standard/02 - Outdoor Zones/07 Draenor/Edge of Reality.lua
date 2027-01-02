@@ -2,10 +2,30 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local WHEN_YOU_CLICK_ON_THE_EDGE_OF_REALITY_DESCRIPTION = createLocalizationString({
+	readable = "When you click on the Edge of Reality, it will teleport you. Click on the egg to receiv...",
+	constant = "WHEN_YOU_CLICK_ON_THE_EDGE_OF_REALITY_DESCRIPTION",
+	export = true,
+	text = {
+		en = "When you click on the Edge of Reality, it will teleport you. Click on the egg to receive the mount.\n\nIf you are not on your own realm when you click on the portal, you will NOT be teleported and the mount will be mailed to you.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "点击现实边缘后，你会被传送。点击蛋即可获得坐骑。\n\n如果你点击传送门时不在自己的服务器，你根本不会被传送，坐骑会邮寄给你。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(DRAENOR, {
 	n(RARES, {
 		o(239828, {	-- Edge of Reality
-			description = "When you click on the Edge of Reality, it will teleport you. Click on the egg to receive the mount.\n\nIf you are not on your own realm when you click on the portal, you will NOT be teleported and the mount will be mailed to you.",
+			description = WHEN_YOU_CLICK_ON_THE_EDGE_OF_REALITY_DESCRIPTION,
 			coords = {
 				{ 51.1, 19.9, FROSTFIRE_RIDGE },
 				{ 52.4, 18.9, FROSTFIRE_RIDGE },

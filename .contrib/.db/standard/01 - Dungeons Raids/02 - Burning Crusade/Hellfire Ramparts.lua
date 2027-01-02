@@ -3,6 +3,27 @@
 -----------------------------------------------------
 
 ------ Encounter Constants ------
+
+-- Descriptions used by this file.
+local AVAILABLE_AFTER_DEFEATING_BOTH_VAZRUDEN_THE_HERALD_AND_DESCRIPTION = createLocalizationString({
+	readable = "Available after defeating both Vazruden the Herald and Nazan.",
+	constant = "AVAILABLE_AFTER_DEFEATING_BOTH_VAZRUDEN_THE_HERALD_AND_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Available after defeating both Vazruden the Herald and Nazan.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在击败使者瓦兹鲁登和纳赞后开放。",
+		-- TODO: tw = "",
+	},
+});
+
 local GARGOLMAR = 527;
 local OMOR = 528;
 local VAZRUDEN = 529;
@@ -187,7 +208,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, 
 					i(23901),	-- Nazan's Head (QI!)
 				}),
 				o(185168, {	-- Reinforced Fel Iron Chest
-					description = "Available after defeating both Vazruden the Herald and Nazan.",
+					description = AVAILABLE_AFTER_DEFEATING_BOTH_VAZRUDEN_THE_HERALD_AND_DESCRIPTION,
 					crs = { 17307, 17536 },	-- Vazruden and Nazan
 					groups = {
 						i(27453),	-- Averinn's Ring of Slaying
@@ -287,7 +308,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, 
 					h(i(23892)),	-- Ominous Letter [Horde]
 				}),
 				o(185168, {	-- Reinforced Fel Iron Chest
-					description = "Available after defeating both Vazruden the Herald and Nazan.",
+					description = AVAILABLE_AFTER_DEFEATING_BOTH_VAZRUDEN_THE_HERALD_AND_DESCRIPTION,
 					crs = { 17307, 17536 },	-- Vazruden and Nazan
 					groups = {
 						i(24045),	-- Band of Renewal
@@ -305,7 +326,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, 
 			}),
 			Difficulty(DIFFICULTY.DUNGEON.HEROIC, {
 				-- #if BEFORE 4.2.0
-				description = "You need to have a key to the instance in order to access this mode.",
+				description = [[~L.YOU_NEED_TO_HAVE_A_KEY_TO_THE_DESCRIPTION]],
 				aqd = {
 					attunement = {
 						{ "i", 30622 },	-- Flamewrought Key [A]
@@ -386,7 +407,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, 
 					i(33833),	-- Nazan's Riding Crop (QI!)
 				}),
 				o(185168, {	-- Reinforced Fel Iron Chest
-					description = "Available after defeating both Vazruden the Herald and Nazan.",
+					description = AVAILABLE_AFTER_DEFEATING_BOTH_VAZRUDEN_THE_HERALD_AND_DESCRIPTION,
 					crs = { 17307, 17536 },	-- Vazruden and Nazan
 					groups = {
 						i(27453),	-- Averinn's Ring of Slaying

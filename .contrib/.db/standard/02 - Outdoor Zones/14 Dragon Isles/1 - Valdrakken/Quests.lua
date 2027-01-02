@@ -2,6 +2,44 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local EVERY_DAY_A_NEW_SEQUENCE_OF_QUESTS_WILL_DESCRIPTION = createLocalizationString({
+	readable = "Every Day a new sequence of Quests will appear.",
+	constant = "EVERY_DAY_A_NEW_SEQUENCE_OF_QUESTS_WILL_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Every Day a new sequence of Quests will appear.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "每天都会出现一系列新的任务。",
+		-- TODO: tw = "",
+	},
+});
+local AN_INTERVIEW_ONLY_COUNTS_AFTER_YOU_HAVE_COMPLETED_DESCRIPTION = createLocalizationString({
+	readable = "An interview only counts after you have completed that resident's own side quests, such...",
+	constant = "AN_INTERVIEW_ONLY_COUNTS_AFTER_YOU_HAVE_COMPLETED_DESCRIPTION",
+	export = true,
+	text = {
+		en = "An interview only counts after you have completed that resident's own side quests, such as For the Ward! for Zuttiki.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "只有完成该居民的支线任务后，访谈才会计入，例如祖提基的“为了守卫！”。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(DRAGON_ISLES, VALDRAKKEN, {
 	timeline = { ADDED_10_0_2_LAUNCH },
 	groups = {
@@ -9,25 +47,25 @@ maproot(DRAGON_ISLES, VALDRAKKEN, {
 			i(200452, {	-- Dragonscale Expedition Insignia [Rare]
 				minReputation = { FACTION_DRAGONSCALE_EXPEDITION, 25 },
 				-- #if BEFORE 10.0.7
-				description = "This is only awarded if your character is currently max Renown with this reputation.",
+				description = [[~L.THIS_IS_ONLY_AWARDED_IF_YOUR_CHARACTER_IS_DESCRIPTION]],
 				-- #endif
 			}),
 			i(200453, {	-- Iskaara Tuskarr Insignia [Rare]
 				minReputation = { FACTION_ISKAARA_TUSKARR, 30 },
 				-- #if BEFORE 10.0.7
-				description = "This is only awarded if your character is currently max Renown with this reputation.",
+				description = [[~L.THIS_IS_ONLY_AWARDED_IF_YOUR_CHARACTER_IS_DESCRIPTION]],
 				-- #endif
 			}),
 			i(200454, {	-- Maruuk Centaur Insignia [Rare]
 				minReputation = { FACTION_MARUUK_CENTAUR, 25 },
 				-- #if BEFORE 10.0.7
-				description = "This is only awarded if your character is currently max Renown with this reputation.",
+				description = [[~L.THIS_IS_ONLY_AWARDED_IF_YOUR_CHARACTER_IS_DESCRIPTION]],
 				-- #endif
 			}),
 			i(200455, {	-- Valdrakken Accord Insignia [Rare]
 				minReputation = { FACTION_VALDRAKKEN_ACCORD, 30 },
 				-- #if BEFORE 10.0.7
-				description = "This is only awarded if your character is currently max Renown with this reputation.",
+				description = [[~L.THIS_IS_ONLY_AWARDED_IF_YOUR_CHARACTER_IS_DESCRIPTION]],
 				-- #endif
 			}),
 			-- Note: confirm whether this is raid gear or not, copied over the symlink from weekly vault boxes as template for future
@@ -47,7 +85,7 @@ maproot(DRAGON_ISLES, VALDRAKKEN, {
 		}),
 		n(QUESTS, {
 			header(HEADERS.Achievement, 16556, {	-- Great Gourmand of The Ruby Feast
-				description = "Every Day a new sequence of Quests will appear.",
+				description = EVERY_DAY_A_NEW_SEQUENCE_OF_QUESTS_WILL_DESCRIPTION,
 				groups = {
 					------ Day 1 ------
 					q(71238, {	-- The Ruby Feast!
@@ -514,7 +552,7 @@ maproot(DRAGON_ISLES, VALDRAKKEN, {
 				},
 			}),
 			q(79513, {	-- Dragon Isles Adventuring: Being Yourself
-				description = "An interview only counts after you have completed that resident's own side quests, such as For the Ward! for Zuttiki.",
+				description = AN_INTERVIEW_ONLY_COUNTS_AFTER_YOU_HAVE_COMPLETED_DESCRIPTION,
 				sourceQuests = {
 					79514,	-- Don't Threaten Me With a Good Time
 					79515,	-- Gather Your Rosebuds

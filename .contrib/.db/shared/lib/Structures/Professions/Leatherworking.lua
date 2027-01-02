@@ -1,6 +1,27 @@
 --------------------
 -- LEATHERWORKING --
 --------------------
+
+-- Descriptions used by this file.
+local THIS_IS_A_REWARD_FOR_COMPLETING_THE_INTRODUCTORY_D2D53_DESCRIPTION = createLocalizationString({
+	readable = "This is a reward for completing the introductory Leaterworking questline that can drop...",
+	constant = "THIS_IS_A_REWARD_FOR_COMPLETING_THE_INTRODUCTORY_D2D53_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This is a reward for completing the introductory Leaterworking questline that can drop from any Draenor mob.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "完成制皮入门任务线即可获得此物品。开启任务线的物品可由德拉诺的怪物掉落。",
+		-- TODO: tw = "",
+	},
+});
+
 local ARCTIC_FUR = 44128;
 local HEAVY_BOREAN_LEATHER = 38425;
 local SECRET_OF_DRAENOR_LEATHERWORKING = 118721;
@@ -956,7 +977,7 @@ COMMON_MOP_LEATHERWORKING_RECIPES = sharedData({ cost = {{ "i", SPIRIT_OF_HARMON
 	i(86271),	-- Pattern: Contender's Wyrmhide Shoulders (RECIPE!)
 });
 DRAENOR_LEATHERWORKING = applyclassicphase(WOD_PHASE_ONE, i(115358, {
-	description = "This is a reward for completing the introductory Leaterworking questline that can drop from any Draenor mob.",
+	description = THIS_IS_A_REWARD_FOR_COMPLETING_THE_INTRODUCTORY_D2D53_DESCRIPTION,
 	timeline = { ADDED_6_0_3_LAUNCH },
 	groups = {
 		r(158752, {	-- Leatherworking (Draenor Master)
@@ -991,7 +1012,7 @@ COMMON_DRAENOR_LEATHERWORKING_RECIPES = applyclassicphase(WOD_PHASE_ONE, sharedD
 		cost = {{ "i", SECRET_OF_DRAENOR_LEATHERWORKING, 1 }},
 	}),
 	i(116345, {	-- Pattern: Burnished Essence (RECIPE!)
-		description = "The item is still in game but you can't learn the recipe from it anymore (recipe removed in 9.0.1)",
+		description = [[~L.THE_ITEM_IS_STILL_IN_GAME_BUT_YOU_DESCRIPTION]],
 		collectible = false,
 		cost = {{ "i", SECRET_OF_DRAENOR_LEATHERWORKING, 5 }},
 		timeline = { ADDED_6_0_3_LAUNCH, REMOVED_10_0_5 },

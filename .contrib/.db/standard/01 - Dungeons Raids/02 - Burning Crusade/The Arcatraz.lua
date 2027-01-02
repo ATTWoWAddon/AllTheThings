@@ -305,7 +305,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, 
 			}),
 			Difficulty(DIFFICULTY.DUNGEON.HEROIC, {
 				-- #if BEFORE 4.2.0
-				description = "You need to have 2 keys to the instance in order to access this mode.",
+				description = [[~L.YOU_NEED_TO_HAVE_KEYS_TO_THE_INSTANCE_DESCRIPTION]],
 				attunement = {
 					-- #if CLASSIC_ANNIVERSARY
 					{ "i", 265847 },	-- Communal Warpforged Key

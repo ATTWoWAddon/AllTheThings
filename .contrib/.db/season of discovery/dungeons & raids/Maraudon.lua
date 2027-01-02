@@ -2,6 +2,26 @@
 --   D U N G E O N S  &  R A I D S  M O D U L E    --
 -----------------------------------------------------
 
+-- Descriptions used by this file.
+local SPAWNS_AFTER_KILLING_PRINCESS_AND_THE_SURROUNDING_TRASH_DESCRIPTION = createLocalizationString({
+	readable = "Spawns after killing Princess and the surrounding trash.",
+	constant = "SPAWNS_AFTER_KILLING_PRINCESS_AND_THE_SURROUNDING_TRASH_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Spawns after killing Princess and the surrounding trash.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "击杀公主及周围的杂兵后生成。",
+		-- TODO: tw = "",
+	},
+});
+
 local MARAUDON_PORTAL = createHeader({
 	readable = "Maraudon Portal",
 	icon = 135743,
@@ -68,7 +88,7 @@ instanceroot(232, {	-- Maraudon
 				},
 			}),
 			q(7066, {	-- Seed of Life
-				description = "This quest becomes available after you defeat Princess Theradras.",
+				description = [[~L.THIS_QUEST_BECOMES_AVAILABLE_AFTER_YOU_DEFEAT_PRINCESS_DESCRIPTION]],
 				qg = 12238,	-- Zaetar's Spirit
 				qi = 17760,	-- Seed of Life
 				maps = { MOONGLADE },
@@ -118,7 +138,7 @@ instanceroot(232, {	-- Maraudon
 						cr = 13718,	-- The Nameless Prophet
 					}),
 					i(17761, {	-- Gem of the First Khan
-						description = "Kolk is standing by the little room where you create the portal for Inner Maraudon, in the middle part.\n\nTo attack him, use the Amulet of Spirits that you got from The Nameless Prophet.",
+						description = [[~L.KOLK_IS_STANDING_BY_THE_LITTLE_ROOM_WHERE_DESCRIPTION]],
 						coord = { 29.7, 60.5, DESOLACE },
 						crs = {
 							12240,	-- Spirit of Kolk <The First Kahn>
@@ -126,7 +146,7 @@ instanceroot(232, {	-- Maraudon
 						},
 					}),
 					i(17762, {	-- Gem of the Second Khan
-						description = "Gelk is located outside the portal of the purple path, hanging with snakes and rock elementals. He is almost just below the portal (use the stairs to get to him).\n\nTo attack him, use the Amulet of Spirits that you got from The Nameless Prophet.",
+						description = [[~L.GELK_IS_LOCATED_OUTSIDE_THE_PORTAL_OF_THE_DESCRIPTION]],
 						coord = { 29.4, 56.9, DESOLACE },
 						crs = {
 							12239,	-- Spirit of Gelk <The Second Kahn>
@@ -134,7 +154,7 @@ instanceroot(232, {	-- Maraudon
 						},
 					}),
 					i(17763, {	-- Gem of the Third Khan
-						description = "Magra is located outside the portal of the orange path. He is in the stairs area.\n\nTo attack him, use the Amulet of Spirits that you got from The Nameless Prophet.",
+						description = [[~L.MAGRA_IS_LOCATED_OUTSIDE_THE_PORTAL_OF_THE_DESCRIPTION]],
 						coord = { 35.8, 60.4, DESOLACE },
 						crs = {
 							12241,	-- Spirit of Magra <The Third Kahn>
@@ -142,14 +162,14 @@ instanceroot(232, {	-- Maraudon
 						},
 					}),
 					i(17764, {	-- Gem of the Fourth Khan
-						description = "Maraudos is located inside the purple path of Maraudon, wandering not too far away from the entrance.\n\nTo attack him, use the Amulet of Spirits that you got from The Nameless Prophet.",
+						description = [[~L.MARAUDOS_IS_LOCATED_INSIDE_THE_PURPLE_PATH_OF_DESCRIPTION]],
 						crs = {
 							12242,	-- Spirit of Maraudos <The Fourth Kahn>
 							13739,	-- Maraudos <The Fourth Kahn>
 						},
 					}),
 					i(17765, {	-- Gem of the Fifth Khan
-						description = "Veng is located inside the orange path of Maraudon, wandering by the end of the path.\n\nTo attack him, use the Amulet of Spirits that you got from The Nameless Prophet.",
+						description = [[~L.VENG_IS_LOCATED_INSIDE_THE_ORANGE_PATH_OF_DESCRIPTION]],
 						crs = {
 							12243,	-- Spirit of Veng <The Fifth Kahn>
 							13738,	-- Veng <The Fifth Kahn>
@@ -167,7 +187,7 @@ instanceroot(232, {	-- Maraudon
 						provider = { "n", 13716 },	-- Celebras the Redeemed
 					}),
 					i(17191, {	-- Scepter of Celebras
-						description = "This item is used to open the portal to the Inner Falls just after Celebras the Cursed in Maraudon.",
+						description = [[~L.THIS_ITEM_IS_USED_TO_OPEN_THE_PORTAL_DESCRIPTION]],
 					}),
 				},
 			}),
@@ -201,10 +221,10 @@ instanceroot(232, {	-- Maraudon
 							{ "n", 13696 },	-- Noxxious Scion
 							{ "i", 17696 },	-- Filled Cerulean Vial
 						},
-						description = "Use the Filled Cerulean Vial on the vines and then kill the Scions that are spawned.",
+						description = [[~L.USE_THE_FILLED_CERULEAN_VIAL_ON_THE_VINES_DESCRIPTION]],
 					}),
 					i(17696, {	-- Filled Cerulean Vial
-						description = "Stand in the Orange Pool of water just outside the Orange Path of Maraudon and use this item to create the filled vial.",
+						description = [[~L.STAND_IN_THE_ORANGE_POOL_OF_WATER_JUST_DESCRIPTION]],
 						coord = { 38.0, 58.0, DESOLACE },
 						cost = { { "i", 17693, 1 } },	-- Coated Cerulean Vial
 					}),
@@ -363,7 +383,7 @@ instanceroot(232, {	-- Maraudon
 					},
 				}),
 				applyclassicphase(SOD_PHASE_THREE, n(223264, {	-- Delirious Ancient
-					description = "Spawns after killing Princess and the surrounding trash.",
+					description = SPAWNS_AFTER_KILLING_PRINCESS_AND_THE_SURROUNDING_TRASH_DESCRIPTION,
 					cost = { { "i", 221418, 1 } },	-- Agamaggan's Roar
 					groups = {
 						i(221271),	-- Ace of Wilds

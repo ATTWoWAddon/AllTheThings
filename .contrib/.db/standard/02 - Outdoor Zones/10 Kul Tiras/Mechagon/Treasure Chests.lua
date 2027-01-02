@@ -2,6 +2,62 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local KEY_DROPS_FROM_SEASPIT_AND_SEASPRAY_MOBS_IN_DESCRIPTION = createLocalizationString({
+	readable = "Key drops from Seaspit and Seaspray mobs in the area, chest has a chance to spawn aroun...",
+	constant = "KEY_DROPS_FROM_SEASPIT_AND_SEASPRAY_MOBS_IN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Key drops from Seaspit and Seaspray mobs in the area, chest has a chance to spawn around the nearby islands.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "钥匙由该区域的海唾者和海沫者怪物掉落，宝箱有几率在附近岛屿周围刷新。",
+		-- TODO: tw = "",
+	},
+});
+local SPAWNS_IN_THE_FUTURE_VERSION_OF_MECHAGON_DESCRIPTION = createLocalizationString({
+	readable = "Spawns in the future version of Mechagon.",
+	constant = "SPAWNS_IN_THE_FUTURE_VERSION_OF_MECHAGON_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Spawns in the future version of Mechagon.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "刷新在未来时间线的麦卡贡。",
+		-- TODO: tw = "",
+	},
+});
+local LOCATED_IN_THE_ALTERNATE_TIMELINE_DESCRIPTION = createLocalizationString({
+	readable = "Located in the alternate Timeline.",
+	constant = "LOCATED_IN_THE_ALTERNATE_TIMELINE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Located in the alternate Timeline.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "位于另一条时间线。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(KUL_TIRAS, MECHAGON, {
 	timeline = { ADDED_8_2_0 },
 	groups = {
@@ -21,7 +77,7 @@ maproot(KUL_TIRAS, MECHAGON, {
 				},
 				groups = {
 					i(169872, {	-- Irontide Lockbox Key / 10.0.7: Key of Bound Earth
-						description = "Key drops from Seaspit and Seaspray mobs in the area, chest has a chance to spawn around the nearby islands.",
+						description = KEY_DROPS_FROM_SEASPIT_AND_SEASPRAY_MOBS_IN_DESCRIPTION,
 						crs = {
 							154491,	-- Chief Curglrrmrgur
 							150937,	-- Seaspit
@@ -95,7 +151,7 @@ maproot(KUL_TIRAS, MECHAGON, {
 				o(325663, {	-- Mechanized Chest
 					questID = 55551,
 					isDaily = true,
-					description = "Spawns in the future version of Mechagon.",
+					description = SPAWNS_IN_THE_FUTURE_VERSION_OF_MECHAGON_DESCRIPTION,
 					coords = {
 						{ 61.6, 32.5, MECHAGON },
 						{ 58.8, 41.7, MECHAGON },
@@ -175,7 +231,7 @@ maproot(KUL_TIRAS, MECHAGON, {
 				}),
 			}),
 			o(330634, {	-- P3-P3
-				description = "Located in the alternate Timeline.",
+				description = LOCATED_IN_THE_ALTERNATE_TIMELINE_DESCRIPTION,
 				coord = { 68.5, 47.9, MECHAGON },
 				groups = { i(170151) },	-- A Tiny Clockwork Key (Pepe!)
 			}),

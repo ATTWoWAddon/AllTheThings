@@ -2,6 +2,62 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local GO_IN_EVERYWHERE_INN_AT_2ND_FLOOR_BORROW_DESCRIPTION = createLocalizationString({
+	readable = "Go in Everywhere Inn at 2nd floor, borrow Melly's Metronographer, use it near Bartender...",
+	constant = "GO_IN_EVERYWHERE_INN_AT_2ND_FLOOR_BORROW_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Go in Everywhere Inn at 2nd floor, borrow Melly's Metronographer, use it near Bartender Bob, buy Infinitea from Bartender Blob and fly at coords, use it and interact with object to summon rare",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "进入处处旅店第2层，借用梅莉的节拍测量仪，在调酒师鲍勃附近使用它，从调酒师布洛布处购买无限茶并飞到坐标处，使用它并与物体互动以召唤稀有怪",
+		-- TODO: tw = "",
+	},
+});
+local TIMER_STARTS_RIGHT_AFTER_YOU_BUY_IT_DESCRIPTION = createLocalizationString({
+	readable = "Timer starts right after you buy it.",
+	constant = "TIMER_STARTS_RIGHT_AFTER_YOU_BUY_IT_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Timer starts right after you buy it.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "购买后计时立即开始。",
+		-- TODO: tw = "",
+	},
+});
+local USE_NEXT_TO_BARTENDER_BOB_DESCRIPTION = createLocalizationString({
+	readable = "Use next to 'Bartender Bob'.",
+	constant = "USE_NEXT_TO_BARTENDER_BOB_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Use next to 'Bartender Bob'.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在“调酒师鲍勃”旁边使用。",
+		-- TODO: tw = "",
+	},
+});
+
 local EON_FRINGE = createHeader({
 	readable = "Eon's Fringe",
 	icon = 2026009,
@@ -451,7 +507,7 @@ maproot(DRAGON_ISLES, THALDRASZUS, {
 					}),
 					n(201664, {	-- Temporal Investi-gator
 						sourceQuests = { 75986 },	-- Feats Per Minute
-						description = "Go in Everywhere Inn at 2nd floor, borrow Melly's Metronographer, use it near Bartender Bob, buy Infinitea from Bartender Blob and fly at coords, use it and interact with object to summon rare",
+						description = GO_IN_EVERYWHERE_INN_AT_2ND_FLOOR_BORROW_DESCRIPTION,
 						cost = { { "i", 208448, 1 } },	-- 1x Infinitea
 						coords = {
 							{ 52.3, 81.4, THALDRASZUS },	-- Everywhere Inn
@@ -469,7 +525,7 @@ maproot(DRAGON_ISLES, THALDRASZUS, {
 						provider = { "i", 208449 },	-- Melly's Metronographer+++ (QI!)
 						groups = {
 							i(208448, {	-- Infinitea
-								description = "Timer starts right after you buy it."
+								description = TIMER_STARTS_RIGHT_AFTER_YOU_BUY_IT_DESCRIPTION
 							}),
 						},
 					}),
@@ -521,7 +577,7 @@ maproot(DRAGON_ISLES, THALDRASZUS, {
 						coord = { 52.2, 81.4, THALDRASZUS },
 						groups = {
 							i(208449, {	-- Melly's Metronographer+++ (QI!)
-								description = "Use next to 'Bartender Bob'.",
+								description = USE_NEXT_TO_BARTENDER_BOB_DESCRIPTION,
 							}),
 						},
 					}),

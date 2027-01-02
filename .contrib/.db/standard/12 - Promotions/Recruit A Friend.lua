@@ -1,3 +1,59 @@
+-- Descriptions used by this file.
+local CHINESE_TAIWAN_ONLY_DESCRIPTION = createLocalizationString({
+	readable = "Chinese & Taiwan Only",
+	constant = "CHINESE_TAIWAN_ONLY_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Chinese & Taiwan Only",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "仅限中国大陆及台湾地区",
+		-- TODO: tw = "",
+	},
+});
+local ORIGINALLY_ONLY_AVAILABLE_TO_THE_CHINESE_TAIWAN_ONLY_DESCRIPTION = createLocalizationString({
+	readable = "Originally only available to the Chinese & Taiwan only, they have been added to the Rec...",
+	constant = "ORIGINALLY_ONLY_AVAILABLE_TO_THE_CHINESE_TAIWAN_ONLY_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Originally only available to the Chinese & Taiwan only, they have been added to the Recruit-A-Friend Program in 5.4.1.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "最初仅限中国大陆及台湾地区，后来在 5.4.1 版本中被加入战友招募计划。",
+		-- TODO: tw = "",
+	},
+});
+local AVAILABLE_TO_ANY_PLAYER_WHO_HAS_UNLOCKED_THE_DESCRIPTION = createLocalizationString({
+	readable = "Available to any player who has unlocked the Recruit a Friend rewards before the refres...",
+	constant = "AVAILABLE_TO_ANY_PLAYER_WHO_HAS_UNLOCKED_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Available to any player who has unlocked the Recruit a Friend rewards before the refresh during patch 10.0.7.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在 10.0.7 版本重置之前已解锁战友招募奖励的任何玩家均可获得。",
+		-- TODO: tw = "",
+	},
+});
+
 -----------------------------------------------------
 --        P R O M O T I O N S   M O D U L E        --
 -----------------------------------------------------
@@ -56,62 +112,62 @@ root(ROOTS.Promotions, {
 
 		-- Chinese & Taiwan Servers only until 5.4.1
 		ach(3636, {	-- Jade Tiger
-			description = "Chinese & Taiwan Only",
+			description = CHINESE_TAIWAN_ONLY_DESCRIPTION,
 			timeline = { ADDED_4_0_3 },
 		}),
 		i(46894, {	-- Jade Tiger (PET!)
-			description = "Originally only available to the Chinese & Taiwan only, they have been added to the Recruit-A-Friend Program in 5.4.1.",
+			description = ORIGINALLY_ONLY_AVAILABLE_TO_THE_CHINESE_TAIWAN_ONLY_DESCRIPTION,
 			timeline = { CREATED_3_0_2, ADDED_4_0_3 },
 		}),
 		i(49664, {	-- Zipao Tiger (PET!)
-			description = "Originally only available to the Chinese & Taiwan only, they have been added to the Recruit-A-Friend Program in 5.4.1.",
+			description = ORIGINALLY_ONLY_AVAILABLE_TO_THE_CHINESE_TAIWAN_ONLY_DESCRIPTION,
 			timeline = { CREATED_3_0_2, ADDED_4_0_3 },
 		}),
 		i(34518, {	-- Golden Pig (PET!)
-			description = "Originally only available to the Chinese & Taiwan only, they have been added to the Recruit-A-Friend Program in 5.4.1.",
+			description = ORIGINALLY_ONLY_AVAILABLE_TO_THE_CHINESE_TAIWAN_ONLY_DESCRIPTION,
 			timeline = { ADDED_2_3_0 },
 		}),
 		i(34519, {	-- Silver Pig (PET!)
-			description = "Originally only available to the Chinese & Taiwan only, they have been added to the Recruit-A-Friend Program in 5.4.1.",
+			description = ORIGINALLY_ONLY_AVAILABLE_TO_THE_CHINESE_TAIWAN_ONLY_DESCRIPTION,
 			timeline = { ADDED_2_3_0 },
 		}),
 
 		-- Desert Path
 		iensemble(173300, {	-- Ensemble: Renowned Explorer's Attire
-			description = "Available to any player who has unlocked the Recruit a Friend rewards before the refresh during patch 10.0.7.",
+			description = AVAILABLE_TO_ANY_PLAYER_WHO_HAS_UNLOCKED_THE_DESCRIPTION,
 			b = 1,	-- b for binding, to overcome Hide BoE items filter
 			timeline = { ADDED_8_2_5, REMOVED_10_0_7 },
 		}),
 		i(171363, {	-- Illusion: Stinging Sands (ILLUSION!)
-			description = "Available to any player who has unlocked the Recruit a Friend rewards before the refresh during patch 10.0.7.",
+			description = AVAILABLE_TO_ANY_PLAYER_WHO_HAS_UNLOCKED_THE_DESCRIPTION,
 			timeline = { ADDED_8_2_5, REMOVED_10_0_7 },
 		}),
 		i(173299, {	-- Explorer's Jungle Hopper (MOUNT!)
-			description = "Available to any player who has unlocked the Recruit a Friend rewards before the refresh during patch 10.0.7.",
+			description = AVAILABLE_TO_ANY_PLAYER_WHO_HAS_UNLOCKED_THE_DESCRIPTION,
 			timeline = { ADDED_8_2_5, REMOVED_10_0_7 },
 		}),
 		i(173297, {	-- Explorer's Dunetrekker (MOUNT!)
-			description = "Available to any player who has unlocked the Recruit a Friend rewards before the refresh during patch 10.0.7.",
+			description = AVAILABLE_TO_ANY_PLAYER_WHO_HAS_UNLOCKED_THE_DESCRIPTION,
 			timeline = { ADDED_8_2_5, REMOVED_10_0_7 },
 		}),
 		i(173298, {	-- Explorer's Certification
-			description = "Available to any player who has unlocked the Recruit a Friend rewards before the refresh during patch 10.0.7.",
+			description = AVAILABLE_TO_ANY_PLAYER_WHO_HAS_UNLOCKED_THE_DESCRIPTION,
 			b = 1,	-- b for binding, to overcome Hide BoE items filter
 			timeline = { ADDED_8_2_5, REMOVED_10_0_7 },
 			groups = { title(410) },	-- Renowned Explorer <Name>
 		}),
 		i(171333, {	-- Renowned Explorer's Rucksack
-			description = "Available to any player who has unlocked the Recruit a Friend rewards before the refresh during patch 10.0.7.",
+			description = AVAILABLE_TO_ANY_PLAYER_WHO_HAS_UNLOCKED_THE_DESCRIPTION,
 			b = 1,	-- b for binding, to overcome Hide BoE items filter
 			timeline = { ADDED_8_2_5, REMOVED_10_0_7 },
 		}),
 		i(171361, {	-- Renowned Explorer's Tabard
-			description = "Available to any player who has unlocked the Recruit a Friend rewards before the refresh during patch 10.0.7.",
+			description = AVAILABLE_TO_ANY_PLAYER_WHO_HAS_UNLOCKED_THE_DESCRIPTION,
 			b = 1,	-- b for binding, to overcome Hide BoE items filter
 			timeline = { ADDED_8_2_5, REMOVED_10_0_7 },
 		}),
 		i(173296, {	-- Rikki (PET!)
-			description = "Available to any player who has unlocked the Recruit a Friend rewards before the refresh during patch 10.0.7.",
+			description = AVAILABLE_TO_ANY_PLAYER_WHO_HAS_UNLOCKED_THE_DESCRIPTION,
 			timeline = { ADDED_8_2_5, REMOVED_10_0_7 },
 		}),
 	})),

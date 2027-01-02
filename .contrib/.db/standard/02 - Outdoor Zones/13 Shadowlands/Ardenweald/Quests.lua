@@ -2,6 +2,26 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local THE_NPC_CAN_BE_FOUND_PATROLLING_BETWEEN_TIRNA_DESCRIPTION = createLocalizationString({
+	readable = "The NPC can be found patrolling between Tirna Vaal and the southern end of Glitterfall...",
+	constant = "THE_NPC_CAN_BE_FOUND_PATROLLING_BETWEEN_TIRNA_DESCRIPTION",
+	export = true,
+	text = {
+		en = "The NPC can be found patrolling between Tirna Vaal and the southern end of Glitterfall Basin or in the pass between Hibernal Hollow and the Heart of the Forest.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "该角色会在提尔纳·瓦尔与闪瀑盆地南端之间巡逻，或出现在凛冬谷与森林之心之间的通道上。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(SHADOWLANDS, ARDENWEALD, {
 	timeline = { ADDED_9_0_2_LAUNCH },
 	groups = {
@@ -1672,7 +1692,7 @@ maproot(SHADOWLANDS, ARDENWEALD, {
 			}),
 			header(HEADERS.Achievement, 14788, {	-- Fractured Faerie Tales
 				q(62619, {	-- A Meandering Story
-					description = "The NPC can be found patrolling between Tirna Vaal and the southern end of Glitterfall Basin or in the pass between Hibernal Hollow and the Heart of the Forest.",
+					description = THE_NPC_CAN_BE_FOUND_PATROLLING_BETWEEN_TIRNA_DESCRIPTION,
 					qs = 183877,	-- A Meandering Story (QS!)
 					coords = {
 						{ 51.0, 50.4, ARDENWEALD },

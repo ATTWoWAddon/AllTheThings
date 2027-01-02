@@ -1,3 +1,23 @@
+-- Descriptions used by this file.
+local USE_YOUR_DEATH_GATE_AFTER_FINISHING_PREVIOUS_QUEST_DESCRIPTION = createLocalizationString({
+	readable = "Use your Death Gate after finishing previous quest, Darion will be in Acherus.",
+	constant = "USE_YOUR_DEATH_GATE_AFTER_FINISHING_PREVIOUS_QUEST_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Use your Death Gate after finishing previous quest, Darion will be in Acherus.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "完成前置任务后使用你的死亡之门，达里安就会出现在阿彻鲁斯。",
+		-- TODO: tw = "",
+	},
+});
+
 ---------------------------------------------------
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
@@ -38,7 +58,7 @@ maproot(NORTHREND, 1602, {	-- Icecrown (DK starting zone)
 			races = HORDE_ONLY,
 		}),
 		q(58989, {	-- Runeforging 101
-			description = "Use your Death Gate after finishing previous quest, Darion will be in Acherus.",
+			description = USE_YOUR_DEATH_GATE_AFTER_FINISHING_PREVIOUS_QUEST_DESCRIPTION,
 			qgs = {
 				29246,	-- Highlord Darion Mograine
 				93437,	-- Highlord Darion Mograine

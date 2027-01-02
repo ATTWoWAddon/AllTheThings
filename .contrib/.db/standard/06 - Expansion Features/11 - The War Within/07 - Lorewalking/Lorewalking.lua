@@ -3,6 +3,7 @@
 -------------------------------------------------------------------
 
 --[[
+
 IMPORTANT!
 Lorewalking is a feature that allows players to revisit storylines from Warcraft's past.
 This file contains so-called "Wrapper Quests" that start a certain Lorewalking tale and then serve as a pivot from one point in lore to another.
@@ -17,6 +18,44 @@ Before starting anything related to Lorewalking, comment out (--) the entire lin
 That way, you, the contributor, will get the reports of newly introduced Wrapper Quests.
 After you have finished your work, discard that change. DO NOT commit that change to the repository.
 --]]
+
+-- Descriptions used by this file.
+local CONTAINS_EQUIPMENT_REWARDED_FROM_VARIOUS_QUESTS_AVAILABLE_THROUG_DESCRIPTION = createLocalizationString({
+	readable = "Contains Equipment rewarded from various Quests available throughout Khaz Algar.",
+	constant = "CONTAINS_EQUIPMENT_REWARDED_FROM_VARIOUS_QUESTS_AVAILABLE_THROUG_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Contains Equipment rewarded from various Quests available throughout Khaz Algar.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "包含在卡兹阿尔加各地可接取的各种任务所奖励的装备。",
+		-- TODO: tw = "",
+	},
+});
+local LINGERING_MEMORIES_IS_AVAILABLE_ONLY_THROUGH_RECAP_EXPERIENCE_DESCRIPTION = createLocalizationString({
+	readable = "'Lingering Memories' is available only through Recap Experience. It replaces the quest...",
+	constant = "LINGERING_MEMORIES_IS_AVAILABLE_ONLY_THROUGH_RECAP_EXPERIENCE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "'Lingering Memories' is available only through Recap Experience. It replaces the quest 'What Is Left of Home' (85032).",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "“残留记忆”只能通过回顾体验获得。它替换了任务“故乡的残迹”（85032）。",
+		-- TODO: tw = "",
+	},
+});
 
 local LOREWALKING = createHeader({
 	readable = "Lorewalking",
@@ -697,7 +736,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.TWW, {
 									coord = { 54.6, 56.6, ORGRIMMAR },
 								}),
 								i(254323, {	-- Worldsoul Satchel
-									description = "Contains Equipment rewarded from various Quests available throughout Khaz Algar.",
+									description = CONTAINS_EQUIPMENT_REWARDED_FROM_VARIOUS_QUESTS_AVAILABLE_THROUG_DESCRIPTION,
 								}),
 							},
 						}),
@@ -716,7 +755,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.TWW, {
 									coord = { 54.6, 56.6, ORGRIMMAR },
 								}),
 								i(254324, {	-- Worldsoul Satchel
-									description = "Contains Equipment rewarded from various Quests available throughout Khaz Algar.",
+									description = CONTAINS_EQUIPMENT_REWARDED_FROM_VARIOUS_QUESTS_AVAILABLE_THROUG_DESCRIPTION,
 								}),
 							},
 						}),
@@ -734,12 +773,12 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.TWW, {
 									coord = { 54.6, 56.6, ORGRIMMAR },
 								}),
 								i(254325, {	-- Worldsoul Satchel
-									description = "Contains Equipment rewarded from various Quests available throughout Khaz Algar.",
+									description = CONTAINS_EQUIPMENT_REWARDED_FROM_VARIOUS_QUESTS_AVAILABLE_THROUG_DESCRIPTION,
 								}),
 							},
 						}),
 						q(93979, {	-- Lingering Memories
-							description = "'Lingering Memories' is available only through Recap Experience. It replaces the quest 'What Is Left of Home' (85032).",
+							description = LINGERING_MEMORIES_IS_AVAILABLE_ONLY_THROUGH_RECAP_EXPERIENCE_DESCRIPTION,
 							sourceQuest = 84967,	-- The Shadowguard Shattered
 							qg = 231128,	-- Locus-Walker
 							coord = { 37.7, 74.8, KARESH_TAZAVESH },

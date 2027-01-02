@@ -3,6 +3,27 @@
 -----------------------------------------------------
 
 ------ Encounter Constants ------
+
+-- Descriptions used by this file.
+local ONLY_AVAILABLE_IN_THE_GREAT_VAULT_DESCRIPTION = createLocalizationString({
+	readable = "Only available in the great Vault.",
+	constant = "ONLY_AVAILABLE_IN_THE_GREAT_VAULT_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Only available in the great Vault.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "仅在宏伟宝库中可获得。",
+		-- TODO: tw = "",
+	},
+});
+
 local TARRAGRUE = 2435;
 local EYE = 2442;
 local NINE = 2439;
@@ -175,7 +196,7 @@ local EncounterToLoot = {
 		}),
 		i(186410, {	-- Jaithys, the Prison Blade
 			-- #if BEFORE 10.0.2
-			description = "Only available in the great Vault.",	-- Found as Drop 20.09.2023
+			description = ONLY_AVAILABLE_IN_THE_GREAT_VAULT_DESCRIPTION,	-- Found as Drop 20.09.2023
 			-- #endif
 		}),
 		i(186406),	-- Maledict Opus

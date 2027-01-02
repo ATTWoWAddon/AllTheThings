@@ -2,6 +2,62 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local THE_BEST_PLACE_TO_GET_THIS_IS_IN_DESCRIPTION = createLocalizationString({
+	readable = "The best place to get this is in the \"Council Chambers\", where all six shrines are in o...",
+	constant = "THE_BEST_PLACE_TO_GET_THIS_IS_IN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "The best place to get this is in the \"Council Chambers\", where all six shrines are in one room. Head to the coordinates provided and enter the building. Turn left and go upstairs. There are shrines around the perimeter of the room for each loa.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "完成这个成就的最佳地点是“议会大厅”，那里全部六座神龛都位于同一个房间内。前往给出的坐标并进入建筑。左转后上楼。房间四周环绕着每位洛阿的神龛。",
+		-- TODO: tw = "",
+	},
+});
+local TRAVEL_TO_THE_COORDINATES_PROVIDED_AND_CLICK_THE_DESCRIPTION = createLocalizationString({
+	readable = "Travel to the coordinates provided and click the totems for the easiest method to get t...",
+	constant = "TRAVEL_TO_THE_COORDINATES_PROVIDED_AND_CLICK_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Travel to the coordinates provided and click the totems for the easiest method to get the achievement.\n\nRequires alignment with Pa'ku. You can switch loa by speaking to Chronicler Ash'tari in Dazar'alor (50.7, 35.2).\n",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "前往给出的坐标并点击图腾，这是获得该成就最简便的方法。\n\n需要与帕库结盟。你可以与达萨罗(50.7, 35.2)的编年史官阿什塔里交谈来切换洛阿。\n",
+		-- TODO: tw = "",
+	},
+});
+local YOU_CAN_GET_THIS_ACHIEVEMENT_EASILY_BY_RUNNING_DESCRIPTION = createLocalizationString({
+	readable = "You can get this achievement easily by running between the two totems at the coordinate...",
+	constant = "YOU_CAN_GET_THIS_ACHIEVEMENT_EASILY_BY_RUNNING_DESCRIPTION",
+	export = true,
+	text = {
+		en = "You can get this achievement easily by running between the two totems at the coordinates provided.\n\nRequires alignment with Gonk. You can switch loa by speaking to Chronicler Ash'tari in Dazar'alor (50.7, 35.2).\n",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在给出的坐标处，在两座图腾之间来回奔跑即可轻松获得此成就。\n\n需要与贡克结盟。你可以与达萨罗(50.7, 35.2)的编年史官阿什塔里交谈来切换洛阿。\n",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(ZANDALAR, THE_GREAT_SEAL, {
 	timeline = { ADDED_8_0_1 },
 	groups = {
@@ -15,7 +71,7 @@ maproot(ZANDALAR, THE_GREAT_SEAL, {
 			-- NEEDS CONFIRMATION: for boon of gonk and boon of pa'ku"loa expectations," do you need to do any other quests in the zuldazar storyline, or can you get both buffs right after you choose gonk or pa'ku?  i didn't do the achievement until after i had completely finished zuldazar/nazmir, so i'm not sure.
 			ach(12614, {	-- Loa Expectations
 			-- NEEDS CONFIRMATION: for gonk/pa'ku, do you need to do any other quests in the zuldazar storyline, or can you get both buffs right after you choose?  i didn't do the achievement until after i had completely finished zuldazar/nazmir, so i'm not sure.
-				description = "The best place to get this is in the \"Council Chambers\", where all six shrines are in one room. Head to the coordinates provided and enter the building. Turn left and go upstairs. There are shrines around the perimeter of the room for each loa.",
+				description = THE_BEST_PLACE_TO_GET_THIS_IS_IN_DESCRIPTION,
 				coord = { 40.8, 11.4, DAZARALOR },
 				races = HORDE_ONLY,
 				groups = {
@@ -49,7 +105,7 @@ maproot(ZANDALAR, THE_GREAT_SEAL, {
 				},
 			}),
 			ach(13039, {	-- Paku'ai
-				description = "Travel to the coordinates provided and click the totems for the easiest method to get the achievement.\n\nRequires alignment with Pa'ku. You can switch loa by speaking to Chronicler Ash'tari in Dazar'alor (50.7, 35.2).\n",
+				description = TRAVEL_TO_THE_COORDINATES_PROVIDED_AND_CLICK_THE_DESCRIPTION,
 				coords = {
 					{ 45.1, 5.28, DAZARALOR },
 					{ 46.5, 19.9, DAZARALOR },
@@ -77,7 +133,7 @@ maproot(ZANDALAR, THE_GREAT_SEAL, {
 				},
 			}),
 			ach(13038, {	-- Raptari Rider
-				description = "You can get this achievement easily by running between the two totems at the coordinates provided.\n\nRequires alignment with Gonk. You can switch loa by speaking to Chronicler Ash'tari in Dazar'alor (50.7, 35.2).\n",
+				description = YOU_CAN_GET_THIS_ACHIEVEMENT_EASILY_BY_RUNNING_DESCRIPTION,
 				coord = { 49.9, 33.3, DAZARALOR },
 				races = HORDE_ONLY,
 				groups = {

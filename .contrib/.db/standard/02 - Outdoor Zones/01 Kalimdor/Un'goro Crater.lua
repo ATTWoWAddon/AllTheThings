@@ -2,6 +2,188 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local FOUND_AROUND_FIRE_PLUM_RIDGE_IN_UNGORO_CRATER_DESCRIPTION = createLocalizationString({
+	readable = "Found around Fire Plum Ridge in Un'goro Crater and around fiery and dry areas in lower...",
+	constant = "FOUND_AROUND_FIRE_PLUM_RIDGE_IN_UNGORO_CRATER_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Found around Fire Plum Ridge in Un'goro Crater and around fiery and dry areas in lower Mount Hyjal.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "可在安戈洛环形山的火羽山周围，以及海加尔山下方炎热干燥的区域找到。",
+		-- TODO: tw = "",
+	},
+});
+local CAN_BE_FOUND_AROUND_GOLAKKA_HOT_SPRINGS_NEAR_DESCRIPTION = createLocalizationString({
+	readable = "Can be found around Golakka Hot Springs, near Elder Diemetradons.",
+	constant = "CAN_BE_FOUND_AROUND_GOLAKKA_HOT_SPRINGS_NEAR_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Can be found around Golakka Hot Springs, near Elder Diemetradons.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "可在葛拉卡温泉周围找到，靠近年长的双帆龙。",
+		-- TODO: tw = "",
+	},
+});
+local ONLY_FOUND_AROUND_WATER_IN_UNGORO_DESCRIPTION = createLocalizationString({
+	readable = "Only found around water in Un'goro.",
+	constant = "ONLY_FOUND_AROUND_WATER_IN_UNGORO_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Only found around water in Un'goro.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "仅在安戈洛的水域附近出现。",
+		-- TODO: tw = "",
+	},
+});
+local IF_YOU_HAVE_A_HERBALISM_AS_A_PROFESSION_DESCRIPTION = createLocalizationString({
+	readable = "If you have a Herbalism as a profession, you will have to use the 'Tar Scrapper' manual...",
+	constant = "IF_YOU_HAVE_A_HERBALISM_AS_A_PROFESSION_DESCRIPTION",
+	export = true,
+	text = {
+		en = "If you have a Herbalism as a profession, you will have to use the 'Tar Scrapper' manually from the Objective Tracker or from your bag.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "如果你学习了草药学专业，你必须从任务目标追踪栏或背包中手动使用“焦油刮刀”。",
+		-- TODO: tw = "",
+	},
+});
+local AFTER_COMPLETING_THIS_QUEST_YOU_WONT_BE_ABLE_DESCRIPTION = createLocalizationString({
+	readable = "After completing this quest you won't be able to pick up Speak With Spraggle breadcrumb.",
+	constant = "AFTER_COMPLETING_THIS_QUEST_YOU_WONT_BE_ABLE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "After completing this quest you won't be able to pick up |cFFFFD700Speak With Spraggle|r breadcrumb.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "完成此任务后，你将无法接取|cFFFFD700与斯普拉格交谈|r这一引路任务。",
+		-- TODO: tw = "",
+	},
+});
+local PICKING_UP_OR_COMPLETING_THIS_QUEST_WILL_MAKE_DESCRIPTION = createLocalizationString({
+	readable = "Picking up or completing this quest will make Speak with Spraggle unavailable, making i...",
+	constant = "PICKING_UP_OR_COMPLETING_THIS_QUEST_WILL_MAKE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Picking up or completing this quest will make |cFFFFD700Speak with Spraggle|r unavailable, making its quest chain and rewards unobtainable.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "接取或完成此任务会使|cFFFFD700与斯普拉格交谈|r无法接取，导致其任务链和奖励无法获得。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_QUEST_WONT_BE_AVAILABLE_IF_YOU_COMPLETE_DESCRIPTION = createLocalizationString({
+	readable = "This quest won't be available if you complete Shizzle's Flyer first.",
+	constant = "THIS_QUEST_WONT_BE_AVAILABLE_IF_YOU_COMPLETE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This quest won't be available if you complete |cFFFFD700Shizzle's Flyer|r first.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "如果你先完成|cFFFFD700希兹尔的飞行器|r，此任务将无法接取。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_QUEST_POPS_UP_WHEN_YOU_ENTER_THE_DESCRIPTION = createLocalizationString({
+	readable = "This quest pops-up when you enter the Fungal Rock cave during the quest The Apes of Un'...",
+	constant = "THIS_QUEST_POPS_UP_WHEN_YOU_ENTER_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This quest pops-up when you enter the Fungal Rock cave during the quest |cFFFFD700The Apes of Un'Goro|r.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在|cFFFFD700安戈洛的猩猩|r任务期间，进入真菌岩洞时此任务会弹出。",
+		-- TODO: tw = "",
+	},
+});
+local ENGAGE_BUT_DO_NOT_KILL_STEAMING_FURY_UNTIL_DESCRIPTION = createLocalizationString({
+	readable = "Engage, but do not kill Steaming Fury until Maximillian finished his prayer.",
+	constant = "ENGAGE_BUT_DO_NOT_KILL_STEAMING_FURY_UNTIL_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Engage, but do not kill Steaming Fury until Maximillian finished his prayer.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "与蒸汽之怒交战，但在马克西米利安完成祈祷前不要击杀它。",
+		-- TODO: tw = "",
+	},
+});
+local VENDOR_ONLY_SELLS_PLANS_TO_THOSE_WHO_HAVE_DESCRIPTION = createLocalizationString({
+	readable = "Vendor only sells plans to those who have completed the quest 'Saving My Head'.",
+	constant = "VENDOR_ONLY_SELLS_PLANS_TO_THOSE_WHO_HAVE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Vendor only sells plans to those who have completed the quest 'Saving My Head'.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "商人只向已完成任务“保住我的脑袋”的玩家出售图纸。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(KALIMDOR, UNGORO_CRATER, {
 	lore = "Un'Goro Crater is a lush jungle in southern Kalimdor, isolated from the source as it shares borders with the deserts of Feralas and Silithus. Although its borders make Un'Goro Crater a rather isolated area, many challenges await players here as they explore the wide range of exotic fauna, from aggressive plant mobs to the mighty devilsaurs.\n\nMarshal's Refuge, the main questing hub in Un'Goro, is also a cradle of references to TV Show Land of the Lost: The last names of the main characters were Marshal, Williden Marshal and Hol'anyee Marshal are clear references to main characters Will and Holly Marshal, and Un'Goro's plot revolves around massive pylons scattered across the zone, also a central part of the plot in Land of the Lost.",
 	icon =
@@ -41,19 +223,19 @@ maproot(KALIMDOR, UNGORO_CRATER, {
 			}},
 			groups = {
 				pet(632, {	-- Ash Lizard (PET!)
-					description = "Found around Fire Plum Ridge in Un'goro Crater and around fiery and dry areas in lower Mount Hyjal.",
+					description = FOUND_AROUND_FIRE_PLUM_RIDGE_IN_UNGORO_CRATER_DESCRIPTION,
 					coords = {
 						{ 50.0, 49.0, UNGORO_CRATER },	-- Fire Plum Ridge
 						{ 60.0, 70.0, MOUNT_HYJAL },	-- Fiery Mount Hyjal
 					},
 				}),
 				pet(504, {	-- Diemetradon Hatchling (PET!)
-					description = "Can be found around Golakka Hot Springs, near Elder Diemetradons.",
+					description = CAN_BE_FOUND_AROUND_GOLAKKA_HOT_SPRINGS_NEAR_DESCRIPTION,
 				}),
 				pet(631),	-- Emerald Boa (PET!)
 				pet(403),	-- Parrot (PET!)
 				pet(502, {	-- Spotted Bell Frog (PET!)
-					description = "Only found around water in Un'goro.",
+					description = ONLY_FOUND_AROUND_WATER_IN_UNGORO_DESCRIPTION,
 				}),
 			},
 		}),
@@ -879,7 +1061,7 @@ maproot(KALIMDOR, UNGORO_CRATER, {
 			}),
 			-- #endif
 			q(24699, {	-- Gormashh the Glutinous
-				description = "If you have a Herbalism as a profession, you will have to use the 'Tar Scrapper' manually from the Objective Tracker or from your bag.",
+				description = IF_YOU_HAVE_A_HERBALISM_AS_A_PROFESSION_DESCRIPTION,
 				sourceQuest = 24737,	-- Super Sticky
 				qg = 38276,	-- Tara (mobileNPC)
 				qi = 50746,	-- Tara's Tar Scraper
@@ -1062,7 +1244,7 @@ maproot(KALIMDOR, UNGORO_CRATER, {
 							{ "i", 11522 },	-- Silver Totem of Aquementas
 						},
 						coord = { 49.6, 49.6, UNGORO_CRATER },
-						description = "Use the Silter Totem of Aquementas on Blazerunner to remove his protective barrier.",
+						description = [[~L.USE_THE_SILTER_TOTEM_OF_AQUEMENTAS_ON_BLAZERUNNER_DESCRIPTION]],
 					}),
 					objective(2, {	-- 0/1 Golden Flame
 						providers = {
@@ -1187,7 +1369,7 @@ maproot(KALIMDOR, UNGORO_CRATER, {
 				lvl = 47,
 			}),
 			q(24693, {	-- Mossy Pile
-				description = "After completing this quest you won't be able to pick up |cFFFFD700Speak With Spraggle|r breadcrumb.",
+				description = AFTER_COMPLETING_THIS_QUEST_YOU_WONT_BE_ABLE_DESCRIPTION,
 				sourceQuest = 24691,	-- Peculiar Delicacies
 				qg = 10977,	-- Quixxil
 				coord = { 54.8, 63.8, UNGORO_CRATER },
@@ -1410,7 +1592,7 @@ maproot(KALIMDOR, UNGORO_CRATER, {
 				},
 			}),
 			q(24736, {	-- Shizzle's Flyer
-				description = "Picking up or completing this quest will make |cFFFFD700Speak with Spraggle|r unavailable, making its quest chain and rewards unobtainable.",
+				description = PICKING_UP_OR_COMPLETING_THIS_QUEST_WILL_MAKE_DESCRIPTION,
 				qg = 9998,	-- Shizzle
 				coord = { 43.4, 41.3, UNGORO_CRATER },
 				timeline = { ADDED_4_0_3 },
@@ -1456,7 +1638,7 @@ maproot(KALIMDOR, UNGORO_CRATER, {
 				},
 			}),
 			q(24794, {	-- Speak With Spraggle
-				description = "This quest won't be available if you complete |cFFFFD700Shizzle's Flyer|r first.",
+				description = THIS_QUEST_WONT_BE_AVAILABLE_IF_YOU_COMPLETE_DESCRIPTION,
 				sourceQuest = 24742,	-- Finding the Source
 				qg = 10302,	-- Krakle
 				coord = { 55.4, 62.5, UNGORO_CRATER },
@@ -1464,7 +1646,7 @@ maproot(KALIMDOR, UNGORO_CRATER, {
 				isBreadcrumb = true,
 			}),
 			q(24737, {	-- Super Sticky
-				description = "If you have a Herbalism as a profession, you will have to use the 'Tar Scrapper' manually from the Objective Tracker or from your bag.",
+				description = IF_YOU_HAVE_A_HERBALISM_AS_A_PROFESSION_DESCRIPTION,
 				sourceQuest = 24693,	-- Mossy Pile
 				qg = 38276,	-- Tara (mobileNPC)
 				qi = 50742,	-- Tara's Tar Scraper
@@ -1699,7 +1881,7 @@ maproot(KALIMDOR, UNGORO_CRATER, {
 				},
 			}),
 			q(24718, {	-- The Mighty U'cha
-				description = "This quest pops-up when you enter the Fungal Rock cave during the quest |cFFFFD700The Apes of Un'Goro|r.",
+				description = THIS_QUEST_POPS_UP_WHEN_YOU_ENTER_THE_DESCRIPTION,
 				sourceQuest = 24701,	-- Marshal's Refuse
 				qg = 38275,	-- Gremix <Treasure Hunter> (mobileNPC)
 				coord = { 43.1, 41.1, UNGORO_CRATER },
@@ -1796,7 +1978,7 @@ maproot(KALIMDOR, UNGORO_CRATER, {
 				timeline = { ADDED_4_0_3 },
 			}),
 			q(24706, {	-- The Spirits of Golakka Hot Springs
-				description = "Engage, but do not kill Steaming Fury until Maximillian finished his prayer.",
+				description = ENGAGE_BUT_DO_NOT_KILL_STEAMING_FURY_UNTIL_DESCRIPTION,
 				sourceQuests = {
 					24705,	-- Town Dwellers Were Made to be Saved
 					24704,	-- The Evil Dragons of Un'Goro Crater
@@ -2188,7 +2370,7 @@ maproot(KALIMDOR, UNGORO_CRATER, {
 			n(115923, {	-- Ko'Zan <Courier>
 				sourceQuest = 45057,	-- Saving My Head
 				coord = { 43.6, 41.4, UNGORO_CRATER },
-				description = "Vendor only sells plans to those who have completed the quest 'Saving My Head'.",
+				description = VENDOR_ONLY_SELLS_PLANS_TO_THOSE_WHO_HAVE_DESCRIPTION,
 				timeline = { ADDED_7_2_0 },
 				groups = {
 					i(142383, {	-- Plans: Darkspear (RECIPE!)

@@ -2,6 +2,26 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local FOUND_INSIDE_TELOTHARAN_TRAPPED_IN_A_WEB_FREE_DESCRIPTION = createLocalizationString({
+	readable = "Found inside Teloth'aran trapped in a web. Free him and he'll join you in Shal'Aran!",
+	constant = "FOUND_INSIDE_TELOTHARAN_TRAPPED_IN_A_WEB_FREE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Found inside |cFFFFD700Teloth'aran|r trapped in a web. Free him and he'll join you in Shal'Aran!",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在|cFFFFD700泰洛瑟兰|r内被发现，他被困在蛛网中。解救他后，他会前往沙尔艾兰与你会合！",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(BROKEN_ISLES, SURAMAR, {
 	n(RARES, sharedData({
 		-- #IF AFTER 11.2.5
@@ -185,7 +205,7 @@ maproot(BROKEN_ISLES, SURAMAR, {
 			questID = 43795,
 			coord = { 54.7, 46.1, SURAMAR },
 			isDaily = IGNORED_VALUE,
-			description = "Found inside |cFFFFD700Teloth'aran|r trapped in a web. Free him and he'll join you in Shal'Aran!",
+			description = FOUND_INSIDE_TELOTHARAN_TRAPPED_IN_A_WEB_FREE_DESCRIPTION,
 		}),
 		n(103841, {	-- Shadowquill
 			questID = 43996,

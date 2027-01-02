@@ -2,6 +2,26 @@
 --      E X P A N S I O N   F E A T U R E S    M O D U L E       --
 -------------------------------------------------------------------
 
+-- Descriptions used by this file.
+local RUNS_AROUND_IN_THE_VILLAGE_DESCRIPTION = createLocalizationString({
+	readable = "Runs around in the village.",
+	constant = "RUNS_AROUND_IN_THE_VILLAGE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Runs around in the village.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在村子里四处跑动。",
+		-- TODO: tw = "",
+	},
+});
+
 local ALIERON_SEAMOTH = 194967;
 local AQUATIC_MAW = 201400;
 local AWAKENED_FROST = 190329;
@@ -52,7 +72,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 				} },
 			}),
 			n(186564, {	-- Jiq
-				description = "Runs around in the village.",
+				description = RUNS_AROUND_IN_THE_VILLAGE_DESCRIPTION,
 				coord = { 13.5, 48.7, THE_AZURE_SPAN },
 				sym = { { "select", "itemID",
 					------ RENOWN 9 ------

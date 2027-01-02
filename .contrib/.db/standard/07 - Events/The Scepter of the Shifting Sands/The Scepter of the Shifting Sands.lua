@@ -149,7 +149,7 @@ root(ROOTS.WorldEvents, n(THE_SCEPTER_OF_THE_SHIFTING_SANDS,
 					qg = 15526,	-- Meridith the Mermaiden
 					qi = 21032,	-- Meridith's Love Letter
 					-- #if BEFORE CATA
-					description = "You must be on the quest 'Draconic for Dummies' for this quest to be available.",
+					description = [[~L.YOU_MUST_BE_ON_THE_QUEST_DRACONIC_FOR_DESCRIPTION]],
 					-- #endif
 					coord = { 59.4, 96.0, TANARIS },
 					lvl = 60,
@@ -165,7 +165,7 @@ root(ROOTS.WorldEvents, n(THE_SCEPTER_OF_THE_SHIFTING_SANDS,
 							cr = 11583,	-- Nefarian
 						}),
 						i(21142, {	-- From the Desk of Lord Victor Nefarius
-							description = "You get this if you don't manage to kill Nefarian in time after starting the quest from Vaelastrasz.",
+							description = [[~L.YOU_GET_THIS_IF_YOU_DONT_MANAGE_TO_DESCRIPTION]],
 							cr = 11583,	-- Nefarian
 						}),
 						i(21529),	-- Amulet of Shadow Shielding
@@ -192,7 +192,7 @@ root(ROOTS.WorldEvents, n(THE_SCEPTER_OF_THE_SHIFTING_SANDS,
 					},
 				}),
 				q(8598, {	-- rAnS0m
-					description = "The dirt is on an island waaaaaay south of Tanaris. You'll need to speak to Meridith to get a buff to swim fast enough to reach the island without dying to Fatigue.",
+					description = [[~L.THE_DIRT_IS_ON_AN_ISLAND_WAAAAAAY_SOUTH_DESCRIPTION]],
 					sourceQuest = 8599,	-- Love Song for Narain
 					provider = { "o", 180652 },	-- Freshly Dug Dirt
 					qi = 21029,	-- Ransom Letter (PQI!)
@@ -311,7 +311,7 @@ root(ROOTS.WorldEvents, n(THE_SCEPTER_OF_THE_SHIFTING_SANDS,
 					},
 				}),
 				q(8736, {	-- The Nightmare Manifests
-					description = "You do NOT want to kill Eranikus or allow Remulos to die.",
+					description = [[~L.YOU_DO_NOT_WANT_TO_KILL_ERANIKUS_OR_DESCRIPTION]],
 					sourceQuest = 8735,	-- The Nightmare's Corruption
 					qg = 11832,	-- Keeper Remulos
 					coord = { 36.18, 41.79, MOONGLADE },
@@ -341,7 +341,7 @@ root(ROOTS.WorldEvents, n(THE_SCEPTER_OF_THE_SHIFTING_SANDS,
 						}),
 						objective(2, {	-- 0/1 Fragment of the Nightmare's Corruption (Duskwood)
 							provider = { "i", 21149 },	-- Fragment of the Nightmare's Corruption
-							description = "It is recommended that you bring at least 30 players and they should be experienced raiders.",
+							description = [[~L.IT_IS_RECOMMENDED_THAT_YOU_BRING_AT_LEAST_DESCRIPTION]],
 							coord = { 48.0, 33.0, DUSKWOOD },
 							cr = 15625,	-- Twilight Corrupter
 						}),
@@ -427,7 +427,7 @@ root(ROOTS.WorldEvents, n(THE_SCEPTER_OF_THE_SHIFTING_SANDS,
 								{ "o", 180669 },	-- Swirling Maelstrom
 								{ "i", 21136 },	-- Arcanite Buoy
 							},
-							description = "This summons a 40 man raid boss.",
+							description = [[~L.THIS_SUMMONS_A_MAN_RAID_BOSS_DESCRIPTION]],
 							coord = { 65.0, 55.0, AZSHARA },
 							cr = 15571,	-- Maws
 						}),
@@ -465,7 +465,7 @@ root(ROOTS.WorldEvents, n(THE_SCEPTER_OF_THE_SHIFTING_SANDS,
 					lvl = 60,
 				}),
 				q(8286, {	-- What Tomorrow Brings
-					description = "This quest line is a prerequisite for the Ahn'Qiraj scepter line used to open the doors to Ahn'Qiraj.",
+					description = [[~L.THIS_QUEST_LINE_IS_A_PREREQUISITE_FOR_THE_DESCRIPTION]],
 					qg = 15180,	-- Baristolth of the Shifting Sands
 					coord = { 49.5, 36.4, SILITHUS },
 					lvl = 60,
@@ -473,7 +473,7 @@ root(ROOTS.WorldEvents, n(THE_SCEPTER_OF_THE_SHIFTING_SANDS,
 			}),
 			n(REWARDS, {
 				i(20402, {	-- Agent of Nozdormu
-					description = "A friendly player can use their Proxy of Nozdormu to grant an undeputized player Agency to collect fragments. Oh joy. Enjoy the suffering.",
+					description = [[~L.A_FRIENDLY_PLAYER_CAN_USE_THEIR_PROXY_OF_DESCRIPTION]],
 					cost = {{ "i", 20403, 1 }},	-- Proxy of Nozdormu
 				}),
 			}),

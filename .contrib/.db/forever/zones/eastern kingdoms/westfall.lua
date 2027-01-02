@@ -46,7 +46,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.WESTFALL, {
 		}),
 		pickpocketing({
 			i(7923, {	-- Defias Tower Key (QI!)
-				description = "Can also be killed for the key, though hits hard for lower level rogues.",
+				description = [[~L.CAN_ALSO_BE_KILLED_FOR_THE_KEY_THOUGH_DESCRIPTION]],
 				coord = { 68.6, 72.2, MAP.WESTFALL },
 				cr = 7051,	-- Malformed Defias Drone
 			}),
@@ -146,7 +146,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.WESTFALL, {
 				},
 			}),
 			q(3861, {	-- CLUCK!
-				description = "Simply target any Chicken and spam |cFFFFD700/chicken|r at it until it emotes at you. This will take about 100 emotes. (make a macro!)\n\nOnce it does, type /cheer with it targetted.\n\nThe Chicken will never turn friendly for a Horde player, even if they get the emote.",
+				description = [[~L.SIMPLY_TARGET_ANY_CHICKEN_AND_SPAM_CHICKEN_AT_DESCRIPTION]],
 				qg = 620,	-- Chicken
 				maps = {
 					MAP.DUSKWOOD,
@@ -166,7 +166,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.WESTFALL, {
 					}),
 					o(161513, {	-- Farm Chicken Egg
 						i(11110, {	-- Westfall Chicken (PET!)
-							description = "A Horde player can get this pet if they have an Alliance character complete the quest itself and allow the Horde player to loot the egg.",
+							description = [[~L.A_HORDE_PLAYER_CAN_GET_THIS_PET_IF_DESCRIPTION]],
 						}),
 					}),
 				},
@@ -838,7 +838,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.WESTFALL, {
 		}),
 		n(RARES, {
 			n(520, {	-- Brack
-				description = "Brack is running up and down the beach.",
+				description = [[~L.BRACK_IS_RUNNING_UP_AND_DOWN_THE_BEACH_DESCRIPTION]],
 				coords = {
 					{ 26.2, 65.6, MAP.WESTFALL },
 					{ 26.6, 56.4, MAP.WESTFALL },
@@ -874,8 +874,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.WESTFALL, {
 				},
 			}),
 			n(572, {	-- Leprithus
-				description =
-					"Spawns at BOTH the northern and west-most southern spawn points at approximately 20:00/8 PM server time. If you are quick, you could probably snag both.",
+				description = [[~L.SPAWNS_AT_BOTH_THE_NORTHERN_AND_WEST_MOST_DESCRIPTION]],
 				coords = {
 					{ 42.4, 30.8, MAP.WESTFALL },
 					{ 65.2, 63.2, MAP.WESTFALL },
@@ -887,8 +886,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.WESTFALL, {
 				},
 			}),
 			n(1424, {	-- Master Digger
-				description =
-					"Spawns inside Jangolode Mine.",
+				description = [[~L.SPAWNS_INSIDE_JANGOLODE_MINE_DESCRIPTION]],
 				coord = { 46.2, 18.6, MAP.WESTFALL },
 				groups = {
 					i(6205),	-- Burrowing Shovel
@@ -905,7 +903,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.WESTFALL, {
 				},
 			}),
 			n(519, {	-- Slark
-				description = "Slark is running around the beach.",
+				description = [[~L.SLARK_IS_RUNNING_AROUND_THE_BEACH_DESCRIPTION]],
 				coords = {
 					{ 26.2, 65.6, MAP.WESTFALL },
 					{ 26.6, 56.4, MAP.WESTFALL },
@@ -1097,7 +1095,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.WESTFALL, {
 				lvl = 10,
 			}),
 			i(2673, {	-- Coyote Meat
-				description = "Only drops from coyotes in Westfall.",
+				description = [[~L.ONLY_DROPS_FROM_COYOTES_IN_WESTFALL_DESCRIPTION]],
 				coord = { 49.4, 24.5, MAP.WESTFALL },	-- Furlbrow's Pumpkin Farm
 				crs = {
 					834,	-- Coyote

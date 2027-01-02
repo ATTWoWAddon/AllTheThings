@@ -2,6 +2,296 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local ONLY_SPAWNS_IF_THE_AYLAAG_CAMP_IS_STATIONED_DESCRIPTION = createLocalizationString({
+	readable = "Only spawns if the Aylaag Camp is stationed west.",
+	constant = "ONLY_SPAWNS_IF_THE_AYLAAG_CAMP_IS_STATIONED_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Only spawns if the Aylaag Camp is stationed west.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "仅当艾拉格营地驻扎在西部时刷新。",
+		-- TODO: tw = "",
+	},
+});
+local CHANCE_TO_SPAWN_AFTER_KILLING_ANY_NEARBY_NOKHUD_DESCRIPTION = createLocalizationString({
+	readable = "Chance to spawn after killing any nearby Nokhud Mobs. Yells 'Filth! I will end you for...",
+	constant = "CHANCE_TO_SPAWN_AFTER_KILLING_ANY_NEARBY_NOKHUD_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Chance to spawn after killing any nearby Nokhud Mobs. Yells 'Filth! I will end you for your actions!' upon spawning.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "击杀附近任意诺库德怪物后有几率刷新。刷新时会大喊“秽物！我会为你的行为终结你！”",
+		-- TODO: tw = "",
+	},
+});
+local ONLY_AVAILABLE_IF_THE_AYLAAG_CAMP_IS_STATIONED_DESCRIPTION = createLocalizationString({
+	readable = "Only available if the Aylaag Camp is stationed north. Chance to spawn upon killing Sutaan.",
+	constant = "ONLY_AVAILABLE_IF_THE_AYLAAG_CAMP_IS_STATIONED_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Only available if the Aylaag Camp is stationed north.\nChance to spawn upon killing Sutaan.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "仅当艾拉格营地驻扎在北部时可用。\n击杀苏坦后有几率刷新。",
+		-- TODO: tw = "",
+	},
+});
+local ONLY_SPAWNS_IF_THE_AYLAAG_CAMP_IS_STATIONED_BC888_DESCRIPTION = createLocalizationString({
+	readable = "Only spawns if the Aylaag Camp is stationed north. There will be some glowing fish in t...",
+	constant = "ONLY_SPAWNS_IF_THE_AYLAAG_CAMP_IS_STATIONED_BC888_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Only spawns if the Aylaag Camp is stationed north.\nThere will be some glowing fish in the water when he is summonable. Click on the weapon rack, shoot the fish. When all fish are eliminated, the boss will spawn.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "仅当艾拉格营地驻扎在北部时刷新。\n当可召唤他时，水中会出现一些发光的鱼。点击武器架，射击鱼。清除所有鱼后，首领就会刷新。",
+		-- TODO: tw = "",
+	},
+});
+local ONLY_SPAWNS_IF_THE_AYLAAG_CAMP_IS_STATIONED_BB654_DESCRIPTION = createLocalizationString({
+	readable = "Only spawns if the Aylaag Camp is stationed north. Cave Entrance: 79.2, 36.6.",
+	constant = "ONLY_SPAWNS_IF_THE_AYLAAG_CAMP_IS_STATIONED_BB654_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Only spawns if the Aylaag Camp is stationed north.\nCave Entrance: 79.2, 36.6.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "仅当艾拉格营地驻扎在北部时刷新。\n洞穴入口：79.2, 36.6。",
+		-- TODO: tw = "",
+	},
+});
+local SPAWNS_DURING_THE_AYLAAG_CARAVAN_ESCORT_FROM_RIVER_DESCRIPTION = createLocalizationString({
+	readable = "Spawns during the Aylaag Caravan escort from River Camp to Eaglewatch Outpost.",
+	constant = "SPAWNS_DURING_THE_AYLAAG_CARAVAN_ESCORT_FROM_RIVER_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Spawns during the Aylaag Caravan escort from River Camp to Eaglewatch Outpost.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在艾拉格商队从河畔营地护送前往鹰望哨所的途中刷新。",
+		-- TODO: tw = "",
+	},
+});
+local SPAWNS_DURING_THE_AYLAAG_CARAVAN_ESCORT_FROM_EAGLEWATCH_DESCRIPTION = createLocalizationString({
+	readable = "Spawns during the Aylaag Caravan escort from Eaglewatch Outpost to Aylaag Outpost.",
+	constant = "SPAWNS_DURING_THE_AYLAAG_CARAVAN_ESCORT_FROM_EAGLEWATCH_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Spawns during the Aylaag Caravan escort from Eaglewatch Outpost to Aylaag Outpost.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在艾拉格商队从鹰望哨所护送前往艾拉格哨所的途中刷新。",
+		-- TODO: tw = "",
+	},
+});
+local ONLY_AVAILABLE_IF_THE_AYLAAG_CAMP_IS_STATIONED_69948_DESCRIPTION = createLocalizationString({
+	readable = "Only available if the Aylaag Camp is stationed at the south east. Requires 5 Enriched S...",
+	constant = "ONLY_AVAILABLE_IF_THE_AYLAAG_CAMP_IS_STATIONED_69948_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Only available if the Aylaag Camp is stationed at the south east.\nRequires 5 Enriched Soil used on the mushroom in the cave at 59.71, 68.10 to spawn this rare. The Enriched Soil can be looted from piles of dirt scattered around the bottom of the lake in Mirror of the Sky and underwater in the surrounding area. The coordinates indicate possible spots for the Dirt Piles.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "仅当艾拉格营地驻扎在东南部时可用。\n需要使用5个肥沃土壤施用于位于59.71, 68.10的洞穴中的蘑菇上，才能刷新这只稀有怪。肥沃土壤可从天空之镜湖底及周边区域水下的土堆中拾取。坐标表示土堆可能出现的位置。",
+		-- TODO: tw = "",
+	},
+});
+local REQUIRES_DUCK_TRAP_KIT_PURCHASED_FROM_A_NEARBY_DESCRIPTION = createLocalizationString({
+	readable = "Requires Duck Trap Kit, purchased from a nearby camp (northern waypoint). You'll need a...",
+	constant = "REQUIRES_DUCK_TRAP_KIT_PURCHASED_FROM_A_NEARBY_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Requires Duck Trap Kit, purchased from a nearby camp (northern waypoint).\n\nYou'll need a rank 1 of these reagents:\n\n1 x Large Sturdy Femur\n\n3 x Contoured Fowlfeather\n\n2 x Tallstrider Sinew\n\nUse the item to trap a duck and then go to southern waypoint & put the trapped duck into the nest.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "需要捕鸭陷阱套件，可从附近营地（北部路标）购买。\n\n你需要1星品质的以下材料：\n\n1 × 大块坚韧股骨\n\n3 × 匀称禽羽\n\n2 × 陆行鸟肌腱\n\n使用该物品困住一只鸭子，然后前往南部路标，将被困住的鸭子放入巢中。",
+		-- TODO: tw = "",
+	},
+});
+local REQUIRES_DUCK_TRAP_KIT_PURCHASED_FROM_A_NEARBY_9812E_DESCRIPTION = createLocalizationString({
+	readable = "Requires Duck Trap Kit, purchased from a nearby camp (northern waypoint). You'll need a...",
+	constant = "REQUIRES_DUCK_TRAP_KIT_PURCHASED_FROM_A_NEARBY_9812E_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Requires Duck Trap Kit, purchased from a nearby camp (northern waypoint).\n\nYou'll need a rank 1 of these reagents:\n\n1 x Primal Molten Alloy\n\n3 x Resilient Leather\n\n4 x Spool of Wilderthread\n\nUse the item to trap a duck and then go to southern waypoint & put the trapped duck into the nest.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "需要捕鸭陷阱套件，可从附近营地（北部路标）购买。\n\n你需要1星品质的以下材料：\n\n1 × 原始熔融合金\n\n3 × 强韧皮革\n\n4 × 狂野丝线轴\n\n使用该物品困住一只鸭子，然后前往南部路标，将被困住的鸭子放入巢中。",
+		-- TODO: tw = "",
+	},
+});
+local FEED_DAWNBELL_AT_THE_SOUTHERN_WAYPOINT_A_SUGARWING_DESCRIPTION = createLocalizationString({
+	readable = "Feed Dawnbell at the southern waypoint a Sugarwing Cupcake & then follow her to the rare.",
+	constant = "FEED_DAWNBELL_AT_THE_SOUTHERN_WAYPOINT_A_SUGARWING_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Feed Dawnbell at the southern waypoint a Sugarwing Cupcake & then follow her to the rare.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在南部路标喂黎明铃一个糖翼纸杯蛋糕，然后跟随她前往稀有怪处。",
+		-- TODO: tw = "",
+	},
+});
+local ONLY_SPAWNS_IF_THE_AYLAAG_CAMP_IS_STATIONED_C55B2_DESCRIPTION = createLocalizationString({
+	readable = "Only spawns if the Aylaag Camp is stationed at the south east.",
+	constant = "ONLY_SPAWNS_IF_THE_AYLAAG_CAMP_IS_STATIONED_C55B2_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Only spawns if the Aylaag Camp is stationed at the south east.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "仅当艾拉格营地驻扎在东南部时刷新。",
+		-- TODO: tw = "",
+	},
+});
+local WHILE_THIS_ITEM_CAN_DROP_FROM_ALMOST_EVERY_DESCRIPTION = createLocalizationString({
+	readable = "While this item can drop from almost every Dragonflight Rare, its best farmed by killin...",
+	constant = "WHILE_THIS_ITEM_CAN_DROP_FROM_ALMOST_EVERY_DESCRIPTION",
+	export = true,
+	text = {
+		en = "While this item can drop from almost every Dragonflight Rare, its best farmed by killing the Territorial Coastling Rare.\n\nDroprate is around 75%.\n\nThe Rare is once per Character.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "虽然此物品几乎可由所有《巨龙时代》稀有怪掉落，但击杀领地海岸幼龙稀有怪是最佳的获取方式。\n\n掉率约为75%。\n\n该稀有怪每个角色只能击杀一次。",
+		-- TODO: tw = "",
+	},
+});
+local ONLY_AVAILABLE_IF_THE_AYLAAG_CAMP_IS_STATIONED_BB7B1_DESCRIPTION = createLocalizationString({
+	readable = "Only available if the Aylaag Camp is stationed at the south east. Spawns from the egg a...",
+	constant = "ONLY_AVAILABLE_IF_THE_AYLAAG_CAMP_IS_STATIONED_BB7B1_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Only available if the Aylaag Camp is stationed at the south east.\nSpawns from the egg after killing 5 nearby egg channelers.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "仅当艾拉格营地驻扎在东南部时可用。\n击杀附近5个对蛋引导的施法者后，会从蛋中刷新。",
+		-- TODO: tw = "",
+	},
+});
+local ONLY_SPAWNS_IF_THE_AYLAAG_CAMP_IS_STATIONED_3AB5A_DESCRIPTION = createLocalizationString({
+	readable = "Only spawns if the Aylaag Camp is stationed north.",
+	constant = "ONLY_SPAWNS_IF_THE_AYLAAG_CAMP_IS_STATIONED_3AB5A_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Only spawns if the Aylaag Camp is stationed north.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "仅当艾拉格营地驻扎在北部时刷新。",
+		-- TODO: tw = "",
+	},
+});
+local USE_HISS_ON_NEARBY_JUVENILE_WIND_SERPENTS_TO_DESCRIPTION = createLocalizationString({
+	readable = "Use /hiss on 4 nearby Juvenile Wind Serpents to spawn.",
+	constant = "USE_HISS_ON_NEARBY_JUVENILE_WIND_SERPENTS_TO_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Use /hiss on 4 nearby Juvenile Wind Serpents to spawn.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "对附近4只幼年风蛇使用 /hiss 以刷新。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(DRAGON_ISLES, OHNAHRAN_PLAINS, {
 	timeline = { ADDED_10_0_2_LAUNCH },
 	groups = {
@@ -13,7 +303,7 @@ maproot(DRAGON_ISLES, OHNAHRAN_PLAINS, {
 				questID = 73903,
 			}),
 			n(193128, {	-- Blightpaw the Depraved
-				description = "Speak to nearby NPC to spawn.",
+				description = [[~L.SPEAK_TO_NEARBY_NPC_TO_SPAWN_DESCRIPTION]],
 				cr = 193222,	-- Archaeologist Koranir
 				coord = { 90.2, 40.2, OHNAHRAN_PLAINS },
 				questID = 74096,
@@ -31,7 +321,7 @@ maproot(DRAGON_ISLES, OHNAHRAN_PLAINS, {
 				},
 			}),
 			n(195186, {	-- Cinta the Forgotten
-				description = "Only spawns if the Aylaag Camp is stationed west.",
+				description = ONLY_SPAWNS_IF_THE_AYLAAG_CAMP_IS_STATIONED_DESCRIPTION,
 				coord = { 31.3, 76.0, OHNAHRAN_PLAINS },
 				questID = 73950,
 			}),
@@ -44,7 +334,7 @@ maproot(DRAGON_ISLES, OHNAHRAN_PLAINS, {
 			}),
 			n(192020, {	-- Eaglemaster Niraak
 				coord = { 49.5, 67.0, OHNAHRAN_PLAINS },
-				description = "Chance to spawn after killing any nearby Nokhud Mobs. Yells 'Filth! I will end you for your actions!' upon spawning.",
+				description = CHANCE_TO_SPAWN_AFTER_KILLING_ANY_NEARBY_NOKHUD_DESCRIPTION,
 				questID = 74063,
 				groups = {
 					-- #if AFTER 10.0.5
@@ -71,12 +361,12 @@ maproot(DRAGON_ISLES, OHNAHRAN_PLAINS, {
 				},
 			}),
 			n(187781, {	-- Hamett <Rockfang Matriarch>
-				description = "Only available if the Aylaag Camp is stationed north.\nChance to spawn upon killing Sutaan.",
+				description = ONLY_AVAILABLE_IF_THE_AYLAAG_CAMP_IS_STATIONED_DESCRIPTION,
 				coord = { 85.4, 15.8, OHNAHRAN_PLAINS },
 				questID = 73951,
 			}),
 			n(188095, {	-- Hunter of the Deep
-				description = "Only spawns if the Aylaag Camp is stationed north.\nThere will be some glowing fish in the water when he is summonable. Click on the weapon rack, shoot the fish. When all fish are eliminated, the boss will spawn.",
+				description = ONLY_SPAWNS_IF_THE_AYLAAG_CAMP_IS_STATIONED_BC888_DESCRIPTION,
 				coord = { 80.5, 42.2, OHNAHRAN_PLAINS },
 				questID = 73966,
 			}),
@@ -90,7 +380,7 @@ maproot(DRAGON_ISLES, OHNAHRAN_PLAINS, {
 				},
 			}),
 			n(188124, {	-- Irontree
-				description = "Only spawns if the Aylaag Camp is stationed north.\nCave Entrance: 79.2, 36.6.",
+				description = ONLY_SPAWNS_IF_THE_AYLAAG_CAMP_IS_STATIONED_BB654_DESCRIPTION,
 				coords = {
 					{ 79.2, 36.6, OHNAHRAN_PLAINS },	-- Cave Entrance
 					{ 80.5, 37.8, OHNAHRAN_PLAINS },	-- Boss
@@ -115,7 +405,7 @@ maproot(DRAGON_ISLES, OHNAHRAN_PLAINS, {
 				},
 			}),
 			n(195409, {	-- Makhra the Ashtouched <Corrupted Child of Ohn'ahra>
-				description = "Only spawns if the Aylaag Camp is stationed west.",
+				description = ONLY_SPAWNS_IF_THE_AYLAAG_CAMP_IS_STATIONED_DESCRIPTION,
 				coord = { 32.7, 38.1, OHNAHRAN_PLAINS },
 				questID = 73968,
 			}),
@@ -126,14 +416,14 @@ maproot(DRAGON_ISLES, OHNAHRAN_PLAINS, {
 				questID = 74093,
 			}),
 			n(187219, {	-- Nokhud Warmaster
-				description = "Spawns during the Aylaag Caravan escort from River Camp to Eaglewatch Outpost.",
+				description = SPAWNS_DURING_THE_AYLAAG_CARAVAN_ESCORT_FROM_RIVER_DESCRIPTION,
 				-- coord = { X, Y, OHNAHRAN_PLAINS },
 				-- questID = ,
 				-- groups = {
 				-- },
 			}),
 			n(196350, {	-- Old Stormhide
-				description = "Spawns during the Aylaag Caravan escort from Eaglewatch Outpost to Aylaag Outpost.",
+				description = SPAWNS_DURING_THE_AYLAAG_CARAVAN_ESCORT_FROM_EAGLEWATCH_DESCRIPTION,
 				-- coord = { X, Y, OHNAHRAN_PLAINS },
 				-- questID = ,
 				-- groups = {
@@ -141,7 +431,7 @@ maproot(DRAGON_ISLES, OHNAHRAN_PLAINS, {
 			}),
 			-- n(193235),	-- Oshigol // under DF/Timed Based Rare
 			n(191950, {	-- Porta the Overgrown
-				description = "Only available if the Aylaag Camp is stationed at the south east.\nRequires 5 Enriched Soil used on the mushroom in the cave at 59.71, 68.10 to spawn this rare. The Enriched Soil can be looted from piles of dirt scattered around the bottom of the lake in Mirror of the Sky and underwater in the surrounding area. The coordinates indicate possible spots for the Dirt Piles.",
+				description = ONLY_AVAILABLE_IF_THE_AYLAAG_CAMP_IS_STATIONED_69948_DESCRIPTION,
 				coords = {
 					{ 59.6, 68.0, OHNAHRAN_PLAINS },	-- Boss
 					{ 50.5, 70.2, OHNAHRAN_PLAINS },	-- Soil Spawn possibility
@@ -161,11 +451,10 @@ maproot(DRAGON_ISLES, OHNAHRAN_PLAINS, {
 				isDaily = IGNORED_VALUE,
 			}),
 			n(192557, {	-- Quackers the Terrible
-				description =
 					-- #if AFTER 10.0.5
-					"Requires Duck Trap Kit, purchased from a nearby camp (northern waypoint).\n\nYou'll need a rank 1 of these reagents:\n\n1 x Large Sturdy Femur\n\n3 x Contoured Fowlfeather\n\n2 x Tallstrider Sinew\n\nUse the item to trap a duck and then go to southern waypoint & put the trapped duck into the nest.",
+					description = REQUIRES_DUCK_TRAP_KIT_PURCHASED_FROM_A_NEARBY_DESCRIPTION,
 					-- #else
-					"Requires Duck Trap Kit, purchased from a nearby camp (northern waypoint).\n\nYou'll need a rank 1 of these reagents:\n\n1 x Primal Molten Alloy\n\n3 x Resilient Leather\n\n4 x Spool of Wilderthread\n\nUse the item to trap a duck and then go to southern waypoint & put the trapped duck into the nest.",
+					description = REQUIRES_DUCK_TRAP_KIT_PURCHASED_FROM_A_NEARBY_9812E_DESCRIPTION,
 					-- #endif
 				coords = {
 					{ 68.2, 79.2, OHNAHRAN_PLAINS },
@@ -182,13 +471,13 @@ maproot(DRAGON_ISLES, OHNAHRAN_PLAINS, {
 				isDaily = IGNORED_VALUE,
 			}),
 			n(195223, {	-- Rustlily <Nimblewing Matriarch>
-				description = "Only spawns if the Aylaag Camp is stationed west.",
+				description = ONLY_SPAWNS_IF_THE_AYLAAG_CAMP_IS_STATIONED_DESCRIPTION,
 				coord = { 42.6, 44.6, OHNAHRAN_PLAINS },
 				questID = 73973,
 			}),
 			n(193215, {	-- Scaleseeker Mezeri
 				crs = { 193224 },	-- Dawnbell
-				description = "Feed Dawnbell at the southern waypoint a Sugarwing Cupcake & then follow her to the rare.",
+				description = FEED_DAWNBELL_AT_THE_SOUTHERN_WAYPOINT_A_SUGARWING_DESCRIPTION,
 				coords = {
 					{ 16.6, 51.2, OHNAHRAN_PLAINS },	-- Dawnbell
 					{ 20.3, 43.7, OHNAHRAN_PLAINS },	-- Rare
@@ -249,7 +538,7 @@ maproot(DRAGON_ISLES, OHNAHRAN_PLAINS, {
 				},
 			}),
 			n(191842, {	-- Sulfurion
-				description = "Only spawns if the Aylaag Camp is stationed at the south east.",
+				description = ONLY_SPAWNS_IF_THE_AYLAAG_CAMP_IS_STATIONED_C55B2_DESCRIPTION,
 				coord = { 78.3, 83.0, OHNAHRAN_PLAINS },
 				questID = 73974,
 			}),
@@ -264,19 +553,19 @@ maproot(DRAGON_ISLES, OHNAHRAN_PLAINS, {
 				isDaily = IGNORED_VALUE,
 				groups = {
 					i(200212, {	-- Sand-Encrusted Greaves
-						description = "While this item can drop from almost every Dragonflight Rare, its best farmed by killing the Territorial Coastling Rare.\n\nDroprate is around 75%.\n\nThe Rare is once per Character.",
+						description = WHILE_THIS_ITEM_CAN_DROP_FROM_ALMOST_EVERY_DESCRIPTION,
 					}),
 				},
 			}),
 			n(196334, {	-- The Great Enla <Scourge of the Plains>
-				description = "Spawns during the Aylaag Caravan escort from Eaglewatch Outpost to Aylaag Outpost.",
+				description = SPAWNS_DURING_THE_AYLAAG_CARAVAN_ESCORT_FROM_EAGLEWATCH_DESCRIPTION,
 				-- coord = { X, Y, OHNAHRAN_PLAINS },
 				-- questID = ,
 				-- groups = {
 				-- },
 			}),
 			n(195204, {	-- The Jolly Giant
-				description = "Only spawns if the Aylaag Camp is stationed west.",
+				description = ONLY_SPAWNS_IF_THE_AYLAAG_CAMP_IS_STATIONED_DESCRIPTION,
 				coord = { 27.6, 55.6, OHNAHRAN_PLAINS },
 				questID = 73976,
 			}),
@@ -286,7 +575,7 @@ maproot(DRAGON_ISLES, OHNAHRAN_PLAINS, {
 				isDaily = IGNORED_VALUE,
 			}),
 			n(192453, {	-- Vaniik the Stormtouched <Corrupted Child of Ohn'ahra>
-				description = "Only spawns if the Aylaag Camp is stationed at the south east.",
+				description = ONLY_SPAWNS_IF_THE_AYLAAG_CAMP_IS_STATIONED_C55B2_DESCRIPTION,
 				coord = { 82.0, 63.0, OHNAHRAN_PLAINS },
 				questID = 73978,
 			}),
@@ -298,7 +587,7 @@ maproot(DRAGON_ISLES, OHNAHRAN_PLAINS, {
 				},
 			}),
 			n(192364, {	-- Windscale the Stormborn
-				description = "Only available if the Aylaag Camp is stationed at the south east.\nSpawns from the egg after killing 5 nearby egg channelers.",
+				description = ONLY_AVAILABLE_IF_THE_AYLAAG_CAMP_IS_STATIONED_BB7B1_DESCRIPTION,
 				crs = {
 					192367,	-- Nokhud Galebringer
 					192357,	-- Storm-touched Egg
@@ -325,12 +614,12 @@ maproot(DRAGON_ISLES, OHNAHRAN_PLAINS, {
 				},
 			}),
 			n(188451, {	-- Zerimek <The Darkened Cloud>
-				description = "Only spawns if the Aylaag Camp is stationed north.",
+				description = ONLY_SPAWNS_IF_THE_AYLAAG_CAMP_IS_STATIONED_3AB5A_DESCRIPTION,
 				coord = { 72.2, 23.2, OHNAHRAN_PLAINS },
 				questID = 73980,
 			}),
 			n(193140, {	-- Zarizz
-				description = "Use /hiss on 4 nearby Juvenile Wind Serpents to spawn.",
+				description = USE_HISS_ON_NEARBY_JUVENILE_WIND_SERPENTS_TO_DESCRIPTION,
 				coord = { 30.3, 62.1, OHNAHRAN_PLAINS },
 				questID = 74091,
 				groups = {

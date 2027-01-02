@@ -2,6 +2,26 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local THIS_ITEM_IS_ONLY_NATURALLY_ACCESSIBLE_TO_ALLIANCE_DESCRIPTION = createLocalizationString({
+	readable = "This item is only naturally accessible to Alliance players due to the allegiance of the...",
+	constant = "THIS_ITEM_IS_ONLY_NATURALLY_ACCESSIBLE_TO_ALLIANCE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This item is only naturally accessible to Alliance players due to the allegiance of the creatures that drop this item.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "由于掉落此物品的生物的阵营归属，只有联盟玩家才能自然获得此物品。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(MAP.KALIMDOR, MAP.ASHENVALE, {
 	lore = "Ashenvale is a beautiful forest and ancestral home of the Night Elves that has recently come under attack by the Horde. The capital city of Astranaar is under attack, as well as the forest from the Warsong Lumber Camp.",
 	icon = 236713,
@@ -413,7 +433,7 @@ maproot(MAP.KALIMDOR, MAP.ASHENVALE, {
 						cr = 3986,	-- Sarilus Foulborne
 					}),
 					i(5816, {	-- Light of Elune
-						description = "Single use. Save this for AQ40 or Naxx.",
+						description = [[~L.SINGLE_USE_SAVE_THIS_FOR_AQ40_OR_NAXX_DESCRIPTION]],
 					}),
 				},
 			}),
@@ -550,7 +570,7 @@ maproot(MAP.KALIMDOR, MAP.ASHENVALE, {
 							{ "i", 5519 },	-- Iron Pommel
 							{ "o", 19021 },	-- Rusty Chest
 						},
-						description = "When you kill a slime, it can drop a Rusty Chest which can contain this item.",
+						description = [[~L.WHEN_YOU_KILL_A_SLIME_IT_CAN_DROP_DESCRIPTION]],
 						cr = 3928,	-- Rotting Slime
 					}),
 				},
@@ -1589,7 +1609,7 @@ maproot(MAP.KALIMDOR, MAP.ASHENVALE, {
 		}),
 		n(ZONE_DROPS, {
 			i(1351, {	-- Fingerbone Bracers
-				description = "This item is only naturally accessible to Alliance players due to the allegiance of the creatures that drop this item.",
+				description = THIS_ITEM_IS_ONLY_NATURALLY_ACCESSIBLE_TO_ALLIANCE_DESCRIPTION,
 				coords = {
 					{ 75.8, 73.6, MAP.ASHENVALE },
 					{ 77.4, 75.4, MAP.ASHENVALE },

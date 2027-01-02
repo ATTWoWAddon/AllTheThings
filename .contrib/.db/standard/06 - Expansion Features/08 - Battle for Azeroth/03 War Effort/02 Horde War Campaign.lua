@@ -2,6 +2,188 @@
 --      E X P A N S I O N   F E A T U R E S    M O D U L E       --
 -------------------------------------------------------------------
 
+-- Descriptions used by this file.
+local MUST_UNLOCK_AT_LEAST_ONE_FOOTHOLD_ON_KUL_DESCRIPTION = createLocalizationString({
+	readable = "Must unlock at least one foothold on Kul Tiras to get this quest.",
+	constant = "MUST_UNLOCK_AT_LEAST_ONE_FOOTHOLD_ON_KUL_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Must unlock at least one foothold on Kul Tiras to get this quest.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "必须在库尔提拉斯至少解锁一个据点才能接到此任务。",
+		-- TODO: tw = "",
+	},
+});
+local AUTOMATICALLY_STARTS_WHEN_YOU_FINISH_YOUR_FIRST_FOOTHOLD_DESCRIPTION = createLocalizationString({
+	readable = "Automatically starts when you finish your first Foothold in Kul Tiras.",
+	constant = "AUTOMATICALLY_STARTS_WHEN_YOU_FINISH_YOUR_FIRST_FOOTHOLD_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Automatically starts when you finish your first Foothold in Kul Tiras.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "完成你在库尔提拉斯的第一个据点后自动开始。",
+		-- TODO: tw = "",
+	},
+});
+local AUTOMATICALLY_STARTS_WHEN_YOU_FINISH_YOUR_SECOND_FOOTHOLD_D2B2E_DESCRIPTION = createLocalizationString({
+	readable = "Automatically starts when you finish your second Foothold in Kul Tiras.",
+	constant = "AUTOMATICALLY_STARTS_WHEN_YOU_FINISH_YOUR_SECOND_FOOTHOLD_D2B2E_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Automatically starts when you finish your second Foothold in Kul Tiras.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "完成你在库尔提拉斯的第二个据点后自动开始。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_VERSION_OF_THE_QUEST_IS_OFFERED_TO_DESCRIPTION = createLocalizationString({
+	readable = "This version of the quest is offered to the first character on your account to reach Fr...",
+	constant = "THIS_VERSION_OF_THE_QUEST_IS_OFFERED_TO_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This version of the quest is offered to the first character on your account to reach Friendly with Zandalari Empire, Talanji's Expedition, and Voldunai. Your alts will get a different quest with the same name when they reach level 120, but all characters get credit for both quests.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "此版本的任务会提供给账号上第一个使赞达拉帝国、塔兰吉远征队和沃顿奈达到友善声望的角色。你的小号达到120级时会接到一个名称相同但内容不同的任务，不过所有角色都能同时计入这两个任务的完成记录。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_VERSION_OF_THE_QUEST_IS_OFFERED_TO_BE91E_DESCRIPTION = createLocalizationString({
+	readable = "This version of the quest is offered to alts that share an account with a character tha...",
+	constant = "THIS_VERSION_OF_THE_QUEST_IS_OFFERED_TO_BE91E_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This version of the quest is offered to alts that share an account with a character that already completed the original 'Uniting Zandalar.' All characters get credit for both quests.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "此版本的任务会提供给与已经完成原版《赞达拉众志成城》的角色同一账号下的小号。所有角色都会被认定完成了这两个任务。",
+		-- TODO: tw = "",
+	},
+});
+local RELOG_OUTSIDE_OF_DAZARALOR_IF_THIS_DOESNT_APPEAR_DESCRIPTION = createLocalizationString({
+	readable = "Relog (outside of Dazar'alor) if this doesn't appear upon hitting the reputation requir...",
+	constant = "RELOG_OUTSIDE_OF_DAZARALOR_IF_THIS_DOESNT_APPEAR_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Relog (outside of Dazar'alor) if this doesn't appear upon hitting the reputation requirement",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "达到声望要求后若此任务未出现，请重新登录（在达萨罗城外）。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_QUEST_CAN_ONLY_BE_COMPLETED_BY_ONE_DESCRIPTION = createLocalizationString({
+	readable = "This quest can only be completed by one character per account.",
+	constant = "THIS_QUEST_CAN_ONLY_BE_COMPLETED_BY_ONE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This quest can only be completed by one character per account.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "此任务每个账号只能由一个角色完成。",
+		-- TODO: tw = "",
+	},
+});
+local YOUR_OPTIONS_ARE_REMAINING_LOYAL_TO_SYLVANAS_OR_DESCRIPTION = createLocalizationString({
+	readable = "Your options are remaining loyal to Sylvanas or betraying her to help Saurfang. You can...",
+	constant = "YOUR_OPTIONS_ARE_REMAINING_LOYAL_TO_SYLVANAS_OR_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Your options are remaining loyal to Sylvanas or betraying her to help Saurfang. |cfffd1818You can only get the \"Worn Cloak\" toy if you betray Sylvanas.|r\n\nTo help Sylvanas, choose \"I won't betray my Warchief, Troll.\" when you speak to Zekhan.\n\nTo help Saurfang, pick up the quest \"Grim Tidings\".\n",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "你的选择是继续效忠希尔瓦娜斯，或是背叛她以帮助萨鲁法尔。|cfffd1818只有背叛希尔瓦娜斯，你才能获得“破旧的披风”玩具。|r\n\n若要帮助希尔瓦娜斯，在与泽坎交谈时选择“我不会背叛我的大酋长，巨魔。”\n\n若要帮助萨鲁法尔，接取任务“可怕的消息”。\n",
+		-- TODO: tw = "",
+	},
+});
+local CHOOSING_TO_ESCAPE_WITH_EITRIGG_CONTINUES_WITH_NOT_DESCRIPTION = createLocalizationString({
+	readable = "Choosing to escape with Eitrigg continues with 'Not My Warchief' and sets you on the Sa...",
+	constant = "CHOOSING_TO_ESCAPE_WITH_EITRIGG_CONTINUES_WITH_NOT_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Choosing to escape with Eitrigg continues with 'Not My Warchief' and sets you on the Saurfang supporter questline, otherwise you continue the Sylvanas Loyalist questline.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "选择与伊崔格一起逃离会接续“并非我的大酋长”任务线，并让你进入支持萨鲁法尔的任务线，否则你将延续希尔瓦娜斯效忠者任务线。",
+		-- TODO: tw = "",
+	},
+});
+local HAVE_TO_BE_SYLVANAS_LOYALIST_THAT_ESCAPES_WITH_DESCRIPTION = createLocalizationString({
+	readable = "Have to be Sylvanas Loyalist that escapes with Eitrigg",
+	constant = "HAVE_TO_BE_SYLVANAS_LOYALIST_THAT_ESCAPES_WITH_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Have to be Sylvanas Loyalist that escapes with Eitrigg",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "必须是希尔瓦娜斯效忠者并与伊崔格一起逃离",
+		-- TODO: tw = "",
+	},
+});
+
 root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 	n(WAR_EFFORT, {
 		n(WAR_CAMPAIGN_HORDE, {
@@ -73,7 +255,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 					})),
 				}),
 				n(REWARDS, {
-					description = "You'll be offered these rewards at the end of your first foothold.",
+					description = [[~L.YOULL_BE_OFFERED_THESE_REWARDS_AT_THE_END_DESCRIPTION]],
 					groups = {
 						-- 163 = azerite; 175 = azewrong
 						-- Cloth
@@ -108,7 +290,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 				}),
 				n(QUESTS, {
 					q(53602, {	-- Adapting Our Tactics
-						description = "Must unlock at least one foothold on Kul Tiras to get this quest.",
+						description = MUST_UNLOCK_AT_LEAST_ONE_FOOTHOLD_ON_KUL_DESCRIPTION,
 						provider = { "n", 143913 },	-- Eitrigg
 						coord = { 58.5, 62.7, ZULDAZAR },
 						races = HORDE_ONLY,
@@ -175,7 +357,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 						},
 					}),
 					q(53050, {	-- Deeper Into Kul Tiras
-						description = "Automatically starts when you finish your first Foothold in Kul Tiras.",
+						description = AUTOMATICALLY_STARTS_WHEN_YOU_FINISH_YOUR_FIRST_FOOTHOLD_DESCRIPTION,
 						races = HORDE_ONLY,
 						isBreadcrumb = true,
 					}),
@@ -186,7 +368,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 						races = HORDE_ONLY,
 					}),
 					q(53056, {	-- Pushing Our Influence
-						description = "Automatically starts when you finish your second Foothold in Kul Tiras.",
+						description = AUTOMATICALLY_STARTS_WHEN_YOU_FINISH_YOUR_SECOND_FOOTHOLD_D2B2E_DESCRIPTION,
 						races = HORDE_ONLY,
 						isBreadcrumb = true,
 						DisablePartySync = true,
@@ -534,7 +716,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 						lockCriteria = { 1, "questID", 52969 },
 					}),
 					q(51916, {	-- Uniting Zandalar		(Also grants credit for the two Alliance Quests "Uniting Kul Tiras" (ID 51918 & ID 52450))
-						description = "This version of the quest is offered to the first character on your account to reach Friendly with Zandalari Empire, Talanji's Expedition, and Voldunai. Your alts will get a different quest with the same name when they reach level 120, but all characters get credit for both quests.",
+						description = THIS_VERSION_OF_THE_QUEST_IS_OFFERED_TO_DESCRIPTION,
 						sourceQuests = {
 							51985,	-- Return to Zuldazar (Drustvar Foothold)
 							51986,	-- Return to Zuldazar (Stormsong Valley Foothold)
@@ -551,7 +733,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 						},
 					}),
 					q(52451, {	-- Uniting Zandalar		(Also grants credit for the two Alliance Quests "Uniting Kul Tiras" (ID 51918 & ID 52450))
-						description = "This version of the quest is offered to alts that share an account with a character that already completed the original 'Uniting Zandalar.' All characters get credit for both quests.",
+						description = THIS_VERSION_OF_THE_QUEST_IS_OFFERED_TO_BE91E_DESCRIPTION,
 						sourceQuests = { 52428 },	-- Infusing the Heart
 						provider = { "n", 135691 },	-- Nathanos Blightcaller
 						coord = { 58.4, 62.6, ZULDAZAR },
@@ -720,7 +902,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 					}),
 					header(HEADERS.AchCriteria, 12509.05, {	-- The Marshal's Grave
 						q(53065, {	-- Operation: Grave Digger
-							description = "Relog (outside of Dazar'alor) if this doesn't appear upon hitting the reputation requirement",
+							description = RELOG_OUTSIDE_OF_DAZARALOR_IF_THIS_DOESNT_APPEAR_DESCRIPTION,
 							sourceQuests = { 51601 },	-- The Bridgeport Ride
 							-- provider = { "n", 135691 },	-- Nathanos Blightcaller
 							minReputation = { FACTION_THE_HONORBOUND, FRIENDLY+4500 },
@@ -816,7 +998,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 					}),
 					header(HEADERS.AchCriteria, 12509.06, {	-- Death of a Tidesage
 						q(53066, {	-- Operation: Water Wise
-							description = "Relog (outside of Dazar'alor) if this doesn't appear upon hitting the reputation requirement",
+							description = RELOG_OUTSIDE_OF_DAZARALOR_IF_THIS_DOESNT_APPEAR_DESCRIPTION,
 							sourceQuests = { 51789 },	-- What Remains of Marshal M. Valentine
 							provider = { "n", 135691 },	-- Nathanos Blightcaller
 							minReputation = { FACTION_THE_HONORBOUND, HONORED+3000 },
@@ -940,7 +1122,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 					}),
 					header(HEADERS.AchCriteria, 12509.07, {	-- At the Bottom of the Sea
 						q(53067, {	-- Operation: Bottom Feeder
-							description = "Relog (outside of Dazar'alor) if this doesn't appear upon hitting the reputation requirement",
+							description = RELOG_OUTSIDE_OF_DAZARALOR_IF_THIS_DOESNT_APPEAR_DESCRIPTION,
 							sourceQuests = { 52122 },	-- To Be Forsaken
 							provider = { "n", 135691 },	-- Nathanos Blightcaller
 							minReputation = { FACTION_THE_HONORBOUND, HONORED+7500 },
@@ -1064,7 +1246,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 							},
 						}),
 						q(53121, {	-- Siege of Boralus
-							description = "This quest can only be completed by one character per account.",
+							description = THIS_QUEST_CAN_ONLY_BE_COMPLETED_BY_ONE_DESCRIPTION,
 							sourceQuests = { 52774 },	-- Grab and Go
 							provider = { "n", 141654 },	-- Lilian Voss
 							coord = { 41.4, 66.6, 1157 },
@@ -1079,7 +1261,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 					}),
 					header(HEADERS.AchCriteria, 12509.08, {	-- The Strike on Boralus
 						q(53068, {	-- Operation: Hook and Line
-							description = "Relog (outside of Dazar'alor) if this doesn't appear upon hitting the reputation requirement",
+							description = RELOG_OUTSIDE_OF_DAZARALOR_IF_THIS_DOESNT_APPEAR_DESCRIPTION,
 							sourceQuests = { 52978 },	-- With Prince in Tow
 							provider = { "n", 141644 },	-- Nathanos Blightcaller
 							minReputation = { FACTION_THE_HONORBOUND, REVERED },
@@ -1394,14 +1576,14 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 						},
 					}),
 					q(54754, {	-- For the Queen
-						description = "Your options are remaining loyal to Sylvanas or betraying her to help Saurfang. |cfffd1818You can only get the \"Worn Cloak\" toy if you betray Sylvanas.|r\n\nTo help Sylvanas, choose \"I won't betray my Warchief, Troll.\" when you speak to Zekhan.\n\nTo help Saurfang, pick up the quest \"Grim Tidings\".\n",
+						description = YOUR_OPTIONS_ARE_REMAINING_LOYAL_TO_SYLVANAS_OR_DESCRIPTION,
 						sourceQuests = { 54106 },	-- Tracking Tipoff
 						altQuests = { 54107 },	-- Grim Tidings
 						coord = { 81.4, 52.4, REDRIDGE_MOUNTAINS },
 						races = HORDE_ONLY,
 					}),
 					q(54107, {	-- Grim Tidings
-						description = "Your options are remaining loyal to Sylvanas or betraying her to help Saurfang. |cfffd1818You can only get the \"Worn Cloak\" toy if you betray Sylvanas.|r\n\nTo help Sylvanas, choose \"I won't betray my Warchief, Troll.\" when you speak to Zekhan.\n\nTo help Saurfang, pick up the quest \"Grim Tidings\".\n",
+						description = YOUR_OPTIONS_ARE_REMAINING_LOYAL_TO_SYLVANAS_OR_DESCRIPTION,
 						sourceQuests = { 54106 },	-- Tracking Tipoff
 						altQuests = { 54754 },	-- For the Queen
 						provider = { "n", 146012 },	-- Zekhan
@@ -2576,7 +2758,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 						},
 					}),
 					q(56833, {	-- Leaders of the Horde
-						description = "Choosing to escape with Eitrigg continues with 'Not My Warchief' and sets you on the Saurfang supporter questline, otherwise you continue the Sylvanas Loyalist questline.",
+						description = CHOOSING_TO_ESCAPE_WITH_EITRIGG_CONTINUES_WITH_NOT_DESCRIPTION,
 						sourceQuests = { 56495 },	-- They Move Against Us
 						altQuests = { 54109 },	-- Queen's Favor
 						provider = { "n", 156423 },	-- Lady Sylvanas Windrunner
@@ -2681,7 +2863,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 						},
 					}),
 					q(57147, {	-- Not My Warchief
-						description = "Have to be Sylvanas Loyalist that escapes with Eitrigg",
+						description = HAVE_TO_BE_SYLVANAS_LOYALIST_THAT_ESCAPES_WITH_DESCRIPTION,
 						sourceQuests = { 57152 },	-- Most Loyal
 						altQuests = { 54109 },	-- Queen's Favor
 						provider = { "n", 156124 },	-- Eitrigg

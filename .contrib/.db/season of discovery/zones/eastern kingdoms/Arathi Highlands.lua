@@ -2,6 +2,80 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local COMBINE_THE_DIVINE_PRAYER_BEADS_AND_THEN_BRING_DESCRIPTION = createLocalizationString({
+	readable = "Combine the 3 divine prayer beads and then bring it to Brother Atticus.",
+	constant = "COMBINE_THE_DIVINE_PRAYER_BEADS_AND_THEN_BRING_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Combine the 3 divine prayer beads and then bring it to Brother Atticus.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "合成3颗神圣祈祷珠，然后把它交给阿提库斯修士。",
+		-- TODO: tw = "",
+	},
+});
+local WITH_THIS_IN_YOUR_INVENTORY_AND_WHILE_IN_DESCRIPTION = createLocalizationString({
+	readable = "With this in your inventory and while in combat, cast Blessing of Might and then kill a...",
+	constant = "WITH_THIS_IN_YOUR_INVENTORY_AND_WHILE_IN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "With this in your inventory and while in combat, cast Blessing of Might and then kill an enemy that grants XP.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "将此物品放在背包中，在战斗状态下施放力量祝福，然后击杀一个能提供经验的敌人。",
+		-- TODO: tw = "",
+	},
+});
+local WITH_THIS_IN_YOUR_INVENTORY_AND_WHILE_IN_8EFDA_DESCRIPTION = createLocalizationString({
+	readable = "With this in your inventory and while in combat with less than 10% health, cast Divine...",
+	constant = "WITH_THIS_IN_YOUR_INVENTORY_AND_WHILE_IN_8EFDA_DESCRIPTION",
+	export = true,
+	text = {
+		en = "With this in your inventory and while in combat with less than 10% health, cast Divine Shield.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "将此物品放在背包中，在生命值低于10%的战斗状态下施放圣盾术。",
+		-- TODO: tw = "",
+	},
+});
+local WITH_THIS_IN_YOUR_INVENTORY_AND_WHILE_IN_2DA3D_DESCRIPTION = createLocalizationString({
+	readable = "With this in your inventory and while in combat, cast Seal of Justice and then cast Jud...",
+	constant = "WITH_THIS_IN_YOUR_INVENTORY_AND_WHILE_IN_2DA3D_DESCRIPTION",
+	export = true,
+	text = {
+		en = "With this in your inventory and while in combat, cast Seal of Justice and then cast Judgement AS THE CREATURE IS RUNNING AWAY. Judging the enemy before they run will not work.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "将此物品放在背包中，在战斗状态下施放公正圣印，然后在目标逃跑时施放审判。在敌人逃跑前审判将无效。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(EASTERN_KINGDOMS, ARATHI_HIGHLANDS, {
 	lore = "The Arathi Highlands are located in southeastern Lordaeron, east of Hillsbrad Foothills and south of the Hinterlands. It is a flat but craggy region that has traditionally been the home of the humans of Arathor, who gave the region its name. The main hubs of activity are now Refuge Pointe and Hammerfall, which houses bases for Alliance and Horde, respectively. The large city of Stromgarde lies in ruins to the southwest, and pockets of Syndicate resistance dot the land. The Boulderfist Orges also infest Arathor, and prove to be a constant threat to the Alliance, Horde, and Syndicate factions vying for supremacy.",
 	icon = 236712,
@@ -247,7 +321,7 @@ maproot(EASTERN_KINGDOMS, ARATHI_HIGHLANDS, {
 				},
 			}),
 			q(635, {	-- Crystal in the Mountains
-				description = "If you miss out on picking up the necklace first, you can still complete this quest even after finishing the rest of the chain.",
+				description = [[~L.IF_YOU_MISS_OUT_ON_PICKING_UP_THE_DESCRIPTION]],
 				qs = 4614,	-- Pendant of Myzrael (QS!)
 				lvl = 30,
 			}),
@@ -924,8 +998,7 @@ maproot(EASTERN_KINGDOMS, ARATHI_HIGHLANDS, {
 				},
 			}),
 			q(6622, {	-- Triage (H)
-				description =
-					"Needs a minimum of 225 skill in First Aid.",
+				description = [[~L.NEEDS_A_MINIMUM_OF_SKILL_IN_FIRST_AID_DESCRIPTION]],
 				sourceQuest = 6623,	-- Horde Trauma
 				qg = 12920,	-- Doctor Gregory Victor
 				coords = {
@@ -1147,7 +1220,7 @@ maproot(EASTERN_KINGDOMS, ARATHI_HIGHLANDS, {
 		}),
 		n(TREASURES, {
 			applyclassicphase(SOD_PHASE_TWO, i(213447, {	-- Rosary of the Light
-				description = "Combine the 3 divine prayer beads and then bring it to Brother Atticus.",
+				description = COMBINE_THE_DIVINE_PRAYER_BEADS_AND_THEN_BRING_DESCRIPTION,
 				timeline = { ADDED_1_15_1 },
 				cost = {
 					{ "i", 213448, 1 },	-- Divine Prayer Bead I
@@ -1187,7 +1260,7 @@ maproot(EASTERN_KINGDOMS, ARATHI_HIGHLANDS, {
 				races = ALLIANCE_ONLY,
 				groups = {
 					i(13288, {	-- Pattern: Raptor Hide Belt (RECIPE!)
-						description = "Horde Players Beware: even if you buy this item off the Auction House, it is currently unlearnable. Only Alliance players are able to properly learn this pattern. Fire up your bug reports.",
+						description = [[~L.HORDE_PLAYERS_BEWARE_EVEN_IF_YOU_BUY_THIS_DESCRIPTION]],
 						races = ALLIANCE_ONLY,
 						isLimited = true,
 					}),
@@ -1325,8 +1398,7 @@ maproot(EASTERN_KINGDOMS, ARATHI_HIGHLANDS, {
 				},
 			}),
 			i(5624, {	-- Circlet of the Order
-				description =
-					"This item is only naturally accessible to Horde players due to the allegiance of the creatures that drop this item. If you were to sell this item on the Neutral AH you might be able to fetch a pretty penny to collectors.",
+				description = [[~L.THIS_ITEM_IS_ONLY_NATURALLY_ACCESSIBLE_TO_HORDE_660AA_DESCRIPTION]],
 				coords = {
 					{ 26.0, 58.0, ARATHI_HIGHLANDS },
 					{ 22.0, 62.2, ARATHI_HIGHLANDS },
@@ -1360,8 +1432,7 @@ maproot(EASTERN_KINGDOMS, ARATHI_HIGHLANDS, {
 				},
 			}),
 			i(2623, {	-- Holy Diadem
-				description =
-					"This item is only naturally accessible to Horde players due to the allegiance of the creatures that drop this item. If you were to sell this item on the Neutral AH you might be able to fetch a pretty penny to collectors.",
+				description = [[~L.THIS_ITEM_IS_ONLY_NATURALLY_ACCESSIBLE_TO_HORDE_660AA_DESCRIPTION]],
 				coord = { 22.8, 61.4, ARATHI_HIGHLANDS },
 				crs = {
 					2782,	-- Caretaker Alaric
@@ -1395,7 +1466,7 @@ maproot(EASTERN_KINGDOMS, ARATHI_HIGHLANDS, {
 				cr = 2591,	-- Syndicate Magus
 			}),
 			applyclassicphase(SOD_PHASE_TWO, i(213444, {	-- Tarnished Prayer Bead I
-				description = "With this in your inventory and while in combat, cast Blessing of Might and then kill an enemy that grants XP.",
+				description = WITH_THIS_IN_YOUR_INVENTORY_AND_WHILE_IN_DESCRIPTION,
 				timeline = { ADDED_1_15_1 },
 				classes = { PALADIN },
 				races = ALLIANCE_ONLY,
@@ -1404,7 +1475,7 @@ maproot(EASTERN_KINGDOMS, ARATHI_HIGHLANDS, {
 				},
 			})),
 			applyclassicphase(SOD_PHASE_TWO, i(213445, {	-- Tarnished Prayer Bead II
-				description = "With this in your inventory and while in combat with less than 10% health, cast Divine Shield.",
+				description = WITH_THIS_IN_YOUR_INVENTORY_AND_WHILE_IN_8EFDA_DESCRIPTION,
 				timeline = { ADDED_1_15_1 },
 				classes = { PALADIN },
 				races = ALLIANCE_ONLY,
@@ -1413,7 +1484,7 @@ maproot(EASTERN_KINGDOMS, ARATHI_HIGHLANDS, {
 				},
 			})),
 			applyclassicphase(SOD_PHASE_TWO, i(213446, {	-- Tarnished Prayer Bead III
-				description = "With this in your inventory and while in combat, cast Seal of Justice and then cast Judgement AS THE CREATURE IS RUNNING AWAY. Judging the enemy before they run will not work.",
+				description = WITH_THIS_IN_YOUR_INVENTORY_AND_WHILE_IN_2DA3D_DESCRIPTION,
 				timeline = { ADDED_1_15_1 },
 				classes = { PALADIN },
 				races = ALLIANCE_ONLY,

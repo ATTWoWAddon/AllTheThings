@@ -2,6 +2,170 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local REQUIRES_CACHIAL_DESCRIPTION = createLocalizationString({
+	readable = "Requires Cachial.",
+	constant = "REQUIRES_CACHIAL_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Requires Cachial.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "需要“物拍词理解”。",
+		-- TODO: tw = "",
+	},
+});
+local REQUIRES_DEALIC_UNDERSTANDING_DESCRIPTION = createLocalizationString({
+	readable = "Requires Dealic Understanding.",
+	constant = "REQUIRES_DEALIC_UNDERSTANDING_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Requires Dealic Understanding.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "需要“中调语理解”。",
+		-- TODO: tw = "",
+	},
+});
+local REQUIRES_ALTONIAN_UNDERSTANDING_DESCRIPTION = createLocalizationString({
+	readable = "Requires Altonian Understanding.",
+	constant = "REQUIRES_ALTONIAN_UNDERSTANDING_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Requires Altonian Understanding.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "需要“低音语理解”。",
+		-- TODO: tw = "",
+	},
+});
+local REQUIRES_AEALIC_UNDERSTANDING_DESCRIPTION = createLocalizationString({
+	readable = "Requires Aealic Understanding.",
+	constant = "REQUIRES_AEALIC_UNDERSTANDING_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Requires Aealic Understanding.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "需要“前调语理解”。",
+		-- TODO: tw = "",
+	},
+});
+local REQUIRES_TREBALIM_UNDERSTANDING_DESCRIPTION = createLocalizationString({
+	readable = "Requires Trebalim Understanding.",
+	constant = "REQUIRES_TREBALIM_UNDERSTANDING_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Requires Trebalim Understanding.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "需要“浅频语理解”。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_ITEM_IS_ONLY_AVAILABLE_AFTER_COMPLETING_THE_DESCRIPTION = createLocalizationString({
+	readable = "This item is only available after completing the Daily Quest: Materials of Creation (64...",
+	constant = "THIS_ITEM_IS_ONLY_AVAILABLE_AFTER_COMPLETING_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This item is only available after completing the Daily Quest: Materials of Creation (64717) or Hallow Efforts (64579).",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "该物品仅在完成日常任务：造物材料（64717）或空洞的价值（64579）后可用。",
+		-- TODO: tw = "",
+	},
+});
+local VERY_SPECIFIC_POSITIONING_FACE_TOWARDS_THE_CENTER_OF_DESCRIPTION = createLocalizationString({
+	readable = "Very specific positioning. Face towards the center of the orb.",
+	constant = "VERY_SPECIFIC_POSITIONING_FACE_TOWARDS_THE_CENTER_OF_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Very specific positioning. Face towards the center of the orb.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "站位要求非常精确。面向宝珠的中心。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_ITEM_IS_ONLY_AVAILABLE_AFTER_COMPLETING_THE_6A77C_DESCRIPTION = createLocalizationString({
+	readable = "This item is only available after completing the Daily Quest: Overgrown Story (64785) o...",
+	constant = "THIS_ITEM_IS_ONLY_AVAILABLE_AFTER_COMPLETING_THE_6A77C_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This item is only available after completing the Daily Quest: Overgrown Story (64785) or Trappings of Success(64854).",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "该物品仅在完成日常任务：覆草故事（64785）或成功的陷阱（64854）后可用。",
+		-- TODO: tw = "",
+	},
+});
+local ONLY_AVAILABLE_AFTER_HANOAS_QUESTLINE_DESCRIPTION = createLocalizationString({
+	readable = "Only Available after Hanoas Questline",
+	constant = "ONLY_AVAILABLE_AFTER_HANOAS_QUESTLINE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Only Available after Hanoas Questline",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "仅在完成哈诺亚斯任务线后可用。",
+		-- TODO: tw = "",
+	},
+});
+
 local CYPHER = 1979;
 
 maproot(SHADOWLANDS, ZERETH_MORTIS, {
@@ -63,7 +227,7 @@ maproot(SHADOWLANDS, ZERETH_MORTIS, {
 				}),
 				-- Puzzle Quests
 				q(65460, {	-- Your First Cantaric Protolock
-					description = "Requires Cachial.",
+					description = REQUIRES_CACHIAL_DESCRIPTION,
 					sourceQuests = { 64230 },	-- Cyphers of the First Ones
 					provider = { "n", 177958 },	-- Firim
 					coord = { 34.6, 48.1, ZERETH_MORTIS },
@@ -110,14 +274,14 @@ maproot(SHADOWLANDS, ZERETH_MORTIS, {
 					},
 				}),
 				q(65700, {	-- Core Control
-					description = "Requires Dealic Understanding.",
+					description = REQUIRES_DEALIC_UNDERSTANDING_DESCRIPTION,
 					sourceQuests = { 64230 },	-- Cyphers of the First Ones
 					provider = { "n", 177958 },	-- Firim
 					coord = { 34.2, 48.7, ZERETH_MORTIS },
 				}),
 				-- Hanoa Questline (Terrace of Formation)
 				q(64772, {	-- Broken Circle
-					description = "Requires Altonian Understanding.",
+					description = REQUIRES_ALTONIAN_UNDERSTANDING_DESCRIPTION,
 					sourceQuests = { 65431 },	-- Further Research: Aealic
 					provider = { "n", 181091 },	-- Hanoa the Exile
 					coord = { 40.1, 42.1, ZERETH_MORTIS },
@@ -253,7 +417,7 @@ maproot(SHADOWLANDS, ZERETH_MORTIS, {
 				}),
 				-- Glimmercane Questline
 				q(64641, {	-- Mysterious Greenery
-					description = "Requires Sorpranian Understanding.",
+					description = [[~L.REQUIRES_SORPRANIAN_UNDERSTANDING_DESCRIPTION]],
 					sourceQuests = { 65432 },	-- Further Research: Dealic
 					provider = { "n", 180799 },	-- Glimmercane
 					coord = { 55.3, 64.4, ZERETH_MORTIS },
@@ -383,62 +547,62 @@ maproot(SHADOWLANDS, ZERETH_MORTIS, {
 			n(TREASURES, {
 				-- Concordances
 				o(373583, {	-- Tranquil Concordance
-					description = "Requires Aealic Understanding.",
+					description = REQUIRES_AEALIC_UNDERSTANDING_DESCRIPTION,
 					coord = { 38.9, 48.5, ZERETH_MORTIS },
 					questID = 65212,
 				}),
 				o(373553, {	-- Tranquil Concordance
-					description = "Requires Aealic Understanding.",
+					description = REQUIRES_AEALIC_UNDERSTANDING_DESCRIPTION,
 					coord = { 32.2, 62.9, ZERETH_MORTIS },
 					questID = 64940,
 				}),
 				o(373580, {	-- Tranquil Concordance
-					description = "Requires Aealic Understanding.",
+					description = REQUIRES_AEALIC_UNDERSTANDING_DESCRIPTION,
 					coord = { 49.3, 71.6, ZERETH_MORTIS },
 					questID = 65209,
 				}),
 				o(373586, {	-- Tranquil Concordance
-					description = "Requires Aealic Understanding.",
+					description = REQUIRES_AEALIC_UNDERSTANDING_DESCRIPTION,
 					coord = { 60.2, 47.1, ZERETH_MORTIS },
 					questID = 65215,
 				}),
 				o(373587, {	-- Excitable Concordance
-					description = "Requires Dealic Understanding.",
+					description = REQUIRES_DEALIC_UNDERSTANDING_DESCRIPTION,
 					coord = { 50.4, 51.0, ZERETH_MORTIS },
 					questID = 65216,
 				}),
 				o(373584, {	-- Excitable Concordance
-					description = "Requires Dealic Understanding.",
+					description = REQUIRES_DEALIC_UNDERSTANDING_DESCRIPTION,
 					coord = { 39.0, 31.3, ZERETH_MORTIS },
 					questID = 65213,
 				}),
 				o(373562, {	-- Excitable Concordance
-					description = "Requires Dealic Understanding.",
+					description = REQUIRES_DEALIC_UNDERSTANDING_DESCRIPTION,
 					coord = { 31.7, 54.6, ZERETH_MORTIS },
 					questID = 65179,
 				}),
 				o(373581, {	-- Excitable Concordance
-					description = "Requires Dealic Understanding.",
+					description = REQUIRES_DEALIC_UNDERSTANDING_DESCRIPTION,
 					coord = { 64.6, 60.4, ZERETH_MORTIS },
 					questID = 65210,
 				}),
 				o(373585, {	-- Mercurial Concordance
-					description = "Requires Trebalim Understanding.",
+					description = REQUIRES_TREBALIM_UNDERSTANDING_DESCRIPTION,
 					coord = { 39.8, 25.7, ZERETH_MORTIS },
 					questID = 65214,
 				}),
 				o(373588, {	-- Mercurial Concordance
-					description = "Requires Trebalim Understanding.",
+					description = REQUIRES_TREBALIM_UNDERSTANDING_DESCRIPTION,
 					coord = { 64.3, 24.0, ZERETH_MORTIS },
 					questID = 65217,
 				}),
 				o(373582, {	-- Mercurial Concordance
-					description = "Requires Trebalim Understanding.",
+					description = REQUIRES_TREBALIM_UNDERSTANDING_DESCRIPTION,
 					coord = { 51.6, 91.3, ZERETH_MORTIS },
 					questID = 65211,
 				}),
 				o(373563, {	-- Mercurial Concordance
-					description = "Requires Trebalim Understanding.",
+					description = REQUIRES_TREBALIM_UNDERSTANDING_DESCRIPTION,
 					coord = { 35.0, 71.5, ZERETH_MORTIS },
 					questID = 65180,
 				}),
@@ -620,7 +784,7 @@ maproot(SHADOWLANDS, ZERETH_MORTIS, {
 			n(VENDORS, {
 				n(177958, {	-- Firim
 					i(187908, {	-- Firim's Spare Forge-Tap
-						description = "This item is only available after completing the Daily Quest: Materials of Creation (64717) or Hallow Efforts (64579).",
+						description = THIS_ITEM_IS_ONLY_AVAILABLE_AFTER_COMPLETING_THE_DESCRIPTION,
 						groups = {
 							i(187527),	-- Aeon Matrix
 							i(187788, {	-- Aetheric Lattice
@@ -674,7 +838,7 @@ maproot(SHADOWLANDS, ZERETH_MORTIS, {
 								},
 							}),
 							i(190128, {	-- Wayward Essence
-								description = "Very specific positioning. Face towards the center of the orb.",
+								description = VERY_SPECIFIC_POSITIONING_FACE_TOWARDS_THE_CENTER_OF_DESCRIPTION,
 								coord = { 32.65, 40.76, ZERETH_MORTIS },
 							}),
 							i(187728, {	-- Ephemera Strands
@@ -711,7 +875,7 @@ maproot(SHADOWLANDS, ZERETH_MORTIS, {
 						},
 					}),
 					i(187909, {	-- Unstable Containment Trap
-						description = "This item is only available after completing the Daily Quest: Overgrown Story (64785) or Trappings of Success(64854).",
+						description = THIS_ITEM_IS_ONLY_AVAILABLE_AFTER_COMPLETING_THE_6A77C_DESCRIPTION,
 					}),
 				}),
 				n(185748, {	-- Mai Toa
@@ -721,7 +885,7 @@ maproot(SHADOWLANDS, ZERETH_MORTIS, {
 					},
 				}),
 				n(183962, {	-- Olea Manu
-					description = "Only Available after Hanoas Questline",
+					description = ONLY_AVAILABLE_AFTER_HANOAS_QUESTLINE_DESCRIPTION,
 					sourceQuests = { 65219 },	-- Jiro to Hero
 					coord = { 37.2, 44.7, ZERETH_MORTIS },
 					groups = {

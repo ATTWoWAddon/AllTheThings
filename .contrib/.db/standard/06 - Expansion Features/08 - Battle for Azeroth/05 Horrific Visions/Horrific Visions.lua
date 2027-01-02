@@ -2,6 +2,152 @@
 --      E X P A N S I O N   F E A T U R E S    M O D U L E       --
 -------------------------------------------------------------------
 
+-- Descriptions used by this file.
+local MOGS_ARE_LOOTED_AT_THE_END_FROM_A_DESCRIPTION = createLocalizationString({
+	readable = "Mogs are looted at the end from a full clear with that specific mask on.",
+	constant = "MOGS_ARE_LOOTED_AT_THE_END_FROM_A_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Mogs are looted at the end from a full clear with that specific mask on.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "佩戴该特定面具完整通关后，可在最后拾取到幻化。",
+		-- TODO: tw = "",
+	},
+});
+local OBTAINED_FROM_COMPLETING_THE_VALLEY_OF_WISDOM_OBJECTIVE_DESCRIPTION = createLocalizationString({
+	readable = "Obtained from completing the Valley of Wisdom objective with one mask active.",
+	constant = "OBTAINED_FROM_COMPLETING_THE_VALLEY_OF_WISDOM_OBJECTIVE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Obtained from completing the Valley of Wisdom objective with one mask active.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在激活一个面具的情况下完成智慧谷目标后获得。",
+		-- TODO: tw = "",
+	},
+});
+local OBTAINED_FROM_COMPLETING_THE_VALLEY_OF_HONOR_OBJECTIVE_DESCRIPTION = createLocalizationString({
+	readable = "Obtained from completing the Valley of Honor objective with one mask active.",
+	constant = "OBTAINED_FROM_COMPLETING_THE_VALLEY_OF_HONOR_OBJECTIVE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Obtained from completing the Valley of Honor objective with one mask active.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在激活一个面具的情况下完成荣誉谷目标后获得。",
+		-- TODO: tw = "",
+	},
+});
+local OBTAINED_FROM_COMPLETING_THE_MAGE_QUARTER_OBJECTIVE_WITH_DESCRIPTION = createLocalizationString({
+	readable = "Obtained from completing the Mage Quarter objective with one mask active.",
+	constant = "OBTAINED_FROM_COMPLETING_THE_MAGE_QUARTER_OBJECTIVE_WITH_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Obtained from completing the Mage Quarter objective with one mask active.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在激活一个面具的情况下完成法师区目标后获得。",
+		-- TODO: tw = "",
+	},
+});
+local OBTAINED_FROM_A_FULL_CLEAR_OF_EITHER_VISION_DESCRIPTION = createLocalizationString({
+	readable = "Obtained from a full clear of either vision.",
+	constant = "OBTAINED_FROM_A_FULL_CLEAR_OF_EITHER_VISION_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Obtained from a full clear of either vision.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "完整通关任意一个幻象后获得。",
+		-- TODO: tw = "",
+	},
+});
+local OBTAINED_FROM_COMPLETING_THE_OLD_TOWN_OBJECTIVE_WITH_DESCRIPTION = createLocalizationString({
+	readable = "Obtained from completing the Old Town objective with one mask active.",
+	constant = "OBTAINED_FROM_COMPLETING_THE_OLD_TOWN_OBJECTIVE_WITH_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Obtained from completing the Old Town objective with one mask active.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在激活一个面具的情况下完成旧城区目标后获得。",
+		-- TODO: tw = "",
+	},
+});
+local YOU_CAN_ONLY_RECEIVE_EACH_TIER_OF_GEAR_DESCRIPTION = createLocalizationString({
+	readable = "You can only receive each tier of gear rewards once per week. Ex. Completing multiple 5...",
+	constant = "YOU_CAN_ONLY_RECEIVE_EACH_TIER_OF_GEAR_DESCRIPTION",
+	export = true,
+	text = {
+		en = "You can only receive each tier of gear rewards once per week. Ex. Completing multiple 5 mask runs rewards the next lower tier reward each time. After all tier rewards are looted for the week no more gear is given.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "每周你只能获得每个等级的装备奖励一次。例如，多次完成5面具通关时，每次会奖励下一较低等级的奖励。当本周所有等级奖励都已拾取后，将不再给予装备。",
+		-- TODO: tw = "",
+	},
+});
+local HAS_ONLY_BEEN_RECEIVED_ON_A_HUNTER_CHARACTER_DESCRIPTION = createLocalizationString({
+	readable = "Has only been received on a Hunter character (so far). Can be traded to party members w...",
+	constant = "HAS_ONLY_BEEN_RECEIVED_ON_A_HUNTER_CHARACTER_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Has only been received on a Hunter character (so far).\nCan be traded to party members within the same Vision.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "目前仅在猎人角色上获得过。\n可以在同一幻象内交易给小队成员。",
+		-- TODO: tw = "",
+	},
+});
+
 local HORRIFIC_VISIONS = createHeader({
 	readable = "Horrific Visions",
 	icon = [[~_.asset("Feature_Horrific Visions")]],
@@ -102,42 +248,42 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 				i(168938),	-- Ward of Mutual Aid [Rank 3]
 			})),
 			n(QUESTS, {
-				description = "Mogs are looted at the end from a full clear with that specific mask on.",
+				description = MOGS_ARE_LOOTED_AT_THE_END_FROM_A_DESCRIPTION,
 				maps = {
 					HORRIFIC_ORGRIMMAR,
 					HORRIFIC_STORMWIND,
 				},
 				groups = {
 					q(58314, {	-- Mask of the Burned Bridge
-						description = "Obtained from completing the Valley of Wisdom objective with one mask active.",
+						description = OBTAINED_FROM_COMPLETING_THE_VALLEY_OF_WISDOM_OBJECTIVE_DESCRIPTION,
 						qs = 174083,	-- Faceless Mask of the Burned Bridge (QS!)
 						groups = {
 							i(174342),	-- Mask of the Burned Bridge
 						},
 					}),
 					q(58297, {	-- Mask of the Daredevil
-						description = "Obtained from completing the Valley of Honor objective with one mask active.",
+						description = OBTAINED_FROM_COMPLETING_THE_VALLEY_OF_HONOR_OBJECTIVE_DESCRIPTION,
 						qs = 174082,	-- Faceless Mask of the Daredevil (QS!)
 						groups = {
 							i(173955),	-- Mask of the Daredevil
 						},
 					}),
 					q(58316, {	-- Mask of the Dark Imagination
-						description = "Obtained from completing the Mage Quarter objective with one mask active.",
+						description = OBTAINED_FROM_COMPLETING_THE_MAGE_QUARTER_OBJECTIVE_WITH_DESCRIPTION,
 						qs = 174081,	-- Faceless Mask of the Dark Imagination (QS!)
 						groups = {
 							i(173953),	-- Mask of the Dark Imagination
 						},
 					}),
 					q(58318, {	-- Mask of the Long Night
-						description = "Obtained from a full clear of either vision.",
+						description = OBTAINED_FROM_A_FULL_CLEAR_OF_EITHER_VISION_DESCRIPTION,
 						qs = 174080,	-- Faceless Mask of the Long Night (QS!)
 						groups = {
 							i(172952),	-- Mask of the Long Night
 						},
 					}),
 					q(58317, {	-- Mask of the Pained
-						description = "Obtained from completing the Old Town objective with one mask active.",
+						description = OBTAINED_FROM_COMPLETING_THE_OLD_TOWN_OBJECTIVE_WITH_DESCRIPTION,
 						qs = 174079,	-- Faceless Mask of the Pained (QS!)
 						groups = {
 							i(173524),	-- Mask of the Pained
@@ -182,7 +328,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 				},
 			}),
 			n(SCENARIO_COMPLETION, {
-				description = "You can only receive each tier of gear rewards once per week. Ex. Completing multiple 5 mask runs rewards the next lower tier reward each time. After all tier rewards are looted for the week no more gear is given.",
+				description = YOU_CAN_ONLY_RECEIVE_EACH_TIER_OF_GEAR_DESCRIPTION,
 				crs = {
 					152718,	-- Alleria Windrunner
 					152089,	-- Thrall
@@ -215,7 +361,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 				},
 				groups = {
 					n(160708, {	-- Mail Muncher
-						description = "Has a chance to spawn from Mailboxes in either vision.",
+						description = [[~L.HAS_A_CHANCE_TO_SPAWN_FROM_MAILBOXES_IN_DESCRIPTION]],
 						coords = {
 							{ 40.0, 78.4, HORRIFIC_ORGRIMMAR },
 							{ 52.8, 76.2, HORRIFIC_ORGRIMMAR },
@@ -252,7 +398,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 							},
 						}),
 						o(342098, {	-- Coifcurl's Close Shave Kit
-							description = "Requires entering the Valley of Spirits. The chest is inside the barber shop on the right.",
+							description = [[~L.REQUIRES_ENTERING_THE_VALLEY_OF_SPIRITS_THE_CHEST_DESCRIPTION]],
 							coord = { 40.5, 60.3, HORRIFIC_ORGRIMMAR },
 							groups = { i(174920) },	-- Coifcurl's Close Shave Kit (TOY!)
 						}),
@@ -264,7 +410,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 								i(174457),	-- C'Thuffer (PET!)
 								i(174082),	-- Faceless Mask of the Daredevil (QI!)
 								i(174855, {	-- Bow of Calamity
-									description = "Has only been received on a Hunter character (so far).\nCan be traded to party members within the same Vision.",
+									description = HAS_ONLY_BEEN_RECEIVED_ON_A_HUNTER_CHARACTER_DESCRIPTION,
 								}),
 							},
 						}),
@@ -295,7 +441,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 						}),
 					}),
 					n(158284, {	-- Craggle Wobbletop <Toys and Novelties>
-						description = "Craggle pats around outside of the Trade District, so selecting a Corrupted or Lost Area is not required. You need to kill the shielding robot to damage him, which requires using player CC or dropping a Toy Train Set in Craggle's path and pulling the bot while he's distracted.",
+						description = [[~L.CRAGGLE_PATS_AROUND_OUTSIDE_OF_THE_TRADE_DISTRICT_DESCRIPTION]],
 						coords = {
 							{ 58.4, 77.2, HORRIFIC_STORMWIND },
 							{ 56.6, 67.6, HORRIFIC_STORMWIND },
@@ -305,7 +451,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 						groups = { i(174926) },	-- Overly Sensitive Void Spectacles (TOY!)
 					}),
 					i(174928, {	-- Rotten Apple (TOY!)
-						description = "Repeatedly click the bouncing apples at the coordinates provided. Supposedly, clicking them 100 times will guarantee that the toy is in your final chest, but any click should give you a chance if you're running short on time.",
+						description = [[~L.REPEATEDLY_CLICK_THE_BOUNCING_APPLES_AT_THE_COORDINATES_DESCRIPTION]],
 						coords = {
 							{ 57.0, 55.0, HORRIFIC_STORMWIND },
 							{ 60.0, 58.0, HORRIFIC_STORMWIND },
@@ -315,7 +461,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 						},
 					}),
 					o(343698, {	-- Void-Touched Skull
-						description = "Behind the orphanage in Cathedral Square. It's on the ground next to some crates, is very small, and doesn't have the typical interactable sparkle.",
+						description = [[~L.BEHIND_THE_ORPHANAGE_IN_CATHEDRAL_SQUARE_ITS_ON_DESCRIPTION]],
 						coord = { 58.9, 52.9, HORRIFIC_STORMWIND },
 						groups = {
 							i(174921, {	-- Void-Touched Skull (TOY!)

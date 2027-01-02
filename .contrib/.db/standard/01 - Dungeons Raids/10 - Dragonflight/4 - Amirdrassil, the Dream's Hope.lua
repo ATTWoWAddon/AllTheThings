@@ -3,6 +3,99 @@
 -----------------------------------------------------
 
 ------ Encounter Constants ------
+
+-- Descriptions used by this file.
+local APPEARS_THAT_ANY_CLASS_CAN_BE_GIVEN_THIS_DESCRIPTION = createLocalizationString({
+	readable = "Appears that ANY class can be given this quest by another player with the Tattered Drea...",
+	constant = "APPEARS_THAT_ANY_CLASS_CAN_BE_GIVEN_THIS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Appears that ANY class can be given this quest by another player with the Tattered Dreamleaf.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "看来任何职业都可以从拥有残破梦叶的另一名玩家那里接到此任务。",
+		-- TODO: tw = "",
+	},
+});
+local FISH_IN_THE_LAVA_POOLS_OF_THE_PIT_DESCRIPTION = createLocalizationString({
+	readable = "Fish in the lava pools of the Pit of Volcoross.",
+	constant = "FISH_IN_THE_LAVA_POOLS_OF_THE_PIT_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Fish in the lava pools of the Pit of Volcoross.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在沃尔科罗斯之坑的熔岩池中钓鱼。",
+		-- TODO: tw = "",
+	},
+});
+local FISH_IN_THE_WATERS_OF_THE_WELLSPRING_ATRIUM_DESCRIPTION = createLocalizationString({
+	readable = "Fish in the waters of the Wellspring Atrium.",
+	constant = "FISH_IN_THE_WATERS_OF_THE_WELLSPRING_ATRIUM_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Fish in the waters of the Wellspring Atrium.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在源泉中庭的水域钓鱼。",
+		-- TODO: tw = "",
+	},
+});
+local FIRST_GET_THE_ATTUNED_ANGLER_BUFF_BY_RETURNING_DESCRIPTION = createLocalizationString({
+	readable = "First get the Attuned Angler Buff by returning 10 Awakening Sunfish and 10 Slumbering M...",
+	constant = "FIRST_GET_THE_ATTUNED_ANGLER_BUFF_BY_RETURNING_DESCRIPTION",
+	export = true,
+	text = {
+		en = "First get the Attuned Angler Buff by returning 10 Awakening Sunfish and 10 Slumbering Moonfish. Go back into the raid and fish in the biggest pool of water within the Wellspring Atrium.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "首先交回 10 条觉醒翻车鱼和 10 条沉睡月鱼，以获得“调谐钓手”增益。然后返回团队副本，在源泉中庭最大的水池中钓鱼。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_QUEST_ALLOWS_A_PLAYER_TO_RECOVER_THEIR_DESCRIPTION = createLocalizationString({
+	readable = "This quest allows a player to recover their Incandescent Essence if it was deleted.",
+	constant = "THIS_QUEST_ALLOWS_A_PLAYER_TO_RECOVER_THEIR_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This quest allows a player to recover their Incandescent Essence if it was deleted.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "此任务允许玩家在炽燃精华被删除后将其找回。",
+		-- TODO: tw = "",
+	},
+});
+
 local GNARLROOT = 2564;
 local IGIRA = 2554;
 local VOLCOROSS = 2557;
@@ -387,7 +480,7 @@ local TIMELINE_LFR = { ADDED_10_2_0, REMOVED_11_0_2, ADDED_12_0_5 }
 -- The upgrade track must sit on the Catalyst object itself: the runtime lookup selects by catalystID, finds the node carrying the matching trackID, then pops its Class headers.
 local RevivalCatalyst = function(upgradeTrackID, groups)
 	return o(382621, {	-- Revival Catalyst Console
-		description = "The Revival Catalyst is a system that lets you convert Emerald Dream's Zone Weekly Event Items (Superbloom, Dreamseeds, A Worthy Ally: Dream) & LFR Mode Non-set items from the Amirdrassil Raid into your class' LFR Transmog Set.\n\nThe catalyst is in Tyrhold in Thaldraszus, Dragon Isles.\n\nMake sure to equip your item first before converting it.",
+		description = [[~L.THE_REVIVAL_CATALYST_IS_A_SYSTEM_THAT_LETS_156B7_DESCRIPTION]],
 		coord = { 60.6, 53.8, THALDRASZUS },
 		modelScale = 4,
 		catalystID = 7,	-- ItemBonus.Value_0 DF:S3
@@ -501,7 +594,7 @@ root(ROOTS.Instances, expansion(EXPANSION.DF, {
 						},
 					}),
 					q(77838, {	-- Tattered Dreamleaf
-						description = "Appears that ANY class can be given this quest by another player with the Tattered Dreamleaf.",
+						description = APPEARS_THAT_ANY_CLASS_CAN_BE_GIVEN_THIS_DESCRIPTION,
 						sourceQuests = {
 							77833,	-- Handling It: Concentrated Sophic Vellum
 							77835,	-- Handling It: Rune of Shadowbinding
@@ -929,13 +1022,13 @@ root(ROOTS.Instances, expansion(EXPANSION.DF, {
 			}),
 			n(SPECIAL, {
 				i(210783, {	-- Awakening Sunfish
-					description = "Fish in the lava pools of the Pit of Volcoross.",
+					description = FISH_IN_THE_LAVA_POOLS_OF_THE_PIT_DESCRIPTION,
 				}),
 				i(210782, {	-- Slumbering Moonfish
-					description = "Fish in the waters of the Wellspring Atrium.",
+					description = FISH_IN_THE_WATERS_OF_THE_WELLSPRING_ATRIUM_DESCRIPTION,
 				}),
 				i(210784, {	-- Xena, the Whimsical Whiskerfish
-					description = "First get the Attuned Angler Buff by returning 10 Awakening Sunfish and 10 Slumbering Moonfish. Go back into the raid and fish in the biggest pool of water within the Wellspring Atrium.",
+					description = FIRST_GET_THE_ATTUNED_ANGLER_BUFF_BY_RETURNING_DESCRIPTION,
 					cost = {
 						{ "i", 210783, 10 },	-- Awakening Sunfish
 						{ "i", 210782, 10 },	-- Slumbering Moonfish
@@ -1103,7 +1196,7 @@ root(ROOTS.Instances, expansion(EXPANSION.DF, {
 						},
 					}),
 					q(78473, {	-- The Power of Dreams, Lost
-						description = "This quest allows a player to recover their Incandescent Essence if it was deleted.",
+						description = THIS_QUEST_ALLOWS_A_PLAYER_TO_RECOVER_THEIR_DESCRIPTION,
 						sourceQuest = 78429,	-- The Power of Dreams, Awoken
 						provider = { "n", 210039 },	-- Merithra
 						repeatable = true,

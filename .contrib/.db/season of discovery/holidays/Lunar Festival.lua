@@ -171,7 +171,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.LUNAR_FESTIVAL, n(LUNAR_FESTIVAL_HEADER, 
 			},
 		}),
 		q(8868, {	-- Elune's Blessing
-			description = "In order to summon Omen you need to fire 30 cluster rockets from the launcer at 63.73, 62.41. Any will do. The spawns Minion of Omen can be ignored.\n\nElune's Blessing is obtained from a ring of light appearing on Omen's corpse. The light does not disappear when the corpse despawns, so you might not need to fight Omen at all.",
+			description = [[~L.IN_ORDER_TO_SUMMON_OMEN_YOU_NEED_TO_DESCRIPTION]],
 			sourceQuest = 8883,	-- Valadar Starsong
 			qg = 15864,	-- Valadar Starsong <Coin of Ancestry Collector>
 			coord = { 53.6, 35.3, MOONGLADE },
@@ -382,7 +382,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.LUNAR_FESTIVAL, n(LUNAR_FESTIVAL_HEADER, 
 			isYearly = true,
 		}),
 		q(8883, {	-- Valadar Starsong
-			description = "Picking up this Quest from a Quest Giver makes it unavailable at another one.\nIt does not matter which one.\nThere is no need (or point) to visit all of them. You need only one.",
+			description = [[~L.PICKING_UP_THIS_QUEST_FROM_A_QUEST_GIVER_DESCRIPTION]],
 			sourceQuest = 8867,	-- Lunar Fireworks
 			qg = 15895,	-- Lunar Festival Harbinger
 			coords = {
@@ -540,7 +540,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.LUNAR_FESTIVAL, n(LUNAR_FESTIVAL_HEADER, 
 				},
 			}),
 			q(8719, {	-- Bladesing the Elder
-				description = "In order to view this Elder, visit Zidormi at 78.9, 21.9 to see Silithus before the Wound in the World.",
+				description = [[~L.IN_ORDER_TO_VIEW_THIS_ELDER_VISIT_ZIDORMI_DESCRIPTION]],
 				qg = 15599,	-- Elder Bladesing
 				coords = {
 					{ 49.0, 37.7, SILITHUS },
@@ -657,8 +657,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.LUNAR_FESTIVAL, n(LUNAR_FESTIVAL_HEADER, 
 		}),
 		preWrathEldersHeader(ELDERS_OF_THE_DUNGEONS, 910, ADDED_1_9_0, {	-- Elders of the Dungeons
 			q(8727, {	-- Farwhisper the Elder
-				description =
-					"Located inside of Stratholme in Festival Lane. Fastest route to him is from the Service Entrance and then head towards The Unforgiven on Live side.",
+				description = [[~L.LOCATED_INSIDE_OF_STRATHOLME_IN_FESTIVAL_LANE_FASTEST_DESCRIPTION]],
 				coords = {
 					{ 48.1, 21.9, EASTERN_PLAGUELANDS },	-- Stratholme [Service Gate]
 				},
@@ -666,21 +665,19 @@ root(ROOTS.Holidays, applyevent(EVENTS.LUNAR_FESTIVAL, n(LUNAR_FESTIVAL_HEADER, 
 				maps = { STRATHOLME },
 			}),
 			q(8619, {	-- Morndeep the Elder
-				description = "Located inside Blackrock Depths at the Ring of Law, accessed through the Detention Block. From the entrance walk straight forward across the big central floor into the facing cave, and the Ring of Law can be accessed on the immediate left. \n\nWARNING: Approaching the Elder will also start the encounter, but you can escape the way you came before the gate closes.",
+				description = [[~L.LOCATED_INSIDE_BLACKROCK_DEPTHS_AT_THE_RING_OF_DESCRIPTION]],
 				qg = 15549,	-- Elder Morndeep
 				coord = { 39.06, 18.12, BLACKROCK_MOUNTAIN_LEVEL3 },
 				maps = { BLACKROCK_DEPTHS },
 			}),
 			q(8635, {	-- Splitrock the Elder
-				description =
-					"Inside of Maraudon. Located in the passage way across the water where Rotgrip can be found as if you were headed to Tinkerer from the water near Princess.",
+				description = [[~L.INSIDE_OF_MARAUDON_LOCATED_IN_THE_PASSAGE_WAY_DESCRIPTION]],
 				qg = 15556,	-- Elder Splitrock
 				coord = { 44.5, 77.1, MARAUDON_OUTDOOR_LEVEL2 },	-- Maraudon [Falls], Foulspore Cavern [Desolace]
 				maps = { MARAUDON },
 			}),
 			q(8713, {	-- Starsong the Elder
-				description =
-					"Inside of Sunken Temple. From the entrance, take a left up the spiral staircase. You will need to fight and kill the first dragon pack. Continue down the hallway and hang left into the room with all the dragonkin and then again into the alcove.",
+				description = [[~L.INSIDE_OF_SUNKEN_TEMPLE_FROM_THE_ENTRANCE_TAKE_DESCRIPTION]],
 				coords = {
 					{ 69.2, 54.8, SWAMP_OF_SORROWS },
 				},
@@ -688,8 +685,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.LUNAR_FESTIVAL, n(LUNAR_FESTIVAL_HEADER, 
 				maps = { SUNKEN_TEMPLE },
 			}),
 			q(8644, {	-- Stonefort the Elder
-				description =
-					"Located in Lower Blackrock Spire in Hordemar City. He can be found on the left as you cross the first wooden bridge.",
+				description = [[~L.LOCATED_IN_LOWER_BLACKROCK_SPIRE_IN_HORDEMAR_CITY_DESCRIPTION]],
 				qg = 15560,	-- Elder Stonefort
 				maps = {
 					BLACKROCK_SPIRE,
@@ -701,7 +697,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.LUNAR_FESTIVAL, n(LUNAR_FESTIVAL_HEADER, 
 				},
 			}),
 			q(8676, {	-- Wildmane the Elder
-				description = "Inside of Zul'Farrak. Located by the pool where Gahz'rilla is summoned.",
+				description = [[~L.INSIDE_OF_ZULFARRAK_LOCATED_BY_THE_POOL_WHERE_DESCRIPTION]],
 				qg = 15578,	-- Elder Wildmane
 				coords = {
 					{ 39.0, 19.0, TANARIS },

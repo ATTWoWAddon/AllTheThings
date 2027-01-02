@@ -20,16 +20,252 @@ local SMOKE_STAINED_LOCKET_DESCRIPTION = createLocalizationString({
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		-- TODO: cn = "",
+		cn = "完成成就“莱雅娜的遗物”后，该物品会邮寄给你。",
 		-- TODO: tw = "",
 	},
 });
 -- #endif
 
+-- Hints used by the Molten Front records below.
+local MOLTEN_FRONT_DESCRIPTION = createLocalizationString({
+	readable = "Molten Front (zone overview)",
+	constant = "MOLTEN_FRONT_DESCRIPTION",
+	export = true,
+	text = {
+		en = "The Molten Front is a volcanic daily quest hub added before the release of Firelands with Patch 4.2. It can be accessed via the Portal to the Firelands in Mount Hyjal. As players complete more daily quests, phasing will occur that shows how the Avengers of Hyjal are making progress against the fire elementals and agents of the Firelord.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "熔火前线是 4.2 补丁中、火焰之地开放前加入的火山区域日常任务枢纽。可通过海加尔山的火焰之地传送门进入。随着玩家完成更多日常任务，该区域会发生位面变化，展现海加尔复仇者对抗火元素和炎魔之王的爪牙所取得的进展。",
+		-- TODO: tw = "",
+	},
+});
+local ANGRY_LITTLE_SQUIRREL_DESCRIPTION = createLocalizationString({
+	readable = "Angry Little Squirrel (criteria 17824)",
+	constant = "ANGRY_LITTLE_SQUIRREL_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Bring a fire elemental to the green patches with squirrels in the trees. Once they start throwing acorns, you should get credit.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "把一只火元素带到树上有松鼠的绿色区域。一旦它们开始扔橡果，你就能获得进度。",
+		-- TODO: tw = "",
+	},
+});
+local HYJAL_BEAR_CUB_DESCRIPTION = createLocalizationString({
+	readable = "Hyjal Bear Cub (criteria 17825)",
+	constant = "HYJAL_BEAR_CUB_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Instead of throwing the cub to the trampoline, throw it at a sleeping corehound.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "不要把熊崽扔向蹦床，而是扔向一只沉睡的熔火恶犬。",
+		-- TODO: tw = "",
+	},
+});
+local ALPINE_SONGBIRD_DESCRIPTION = createLocalizationString({
+	readable = "Alpine Songbird (criteria 17826)",
+	constant = "ALPINE_SONGBIRD_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Summon Millagazor and when she starts to fly away, allow the songbirds to kill her.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "召唤米拉盖佐尔，当它开始飞走时，让鸣禽将其击杀。",
+		-- TODO: tw = "",
+	},
+});
+local CHILD_OF_TORTOLLA_DESCRIPTION = createLocalizationString({
+	readable = "Child of Tortolla (criteria 17827)",
+	constant = "CHILD_OF_TORTOLLA_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Instead of punting into the water, punt it at a fire elemental. (target its feet)",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "不要把它踢进水里，而是踢向一只火元素。（以它的脚部为目标）",
+		-- TODO: tw = "",
+	},
+});
+local DEATH_FROM_ABOVE_DESCRIPTION = createLocalizationString({
+	readable = "Death From Above (achievement 5874)",
+	constant = "DEATH_FROM_ABOVE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "You must choose 'Into the Fire' as the second stage of assault on Molten Front, and progress to the quests for Fireplume Ridge. Sometimes you will get the quest 'Fire in the Skies', which allows for progression on this achievement. Each time three random firelords will be up.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "你必须选择“深入火海”作为熔火前线攻势的第二阶段，并推进到火羽山的任务。有时你会接到任务“天空之火”，可以借其推进该成就。每次会随机刷新三个火焰领主。",
+		-- TODO: tw = "",
+	},
+});
+local HAVE_HAVE_WE_MET_DESCRIPTION = createLocalizationString({
+	readable = "Have... Have We Met? (achievement 5865)",
+	constant = "HAVE_HAVE_WE_MET_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Progress is made during the quest 'The Protectors of Hyjal', where 4 druid NPCs are assigned as your protectors in Sethria's Roost for the day. One of the generic druids are often replaced by a named NPC. Only Alliance players can get Tharassian as a guard, and Mankrik will only spawn for Horde players.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "进度可通过任务“海加尔的保卫者”推进：在该任务中，4 名德鲁伊会在当天被指派为你在塞西莉亚的栖地的守护者。其中一名普通德鲁伊通常会由一名具名角色替代。只有联盟玩家能获得萨萨里安作为守卫，而曼科里克只会为部落玩家出现。",
+		-- TODO: tw = "",
+	},
+});
+local KING_OF_THE_SPIDER_HILL_DESCRIPTION = createLocalizationString({
+	readable = "King of the Spider-Hill (achievement 5872)",
+	constant = "KING_OF_THE_SPIDER_HILL_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Tip: The spiders on the hill will pull you up to them.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "提示：山丘上的蜘蛛会把你拉到它们身边。",
+		-- TODO: tw = "",
+	},
+});
+local READY_FOR_RAIDING_II_DESCRIPTION = createLocalizationString({
+	readable = "Ready for Raiding II (achievement 5873)",
+	constant = "READY_FOR_RAIDING_II_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Requires unlocking the presence of the Ancients on the Molten Front.\n\nProtip: You can skip the entire daily questline by keeping the quest 'Strike at the Heart' in your quest log. The next day you can simply speak to the ancient on Ragnaros' Reach again to engage the Lieutenant of Flame.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "需要先在熔火前线解锁远古之灵的存在。\n\n小贴士：你可以把任务“直击要害”一直留在任务日志中，从而跳过整条日常任务线。第二天只需再次与拉格纳罗斯之触的远古之灵交谈，就能与烈焰副官交战。",
+		-- TODO: tw = "",
+	},
+});
+local GUARDIANS_OF_HYJAL_CALL_OF_THE_ANCIENTS_DESCRIPTION = createLocalizationString({
+	readable = "Guardians of Hyjal: Call of the Ancients (quests 29391, 29390)",
+	constant = "GUARDIANS_OF_HYJAL_CALL_OF_THE_ANCIENTS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Only available to players who have not quested through Mount Hyjal.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "仅对尚未完成海加尔山任务线的玩家开放。",
+		-- TODO: tw = "",
+	},
+});
+local NEED_WATER_BADLY_DESCRIPTION = createLocalizationString({
+	readable = "Need... Water... Badly... (quest 29272)",
+	constant = "NEED_WATER_BADLY_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Anren Shadowseeker is found inside The Molten Flow, which requires you to pick 'Into the Fire' as the second stage of assault on the Molten Front.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "安伦·觅影者在熔岩之流内部，这需要你选择“深入火海”作为熔火前线攻势的第二阶段。",
+		-- TODO: tw = "",
+	},
+});
+local WINGS_AFLAME_DESCRIPTION = createLocalizationString({
+	readable = "Wings Aflame (quest 29148)",
+	constant = "WINGS_AFLAME_DESCRIPTION",
+	export = true,
+	text = {
+		en = "You have to quit your bird vehicle before you can use the Quill of the Bird-Queen to summon Millagazor.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "你必须先离开火鸟载具，才能使用鸟后之羽召唤米拉盖佐尔。",
+		-- TODO: tw = "",
+	},
+});
+local ZENVORKAS_CACHE_DESCRIPTION = createLocalizationString({
+	readable = "Zen'Vorka's Cache (item 71631)",
+	constant = "ZENVORKAS_CACHE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Contains a random uncommon quality Cataclysm world drop. Also have a chance of containing the pet Searing Scorchling.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "内含一件随机的大灾变优秀品质世界掉落物品，还有一定几率包含宠物“灼烧焰灵”。",
+		-- TODO: tw = "",
+	},
+});
+
 root(ROOTS.ExpansionFeatures, expansion(EXPANSION.CATA, {
 	applyclassicphase(CATA_PHASE_MOLTEN_FRONT, m(THE_MOLTEN_FRONT, {
 		provider = { "o", 208900 },	-- Portal to the Firelands
-		description = "The Molten Front is a volcanic daily quest hub added before the release of Firelands with Patch 4.2. It can be accessed via the Portal to the Firelands in Mount Hyjal. As players complete more daily quests, phasing will occur that shows how the Avengers of Hyjal are making progress against the fire elementals and agents of the Firelord.",
+		description = MOLTEN_FRONT_DESCRIPTION,
 		coord = { 27.5, 56.3, MOUNT_HYJAL },
 		icon = 514278,	-- Achievement_zone_firelands
 		timeline = { ADDED_4_2_0 },
@@ -61,7 +297,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.CATA, {
 					maps = { MOUNT_HYJAL },
 					groups = {
 						crit(17824, {	-- Angry Little Squirrel
-							description = "Bring a fire elemental to the green patches with squirrels in the trees. Once they start throwing acorns, you should get credit.",
+							description = ANGRY_LITTLE_SQUIRREL_DESCRIPTION,
 							coord = { 36.1, 58.8, MOUNT_HYJAL },
 							crs = {
 								52195,	-- Angry Little Squirrel
@@ -69,7 +305,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.CATA, {
 							},
 						}),
 						crit(17825, {	-- Hyjal Bear Cub
-							description = "Instead of throwing the cub to the trampoline, throw it at a sleeping corehound.",
+							description = HYJAL_BEAR_CUB_DESCRIPTION,
 							coord = { 12.8, 34.0, MOUNT_HYJAL },
 							crs = {
 								52688,	-- Hyjal Bear Cub
@@ -77,7 +313,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.CATA, {
 							},
 						}),
 						crit(17826, {	-- Alpine Songbird
-							description = "Summon Millagazor and when she starts to fly away, allow the songbirds to kill her.",
+							description = ALPINE_SONGBIRD_DESCRIPTION,
 							coord = { 13.6, 44.4, MOUNT_HYJAL },
 							crs = {
 								52595,	-- Alpine Songbird
@@ -85,7 +321,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.CATA, {
 							},
 						}),
 						crit(17827, {	-- Child of Tortolla
-							description = "Instead of punting into the water, punt it at a fire elemental. (target its feet)",
+							description = CHILD_OF_TORTOLLA_DESCRIPTION,
 							coord = { 21.6, 58.8, MOUNT_HYJAL },
 							crs = {
 								52177,	-- Child of Tortolla
@@ -95,7 +331,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.CATA, {
 					},
 				}),
 				ach(5874, {	-- Death From Above  (Mount Hyjal - The Molten Front)
-					description = "You must choose 'Into the Fire' as the second stage of assault on Molten Front, and progress to the quests for Fireplume Ridge. Sometimes you will get the quest 'Fire in the Skies', which allows for progression on this achievement. Each time three random firelords will be up.",
+					description = DEATH_FROM_ABOVE_DESCRIPTION,
 					groups = {
 						crit(17857, {	-- Ragepyre
 							cr = 54252,	-- Ragepyre <Firelord>
@@ -164,7 +400,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.CATA, {
 					maps = { MOUNT_HYJAL },
 				}),
 				ach(5865, {	-- Have... Have We Met?
-					description = "Progress is made during the quest 'The Protectors of Hyjal', where 4 druid NPCs are assigned as your protectors in Sethria's Roost for the day. One of the generic druids are often replaced by a named NPC. Only Alliance players can get Tharassian as a guard, and Mankrik will only spawn for Horde players.",
+					description = HAVE_HAVE_WE_MET_DESCRIPTION,
 					maps = { MOUNT_HYJAL },
 					groups = {
 						crit(17806, {	-- Linken
@@ -213,7 +449,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.CATA, {
 					},
 				}),
 				ach(5872, {	-- King of the Spider-Hill  (Mount Hyjal - The Molten Front)
-					description = "Tip: The spiders on the hill will pull you up to them.",
+					description = KING_OF_THE_SPIDER_HILL_DESCRIPTION,
 				}),
 				ach(5859, {	-- Legacy of Leyara (Mount Hyjal)
 					i(69854),	-- Smoke-Stained Locket (quest item reward)
@@ -250,7 +486,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.CATA, {
 						29305,	-- Strike at the Heart (Stage 2: Into the Fire)
 					},
 					coord = { 50.8, 23.0, THE_MOLTEN_FRONT },
-					description = "Requires unlocking the presence of the Ancients on the Molten Front.\n\nProtip: You can skip the entire daily questline by keeping the quest 'Strike at the Heart' in your quest log. The next day you can simply speak to the ancient on Ragnaros' Reach again to engage the Lieutenant of Flame.",
+					description = READY_FOR_RAIDING_II_DESCRIPTION,
 					groups = {
 						crit(17840, {	-- Ancient Charscale slain
 							cr = 53055,	-- Ancient Charscale <Lieutenant of Flame>
@@ -739,12 +975,12 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.CATA, {
 					timeline = { ADDED_4_1_0 },
 				}),
 				heroscall(q(29391, {	-- Guardians of Hyjal: Call of the Ancients (A)
-					description = "Only available to players who have not quested through Mount Hyjal.",
+					description = GUARDIANS_OF_HYJAL_CALL_OF_THE_ANCIENTS_DESCRIPTION,
 					isBreadcrumb = true,
 					u = REMOVED_FROM_GAME,
 				})),
 				warchiefscommand(q(29390, {	-- Guardians of Hyjal: Call of the Ancients (H)
-					description = "Only available to players who have not quested through Mount Hyjal.",
+					description = GUARDIANS_OF_HYJAL_CALL_OF_THE_ANCIENTS_DESCRIPTION,
 					isBreadcrumb = true,
 					u = REMOVED_FROM_GAME,
 				})),
@@ -911,7 +1147,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.CATA, {
 					},
 				}),
 				q(29272, {	-- Need... Water... Badly...
-					description = "Anren Shadowseeker is found inside The Molten Flow, which requires you to pick 'Into the Fire' as the second stage of assault on the Molten Front.",
+					description = NEED_WATER_BADLY_DESCRIPTION,
 					sourceQuest = 29181,	-- Druids of the Talon
 					qg = 53233,	-- Anren Shadowseeker
 					coord = { 51.8, 31.0, THE_MOLTEN_FRONT },
@@ -1631,7 +1867,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.CATA, {
 					},
 				}),
 				q(29148, {	-- Wings Aflame
-					description = "You have to quit your bird vehicle before you can use the Quill of the Bird-Queen to summon Millagazor.",
+					description = WINGS_AFLAME_DESCRIPTION,
 					sourceQuest = 29147,	-- Call the Flock
 					qg = 52669,	-- Matoclaw
 					coord = { 27.1, 62.5, MOUNT_HYJAL },
@@ -1846,7 +2082,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.CATA, {
 					i(71631, {	-- Zen'Vorka's Cache
 						cost = { { "c", MARK_OF_THE_WORLD_TREE, 30 } },
 						-- Danny Donkey: Rumours about greenies from this cache being of different ilvl and/or sourceID than ordinary world drops seems to be pre-release speculations only. No reports confirms this ever being the case from back when 4.2 released on retail, and likewise with Cata Classic.
-						description = "Contains a random uncommon quality Cataclysm world drop. Also have a chance of containing the pet Searing Scorchling.",
+						description = ZENVORKAS_CACHE_DESCRIPTION,
 						groups = {
 							i(34955),	-- Searing Scorchling (PET!)
 						},

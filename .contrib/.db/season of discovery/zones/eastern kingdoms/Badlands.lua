@@ -270,7 +270,7 @@ maproot(EASTERN_KINGDOMS, BADLANDS, {
 						},
 					}),
 					i(5421, {	-- Fiery Blaze Enchantment
-						description = "Save this for an heirloom weapon in Wrath!",
+						description = [[~L.SAVE_THIS_FOR_AN_HEIRLOOM_WEAPON_IN_WRATH_DESCRIPTION]],
 					}),
 				},
 			}),
@@ -467,7 +467,7 @@ maproot(EASTERN_KINGDOMS, BADLANDS, {
 				},
 			}),
 			{
-				description = "This quest is repeatable but can only be completed while |cffe50d12Broken Alliances|r or |cff4a54e8Tremors of the Earth|r is in your quest log.",
+				description = [[~L.THIS_QUEST_IS_REPEATABLE_BUT_CAN_ONLY_BE_DESCRIPTION]],
 				providers = {
 					{ "o", 2933 },	-- Seal of the Earth
 					{ "i", 4845 },	-- Diamond Runestone

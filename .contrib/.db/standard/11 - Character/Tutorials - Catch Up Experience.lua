@@ -1,6 +1,27 @@
 ---------------------------------------------------
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
+
+-- Descriptions used by this file.
+local ACCESSIBLE_THROUGH_TUTORIALS_TAB_OF_YOUR_ADVENTURE_GUIDE_DESCRIPTION = createLocalizationString({
+	readable = "Accessible through Tutorials tab of your Adventure Guide. WARNING: Trying to fly out of...",
+	constant = "ACCESSIBLE_THROUGH_TUTORIALS_TAB_OF_YOUR_ADVENTURE_GUIDE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Accessible through Tutorials tab of your Adventure Guide.\n\n|cFFE50D12WARNING:|r Trying to fly out of the area will reset the whole experience.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "可通过冒险指南的教程选项卡查看。\n\n|cFFE50D12警告：|r 尝试飞出此区域将重置整个体验。",
+		-- TODO: tw = "",
+	},
+});
+
 root(ROOTS.Character, n(TUTORIALS, {
 	timeline = { ADDED_11_2_7 },
 	groups = {
@@ -8,7 +29,7 @@ root(ROOTS.Character, n(TUTORIALS, {
 			icon = 236712,
 			maps = { 2451 },	-- Arathi Highlands (Catch Up Experience)
 			lore = "Journey through the Arathi Highlands to help refamiliarize yourself with World of Warcraft and receive upgraded gear for your character.",
-			description = "Accessible through Tutorials tab of your Adventure Guide.\n\n|cFFE50D12WARNING:|r Trying to fly out of the area will reset the whole experience.",
+			description = ACCESSIBLE_THROUGH_TUTORIALS_TAB_OF_YOUR_ADVENTURE_GUIDE_DESCRIPTION,
 			groups = {
 				n(QUESTS, sharedData({
 					isRepeatable = true,

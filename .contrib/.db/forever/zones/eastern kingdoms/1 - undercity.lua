@@ -2,6 +2,62 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local SPAM_DANCE_AT_THE_EXCITABLE_SLIMES_THAT_PATROL_DESCRIPTION = createLocalizationString({
+	readable = "Spam /dance at the excitable slimes that patrol around the Undercity.",
+	constant = "SPAM_DANCE_AT_THE_EXCITABLE_SLIMES_THAT_PATROL_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Spam /dance at the excitable slimes that patrol around the Undercity.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "对着幽暗城周边巡逻的兴奋软泥怪不停使用 /dance。",
+		-- TODO: tw = "",
+	},
+});
+local IN_THE_DEBRIS_AT_THE_SEWER_ENTRANCE_OPEN_DESCRIPTION = createLocalizationString({
+	readable = "In the debris at the sewer entrance, open the book inside the shattered barrel; the kni...",
+	constant = "IN_THE_DEBRIS_AT_THE_SEWER_ENTRANCE_OPEN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "In the debris at the sewer entrance, open the book inside the shattered barrel; the knife is tucked between its pages.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在下水道入口处的碎石堆里，打开破木桶中的那本书；小刀就藏在书页之间。",
+		-- TODO: tw = "",
+	},
+});
+local NEVER_IMPLEMENTED_AS_A_REAL_QUEST_LIKELY_GETS_DESCRIPTION = createLocalizationString({
+	readable = "Never implemented as a real quest. Likely gets marked as completed alongside any of the...",
+	constant = "NEVER_IMPLEMENTED_AS_A_REAL_QUEST_LIKELY_GETS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Never implemented as a real quest. Likely gets marked as completed alongside any of the 'Touch of Weakness' Undead Priest quests (5658, 5660-5663).",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "从未作为正式任务实装。可能会在执行任何“虚弱之触”亡灵牧师任务（5658、5660-5663）时一并标记为已完成。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(MAP.EASTERN_KINGDOMS, MAP.UNDERCITY, {
 	lore = "The Undercity is the capital city of the Forsaken undead of the Horde.\n\nFar beneath the ruined Capital City of the kingdom of Lordaeron, its royal crypts were turned into a bastion of evil and undeath. Originally intended by Prince Arthas to be the Scourge's seat of power, the budding \"Undercity\" was abandoned when Arthas was recalled to aid the Lich King in the distant Northrend. In Arthas' absence, the Dark Lady, Sylvanas Windrunner, led the rebel Forsaken to the Undercity, and claimed it for her own. Since taking up residence, the Forsaken worked to complete the Undercity's construction by dredging the twisted maze of catacombs, tombs, and dungeons that Arthas began.",
 	icon = 255133,
@@ -275,7 +331,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.UNDERCITY, {
 								cost = {{ "i", 12235, 1 }},	-- Un'Goro Slime Sample
 							}),
 							i(15102, {	-- Un'Goro Tested Sample
-								description = "Might contain nothing. Bring way more slime samples than you need.",
+								description = [[~L.MIGHT_CONTAIN_NOTHING_BRING_WAY_MORE_SLIME_SAMPLES_DESCRIPTION]],
 								groups = {
 									objective(1, {	-- 0/5 Pure Un'Goro Sample
 										questID = 4294,	-- ... and a Batch of Ooze
@@ -286,7 +342,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.UNDERCITY, {
 						},
 					}),
 					i(12235, {	-- Un'Goro Slime Sample
-						description = "Bring at least 30 of these back with you to the Undercity for testing.",
+						description = [[~L.BRING_AT_LEAST_OF_THESE_BACK_WITH_YOU_DESCRIPTION]],
 						crs = {
 							6559,	-- Glutinous Ooze
 							6556,	-- Muculent Ooze
@@ -357,7 +413,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.UNDERCITY, {
 								cost = {{ "i", 12230, 1 }},	-- Felwood Slime Sample
 							}),
 							i(15103, {	-- Corrupt Tested Sample
-								description = "Might contain nothing. Bring way more slime samples than you need.",
+								description = [[~L.MIGHT_CONTAIN_NOTHING_BRING_WAY_MORE_SLIME_SAMPLES_DESCRIPTION]],
 								groups = {
 									objective(1, {	-- 0/5 Corrupted Felwood Sample
 										questID = 4293,	-- A Sample of Slime...
@@ -368,7 +424,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.UNDERCITY, {
 						},
 					}),
 					i(12230, {	-- Felwood Slime Sample
-						description = "Bring at least 30 of these back with you to the Undercity for testing.",
+						description = [[~L.BRING_AT_LEAST_OF_THESE_BACK_WITH_YOU_DESCRIPTION]],
 						crs = {
 							7086,	-- Cursed Ooze
 							7092,	-- Tainted Ooze
@@ -1140,7 +1196,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.UNDERCITY, {
 				lvl = 20,
 			}),
 			q(97583, {	-- WRIGGLE.
-				description = "Spam /dance at the excitable slimes that patrol around the Undercity.",
+				description = SPAM_DANCE_AT_THE_EXCITABLE_SLIMES_THAT_PATROL_DESCRIPTION,
 				qg = 269452,	-- Excitable Slime
 				coords = {
 					{ 57.6, 63.4, MAP.UNDERCITY },
@@ -1168,7 +1224,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.UNDERCITY, {
 				},
 			}),
 			o(701788, {	-- Knife
-				description = "In the debris at the sewer entrance, open the book inside the shattered barrel; the knife is tucked between its pages.",
+				description = IN_THE_DEBRIS_AT_THE_SEWER_ENTRANCE_OPEN_DESCRIPTION,
 				coords = {
 					{ 23.0, 36.4, MAP.UNDERCITY },
 					{ 23.6, 35.4, MAP.UNDERCITY },
@@ -1669,7 +1725,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.UNDERCITY, {
 			}),
 			n(4554, {	-- Tawny Grisette <Mushroom Vendor>
 				coord = { 69.7, 44.8, MAP.UNDERCITY },
-				description = "Walks around the Trade Quarter, upper level.",
+				description = [[~L.WALKS_AROUND_THE_TRADE_QUARTER_UPPER_LEVEL_DESCRIPTION]],
 				races = HORDE_ONLY,
 				sym = {
 					SymSelector.select("VENDOR_FOOD_MUSHROOM"),	-- Mushroom
@@ -1734,7 +1790,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.UNDERCITY, {
 });
 root(ROOTS.HiddenQuestTriggers, {
 	q(5659, {	-- <NYI> Touch of Weakness
-		description = "Never implemented as a real quest. Likely gets marked as completed alongside any of the 'Touch of Weakness' Undead Priest quests (5658, 5660-5663).",
+		description = NEVER_IMPLEMENTED_AS_A_REAL_QUEST_LIKELY_GETS_DESCRIPTION,
 		timeline = { TIMELINE.ADDED_1_60_1 },
 		classes = { PRIEST },
 		races = { UNDEAD },

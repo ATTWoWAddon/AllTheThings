@@ -2,6 +2,80 @@
 --      E X P A N S I O N   F E A T U R E S    M O D U L E       --
 -------------------------------------------------------------------
 
+-- Descriptions used by this file.
+local YOU_NEED_TO_FIRST_COLLECT_THE_TWO_BINDINGS_DESCRIPTION = createLocalizationString({
+	readable = "You need to first collect the two bindings and then be in Outlaw spec to get this quest.",
+	constant = "YOU_NEED_TO_FIRST_COLLECT_THE_TWO_BINDINGS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "You need to first collect the two bindings and then be in Outlaw spec to get this quest.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "你需要先收集两件束缚物，然后切换到狂徒专精才能接到此任务。",
+		-- TODO: tw = "",
+	},
+});
+local IF_THE_USER_INTERFACE_FAILS_TO_SHOW_YOU_DESCRIPTION = createLocalizationString({
+	readable = "If the User Interface fails to show you where the detonator is, go to 29.7 79.5.",
+	constant = "IF_THE_USER_INTERFACE_FAILS_TO_SHOW_YOU_DESCRIPTION",
+	export = true,
+	text = {
+		en = "If the User Interface fails to show you where the detonator is, go to 29.7 79.5.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "如果用户界面未能显示引爆器的位置，请前往29.7 79.5。",
+		-- TODO: tw = "",
+	},
+});
+local YOU_GET_THESE_COINS_FROM_COMPLETING_MISSIONS_WITH_DESCRIPTION = createLocalizationString({
+	readable = "You get these coins from completing missions with Marin Noggenfogger or via pick-pocket...",
+	constant = "YOU_GET_THESE_COINS_FROM_COMPLETING_MISSIONS_WITH_DESCRIPTION",
+	export = true,
+	text = {
+		en = "|c808080FAYou get these coins from completing missions with Marin Noggenfogger or via pick-pocketing mobs (unique item!) from|r |cFFFFD700The Vault|r |c808080FAclass hall ability that rogues get on Tier 2.|r",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "|c808080FA你可以通过完成马林·诺格弗格的任务获得这些硬币，也可以通过|r |cFFFFD700宝库|r |c808080FA（盗贼在第2层习得的职业大厅技能）从怪物身上偷窃（唯一物品！）。|r",
+		-- TODO: tw = "",
+	},
+});
+local THESE_ARE_COMMON_REWARDS_DESCRIPTION = createLocalizationString({
+	readable = "These are common rewards",
+	constant = "THESE_ARE_COMMON_REWARDS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "These are common rewards",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "这些是常见奖励。",
+		-- TODO: tw = "",
+	},
+});
+
 local COIN_OF_AIR = 1416;
 
 root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
@@ -37,7 +111,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 						}),
 						cl(ROGUE, OUTLAW, {
 								q(43558, {	-- Bindings of the Windlord
-									description = "You need to first collect the two bindings and then be in Outlaw spec to get this quest.",
+									description = YOU_NEED_TO_FIRST_COLLECT_THE_TWO_BINDINGS_DESCRIPTION,
 									sourceQuests = { 39652 },	-- Where Dragons Rule
 									provider = { "n", 92218 },	-- Thrymjaris <Mother of the Thorignir>
 									coord = { 40.8, 80.8, STORMHEIM },
@@ -54,7 +128,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 									},
 								}),
 								q(94932, {	-- Bindings of the Windlord (REMIX)
-									description = "You need to first collect the two bindings and then be in Outlaw spec to get this quest.",
+									description = YOU_NEED_TO_FIRST_COLLECT_THE_TWO_BINDINGS_DESCRIPTION,
 									sourceQuests = { 39652 },	-- Where Dragons Rule
 									provider = { "n", 92218 },	-- Thrymjaris <Mother of the Thorignir>
 									coord = { 40.8, 80.8, STORMHEIM },
@@ -841,7 +915,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							coord = { 40.6, 76.7, THE_HALL_OF_SHADOWS },
 						}),
 						q(43485, {	-- A Burning Distraction
-							description = "If the User Interface fails to show you where the detonator is, go to 29.7 79.5.",
+							description = IF_THE_USER_INTERFACE_FAILS_TO_SHOW_YOU_DESCRIPTION,
 							sourceQuests = {
 								43469,	-- Where In the World is Mathias?
 								43479,	-- The World is Not Enough
@@ -1419,7 +1493,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 						}),
 						gt(441, {	-- The Vault
 							i(139781, {	-- Marin Noggenfogger's Lucky Coin
-								description = "|c808080FAYou get these coins from completing missions with Marin Noggenfogger or via pick-pocketing mobs (unique item!) from|r |cFFFFD700The Vault|r |c808080FAclass hall ability that rogues get on Tier 2.|r",
+								description = YOU_GET_THESE_COINS_FROM_COMPLETING_MISSIONS_WITH_DESCRIPTION,
 							}),
 							q(44159, {	-- A Ticket for Marin
 								sourceQuest = 44180,	-- Champion: Marin Noggenfogger
@@ -1428,7 +1502,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 								isWeekly = true,
 							}),
 							n(REWARDS, {
-								description = "These are common rewards",
+								description = THESE_ARE_COMMON_REWARDS_DESCRIPTION,
 								groups = {
 									i(130322),	-- Mask of Artful Dodging
 									i(130324),	-- Boots of Artful Dodging

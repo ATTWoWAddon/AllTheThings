@@ -2,6 +2,26 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local CAVE_ENTRANCE_IS_AT_DESCRIPTION = createLocalizationString({
+	readable = "Cave entrance is at 59.9, 59.0.",
+	constant = "CAVE_ENTRANCE_IS_AT_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Cave entrance is at 59.9, 59.0.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "洞穴入口位于59.9, 59.0。",
+		-- TODO: tw = "",
+	},
+});
+
 root("Zones", m(DRAGON_ISLES, {
 	m(THE_FORBIDDEN_REACH_DRACTHYR, bubbleDownSelf({ races = { DRACTHYR_ALLIANCE, DRACTHYR_HORDE } }, {
 		timeline = { ADDED_10_0_2 },
@@ -52,7 +72,7 @@ root("Zones", m(DRAGON_ISLES, {
 					},
 				}),
 				n(186355, {	-- Tripletath the Lost
-					description = "Cave entrance is at 59.9, 59.0.",
+					description = CAVE_ENTRANCE_IS_AT_DESCRIPTION,
 					coord = { 57.4, 60.2, THE_FORBIDDEN_REACH_DRACTHYR },
 					questID = 65910,
 					groups = {

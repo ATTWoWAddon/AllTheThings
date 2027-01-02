@@ -2,6 +2,26 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local THIS_ITEM_CAN_BE_SAFELY_DELETED_AND_YOULL_DESCRIPTION = createLocalizationString({
+	readable = "This item can be safely deleted and you'll still be able to interact with the hooks.",
+	constant = "THIS_ITEM_CAN_BE_SAFELY_DELETED_AND_YOULL_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This item can be safely deleted and you'll still be able to interact with the hooks.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "此物品可以安全删除，你仍然可以与钩子互动。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(BROKEN_ISLES, STORMHEIM, {
 	n(QUESTS, {
 		q(40002, {	-- A Familiar Fate
@@ -1257,7 +1277,7 @@ maproot(BROKEN_ISLES, STORMHEIM, {
 			groups = {
 				i(138111, {	-- Stormforged Grapple Launcher	// (TOY!) as of 11.2.5
 					-- #if BEFORE 11.2.5
-					description = "This item can be safely deleted and you'll still be able to interact with the hooks.",
+					description = THIS_ITEM_CAN_BE_SAFELY_DELETED_AND_YOULL_DESCRIPTION,
 					-- #endif
 				}),
 			},

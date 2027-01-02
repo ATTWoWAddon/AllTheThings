@@ -2,6 +2,80 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local AVAILABLE_DURING_THE_DRAIN_OBJECTIVE_DESCRIPTION = createLocalizationString({
+	readable = "Available during The Drain objective",
+	constant = "AVAILABLE_DURING_THE_DRAIN_OBJECTIVE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Available during The Drain objective",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在“枯竭”目标期间可用。",
+		-- TODO: tw = "",
+	},
+});
+local IN_NON_STORM_PHASE_OF_THE_VAULT_DESCRIPTION = createLocalizationString({
+	readable = "In non-Storm phase of the Vault.",
+	constant = "IN_NON_STORM_PHASE_OF_THE_VAULT_DESCRIPTION",
+	export = true,
+	text = {
+		en = "In non-Storm phase of the Vault.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在宝库的非风暴阶段。",
+		-- TODO: tw = "",
+	},
+});
+local AVAILABLE_DURING_THE_DROWNED_LAIR_OBJECTIVE_DESCRIPTION = createLocalizationString({
+	readable = "Available during The Drowned Lair objective",
+	constant = "AVAILABLE_DURING_THE_DROWNED_LAIR_OBJECTIVE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Available during The Drowned Lair objective",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在“沉没巢穴”目标期间可用。",
+		-- TODO: tw = "",
+	},
+});
+local AVAILABLE_DURING_SHUDDERING_HOLLOW_OBJECTIVE_DESCRIPTION = createLocalizationString({
+	readable = "Available during Shuddering Hollow objective",
+	constant = "AVAILABLE_DURING_SHUDDERING_HOLLOW_OBJECTIVE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Available during Shuddering Hollow objective",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在“战栗幽谷”目标期间可用。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(KHAZ_ALGAR, SIREN_ISLE, {
 	n(RARES, sharedData({
 		isDaily = true,
@@ -130,7 +204,7 @@ maproot(KHAZ_ALGAR, SIREN_ISLE, {
 			questID = 84801,
 		}),
 		n(228201, {	-- Gravesludge
-			description = "Available during The Drain objective",
+			description = AVAILABLE_DURING_THE_DRAIN_OBJECTIVE_DESCRIPTION,
 			coord = { 55.6, 27.0, SIREN_ISLE },
 			questID = 85937,
 		}),
@@ -139,7 +213,7 @@ maproot(KHAZ_ALGAR, SIREN_ISLE, {
 			questID = 84796,
 		}),
 		n(228159, {	-- Gunnlod the Sea-Drinker
-			description = "In non-Storm phase of the Vault.",
+			description = IN_NON_STORM_PHASE_OF_THE_VAULT_DESCRIPTION,
 			coord = { 66.5, 55.9, 2375 },
 			questID = 84797,
 			groups = {
@@ -147,12 +221,12 @@ maproot(KHAZ_ALGAR, SIREN_ISLE, {
 			},
 		}),
 		n(229982, {	-- Nerathor
-			description = "Available during The Drowned Lair objective",
+			description = AVAILABLE_DURING_THE_DROWNED_LAIR_OBJECTIVE_DESCRIPTION,
 			coord = { 27.3, 65.5, SIREN_ISLE },
 			questID = 85938,
 		}),
 		n(227550, {	-- Shardsong
-			description = "In non-Storm phase of the Vault.",
+			description = IN_NON_STORM_PHASE_OF_THE_VAULT_DESCRIPTION,
 			coord = { 28.1, 24.9, 2375 },
 			questID = 86779,
 			groups = {
@@ -164,7 +238,7 @@ maproot(KHAZ_ALGAR, SIREN_ISLE, {
 			questID = 86933,
 		}),
 		n(229992, {	-- Stalagnarok
-			description = "Available during Shuddering Hollow objective",
+			description = AVAILABLE_DURING_SHUDDERING_HOLLOW_OBJECTIVE_DESCRIPTION,
 			coord = { 67.8, 20.7, SIREN_ISLE },
 			questID = 85437,
 		}),

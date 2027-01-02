@@ -1,11 +1,32 @@
 -------------------------------------------
 --    C H A R A C T E R   M O D U L E    --
 -------------------------------------------
+
+-- Descriptions used by this file.
+local THESE_WERE_OBTAINED_BY_CREATING_A_LEVEL_CLASS_009FA_DESCRIPTION = createLocalizationString({
+	readable = "These were obtained by creating a Level 100 Class Trial for each class and specialization.",
+	constant = "THESE_WERE_OBTAINED_BY_CREATING_A_LEVEL_CLASS_009FA_DESCRIPTION",
+	export = true,
+	text = {
+		en = "These were obtained by creating a Level 100 Class Trial for each class and specialization.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "这些是通过为每个职业和专精创建100级职业试玩角色获得的。",
+		-- TODO: tw = "",
+	},
+});
+
 root(ROOTS.Character, n(CLASS_TRIAL, {
 	expansion(EXPANSION.LEGION, {
 		header(HEADERS.Achievement, 9060, {
 			-- Note: [As of August 16, 2018 Level 100 Boost became Level 100 Class Trial]
-			description = "These were obtained by creating a Level 100 Class Trial for each class and specialization.",
+			description = THESE_WERE_OBTAINED_BY_CREATING_A_LEVEL_CLASS_009FA_DESCRIPTION,
 			timeline = { ADDED_7_0_3, REMOVED_8_0_1 },
 			lvl = 100,
 			groups = {

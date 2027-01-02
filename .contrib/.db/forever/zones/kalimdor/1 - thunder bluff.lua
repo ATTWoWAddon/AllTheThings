@@ -2,6 +2,26 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local WHILE_ON_THIS_QUEST_BUY_A_BUNDLE_OF_DESCRIPTION = createLocalizationString({
+	readable = "While on this quest, buy a Bundle of Herbs from Nida Winterhoof, a Bundle of Dried Ceda...",
+	constant = "WHILE_ON_THIS_QUEST_BUY_A_BUNDLE_OF_DESCRIPTION",
+	export = true,
+	text = {
+		en = "While on this quest, buy a Bundle of Herbs from Nida Winterhoof, a Bundle of Dried Cedar Twigs from Nata Dawnstrider, Sinew Thread from Mahu and Ceremonial Flint and Tinder from Naal Mistrunner (1 copper each). Combine them into Prepared Incense, then spread it at the ceremonial site on the south-facing cliff of Hunter Rise.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在进行此任务时，从妮达·冬蹄处购买一捆草药，从娜塔·晨行者处购买一捆干雪松枝，从玛胡处购买筋腱线，从纳尔·踏雾者处购买仪式用燧石与火绒（每件 1 铜币）。将它们合成为配好的熏香，然后撒在猎人高地朝南悬崖上的仪式地点。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(MAP.KALIMDOR, MAP.THUNDER_BLUFF, {
 	lore = "Thunder Bluff is the Tauren capital city located in the northern part of the region of Mulgore. The whole of the city is built on bluffs several hundred feet above the surrounding landscape, and is accessible by elevators on the southwestern and northeastern sides.",
 	icon = 255144,
@@ -386,8 +406,7 @@ maproot(MAP.KALIMDOR, MAP.THUNDER_BLUFF, {
 				},
 			}),
 			q(768, {	-- Gathering Leather
-				description =
-					"This quest becomes available at Skinning skill level 1 when the character level requirement is met.",
+				description = [[~L.THIS_QUEST_BECOMES_AVAILABLE_AT_SKINNING_SKILL_LEVEL_DESCRIPTION]],
 				qg = 3050,	-- Veren Tallstrider
 				coord = { 44.0, 44.6, MAP.THUNDER_BLUFF },
 				requireSkill = SKINNING,
@@ -429,8 +448,7 @@ maproot(MAP.KALIMDOR, MAP.THUNDER_BLUFF, {
 				lvl = 5,
 				groups = {
 					i(5083, {	-- Pattern: Kodo Hide Bag (RECIPE!)
-						description =
-							"This recipe is not soulbound and can be mailed to Horde alts.",
+						description = [[~L.THIS_RECIPE_IS_NOT_SOULBOUND_AND_CAN_BE_DESCRIPTION]],
 					}),
 				},
 			}),
@@ -655,7 +673,7 @@ maproot(MAP.KALIMDOR, MAP.THUNDER_BLUFF, {
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				races = HORDE_ONLY,
 				lvl = 3,
-				description = "While on this quest, buy a Bundle of Herbs from Nida Winterhoof, a Bundle of Dried Cedar Twigs from Nata Dawnstrider, Sinew Thread from Mahu and Ceremonial Flint and Tinder from Naal Mistrunner (1 copper each). Combine them into Prepared Incense, then spread it at the ceremonial site on the south-facing cliff of Hunter Rise.",
+				description = WHILE_ON_THIS_QUEST_BUY_A_BUNDLE_OF_DESCRIPTION,
 				groups = {
 					objective(1, {	-- 0/1 Prepared Incense
 						providers = {

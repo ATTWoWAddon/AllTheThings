@@ -2,6 +2,80 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local KNEEL_KNEEL_AT_THE_ALTAR_OF_THE_LIGHT_DESCRIPTION = createLocalizationString({
+	readable = "Kneel (/kneel) at the Altar of the Light to gain a Meditation buff, then use the Rune t...",
+	constant = "KNEEL_KNEEL_AT_THE_ALTAR_OF_THE_LIGHT_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Kneel (/kneel) at the Altar of the Light to gain a Meditation buff, then use the Rune to complete the quest.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在圣光祭坛处跪下（/kneel）以获得冥想增益效果，然后使用符文完成任务。",
+		-- TODO: tw = "",
+	},
+});
+local THE_RUNES_HE_DROPS_CAN_ALSO_DROP_FROM_DESCRIPTION = createLocalizationString({
+	readable = "The runes he drops can also drop from any of the rare creatures in the zone.",
+	constant = "THE_RUNES_HE_DROPS_CAN_ALSO_DROP_FROM_DESCRIPTION",
+	export = true,
+	text = {
+		en = "The runes he drops can also drop from any of the rare creatures in the zone.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "他掉落的符文也可以由该区域内的任意稀有生物掉落。",
+		-- TODO: tw = "",
+	},
+});
+local CAST_HUNTERS_MARK_ON_THE_BUSH_TO_SPAWN_DESCRIPTION = createLocalizationString({
+	readable = "Cast Hunter's Mark on the bush to spawn the rare creature.",
+	constant = "CAST_HUNTERS_MARK_ON_THE_BUSH_TO_SPAWN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Cast Hunter's Mark on the bush to spawn the rare creature.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "对灌木丛施放猎人印记即可生成稀有生物。",
+		-- TODO: tw = "",
+	},
+});
+local USE_THE_MUSK_AND_TAME_A_RABBIT_AND_DESCRIPTION = createLocalizationString({
+	readable = "Use the musk and tame a Rabbit and then bring it to Toby.",
+	constant = "USE_THE_MUSK_AND_TAME_A_RABBIT_AND_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Use the musk and tame a Rabbit and then bring it to Toby.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "使用麝香并驯服一只兔子，然后把它带给托比。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(EASTERN_KINGDOMS, DUN_MOROGH, {
 	lore = "Dun Morogh is home to both the gnomes of Gnomeregan and the Ironforge dwarves and is the location of the major city of Ironforge. The Khaz Modan mountains surround Dun Morogh on all sides, making it accessible only by certain passes that are currently watched over by dwarven troops.\n\nThe center of dwarven culture and ingenuity, Dun Morogh holds the capital of Ironforge. The region is snow-swept and forested, with gray, craggy mountains and slinking wolves. Troggs recently overran Gnomeregan, the gnomes' former capital, and drove its citizens to Ironforge. Frostmane trolls menace dwarven patrols. Several villages and towns dot the landscape, and though the trade routes can be perilous, dwarven mountaineers and warriors keep their settlements safe.",
 	maps = {
@@ -206,7 +280,7 @@ maproot(EASTERN_KINGDOMS, DUN_MOROGH, {
 									{ "n", 208565 },	-- Altar of the Light
 								},
 								coord = { 28.8, 66.6, DUN_MOROGH },
-								description = "Kneel (/kneel) at the Altar of the Light to gain a Meditation buff, then use the Rune to complete the quest.",
+								description = KNEEL_KNEEL_AT_THE_ALTAR_OF_THE_LIGHT_DESCRIPTION,
 							}),
 							recipe(402862),	-- Engrave Gloves - Penance
 							i(711),	-- Tattered Cloth Gloves
@@ -700,7 +774,7 @@ maproot(EASTERN_KINGDOMS, DUN_MOROGH, {
 				},
 			}),
 			q(7674, {	-- Black Ram Exchange
-				description = "If you are one of the poor unfortunate souls that turned in your unique mount for one of the generic mounts, I'm so sorry.",
+				description = [[~L.IF_YOU_ARE_ONE_OF_THE_POOR_UNFORTUNATE_EFC69_DESCRIPTION]],
 				qg = 1261,	-- Veron Amberstill
 				coords = {
 					{ 63.4, 50.6, DUN_MOROGH },
@@ -745,7 +819,7 @@ maproot(EASTERN_KINGDOMS, DUN_MOROGH, {
 				lvl = 2,
 			}),
 			q(7673, {	-- Frost Ram Exchange
-				description = "If you are one of the poor unfortunate souls that turned in your unique mount for one of the generic mounts, I'm so sorry.",
+				description = [[~L.IF_YOU_ARE_ONE_OF_THE_POOR_UNFORTUNATE_EFC69_DESCRIPTION]],
 				qg = 1261,	-- Veron Amberstill
 				coords = {
 					{ 63.4, 50.6, DUN_MOROGH },
@@ -791,7 +865,7 @@ maproot(EASTERN_KINGDOMS, DUN_MOROGH, {
 				},
 			}),
 			q(7675, {	-- Icy Blue Mechanostrider Replacement
-				description = "If you are one of the poor unfortunate souls that turned in your unique mount for one of the generic mounts, I'm so sorry.",
+				description = [[~L.IF_YOU_ARE_ONE_OF_THE_POOR_UNFORTUNATE_EFC69_DESCRIPTION]],
 				qg = 7955,	-- Milli Featherwhistle
 				coords = {
 					{ 49.0, 48.0, DUN_MOROGH },
@@ -885,7 +959,7 @@ maproot(EASTERN_KINGDOMS, DUN_MOROGH, {
 				},
 			}),
 			q(415, {	-- Rejold's New Brew
-				description = "If you want to finish this, complete 'The Perfect Stout' and then do not accept Shimmer Stout after. Once you grab this quest and return to him, then you can grab Shimmer Stout!",
+				description = [[~L.IF_YOU_WANT_TO_FINISH_THIS_COMPLETE_THE_DESCRIPTION]],
 				qgs = {
 					1378,	-- Pilot Bellowfiz
 					1872,	-- Tharek Blackstone
@@ -1146,7 +1220,7 @@ maproot(EASTERN_KINGDOMS, DUN_MOROGH, {
 				},
 			}),
 			q(433, {	-- The Public Servant
-				description = "The quest 'The Public Servant' gets flagged as not completed on a yearly basis, thus is unintentionally repeatable. This does not affect the collected state of the quest rewards.",
+				description = [[~L.THE_QUEST_THE_PUBLIC_SERVANT_GETS_FLAGGED_AS_DESCRIPTION]],
 				qg = 1977,	-- Senator Mehr Stonehallow
 				coords = {
 					{ 68.6, 56.0, DUN_MOROGH },
@@ -1318,7 +1392,7 @@ maproot(EASTERN_KINGDOMS, DUN_MOROGH, {
 				},
 			}),
 			q(7676, {	-- White Mechanostrider Replacement
-				description = "If you are one of the poor unfortunate souls that turned in your unique mount for one of the generic mounts, I'm so sorry.",
+				description = [[~L.IF_YOU_ARE_ONE_OF_THE_POOR_UNFORTUNATE_EFC69_DESCRIPTION]],
 				qg = 7955,	-- Milli Featherwhistle
 				coords = {
 					{ 49.0, 48.0, DUN_MOROGH },
@@ -1353,7 +1427,7 @@ maproot(EASTERN_KINGDOMS, DUN_MOROGH, {
 					{ 39.6, 48.2, DUN_MOROGH },
 					{ 42.2, 46.4, DUN_MOROGH },
 				},
-				description = "Located in The Grizzled Den.",
+				description = [[~L.LOCATED_IN_THE_GRIZZLED_DEN_DESCRIPTION]],
 				groups = {
 					i(3225),	-- Bloodstained Knife
 					i(3008),	-- Wendigo Fur Cloak
@@ -1378,7 +1452,7 @@ maproot(EASTERN_KINGDOMS, DUN_MOROGH, {
 				},
 			})),
 			applyclassicphase(SOD_PHASE_ONE, n(208638, {	-- Fyodi
-				description = "The runes he drops can also drop from any of the rare creatures in the zone.",
+				description = THE_RUNES_HE_DROPS_CAN_ALSO_DROP_FROM_DESCRIPTION,
 				coord = { 31.6, 40.0, DUN_MOROGH },
 				classes = { HUNTER, MAGE, WARRIOR },
 				groups = {
@@ -1430,7 +1504,7 @@ maproot(EASTERN_KINGDOMS, DUN_MOROGH, {
 				},
 			}),
 			applyclassicphase(SOD_PHASE_ONE, n(208812, {	-- Jorul
-				description = "You can tame him and you still get the rune!",
+				description = [[~L.YOU_CAN_TAME_HIM_AND_YOU_STILL_GET_DESCRIPTION]],
 				coord = { 37.78, 42.55, DUN_MOROGH },
 				cost = { { "i", 208192, 1 } },	-- Dun Morogh Pig Meat
 				groups = {
@@ -1452,7 +1526,7 @@ maproot(EASTERN_KINGDOMS, DUN_MOROGH, {
 			}),
 			applyclassicphase(SOD_PHASE_ONE, n(208180, {	-- Razormane Poacher
 				provider = { "n", 208975 },	-- Rustling Bush
-				description = "Cast Hunter's Mark on the bush to spawn the rare creature.",
+				description = CAST_HUNTERS_MARK_ON_THE_BUSH_TO_SPAWN_DESCRIPTION,
 				coord = { 28.8, 49.6, DUN_MOROGH },
 				classes = { HUNTER },
 				groups = {
@@ -1670,7 +1744,7 @@ maproot(EASTERN_KINGDOMS, DUN_MOROGH, {
 				},
 			}),
 			applyclassicphase(SOD_PHASE_ONE, n(208711, {	-- Toby
-				description = "Use the musk and tame a Rabbit and then bring it to Toby.",
+				description = USE_THE_MUSK_AND_TAME_A_RABBIT_AND_DESCRIPTION,
 				coord = { 63.6, 50.2, DUN_MOROGH },
 				cost = { { "i", 208180, 1 } },	-- Rabbit Musk
 				crs = { 721 },	-- Rabbit
@@ -1735,7 +1809,7 @@ maproot(EASTERN_KINGDOMS, DUN_MOROGH, {
 					1127,	-- Elder Crag Boar
 					1126,	-- Large Crag Boar
 				},
-				description = "Only drops from Crag Boars in Dun Morogh."
+				description = [[~L.ONLY_DROPS_FROM_CRAG_BOARS_IN_DUN_MOROGH_DESCRIPTION]]
 			}),
 			applyclassicphase(SOD_PHASE_ONE, i(208192, {	-- Dun Morogh Pig Meat
 				classes = { HUNTER },
@@ -1805,7 +1879,7 @@ maproot(EASTERN_KINGDOMS, DUN_MOROGH, {
 				},
 			})),
 			applyclassicphase(SOD_PHASE_ONE, i(205945, {	-- Memory of an Imprisoned Savior
-				description = "This can drop from any of the Rare Creatures in the zone.",
+				description = [[~L.THIS_CAN_DROP_FROM_ANY_OF_THE_RARE_DESCRIPTION]],
 				coord = { 78.6, 62.0, DUN_MOROGH },
 				classes = { PRIEST },
 				cr = 6124,	-- Captain Beld <Dark Iron Captain>

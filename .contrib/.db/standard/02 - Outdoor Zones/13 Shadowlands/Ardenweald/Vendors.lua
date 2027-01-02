@@ -2,6 +2,26 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local TALK_TO_DROMAN_DAWNBLOSSOM_THEN_PICK_UP_THE_DESCRIPTION = createLocalizationString({
+	readable = "Talk to Droman Dawnblossom. Then pick up the Fae Net item that is leaning against a tab...",
+	constant = "TALK_TO_DROMAN_DAWNBLOSSOM_THEN_PICK_UP_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Talk to Droman Dawnblossom. Then pick up the Fae Net item that is leaning against a table to the right of Droman.\nThen either travel to Val'sharah or summon a Vale Flitter Pet and use the Fae Net on the battle pet until you get a buff called Glowing Moth.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "与德鲁曼·晨花交谈。然后捡起靠在德鲁曼右侧桌子旁的仙灵网物品。\n接着前往瓦尔莎拉，或者召唤一只谷地飞蛾宠物，对这只战斗宠物使用仙灵网，直到获得名为“发光蛾”的增益效果。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(SHADOWLANDS, ARDENWEALD, {
 	n(VENDORS, {
 		n(172634, {	-- Brightgleam
@@ -14,7 +34,7 @@ maproot(SHADOWLANDS, ARDENWEALD, {
 			coord = { 38.0, 36.8, ARDENWEALD },
 			groups = {
 				r(360545, {	-- Mark of the Shimmering Ardenmoth (RECIPE!)
-					description = "Talk to Droman Dawnblossom. Then pick up the Fae Net item that is leaning against a table to the right of Droman.\nThen either travel to Val'sharah or summon a Vale Flitter Pet and use the Fae Net on the battle pet until you get a buff called Glowing Moth.",
+					description = TALK_TO_DROMAN_DAWNBLOSSOM_THEN_PICK_UP_THE_DESCRIPTION,
 					cost = { { "i", 187943, 1 } },	-- 1x Fae Net
 					timeline = { ADDED_9_1_5 },
 				}),

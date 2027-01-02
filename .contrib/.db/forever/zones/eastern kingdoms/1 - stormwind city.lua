@@ -2,6 +2,26 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local GETS_MARKED_AS_COMPLETED_ALONGSIDE_THE_HUMAN_PRIEST_DESCRIPTION = createLocalizationString({
+	readable = "Gets marked as completed alongside the Human Priest quest 'Divine Grace' from Priestess...",
+	constant = "GETS_MARKED_AS_COMPLETED_ALONGSIDE_THE_HUMAN_PRIEST_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Gets marked as completed alongside the Human Priest quest 'Divine Grace' from Priestess Josetta in Elwynn Forest (94774).",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "会与艾尔文森林女祭司乔塞塔给予的人类牧师任务“神圣的恩典”（94774）一同标记为已完成。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(MAP.EASTERN_KINGDOMS, MAP.STORMWIND_CITY, {
 	lore = "Stormwind City is the capital city of the Alliance. It is located in the northwestern part of Elwynn Forest.\n\nDuring the First War, the Kingdom of Azeroth, including its capital, Stormwind Keep, was utterly destroyed by the Horde and its survivors fled to Lordaeron. After the orcs were defeated at the Dark Portal at the end of the Second War, it was decided that the city would be rebuilt. The nobles of Stormwind assembled a team of the most skilled and ingenious stonemasons and architects they could find--which later turned sour and led to the rise of the Defias.\n\nWith the fall of the northern kingdoms, Stormwind is by far the most populated city in the world. It serves in many ways as the cultural and trade center of the Alliance, even with remote access to the sea. It is home to the Academy of Arcane Sciences, the only wizarding school in Eastern Kingdoms, as well as SI:7, a rogue intelligence organization.",
 	zoneTextAreaIDs = {
@@ -1805,7 +1825,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.STORMWIND_CITY, {
 				lvl = 28,
 			}),
 			q(1447, {	-- The Missing Diplomat (8/17)
-				description = "Dashel Stonefist will spawn 2 level 26 adds to fight alongside him.",
+				description = [[~L.DASHEL_STONEFIST_WILL_SPAWN_LEVEL_ADDS_TO_FIGHT_DESCRIPTION]],
 				sourceQuest = 1246,	-- The Missing Diplomat (7/17)
 				qg = 4961,	-- Dashel Stonefist
 				coord = { 74.3, 59.2, MAP.STORMWIND_CITY },
@@ -1838,7 +1858,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.STORMWIND_CITY, {
 						cost = {{ "i", 6040, 6 }},	-- 6x Golden Scale Bracers
 					}),
 					i(9367, {	-- Plans: Golden Scale Gauntlets (RECIPE!)
-						description = "This item can be sold on the Neutral Auction House to Horde Blacksmiths for a... nominal fee.\n\nOnly naturally accessible to Alliance Blacksmiths.",
+						description = [[~L.THIS_ITEM_CAN_BE_SOLD_ON_THE_NEUTRAL_DESCRIPTION]],
 					}),
 				},
 			}),
@@ -2092,7 +2112,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.STORMWIND_CITY, {
 				lvl = 20,
 				groups = {
 					objective(1, {	-- Diagnosis Complete
-						description = "Type /lay to lie down to be examined.",
+						description = [[~L.TYPE_LAY_TO_LIE_DOWN_TO_BE_EXAMINED_DESCRIPTION]],
 					}),
 				},
 			}),
@@ -2168,7 +2188,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.STORMWIND_CITY, {
 							{ "o", 103628 },	-- Ur's Treatise on Shadow Magic
 						},
 						coord = { 70.6, 37.6, MAP.REDRIDGE_MOUNTAINS },
-						description = "Located in one of the bookshelves at the top of the tower.",
+						description = [[~L.LOCATED_IN_ONE_OF_THE_BOOKSHELVES_AT_THE_DESCRIPTION]],
 					}),
 				},
 			}),
@@ -2206,7 +2226,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.STORMWIND_CITY, {
 						coord = { 26.0, 22.0, MAP.ASHENVALE },
 					}),
 					i(190308, {	-- 0/1 Burning Torch
-						description = "You can light the torch using a campfire. If you don't have the cooking skill (or mats), you can go to the campfire near Talen at 15,31. Once lit, toss the torch on to the Archaeologist's Cart.",
+						description = [[~L.YOU_CAN_LIGHT_THE_TORCH_USING_A_CAMPFIRE_DESCRIPTION]],
 						providers = {
 							{ "i", 190307 },	-- Unlit Torch
 							{ "o", createCustomObject({	-- Unlit Torch [Couldn't find the proper objectID, so I faked it.]
@@ -2403,7 +2423,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.STORMWIND_CITY, {
 				}},
 			}),
 			n(12777, {	-- Captain Dirgehammer <Armor Quartermaster>
-				description = "Found within the Champion's Hall.",
+				description = [[~L.FOUND_WITHIN_THE_CHAMPIONS_HALL_DESCRIPTION]],
 				sym = {	-- Premier Armor
 					SymSelector.select("PREMIER_PVP_ALLIANCE"),
 					{ "pop" },
@@ -2413,7 +2433,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.STORMWIND_CITY, {
 				races = ALLIANCE_ONLY,
 			}),
 			n(12782, {	-- Captain O'Neal <Weapons Quartermaster>
-				description = "Found within the Champion's Hall.",
+				description = [[~L.FOUND_WITHIN_THE_CHAMPIONS_HALL_DESCRIPTION]],
 				sym = {
 					SymSelector.select("PREMIER_PVP_ALLIANCE"),
 					{ "find", "headerID", WEAPONS },	-- Premier Grand Marshal Weapons
@@ -2714,7 +2734,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.STORMWIND_CITY, {
 				},
 			}),
 			n(12783, {	-- Lieutenant Karter <Mount Vendor>
-				description = "Found within the Champion's Hall.",
+				description = [[~L.FOUND_WITHIN_THE_CHAMPIONS_HALL_DESCRIPTION]],
 				races = ALLIANCE_ONLY,
 				groups = pvp({
 					i(18243, {	-- Black Battlestrider (MOUNT!)
@@ -2742,7 +2762,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.STORMWIND_CITY, {
 			}),
 			n(8118, {	-- Lillian Singh <Holiday Fireworks Vendor>
 				coord = { 62.6, 70.0, MAP.STORMWIND_CITY },
-				description = "This NPC is only available on July 4th.",
+				description = [[~L.THIS_NPC_IS_ONLY_AVAILABLE_ON_JULY_4TH_DESCRIPTION]],
 				races = ALLIANCE_ONLY,
 				groups = {
 					i(8626),	-- Blue Sparkler
@@ -2819,7 +2839,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.STORMWIND_CITY, {
 				},
 			}),
 			n(12781, {	-- Master Sergeant Biggins <Officer Accessories Quartermaster>
-				description = "Found within the Champion's Hall.",
+				description = [[~L.FOUND_WITHIN_THE_CHAMPIONS_HALL_DESCRIPTION]],
 				sym = {{ "select", "itemID", 272698, 272699, 274969 }},	-- Premier Sergeant's Cloak/Cape, Premier Master Sergeant's Insignia
 				races = ALLIANCE_ONLY,
 				groups = pvp({
@@ -2963,13 +2983,13 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.STORMWIND_CITY, {
 });
 root(ROOTS.HiddenQuestTriggers, {
 	q(94776, {	-- Divine Grace
-		description = "Gets marked as completed alongside the Human Priest quest 'Divine Grace' from Priestess Josetta in Elwynn Forest (94774).",
+		description = GETS_MARKED_AS_COMPLETED_ALONGSIDE_THE_HUMAN_PRIEST_DESCRIPTION,
 		timeline = { TIMELINE.ADDED_1_60_1 },
 		classes = { PRIEST },
 		races = { HUMAN },
 	}),
 	q(94779, {	-- Divine Grace
-		description = "Gets marked as completed alongside the Human Priest quest 'Divine Grace' from Priestess Josetta in Elwynn Forest (94774).",
+		description = GETS_MARKED_AS_COMPLETED_ALONGSIDE_THE_HUMAN_PRIEST_DESCRIPTION,
 		timeline = { TIMELINE.ADDED_1_60_1 },
 		classes = { PRIEST },
 		races = { HUMAN },

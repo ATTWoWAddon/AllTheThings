@@ -2,6 +2,26 @@
 --          Z O N E S       M O D U L E          --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local AVAILABLE_IN_THE_MAW_KORTHIA_ZERETH_MORTIS_DESCRIPTION = createLocalizationString({
+	readable = "Available in The Maw, Korthia, Zereth Mortis.",
+	constant = "AVAILABLE_IN_THE_MAW_KORTHIA_ZERETH_MORTIS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Available in The Maw, Korthia, Zereth Mortis.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "可在噬渊、刻希亚和扎雷殁提斯获得。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(SHADOWLANDS, THE_MAW, {
 	timeline = { ADDED_9_0_2_LAUNCH },
 	groups = {
@@ -18,7 +38,7 @@ maproot(SHADOWLANDS, THE_MAW, {
 				crs = { 177132 },	-- Helsworn Soulseeker
 			}),
 			i(186559, {	-- Grappling Gauntlet (PET!)
-				description = "Available in The Maw, Korthia, Zereth Mortis.",
+				description = AVAILABLE_IN_THE_MAW_KORTHIA_ZERETH_MORTIS_DESCRIPTION,
 				timeline = { ADDED_9_1_0 },
 				maps = {
 					KORTHIA,

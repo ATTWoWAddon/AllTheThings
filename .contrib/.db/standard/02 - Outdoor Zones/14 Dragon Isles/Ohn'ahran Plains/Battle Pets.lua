@@ -2,6 +2,44 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local YOU_HAVE_TO_CLICK_ON_THE_BEAVER_DAM_DESCRIPTION = createLocalizationString({
+	readable = "You have to click on the Beaver Dam before you can battle this pet.",
+	constant = "YOU_HAVE_TO_CLICK_ON_THE_BEAVER_DAM_DESCRIPTION",
+	export = true,
+	text = {
+		en = "You have to click on the |cFFefc400Beaver Dam|r before you can battle this pet.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "你必须先点击|cFFefc400河狸堤坝|r才能与这只宠物对战。",
+		-- TODO: tw = "",
+	},
+});
+local BUY_THE_ESSENCE_OF_AWAKENING_FROM_QUARTERMASTER_HUSENG_DESCRIPTION = createLocalizationString({
+	readable = "Buy the Essence of Awakening from Quartermaster Huseng and use it to be able to see thi...",
+	constant = "BUY_THE_ESSENCE_OF_AWAKENING_FROM_QUARTERMASTER_HUSENG_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Buy the |cFFefc400Essence of Awakening|r from |cFFefc400Quartermaster Huseng|r and use it to be able to see this pet.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "从|cFFefc400军需官胡森|r处购买|cFFefc400觉醒精华|r并使用，即可看到这只宠物。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(DRAGON_ISLES, OHNAHRAN_PLAINS, {
 	timeline = { ADDED_10_0_2_LAUNCH },
 	groups = {
@@ -17,7 +55,7 @@ maproot(DRAGON_ISLES, OHNAHRAN_PLAINS, {
 					coord = { 64.0, 26.0, OHNAHRAN_PLAINS },
 				}),
 				pet(3327, {	-- Dusky Timbertooth (PET!)
-					description = "You have to click on the |cFFefc400Beaver Dam|r before you can battle this pet.",
+					description = YOU_HAVE_TO_CLICK_ON_THE_BEAVER_DAM_DESCRIPTION,
 					coord = { 71.6, 74.0, OHNAHRAN_PLAINS },
 				}),
 				pet(3313, {	-- Grassland Stomper (PET!)
@@ -30,7 +68,7 @@ maproot(DRAGON_ISLES, OHNAHRAN_PLAINS, {
 				pet(3353),	-- Stoneshell (PET!)
 				pet(3389, {	-- The Quackcestor (PET!)
 					minReputation = { FACTION_MARUUK_CENTAUR, 7 },
-					description = "Buy the |cFFefc400Essence of Awakening|r from |cFFefc400Quartermaster Huseng|r and use it to be able to see this pet.",
+					description = BUY_THE_ESSENCE_OF_AWAKENING_FROM_QUARTERMASTER_HUSENG_DESCRIPTION,
 					provider = { "i", 201323 },	-- 1xEssence of Awakening
 					coords = {
 						{ 41.6, 45.2, OHNAHRAN_PLAINS },

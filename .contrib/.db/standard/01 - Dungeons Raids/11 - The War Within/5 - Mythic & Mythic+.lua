@@ -2,10 +2,30 @@
 --   D U N G E O N S  &  R A I D S  M O D U L E    --
 -----------------------------------------------------
 
+-- Descriptions used by this file.
+local GRANTED_AUTOMATICALLY_ONCE_YOU_HAVE_COMPLETED_EACH_SEASONAL_DESCRIPTION = createLocalizationString({
+	readable = "Granted automatically once you have completed each seasonal dungeon in time on at least...",
+	constant = "GRANTED_AUTOMATICALLY_ONCE_YOU_HAVE_COMPLETED_EACH_SEASONAL_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Granted automatically once you have completed each seasonal dungeon in time on at least +12 difficulty.\n\nCan be completed each season.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "以至少 +12 的难度限时完成每个赛季地下城后自动获得。\n\n每个赛季都可以完成。",
+		-- TODO: tw = "",
+	},
+});
+
 root(ROOTS.Instances, expansion(EXPANSION.TWW, {
 	n(COMMON_BOSS_DROPS, {
 		i(234425, {	-- Forgotten Folio
-			description = "Drops from the last boss of Mythic Dungeons. It contains various dungeon dropped profession recipes.",
+			description = [[~L.DROPS_FROM_THE_LAST_BOSS_OF_MYTHIC_DUNGEONS_DESCRIPTION]],
 			timeline = { ADDED_11_0_5 },
 			sym = {{"select","itemID",
 				223141,	-- Formula: Enchant Ring - Cursed Critical Strike (RECIPE!)
@@ -313,7 +333,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TWW, {
 		}),
 		n(QUESTS, {
 			q(87327, {	-- A Challenger's Resilience
-				description = "Granted automatically once you have completed each seasonal dungeon in time on at least +12 difficulty.\n\nCan be completed each season.",
+				description = GRANTED_AUTOMATICALLY_ONCE_YOU_HAVE_COMPLETED_EACH_SEASONAL_DESCRIPTION,
 				qgs = {
 					197711,	-- Lindormi
 					197915,	-- Lindormi

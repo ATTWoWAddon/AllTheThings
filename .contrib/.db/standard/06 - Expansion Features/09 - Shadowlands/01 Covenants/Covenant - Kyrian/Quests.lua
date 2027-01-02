@@ -2,6 +2,26 @@
 --      E X P A N S I O N   F E A T U R E S    M O D U L E       --
 -------------------------------------------------------------------
 
+-- Descriptions used by this file.
+local DROPS_FROM_SICKLETHORNS_WHILE_DOING_QUEST_WHO_ARE_DESCRIPTION = createLocalizationString({
+	readable = "Drops from Sicklethorns while doing quest 'Who Are You Fooling?'",
+	constant = "DROPS_FROM_SICKLETHORNS_WHILE_DOING_QUEST_WHO_ARE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Drops from Sicklethorns while doing quest 'Who Are You Fooling?'",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在执行任务“你骗谁呢？”时由镰棘掉落。",
+		-- TODO: tw = "",
+	},
+});
+
 local CONDUIT_GROUP = {
 	-- DK
 	i(182113),	-- Fleeting Wind
@@ -216,7 +236,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 				},
 			}),
 			q(61785, {	-- An Expected Visitor
-				description = "Requires Renown 11.",
+				description = [[~L.REQUIRES_RENOWN_ABAE6_DESCRIPTION]],
 				sourceQuests = { 58181 },	-- Building the Base
 				provider = { "n", 160037 },	-- Polemarch Adrestes
 				coord = { 55.6, 42.2, ARCHONS_RISE },
@@ -249,7 +269,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 				},
 			}),
 			q(58557, {	-- Assistance from Sinfall
-				description = "Requires Renown 13.",
+				description = [[~L.REQUIRES_RENOWN_52EFB_DESCRIPTION]],
 				sourceQuests = { 61878 },	-- Crest of Greatness
 				provider = { "n", 160037 },	-- Polemarch Adrestes
 				coord = { 45.0, 56.9, ARCHONS_RISE },
@@ -363,7 +383,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 				},
 			}),
 			q(58854, {	-- Convene the Paragons
-				description = "Requires Renown 22.",
+				description = [[~L.REQUIRES_RENOWN_8731B_DESCRIPTION]],
 				sourceQuests = { 62555 },	-- A Touch of Humility
 				provider = { "n", 160037 },	-- Polemarch Adrestes
 				coord = { 55.6, 42.0, ARCHONS_RISE },
@@ -849,24 +869,24 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 				},
 			}),
 			q(63345, {	-- Kyrian Tactician
-				description = "Requires Renown 22.",
+				description = [[~L.REQUIRES_RENOWN_8731B_DESCRIPTION]],
 				provider = { "n", 176100 },	-- Iona Skyblade
 				coord = { 42.7, 70.3, ARCHONS_RISE },
 				timeline = { ADDED_9_0_2_LAUNCH, REMOVED_9_1_0 },
 			}),
 			q(64086, {	-- Kyrian Tactician #2
-				description = "Requires Renown 59.",
+				description = [[~L.REQUIRES_RENOWN_76604_DESCRIPTION]],
 				provider = { "n", 176100 },	-- Iona Skyblade
 				coord = { 42.7, 70.3, ARCHONS_RISE },
 			}),
 			q(63344, {	-- Kyrian Veteran
-				description = "Requires Renown 7.",
+				description = [[~L.REQUIRES_RENOWN_286FB_DESCRIPTION]],
 				provider = { "n", 176100 },	-- Iona Skyblade
 				coord = { 42.7, 70.3, ARCHONS_RISE },
 				timeline = { ADDED_9_0_2_LAUNCH, REMOVED_9_1_0 },
 			}),
 			q(64323, {	-- Kyrian Veteran #2
-				description = "Requires Renown 43.",
+				description = [[~L.REQUIRES_RENOWN_B1AD9_DESCRIPTION]],
 				provider = { "n", 176100 },	-- Iona Skyblade
 				coord = { 42.7, 70.3, ARCHONS_RISE },
 			}),
@@ -921,13 +941,13 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 				coord = { 68.3, 41.6, BASTION },
 			}),
 			q(57113, {	-- Lysonia's Trail
-				description = "Requires Renown 20.",
+				description = [[~L.REQUIRES_RENOWN_14D0A_DESCRIPTION]],
 				sourceQuests = { 61697 },	-- A New Age
 				provider = { "n", 160037 },	-- Polemarch Adrestes
 				coord = { 55.6, 42.0, ARCHONS_RISE },
 			}),
 			q(58775, {	-- Meet the Queen
-				description = "Requires Renown 17.",
+				description = [[~L.REQUIRES_RENOWN_6F503_DESCRIPTION]],
 				sourceQuests = { 58571 },	-- The Seal of Contrition
 				provider = { "n", 160037 },	-- Polemarch Adrestes
 				coord = { 55.6, 42.0, ARCHONS_RISE },
@@ -1012,7 +1032,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 				coord = { 59.5, 34.2, SANCTUM_OF_BINDING },
 			}),
 			q(62791, {	-- Our Most Precious Resource
-				description = "Becomes available after you complete your first Calling quest.",
+				description = [[~L.BECOMES_AVAILABLE_AFTER_YOU_COMPLETE_YOUR_FIRST_CALLING_DESCRIPTION]],
 				provider = { "n", 160387 },	-- Hermestes
 				coord = { 40.9, 40.9, ARCHONS_RISE },
 			}),
@@ -1175,7 +1195,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 				},
 			}),
 			q(62861, {	-- Return Lost Souls (10 Souls)
-				description = "Requires Renown 15.",
+				description = [[~L.REQUIRES_RENOWN_FF115_DESCRIPTION]],
 				provider = { "n", 160212 },	-- Soulguide Daelia
 				coord = { 59.5, 34.2, SANCTUM_OF_BINDING },
 				timeline = { ADDED_9_0_2_LAUNCH, REMOVED_9_1_5 },
@@ -1196,7 +1216,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 				},
 			}),
 			q(62862, {	-- Return Lost Souls (15 Souls)
-				description = "Requires Renown 24.",
+				description = [[~L.REQUIRES_RENOWN_74695_DESCRIPTION]],
 				provider = { "n", 160212 },	-- Soulguide Daelia
 				coord = { 59.5, 34.2, SANCTUM_OF_BINDING },
 				timeline = { ADDED_9_0_2_LAUNCH, REMOVED_9_1_5 },
@@ -1217,7 +1237,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 				},
 			}),
 			q(62863, {	-- Return Lost Souls (20 Souls)
-				description = "Requires Renown 32.",
+				description = [[~L.REQUIRES_RENOWN_A7C4B_DESCRIPTION]],
 				provider = { "n", 160212 },	-- Soulguide Daelia
 				coord = { 59.5, 34.2, SANCTUM_OF_BINDING },
 				isWeekly = true,
@@ -1610,12 +1630,12 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 				},
 			}),
 			q(58787, {	-- Trial of Ascension
-				description = "Requires Renown 5.",
+				description = [[~L.REQUIRES_RENOWN_015B8_DESCRIPTION]],
 				provider = { "n", 160037 },	-- Polemarch Adrestes
 				coord = { 55.6, 42.0, ARCHONS_RISE },
 			}),
 			q(58832, {	-- Trinkle Trinkle Little Twerp
-				description = "Drops from Sicklethorns while doing quest 'Who Are You Fooling?'",
+				description = DROPS_FROM_SICKLETHORNS_WHILE_DOING_QUEST_WHO_ARE_DESCRIPTION,
 				sourceQuests = { 58775 },	-- Meet the Queen
 				qs = 175982,	-- Sicklethorn To-Do List (QS!)
 				coord = { 40.4, 54.7, ARDENWEALD },

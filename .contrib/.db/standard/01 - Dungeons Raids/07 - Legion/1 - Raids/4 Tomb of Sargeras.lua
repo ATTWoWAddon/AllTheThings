@@ -3,6 +3,81 @@
 -----------------------------------------------------
 
 ------ Encounter Constants ------
+
+-- Descriptions used by this file.
+local DROPS_FROM_THE_LAST_MOB_BEFORE_KILJAEDEN_QUEUE_DESCRIPTION = createLocalizationString({
+	readable = "Drops from the last Mob before Kil'Jaeden. Queue for Deceiver's Fall in Dalaran for ver...",
+	constant = "DROPS_FROM_THE_LAST_MOB_BEFORE_KILJAEDEN_QUEUE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Drops from the last Mob before Kil'Jaeden.\nQueue for Deceiver's Fall in Dalaran for very quick access to him.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "由基尔加丹之前的最后一个怪物掉落。\n在达拉然排队进入“欺诈者之陨”，即可非常快速地到达他面前。",
+		-- TODO: tw = "",
+	},
+});
+local FINISHING_THIS_QUEST_WILL_GRANT_YOU_ACCESS_TO_DESCRIPTION = createLocalizationString({
+	readable = "Finishing this quest will grant you access to Maiden of Vigilance after killing Goroth...",
+	constant = "FINISHING_THIS_QUEST_WILL_GRANT_YOU_ACCESS_TO_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Finishing this quest will grant you access to Maiden of Vigilance after killing Goroth on Normal difficulty each week.\n\n|cfffd1818This quest becomes unobtainable if you complete the Heroic or Mythic version first.|r\n",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "完成此任务后，每周在普通难度下击杀格罗斯后即可挑战戒卫侍女。\n\n|cfffd1818如果你先完成了英雄或史诗版本，此任务将无法获得。|r\n",
+		-- TODO: tw = "",
+	},
+});
+local FINISHING_THIS_QUEST_WILL_GRANT_YOU_ACCESS_TO_3E9AC_DESCRIPTION = createLocalizationString({
+	readable = "Finishing this quest will grant you access to Maiden of Vigilance after killing Goroth...",
+	constant = "FINISHING_THIS_QUEST_WILL_GRANT_YOU_ACCESS_TO_3E9AC_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Finishing this quest will grant you access to Maiden of Vigilance after killing Goroth on Heroic difficulty each week.\n\n|cfffd1818This quest becomes unobtainable if you complete the Mythic version first.|r\n",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "完成此任务后，每周在英雄难度下击杀格罗斯后即可挑战戒卫侍女。\n\n|cfffd1818如果你先完成了史诗版本，此任务将无法获得。|r\n",
+		-- TODO: tw = "",
+	},
+});
+local FINISHING_THIS_QUEST_WILL_GRANT_YOU_ACCESS_TO_D3AB4_DESCRIPTION = createLocalizationString({
+	readable = "Finishing this quest will grant you access to Maiden of Vigilance after killing Goroth...",
+	constant = "FINISHING_THIS_QUEST_WILL_GRANT_YOU_ACCESS_TO_D3AB4_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Finishing this quest will grant you access to Maiden of Vigilance after killing Goroth on Mythic difficulty each week.\n",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "完成此任务后，每周在史诗难度下击杀格罗斯后即可挑战戒卫侍女。\n",
+		-- TODO: tw = "",
+	},
+});
+
 local GOROTH = 1862;
 local INQUISITION = 1867;
 local HARJATAN = 1856;
@@ -440,7 +515,7 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 					timeline = { ADDED_10_2_5 },
 					groups = {
 						i(212779, {	-- Grimoire of the Bloodrage Tyrant (CI!)
-							description = "Drops from the last Mob before Kil'Jaeden.\nQueue for Deceiver's Fall in Dalaran for very quick access to him.",
+							description = DROPS_FROM_THE_LAST_MOB_BEFORE_KILJAEDEN_QUEUE_DESCRIPTION,
 						}),
 					},
 				}),
@@ -536,7 +611,7 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 			Difficulty(DIFFICULTY.RAID.NORMAL).AddGroups({
 				n(QUESTS, {
 					q(47725, {	-- Tomb of Sargeras: Aegwynn's Path (Normal)
-						description = "Finishing this quest will grant you access to Maiden of Vigilance after killing Goroth on Normal difficulty each week.\n\n|cfffd1818This quest becomes unobtainable if you complete the Heroic or Mythic version first.|r\n",
+						description = FINISHING_THIS_QUEST_WILL_GRANT_YOU_ACCESS_TO_DESCRIPTION,
 						altQuests = {
 							47726,	-- Tomb of Sargeras: Aegwynn's Path (Heroic)
 							47727,	-- Tomb of Sargeras: Aegwynn's Path (Mythic)
@@ -571,7 +646,7 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 			Difficulty(DIFFICULTY.RAID.HEROIC).AddGroups({
 				n(QUESTS, {
 					q(47726, {	-- Tomb of Sargeras: Aegwynn's Path (Heroic)
-						description = "Finishing this quest will grant you access to Maiden of Vigilance after killing Goroth on Heroic difficulty each week.\n\n|cfffd1818This quest becomes unobtainable if you complete the Mythic version first.|r\n",
+						description = FINISHING_THIS_QUEST_WILL_GRANT_YOU_ACCESS_TO_3E9AC_DESCRIPTION,
 						altQuests = { 47727 },	-- Tomb of Sargeras: Aegwynn's Path (Mythic)
 						qg = 119723,	-- Image of Aegwynn
 						groups = {
@@ -596,7 +671,7 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 			Difficulty(DIFFICULTY.RAID.MYTHIC).AddGroups({
 				n(QUESTS, {
 					q(47727, {	-- Tomb of Sargeras: Aegwynn's Path (Mythic)
-						description = "Finishing this quest will grant you access to Maiden of Vigilance after killing Goroth on Mythic difficulty each week.\n",
+						description = FINISHING_THIS_QUEST_WILL_GRANT_YOU_ACCESS_TO_D3AB4_DESCRIPTION,
 						altQuests = { 47727 },	-- Tomb of Sargeras: Aegwynn's Path (Mythic)
 						qg = 119723,	-- Image of Aegwynn
 						groups = {

@@ -1,3 +1,77 @@
+-- Descriptions used by this file.
+local THE_FOLLOWING_CAN_DROP_FROM_THE_FINAL_BOSS_DESCRIPTION = createLocalizationString({
+	readable = "The following can drop from the final boss of any heroic dungeon on Protocol Twilight d...",
+	constant = "THE_FOLLOWING_CAN_DROP_FROM_THE_FINAL_BOSS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "The following can drop from the final boss of any heroic dungeon on Protocol Twilight difficulty.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在暮光协议难度下，任意英雄地下城的最终首领都可能掉落以下物品。",
+		-- TODO: tw = "",
+	},
+});
+local THE_FOLLOWING_CAN_DROP_FROM_SPECIFIC_FINAL_BOSSES_DESCRIPTION = createLocalizationString({
+	readable = "The following can drop from specific final bosses in heroic dungeons on Protocol Twilig...",
+	constant = "THE_FOLLOWING_CAN_DROP_FROM_SPECIFIC_FINAL_BOSSES_DESCRIPTION",
+	export = true,
+	text = {
+		en = "The following can drop from specific final bosses in heroic dungeons on Protocol Twilight difficulty or from the new End Time, Hour of Twilight, or Well of Eternity heroic dungeons.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在暮光协议难度下，以下物品可能由特定英雄地下城的最终首领掉落，也可能由新增的时光之末、暮光之刻或永恒之井英雄地下城掉落。",
+		-- TODO: tw = "",
+	},
+});
+local TWO_OBSIDIAN_FRAGMENTS_DROP_PER_BOSS_IN_PROTOCOL_DESCRIPTION = createLocalizationString({
+	readable = "Two Obsidian Fragments drop per boss in Protocol Twilight and the final boss of each du...",
+	constant = "TWO_OBSIDIAN_FRAGMENTS_DROP_PER_BOSS_IN_PROTOCOL_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Two Obsidian Fragments drop per boss in Protocol Twilight and the final boss of each dungeon will drop an extra three Obsidian Fragments if players have defeated all of the other bosses in the dungeon.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在暮光协议下，每个首领掉落 2 个黑曜石碎片；如果玩家已击败地下城中的所有其他首领，每个地下城的最终首领将额外掉落 3 个黑曜石碎片。",
+		-- TODO: tw = "",
+	},
+});
+local THE_RANDOMIZED_SATCHELS_WHOSE_LOOT_ORIGINATES_FROM_HEROIC_4F899_DESCRIPTION = createLocalizationString({
+	readable = "The randomized satchels whose loot originates from Heroic Firelands all have a chance t...",
+	constant = "THE_RANDOMIZED_SATCHELS_WHOSE_LOOT_ORIGINATES_FROM_HEROIC_4F899_DESCRIPTION",
+	export = true,
+	text = {
+		en = "The randomized satchels whose loot originates from Heroic Firelands all have a chance to contain one of the following mounts.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "战利品源自英雄难度火焰之地的随机背包，都有几率包含以下坐骑之一。",
+		-- TODO: tw = "",
+	},
+});
+
 ---------------------------------------------------
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
@@ -160,7 +234,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.CATA, applyclassicphase(CATA_P
 				OnInit = FUNCTION_TEMPLATES.OnInit.GenerateShouldExcludeFromTooltipForBuffs(
 					1224923	-- Twilight's Madness
 				),
-				description = "The following can drop from the final boss of any heroic dungeon on Protocol Twilight difficulty.",
+				description = THE_FOLLOWING_CAN_DROP_FROM_THE_FINAL_BOSS_DESCRIPTION,
 				maps = PROTOCOL_MAPS,
 				crs = PROTOCOL_LAST_BOSSES,
 				groups = {
@@ -185,7 +259,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.CATA, applyclassicphase(CATA_P
 				OnInit = FUNCTION_TEMPLATES.OnInit.GenerateShouldExcludeFromTooltipForBuffs(
 					1224923	-- Twilight's Madness
 				),
-				description = "The following can drop from specific final bosses in heroic dungeons on Protocol Twilight difficulty or from the new End Time, Hour of Twilight, or Well of Eternity heroic dungeons.",
+				description = THE_FOLLOWING_CAN_DROP_FROM_SPECIFIC_FINAL_BOSSES_DESCRIPTION,
 				maps = HOUR_OF_TWILIGHT_DUNGEON_MAPS,	-- End Time, Hour of Twilight, Well of Eternity
 				crs = HOUR_OF_TWILIGHT_DUNGEON_LAST_BOSSES,
 				groups = {
@@ -288,7 +362,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.CATA, applyclassicphase(CATA_P
 					OnInit = FUNCTION_TEMPLATES.OnInit.GenerateShouldExcludeFromTooltipForBuffs(
 						1224923	-- Twilight's Madness
 					),
-					description = "Two Obsidian Fragments drop per boss in Protocol Twilight and the final boss of each dungeon will drop an extra three Obsidian Fragments if players have defeated all of the other bosses in the dungeon.",
+					description = TWO_OBSIDIAN_FRAGMENTS_DROP_PER_BOSS_IN_PROTOCOL_DESCRIPTION,
 					maps = PROTOCOL_MAPS,
 					crs = PROTOCOL_BOSSES,
 				}),
@@ -436,7 +510,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.CATA, applyclassicphase(CATA_P
 								{ "i", 239113 },	-- Satchel of the Flickering Wristbands (Leather)
 								{ "i", 239114 },	-- Satchel of the Flickering Handguards (Plate)
 							},
-							description = "The randomized satchels whose loot originates from Heroic Firelands all have a chance to contain one of the following mounts.",
+							description = THE_RANDOMIZED_SATCHELS_WHOSE_LOOT_ORIGINATES_FROM_HEROIC_4F899_DESCRIPTION,
 							groups = {
 								i(71665),	-- Flametalon of Alysrazor (MOUNT!)
 								-- CRIEVE NOTE: Since the Pureblood Fire Hawk isn't on the vendor directly, it's been speculated to appear from this satchel instead.

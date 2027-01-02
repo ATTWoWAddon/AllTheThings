@@ -2,6 +2,26 @@
 --      E X P A N S I O N   F E A T U R E S    M O D U L E       --
 -------------------------------------------------------------------
 
+-- Descriptions used by this file.
+local BECOMES_AVAILABLE_AFTER_UNLOCKING_TIER_OF_THE_COMMAND_DESCRIPTION = createLocalizationString({
+	readable = "Becomes available after unlocking tier 1 of the Command Table sanctum upgrade.",
+	constant = "BECOMES_AVAILABLE_AFTER_UNLOCKING_TIER_OF_THE_COMMAND_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Becomes available after unlocking tier 1 of the Command Table sanctum upgrade.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "解锁盟约圣所升级“指挥台”的1级后开放。",
+		-- TODO: tw = "",
+	},
+});
+
 local CONDUIT_GROUP = {
 	-- DK
 	i(182113),	-- Fleeting Wind
@@ -247,7 +267,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 				coord = { 45.3, 30.3, SINFALL_DEPTHS },
 			}),
 			q(62902, {	-- Anima is Power
-				description = "Becomes available after you complete your first Calling quest.",
+				description = [[~L.BECOMES_AVAILABLE_AFTER_YOU_COMPLETE_YOUR_FIRST_CALLING_DESCRIPTION]],
 				sourceQuest = 62691,	-- A Calling in Revendreth
 				qg = 165302,	-- Rendle
 				coord = { 61.6, 75.7, SINFALL_DEPTHS },
@@ -330,7 +350,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 				},
 			}),
 			q(59701, {	-- Common Ground
-				description = "Requires Renown 5.",
+				description = [[~L.REQUIRES_RENOWN_015B8_DESCRIPTION]],
 				sourceQuests = { 59324, 62921 },	-- Our True Purpose
 				qg = 158653,	-- Prince Renathal
 				coord = { 51.0, 38.0, SINFALL_REACHES },
@@ -342,7 +362,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 				},
 			}),
 			q(61077, {	-- Confronting Sin
-				description = "Requires Renown 17.",
+				description = [[~L.REQUIRES_RENOWN_6F503_DESCRIPTION]],
 				sourceQuest = 59233,	-- The Prince's New Crown
 				qg = 158653,	-- Prince Renathal
 				coord = { 52.0, 37.6, SINFALL_REACHES },
@@ -574,7 +594,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 				coord = { 55.3, 27.4, SINFALL_REACHES },
 			}),
 			q(61050, {	-- How to Wear Seven Medallions
-				description = "Requires Renown 13.",
+				description = [[~L.REQUIRES_RENOWN_52EFB_DESCRIPTION]],
 				sourceQuest = 58444,	-- Return to Sinfall
 				qg = 158653,	-- Prince Renathal
 				coord = { 51.3, 38.0, SINFALL_REACHES },
@@ -703,19 +723,19 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 				},
 			}),
 			q(60935, {	-- Medallion of Avarice
-				description = "Requires Renown 11.",
+				description = [[~L.REQUIRES_RENOWN_ABAE6_DESCRIPTION]],
 				sourceQuest = 57893,	-- Neither Enemy nor Ally
 				provider = { "o", 353949 },	-- Medallion of Avarice
 				coord = { 54.9, 30.9, SINFALL_REACHES },
 			}),
 			q(60904, {	-- Medallion of Desire
-				description = "Requires Renown 8.",
+				description = [[~L.REQUIRES_RENOWN_EB775_DESCRIPTION]],
 				sourceQuest = 59719,	-- The Court
 				provider = { "o", 353948 },	-- Medallion of Desire
 				coord = { 53.6, 32.9, SINFALL_REACHES },
 			}),
 			q(58406, {	-- Mirror to Maldraxxus
-				description = "Requires Renown 22.",
+				description = [[~L.REQUIRES_RENOWN_8731B_DESCRIPTION]],
 				sourceQuest = 57646,	-- The Tithelord
 				qg = 158653,	-- Prince Renathal
 				coord = { 51.8, 37.5, SINFALL_REACHES },
@@ -873,7 +893,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 				coord = { 50.9, 38.1, SINFALL_REACHES },
 			}),
 			q(63341, {	-- Sinfall Tactician
-				description = "Requires Renown 22.",
+				description = [[~L.REQUIRES_RENOWN_8731B_DESCRIPTION]],
 				sourceQuest = 63340,	-- Sinfall Veteran
 				qg = 175772,	-- Rahel
 				coord = { 54.0, 27.2, SINFALL_REACHES },
@@ -881,19 +901,19 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 				-- TODO: Assumed SQ... double check by skipping to Renown 22
 			}),
 			q(64083, {	-- Sinfall Tactician #2
-				description = "Requires Renown 59.",
+				description = [[~L.REQUIRES_RENOWN_76604_DESCRIPTION]],
 				qg = 175772,	-- Rahel
 				coord = { 54.0, 27.2, SINFALL_REACHES },
 			}),
 			q(63340, {	-- Sinfall Veteran
-				description = "Requires Renown 7.",
+				description = [[~L.REQUIRES_RENOWN_286FB_DESCRIPTION]],
 				-- sourceQuests = {  },	-- probably requires something between "our true purpose" and "ashes of the tower," unsure what unlocks the ability to pick up "return lost souls," which gives renown
 				qg = 175772,	-- Rahel
 				coord = { 54.1, 26.8, SINFALL_REACHES },
 				timeline = { ADDED_9_0_2_LAUNCH, REMOVED_9_1_0 },
 			}),
 			q(64325, {	-- Sinfall Veteran #2
-				description = "Requires Renown 43.",
+				description = [[~L.REQUIRES_RENOWN_B1AD9_DESCRIPTION]],
 				qg = 175772,	-- Rahel
 				coord = { 54.1, 26.8, SINFALL_REACHES },
 			}),
@@ -943,7 +963,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 				},
 			}),
 			q(57727, {	-- Stonevigil Unrest
-				description = "Requires Renown 20.",
+				description = [[~L.REQUIRES_RENOWN_14D0A_DESCRIPTION]],
 				sourceQuest = 58395,	-- Enough Vengeance For One Day
 				qg = 158653,	-- Prince Renathal
 				coord = { 51.8, 37.5, SINFALL_REACHES },
@@ -987,7 +1007,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 				}),
 			}),
 			q(57918, {	-- The Absolution of Souls
-				description = "Becomes available after unlocking tier 1 of the Command Table sanctum upgrade.",
+				description = BECOMES_AVAILABLE_AFTER_UNLOCKING_TIER_OF_THE_COMMAND_DESCRIPTION,
 				altQuests = { 58093 },	-- Our Forgotten Purpose
 				qg = 165291,	-- The Accuser
 				coord = { 55.6, 76.6, SINFALL_DEPTHS },
@@ -1081,7 +1101,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 				},
 			}),
 			q(61492, {	-- The Princeguard
-				description = "Requires Renown 5.",
+				description = [[~L.REQUIRES_RENOWN_015B8_DESCRIPTION]],
 				sourceQuests = { 59324, 62921 },	-- Our True Purpose
 				provider = { "n", 161977 },	-- General Draven
 				coord = { 46.3, 15.7, SINFALL_REACHES },
@@ -1254,7 +1274,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 				},
 			}),
 			q(62867, {	-- Return Lost Souls (10)
-				description = "Requires Renown 15.",
+				description = [[~L.REQUIRES_RENOWN_FF115_DESCRIPTION]],
 				-- sourceQuests = {  },	-- TODO
 				qg = 164738,	-- Tenaval
 				coord = { 45.3, 28.5, SINFALL_REACHES },
@@ -1276,7 +1296,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 				},
 			}),
 			q(62868, {	-- Return Lost Souls (15)
-				description = "Requires Renown 24.",
+				description = [[~L.REQUIRES_RENOWN_74695_DESCRIPTION]],
 				-- sourceQuests = {  },	-- TODO
 				qg = 164738,	-- Tenaval
 				coord = { 45.3, 28.5, SINFALL_REACHES },
@@ -1298,7 +1318,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 				},
 			}),
 			q(62869, {	-- Return Lost Souls (20)
-				description = "Requires Renown 32.",
+				description = [[~L.REQUIRES_RENOWN_A7C4B_DESCRIPTION]],
 				-- sourceQuests = {  },	-- TODO
 				qg = 164738,	-- Tenaval
 				coord = { 45.3, 28.5, SINFALL_REACHES },

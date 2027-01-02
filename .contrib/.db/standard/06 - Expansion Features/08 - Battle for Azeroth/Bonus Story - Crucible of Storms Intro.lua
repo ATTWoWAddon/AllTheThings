@@ -2,13 +2,69 @@
 --      E X P A N S I O N   F E A T U R E S    M O D U L E       --
 -------------------------------------------------------------------
 
+-- Descriptions used by this file.
+local TO_GET_THE_QUEST_ITEM_YOU_NEED_TO_DESCRIPTION = createLocalizationString({
+	readable = "To get the quest item, you need to kill Naga while the world quest 'Naga Attack!' is up...",
+	constant = "TO_GET_THE_QUEST_ITEM_YOU_NEED_TO_DESCRIPTION",
+	export = true,
+	text = {
+		en = "To get the quest item, you need to kill Naga while the world quest 'Naga Attack!' is up. Complete the questline to receive the Twitching Eyeball toy.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "要获得任务物品，你需要在世界任务“纳迦来袭！”进行时击杀纳迦。完成任务线以获得抽搐的眼球玩具。",
+		-- TODO: tw = "",
+	},
+});
+local TO_GET_THE_QUEST_ITEM_YOU_NEED_TO_3CAB6_DESCRIPTION = createLocalizationString({
+	readable = "To get the quest item you need to kill Naga while the world quest 'Naga Attack!' is up....",
+	constant = "TO_GET_THE_QUEST_ITEM_YOU_NEED_TO_3CAB6_DESCRIPTION",
+	export = true,
+	text = {
+		en = "To get the quest item you need to kill Naga while the world quest 'Naga Attack!' is up. Complete the questline to receive the Twitching Eyeball Toy",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "要获得任务物品，你需要在世界任务“纳迦来袭！”进行时击杀纳迦。完成任务线以获得抽搐的眼球玩具",
+		-- TODO: tw = "",
+	},
+});
+local YOU_ONLY_GET_THE_TOY_IF_YOU_CHOOSE_DESCRIPTION = createLocalizationString({
+	readable = "You only get the toy if you choose to cleanse the gift.",
+	constant = "YOU_ONLY_GET_THE_TOY_IF_YOU_CHOOSE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "You only get the toy if you choose to cleanse the gift.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "只有选择净化礼物才能获得这个玩具。",
+		-- TODO: tw = "",
+	},
+});
+
 root(ROOTS.ExpansionFeatures, {
 	expansion(EXPANSION.BFA, {
 		header(HEADERS.Object, 311218, {	-- Xal'atath, Blade of the Black Empire
 			timeline = { ADDED_8_1_0 },
 			groups = {
 				q(54141, {	-- The Azsharan Medallion [A]
-					description = "To get the quest item, you need to kill Naga while the world quest 'Naga Attack!' is up. Complete the questline to receive the Twitching Eyeball toy.",
+					description = TO_GET_THE_QUEST_ITEM_YOU_NEED_TO_DESCRIPTION,
 					qs = 165605,	-- The Azsharan Medallion [A] (QS!)
 					races = ALLIANCE_ONLY,
 					crs = {
@@ -35,7 +91,7 @@ root(ROOTS.ExpansionFeatures, {
 					},
 				}),
 				q(54172, {	-- The Azsharan Medallion [H]
-					description = "To get the quest item you need to kill Naga while the world quest 'Naga Attack!' is up. Complete the questline to receive the Twitching Eyeball Toy",
+					description = TO_GET_THE_QUEST_ITEM_YOU_NEED_TO_3CAB6_DESCRIPTION,
 					qs = 165668,	-- The Azsharan Medallion [H] (QS!)
 					races = HORDE_ONLY,
 					crs = {
@@ -326,7 +382,7 @@ root(ROOTS.ExpansionFeatures, {
 					},
 				}),
 				q(53765, {	-- His Eye Upon You [A]
-					description = "You only get the toy if you choose to cleanse the gift.",
+					description = YOU_ONLY_GET_THE_TOY_IF_YOU_CHOOSE_DESCRIPTION,
 					sourceQuests = { 54126 },	-- Twist the Knife [A]
 					provider = { "n", 146902 },	-- Brother Pike
 					coord = { 67.4, 21.0, BORALUS },
@@ -339,7 +395,7 @@ root(ROOTS.ExpansionFeatures, {
 					},
 				}),
 				q(53766, {	-- His Eye Upon You [H]
-					description = "You only get the toy if you choose to cleanse the gift.",
+					description = YOU_ONLY_GET_THE_TOY_IF_YOU_CHOOSE_DESCRIPTION,
 					sourceQuests = { 53763 },	-- Twist the Knife [H]
 					qgs = {
 						133050,	-- Princess Talanji

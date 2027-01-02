@@ -2,6 +2,26 @@
 --     W O R L D   E V E N T S   M O D U L E       --
 -----------------------------------------------------
 
+-- Descriptions used by this file.
+local THESE_ITEMS_ARE_EQUIPPED_ON_YOUR_CHARACTER_OR_DESCRIPTION = createLocalizationString({
+	readable = "These items are equipped on your character or in the box you get when you make a new ch...",
+	constant = "THESE_ITEMS_ARE_EQUIPPED_ON_YOUR_CHARACTER_OR_DESCRIPTION",
+	export = true,
+	text = {
+		en = "These items are equipped on your character or in the box you get when you make a new character during Legion Remix.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在军团再临：幻境新生中创建新角色时，这些物品会装备在你的角色身上，或放在你获得的宝箱里。",
+		-- TODO: tw = "",
+	},
+});
+
 root(ROOTS.WorldEvents, applyevent(EVENTS.REMIX_LEGION, n(REMIX_LEGION, {
 	n(NEW_CHARACTER, {
 		filter(CLOTH, {
@@ -30,7 +50,7 @@ root(ROOTS.WorldEvents, applyevent(EVENTS.REMIX_LEGION, n(REMIX_LEGION, {
 			i(240691),	-- Nar'thalas Graduate's Sabatons
 		}),
 		n(REWARDS, {
-			description = "These items are equipped on your character or in the box you get when you make a new character during Legion Remix.",
+			description = THESE_ITEMS_ARE_EQUIPPED_ON_YOUR_CHARACTER_OR_DESCRIPTION,
 			groups = {
 				i(243373),	-- Timerunner's Weaponry
 				filter(BOWS, {

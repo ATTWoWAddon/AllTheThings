@@ -93,28 +93,28 @@ local SCHOLOMANCE_LEGACY_DATA = {
 							{ "i",  13471 },	-- The Deed to Brill
 							{ "o", 176484 },	-- The Deed to Brill
 						},
-						description = "Can be found along the wall in Ras Frostwhisper's room.",
+						description = [[~L.CAN_BE_FOUND_ALONG_THE_WALL_IN_RAS_DESCRIPTION]],
 					}),
 					objective(2, {	-- 0/1 The Deed to Caer Darrow
 						providers = {
 							{ "i",  13448 },	-- The Deed to Caer Darrow
 							{ "o", 176485 },	-- The Deed to Caer Darrow
 						},
-						description = "Can be found right next to Alexi Barov.",
+						description = [[~L.CAN_BE_FOUND_RIGHT_NEXT_TO_ALEXI_BAROV_DESCRIPTION]],
 					}),
 					objective(3, {	-- 0/1 The Deed to Southshore
 						providers = {
 							{ "i",  13450 },	-- The Deed to Southshore
 							{ "o", 176486 },	-- The Deed to Southshore
 						},
-						description = "Can be found in the very back of the first room hidden behind some bookshelves.",
+						description = [[~L.CAN_BE_FOUND_IN_THE_VERY_BACK_OF_DESCRIPTION]],
 					}),
 					objective(4, {	-- 0/1 The Deed to Tarren Mill
 						providers = {
 							{ "i",  13451 },	-- The Deed to Tarren Mill
 							{ "o", 176487 },	-- The Deed to Tarren Mill
 						},
-						description = "Can be found on the table in the back corner just before you enter the dragon whelpling room or travel downstairs to fight Jandice Barov.",
+						description = [[~L.CAN_BE_FOUND_ON_THE_TABLE_IN_THE_DESCRIPTION]],
 					}),
 				},
 			},
@@ -126,7 +126,7 @@ local SCHOLOMANCE_LEGACY_DATA = {
 				qi = 13761,	-- Frozen Eggs (QI!)
 			}),
 			q(4771, {	-- Dawn's Gambit
-				description = "After completing this quest, you can return to Betina to have her give you another Gambit.",
+				description = [[~L.AFTER_COMPLETING_THIS_QUEST_YOU_CAN_RETURN_TO_DESCRIPTION]],
 				sourceQuest = 5531,	-- Betina Bigglezink
 				qg = 11035,	-- Betina Bigglezink <The Argent Dawn>
 				coord = { 81.5, 59.7, EASTERN_PLAGUELANDS },
@@ -137,14 +137,14 @@ local SCHOLOMANCE_LEGACY_DATA = {
 					}),
 					objective(2, {	-- 0/1 Place Dawn's Gambit
 						provider = { "i", 12368 },	-- Dawn's Gambit
-						description = "This will significantly reduce all of the nearby student's health and damage. As soon as the component opens, you should have your tank or plate/rogue dps aggro the room other than the 2 bosses and get ready to AOE.",
+						description = [[~L.THIS_WILL_SIGNIFICANTLY_REDUCE_ALL_OF_THE_NEARBY_DESCRIPTION]],
 					}),
 					i(15854),	-- Dancing Sliver
 					i(15853),	-- Windreaper
 				},
 			}),
 			q(5382, {	-- Doctor Theolen Krastinov, the Butcher
-				description = "Talk to Eva until she offers the quest.",
+				description = [[~L.TALK_TO_EVA_UNTIL_SHE_OFFERS_THE_QUEST_DESCRIPTION]],
 				qg = 11216,	-- Eva Sarkhoff
 				coord = { 70.2, 73.7, WESTERN_PLAGUELANDS },
 				lvl = 55,
@@ -269,7 +269,7 @@ local SCHOLOMANCE_LEGACY_DATA = {
 				},
 			}),
 			q(5463, {	-- Menethil's Gift (1/2)
-				description = "Take the Keepsake to the symbol on the floor in Baron Rivendare's room in Stratholme.",
+				description = [[~L.TAKE_THE_KEEPSAKE_TO_THE_SYMBOL_ON_THE_DESCRIPTION]],
 				sourceQuest = 5462,	-- The Dying, Ras Frostwhisper
 				qg = 11036,	-- Leonid Barthalomew the Revered <The Argent Dawn>
 				qi = 13585,	-- Keepsake of Remembrance
@@ -493,7 +493,7 @@ local SCHOLOMANCE_LEGACY_DATA = {
 		timeline = { ADDED_1_3_0 },
 		groups = {
 			i(12736, {	-- Frostwhisper's Embalming Fluid
-				description = "Can be found inside the chemistry lab in Scholomance, in Ras Frostwhisper's room.",
+				description = [[~L.CAN_BE_FOUND_INSIDE_THE_CHEMISTRY_LAB_IN_DESCRIPTION]],
 				provider = { "o", 175965 },	-- Frostwhisper's Embalming Fluid
 				timeline = { ADDED_1_11_1 }	-- Maybe added with Scholo in 10.1.7, but its an useless item anyway.
 			}),
@@ -519,19 +519,19 @@ local SCHOLOMANCE_LEGACY_DATA = {
 			}),
 			applyclassicphase(PHASE_SIX, i(22526)),	-- Bone Fragments
 			i(12843, {	-- Corruptor's Scourgestone / Inert Corruptor's Scourgestone
-				description = "Can drop from any Undead creature in the Plaguelands and associated dungeons so long as you are equipped with one of the Argent Dawn trinkets.",
+				description = [[~L.CAN_DROP_FROM_ANY_UNDEAD_CREATURE_IN_THE_DESCRIPTION]],
 				timeline = { ADDED_1_11_1 },
 			}),
 			i(12841, {	-- Invader's Scourgestone / Inert Invader's Scourgestone
-				description = "Can drop from any Undead creature in the Plaguelands and associated dungeons so long as you are equipped with one of the Argent Dawn trinkets.",
+				description = [[~L.CAN_DROP_FROM_ANY_UNDEAD_CREATURE_IN_THE_DESCRIPTION]],
 				timeline = { ADDED_1_11_1 },
 			}),
 			i(12840, {	-- Minion's Scourgestone / Inert Minion's Scourgestone
-				description = "Can drop from weak Undead creature in the Plaguelands and associated dungeons so long as you are equipped with one of the Argent Dawn trinkets.",
+				description = [[~L.CAN_DROP_FROM_WEAK_UNDEAD_CREATURE_IN_THE_DESCRIPTION]],
 				timeline = { ADDED_1_11_1 },
 			}),
 			i(13920, {	-- Healthy Dragon Scale
-				description = "This item can only drop from the Hatchlings after you have completed the Plagued Hatchlings quest.",
+				description = [[~L.THIS_ITEM_CAN_ONLY_DROP_FROM_THE_HATCHLINGS_DESCRIPTION]],
 				cr = 10678,	-- Plagued Hatchling
 			}),
 			i(12753, {	-- Skin of Shadow
@@ -659,7 +659,7 @@ local SCHOLOMANCE_LEGACY_DATA = {
 			{ "o", 175564 },	-- Brazier of the Herald
 			{ "i",  13523 },	-- Blood of Innocents
 		},
-		description = "Can only be summoned if someone in your group has the Blood of Innocents.",
+		description = [[~L.CAN_ONLY_BE_SUMMONED_IF_SOMEONE_IN_YOUR_DESCRIPTION]],
 		timeline = { ADDED_1_3_0 },
 		groups = {
 			applyclassicphase(SOD_PHASE_FOUR, i(228015, {	-- Frightalon
@@ -719,7 +719,7 @@ local SCHOLOMANCE_LEGACY_DATA = {
 			i(13523),	-- Blood of Innocents
 			i(13725),	-- Krastinov's Bag of Horrors
 			o(180794, {	-- Journal of Jandice Barov
-				description = "Jandice Barov drops this item when killed, which teaches Felcloth Bag. You must be a tailor of skill 285 or higher to learn this recipe.",
+				description = [[~L.JANDICE_BAROV_DROPS_THIS_ITEM_WHEN_KILLED_WHICH_5BC32_DESCRIPTION]],
 				groups = {
 					r(26086, {	-- Felcloth Bag
 						requireSkill = TAILORING,
@@ -765,7 +765,7 @@ local SCHOLOMANCE_LEGACY_DATA = {
 		timeline = { ADDED_1_3_0 },
 		groups = {
 			i(13873, {	-- Viewing Room Key
-				description = "You must use this item on the door prior to Vectus and Marduk.",
+				description = [[~L.YOU_MUST_USE_THIS_ITEM_ON_THE_DOOR_DESCRIPTION]],
 				timeline = { ADDED_1_11_1 },
 			}),
 			i(18782, {	-- Top Half of Advanced Armorsmithing: Volume II
@@ -853,7 +853,7 @@ local SCHOLOMANCE_LEGACY_DATA = {
 		timeline = { ADDED_1_3_0 },
 		groups = {
 			i(13626, {	-- Human Head of Ras Frostwhisper
-				description = "Use the Keepsake on him before he dies to turn him back into a human.",
+				description = [[~L.USE_THE_KEEPSAKE_ON_HIM_BEFORE_HE_DIES_DESCRIPTION]],
 				cost = { { "i", 13752, 1 } },	-- Soulbound Keepsake
 			}),
 			i(13521),	-- Recipe: Flask of Supreme Power (RECIPE!)
@@ -948,7 +948,7 @@ local SCHOLOMANCE_LEGACY_DATA = {
 		},
 	})),
 	n(COMMON_BOSS_DROPS, {
-		description = "The following items can drop from any of the mini-bosses in the crypt before fighting Darkmaster Gandling. The bosses other than Lady Illucia Barov have an item or two exclusive to their own drop tables.",
+		description = [[~L.THE_FOLLOWING_ITEMS_CAN_DROP_FROM_ANY_OF_F6A58_DESCRIPTION]],
 		crs = {
 			10505,	-- Instructor Malicia
 			11261,	-- Doctor Theolen Krastinov <The Butcher>
@@ -1131,7 +1131,7 @@ local SCHOLOMANCE_LEGACY_DATA = {
 		},
 	}),
 	n(1853, {	-- Darkmaster Gandling
-		description = "You must fully clear out the six rooms around Headmaster's Study before this boss will spawn on the bottom floor. It is recommended that you clear the top floor last so that you have an opportunity to properly position your group.",
+		description = [[~L.YOU_MUST_FULLY_CLEAR_OUT_THE_SIX_ROOMS_DESCRIPTION]],
 		timeline = { ADDED_1_3_0 },
 		groups = {
 			i(14514),	-- Pattern: Robe of the Void (RECIPE!)

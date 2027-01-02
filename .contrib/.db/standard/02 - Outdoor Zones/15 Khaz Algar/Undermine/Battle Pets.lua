@@ -2,6 +2,44 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local BACKLINE_PET_ONLY_82B5B_DESCRIPTION = createLocalizationString({
+	readable = "Backline pet only",
+	constant = "BACKLINE_PET_ONLY_82B5B_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Backline pet only",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "仅限后排宠物",
+		-- TODO: tw = "",
+	},
+});
+local VERY_LONG_RESPAWN_PATROLS_THE_LISTED_COORDS_DESCRIPTION = createLocalizationString({
+	readable = "Very long Respawn. Patrols the listed coords.",
+	constant = "VERY_LONG_RESPAWN_PATROLS_THE_LISTED_COORDS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Very long Respawn. Patrols the listed coords.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "刷新时间非常长。会沿所列坐标巡逻。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(KHAZ_ALGAR, UNDERMINE, {
 	petbattle(filter(BATTLE_PETS, {
 		pet(4652, {	-- Acid-Drenched Rat (PET!)
@@ -36,10 +74,10 @@ maproot(KHAZ_ALGAR, UNDERMINE, {
 			},
 		}),
 		pet(4667, {	-- Spring-Loaded Ribbitron (PET!)
-			description = "Backline pet only",
+			description = BACKLINE_PET_ONLY_82B5B_DESCRIPTION,
 		}),
 		pet(4668, {	-- Ultrahopper EX (PET!)
-			description = "Very long Respawn. Patrols the listed coords.",
+			description = VERY_LONG_RESPAWN_PATROLS_THE_LISTED_COORDS_DESCRIPTION,
 			coords = {
 				{ 34.6, 23.6, UNDERMINE },
 				{ 36.4, 27.6, UNDERMINE },

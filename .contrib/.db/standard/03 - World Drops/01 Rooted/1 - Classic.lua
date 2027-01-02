@@ -1,6 +1,1797 @@
 -----------------------------------------------------
 --       W O R L D   D R O P S   M O D U L E       --
 -----------------------------------------------------
+
+-- Descriptions used by this file.
+-- #if AFTER 9.2.0
+local IS_CURRENTLY_BUGGED_AND_CANNOT_BE_SOLD_TO_DESCRIPTION = createLocalizationString({
+	readable = "Is currently bugged and cannot be sold to vendor.",
+	constant = "IS_CURRENTLY_BUGGED_AND_CANNOT_BE_SOLD_TO_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Is currently bugged and cannot be sold to vendor.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "目前存在漏洞，无法出售给商人。",
+		-- TODO: tw = "",
+	},
+});
+-- #endif
+-- #if AFTER 6.0.1
+local DROPPED_FROM_CRATE_OF_SALVAGE_DURING_WARLORDS_OF_DESCRIPTION = createLocalizationString({
+	readable = "Dropped from Crate of Salvage during Warlords of Draenor.",
+	constant = "DROPPED_FROM_CRATE_OF_SALVAGE_DURING_WARLORDS_OF_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Dropped from Crate of Salvage during Warlords of Draenor.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "德拉诺之王时期由回收箱开出。",
+		-- TODO: tw = "",
+	},
+});
+-- #endif
+-- #if WOD
+local DROPS_FROM_BIG_CRATE_OF_SALVAGE_DESCRIPTION = createLocalizationString({
+	readable = "Drops from Big Crate of Salvage.",
+	constant = "DROPS_FROM_BIG_CRATE_OF_SALVAGE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Drops from Big Crate of Salvage.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "由大型回收箱开出。",
+		-- TODO: tw = "",
+	},
+});
+-- #endif
+local DROPS_FROM_SLIMES_IN_CLASSIC_ZONES_DESCRIPTION = createLocalizationString({
+	readable = "Drops from Slimes in Classic zones.",
+	constant = "DROPS_FROM_SLIMES_IN_CLASSIC_ZONES_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Drops from Slimes in Classic zones.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "由经典旧世区域的软泥怪掉落。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_ITEM_IS_NOW_COMPLETELY_WORTHLESS_DESCRIPTION = createLocalizationString({
+	readable = "This item is now completely worthless.",
+	constant = "THIS_ITEM_IS_NOW_COMPLETELY_WORTHLESS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This item is now completely worthless.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "该物品现已完全一文不值。",
+		-- TODO: tw = "",
+	},
+});
+local DROPS_FROM_WOLVES_OR_DOGS_IN_VANILLA_ZONES_DESCRIPTION = createLocalizationString({
+	readable = "Drops from wolves or dogs in vanilla zones.",
+	constant = "DROPS_FROM_WOLVES_OR_DOGS_IN_VANILLA_ZONES_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Drops from wolves or dogs in vanilla zones.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "由经典旧世区域的狼或狗掉落。",
+		-- TODO: tw = "",
+	},
+});
+local DROPS_FROM_BEARS_IN_VANILLA_ZONES_AND_THE_DESCRIPTION = createLocalizationString({
+	readable = "Drops from bears in vanilla zones and the dungeon Old Hillsbrad Foothills.",
+	constant = "DROPS_FROM_BEARS_IN_VANILLA_ZONES_AND_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Drops from bears in vanilla zones and the dungeon Old Hillsbrad Foothills.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "由经典旧世区域和地下城旧希尔斯布莱德丘陵中的熊掉落。",
+		-- TODO: tw = "",
+	},
+});
+local CAN_DROP_FROM_ANY_TROLL_IN_ZONES_SUCH_DESCRIPTION = createLocalizationString({
+	readable = "Can drop from any troll in zones such as Arathi Highlands, Dun Morogh, Stranglethorn, S...",
+	constant = "CAN_DROP_FROM_ANY_TROLL_IN_ZONES_SUCH_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Can drop from any troll in zones such as Arathi Highlands, Dun Morogh, Stranglethorn, Silithus, The Hinterlands & Zul Gurub. Inside Zul Gurub is a great spot.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "可由阿拉希高地、丹莫罗、荆棘谷、希利苏斯、辛特兰和祖尔格拉布等区域的任意巨魔掉落。祖尔格拉布内部是绝佳的刷怪地点。",
+		-- TODO: tw = "",
+	},
+});
+local FELCLOTH_DROPS_UNCOMMONLY_FROM_GIVEN_SATYRS_AND_CREATURES_DESCRIPTION = createLocalizationString({
+	readable = "Felcloth drops uncommonly from given satyrs and creatures of the Burning Legion within...",
+	constant = "FELCLOTH_DROPS_UNCOMMONLY_FROM_GIVEN_SATYRS_AND_CREATURES_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Felcloth drops uncommonly from given satyrs and creatures of the Burning Legion within the given zones.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "恶魔布有较低几率由指定区域内的指定萨特及燃烧军团生物掉落。",
+		-- TODO: tw = "",
+	},
+});
+local DROPS_FROM_SPIDERS_IN_LOWER_BLACKROCK_SPIRE_DESCRIPTION = createLocalizationString({
+	readable = "Drops from spiders in Lower Blackrock Spire.",
+	constant = "DROPS_FROM_SPIDERS_IN_LOWER_BLACKROCK_SPIRE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Drops from spiders in Lower Blackrock Spire.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "由黑石塔下层的蜘蛛掉落。",
+		-- TODO: tw = "",
+	},
+});
+local DROPS_FROM_SPIDERS_IN_HIGHER_LEVEL_VANILLA_ZONES_DESCRIPTION = createLocalizationString({
+	readable = "Drops from spiders in higher level vanilla zones.",
+	constant = "DROPS_FROM_SPIDERS_IN_HIGHER_LEVEL_VANILLA_ZONES_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Drops from spiders in higher level vanilla zones.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "由经典旧世高等级区域的蜘蛛掉落。",
+		-- TODO: tw = "",
+	},
+});
+local DROPS_FROM_SPIDERS_IN_PREVIOUSLY_LOWER_INTERMEDIATE_LEVEL_DESCRIPTION = createLocalizationString({
+	readable = "Drops from spiders in previously lower intermediate level vanilla zones, and are most a...",
+	constant = "DROPS_FROM_SPIDERS_IN_PREVIOUSLY_LOWER_INTERMEDIATE_LEVEL_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Drops from spiders in previously lower intermediate level vanilla zones, and are most abundant in Ashenvale. Spiders often share a spawn with other beasts, so kill the bear or whatever if you cannot find spiders.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "由此前属于中低等级的经典旧世区域中的蜘蛛掉落，在灰谷最为常见。蜘蛛常与其他野兽共享刷新点，因此找不到蜘蛛时就击杀那只熊或其他野兽。",
+		-- TODO: tw = "",
+	},
+});
+local DROPS_FROM_SPIDERS_IN_LOWER_INTERMEDIATE_LEVEL_VANILLA_DESCRIPTION = createLocalizationString({
+	readable = "Drops from spiders in lower intermediate level vanilla zones, and are most abundant in...",
+	constant = "DROPS_FROM_SPIDERS_IN_LOWER_INTERMEDIATE_LEVEL_VANILLA_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Drops from spiders in lower intermediate level vanilla zones, and are most abundant in Ashenvale. Spiders often share a spawn with other beasts, so kill the bear or whatever if you cannot find spiders.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "由中低等级的经典旧世区域中的蜘蛛掉落，在灰谷最为常见。蜘蛛常与其他野兽共享刷新点，因此找不到蜘蛛时就击杀那只熊或其他野兽。",
+		-- TODO: tw = "",
+	},
+});
+local SILITHUS_IS_THE_BEST_PLACE_TO_FARM_THESE_DESCRIPTION = createLocalizationString({
+	readable = "Silithus is the best place to farm these in terms of mob density and drop rate.",
+	constant = "SILITHUS_IS_THE_BEST_PLACE_TO_FARM_THESE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Silithus is the best place to farm these in terms of mob density and drop rate.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "就怪物密度和掉率而言，希利苏斯是刷取这些物品的最佳地点。",
+		-- TODO: tw = "",
+	},
+});
+local IF_THERE_IS_COMPETITION_ABOUT_SPAWNS_IN_SILITHUS_DESCRIPTION = createLocalizationString({
+	readable = "If there is competition about spawns in Silithus, Nagrand is the second best option whe...",
+	constant = "IF_THERE_IS_COMPETITION_ABOUT_SPAWNS_IN_SILITHUS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "If there is competition about spawns in Silithus, Nagrand is the second best option where air elementals can be found almost everywhere.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "如果希利苏斯的刷新点竞争激烈，纳格兰是次佳选择，那里几乎随处可见空气元素。",
+		-- TODO: tw = "",
+	},
+});
+local OPEN_WORLD_SOURCES_HAVE_BEEN_HEAVILY_NERFED_AND_DESCRIPTION = createLocalizationString({
+	readable = "Open world sources have been heavily nerfed, and this reagent will only reliably drop f...",
+	constant = "OPEN_WORLD_SOURCES_HAVE_BEEN_HEAVILY_NERFED_AND_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Open world sources have been heavily nerfed, and this reagent will only reliably drop from Undead creatures in the given instances.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "开放世界的来源已被大幅削弱，这种材料现在只能稳定地从指定副本中的亡灵生物身上掉落。",
+		-- TODO: tw = "",
+	},
+});
+local DROPS_COMMONLY_FROM_HUMANOID_AND_BEAST_SEA_CREATURES_25A8E_DESCRIPTION = createLocalizationString({
+	readable = "Drops commonly from humanoid- and beast sea creatures like naga, giants and turtles in...",
+	constant = "DROPS_COMMONLY_FROM_HUMANOID_AND_BEAST_SEA_CREATURES_25A8E_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Drops commonly from humanoid- and beast sea creatures like naga, giants and turtles in the listed zones.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "常见由所列区域中的人形和野兽类海洋生物掉落，例如娜迦、巨人和海龟。",
+		-- TODO: tw = "",
+	},
+});
+local DROPS_COMMONLY_FROM_HUMANOID_AND_BEAST_SEA_CREATURES_02BF8_DESCRIPTION = createLocalizationString({
+	readable = "Drops commonly from humanoid- and beast sea creatures like naga, giants and turtles in...",
+	constant = "DROPS_COMMONLY_FROM_HUMANOID_AND_BEAST_SEA_CREATURES_02BF8_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Drops commonly from humanoid- and beast sea creatures like naga, giants and turtles in the level bracket 30-60.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "常见由等级30-60范围内的人形和野兽类海洋生物掉落，例如娜迦、巨人和海龟。",
+		-- TODO: tw = "",
+	},
+});
+local DROPS_COMMONLY_FROM_HUMANOID_AND_BEAST_SEA_CREATURES_96735_DESCRIPTION = createLocalizationString({
+	readable = "Drops commonly from humanoid- and beast sea creatures like naga, giants and turtles in...",
+	constant = "DROPS_COMMONLY_FROM_HUMANOID_AND_BEAST_SEA_CREATURES_96735_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Drops commonly from humanoid- and beast sea creatures like naga, giants and turtles in the level bracket 1-20.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "常见由等级1-20范围内的人形和野兽类海洋生物掉落，例如娜迦、巨人和海龟。",
+		-- TODO: tw = "",
+	},
+});
+local DROPS_FROM_BEARS_IN_PREVIOUSLY_HIGHLEVEL_VANILLA_ZONES_DESCRIPTION = createLocalizationString({
+	readable = "Drops from bears in previously highlevel vanilla zones like Angerclaw bears in Felwood.",
+	constant = "DROPS_FROM_BEARS_IN_PREVIOUSLY_HIGHLEVEL_VANILLA_ZONES_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Drops from bears in previously highlevel vanilla zones like Angerclaw bears in Felwood.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "由此前属于高等级的经典旧世区域中的熊掉落，例如费伍德的怒爪熊。",
+		-- TODO: tw = "",
+	},
+});
+local DROPS_FROM_BEARS_IN_HIGHLEVEL_VANILLA_ZONES_LIKE_DESCRIPTION = createLocalizationString({
+	readable = "Drops from bears in highlevel vanilla zones like Angerclaw bears in Felwood.",
+	constant = "DROPS_FROM_BEARS_IN_HIGHLEVEL_VANILLA_ZONES_LIKE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Drops from bears in highlevel vanilla zones like Angerclaw bears in Felwood.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "由高等级的经典旧世区域中的熊掉落，例如费伍德的怒爪熊。",
+		-- TODO: tw = "",
+	},
+});
+local DROPS_FROM_BEARS_IN_THE_LEVEL_BRACKET_LIKE_F6F36_DESCRIPTION = createLocalizationString({
+	readable = "Drops from bears in the level bracket 45-60 like Angerclaw bears in Felwood.",
+	constant = "DROPS_FROM_BEARS_IN_THE_LEVEL_BRACKET_LIKE_F6F36_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Drops from bears in the level bracket 45-60 like Angerclaw bears in Felwood.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "由等级45-60范围内的熊掉落，例如费伍德的怒爪熊。",
+		-- TODO: tw = "",
+	},
+});
+local DROPS_FROM_BEARS_IN_PREVIOUSLY_LOWER_LEVEL_VANILLA_DESCRIPTION = createLocalizationString({
+	readable = "Drops from bears in previously lower level vanilla zones like bears in Loch Modan.",
+	constant = "DROPS_FROM_BEARS_IN_PREVIOUSLY_LOWER_LEVEL_VANILLA_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Drops from bears in previously lower level vanilla zones like bears in Loch Modan.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "由此前属于低等级的经典旧世区域中的熊掉落，例如洛克莫丹的熊。",
+		-- TODO: tw = "",
+	},
+});
+local DROPS_FROM_BEARS_IN_LOWER_LEVEL_VANILLA_ZONES_DESCRIPTION = createLocalizationString({
+	readable = "Drops from bears in lower level vanilla zones like bears in Loch Modan.",
+	constant = "DROPS_FROM_BEARS_IN_LOWER_LEVEL_VANILLA_ZONES_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Drops from bears in lower level vanilla zones like bears in Loch Modan.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "由低等级的经典旧世区域中的熊掉落，例如洛克莫丹的熊。",
+		-- TODO: tw = "",
+	},
+});
+local DROPS_FROM_BEARS_IN_PREVIOUSLY_LOWER_INTERMEDIATE_LEVEL_DESCRIPTION = createLocalizationString({
+	readable = "Drops from bears in previously lower intermediate level vanilla zones like Elder bears...",
+	constant = "DROPS_FROM_BEARS_IN_PREVIOUSLY_LOWER_INTERMEDIATE_LEVEL_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Drops from bears in previously lower intermediate level vanilla zones like Elder bears in Ashenvale.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "由此前属于中低等级的经典旧世区域中的熊掉落，例如灰谷的老熊。",
+		-- TODO: tw = "",
+	},
+});
+local DROPS_FROM_BEARS_IN_LOWER_INTERMEDIATE_LEVEL_VANILLA_DESCRIPTION = createLocalizationString({
+	readable = "Drops from bears in lower intermediate level vanilla zones like Elder bears in Ashenvale.",
+	constant = "DROPS_FROM_BEARS_IN_LOWER_INTERMEDIATE_LEVEL_VANILLA_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Drops from bears in lower intermediate level vanilla zones like Elder bears in Ashenvale.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "由中低等级的经典旧世区域中的熊掉落，例如灰谷的老熊。",
+		-- TODO: tw = "",
+	},
+});
+local DROPS_FROM_BOARS_IN_PREVIOUSLY_LOWER_LEVEL_VANILLA_DESCRIPTION = createLocalizationString({
+	readable = "Drops from boars in previously lower level vanilla zones like Goretusks in Westfall.",
+	constant = "DROPS_FROM_BOARS_IN_PREVIOUSLY_LOWER_LEVEL_VANILLA_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Drops from boars in previously lower level vanilla zones like Goretusks in Westfall.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "由此前属于低等级的经典旧世区域中的野猪掉落，例如西部荒野的血牙野猪。",
+		-- TODO: tw = "",
+	},
+});
+local DROPS_FROM_BOARS_IN_LOWER_LEVEL_VANILLA_ZONES_DESCRIPTION = createLocalizationString({
+	readable = "Drops from boars in lower level vanilla zones like Goretusks in Westfall.",
+	constant = "DROPS_FROM_BOARS_IN_LOWER_LEVEL_VANILLA_ZONES_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Drops from boars in lower level vanilla zones like Goretusks in Westfall.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "由低等级的经典旧世区域中的野猪掉落，例如西部荒野的血牙野猪。",
+		-- TODO: tw = "",
+	},
+});
+local DROPS_FROM_CARRION_BIRDS_IN_PREVIOUSLY_HIGHER_INTERMEDIATE_DESCRIPTION = createLocalizationString({
+	readable = "Drops from carrion birds in previously higher intermediate to highlevel vanilla zones l...",
+	constant = "DROPS_FROM_CARRION_BIRDS_IN_PREVIOUSLY_HIGHER_INTERMEDIATE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Drops from carrion birds in previously higher intermediate to highlevel vanilla zones like Rocs in Tanaris. The rocs can be found around the big skeleton rib cages.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "由此前属于中高到高等级的经典旧世区域中的食腐鸟掉落，例如塔纳利斯的巨鹏。巨鹏可以在巨大的骸骨肋骨周围找到。",
+		-- TODO: tw = "",
+	},
+});
+local DROPS_FROM_CARRION_BIRDS_IN_HIGHER_INTERMEDIATE_TO_DESCRIPTION = createLocalizationString({
+	readable = "Drops from carrion birds in higher intermediate to highlevel vanilla zones like Rocs in...",
+	constant = "DROPS_FROM_CARRION_BIRDS_IN_HIGHER_INTERMEDIATE_TO_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Drops from carrion birds in higher intermediate to highlevel vanilla zones like Rocs in Tanaris. The rocs can be found around the big skeleton rib cages.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "由中高到高等级的经典旧世区域中的食腐鸟掉落，例如塔纳利斯的巨鹏。巨鹏可以在巨大的骸骨肋骨周围找到。",
+		-- TODO: tw = "",
+	},
+});
+local DROPS_FROM_BOARS_IN_PREVIOUSLY_ENTRY_AND_LOW_DESCRIPTION = createLocalizationString({
+	readable = "Drops from boars in previously entry- and low level vanilla zones like Goretusks in Wes...",
+	constant = "DROPS_FROM_BOARS_IN_PREVIOUSLY_ENTRY_AND_LOW_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Drops from boars in previously entry- and low level vanilla zones like Goretusks in Westfall.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "由此前属于入门和低等级的经典旧世区域中的野猪掉落，例如西部荒野的血牙野猪。",
+		-- TODO: tw = "",
+	},
+});
+local DROPS_FROM_BOARS_IN_ENTRY_AND_LOW_LEVEL_DESCRIPTION = createLocalizationString({
+	readable = "Drops from boars in entry- and low level vanilla zones like Goretusks in Westfall.",
+	constant = "DROPS_FROM_BOARS_IN_ENTRY_AND_LOW_LEVEL_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Drops from boars in entry- and low level vanilla zones like Goretusks in Westfall.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "由入门和低等级的经典旧世区域中的野猪掉落，例如西部荒野的血牙野猪。",
+		-- TODO: tw = "",
+	},
+});
+local DROPS_FROM_CRAWLERS_IN_PREVIOUSLY_LOWER_LEVEL_VANILLA_DESCRIPTION = createLocalizationString({
+	readable = "Drops from crawlers in previously lower level vanilla zones like crawlers throughout th...",
+	constant = "DROPS_FROM_CRAWLERS_IN_PREVIOUSLY_LOWER_LEVEL_VANILLA_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Drops from crawlers in previously lower level vanilla zones like crawlers throughout the shoreline in Ashenvale and Westfall.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "由此前属于低等级的经典旧世区域中的爬行蟹掉落，例如灰谷和西部荒野沿岸各处的爬行蟹。",
+		-- TODO: tw = "",
+	},
+});
+local DROPS_FROM_CRAWLERS_IN_LOWER_LEVEL_VANILLA_ZONES_DESCRIPTION = createLocalizationString({
+	readable = "Drops from crawlers in lower level vanilla zones like crawlers throughout the shoreline...",
+	constant = "DROPS_FROM_CRAWLERS_IN_LOWER_LEVEL_VANILLA_ZONES_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Drops from crawlers in lower level vanilla zones like crawlers throughout the shoreline in Ashenvale and Westfall.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "由低等级的经典旧世区域中的爬行蟹掉落，例如灰谷和西部荒野沿岸各处的爬行蟹。",
+		-- TODO: tw = "",
+	},
+});
+local DROPS_FROM_CROCOLISKS_IN_PREVIOUSLY_LOWER_LEVEL_VANILLA_DESCRIPTION = createLocalizationString({
+	readable = "Drops from crocolisks in previously lower level vanilla zones like crocolisks in Loch M...",
+	constant = "DROPS_FROM_CROCOLISKS_IN_PREVIOUSLY_LOWER_LEVEL_VANILLA_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Drops from crocolisks in previously lower level vanilla zones like crocolisks in Loch Modan.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "由此前属于低等级的经典旧世区域中的鳄鱼掉落，例如洛克莫丹的鳄鱼。",
+		-- TODO: tw = "",
+	},
+});
+local DROPS_FROM_CROCOLISKS_IN_LOWER_LEVEL_VANILLA_ZONES_DESCRIPTION = createLocalizationString({
+	readable = "Drops from crocolisks in lower level vanilla zones like crocolisks in Loch Modan.",
+	constant = "DROPS_FROM_CROCOLISKS_IN_LOWER_LEVEL_VANILLA_ZONES_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Drops from crocolisks in lower level vanilla zones like crocolisks in Loch Modan.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "由低等级的经典旧世区域中的鳄鱼掉落，例如洛克莫丹的鳄鱼。",
+		-- TODO: tw = "",
+	},
+});
+local DROPS_FROM_SPIDERS_IN_PREVIOUSLY_LOWER_INTERMEDIATE_LEVEL_71F1A_DESCRIPTION = createLocalizationString({
+	readable = "Drops from spiders in previously lower intermediate level vanilla zones like spiders in...",
+	constant = "DROPS_FROM_SPIDERS_IN_PREVIOUSLY_LOWER_INTERMEDIATE_LEVEL_71F1A_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Drops from spiders in previously lower intermediate level vanilla zones like spiders in Duskwood.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "由此前属于中低等级的经典旧世区域中的蜘蛛掉落，例如暮色森林的蜘蛛。",
+		-- TODO: tw = "",
+	},
+});
+local DROPS_FROM_SPIDERS_IN_LOWER_INTERMEDIATE_LEVEL_VANILLA_2E90E_DESCRIPTION = createLocalizationString({
+	readable = "Drops from spiders in lower intermediate level vanilla zones like spiders in Duskwood.",
+	constant = "DROPS_FROM_SPIDERS_IN_LOWER_INTERMEDIATE_LEVEL_VANILLA_2E90E_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Drops from spiders in lower intermediate level vanilla zones like spiders in Duskwood.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "由中低等级的经典旧世区域中的蜘蛛掉落，例如暮色森林的蜘蛛。",
+		-- TODO: tw = "",
+	},
+});
+local DROPS_FROM_SPIDERS_IN_THE_LEVEL_BRACKET_LIKE_F3A08_DESCRIPTION = createLocalizationString({
+	readable = "Drops from spiders in the level bracket 10-35 like spiders in Duskwood.",
+	constant = "DROPS_FROM_SPIDERS_IN_THE_LEVEL_BRACKET_LIKE_F3A08_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Drops from spiders in the level bracket 10-35 like spiders in Duskwood.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "由等级10-35范围内的蜘蛛掉落，例如暮色森林的蜘蛛。",
+		-- TODO: tw = "",
+	},
+});
+local DROPS_FROM_BIRDS_AND_OWLBEASTS_IN_PREVIOUSLY_HIGHER_DESCRIPTION = createLocalizationString({
+	readable = "Drops from birds and owlbeasts in previously higher intermediate to highlevel vanilla z...",
+	constant = "DROPS_FROM_BIRDS_AND_OWLBEASTS_IN_PREVIOUSLY_HIGHER_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Drops from birds and owlbeasts in previously higher intermediate to highlevel vanilla zones like Rocs in Tanaris. The rocs can be found around the big skeleton rib cages.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "由此前属于中高到高等级的经典旧世区域中的鸟类和枭兽掉落，例如塔纳利斯的巨鹏。巨鹏可以在巨大的骸骨肋骨周围找到。",
+		-- TODO: tw = "",
+	},
+});
+local DROPS_FROM_BIRDS_AND_OWLBEASTS_IN_HIGHER_INTERMEDIATE_DESCRIPTION = createLocalizationString({
+	readable = "Drops from birds and owlbeasts in higher intermediate to highlevel vanilla zones like R...",
+	constant = "DROPS_FROM_BIRDS_AND_OWLBEASTS_IN_HIGHER_INTERMEDIATE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Drops from birds and owlbeasts in higher intermediate to highlevel vanilla zones like Rocs in Tanaris. The rocs can be found around the big skeleton rib cages.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "由中高到高等级的经典旧世区域中的鸟类和枭兽掉落，例如塔纳利斯的巨鹏。巨鹏可以在巨大的骸骨肋骨周围找到。",
+		-- TODO: tw = "",
+	},
+});
+local DROPS_FROM_SPIDERS_IN_PREVIOUSLY_INTERMEDIATE_LEVEL_VANILLA_DESCRIPTION = createLocalizationString({
+	readable = "Drops from spiders in previously intermediate level vanilla zones like spiders in Duskw...",
+	constant = "DROPS_FROM_SPIDERS_IN_PREVIOUSLY_INTERMEDIATE_LEVEL_VANILLA_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Drops from spiders in previously intermediate level vanilla zones like spiders in Duskwood.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "由此前属于中等水平的经典旧世区域中的蜘蛛掉落，例如暮色森林的蜘蛛。",
+		-- TODO: tw = "",
+	},
+});
+local DROPS_FROM_SPIDERS_IN_THE_INTERMEDIATE_LEVEL_VANILLA_DESCRIPTION = createLocalizationString({
+	readable = "Drops from spiders in the intermediate level vanilla zones like spiders in Duskwood.",
+	constant = "DROPS_FROM_SPIDERS_IN_THE_INTERMEDIATE_LEVEL_VANILLA_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Drops from spiders in the intermediate level vanilla zones like spiders in Duskwood.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "由中等水平的经典旧世区域中的蜘蛛掉落，例如暮色森林的蜘蛛。",
+		-- TODO: tw = "",
+	},
+});
+local DROPS_FROM_KODOS_IN_DESOLACE_AS_WELL_AS_DESCRIPTION = createLocalizationString({
+	readable = "Drops from kodos in Desolace as well as other vanilla zones.",
+	constant = "DROPS_FROM_KODOS_IN_DESOLACE_AS_WELL_AS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Drops from kodos in Desolace as well as other vanilla zones.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "由凄凉之地的科多兽以及其他经典旧世区域的科多兽掉落。",
+		-- TODO: tw = "",
+	},
+});
+local MOST_VIABLY_OBTAINED_FROM_KODOS_IN_MULGORE_DESCRIPTION = createLocalizationString({
+	readable = "Most viably obtained from kodos in Mulgore.",
+	constant = "MOST_VIABLY_OBTAINED_FROM_KODOS_IN_MULGORE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Most viably obtained from kodos in Mulgore.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "最可行的获取方式是击杀莫高雷的科多兽。",
+		-- TODO: tw = "",
+	},
+});
+local DROPS_FROM_WOLVES_IN_PREVIOUSLY_LOWER_INTERMEDIATE_LEVEL_DESCRIPTION = createLocalizationString({
+	readable = "Drops from wolves in previously lower intermediate level vanilla zones like Dire wolves...",
+	constant = "DROPS_FROM_WOLVES_IN_PREVIOUSLY_LOWER_INTERMEDIATE_LEVEL_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Drops from wolves in previously lower intermediate level vanilla zones like Dire wolves in Duskwood.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "由此前属于中低等级的经典旧世区域中的狼掉落，例如暮色森林的恐狼。",
+		-- TODO: tw = "",
+	},
+});
+local DROPS_FROM_WOLVES_IN_LOWER_INTERMEDIATE_LEVEL_VANILLA_DESCRIPTION = createLocalizationString({
+	readable = "Drops from wolves in lower intermediate level vanilla zones like Dire wolves in Duskwood.",
+	constant = "DROPS_FROM_WOLVES_IN_LOWER_INTERMEDIATE_LEVEL_VANILLA_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Drops from wolves in lower intermediate level vanilla zones like Dire wolves in Duskwood.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "由中低等级的经典旧世区域中的狼掉落，例如暮色森林的恐狼。",
+		-- TODO: tw = "",
+	},
+});
+local DROPS_FROM_LIONS_IN_PREVIOUSLY_LOWER_INTERMEDIATE_LEVEL_DESCRIPTION = createLocalizationString({
+	readable = "Drops from lions in previously lower intermediate level vanilla zones like lions in Hil...",
+	constant = "DROPS_FROM_LIONS_IN_PREVIOUSLY_LOWER_INTERMEDIATE_LEVEL_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Drops from lions in previously lower intermediate level vanilla zones like lions in Hillsbrad Foothills.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "由此前属于中低等级的经典旧世区域中的狮子掉落，例如希尔斯布莱德丘陵的狮子。",
+		-- TODO: tw = "",
+	},
+});
+local DROPS_FROM_LIONS_IN_LOWER_INTERMEDIATE_LEVEL_VANILLA_DESCRIPTION = createLocalizationString({
+	readable = "Drops from lions in lower intermediate level vanilla zones like lions in Hillsbrad Foot...",
+	constant = "DROPS_FROM_LIONS_IN_LOWER_INTERMEDIATE_LEVEL_VANILLA_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Drops from lions in lower intermediate level vanilla zones like lions in Hillsbrad Foothills.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "由中低等级的经典旧世区域中的狮子掉落，例如希尔斯布莱德丘陵的狮子。",
+		-- TODO: tw = "",
+	},
+});
+local ONLY_DROPS_FROM_LYNXES_IN_EVERSONG_FOREST_EXCEPT_DESCRIPTION = createLocalizationString({
+	readable = "Only drops from lynxes in Eversong Forest (except Sunstrider Isle) and Ghostlands.",
+	constant = "ONLY_DROPS_FROM_LYNXES_IN_EVERSONG_FOREST_EXCEPT_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Only drops from lynxes in Eversong Forest (except Sunstrider Isle) and Ghostlands.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "仅由永歌森林（逐日岛除外）和幽魂之地中的山猫掉落。",
+		-- TODO: tw = "",
+	},
+});
+local ONLY_DROPS_FROM_BATS_IN_GHOSTLANDS_AND_TIRISFAL_DESCRIPTION = createLocalizationString({
+	readable = "Only drops from bats in Ghostlands and Tirisfal Glades.",
+	constant = "ONLY_DROPS_FROM_BATS_IN_GHOSTLANDS_AND_TIRISFAL_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Only drops from bats in Ghostlands and Tirisfal Glades.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "仅由幽魂之地和提瑞斯法林地的蝙蝠掉落。",
+		-- TODO: tw = "",
+	},
+});
+local DROPS_FROM_MURLOCS_IN_PREVIOUSLY_LOWER_INTERMEDIATE_LEVEL_DESCRIPTION = createLocalizationString({
+	readable = "Drops from murlocs in previously lower intermediate level vanilla zones like Bluegill m...",
+	constant = "DROPS_FROM_MURLOCS_IN_PREVIOUSLY_LOWER_INTERMEDIATE_LEVEL_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Drops from murlocs in previously lower intermediate level vanilla zones like Bluegill murlocs in Wetlands.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "由此前属于中低等级的经典旧世区域中的鱼人掉落，例如湿地的蓝鳃鱼人。",
+		-- TODO: tw = "",
+	},
+});
+local DROPS_FROM_MURLOCS_IN_LOWER_INTERMEDIATE_LEVEL_VANILLA_DESCRIPTION = createLocalizationString({
+	readable = "Drops from murlocs in lower intermediate level vanilla zones like Bluegill murlocs in W...",
+	constant = "DROPS_FROM_MURLOCS_IN_LOWER_INTERMEDIATE_LEVEL_VANILLA_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Drops from murlocs in lower intermediate level vanilla zones like Bluegill murlocs in Wetlands.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "由中低等级的经典旧世区域中的鱼人掉落，例如湿地的蓝鳃鱼人。",
+		-- TODO: tw = "",
+	},
+});
+local DROPS_FROM_A_DIVERSE_SELECTION_OF_CREATURES_RANGING_20197_DESCRIPTION = createLocalizationString({
+	readable = "Drops from a diverse selection of creatures ranging from hyenas to scorpids in previous...",
+	constant = "DROPS_FROM_A_DIVERSE_SELECTION_OF_CREATURES_RANGING_20197_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Drops from a diverse selection of creatures ranging from hyenas to scorpids in previously higher intermediate to highlevel vanilla zones like Crocolisks in Stranglethorn.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "由此前属于中高到高等级的经典旧世区域中的多种生物掉落，从鬣狗到蝎子应有尽有，例如荆棘谷的鳄鱼。",
+		-- TODO: tw = "",
+	},
+});
+local DROPS_FROM_A_DIVERSE_SELECTION_OF_CREATURES_RANGING_E7B88_DESCRIPTION = createLocalizationString({
+	readable = "Drops from a diverse selection of creatures ranging from hyenas to scorpids in higher i...",
+	constant = "DROPS_FROM_A_DIVERSE_SELECTION_OF_CREATURES_RANGING_E7B88_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Drops from a diverse selection of creatures ranging from hyenas to scorpids in higher intermediate to highlevel vanilla zones like Crocolisks in Stranglethorn.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "由中高到高等级的经典旧世区域中的多种生物掉落，从鬣狗到蝎子应有尽有，例如荆棘谷的鳄鱼。",
+		-- TODO: tw = "",
+	},
+});
+local DROPS_FROM_RAPTORS_IN_PREVIOUSLY_INTERMEDIATE_LEVEL_VANILLA_DESCRIPTION = createLocalizationString({
+	readable = "Drops from raptors in previously intermediate level vanilla zones like raptors in Stran...",
+	constant = "DROPS_FROM_RAPTORS_IN_PREVIOUSLY_INTERMEDIATE_LEVEL_VANILLA_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Drops from raptors in previously intermediate level vanilla zones like raptors in Stranglethorn Vale.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "由此前属于中等水平的经典旧世区域中的迅猛龙掉落，例如荆棘谷的迅猛龙。",
+		-- TODO: tw = "",
+	},
+});
+local DROPS_FROM_RAPTORS_IN_INTERMEDIATE_LEVEL_VANILLA_ZONES_DESCRIPTION = createLocalizationString({
+	readable = "Drops from raptors in intermediate level vanilla zones like raptors in Stranglethorn Vale.",
+	constant = "DROPS_FROM_RAPTORS_IN_INTERMEDIATE_LEVEL_VANILLA_ZONES_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Drops from raptors in intermediate level vanilla zones like raptors in Stranglethorn Vale.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "由中等水平的经典旧世区域中的迅猛龙掉落，例如荆棘谷的迅猛龙。",
+		-- TODO: tw = "",
+	},
+});
+local DROPS_FROM_RAPTORS_IN_PREVIOUSLY_HIGHER_INTERMEDIATE_TO_DESCRIPTION = createLocalizationString({
+	readable = "Drops from raptors in previously higher intermediate to highlevel vanilla zones like ra...",
+	constant = "DROPS_FROM_RAPTORS_IN_PREVIOUSLY_HIGHER_INTERMEDIATE_TO_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Drops from raptors in previously higher intermediate to highlevel vanilla zones like raptors in Stranglethorn Vale.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "由此前属于中高到高等级的经典旧世区域中的迅猛龙掉落，例如荆棘谷的迅猛龙。",
+		-- TODO: tw = "",
+	},
+});
+local DROPS_FROM_RAPTORS_IN_HIGHER_INTERMEDIATE_TO_HIGHLEVEL_DESCRIPTION = createLocalizationString({
+	readable = "Drops from raptors in higher intermediate to highlevel vanilla zones like raptors in St...",
+	constant = "DROPS_FROM_RAPTORS_IN_HIGHER_INTERMEDIATE_TO_HIGHLEVEL_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Drops from raptors in higher intermediate to highlevel vanilla zones like raptors in Stranglethorn Vale.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "由中高到高等级的经典旧世区域中的迅猛龙掉落，例如荆棘谷的迅猛龙。",
+		-- TODO: tw = "",
+	},
+});
+local DROPS_FROM_WOLVES_IN_PREVIOUSLY_HIGHER_INTERMEDIATE_TO_DESCRIPTION = createLocalizationString({
+	readable = "Drops from wolves in previously higher intermediate to highlevel vanilla zones like Fel...",
+	constant = "DROPS_FROM_WOLVES_IN_PREVIOUSLY_HIGHER_INTERMEDIATE_TO_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Drops from wolves in previously higher intermediate to highlevel vanilla zones like Felpaw wolves in Felwood.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "由此前属于中高到高等级的经典旧世区域中的狼掉落，例如费伍德的魔爪狼。",
+		-- TODO: tw = "",
+	},
+});
+local DROPS_FROM_WOLVES_IN_HIGHER_INTERMEDIATE_TO_HIGHLEVEL_DESCRIPTION = createLocalizationString({
+	readable = "Drops from wolves in higher intermediate to highlevel vanilla zones like Felpaw wolves...",
+	constant = "DROPS_FROM_WOLVES_IN_HIGHER_INTERMEDIATE_TO_HIGHLEVEL_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Drops from wolves in higher intermediate to highlevel vanilla zones like Felpaw wolves in Felwood.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "由中高到高等级的经典旧世区域中的狼掉落，例如费伍德的魔爪狼。",
+		-- TODO: tw = "",
+	},
+});
+local DROPS_FROM_BIRDS_OWLKIN_AND_STRIDERS_IN_PREVIOUSLY_DESCRIPTION = createLocalizationString({
+	readable = "Drops from birds, owlkin and striders in previously entry- and lower level vanilla zone...",
+	constant = "DROPS_FROM_BIRDS_OWLKIN_AND_STRIDERS_IN_PREVIOUSLY_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Drops from birds, owlkin and striders in previously entry- and lower level vanilla zones, which can be found all over Azuremyst Isle and Eversong Woods except Ammen Vale and Sunstrider Isle.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "由此前属于入门和低等级的经典旧世区域中的鸟类、枭兽和陆行鸟掉落；除了埃门谷和逐日岛外，它们遍布秘蓝岛和永歌森林。",
+		-- TODO: tw = "",
+	},
+});
+local DROPS_FROM_BIRDS_OWLKIN_AND_STRIDERS_IN_ENTRY_71E9B_DESCRIPTION = createLocalizationString({
+	readable = "Drops from birds, owlkin and striders in entry- and lower level vanilla zones, which ca...",
+	constant = "DROPS_FROM_BIRDS_OWLKIN_AND_STRIDERS_IN_ENTRY_71E9B_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Drops from birds, owlkin and striders in entry- and lower level vanilla zones, which can be found all over Azuremyst Isle and Eversong Woods except Ammen Vale and Sunstrider Isle.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "由入门和低等级的经典旧世区域中的鸟类、枭兽和陆行鸟掉落；除了埃门谷和逐日岛外，它们遍布秘蓝岛和永歌森林。",
+		-- TODO: tw = "",
+	},
+});
+local DROPS_FROM_SPIDERS_IN_PREVIOUSLY_ENTRY_AND_LOWER_DESCRIPTION = createLocalizationString({
+	readable = "Drops from spiders in previously entry- and lower level vanilla zones like spiders in S...",
+	constant = "DROPS_FROM_SPIDERS_IN_PREVIOUSLY_ENTRY_AND_LOWER_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Drops from spiders in previously entry- and lower level vanilla zones like spiders in Silverpine Forest and Teldrassil.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "由此前属于入门和低等级的经典旧世区域中的蜘蛛掉落，例如银松森林和泰达希尔的蜘蛛。",
+		-- TODO: tw = "",
+	},
+});
+local DROPS_FROM_SPIDERS_IN_THE_ENTRY_AND_LOWER_DESCRIPTION = createLocalizationString({
+	readable = "Drops from spiders in the entry- and lower level vanilla zones like spiders in Silverpi...",
+	constant = "DROPS_FROM_SPIDERS_IN_THE_ENTRY_AND_LOWER_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Drops from spiders in the entry- and lower level vanilla zones like spiders in Silverpine Forest and Teldrassil.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "由入门和低等级的经典旧世区域中的蜘蛛掉落，例如银松森林和泰达希尔的蜘蛛。",
+		-- TODO: tw = "",
+	},
+});
+local ONLY_DROPS_FROM_THE_GIVEN_STAGS_BROWN_STAGS_DESCRIPTION = createLocalizationString({
+	readable = "Only drops from the given stags. Brown Stags can only be found in phased Gilneas for fr...",
+	constant = "ONLY_DROPS_FROM_THE_GIVEN_STAGS_BROWN_STAGS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Only drops from the given stags. Brown Stags can only be found in phased Gilneas for fresh Worgen characters.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "仅由指定的雄鹿掉落。棕色雄鹿只能在新建狼人角色所处的镜像吉尔尼斯中找到。",
+		-- TODO: tw = "",
+	},
+});
+local THE_ONLY_VIABLE_SOURCE_IS_STRIDERS_BY_RIVER_DESCRIPTION = createLocalizationString({
+	readable = "The only viable source is striders by River Southfury dividing Durotar and Northern Bar...",
+	constant = "THE_ONLY_VIABLE_SOURCE_IS_STRIDERS_BY_RIVER_DESCRIPTION",
+	export = true,
+	text = {
+		en = "The only viable source is striders by River Southfury dividing Durotar and Northern Barrens.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "唯一可行的来源是分隔杜隆塔尔和北贫瘠之地的怒水河旁的陆行鸟。",
+		-- TODO: tw = "",
+	},
+});
+local DROPS_FROM_WOLVES_IN_PREVIOUSLY_ENTRY_AND_LOWER_DESCRIPTION = createLocalizationString({
+	readable = "Drops from wolves in previously entry- and lower level vanilla zones like wolves in Elw...",
+	constant = "DROPS_FROM_WOLVES_IN_PREVIOUSLY_ENTRY_AND_LOWER_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Drops from wolves in previously entry- and lower level vanilla zones like wolves in Elwynn Forest and Mulgore.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "由此前属于入门和低等级的经典旧世区域中的狼掉落，例如艾尔文森林和莫高雷的狼。",
+		-- TODO: tw = "",
+	},
+});
+local DROPS_FROM_WOLVES_IN_THE_ENTRY_AND_LOWER_DESCRIPTION = createLocalizationString({
+	readable = "Drops from wolves in the entry- and lower level vanilla zones like wolves in Elwynn For...",
+	constant = "DROPS_FROM_WOLVES_IN_THE_ENTRY_AND_LOWER_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Drops from wolves in the entry- and lower level vanilla zones like wolves in Elwynn Forest and Mulgore.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "由入门和低等级的经典旧世区域中的狼掉落，例如艾尔文森林和莫高雷的狼。",
+		-- TODO: tw = "",
+	},
+});
+local DROPS_FROM_CRAWLERS_IN_PREVIOUSLY_HIGHER_INTERMEDIATE_LEVEL_DESCRIPTION = createLocalizationString({
+	readable = "Drops from crawlers in previously higher intermediate level vanilla zones like Crawlers...",
+	constant = "DROPS_FROM_CRAWLERS_IN_PREVIOUSLY_HIGHER_INTERMEDIATE_LEVEL_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Drops from crawlers in previously higher intermediate level vanilla zones like Crawlers in Swamp of Sorrows.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "由此前属于中高等级的经典旧世区域中的爬行蟹掉落，例如悲伤沼泽的爬行蟹。",
+		-- TODO: tw = "",
+	},
+});
+local DROPS_FROM_CRAWLERS_IN_HIGHER_INTERMEDIATE_LEVEL_VANILLA_DESCRIPTION = createLocalizationString({
+	readable = "Drops from crawlers in higher intermediate level vanilla zones like Crawlers in Swamp o...",
+	constant = "DROPS_FROM_CRAWLERS_IN_HIGHER_INTERMEDIATE_LEVEL_VANILLA_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Drops from crawlers in higher intermediate level vanilla zones like Crawlers in Swamp of Sorrows.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "由中高等级的经典旧世区域中的爬行蟹掉落，例如悲伤沼泽的爬行蟹。",
+		-- TODO: tw = "",
+	},
+});
+local DROPS_FROM_CROCOLISKS_IN_PREVIOUSLY_INTERMEDIATE_LEVEL_VANILLA_DESCRIPTION = createLocalizationString({
+	readable = "Drops from crocolisks in previously intermediate level vanilla zones like Crocolisks in...",
+	constant = "DROPS_FROM_CROCOLISKS_IN_PREVIOUSLY_INTERMEDIATE_LEVEL_VANILLA_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Drops from crocolisks in previously intermediate level vanilla zones like Crocolisks in Stranglethorn.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "由此前属于中等水平的经典旧世区域中的鳄鱼掉落，例如荆棘谷的鳄鱼。",
+		-- TODO: tw = "",
+	},
+});
+local DROPS_FROM_CROCOLISKS_IN_INTERMEDIATE_LEVEL_VANILLA_ZONES_DESCRIPTION = createLocalizationString({
+	readable = "Drops from crocolisks in intermediate level vanilla zones like Crocolisks in Strangleth...",
+	constant = "DROPS_FROM_CROCOLISKS_IN_INTERMEDIATE_LEVEL_VANILLA_ZONES_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Drops from crocolisks in intermediate level vanilla zones like Crocolisks in Stranglethorn.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "由经典旧世中级区域的鳄鱼掉落，例如荆棘谷的鳄鱼。",
+		-- TODO: tw = "",
+	},
+});
+local DROPS_FROM_LIZARDS_IN_PREVIOUSLY_LOWER_INTERMEDIATE_LEVEL_DESCRIPTION = createLocalizationString({
+	readable = "Drops from lizards in previously lower intermediate level vanilla zones like Stormsnout...",
+	constant = "DROPS_FROM_LIZARDS_IN_PREVIOUSLY_LOWER_INTERMEDIATE_LEVEL_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Drops from lizards in previously lower intermediate level vanilla zones like Stormsnouts in The Barrens.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "由经典旧世原本属于中低级区域的蜥蜴掉落，例如贫瘠之地的暴鼻龙。",
+		-- TODO: tw = "",
+	},
+});
+local DROPS_FROM_LIZARDS_IN_LOWER_INTERMEDIATE_LEVEL_VANILLA_DESCRIPTION = createLocalizationString({
+	readable = "Drops from lizards in lower intermediate level vanilla zones like Stormsnouts in The Ba...",
+	constant = "DROPS_FROM_LIZARDS_IN_LOWER_INTERMEDIATE_LEVEL_VANILLA_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Drops from lizards in lower intermediate level vanilla zones like Stormsnouts in The Barrens.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "由经典旧世中低级区域的蜥蜴掉落，例如贫瘠之地的暴鼻龙。",
+		-- TODO: tw = "",
+	},
+});
+local DROPS_FROM_TIGERS_IN_PREVIOUSLY_HIGHER_INTERMEDIATE_TO_DESCRIPTION = createLocalizationString({
+	readable = "Drops from tigers in previously higher intermediate to highlevel vanilla zones like tig...",
+	constant = "DROPS_FROM_TIGERS_IN_PREVIOUSLY_HIGHER_INTERMEDIATE_TO_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Drops from tigers in previously higher intermediate to highlevel vanilla zones like tigers in Stranglethorn Vale.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "由经典旧世原本属于中高级到高级区域的虎掉落，例如荆棘谷的虎。",
+		-- TODO: tw = "",
+	},
+});
+local DROPS_FROM_TIGERS_IN_HIGHER_INTERMEDIATE_TO_HIGHLEVEL_DESCRIPTION = createLocalizationString({
+	readable = "Drops from tigers in higher intermediate to highlevel vanilla zones like tigers in Stra...",
+	constant = "DROPS_FROM_TIGERS_IN_HIGHER_INTERMEDIATE_TO_HIGHLEVEL_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Drops from tigers in higher intermediate to highlevel vanilla zones like tigers in Stranglethorn Vale.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "由经典旧世中高级到高级区域的虎掉落，例如荆棘谷的虎。",
+		-- TODO: tw = "",
+	},
+});
+local DROPS_FROM_TURTLES_IN_PREVIOUSLY_HIGHER_INTERMEDIATE_TO_DESCRIPTION = createLocalizationString({
+	readable = "Drops from turtles in previously higher intermediate to highlevel vanilla zones like Mu...",
+	constant = "DROPS_FROM_TURTLES_IN_PREVIOUSLY_HIGHER_INTERMEDIATE_TO_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Drops from turtles in previously higher intermediate to highlevel vanilla zones like Mudrock turtles in Dustwallow Marsh.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "由经典旧世原本属于中高级到高级区域的海龟掉落，例如尘泥沼泽的泥岩龟。",
+		-- TODO: tw = "",
+	},
+});
+local DROPS_FROM_TURTLES_IN_HIGHER_INTERMEDIATE_TO_HIGHLEVEL_DESCRIPTION = createLocalizationString({
+	readable = "Drops from turtles in higher intermediate to highlevel vanilla zones like Mudrock turtl...",
+	constant = "DROPS_FROM_TURTLES_IN_HIGHER_INTERMEDIATE_TO_HIGHLEVEL_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Drops from turtles in higher intermediate to highlevel vanilla zones like Mudrock turtles in Dustwallow Marsh.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "由经典旧世中高级到高级区域的海龟掉落，例如尘泥沼泽的泥岩龟。",
+		-- TODO: tw = "",
+	},
+});
+local DROPS_FROM_SPIDERS_IN_PREVIOUSLY_HIGHER_INTERMEDIATE_TO_DESCRIPTION = createLocalizationString({
+	readable = "Drops from spiders in previously higher intermediate to highlevel vanilla zones like sp...",
+	constant = "DROPS_FROM_SPIDERS_IN_PREVIOUSLY_HIGHER_INTERMEDIATE_TO_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Drops from spiders in previously higher intermediate to highlevel vanilla zones like spiders in Dustwallow Marsh.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "由经典旧世原本属于中高级到高级区域的蜘蛛掉落，例如尘泥沼泽的蜘蛛。",
+		-- TODO: tw = "",
+	},
+});
+local DROPS_FROM_SPIDERS_IN_HIGHER_INTERMEDIATE_TO_HIGHLEVEL_DESCRIPTION = createLocalizationString({
+	readable = "Drops from spiders in higher intermediate to highlevel vanilla zones like spiders in Du...",
+	constant = "DROPS_FROM_SPIDERS_IN_HIGHER_INTERMEDIATE_TO_HIGHLEVEL_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Drops from spiders in higher intermediate to highlevel vanilla zones like spiders in Dustwallow Marsh.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "由经典旧世中高级到高级区域的蜘蛛掉落，例如尘泥沼泽的蜘蛛。",
+		-- TODO: tw = "",
+	},
+});
+local CATACLYSM_MESSED_UP_WITH_THE_DROP_SOURCES_FOR_DESCRIPTION = createLocalizationString({
+	readable = "Cataclysm messed up with the drop sources for Huge Venom Sac, and the only reliable sou...",
+	constant = "CATACLYSM_MESSED_UP_WITH_THE_DROP_SOURCES_FOR_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Cataclysm messed up with the drop sources for Huge Venom Sac, and the only reliable sources are scorpids and spiders in Ruins of Ahn'Qiraj and Naxxramas.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "大灾变打乱了巨大毒囊的掉落来源，唯一可靠的来源是安其拉废墟和纳克萨玛斯中的蝎子和蜘蛛。",
+		-- TODO: tw = "",
+	},
+});
+local CATACLYSM_MESSED_UP_WITH_THE_DROP_SOURCES_FOR_A4290_DESCRIPTION = createLocalizationString({
+	readable = "Cataclysm messed up with the drop sources for Large Fangs. Supposed to drop from some B...",
+	constant = "CATACLYSM_MESSED_UP_WITH_THE_DROP_SOURCES_FOR_A4290_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Cataclysm messed up with the drop sources for Large Fangs. Supposed to drop from some Beast and Demon creatures like hounds, feline, spiders, raptors and bats. The Highland Fleshstalker seems to be the most reliable source. Consider farming this on a character that needs Skining skills or skinned reagents.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "大灾变打乱了大獠牙的掉落来源。原本应由猎犬、猫科动物、蜘蛛、迅猛龙和蝙蝠之类的一些野兽和恶魔生物掉落。高地猎肉者似乎是最可靠的来源。建议用需要剥皮技能或剥皮材料的角色来刷取。",
+		-- TODO: tw = "",
+	},
+});
+local CAN_DROP_FROM_SPIDERS_IN_MOST_VANILLA_ZONES_DESCRIPTION = createLocalizationString({
+	readable = "Can drop from spiders in most vanilla zones, and are most abundant in Ashenvale and Dus...",
+	constant = "CAN_DROP_FROM_SPIDERS_IN_MOST_VANILLA_ZONES_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Can drop from spiders in most vanilla zones, and are most abundant in Ashenvale and Duskwood. Spiders often share a spawn with other beasts, so kill the bear or whatever if you cannot find spiders.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "大多数经典旧世区域的蜘蛛都可能掉落，其中灰谷和暮色森林最为丰富。蜘蛛常与其他野兽共用刷新点，所以如果找不到蜘蛛，就把熊之类的一并杀掉。",
+		-- TODO: tw = "",
+	},
+});
+local DROPS_FROM_NAGAS_RANGING_FROM_LEVEL_TO_THOUGH_DESCRIPTION = createLocalizationString({
+	readable = "Drops from nagas ranging from level 28 to 40, though the droprate is low.",
+	constant = "DROPS_FROM_NAGAS_RANGING_FROM_LEVEL_TO_THOUGH_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Drops from nagas ranging from level 28 to 40, though the droprate is low.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "由等级 28 到 40 的纳迦掉落，不过掉率较低。",
+		-- TODO: tw = "",
+	},
+});
+local CATACLYSM_MESSED_UP_WITH_THE_DROP_SOURCES_FOR_02FEE_DESCRIPTION = createLocalizationString({
+	readable = "Cataclysm messed up with the drop sources for Naga Scale. Slitherblade Sea Witches seem...",
+	constant = "CATACLYSM_MESSED_UP_WITH_THE_DROP_SOURCES_FOR_02FEE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Cataclysm messed up with the drop sources for Naga Scale. Slitherblade Sea Witches seems to be the most reliable source. Consider farming this on a character that are more capable to farm in water.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "大灾变打乱了纳迦鳞片的掉落来源。滑刃海巫似乎是最可靠的来源。建议用更擅长在水中刷怪的角色来刷取。",
+		-- TODO: tw = "",
+	},
+});
+local CAN_DROP_FROM_TROLLS_DESCRIPTION = createLocalizationString({
+	readable = "Can drop from trolls.",
+	constant = "CAN_DROP_FROM_TROLLS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Can drop from trolls.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "巨魔有几率掉落。",
+		-- TODO: tw = "",
+	},
+});
+local DROPS_FROM_RAPTORS_RANGING_FROM_LEVEL_TO_DESCRIPTION = createLocalizationString({
+	readable = "Drops from raptors ranging from level 30 to 40.",
+	constant = "DROPS_FROM_RAPTORS_RANGING_FROM_LEVEL_TO_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Drops from raptors ranging from level 30 to 40.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "由等级 30 到 40 的迅猛龙掉落。",
+		-- TODO: tw = "",
+	},
+});
+local CATACLYSM_MESSED_UP_WITH_THE_DROP_SOURCES_FOR_0A73F_DESCRIPTION = createLocalizationString({
+	readable = "Cataclysm messed up with the drop sources for Raptor Hides. Supposed to drop from all r...",
+	constant = "CATACLYSM_MESSED_UP_WITH_THE_DROP_SOURCES_FOR_0A73F_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Cataclysm messed up with the drop sources for Raptor Hides. Supposed to drop from all raptors within a given level range. The Highland Fleshstalker seems to be the most reliable source. Consider farming this on a character that needs Skining skills or skinned reagents.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "大灾变打乱了迅猛龙皮的掉落来源。原本应由特定等级范围内的所有迅猛龙掉落。高地猎肉者似乎是最可靠的来源。建议用需要剥皮技能或剥皮材料的角色来刷取。",
+		-- TODO: tw = "",
+	},
+});
+local DROPS_FROM_SOME_BEAST_AND_DEMON_CREATURES_LIKE_825C0_DESCRIPTION = createLocalizationString({
+	readable = "Drops from some Beast and Demon creatures like hounds, felines, spiders, raptors and ba...",
+	constant = "DROPS_FROM_SOME_BEAST_AND_DEMON_CREATURES_LIKE_825C0_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Drops from some Beast and Demon creatures like hounds, felines, spiders, raptors and bats ranging from level 10 to 30.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "由猎犬、猫科动物、蜘蛛、迅猛龙和蝙蝠等野兽和恶魔类生物掉落，等级范围为 10 到 30。",
+		-- TODO: tw = "",
+	},
+});
+local CATACLYSM_MESSED_UP_WITH_THE_DROP_SOURCES_FOR_2E71D_DESCRIPTION = createLocalizationString({
+	readable = "Cataclysm messed up with the drop sources for Sharp Claws. Supposed to drop from some B...",
+	constant = "CATACLYSM_MESSED_UP_WITH_THE_DROP_SOURCES_FOR_2E71D_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Cataclysm messed up with the drop sources for Sharp Claws. Supposed to drop from some Beast and Demon creatures like hounds, feline, spiders, raptors and bats. The Ghostclaw lynxs in Ghostland seems to be the most reliable source. Consider farming this on a character that needs Skining skills or skinned reagents!",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "大灾变打乱了锋利爪子的掉落来源。原本应由猎犬、猫科动物、蜘蛛、迅猛龙和蝙蝠等野兽和恶魔类生物掉落。幽魂之地的鬼爪猞猁似乎是最可靠的来源。建议用需要剥皮技能或剥皮材料的角色来刷取！",
+		-- TODO: tw = "",
+	},
+});
+local DROPS_FROM_MURLOCS_BLACKFATHOM_DEEPS_DESCRIPTION = createLocalizationString({
+	readable = "Drops from murlocs Blackfathom Deeps.",
+	constant = "DROPS_FROM_MURLOCS_BLACKFATHOM_DEEPS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Drops from murlocs Blackfathom Deeps.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "由黑暗深渊的鱼人掉落。",
+		-- TODO: tw = "",
+	},
+});
+local DROPS_FROM_MURLOCS_IN_THE_LEVEL_BRACKET_LIKE_82191_DESCRIPTION = createLocalizationString({
+	readable = "Drops from murlocs in the level bracket 15-25 like Bluegill murlocs in Wetlands.",
+	constant = "DROPS_FROM_MURLOCS_IN_THE_LEVEL_BRACKET_LIKE_82191_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Drops from murlocs in the level bracket 15-25 like Bluegill murlocs in Wetlands.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "由等级 15-25 区间的鱼人掉落，例如湿地的蓝鳃鱼人。",
+		-- TODO: tw = "",
+	},
+});
+local CATACLYSM_MESSED_UP_WITH_THE_DROP_SOURCES_FOR_FEA44_DESCRIPTION = createLocalizationString({
+	readable = "Cataclysm messed up with the drop sources for Small Flame Sacs. Supposed to drop from s...",
+	constant = "CATACLYSM_MESSED_UP_WITH_THE_DROP_SOURCES_FOR_FEA44_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Cataclysm messed up with the drop sources for Small Flame Sacs. Supposed to drop from small dragonkin like darters and whelps. Eldreth Darters in The Capital Gardens in Dire Maul seems to be the most reliable source.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "大灾变打乱了小火囊的掉落来源。原本应由飞龙和雏龙之类的小型龙类掉落。厄运之槌首都花园的埃尔德雷飞龙似乎是最可靠的来源。",
+		-- TODO: tw = "",
+	},
+});
+local DROPS_FROM_SMALL_DRAGONKIN_LIKE_DARTERS_AND_WHELPS_DESCRIPTION = createLocalizationString({
+	readable = "Drops from small dragonkin like darters and whelps.",
+	constant = "DROPS_FROM_SMALL_DRAGONKIN_LIKE_DARTERS_AND_WHELPS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Drops from small dragonkin like darters and whelps.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "由飞龙和雏龙之类的小型龙类掉落。",
+		-- TODO: tw = "",
+	},
+});
+local CATACLYSM_MESSED_UP_WITH_THE_DROP_SOURCES_FOR_76148_DESCRIPTION = createLocalizationString({
+	readable = "Cataclysm messed up with the drop sources for Small Venom Sac, and unfortunately for Ho...",
+	constant = "CATACLYSM_MESSED_UP_WITH_THE_DROP_SOURCES_FOR_76148_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Cataclysm messed up with the drop sources for Small Venom Sac, and unfortunately for Horde players the only reliable farming spot is on Bloodmyst Isle.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "大灾变打乱了小毒囊的掉落来源，不幸的是，对部落玩家来说唯一可靠的刷取地点在秘血岛。",
+		-- TODO: tw = "",
+	},
+});
+local DROPS_FROM_BLUEGILL_MURLOCS_IN_WETLANDS_DESCRIPTION = createLocalizationString({
+	readable = "Drops from Bluegill murlocs in Wetlands.",
+	constant = "DROPS_FROM_BLUEGILL_MURLOCS_IN_WETLANDS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Drops from Bluegill murlocs in Wetlands.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "由湿地的蓝鳃鱼人掉落。",
+		-- TODO: tw = "",
+	},
+});
+local DROPS_FROM_TROLLS_RANGING_FROM_LEVEL_TO_DESCRIPTION = createLocalizationString({
+	readable = "Drops from trolls ranging from level 40 to 50.",
+	constant = "DROPS_FROM_TROLLS_RANGING_FROM_LEVEL_TO_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Drops from trolls ranging from level 40 to 50.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "由等级 40 到 50 的巨魔掉落。",
+		-- TODO: tw = "",
+	},
+});
+local CATACLYSM_MESSED_UP_WITH_THE_DROP_SOURCES_FOR_BB091_DESCRIPTION = createLocalizationString({
+	readable = "Cataclysm messed up with the drop sources for Wildvine. Supposed to drop from trolls in...",
+	constant = "CATACLYSM_MESSED_UP_WITH_THE_DROP_SOURCES_FOR_BB091_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Cataclysm messed up with the drop sources for Wildvine. Supposed to drop from trolls in Hinterlands and Stranglethorn, farming Purple Lotus with herbalism is the most reliable source.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "大灾变打乱了野葡萄藤的掉落来源。原本应由辛特兰和荆棘谷的巨魔掉落，而通过草药学采集紫莲花是最可靠的来源。",
+		-- TODO: tw = "",
+	},
+});
+
 root(ROOTS.WorldDrops, expansion(EXPANSION.CLASSIC, {
 	filter(CLOAKS, {
 		i(9938),	-- Abjurer's Cloak
@@ -228,7 +2019,7 @@ root(ROOTS.WorldDrops, expansion(EXPANSION.CLASSIC, {
 		i(9745),	-- Simple Cape
 		i(22782, {	-- Sin'dorei Cloak of Warding
 			-- #if AFTER 6.0.1
-			description = "Dropped from Big Crate of Salvage during Warlords of Draenor.",
+			description = [[~L.DROPPED_FROM_BIG_CRATE_OF_SALVAGE_DURING_WARLORDS_DESCRIPTION]],
 			-- #endif
 			timeline = { CREATED_4_0_1, ADDED_6_0_2, REMOVED_7_0_3 },
 		}),
@@ -1395,7 +3186,7 @@ root(ROOTS.WorldDrops, expansion(EXPANSION.CLASSIC, {
 		i(15128),	-- Robust Tunic
 		i(5968, {	-- Rugged Boots
 			-- #if AFTER 6.0.1
-			description = "Dropped from Big Crate of Salvage during Warlords of Draenor.",
+			description = [[~L.DROPPED_FROM_BIG_CRATE_OF_SALVAGE_DURING_WARLORDS_DESCRIPTION]],
 			-- #endif
 			timeline = { CREATED_1_12_1, ADDED_6_0_2, REMOVED_7_0_3 },
 		}),
@@ -1665,7 +3456,7 @@ root(ROOTS.WorldDrops, expansion(EXPANSION.CLASSIC, {
 		i(2989),	-- Burnished Tunic
 		i(54784, {	-- Burnished Tunic
 			-- #if AFTER 6.0.1
-			description = "Dropped from Big Crate of Salvage during Warlords of Draenor.",
+			description = [[~L.DROPPED_FROM_BIG_CRATE_OF_SALVAGE_DURING_WARLORDS_DESCRIPTION]],
 			-- #endif
 			timeline = { CREATED_4_0_1, ADDED_6_0_2, REMOVED_7_0_3 },
 		}),
@@ -1735,7 +3526,7 @@ root(ROOTS.WorldDrops, expansion(EXPANSION.CLASSIC, {
 		i(13123),	-- Dreamwalker Armor
 		i(2016, {	-- Dusty Chain Armor
 			-- #if AFTER 6.0.1
-			description = "Dropped from Big Crate of Salvage during Warlords of Draenor.",
+			description = [[~L.DROPPED_FROM_BIG_CRATE_OF_SALVAGE_DURING_WARLORDS_DESCRIPTION]],
 			-- #endif
 			timeline = { CREATED_1_12_1, ADDED_6_0_2, REMOVED_7_0_3 },
 		}),
@@ -1814,7 +3605,7 @@ root(ROOTS.WorldDrops, expansion(EXPANSION.CLASSIC, {
 		i(15628),	-- Gryphon Mail Pauldrons
 		i(2273, {	-- Guerrilla Armor
 			-- #if AFTER 6.0.1
-			description = "Dropped from Big Crate of Salvage during Warlords of Draenor.",
+			description = [[~L.DROPPED_FROM_BIG_CRATE_OF_SALVAGE_DURING_WARLORDS_DESCRIPTION]],
 			-- #endif
 			timeline = { CREATED_1_12_1, ADDED_6_0_2, REMOVED_7_0_3 },
 		}),
@@ -2038,7 +3829,7 @@ root(ROOTS.WorldDrops, expansion(EXPANSION.CLASSIC, {
 		i(14788),	-- Protector Armguards
 		i(14789, {	-- Protector Breastplate
 			-- #if AFTER 9.2.0
-			description = "Is currently bugged and cannot be sold to vendor.",
+			description = IS_CURRENTLY_BUGGED_AND_CANNOT_BE_SOLD_TO_DESCRIPTION,
 			-- #endif
 		}),
 		i(14792),	-- Protector Gauntlets
@@ -3178,7 +4969,7 @@ root(ROOTS.WorldDrops, expansion(EXPANSION.CLASSIC, {
 		i(12034),	-- Marble Necklace
 		i(5004, {	-- Mark of the Kirin Tor
 			-- #if AFTER 6.0.1
-			description = "Dropped from Crate of Salvage during Warlords of Draenor.",
+			description = DROPPED_FROM_CRATE_OF_SALVAGE_DURING_WARLORDS_OF_DESCRIPTION,
 			-- #endif
 			timeline = { CREATED_1_11_1, ADDED_6_0_2, REMOVED_7_0_3 },
 		}),
@@ -3291,7 +5082,7 @@ root(ROOTS.WorldDrops, expansion(EXPANSION.CLASSIC, {
 		i(7734),	-- Six Demon Bag
 		i(14557, {	-- The Lion Horn of Stormwind
 			-- #if WOD
-			description = "Drops from Big Crate of Salvage.",
+			description = DROPS_FROM_BIG_CRATE_OF_SALVAGE_DESCRIPTION,
 			-- #endif
 			timeline = { REMOVED_7_0_3 },
 		}),
@@ -3400,12 +5191,12 @@ root(ROOTS.WorldDrops, expansion(EXPANSION.CLASSIC, {
 		-- #endif
 		-- #if AFTER 9.1.0
 		i(3670, {	-- Large Slimy Bone
-			description = "Drops from Slimes in Classic zones.",
+			description = DROPS_FROM_SLIMES_IN_CLASSIC_ZONES_DESCRIPTION,
 		}),
 		-- #endif
 		i(11733, {	-- Libram of Constitution
 			-- #if AFTER CATA
-			description = "This item is now completely worthless.",
+			description = THIS_ITEM_IS_NOW_COMPLETELY_WORTHLESS_DESCRIPTION,
 			-- #endif
 		}),
 		-- #if BEFORE 5.0.4
@@ -3415,30 +5206,30 @@ root(ROOTS.WorldDrops, expansion(EXPANSION.CLASSIC, {
 		-- #endif
 		i(11736, {	-- Libram of Resilience
 			-- #if AFTER CATA
-			description = "This item is now completely worthless.",
+			description = THIS_ITEM_IS_NOW_COMPLETELY_WORTHLESS_DESCRIPTION,
 			-- #endif
 		}),
 		i(11732, {	-- Libram of Rumination
 			-- #if AFTER CATA
-			description = "This item is now completely worthless.",
+			description = THIS_ITEM_IS_NOW_COMPLETELY_WORTHLESS_DESCRIPTION,
 			-- #endif
 		}),
 		i(11734, {	-- Libram of Tenacity
 			-- #if AFTER CATA
-			description = "This item is now completely worthless.",
+			description = THIS_ITEM_IS_NOW_COMPLETELY_WORTHLESS_DESCRIPTION,
 			-- #endif
 		}),
 		i(11737, {	-- Libram of Voracity
 			-- #if AFTER CATA
-			description = "This item is now completely worthless.",
+			description = THIS_ITEM_IS_NOW_COMPLETELY_WORTHLESS_DESCRIPTION,
 			-- #endif
 		}),
 		-- #if AFTER 9.1.0
 		i(3300, {	-- Rabbit's Foot
-			description = "Drops from wolves or dogs in vanilla zones.",
+			description = DROPS_FROM_WOLVES_OR_DOGS_IN_VANILLA_ZONES_DESCRIPTION,
 		}),
 		i(11406, {	-- Rotting Bear Carcass
-			description = "Drops from bears in vanilla zones and the dungeon Old Hillsbrad Foothills.",
+			description = DROPS_FROM_BEARS_IN_VANILLA_ZONES_AND_THE_DESCRIPTION,
 		}),
 		-- #endif
 		-- #if BEFORE 5.0.4
@@ -3541,7 +5332,7 @@ root(ROOTS.WorldDrops, expansion(EXPANSION.CLASSIC, {
 			-- #if AFTER 4.0.3
 			i(9294, {	-- Recipe: Wildvine Potion (RECIPE!)
 				-- #if AFTER 10.1.7
-				description = "Can drop from any troll in zones such as Arathi Highlands, Dun Morogh, Stranglethorn, Silithus, The Hinterlands & Zul Gurub. Inside Zul Gurub is a great spot.",
+				description = CAN_DROP_FROM_ANY_TROLL_IN_ZONES_SUCH_DESCRIPTION,
 				maps = { ARATHI_HIGHLANDS, DUN_MOROGH, NORTHERN_STRANGLETHORN, SILITHUS, THE_CAPE_OF_STRANGLETHORN, THE_HINTERLANDS, ZULGURUB },
 				-- #endif
 				timeline = { REMOVED_4_0_1, ADDED_10_1_7 },	-- ATT Discord 05.09.2023
@@ -3941,7 +5732,7 @@ root(ROOTS.WorldDrops, expansion(EXPANSION.CLASSIC, {
 				6011,	-- Felguard Sentry
 			},
 			-- #endif
-			description = "Felcloth drops uncommonly from given satyrs and creatures of the Burning Legion within the given zones.",
+			description = FELCLOTH_DROPS_UNCOMMONLY_FROM_GIVEN_SATYRS_AND_CREATURES_DESCRIPTION,
 			maps = {
 				DIRE_MAUL_WARPWOOD_QUARTER,
 				-- #if BEFORE CATA
@@ -4059,11 +5850,10 @@ root(ROOTS.WorldDrops, expansion(EXPANSION.CLASSIC, {
 		}),
 		-- Silk:
 		i(14227, {	-- Ironweb Spider Silk
-			description =
 				-- #if AFTER CATA
-				"Drops from spiders in Lower Blackrock Spire.",
+				description = DROPS_FROM_SPIDERS_IN_LOWER_BLACKROCK_SPIRE_DESCRIPTION,
 				-- #else
-				"Drops from spiders in the level bracket 45-60.",
+				description = [[~L.DROPS_FROM_SPIDERS_IN_THE_LEVEL_BRACKET_DESCRIPTION]],
 				-- #endif
 			crs = {
 				-- #if AFTER CATA
@@ -4103,7 +5893,7 @@ root(ROOTS.WorldDrops, expansion(EXPANSION.CLASSIC, {
 				5857,	-- Searing Lava Spider
 				1822,	-- Venom Mist Lurker
 			},
-			description = "Drops from spiders in higher level vanilla zones.",
+			description = DROPS_FROM_SPIDERS_IN_HIGHER_LEVEL_VANILLA_ZONES_DESCRIPTION,
 			-- #else
 			crs = {
 				1821,	-- Carrion Lurker
@@ -4112,17 +5902,16 @@ root(ROOTS.WorldDrops, expansion(EXPANSION.CLASSIC, {
 				5857,	-- Searing Lava Spider
 				1822,	-- Venom Mist Lurker
 			},
-			description = "Drops from spiders in the level bracket 45-60.",
+			description = [[~L.DROPS_FROM_SPIDERS_IN_THE_LEVEL_BRACKET_DESCRIPTION]],
 			-- #endif
 		}),
 		i(3182, {	-- Spider's Silk
-			description =
 				-- #if AFTER BFA
-				"Drops from spiders in previously lower intermediate level vanilla zones, and are most abundant in Ashenvale. Spiders often share a spawn with other beasts, so kill the bear or whatever if you cannot find spiders.",
+				description = DROPS_FROM_SPIDERS_IN_PREVIOUSLY_LOWER_INTERMEDIATE_LEVEL_DESCRIPTION,
 				-- #elseif AFTER 4.0.3
-				"Drops from spiders in lower intermediate level vanilla zones, and are most abundant in Ashenvale. Spiders often share a spawn with other beasts, so kill the bear or whatever if you cannot find spiders.",
+				description = DROPS_FROM_SPIDERS_IN_LOWER_INTERMEDIATE_LEVEL_VANILLA_DESCRIPTION,
 				-- #else
-				"Drops from spiders in the level bracket 16-36, and are most abundant in Ashenvale. Spiders often share a spawn with other beasts, so kill the bear or whatever if you cannot find spiders.",
+				description = [[~L.DROPS_FROM_SPIDERS_IN_THE_LEVEL_BRACKET_AND_DESCRIPTION]],
 				-- #endif
 			maps = { ASHENVALE, },
 			crs = {
@@ -4237,7 +6026,7 @@ root(ROOTS.WorldDrops, expansion(EXPANSION.CLASSIC, {
 				-- #endif
 			},
 			-- #if AFTER 4.0.3
-			description = "Silithus is the best place to farm these in terms of mob density and drop rate.",
+			description = SILITHUS_IS_THE_BEST_PLACE_TO_FARM_THESE_DESCRIPTION,
 			-- #endif
 		}),
 		i(7082, {	-- Essence of Air
@@ -4265,7 +6054,7 @@ root(ROOTS.WorldDrops, expansion(EXPANSION.CLASSIC, {
 				-- #endif
 			},
 			-- #if AFTER TBC
-			description = "If there is competition about spawns in Silithus, Nagrand is the second best option where air elementals can be found almost everywhere.",
+			description = IF_THERE_IS_COMPETITION_ABOUT_SPAWNS_IN_SILITHUS_DESCRIPTION,
 			maps = { NAGRAND },
 			-- #endif
 		}),
@@ -4578,11 +6367,10 @@ root(ROOTS.WorldDrops, expansion(EXPANSION.CLASSIC, {
 				12377,	-- Wailing Spectre
 			},
 			-- #endif
-			description =
 				-- #if AFTER 4.0.3
-				"Open world sources have been heavily nerfed, and this reagent will only reliably drop from Undead creatures in the given instances.",
+				description = OPEN_WORLD_SOURCES_HAVE_BEEN_HEAVILY_NERFED_AND_DESCRIPTION,
 				-- #else
-				"Drops from Undead creatures in the given zones.",
+				description = [[~L.DROPS_FROM_UNDEAD_CREATURES_IN_THE_GIVEN_ZONES_DESCRIPTION]],
 				-- #endif
 			maps = {
 				-- #if BEFORE 4.0.3
@@ -4597,11 +6385,10 @@ root(ROOTS.WorldDrops, expansion(EXPANSION.CLASSIC, {
 			},
 		}),
 		i(12808, {	-- Essence of Undeath
-			description =
 				-- #if AFTER 4.0.3
-				"Drops from Undead creatures in the given zones.",
+				description = [[~L.DROPS_FROM_UNDEAD_CREATURES_IN_THE_GIVEN_ZONES_DESCRIPTION]],
 				-- #else
-				"Drops from Undead creatures in the given instances.",
+				description = [[~L.DROPS_FROM_UNDEAD_CREATURES_IN_THE_GIVEN_INSTANCES_DESCRIPTION]],
 				-- #endif
 			-- #if AFTER 4.0.3
 			coord = { 53.0, 42.0, WINTERSPRING },	-- Lake Kel'Theril
@@ -4763,13 +6550,12 @@ root(ROOTS.WorldDrops, expansion(EXPANSION.CLASSIC, {
 				TANARIS,
 				THE_HINTERLANDS,
 			},
-			description =
 				-- #if AFTER BFA
-				"Drops commonly from humanoid- and beast sea creatures like naga, giants and turtles in the listed zones.",
+				description = DROPS_COMMONLY_FROM_HUMANOID_AND_BEAST_SEA_CREATURES_25A8E_DESCRIPTION,
 				-- #elseif AFTER 4.0.3
-				"Drops commonly from humanoid- and beast sea creatures like naga, giants and turtles in the level bracket 30-60.",
+				description = DROPS_COMMONLY_FROM_HUMANOID_AND_BEAST_SEA_CREATURES_02BF8_DESCRIPTION,
 				-- #else
-				"Drops commonly from humanoid- and beast sea creatures like naga, giants and turtles in the level bracket 40-60.",
+				description = [[~L.DROPS_COMMONLY_FROM_HUMANOID_AND_BEAST_SEA_CREATURES_DESCRIPTION]],
 				-- #endif
 			groups = {
 				i(7974),	-- Zesty Clam Meat
@@ -4820,13 +6606,12 @@ root(ROOTS.WorldDrops, expansion(EXPANSION.CLASSIC, {
 				GHOSTLANDS,
 				-- #endif
 			},
-			description =
 				-- #if AFTER BFA
-				"Drops commonly from humanoid- and beast sea creatures like naga, giants and turtles in the listed zones.",
+				description = DROPS_COMMONLY_FROM_HUMANOID_AND_BEAST_SEA_CREATURES_25A8E_DESCRIPTION,
 				-- #elseif AFTER 4.0.3
-				"Drops commonly from humanoid- and beast sea creatures like naga, giants and turtles in the level bracket 1-20.",
+				description = DROPS_COMMONLY_FROM_HUMANOID_AND_BEAST_SEA_CREATURES_96735_DESCRIPTION,
 				-- #else
-				"Drops commonly from humanoid- and beast sea creatures like naga, giants and turtles in the level bracket 10-20.",
+				description = [[~L.DROPS_COMMONLY_FROM_HUMANOID_AND_BEAST_SEA_CREATURES_8AA21_DESCRIPTION]],
 				-- #endif
 			groups = {
 				i(5503),	-- Clam Meat
@@ -4844,11 +6629,10 @@ root(ROOTS.WorldDrops, expansion(EXPANSION.CLASSIC, {
 				HILLSBRAD_FOOTHILLS,
 				WETLANDS,
 			},
-			description =
 				-- #if AFTER BFA
-				"Drops commonly from humanoid- and beast sea creatures like naga, giants and turtles in the listed zones.",
+				description = DROPS_COMMONLY_FROM_HUMANOID_AND_BEAST_SEA_CREATURES_25A8E_DESCRIPTION,
 				-- #else
-				"Drops commonly from humanoid- and beast sea creatures like naga, giants and turtles in the level bracket 20-30.",
+				description = [[~L.DROPS_COMMONLY_FROM_HUMANOID_AND_BEAST_SEA_CREATURES_5BAAB_DESCRIPTION]],
 				-- #endif
 			groups = {
 				i(5500),	-- Iridescent Pearl
@@ -4868,13 +6652,12 @@ root(ROOTS.WorldDrops, expansion(EXPANSION.CLASSIC, {
 				8956,	-- Angerclaw Bear
 				8958,	-- Angerclaw Mauler
 			},
-			description =
 				-- #if AFTER BFA
-				"Drops from bears in previously highlevel vanilla zones like Angerclaw bears in Felwood.",
+				description = DROPS_FROM_BEARS_IN_PREVIOUSLY_HIGHLEVEL_VANILLA_ZONES_DESCRIPTION,
 				-- #elseif AFTER 4.0.3
-				"Drops from bears in highlevel vanilla zones like Angerclaw bears in Felwood.",
+				description = DROPS_FROM_BEARS_IN_HIGHLEVEL_VANILLA_ZONES_LIKE_DESCRIPTION,
 				-- #else
-				"Drops from bears in the level bracket 45-60 like Angerclaw bears in Felwood.",
+				description = DROPS_FROM_BEARS_IN_THE_LEVEL_BRACKET_LIKE_F6F36_DESCRIPTION,
 				-- #endif
 			timeline = { ADDED_2_4_0 },
 		}),
@@ -4900,13 +6683,12 @@ root(ROOTS.WorldDrops, expansion(EXPANSION.CLASSIC, {
 				44638,	-- Hill Grizzly
 				-- #endif
 			},
-			description =
 				-- #if AFTER BFA
-				"Drops from bears in previously lower level vanilla zones like bears in Loch Modan.",
+				description = DROPS_FROM_BEARS_IN_PREVIOUSLY_LOWER_LEVEL_VANILLA_DESCRIPTION,
 				-- #elseif AFTER 4.0.3
-				"Drops from bears in lower level vanilla zones like bears in Loch Modan.",
+				description = DROPS_FROM_BEARS_IN_LOWER_LEVEL_VANILLA_ZONES_DESCRIPTION,
 				-- #else
-				"Drops from bears in the level bracket 10-20 like Black Bears in Loch Modan.",
+				description = [[~L.DROPS_FROM_BEARS_IN_THE_LEVEL_BRACKET_LIKE_DESCRIPTION]],
 				-- #endif
 		}),
 		i(3730, {	-- Big Bear Meat
@@ -4920,13 +6702,12 @@ root(ROOTS.WorldDrops, expansion(EXPANSION.CLASSIC, {
 				-- #endif
 				3810,	-- Elder Ashenvale Bear
 			},
-			description =
 				-- #if AFTER BFA
-				"Drops from bears in previously lower intermediate level vanilla zones like Elder bears in Ashenvale.",
+				description = DROPS_FROM_BEARS_IN_PREVIOUSLY_LOWER_INTERMEDIATE_LEVEL_DESCRIPTION,
 				-- #elseif AFTER 4.0.3
-				"Drops from bears in lower intermediate level vanilla zones like Elder bears in Ashenvale.",
+				description = DROPS_FROM_BEARS_IN_LOWER_INTERMEDIATE_LEVEL_VANILLA_DESCRIPTION,
 				-- #else
-				"Drops from bears in the level bracket 20-30 like bears in Ashenvale.",
+				description = [[~L.DROPS_FROM_BEARS_IN_THE_LEVEL_BRACKET_LIKE_8BA19_DESCRIPTION]],
 				-- #endif
 		}),
 		i(2677, {	-- Boar Ribs
@@ -4937,13 +6718,12 @@ root(ROOTS.WorldDrops, expansion(EXPANSION.CLASSIC, {
 				157,	-- Goretusk
 				454,	-- Young Goretusk
 			},
-			description =
 				-- #if AFTER BFA
-				"Drops from boars in previously lower level vanilla zones like Goretusks in Westfall.",
+				description = DROPS_FROM_BOARS_IN_PREVIOUSLY_LOWER_LEVEL_VANILLA_DESCRIPTION,
 				-- #elseif AFTER 4.0.3
-				"Drops from boars in lower level vanilla zones like Goretusks in Westfall.",
+				description = DROPS_FROM_BOARS_IN_LOWER_LEVEL_VANILLA_ZONES_DESCRIPTION,
 				-- #else
-				"Drops from boars in the level bracket 10-20 like Goretusks in Westfall.",
+				description = [[~L.DROPS_FROM_BOARS_IN_THE_LEVEL_BRACKET_LIKE_DESCRIPTION]],
 				-- #endif
 		}),
 		i(3404, {	-- Buzzard Wing
@@ -4958,13 +6738,12 @@ root(ROOTS.WorldDrops, expansion(EXPANSION.CLASSIC, {
 				-- #endif
 				5430,	-- Searing Roc
 			},
-			description =
 				-- #if AFTER BFA
-				"Drops from carrion birds in previously higher intermediate to highlevel vanilla zones like Rocs in Tanaris. The rocs can be found around the big skeleton rib cages.",
+				description = DROPS_FROM_CARRION_BIRDS_IN_PREVIOUSLY_HIGHER_INTERMEDIATE_DESCRIPTION,
 				-- #elseif AFTER 4.0.3
-				"Drops from carrion birds in higher intermediate to highlevel vanilla zones like Rocs in Tanaris. The rocs can be found around the big skeleton rib cages.",
+				description = DROPS_FROM_CARRION_BIRDS_IN_HIGHER_INTERMEDIATE_TO_DESCRIPTION,
 				-- #else
-				"Drops from carrion birds in the level bracket 30-60 like Rocs in Tanaris. The rocs can be found around the big skeleton rib cages.",
+				description = [[~L.DROPS_FROM_CARRION_BIRDS_IN_THE_LEVEL_BRACKET_DESCRIPTION]],
 				-- #endif
 		}),
 		i(769, {	-- Chunk of Boar Meat
@@ -5015,13 +6794,12 @@ root(ROOTS.WorldDrops, expansion(EXPANSION.CLASSIC, {
 				42859,	-- Wild Mature Swine
 				-- #endif
 			},
-			description =
 				-- #if AFTER BFA
-				"Drops from boars in previously entry- and low level vanilla zones like Goretusks in Westfall.",
+				description = DROPS_FROM_BOARS_IN_PREVIOUSLY_ENTRY_AND_LOW_DESCRIPTION,
 				-- #elseif AFTER 4.0.3
-				"Drops from boars in entry- and low level vanilla zones like Goretusks in Westfall.",
+				description = DROPS_FROM_BOARS_IN_ENTRY_AND_LOW_LEVEL_DESCRIPTION,
 				-- #else
-				"Drops from boars in the level bracket 5-20 like Goretusks in Westfall.",
+				description = [[~L.DROPS_FROM_BOARS_IN_THE_LEVEL_BRACKET_LIKE_C1718_DESCRIPTION]],
 				-- #endif
 		}),
 		-- i(5503),	-- Clam Meat > Properly sourced under Giant Clam listed above.
@@ -5033,13 +6811,12 @@ root(ROOTS.WorldDrops, expansion(EXPANSION.CLASSIC, {
 				-- #endif
 				WESTFALL,
 			},
-			description =
 				-- #if AFTER BFA
-				"Drops from crawlers in previously lower level vanilla zones like crawlers throughout the shoreline in Ashenvale and Westfall.",
+				description = DROPS_FROM_CRAWLERS_IN_PREVIOUSLY_LOWER_LEVEL_VANILLA_DESCRIPTION,
 				-- #elseif AFTER 4.0.3
-				"Drops from crawlers in lower level vanilla zones like crawlers throughout the shoreline in Ashenvale and Westfall.",
+				description = DROPS_FROM_CRAWLERS_IN_LOWER_LEVEL_VANILLA_ZONES_DESCRIPTION,
 				-- #else
-				"Drops from crawlers in the level bracket 10-20 like crawlers throughout the shoreline in Ashenvale, Darskshore and Westfall.",
+				description = [[~L.DROPS_FROM_CRAWLERS_IN_THE_LEVEL_BRACKET_LIKE_DESCRIPTION]],
 				-- #endif
 		}),
 		i(2674, {	-- Crawler Meat
@@ -5050,13 +6827,12 @@ root(ROOTS.WorldDrops, expansion(EXPANSION.CLASSIC, {
 				-- #endif
 				WESTFALL,
 			},
-			description =
 				-- #if AFTER BFA
-				"Drops from crawlers in previously lower level vanilla zones like crawlers throughout the shoreline in Ashenvale and Westfall.",
+				description = DROPS_FROM_CRAWLERS_IN_PREVIOUSLY_LOWER_LEVEL_VANILLA_DESCRIPTION,
 				-- #elseif AFTER 4.0.3
-				"Drops from crawlers in lower level vanilla zones like crawlers throughout the shoreline in Ashenvale and Westfall.",
+				description = DROPS_FROM_CRAWLERS_IN_LOWER_LEVEL_VANILLA_ZONES_DESCRIPTION,
 				-- #else
-				"Drops from crawlers in the level bracket 10-20 like crawlers throughout the shoreline in Ashenvale, Darskshore and Westfall.",
+				description = [[~L.DROPS_FROM_CRAWLERS_IN_THE_LEVEL_BRACKET_LIKE_DESCRIPTION]],
 				-- #endif
 		}),
 		-- #if BEFORE CATA
@@ -5105,13 +6881,12 @@ root(ROOTS.WorldDrops, expansion(EXPANSION.CLASSIC, {
 		i(2924, {	-- Crocolisk Meat
 			coord = { 54.3, 57.8, LOCH_MODAN },	-- The Loch (southern isle)
 			cr = 1693,	-- Loch Crocolisk
-			description =
 				-- #if AFTER BFA
-				"Drops from crocolisks in previously lower level vanilla zones like crocolisks in Loch Modan.",
+				description = DROPS_FROM_CROCOLISKS_IN_PREVIOUSLY_LOWER_LEVEL_VANILLA_DESCRIPTION,
 				-- #elseif AFTER 4.0.3
-				"Drops from crocolisks in lower level vanilla zones like crocolisks in Loch Modan.",
+				description = DROPS_FROM_CROCOLISKS_IN_LOWER_LEVEL_VANILLA_ZONES_DESCRIPTION,
 				-- #else
-				"Drops from crocolisks in the level bracket 10-20 like crocolisks in Loch Modan.",
+				description = [[~L.DROPS_FROM_CROCOLISKS_IN_THE_LEVEL_BRACKET_LIKE_DESCRIPTION]],
 				-- #endif
 		}),
 		i(22644, {	-- Crunchy Spider Leg
@@ -5124,13 +6899,12 @@ root(ROOTS.WorldDrops, expansion(EXPANSION.CLASSIC, {
 				930,	-- Black Widow Hatchling
 				217,	-- Venom Web Spider
 			},
-			description =
 				-- #if AFTER BFA
-				"Drops from spiders in previously lower intermediate level vanilla zones like spiders in Duskwood.",
+				description = DROPS_FROM_SPIDERS_IN_PREVIOUSLY_LOWER_INTERMEDIATE_LEVEL_71F1A_DESCRIPTION,
 				-- #elseif AFTER 4.0.3
-				"Drops from spiders in lower intermediate level vanilla zones like spiders in Duskwood.",
+				description = DROPS_FROM_SPIDERS_IN_LOWER_INTERMEDIATE_LEVEL_VANILLA_2E90E_DESCRIPTION,
 				-- #else
-				"Drops from spiders in the level bracket 10-35 like spiders in Duskwood.",
+				description = DROPS_FROM_SPIDERS_IN_THE_LEVEL_BRACKET_LIKE_F3A08_DESCRIPTION,
 				-- #endif
 			timeline = { ADDED_2_0_1 },
 		}),
@@ -5146,13 +6920,12 @@ root(ROOTS.WorldDrops, expansion(EXPANSION.CLASSIC, {
 				-- #endif
 				5430,	-- Searing Roc
 			},
-			description =
 				-- #if AFTER BFA
-				"Drops from birds and owlbeasts in previously higher intermediate to highlevel vanilla zones like Rocs in Tanaris. The rocs can be found around the big skeleton rib cages.",
+				description = DROPS_FROM_BIRDS_AND_OWLBEASTS_IN_PREVIOUSLY_HIGHER_DESCRIPTION,
 				-- #elseif AFTER 4.0.3
-				"Drops from birds and owlbeasts in higher intermediate to highlevel vanilla zones like Rocs in Tanaris. The rocs can be found around the big skeleton rib cages.",
+				description = DROPS_FROM_BIRDS_AND_OWLBEASTS_IN_HIGHER_INTERMEDIATE_DESCRIPTION,
 				-- #else
-				"Drops from birds and owlbeasts in the level bracket 40-60 like Rocs in Tanaris. The rocs can be found around the big skeleton rib cages.",
+				description = [[~L.DROPS_FROM_BIRDS_AND_OWLBEASTS_IN_THE_LEVEL_DESCRIPTION]],
 				-- #endif
 		}),
 		i(2251, {	-- Gooey Spider Leg
@@ -5165,13 +6938,12 @@ root(ROOTS.WorldDrops, expansion(EXPANSION.CLASSIC, {
 				930,	-- Black Widow Hatchling
 				217,	-- Venom Web Spider
 			},
-			description =
 				-- #if AFTER BFA
-				"Drops from spiders in previously intermediate level vanilla zones like spiders in Duskwood.",
+				description = DROPS_FROM_SPIDERS_IN_PREVIOUSLY_INTERMEDIATE_LEVEL_VANILLA_DESCRIPTION,
 				-- #elseif AFTER 4.0.3
-				"Drops from spiders in the intermediate level vanilla zones like spiders in Duskwood.",
+				description = DROPS_FROM_SPIDERS_IN_THE_INTERMEDIATE_LEVEL_VANILLA_DESCRIPTION,
 				-- #else
-				"Drops from spiders in the level bracket 15-40 like spiders in Duskwood.",
+				description = [[~L.DROPS_FROM_SPIDERS_IN_THE_LEVEL_BRACKET_LIKE_DESCRIPTION]],
 				-- #endif
 		}),
 		i(723, {	-- Goretusk Liver
@@ -5191,13 +6963,12 @@ root(ROOTS.WorldDrops, expansion(EXPANSION.CLASSIC, {
 				157,	-- Goretusk
 				454,	-- Young Goretusk
 			},
-			description =
 				-- #if AFTER BFA
-				"Drops from boars in previously lower level vanilla zones like Goretusks in Westfall.",
+				description = DROPS_FROM_BOARS_IN_PREVIOUSLY_LOWER_LEVEL_VANILLA_DESCRIPTION,
 				-- #elseif AFTER 4.0.3
-				"Drops from boars in lower level vanilla zones like Goretusks in Westfall.",
+				description = DROPS_FROM_BOARS_IN_LOWER_LEVEL_VANILLA_ZONES_DESCRIPTION,
 				-- #else
-				"Drops from boars in the level bracket 10-20 like Goretusks in Westfall.",
+				description = [[~L.DROPS_FROM_BOARS_IN_THE_LEVEL_BRACKET_LIKE_DESCRIPTION]],
 				-- #endif
 		}),
 		i(12204, {	-- Heavy Kodo Meat
@@ -5209,11 +6980,10 @@ root(ROOTS.WorldDrops, expansion(EXPANSION.CLASSIC, {
 				4702,	-- Ancient Kodo
 				4701,	-- Dying Kodo
 			},
-			description =
 				-- #if AFTER 4.0.3
-				"Drops from kodos in Desolace as well as other vanilla zones.",
+				description = DROPS_FROM_KODOS_IN_DESOLACE_AS_WELL_AS_DESCRIPTION,
 				-- #else
-				"Drops from kodos in Desolace.",
+				description = [[~L.DROPS_FROM_KODOS_IN_DESOLACE_DESCRIPTION]],
 				-- #endif
 		}),
 		i(5467, {	-- Kodo Meat
@@ -5235,11 +7005,10 @@ root(ROOTS.WorldDrops, expansion(EXPANSION.CLASSIC, {
 				3237,	-- Wooly Kodo
 				-- #endif
 			},
-			description =
 				-- #if AFTER 4.0.3
-				"Most viably obtained from kodos in Mulgore.",
+				description = MOST_VIABLY_OBTAINED_FROM_KODOS_IN_MULGORE_DESCRIPTION,
 				-- #else
-				"Drops from kodos in Mulgore and southern Barrens.",
+				description = [[~L.DROPS_FROM_KODOS_IN_MULGORE_AND_SOUTHERN_BARRENS_DESCRIPTION]],
 				-- #endif
 		}),
 		i(1015, {	-- Lean Wolf Flank
@@ -5254,13 +7023,12 @@ root(ROOTS.WorldDrops, expansion(EXPANSION.CLASSIC, {
 				213,	-- Starving Dire Wolf
 				-- #endif
 			},
-			description =
 				-- #if AFTER BFA
-				"Drops from wolves in previously lower intermediate level vanilla zones like Dire wolves in Duskwood.",
+				description = DROPS_FROM_WOLVES_IN_PREVIOUSLY_LOWER_INTERMEDIATE_LEVEL_DESCRIPTION,
 				-- #elseif AFTER 4.0.3
-				"Drops from wolves in lower intermediate level vanilla zones like Dire wolves in Duskwood.",
+				description = DROPS_FROM_WOLVES_IN_LOWER_INTERMEDIATE_LEVEL_VANILLA_DESCRIPTION,
 				-- #else
-				"Drops from wolves in the level bracket 15-30 like Dire wolves in Duskwood.",
+				description = [[~L.DROPS_FROM_WOLVES_IN_THE_LEVEL_BRACKET_LIKE_DESCRIPTION]],
 				-- #endif
 		}),
 		i(3731, {	-- Lion Meat
@@ -5279,13 +7047,12 @@ root(ROOTS.WorldDrops, expansion(EXPANSION.CLASSIC, {
 				2384,	-- Starving Mountain Lion
 				-- #endif
 			},
-			description =
 				-- #if AFTER BFA
-				"Drops from lions in previously lower intermediate level vanilla zones like lions in Hillsbrad Foothills.",
+				description = DROPS_FROM_LIONS_IN_PREVIOUSLY_LOWER_INTERMEDIATE_LEVEL_DESCRIPTION,
 				-- #elseif AFTER 4.0.3
-				"Drops from lions in lower intermediate level vanilla zones like lions in Hillsbrad Foothills.",
+				description = DROPS_FROM_LIONS_IN_LOWER_INTERMEDIATE_LEVEL_VANILLA_DESCRIPTION,
 				-- #else
-				"Drops from lions in the level bracket 15-35 like lions in Hillsbrad Foothills and Alterac Mountains.",
+				description = [[~L.DROPS_FROM_LIONS_IN_THE_LEVEL_BRACKET_LIKE_DESCRIPTION]],
 				-- #endif
 		}),
 		i(27668, {	-- Lynx Meat
@@ -5300,7 +7067,7 @@ root(ROOTS.WorldDrops, expansion(EXPANSION.CLASSIC, {
 				15651,	-- Springpaw Stalker
 				16347,	-- Starving Ghostclaw
 			},
-			description = "Only drops from lynxes in Eversong Forest (except Sunstrider Isle) and Ghostlands.",
+			description = ONLY_DROPS_FROM_LYNXES_IN_EVERSONG_FOREST_EXCEPT_DESCRIPTION,
 			timeline = { ADDED_2_0_1 },
 		}),
 		i(12223, {	-- Meaty Bat Wing
@@ -5319,11 +7086,10 @@ root(ROOTS.WorldDrops, expansion(EXPANSION.CLASSIC, {
 				16354,	-- Vampiric Mistbat
 				-- #endif
 			},
-			description =
 				-- #if AFTER TBC
-				"Only drops from bats in Ghostlands and Tirisfal Glades.",
+				description = ONLY_DROPS_FROM_BATS_IN_GHOSTLANDS_AND_TIRISFAL_DESCRIPTION,
 				-- #else
-				"Only drops from bats in Tirisfal Glades.",
+				description = [[~L.ONLY_DROPS_FROM_BATS_IN_TIRISFAL_GLADES_DESCRIPTION]],
 				-- #endif
 		}),
 		i(1468, {	-- Murloc Fin
@@ -5346,13 +7112,12 @@ root(ROOTS.WorldDrops, expansion(EXPANSION.CLASSIC, {
 				42110,	-- Bluegill Puddlejumper
 				-- #endif
 			},
-			description =
 				-- #if AFTER BFA
-				"Drops from murlocs in previously lower intermediate level vanilla zones like Bluegill murlocs in Wetlands.",
+				description = DROPS_FROM_MURLOCS_IN_PREVIOUSLY_LOWER_INTERMEDIATE_LEVEL_DESCRIPTION,
 				-- #elseif AFTER 4.0.3
-				"Drops from murlocs in lower intermediate level vanilla zones like Bluegill murlocs in Wetlands.",
+				description = DROPS_FROM_MURLOCS_IN_LOWER_INTERMEDIATE_LEVEL_VANILLA_DESCRIPTION,
 				-- #else
-				"Drops from murlocs in the level bracket 15-30 like Bluegill murlocs in Wetlands.",
+				description = [[~L.DROPS_FROM_MURLOCS_IN_THE_LEVEL_BRACKET_LIKE_DESCRIPTION]],
 				-- #endif
 		}),
 		i(12037, {	-- Mystery Meat
@@ -5373,13 +7138,12 @@ root(ROOTS.WorldDrops, expansion(EXPANSION.CLASSIC, {
 				-- #endif
 				1152,	-- Snapjaw Crocolisk
 			},
-			description =
 				-- #if AFTER BFA
-				"Drops from a diverse selection of creatures ranging from hyenas to scorpids in previously higher intermediate to highlevel vanilla zones like Crocolisks in Stranglethorn.",
+				description = DROPS_FROM_A_DIVERSE_SELECTION_OF_CREATURES_RANGING_20197_DESCRIPTION,
 				-- #elseif AFTER 4.0.3
-				"Drops from a diverse selection of creatures ranging from hyenas to scorpids in higher intermediate to highlevel vanilla zones like Crocolisks in Stranglethorn.",
+				description = DROPS_FROM_A_DIVERSE_SELECTION_OF_CREATURES_RANGING_E7B88_DESCRIPTION,
 				-- #else
-				"Drops from a diverse selection of creatures ranging from hyenas to scorpids in the level bracket 30-60 like Crocolisks in Stranglethorn.",
+				description = [[~L.DROPS_FROM_A_DIVERSE_SELECTION_OF_CREATURES_RANGING_DESCRIPTION]],
 				-- #endif
 		}),
 		i(3685, {	-- Raptor Egg
@@ -5396,13 +7160,12 @@ root(ROOTS.WorldDrops, expansion(EXPANSION.CLASSIC, {
 				687,	-- Jungle Stalker
 				686,	-- Lashtail Raptor
 			},
-			description =
 				-- #if AFTER BFA
-				"Drops from raptors in previously intermediate level vanilla zones like raptors in Stranglethorn Vale.",
+				description = DROPS_FROM_RAPTORS_IN_PREVIOUSLY_INTERMEDIATE_LEVEL_VANILLA_DESCRIPTION,
 				-- #elseif AFTER 4.0.3
-				"Drops from raptors in intermediate level vanilla zones like raptors in Stranglethorn Vale.",
+				description = DROPS_FROM_RAPTORS_IN_INTERMEDIATE_LEVEL_VANILLA_ZONES_DESCRIPTION,
 				-- #else
-				"Drops from raptors in the level bracket 20-40 like raptors in Stranglethorn Vale.",
+				description = [[~L.DROPS_FROM_RAPTORS_IN_THE_LEVEL_BRACKET_LIKE_DESCRIPTION]],
 				-- #endif
 		}),
 		i(12184, {	-- Raptor Flesh
@@ -5419,13 +7182,12 @@ root(ROOTS.WorldDrops, expansion(EXPANSION.CLASSIC, {
 				687,	-- Jungle Stalker
 				686,	-- Lashtail Raptor
 			},
-			description =
 				-- #if AFTER BFA
-				"Drops from raptors in previously higher intermediate to highlevel vanilla zones like raptors in Stranglethorn Vale.",
+				description = DROPS_FROM_RAPTORS_IN_PREVIOUSLY_HIGHER_INTERMEDIATE_TO_DESCRIPTION,
 				-- #elseif AFTER 4.0.3
-				"Drops from raptors in higher intermediate to highlevel vanilla zones like raptors in Stranglethorn Vale.",
+				description = DROPS_FROM_RAPTORS_IN_HIGHER_INTERMEDIATE_TO_HIGHLEVEL_DESCRIPTION,
 				-- #else
-				"Drops from raptors in the level bracket 30-60 like raptors in Stranglethorn Vale.",
+				description = [[~L.DROPS_FROM_RAPTORS_IN_THE_LEVEL_BRACKET_LIKE_DBD2F_DESCRIPTION]],
 				-- #endif
 		}),
 		i(12203, {	-- Red Wolf Meat
@@ -5437,13 +7199,12 @@ root(ROOTS.WorldDrops, expansion(EXPANSION.CLASSIC, {
 				8960,	-- Felpaw Scavenger
 				8959,	-- Felpaw Wolf
 			},
-			description =
 				-- #if AFTER BFA
-				"Drops from wolves in previously higher intermediate to highlevel vanilla zones like Felpaw wolves in Felwood.",
+				description = DROPS_FROM_WOLVES_IN_PREVIOUSLY_HIGHER_INTERMEDIATE_TO_DESCRIPTION,
 				-- #elseif AFTER 4.0.3
-				"Drops from wolves in higher intermediate to highlevel vanilla zones like Felpaw wolves in Felwood.",
+				description = DROPS_FROM_WOLVES_IN_HIGHER_INTERMEDIATE_TO_HIGHLEVEL_DESCRIPTION,
 				-- #else
-				"Drops from wolves in the level bracket 30-60 like Felpaw wolves in Felwood.",
+				description = [[~L.DROPS_FROM_WOLVES_IN_THE_LEVEL_BRACKET_LIKE_5D4E0_DESCRIPTION]],
 				-- #endif
 		}),
 		i(6889, {	-- Small Egg
@@ -5492,13 +7253,12 @@ root(ROOTS.WorldDrops, expansion(EXPANSION.CLASSIC, {
 				17372,	-- Timberstrider Fledgling
 				-- #endif
 			},
-			description =
 				-- #if AFTER BFA
-				"Drops from birds, owlkin and striders in previously entry- and lower level vanilla zones, which can be found all over Azuremyst Isle and Eversong Woods except Ammen Vale and Sunstrider Isle.",
+				description = DROPS_FROM_BIRDS_OWLKIN_AND_STRIDERS_IN_PREVIOUSLY_DESCRIPTION,
 				-- #elseif AFTER 4.0.3
-				"Drops from birds, owlkin and striders in entry- and lower level vanilla zones, which can be found all over Azuremyst Isle and Eversong Woods except Ammen Vale and Sunstrider Isle.",
+				description = DROPS_FROM_BIRDS_OWLKIN_AND_STRIDERS_IN_ENTRY_71E9B_DESCRIPTION,
 				-- #else
-				"Drops from birds, owlkin and striders in entry- and lower level vanilla zones",
+				description = [[~L.DROPS_FROM_BIRDS_OWLKIN_AND_STRIDERS_IN_ENTRY_DESCRIPTION]],
 				-- #endif
 		}),
 		i(5465, {	-- Small Spider Leg
@@ -5514,13 +7274,12 @@ root(ROOTS.WorldDrops, expansion(EXPANSION.CLASSIC, {
 				2000,	-- Webwood Silkspinner
 				1999,	-- Webwood Venomfang
 			},
-			description =
 				-- #if AFTER BFA
-				"Drops from spiders in previously entry- and lower level vanilla zones like spiders in Silverpine Forest and Teldrassil.",
+				description = DROPS_FROM_SPIDERS_IN_PREVIOUSLY_ENTRY_AND_LOWER_DESCRIPTION,
 				-- #elseif AFTER 4.0.3
-				"Drops from spiders in the entry- and lower level vanilla zones like spiders in Silverpine Forest and Teldrassil.",
+				description = DROPS_FROM_SPIDERS_IN_THE_ENTRY_AND_LOWER_DESCRIPTION,
 				-- #else
-				"Drops from spiders in the level bracket 5-20 like spiders in Silverpine Forest and Teldrassil.",
+				description = [[~L.DROPS_FROM_SPIDERS_IN_THE_LEVEL_BRACKET_LIKE_19DF0_DESCRIPTION]],
 				-- #endif
 		}),
 		i(5468, {	-- Soft Frenzy Flesh
@@ -5550,7 +7309,7 @@ root(ROOTS.WorldDrops, expansion(EXPANSION.CLASSIC, {
 				33311,	-- Darkshore Stag
 				35096,	-- Weakened Mosshoof Stag
 			},
-			description = "Only drops from the given stags. Brown Stags can only be found in phased Gilneas for fresh Worgen characters.",
+			description = ONLY_DROPS_FROM_THE_GIVEN_STAGS_BROWN_STAGS_DESCRIPTION,
 			timeline = { ADDED_4_0_3 },	-- Danny Conkey: At earliest, possibly added in a later patch.
 		}),
 		i(5471, {	-- Stag Meat
@@ -5588,11 +7347,10 @@ root(ROOTS.WorldDrops, expansion(EXPANSION.CLASSIC, {
 				3245,	-- Ornery Plainstrider
 				2172,	-- Strider Clutchmother
 			},
-			description =
 				-- #if AFTER 4.0.3
-				"The only viable source is striders by River Southfury dividing Durotar and Northern Barrens.",
+				description = THE_ONLY_VIABLE_SOURCE_IS_STRIDERS_BY_RIVER_DESCRIPTION,
 				-- #else
-				"Drops from striders in the level bracket 10-20 like Foreststriders throughout Darkshore.",
+				description = [[~L.DROPS_FROM_STRIDERS_IN_THE_LEVEL_BRACKET_LIKE_DESCRIPTION]],
 				-- #endif
 		}),
 		i(2672, {	-- Stringy Wolf Meat
@@ -5609,13 +7367,12 @@ root(ROOTS.WorldDrops, expansion(EXPANSION.CLASSIC, {
 				2960,	-- Prairie Wolf Alpha
 				118,	-- Prowler
 			},
-			description =
 				-- #if AFTER BFA
-				"Drops from wolves in previously entry- and lower level vanilla zones like wolves in Elwynn Forest and Mulgore.",
+				description = DROPS_FROM_WOLVES_IN_PREVIOUSLY_ENTRY_AND_LOWER_DESCRIPTION,
 				-- #elseif AFTER 4.0.3
-				"Drops from wolves in the entry- and lower level vanilla zones like wolves in Elwynn Forest and Mulgore.",
+				description = DROPS_FROM_WOLVES_IN_THE_ENTRY_AND_LOWER_DESCRIPTION,
 				-- #else
-				"Drops from wolves in the level bracket 5-17 like wolves in Elwynn Forest and Mulgore.",
+				description = [[~L.DROPS_FROM_WOLVES_IN_THE_LEVEL_BRACKET_LIKE_02EF9_DESCRIPTION]],
 				-- #endif
 		}),
 		-- i(5504),	-- Tangy Clam Meat > Properly sourced under Giant Clam listed above.
@@ -5628,13 +7385,12 @@ root(ROOTS.WorldDrops, expansion(EXPANSION.CLASSIC, {
 				1088,	-- Monstrous Crawler
 				922,	-- Silt Crawler
 			},
-			description =
 				-- #if AFTER BFA
-				"Drops from crawlers in previously higher intermediate level vanilla zones like Crawlers in Swamp of Sorrows.",
+				description = DROPS_FROM_CRAWLERS_IN_PREVIOUSLY_HIGHER_INTERMEDIATE_LEVEL_DESCRIPTION,
 				-- #elseif AFTER 4.0.3
-				"Drops from crawlers in higher intermediate level vanilla zones like Crawlers in Swamp of Sorrows.",
+				description = DROPS_FROM_CRAWLERS_IN_HIGHER_INTERMEDIATE_LEVEL_VANILLA_DESCRIPTION,
 				-- #else
-				"Drops from crawlers in the level bracket 40-45 like Crawlers in Swamp of Sorrows.",
+				description = [[~L.DROPS_FROM_CRAWLERS_IN_THE_LEVEL_BRACKET_LIKE_1BE16_DESCRIPTION]],
 				-- #endif
 		}),
 		i(3667, {	-- Tender Crocolisk Meat
@@ -5655,13 +7411,12 @@ root(ROOTS.WorldDrops, expansion(EXPANSION.CLASSIC, {
 				-- #endif
 				1152,	-- Snapjaw Crocolisk
 			},
-			description =
 				-- #if AFTER BFA
-				"Drops from crocolisks in previously intermediate level vanilla zones like Crocolisks in Stranglethorn.",
+				description = DROPS_FROM_CROCOLISKS_IN_PREVIOUSLY_INTERMEDIATE_LEVEL_VANILLA_DESCRIPTION,
 				-- #elseif AFTER 4.0.3
-				"Drops from crocolisks in intermediate level vanilla zones like Crocolisks in Stranglethorn.",
+				description = DROPS_FROM_CROCOLISKS_IN_INTERMEDIATE_LEVEL_VANILLA_ZONES_DESCRIPTION,
 				-- #else
-				"Drops from crocolisks in the level bracket 20-40 like Crocolisks in Stranglethorn.",
+				description = [[~L.DROPS_FROM_CROCOLISKS_IN_THE_LEVEL_BRACKET_LIKE_B9B68_DESCRIPTION]],
 				-- #endif
 		}),
 		i(12208, {	-- Tender Wolf Meat
@@ -5673,13 +7428,12 @@ root(ROOTS.WorldDrops, expansion(EXPANSION.CLASSIC, {
 				8960,	-- Felpaw Scavenger
 				8959,	-- Felpaw Wolf
 			},
-			description =
 				-- #if AFTER BFA
-				"Drops from wolves in previously higher intermediate to highlevel vanilla zones like Felpaw wolves in Felwood.",
+				description = DROPS_FROM_WOLVES_IN_PREVIOUSLY_HIGHER_INTERMEDIATE_TO_DESCRIPTION,
 				-- #elseif AFTER 4.0.3
-				"Drops from wolves in higher intermediate to highlevel vanilla zones like Felpaw wolves in Felwood.",
+				description = DROPS_FROM_WOLVES_IN_HIGHER_INTERMEDIATE_TO_HIGHLEVEL_DESCRIPTION,
 				-- #else
-				"Drops from wolves in the level bracket 40-60 like Felpaw wolves in Felwood.",
+				description = [[~L.DROPS_FROM_WOLVES_IN_THE_LEVEL_BRACKET_LIKE_3A63D_DESCRIPTION]],
 				-- #endif
 		}),
 		i(5470, {	-- Thunder Lizard Tail
@@ -5691,13 +7445,12 @@ root(ROOTS.WorldDrops, expansion(EXPANSION.CLASSIC, {
 				-- #endif
 			},
 			cr = 3240,	-- Stormsnout
-			description =
 				-- #if AFTER BFA
-				"Drops from lizards in previously lower intermediate level vanilla zones like Stormsnouts in The Barrens.",
+				description = DROPS_FROM_LIZARDS_IN_PREVIOUSLY_LOWER_INTERMEDIATE_LEVEL_DESCRIPTION,
 				-- #elseif AFTER 4.0.3
-				"Drops from lizards in lower intermediate level vanilla zones like Stormsnouts in The Barrens.",
+				description = DROPS_FROM_LIZARDS_IN_LOWER_INTERMEDIATE_LEVEL_VANILLA_DESCRIPTION,
 				-- #else
-				"Drops from lizards in the level bracket 15-30 like Stormsnouts in The Barrens.",
+				description = [[~L.DROPS_FROM_LIZARDS_IN_THE_LEVEL_BRACKET_LIKE_DESCRIPTION]],
 				-- #endif
 		}),
 		i(12202, {	-- Tiger Meat
@@ -5714,13 +7467,12 @@ root(ROOTS.WorldDrops, expansion(EXPANSION.CLASSIC, {
 				1085,	-- Elder Stranglethorn Tiger
 				682,	-- Stranglethorn Tiger
 			},
-			description =
 				-- #if AFTER BFA
-				"Drops from tigers in previously higher intermediate to highlevel vanilla zones like tigers in Stranglethorn Vale.",
+				description = DROPS_FROM_TIGERS_IN_PREVIOUSLY_HIGHER_INTERMEDIATE_TO_DESCRIPTION,
 				-- #elseif AFTER 4.0.3
-				"Drops from tigers in higher intermediate to highlevel vanilla zones like tigers in Stranglethorn Vale.",
+				description = DROPS_FROM_TIGERS_IN_HIGHER_INTERMEDIATE_TO_HIGHLEVEL_DESCRIPTION,
 				-- #else
-				"Drops from tigers in the level bracket 30-60 like tigers in Stranglethorn Vale.",
+				description = [[~L.DROPS_FROM_TIGERS_IN_THE_LEVEL_BRACKET_LIKE_DESCRIPTION]],
 				-- #endif
 		}),
 		i(3712, {	-- Turtle Meat
@@ -5729,13 +7481,12 @@ root(ROOTS.WorldDrops, expansion(EXPANSION.CLASSIC, {
 				{ 61.5, 8.3, DUSTWALLOW_MARSH },	-- Outer Dreadmurk Shore (between murloc isles)
 			},
 			cr = 4397,	-- Mudrock Spikeshell
-			description =
 				-- #if AFTER BFA
-				"Drops from turtles in previously higher intermediate to highlevel vanilla zones like Mudrock turtles in Dustwallow Marsh.",
+				description = DROPS_FROM_TURTLES_IN_PREVIOUSLY_HIGHER_INTERMEDIATE_TO_DESCRIPTION,
 				-- #elseif AFTER 4.0.3
-				"Drops from turtles in higher intermediate to highlevel vanilla zones like Mudrock turtles in Dustwallow Marsh.",
+				description = DROPS_FROM_TURTLES_IN_HIGHER_INTERMEDIATE_TO_HIGHLEVEL_DESCRIPTION,
 				-- #else
-				"Drops from turtles in the level bracket 30-60 like Mudrock turtles in Dustwallow Marsh.",
+				description = [[~L.DROPS_FROM_TURTLES_IN_THE_LEVEL_BRACKET_LIKE_DESCRIPTION]],
 				-- #endif
 		}),
 		i(12205, {	-- White Spider Meat
@@ -5752,13 +7503,12 @@ root(ROOTS.WorldDrops, expansion(EXPANSION.CLASSIC, {
 				4376,	-- Darkmist Spider
 				4415,	-- Giant Darkfang Spiders
 			},
-			description =
 				-- #if AFTER BFA
-				"Drops from spiders in previously higher intermediate to highlevel vanilla zones like spiders in Dustwallow Marsh.",
+				description = DROPS_FROM_SPIDERS_IN_PREVIOUSLY_HIGHER_INTERMEDIATE_TO_DESCRIPTION,
 				-- #elseif AFTER 4.0.3
-				"Drops from spiders in higher intermediate to highlevel vanilla zones like spiders in Dustwallow Marsh.",
+				description = DROPS_FROM_SPIDERS_IN_HIGHER_INTERMEDIATE_TO_HIGHLEVEL_DESCRIPTION,
 				-- #else
-				"Drops from spiders in the level bracket 35-60 like spiders in Dustwallow Marsh.",
+				description = [[~L.DROPS_FROM_SPIDERS_IN_THE_LEVEL_BRACKET_LIKE_F33A8_DESCRIPTION]],
 				-- #endif
 		}),
 		-- i(7974),	-- Zesty Clam Meat > Properly sourced under Big-mouth Clam listed above.
@@ -5789,11 +7539,10 @@ root(ROOTS.WorldDrops, expansion(EXPANSION.CLASSIC, {
 		-- #endif
 		i(7191),	-- Fused Wiring
 		i(19441, {	-- Huge Venom Sac
-			description =
 				-- #if AFTER 4.0.3
-				"Cataclysm messed up with the drop sources for Huge Venom Sac, and the only reliable sources are scorpids and spiders in Ruins of Ahn'Qiraj and Naxxramas.",
+				description = CATACLYSM_MESSED_UP_WITH_THE_DROP_SOURCES_FOR_DESCRIPTION,
 				-- #else
-				"Can drop from scorpids and spiders in the level bracket 50-60, and are most abundant in Burning Steppes and Silithus. Spiders and scorpids often share a spawn with other beasts, so kill the hound or whatever if you cannot find scorpids and spiders.",
+				description = [[~L.CAN_DROP_FROM_SCORPIDS_AND_SPIDERS_IN_THE_DESCRIPTION]],
 				-- #endif
 			maps = {
 				-- #if AFTER 4.0.3
@@ -5820,11 +7569,10 @@ root(ROOTS.WorldDrops, expansion(EXPANSION.CLASSIC, {
 			timeline = { REMOVED_4_0_3 },
 		}),
 		i(5637, {	-- Large Fang
-			description =
 				-- #if AFTER 4.0.3
-				"Cataclysm messed up with the drop sources for Large Fangs. Supposed to drop from some Beast and Demon creatures like hounds, feline, spiders, raptors and bats. The Highland Fleshstalker seems to be the most reliable source. Consider farming this on a character that needs Skining skills or skinned reagents.",
+				description = CATACLYSM_MESSED_UP_WITH_THE_DROP_SOURCES_FOR_A4290_DESCRIPTION,
 				-- #else
-				"Drops from some Beast and Demon creatures like hounds, feline, spiders, raptors and bats ranging from level 25 to 40.",
+				description = [[~L.DROPS_FROM_SOME_BEAST_AND_DEMON_CREATURES_LIKE_DESCRIPTION]],
 				-- #endif
 			-- #if AFTER 4.0.3
 			coord = { 50.0, 70.0, ARATHI_HIGHLANDS },
@@ -5856,13 +7604,13 @@ root(ROOTS.WorldDrops, expansion(EXPANSION.CLASSIC, {
 		}),
 		i(1288, {	-- Large Venom Sac
 			-- #if BEFORE 4.0.3
-			description = "Can drop from spiders in the level bracket 20-35, and are most abundant in Ashenvale and Duskwood. Spiders often share a spawn with other beasts, so kill the bear or whatever if you cannot find spiders.",
+			description = [[~L.CAN_DROP_FROM_SPIDERS_IN_THE_LEVEL_BRACKET_DESCRIPTION]],
 			maps = {
 				ASHENVALE,
 				DUSKWOOD,
 			},
 			-- #elseif AFTER BFA
-			description = "Can drop from spiders in most vanilla zones, and are most abundant in Ashenvale and Duskwood. Spiders often share a spawn with other beasts, so kill the bear or whatever if you cannot find spiders.",
+			description = CAN_DROP_FROM_SPIDERS_IN_MOST_VANILLA_ZONES_DESCRIPTION,
 			maps = {
 				ASHENVALE,
 				DUSKWOOD,
@@ -5903,7 +7651,7 @@ root(ROOTS.WorldDrops, expansion(EXPANSION.CLASSIC, {
 				2658,	-- Razorbeak Gryphon
 				2651,	-- Witherbark Hideskinner
 			},
-			description = "Alliance players can disregard The Hinterlands due to most mob sources being friendly.",
+			description = [[~L.ALLIANCE_PLAYERS_CAN_DISREGARD_THE_HINTERLANDS_DUE_TO_DESCRIPTION]],
 			maps = { THE_HINTERLANDS },
 			timeline = { REMOVED_4_0_3 },
 		}),
@@ -5921,7 +7669,7 @@ root(ROOTS.WorldDrops, expansion(EXPANSION.CLASSIC, {
 		}),
 		i(7072, {	-- Naga Scale
 			-- #if BEFORE 4.0.3
-			description = "Drops from nagas ranging from level 28 to 40, though the droprate is low.",
+			description = DROPS_FROM_NAGAS_RANGING_FROM_LEVEL_TO_THOUGH_DESCRIPTION,
 			maps = {
 				ARATHI_HIGHLANDS,
 				DESOLACE,
@@ -5930,25 +7678,25 @@ root(ROOTS.WorldDrops, expansion(EXPANSION.CLASSIC, {
 			-- #else
 			coord = { 29.0, 11.0, DESOLACE },
 			cr = 4719,	-- Slitherblade Sea Witch
-			description = "Cataclysm messed up with the drop sources for Naga Scale. Slitherblade Sea Witches seems to be the most reliable source. Consider farming this on a character that are more capable to farm in water.",
+			description = CATACLYSM_MESSED_UP_WITH_THE_DROP_SOURCES_FOR_02FEE_DESCRIPTION,
 			-- #endif
 		}),
 		i(12804, {	-- Powerful Mojo
 			-- #if BEFORE 4.0.3
 			coord = { 72.0, 15.0, EASTERN_PLAGUELANDS },	-- Zul'mashar
 			-- #endif
-			description = "Can drop from trolls.",
+			description = CAN_DROP_FROM_TROLLS_DESCRIPTION,
 			maps = {
 				BLACKROCK_SPIRE,
 				ZULGURUB,
 			},
 		}),
 		i(18335, {	-- Pristine Black Diamond
-			description = "Can drop from ANY content intended for level-capped vanilla players, whether it be Dire Maul, Stratholme, Scholomance, or the raids. This is a rare item, farming it requires luck.",
+			description = [[~L.CAN_DROP_FROM_ANY_CONTENT_INTENDED_FOR_LEVEL_DESCRIPTION]],
 		}),
 		i(4461, {	-- Raptor Hide
 			-- #if BEFORE 4.0.3
-			description = "Drops from raptors ranging from level 30 to 40.",
+			description = DROPS_FROM_RAPTORS_RANGING_FROM_LEVEL_TO_DESCRIPTION,
 			maps = {
 				ARATHI_HIGHLANDS,
 				DUSTWALLOW_MARSH,
@@ -5957,12 +7705,12 @@ root(ROOTS.WorldDrops, expansion(EXPANSION.CLASSIC, {
 			-- #else
 			coord = { 50.0, 70.0, ARATHI_HIGHLANDS },
 			cr = 2561,	-- Highland Fleshstalker
-			description = "Cataclysm messed up with the drop sources for Raptor Hides. Supposed to drop from all raptors within a given level range. The Highland Fleshstalker seems to be the most reliable source. Consider farming this on a character that needs Skining skills or skinned reagents.",
+			description = CATACLYSM_MESSED_UP_WITH_THE_DROP_SOURCES_FOR_0A73F_DESCRIPTION,
 			-- #endif
 		}),
 		i(5635, {	-- Sharp Claw
 			-- #if BEFORE 4.0.3
-			description = "Drops from some Beast and Demon creatures like hounds, felines, spiders, raptors and bats ranging from level 10 to 30.",
+			description = DROPS_FROM_SOME_BEAST_AND_DEMON_CREATURES_LIKE_825C0_DESCRIPTION,
 			maps = {
 				ASHENVALE,
 				DARKSHORE,
@@ -5995,15 +7743,15 @@ root(ROOTS.WorldDrops, expansion(EXPANSION.CLASSIC, {
 				16349,	-- Ghostclaw Ravager
 				16347,	-- Starving Ghostclaw
 			},
-			description = "Cataclysm messed up with the drop sources for Sharp Claws. Supposed to drop from some Beast and Demon creatures like hounds, feline, spiders, raptors and bats. The Ghostclaw lynxs in Ghostland seems to be the most reliable source. Consider farming this on a character that needs Skining skills or skinned reagents!",
+			description = CATACLYSM_MESSED_UP_WITH_THE_DROP_SOURCES_FOR_2E71D_DESCRIPTION,
 			-- #endif
 		}),
 		i(5784, {	-- Slimy Murloc Scale
 			-- #if AFTER 4.0.3
-			description = "Drops from murlocs Blackfathom Deeps.",
+			description = DROPS_FROM_MURLOCS_BLACKFATHOM_DEEPS_DESCRIPTION,
 			maps = { BLACKFATHOM_DEEPS },
 			-- #else
-			description = "Drops from murlocs in the level bracket 15-25 like Bluegill murlocs in Wetlands.",
+			description = DROPS_FROM_MURLOCS_IN_THE_LEVEL_BRACKET_LIKE_82191_DESCRIPTION,
 			coord = { 15.1, 39.3, WETLANDS },	-- Bluegill Marsh
 			crs = {
 				1026,	-- Bluegill Forager
@@ -6019,7 +7767,7 @@ root(ROOTS.WorldDrops, expansion(EXPANSION.CLASSIC, {
 		i(4402, {	-- Small Flame Sac
 			-- #if AFTER 4.0.3
 			cr = 14398,	-- Eldreth Darter
-			description = "Cataclysm messed up with the drop sources for Small Flame Sacs. Supposed to drop from small dragonkin like darters and whelps. Eldreth Darters in The Capital Gardens in Dire Maul seems to be the most reliable source.",
+			description = CATACLYSM_MESSED_UP_WITH_THE_DROP_SOURCES_FOR_FEA44_DESCRIPTION,
 			maps = { DIRE_MAUL },
 			-- #else
 			coords = {
@@ -6030,12 +7778,12 @@ root(ROOTS.WorldDrops, expansion(EXPANSION.CLASSIC, {
 				{ 15.0, 61.0, SWAMP_OF_SORROWS },
 				{ 62.0, 42.0, WETLANDS },
 			},
-			description = "Drops from small dragonkin like darters and whelps.",
+			description = DROPS_FROM_SMALL_DRAGONKIN_LIKE_DARTERS_AND_WHELPS_DESCRIPTION,
 			-- #endif
 		}),
 		i(1475, {	-- Small Venom Sac
 			-- #if BEFORE 4.0.3
-			description = "Can drop from spiders in the level bracket 5-20, and are most abundant in Loch Modan and Stonetalon Mountains. Spiders often share a spawn with other beasts, so kill the bear or whatever if you cannot find spiders.",
+			description = [[~L.CAN_DROP_FROM_SPIDERS_IN_THE_LEVEL_BRACKET_D7CAE_DESCRIPTION]],
 			maps = {
 				LOCH_MODAN,
 				STONETALON_MOUNTAINS,
@@ -6047,7 +7795,7 @@ root(ROOTS.WorldDrops, expansion(EXPANSION.CLASSIC, {
 				17522,	-- Myst Spinner
 				17683,	-- Zarakh
 			},
-			description = "Cataclysm messed up with the drop sources for Small Venom Sac, and unfortunately for Horde players the only reliable farming spot is on Bloodmyst Isle.",
+			description = CATACLYSM_MESSED_UP_WITH_THE_DROP_SOURCES_FOR_76148_DESCRIPTION,
 			-- #endif
 		}),
 		i(3174, {	-- Spider Ichor
@@ -6104,7 +7852,7 @@ root(ROOTS.WorldDrops, expansion(EXPANSION.CLASSIC, {
 				41426,	-- Bluegill Oracle
 				42110,	-- Bluegill Puddlejumper
 			},
-			description = "Drops from Bluegill murlocs in Wetlands.",
+			description = DROPS_FROM_BLUEGILL_MURLOCS_IN_WETLANDS_DESCRIPTION,
 			-- #elseif ANYCLASSIC
 			maps = {
 				-- #if AFTER MOP
@@ -6291,13 +8039,13 @@ root(ROOTS.WorldDrops, expansion(EXPANSION.CLASSIC, {
 		}),
 		i(8153, {	-- Wildvine
 			-- #if BEFORE 4.0.3
-			description = "Drops from trolls ranging from level 40 to 50.",
+			description = DROPS_FROM_TROLLS_RANGING_FROM_LEVEL_TO_DESCRIPTION,
 			maps = {
 				STRANGLETHORN_VALE,
 				THE_HINTERLANDS,
 			},
 			-- #else
-			description = "Cataclysm messed up with the drop sources for Wildvine. Supposed to drop from trolls in Hinterlands and Stranglethorn, farming Purple Lotus with herbalism is the most reliable source.",
+			description = CATACLYSM_MESSED_UP_WITH_THE_DROP_SOURCES_FOR_BB091_DESCRIPTION,
 			-- #endif
 		}),
 	}),

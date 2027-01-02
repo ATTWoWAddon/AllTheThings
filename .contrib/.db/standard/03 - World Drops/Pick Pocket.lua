@@ -1,21 +1,78 @@
 -----------------------------------------------------
 --       W O R L D   D R O P S   M O D U L E       --
 -----------------------------------------------------
+
+-- Descriptions used by this file.
+local IF_ONLY_THEY_WOULD_HAVE_READ_THIS_DESCRIPTION = createLocalizationString({
+	readable = "If only they would have read this.",
+	constant = "IF_ONLY_THEY_WOULD_HAVE_READ_THIS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "If only they would have read this.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "要是他们读过这个就好了。",
+		-- TODO: tw = "",
+	},
+});
+local CAN_BE_PICKPOCKETED_FROM_NORTHREND_HUMANOIDS_DESCRIPTION = createLocalizationString({
+	readable = "Can be pickpocketed from Northrend humanoids.",
+	constant = "CAN_BE_PICKPOCKETED_FROM_NORTHREND_HUMANOIDS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Can be pickpocketed from Northrend humanoids.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "可从诺森德类人生物身上偷窃获得。",
+		-- TODO: tw = "",
+	},
+});
+local CAN_BE_PICKPOCKETED_FROM_CATACLYSM_HUMANOIDS_DESCRIPTION = createLocalizationString({
+	readable = "Can be pickpocketed from Cataclysm humanoids.",
+	constant = "CAN_BE_PICKPOCKETED_FROM_CATACLYSM_HUMANOIDS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Can be pickpocketed from Cataclysm humanoids.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "可从大灾变类人生物身上偷窃获得。",
+		-- TODO: tw = "",
+	},
+});
+
 root(ROOTS.WorldDrops, {
 	pickpocketing(true, {
-		description = "A Rogue can use their Pick Pocket skill to steal the following items from mobs of a specific area.",
+		description = [[~L.A_ROGUE_CAN_USE_THEIR_PICK_POCKET_SKILL_DESCRIPTION]],
 		groups = {
 			expansion(EXPANSION.CLASSIC, {
 				i(6150, {	-- A Frayed Knot
-					description = "Can be pickpocketed from Classic humanoids.",
+					description = [[~L.CAN_BE_PICKPOCKETED_FROM_CLASSIC_HUMANOIDS_DESCRIPTION]],
 				}),
 				i(5373, {	-- Lucky Charm
-					description = "While there's no evidence to suggest that having this item will make the thing you want drop for you, Crieve totally got his second binding after only 97 weeks of Baron Geddon with this bad boy in his bags. Without it, it'd probably have been more than that!",
+					description = [[~L.WHILE_THERES_NO_EVIDENCE_TO_SUGGEST_THAT_HAVING_DESCRIPTION]],
 				}),
 			}),
 			expansion(EXPANSION.WRATH, {
 				i(37674, {	-- An Unopened Tome of Advice
-					description = "If only they would have read this.",
+					description = IF_ONLY_THEY_WOULD_HAVE_READ_THIS_DESCRIPTION,
 					coord = { 47.8, 49.4, DRAGONBLIGHT },
 					cr = 27539,	-- Frigid Necromancer <Cult of the Damned>
 				}),
@@ -24,12 +81,12 @@ root(ROOTS.WorldDrops, {
 				}),
 				filter(TOYS, {
 					i(36863, {	-- Decahedral Dwarven Dice (TOY!)
-						description = "Can be pickpocketed from Northrend humanoids.",
+						description = CAN_BE_PICKPOCKETED_FROM_NORTHREND_HUMANOIDS_DESCRIPTION,
 						timeline = { ADDED_3_0_2 },
 						_drop = { "f" },	-- Drop Consumable
 					}),
 					i(36862, {	-- Worn Troll Dice (TOY!)
-						description = "Can be pickpocketed from Northrend humanoids.",
+						description = CAN_BE_PICKPOCKETED_FROM_NORTHREND_HUMANOIDS_DESCRIPTION,
 						timeline = { ADDED_3_0_2 },
 						_drop = { "f" },	-- Drop Consumable
 					}),
@@ -38,7 +95,7 @@ root(ROOTS.WorldDrops, {
 			expansion(EXPANSION.CATA, {
 				filter(TOYS, {
 					i(63269, {	-- Loaded Gnomish Dice (TOY!)
-						description = "Can be pickpocketed from Cataclysm humanoids.",
+						description = CAN_BE_PICKPOCKETED_FROM_CATACLYSM_HUMANOIDS_DESCRIPTION,
 						timeline = { ADDED_4_0_1 },
 						_drop = { "f" },	-- Drop Consumable
 					}),

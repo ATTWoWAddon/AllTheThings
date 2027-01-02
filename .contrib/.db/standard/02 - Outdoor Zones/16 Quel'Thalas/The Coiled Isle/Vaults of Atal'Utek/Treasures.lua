@@ -2,6 +2,44 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local WILL_ONLY_SHOW_UP_ONCE_YOU_HAVE_LOOTED_DESCRIPTION = createLocalizationString({
+	readable = "Will only show up once you have looted the Corroded Key, in one of 5 random locations",
+	constant = "WILL_ONLY_SHOW_UP_ONCE_YOU_HAVE_LOOTED_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Will only show up once you have looted the Corroded Key, in one of 5 random locations",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "只有拾取腐蚀的钥匙后才会出现，位于5个随机地点之一。",
+		-- TODO: tw = "",
+	},
+});
+local CAN_BE_FOUND_RANDOMLY_THROUGHOUT_THE_VAULTS_DESCRIPTION = createLocalizationString({
+	readable = "Can be found randomly throughout the Vaults.",
+	constant = "CAN_BE_FOUND_RANDOMLY_THROUGHOUT_THE_VAULTS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Can be found randomly throughout the Vaults.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "可在宝库各处随机找到。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.THE_COILED_ISLE, MAP.MIDNIGHT.VAULTS_OF_ATALUTEK, {
 	n(TREASURES, {
 		header(HEADERS.Achievement, 63610, {	-- The Honored Dead
@@ -78,7 +116,7 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.THE_COILED_ISLE, MAP.MIDNIGHT.VAUL
 			groups = { i(278517) },	-- Lost Med'jai Amulet (QS!/QI!)
 		}),
 		o(671498, {	-- Venom-Worn Coffer
-			description = "Will only show up once you have looted the Corroded Key, in one of 5 random locations",
+			description = WILL_ONLY_SHOW_UP_ONCE_YOU_HAVE_LOOTED_DESCRIPTION,
 			coords = {
 				{ 41.7, 53.6, MAP.MIDNIGHT.VAULTS_OF_ATALUTEK },
 				{ 52.5, 53.9, MAP.MIDNIGHT.VAULTS_OF_ATALUTEK },
@@ -91,13 +129,13 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.THE_COILED_ISLE, MAP.MIDNIGHT.VAUL
 		}),
 		-- Repeatables
 		o(649640, {	-- Soulcoiler's Cache
-			description = "Can be found randomly throughout the Vaults.",
+			description = CAN_BE_FOUND_RANDOMLY_THROUGHOUT_THE_VAULTS_DESCRIPTION,
 			groups = {
 				i(279550),	-- Potion of Venomous Return
 			},
 		}),
 		o(649687, {	-- Soulcoiler's Trove
-			description = "Can be found randomly throughout the Vaults.",
+			description = CAN_BE_FOUND_RANDOMLY_THROUGHOUT_THE_VAULTS_DESCRIPTION,
 		}),
 		o(653456, {	-- Venom Ward
 			i(274437),	-- Venom Ward

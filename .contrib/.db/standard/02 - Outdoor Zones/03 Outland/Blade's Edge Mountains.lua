@@ -2,6 +2,296 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local FOUND_OFTEN_TO_THE_LEFT_AND_RIGHT_OF_DESCRIPTION = createLocalizationString({
+	readable = "Found often to the left and right of Death's Door.",
+	constant = "FOUND_OFTEN_TO_THE_LEFT_AND_RIGHT_OF_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Found often to the left and right of Death's Door.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "常见于死亡之门的左右两侧。",
+		-- TODO: tw = "",
+	},
+});
+local FOUND_IN_A_FAIRLY_LARGE_AREA_AROUND_SKALD_DESCRIPTION = createLocalizationString({
+	readable = "Found in a fairly large area around Skald, the volcanic area in northeast before the ro...",
+	constant = "FOUND_IN_A_FAIRLY_LARGE_AREA_AROUND_SKALD_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Found in a fairly large area around Skald, the volcanic area in northeast before the road slopes downwards towards Netherstorm.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在斯卡尔周边相当大的一片区域里都能找到，那里是东北方向的火山地带，位于通往虚空风暴的下坡路之前。",
+		-- TODO: tw = "",
+	},
+});
+local FOUND_IN_THE_TWO_CAVES_THAT_CONNECT_BLADES_DESCRIPTION = createLocalizationString({
+	readable = "Found in the two caves that connect Blade's Edge to Zangarmarsh, and as secondary pet i...",
+	constant = "FOUND_IN_THE_TWO_CAVES_THAT_CONNECT_BLADES_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Found in the two caves that connect Blade's Edge to Zangarmarsh, and as secondary pet in the zone.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "分布在连接刀锋山与赞加沼泽的两个洞穴中，也会作为该区域的次要宠物出现。",
+		-- TODO: tw = "",
+	},
+});
+local YOU_HAVE_TO_ACCEPT_OR_COMPLETE_THE_QUEST_DESCRIPTION = createLocalizationString({
+	readable = "You have to accept or complete the quest '...and a Time for Action' to receive the item.",
+	constant = "YOU_HAVE_TO_ACCEPT_OR_COMPLETE_THE_QUEST_DESCRIPTION",
+	export = true,
+	text = {
+		en = "You have to accept or complete the quest '...and a Time for Action' to receive the item.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "你必须接受或完成任务‘……是时候行动了’才能获得该物品。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_QUEST_HAS_THREE_POSSIBLE_BREADCRUMB_QUESTS_COMPLETING_DESCRIPTION = createLocalizationString({
+	readable = "This quest has three possible breadcrumb quests. Completing one will give you credit fo...",
+	constant = "THIS_QUEST_HAS_THREE_POSSIBLE_BREADCRUMB_QUESTS_COMPLETING_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This quest has three possible breadcrumb quests. Completing one will give you credit for the other, but if you're interested in completing as many breadcrumbs as possible then you should start this quest chain by picking up 'Speak with the Ogre' in the middle of Shattrath City.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "这个任务线有三个可能的起始引导任务。完成其中一个会同时算作完成其他引导任务，但如果你想尽可能多地完成引导任务，就应该从沙塔斯城中央的‘与食人魔交谈’开始这条任务链。",
+		-- TODO: tw = "",
+	},
+});
+local YOU_HAVE_TO_ACCEPT_OR_COMPLETE_THE_QUEST_4DD80_DESCRIPTION = createLocalizationString({
+	readable = "You have to accept or complete the quest 'A Date with Dorgok' to receive the item.",
+	constant = "YOU_HAVE_TO_ACCEPT_OR_COMPLETE_THE_QUEST_4DD80_DESCRIPTION",
+	export = true,
+	text = {
+		en = "You have to accept or complete the quest 'A Date with Dorgok' to receive the item.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "你必须接受或完成任务‘与多尔戈克的约会’才能获得该物品。",
+		-- TODO: tw = "",
+	},
+});
+local QUEST_GIVER_LOCATION_DEPENDS_ON_WHERE_YOU_USE_DESCRIPTION = createLocalizationString({
+	readable = "Quest Giver location depends on where you use Druid Signal which was given to you when...",
+	constant = "QUEST_GIVER_LOCATION_DEPENDS_ON_WHERE_YOU_USE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Quest Giver location depends on where you use |cFFFFFFFFDruid Signal|r which was given to you when accepting the quest |cFFFFD700Death's Door|r (10910).",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "任务发布者的位置取决于你在何处使用|cFFFFFFFF德鲁伊信号|r，该物品在你接受任务|cFFFFD700死亡之门|r（10910）时获得。",
+		-- TODO: tw = "",
+	},
+});
+local YOU_CAN_PICK_UP_THIS_QUEST_DURING_PHASE_DESCRIPTION = createLocalizationString({
+	readable = "You can pick up this quest during phase 1, but cannot turn it in until they introduce t...",
+	constant = "YOU_CAN_PICK_UP_THIS_QUEST_DURING_PHASE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "You can pick up this quest during phase 1, but cannot turn it in until they introduce the Ogri'la faction in a later phase.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "你可以在第1阶段接到此任务，但要等到后续阶段引入奥格瑞拉阵营后才能交任务。",
+		-- TODO: tw = "",
+	},
+});
+local ITS_AN_UNLIMITED_FIREWORK_LAUNCHER_THAT_EVENTUALLY_BECOMES_DESCRIPTION = createLocalizationString({
+	readable = "It's an unlimited Firework Launcher that eventually becomes a Toy and is also a Star Wa...",
+	constant = "ITS_AN_UNLIMITED_FIREWORK_LAUNCHER_THAT_EVENTUALLY_BECOMES_DESCRIPTION",
+	export = true,
+	text = {
+		en = "It's an unlimited Firework Launcher that eventually becomes a Toy and is also a Star Wars reference. Keep it forever.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "这是一个可以无限次使用的烟花发射器，最终会变成玩具，同时也是对星球大战的一个引用。永远留着它吧。",
+		-- TODO: tw = "",
+	},
+});
+local NEXUS_PRINCE_RAZAAN_SPAWNS_AFTER_KILLING_ETEREALS_IN_DESCRIPTION = createLocalizationString({
+	readable = "Nexus-Prince Razaan spawns after killing etereals in the area.",
+	constant = "NEXUS_PRINCE_RAZAAN_SPAWNS_AFTER_KILLING_ETEREALS_IN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Nexus-Prince Razaan spawns after killing etereals in the area.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "击杀该区域的虚灵后，节点亲王拉赞会刷新。",
+		-- TODO: tw = "",
+	},
+});
+local THE_SKYGUARD_SENDS_OUT_A_GROUP_TO_STUDY_DESCRIPTION = createLocalizationString({
+	readable = "The Skyguard sends out a group to study the Bash'ir Crystalforge at Bash'ir Landing onc...",
+	constant = "THE_SKYGUARD_SENDS_OUT_A_GROUP_TO_STUDY_DESCRIPTION",
+	export = true,
+	text = {
+		en = "The Skyguard sends out a group to study the Bash'ir Crystalforge at Bash'ir Landing once every two hours.|nOnce the event is underway, you must protect the Skyguard from three waves of attacks.|nWave one: fight until the elite Bash'ir Flesh Fiend spawns, then kill it.|nWave two: Fight until the three Disruptor Towers spawn, then destroy them.|nWave three: Fight until The Grand Collector shows up. He will be unattackable initially, but once you have defeated enough of the Bash'ir, he will decide to kill you himself, and become attackable.|nOnce the Grand Collector has been dealt with, the Aether-tech Master will arrive and you may purchase his goods with Apexis Crystals.|r",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "天空卫队每两小时派出一个小队，前往巴什伊尔码头研究巴什伊尔水晶熔炉。|n事件开始后，你必须保护天空卫队抵挡三波攻击。|n第一波：战斗，直到精英巴什伊尔血肉魔刷新，然后将其击杀。|n第二波：战斗，直到三座干扰塔刷新，然后将它们摧毁。|n第三波：战斗，直到大收集者出现。他起初无法被攻击，但当你击败足够多的巴什伊尔成员后，他会决定亲自杀了你，并变得可以攻击。|n解决掉大收集者后，以太科技大师会到达，你可以用埃匹希斯水晶向他购买货物。|r",
+		-- TODO: tw = "",
+	},
+});
+local GNOMISH_ENGINEERS_CAN_SPEAK_TO_SMILES_TO_LEARN_DESCRIPTION = createLocalizationString({
+	readable = "Gnomish Engineers can speak to Smiles to learn the recipe.",
+	constant = "GNOMISH_ENGINEERS_CAN_SPEAK_TO_SMILES_TO_LEARN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Gnomish Engineers can speak to Smiles to learn the recipe.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "侏儒工程师可以与斯迈尔斯交谈来学会这个配方。",
+		-- TODO: tw = "",
+	},
+});
+local TO_ACCESS_THIS_VENDOR_YOU_MUST_BE_WEARING_DESCRIPTION = createLocalizationString({
+	readable = "To access this vendor, you must be wearing an Overseer Disguise. To get the disguise, y...",
+	constant = "TO_ACCESS_THIS_VENDOR_YOU_MUST_BE_WEARING_DESCRIPTION",
+	export = true,
+	text = {
+		en = "To access this vendor, you must be wearing an Overseer Disguise. To get the disguise, you must either be currently on, or have completed, the quest 'Meeting at the Blackwing Coven' which will allow you to loot 'Costume Scraps' from Wyrmcultists. You will need 5 Costume Scraps to make an Overseer Disguise.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "要接触这名商人，你必须穿着监工伪装。要获得伪装，你必须当前正在进行或已经完成了任务‘黑翼集会所之约’，这样才能从巨龙邪教徒身上拾取‘伪装碎片’。制作监工伪装需要5块伪装碎片。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_VENDOR_STOCKS_A_LIMITED_SUPPLY_OF_THESE_DESCRIPTION = createLocalizationString({
+	readable = "This vendor stocks a limited supply of these items. Alliance players can purchase them...",
+	constant = "THIS_VENDOR_STOCKS_A_LIMITED_SUPPLY_OF_THESE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This vendor stocks a limited supply of these items. Alliance players can purchase them from Sassa Weldwell, who sells unlimited quantities. Horde players who don't wish to wait for Xerintha to restock can complete the quest |cFFefc400Mok'Nathal Treats|r, which awards both recipes.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "这名商人的这些物品库存有限。联盟玩家可以从萨莎·韦尔德威尔那里购买，她出售的数量不限。不想等塞林莎补货的部落玩家可以完成任务|cFFefc400莫克纳萨美食|r，奖励两种配方。",
+		-- TODO: tw = "",
+	},
+});
+local YOU_NEED_TO_SUMMON_THE_FOUR_DRAGONS_FOR_DESCRIPTION = createLocalizationString({
+	readable = "You need to summon the four dragons for 35 Apexis Shards and loot the scale to put the...",
+	constant = "YOU_NEED_TO_SUMMON_THE_FOUR_DRAGONS_FOR_DESCRIPTION",
+	export = true,
+	text = {
+		en = "You need to summon the four dragons for 35 Apexis Shards and loot the scale to put the cloak together.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "你需要用35块埃匹希斯碎片召唤四条龙，并拾取鳞片来缝制披风。",
+		-- TODO: tw = "",
+	},
+});
+local YOU_CAN_USE_EITHER_OF_THE_LISTED_KEYS_DESCRIPTION = createLocalizationString({
+	readable = "You can use either of the listed keys to open an Ethereum Stasis Chamber.",
+	constant = "YOU_CAN_USE_EITHER_OF_THE_LISTED_KEYS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "You can use either of the listed keys to open an Ethereum Stasis Chamber.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "你可以使用列出的任意一把钥匙打开以太静滞密室。",
+		-- TODO: tw = "",
+	},
+});
+
 ExportDB.OnTooltipDB.ForOgrila = [[~function(t, tooltipInfo)
 	local reputation = t.reputation;
 	if reputation < 42000 then
@@ -95,15 +385,15 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 				}},
 				groups = {
 					pet(1164, {	-- Cogblade Raptor
-						description ="Found often to the left and right of Death's Door.",
+						description = FOUND_OFTEN_TO_THE_LEFT_AND_RIGHT_OF_DESCRIPTION,
 						timeline = { ADDED_5_1_0 },
 					}),
 					pet(528, {	-- Scalded Basilisk Hatchling (PET!)
 						coord = { 72.8, 20.6, BLADES_EDGE_MOUNTAINS },
-						description = "Found in a fairly large area around Skald, the volcanic area in northeast before the road slopes downwards towards Netherstorm.",
+						description = FOUND_IN_A_FAIRLY_LARGE_AREA_AROUND_SKALD_DESCRIPTION,
 					}),
 					pet(637, {	-- Skittering Cavern Crawler (PET!)
-						description = "Found in the two caves that connect Blade's Edge to Zangarmarsh, and as secondary pet in the zone.",
+						description = FOUND_IN_THE_TWO_CAVES_THAT_CONNECT_BLADES_DESCRIPTION,
 					}),
 				},
 			}),
@@ -596,7 +886,7 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					},
 				}),
 				q(10719, {	-- Did You Get The Note?
-					description = "You have to accept or complete the quest '...and a Time for Action' to receive the item.",
+					description = YOU_HAVE_TO_ACCEPT_OR_COMPLETE_THE_QUEST_DESCRIPTION,
 					sourceQuest = 10682,	-- A Time for Negotiation...
 					qs = 31120,	-- Meeting Note (QS!)
 					lvl = lvlsquish(65, 65, 20),
@@ -615,7 +905,7 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					},
 				}),
 				q(10997, {	-- Even Gronn Have Standards
-					description = "This quest has three possible breadcrumb quests. Completing one will give you credit for the other, but if you're interested in completing as many breadcrumbs as possible then you should start this quest chain by picking up 'Speak with the Ogre' in the middle of Shattrath City.",
+					description = THIS_QUEST_HAS_THREE_POSSIBLE_BREADCRUMB_QUESTS_COMPLETING_DESCRIPTION,
 					sourceQuests = {
 						10983,	-- Mog'dorg the Wizened
 						10989,	-- Mog'dorg the Wizened
@@ -660,7 +950,7 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					lvl = 70,
 				})),
 				q(10797, {	-- Favor of the Gronn
-					description = "You have to accept or complete the quest 'A Date with Dorgok' to receive the item.",
+					description = YOU_HAVE_TO_ACCEPT_OR_COMPLETE_THE_QUEST_4DD80_DESCRIPTION,
 					qs = 31363,	-- Gorgrom's Favor (QS!)
 					coord = { 55.0, 24.2, BLADES_EDGE_MOUNTAINS },
 					races = ALLIANCE_ONLY,
@@ -695,7 +985,7 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					},
 				}),
 				q(10911, {	-- Fire At Will!
-					description = "Quest Giver location depends on where you use |cFFFFFFFFDruid Signal|r which was given to you when accepting the quest |cFFFFD700Death's Door|r (10910).",
+					description = QUEST_GIVER_LOCATION_DEPENDS_ON_WHERE_YOU_USE_DESCRIPTION,
 					sourceQuest = 10904,	-- Harvesting the Fel Ammunition
 					qg = 22423,	-- Evergrove Druid
 					coord = { 63.5, 35.5, BLADES_EDGE_MOUNTAINS },	-- Location of the "?" on the mini-map
@@ -897,7 +1187,7 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					},
 				}),
 				q(10995, {	-- Grulloc Has Two Skulls
-					description = "This quest has three possible breadcrumb quests. Completing one will give you credit for the other, but if you're interested in completing as many breadcrumbs as possible then you should start this quest chain by picking up 'Speak with the Ogre' in the middle of Shattrath City.",
+					description = THIS_QUEST_HAS_THREE_POSSIBLE_BREADCRUMB_QUESTS_COMPLETING_DESCRIPTION,
 					sourceQuests = {
 						10983,	-- Mog'dorg the Wizened
 						10989,	-- Mog'dorg the Wizened
@@ -930,7 +1220,7 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					},
 				})),
 				q(10904, {	-- Harvesting the Fel Ammunition
-					description = "Quest Giver location depends on where you use |cFFFFFFFFDruid Signal|r which was given to you when accepting the quest |cFFFFD700Death's Door|r (10910).",
+					description = QUEST_GIVER_LOCATION_DEPENDS_ON_WHERE_YOU_USE_DESCRIPTION,
 					sourceQuest = 10910,	-- Death's Door
 					qg = 22423,	-- Evergrove Druid
 					coord = { 63.5, 35.5, BLADES_EDGE_MOUNTAINS },	-- Location of the "?" on the mini-map
@@ -1102,7 +1392,7 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					},
 				}),
 				q(10996, {	-- Maggoc's Treasure Chest
-					description = "This quest has three possible breadcrumb quests. Completing one will give you credit for the other, but if you're interested in completing as many breadcrumbs as possible then you should start this quest chain by picking up 'Speak with the Ogre' in the middle of Shattrath City.",
+					description = THIS_QUEST_HAS_THREE_POSSIBLE_BREADCRUMB_QUESTS_COMPLETING_DESCRIPTION,
 					sourceQuests = {
 						10983,	-- Mog'dorg the Wizened
 						10989,	-- Mog'dorg the Wizened
@@ -1263,7 +1553,7 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 				q(11009, {	-- Ogre Heaven
 					-- #if ANYCLASSIC
 					-- #if BEFORE WRATH
-					description = "You can pick up this quest during phase 1, but cannot turn it in until they introduce the Ogri'la faction in a later phase.",
+					description = YOU_CAN_PICK_UP_THIS_QUEST_DURING_PHASE_DESCRIPTION,
 					-- #endif
 					-- #endif
 					sourceQuests = {
@@ -1532,7 +1822,7 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 						i(31456),	-- Gnomish Casting Boots
 						i(30690, {	-- Power Converter (Toy !)
 							-- #if BEFORE WRATH
-							description = "It's an unlimited Firework Launcher that eventually becomes a Toy and is also a Star Wars reference. Keep it forever.",
+							description = ITS_AN_UNLIMITED_FIREWORK_LAUNCHER_THAT_EVENTUALLY_BECOMES_DESCRIPTION,
 							-- #endif
 							races = ALLIANCE_ONLY,
 						}),
@@ -1938,7 +2228,7 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					},
 				}),
 				q(10912, {	-- The Hound-Master
-					description = "Quest Giver location depends on where you use |cFFFFFFFFDruid Signal|r which was given to you when accepting the quest |cFFFFD700Death's Door|r (10910).",
+					description = QUEST_GIVER_LOCATION_DEPENDS_ON_WHERE_YOU_USE_DESCRIPTION,
 					sourceQuest = 10911,	-- Fire At Will!
 					qg = 22423,	-- Evergrove Druid
 					coord = { 63.5, 35.5, BLADES_EDGE_MOUNTAINS },	-- Location of the "?" on the mini-map
@@ -2134,7 +2424,7 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 				q(10867, {	-- There Can Be Only One Response
 					sourceQuest = 10865,	-- Inform Leoroxx!
 					qg = 22004,	-- Leoroxx
-					description = "Nexus-Prince Razaan spawns after killing etereals in the area.",
+					description = NEXUS_PRINCE_RAZAAN_SPAWNS_AFTER_KILLING_ETEREALS_IN_DESCRIPTION,
 					coord = { 75.3, 60.9, BLADES_EDGE_MOUNTAINS },
 					races = HORDE_ONLY,
 					lvl = lvlsquish(65, 65, 20),
@@ -2605,7 +2895,7 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 			}),
 			n(VENDORS, {
 				applyclassicphase(TBC_PHASE_TWO_OGRILA, n(23245, {	-- Aether-Tech Master
-					description = "The Skyguard sends out a group to study the Bash'ir Crystalforge at Bash'ir Landing once every two hours.|nOnce the event is underway, you must protect the Skyguard from three waves of attacks.|nWave one: fight until the elite Bash'ir Flesh Fiend spawns, then kill it.|nWave two: Fight until the three Disruptor Towers spawn, then destroy them.|nWave three: Fight until The Grand Collector shows up. He will be unattackable initially, but once you have defeated enough of the Bash'ir, he will decide to kill you himself, and become attackable.|nOnce the Grand Collector has been dealt with, the Aether-tech Master will arrive and you may purchase his goods with Apexis Crystals.|r",
+					description = THE_SKYGUARD_SENDS_OUT_A_GROUP_TO_STUDY_DESCRIPTION,
 					coord = { 54.4, 10.8, BLADES_EDGE_MOUNTAINS },
 					timeline = { ADDED_2_1_0 },
 					groups = {
@@ -2850,14 +3140,14 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 				}),
 				n(21494, {	-- Smiles O'Byron <Engineer>
 					requireSkill = GNOMISH_ENGINEERING,
-					description = "Gnomish Engineers can speak to Smiles to learn the recipe.",
+					description = GNOMISH_ENGINEERS_CAN_SPEAK_TO_SMILES_TO_LEARN_DESCRIPTION,
 					coord = { 60.2, 65.2, BLADES_EDGE_MOUNTAINS },
 					groups = {
 						r(36955),	-- Ultrasafe Transporter - Toshley's Station
 					},
 				}),
 				n(22099, {	-- Wyrmcult Provisioner
-					description = "To access this vendor, you must be wearing an Overseer Disguise. To get the disguise, you must either be currently on, or have completed, the quest 'Meeting at the Blackwing Coven' which will allow you to loot 'Costume Scraps' from Wyrmcultists. You will need 5 Costume Scraps to make an Overseer Disguise.",
+					description = TO_ACCESS_THIS_VENDOR_YOU_MUST_BE_WEARING_DESCRIPTION,
 					coord = { 33.8, 34.6, BLADES_EDGE_MOUNTAINS },
 					cost = { { "i", 31122, 1 } },	-- Overseer Disguise
 					groups = {
@@ -2866,7 +3156,7 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					},
 				}),
 				n(20916, {	-- Xerintha Ravenoak <Food & Drink>
-					description = "This vendor stocks a limited supply of these items. Alliance players can purchase them from Sassa Weldwell, who sells unlimited quantities. Horde players who don't wish to wait for Xerintha to restock can complete the quest |cFFefc400Mok'Nathal Treats|r, which awards both recipes.",
+					description = THIS_VENDOR_STOCKS_A_LIMITED_SUPPLY_OF_THESE_DESCRIPTION,
 					coord = { 62.4, 40.2, BLADES_EDGE_MOUNTAINS },
 					groups = {
 						i(31674),	-- Recipe: Crunchy Serpent (RECIPE!)
@@ -2974,7 +3264,7 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					cr = 21300,	-- Fel Corrupter
 				}),
 				applyclassicphase(TBC_PHASE_TWO_OGRILA, i(31942, {	-- Deathwing Brood Cloak
-					description = "You need to summon the four dragons for 35 Apexis Shards and loot the scale to put the cloak together.",
+					description = YOU_NEED_TO_SUMMON_THE_FOUR_DRAGONS_FOR_DESCRIPTION,
 					timeline = { ADDED_2_1_0 },
 					cost = {
 						{ "i", 32684, 1 },	-- Insidion's Ebony Scale
@@ -3363,7 +3653,7 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					},
 				})),
 				o(184595, {	-- Ethereum Stasis Chamber
-					description = "You can use either of the listed keys to open an Ethereum Stasis Chamber.",
+					description = YOU_CAN_USE_EITHER_OF_THE_LISTED_KEYS_DESCRIPTION,
 					coords = {
 						{ 51.2, 11.6, BLADES_EDGE_MOUNTAINS },	-- Ethereum Prisoner (Group Energy Ball)
 						{ 49.6, 15.8, BLADES_EDGE_MOUNTAINS },	-- Ethereum Prisoner (Group Energy Ball)

@@ -2,6 +2,206 @@
 --      E X P A N S I O N   F E A T U R E S    M O D U L E       --
 -------------------------------------------------------------------
 
+-- Descriptions used by this file.
+local THIS_IS_GRANTED_FROM_ALL_TYPES_OF_ACTIVITIES_DESCRIPTION = createLocalizationString({
+	readable = "This is granted from all types of activities in the Shadowlands.",
+	constant = "THIS_IS_GRANTED_FROM_ALL_TYPES_OF_ACTIVITIES_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This is granted from all types of activities in the Shadowlands.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "可通过暗影界的各类活动获得。",
+		-- TODO: tw = "",
+	},
+});
+local YOU_NEED_TO_WAVE_AT_ATHANOS_AFTER_HE_DESCRIPTION = createLocalizationString({
+	readable = "You need to /wave at Athanos after he 'waves goodbye to you' while you are falling off...",
+	constant = "YOU_NEED_TO_WAVE_AT_ATHANOS_AFTER_HE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "You need to |cffffffff/wave|r at Athanos after he 'waves goodbye to you' while you are falling off the edge.\n\nAllowing 'Massive Charge' to hit, pick up, and drop you over the edge is very consistent for getting him to wave since he doesn't use another ability immediately afterwards.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "当你在边缘坠落时，阿萨诺斯会“向你挥手告别”，之后你需要对他使用|cffffffff/wave|r。\n\n让他用“强力冲锋”击中你，将你抓起并扔下边缘，这样让他挥手的成功率非常稳定，因为他之后不会立刻使用另一个技能。",
+		-- TODO: tw = "",
+	},
+});
+local BLUEPRINTS_TEACH_DACTYLIS_RECIPES_THAT_ALLOW_YOU_TO_DESCRIPTION = createLocalizationString({
+	readable = "Blueprints teach Dactylis recipes that allow you to craft gear for your Aspirants to us...",
+	constant = "BLUEPRINTS_TEACH_DACTYLIS_RECIPES_THAT_ALLOW_YOU_TO_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Blueprints teach Dactylis recipes that allow you to craft gear for your Aspirants to use in the Path of Ascension battles.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "图纸可以教会达克蒂利斯配方，让你制作装备供你的晋升者在晋升之路中使用。",
+		-- TODO: tw = "",
+	},
+});
+local AVAILABLE_AFTER_DEFEATING_KALISTHENE_ECHTHRA_AND_ALDRYN_MYNIR_DESCRIPTION = createLocalizationString({
+	readable = "Available after defeating Kalisthene, Echthra, and Aldryn & Myn'ir on 'Courage' difficu...",
+	constant = "AVAILABLE_AFTER_DEFEATING_KALISTHENE_ECHTHRA_AND_ALDRYN_MYNIR_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Available after defeating Kalisthene, Echthra, and Aldryn & Myn'ir on 'Courage' difficulty.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在“勇气”难度下击败卡莉丝塞恩、艾克斯拉和奥尔德林与米恩尼尔后可用。",
+		-- TODO: tw = "",
+	},
+});
+local REQUIRES_DEFEATING_THE_FIRST_MEMORIES_ON_COURAGE_DIFFICULTY_DESCRIPTION = createLocalizationString({
+	readable = "Requires defeating the first 6 memories on 'Courage' difficulty (Kalisthene, Echthra, A...",
+	constant = "REQUIRES_DEFEATING_THE_FIRST_MEMORIES_ON_COURAGE_DIFFICULTY_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Requires defeating the first 6 memories on 'Courage' difficulty (Kalisthene, Echthra, Alderyn & Myn'ir, Nuuminuuru, Craven Corinth, and Splinterbark Nightmare).",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "需要在“勇气”难度下击败前6个记忆（卡莉丝塞恩、艾克斯拉、奥尔德林与米恩尼尔、努米努鲁、克雷文·科林斯和碎皮梦魇）。",
+		-- TODO: tw = "",
+	},
+});
+local AVAILABLE_AFTER_DEFEATING_KALISTHENE_ON_LOYALTY_DIFFICULTY_DESCRIPTION = createLocalizationString({
+	readable = "Available after defeating Kalisthene on 'Loyalty' difficulty.",
+	constant = "AVAILABLE_AFTER_DEFEATING_KALISTHENE_ON_LOYALTY_DIFFICULTY_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Available after defeating Kalisthene on 'Loyalty' difficulty.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在“忠诚”难度下击败卡莉丝塞恩后可用。",
+		-- TODO: tw = "",
+	},
+});
+local AVAILABLE_AFTER_DEFEATING_ATHANOS_MAD_MORTIMER_AND_THRANTIOK_DESCRIPTION = createLocalizationString({
+	readable = "Available after defeating Athanos, Mad Mortimer, and Thran'tiok on 'Courage' difficulty.",
+	constant = "AVAILABLE_AFTER_DEFEATING_ATHANOS_MAD_MORTIMER_AND_THRANTIOK_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Available after defeating Athanos, Mad Mortimer, and Thran'tiok on 'Courage' difficulty.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在“勇气”难度下击败阿萨诺斯、疯狂莫蒂默和兹兰提奥克后可用。",
+		-- TODO: tw = "",
+	},
+});
+local REQUIRES_DEFEATING_THANTIOK_MAD_MORTIMER_AND_ATHANOS_ON_DESCRIPTION = createLocalizationString({
+	readable = "Requires defeating Than'tiok, Mad Mortimer, and Athanos on 'Courage' difficulty; and un...",
+	constant = "REQUIRES_DEFEATING_THANTIOK_MAD_MORTIMER_AND_ATHANOS_ON_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Requires defeating Than'tiok, Mad Mortimer, and Athanos on 'Courage' difficulty; and unlocking Azaruux.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "需要在“勇气”难度下击败兹兰提奥克、疯狂莫蒂默和阿萨诺斯，并解锁阿扎鲁克斯。",
+		-- TODO: tw = "",
+	},
+});
+local REQUIRES_UNLOCKING_AND_DEFEATING_AZARUUX_DESCRIPTION = createLocalizationString({
+	readable = "Requires unlocking and defeating Azaruux.",
+	constant = "REQUIRES_UNLOCKING_AND_DEFEATING_AZARUUX_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Requires unlocking and defeating Azaruux.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "需要解锁并击败阿扎鲁克斯。",
+		-- TODO: tw = "",
+	},
+});
+local FINISH_ALL_FIGHTS_ON_HUMILITY_DIFFICULTY_DESCRIPTION = createLocalizationString({
+	readable = "Finish all fights on Humility Difficulty.",
+	constant = "FINISH_ALL_FIGHTS_ON_HUMILITY_DIFFICULTY_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Finish all fights on Humility Difficulty.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在“谦逊”难度下完成所有战斗。",
+		-- TODO: tw = "",
+	},
+});
+local CONTAINS_AROUND_OF_EACH_RARE_QUALITY_CRAFTING_MATERIAL_DESCRIPTION = createLocalizationString({
+	readable = "Contains around 15-20 of each rare-quality crafting material for Path of Ascension craf...",
+	constant = "CONTAINS_AROUND_OF_EACH_RARE_QUALITY_CRAFTING_MATERIAL_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Contains around 15-20 of each rare-quality crafting material for Path of Ascension crafting.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "包含每种精良品质的制作材料约15-20个，用于晋升之路制作。",
+		-- TODO: tw = "",
+	},
+});
+
 local BRIGHTSCALE_HATCHLING = i(180815);	-- Brightscale Hatchling (PET!)
 local DUSTY_SPOREFLUTTER = i(180639);	-- Dusty Sporeflutter (PET!)
 local DAUNTLESS_DUSKRUNNER = i(181317);	-- Dauntless Duskrunner (MOUNT!)
@@ -160,7 +360,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 					maps = { 1711 },	-- Path of Ascension Coliseum
 					groups = {
 						currency(MEDALLION_OF_SERVICE, {
-							description = "This is granted from all types of activities in the Shadowlands.",
+							description = THIS_IS_GRANTED_FROM_ALL_TYPES_OF_ACTIVITIES_DESCRIPTION,
 						}),
 						n(ACHIEVEMENTS, {
 							ach(14860),	-- Bare Necessities
@@ -199,11 +399,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 							ach(14502, {_noautomation=true}),	-- Pursuing Loyalty (specifically listed criteria under custom headers)
 							ach(14852, {_noautomation=true}),	-- The Hoot of the Issue (specifically listed criteria under custom headers)
 							ach(14887, {	-- To the Moon
-								description = "You need to |cffffffff/wave|r at Athanos after he 'waves goodbye to you' while you are falling off the edge.\n\nAllowing 'Massive Charge' to hit, pick up, and drop you over the edge is very consistent for getting him to wave since he doesn't use another ability immediately afterwards.",
+								description = YOU_NEED_TO_WAVE_AT_ATHANOS_AFTER_HE_DESCRIPTION,
 							}),
 						}),
 						prof(ASCENSION_CRAFTING, {
-							description = "Blueprints teach Dactylis recipes that allow you to craft gear for your Aspirants to use in the Path of Ascension battles.",
+							description = BLUEPRINTS_TEACH_DACTYLIS_RECIPES_THAT_ALLOW_YOU_TO_DESCRIPTION,
 							crs = { 168430 },	-- Dactylis
 							groups = {
 								n(QUESTS, {
@@ -635,7 +835,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 										},
 									}),
 									q(61369, {	-- Craven Corinth
-										description = "Available after defeating Kalisthene, Echthra, and Aldryn & Myn'ir on 'Courage' difficulty.",
+										description = AVAILABLE_AFTER_DEFEATING_KALISTHENE_ECHTHRA_AND_ALDRYN_MYNIR_DESCRIPTION,
 										provider = { "n", 168430 },	-- Dactylis
 										coord = { 29.9, 38.8, ARCHONS_RISE },
 										groups = {
@@ -776,7 +976,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 										},
 									}),
 									q(61361, {	-- Nuuminuuru
-										description = "Available after defeating Kalisthene, Echthra, and Aldryn & Myn'ir on 'Courage' difficulty.",
+										description = AVAILABLE_AFTER_DEFEATING_KALISTHENE_ECHTHRA_AND_ALDRYN_MYNIR_DESCRIPTION,
 										provider = { "n", 168430 },	-- Dactylis
 										coord = { 29.9, 38.8, ARCHONS_RISE },
 										groups = {
@@ -826,7 +1026,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 										},
 									}),
 									q(61365, {	-- Splinterbark Nightmare
-										description = "Available after defeating Kalisthene, Echthra, and Aldryn & Myn'ir on 'Courage' difficulty.",
+										description = AVAILABLE_AFTER_DEFEATING_KALISTHENE_ECHTHRA_AND_ALDRYN_MYNIR_DESCRIPTION,
 										provider = { "n", 168430 },	-- Dactylis
 										coord = { 29.9, 38.8, ARCHONS_RISE },
 										groups = {
@@ -915,7 +1115,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 												i(182162),	-- Blueprint: Charm of Quickness
 											}),
 											n(LOYALTY, {
-												description = "Requires defeating the first 6 memories on 'Courage' difficulty (Kalisthene, Echthra, Alderyn & Myn'ir, Nuuminuuru, Craven Corinth, and Splinterbark Nightmare).",
+												description = REQUIRES_DEFEATING_THE_FIRST_MEMORIES_ON_COURAGE_DIFFICULTY_DESCRIPTION,
 												groups = {
 													crit(51079, {	-- Defeat Alderyn and Myn'ir in a Trial of Loyalty as Mikanikos
 														achievementID = 14852,	-- The Hoot of the Issue
@@ -939,7 +1139,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 											i(180482),	-- Blueprint: Charm of Fortitude
 										}),
 										n(LOYALTY, {
-											description = "Requires defeating the first 6 memories on 'Courage' difficulty (Kalisthene, Echthra, Alderyn & Myn'ir, Nuuminuuru, Craven Corinth, and Splinterbark Nightmare).",
+											description = REQUIRES_DEFEATING_THE_FIRST_MEMORIES_ON_COURAGE_DIFFICULTY_DESCRIPTION,
 											groups = {
 												crit(48623, ach(14502)),	-- Pursuing Loyalty - Echthra
 												i(184445),	-- Blueprint: Medallion of Service
@@ -954,7 +1154,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 											i(180472),	-- Blueprint: Deep Echo Trident
 										}),
 										n(LOYALTY, {
-											description = "Requires defeating the first 6 memories on 'Courage' difficulty (Kalisthene, Echthra, Alderyn & Myn'ir, Nuuminuuru, Craven Corinth, and Splinterbark Nightmare).",
+											description = REQUIRES_DEFEATING_THE_FIRST_MEMORIES_ON_COURAGE_DIFFICULTY_DESCRIPTION,
 											groups = {
 												crit(48622, ach(14502)),	-- Pursuing Loyalty - Kalisthene
 												i(180495),	-- Blueprint: Phial of Serenity
@@ -966,7 +1166,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 											i(182095),	-- Ascension Calling: Kleia (QI!)
 										}),
 										n(LOYALTY, {
-											description = "Requires defeating the first 6 memories on 'Courage' difficulty (Kalisthene, Echthra, Alderyn & Myn'ir, Nuuminuuru, Craven Corinth, and Splinterbark Nightmare).",
+											description = REQUIRES_DEFEATING_THE_FIRST_MEMORIES_ON_COURAGE_DIFFICULTY_DESCRIPTION,
 											groups = {
 												crit(48625, ach(14502)),	-- Pursuing Loyalty - Nuuminuuru
 												BRIGHTSCALE_HATCHLING,	-- (PET!)
@@ -986,7 +1186,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 							groups = {
 								n(QUESTS, {
 									q(61371, {	-- Athanos
-										description = "Available after defeating Kalisthene on 'Loyalty' difficulty.",
+										description = AVAILABLE_AFTER_DEFEATING_KALISTHENE_ON_LOYALTY_DIFFICULTY_DESCRIPTION,
 										provider = { "n", 168430 },	-- Dactylis
 										coord = { 29.9, 38.8, ARCHONS_RISE },
 										groups = {
@@ -999,7 +1199,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 										},
 									}),
 									q(61373, {	-- Azaruux, the Realm Ender
-										description = "Available after defeating Athanos, Mad Mortimer, and Thran'tiok on 'Courage' difficulty.",
+										description = AVAILABLE_AFTER_DEFEATING_ATHANOS_MAD_MORTIMER_AND_THRANTIOK_DESCRIPTION,
 										provider = { "n", 168430 },	-- Dactylis
 										coord = { 29.9, 38.8, ARCHONS_RISE },
 										groups = {
@@ -1057,7 +1257,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 										qi = 181471,	-- Humility's Guard (PQI!)
 									}),
 									q(61363, {	-- Mad Mortimer
-										description = "Available after defeating Kalisthene on 'Loyalty' difficulty.",
+										description = AVAILABLE_AFTER_DEFEATING_KALISTHENE_ON_LOYALTY_DIFFICULTY_DESCRIPTION,
 										provider = { "n", 168430 },	-- Dactylis
 										coord = { 29.9, 38.8, ARCHONS_RISE },
 										groups = {
@@ -1245,7 +1445,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 										},
 									}),
 									q(61367, {	-- Thran'tiok
-										description = "Available after defeating Kalisthene on 'Loyalty' difficulty.",
+										description = AVAILABLE_AFTER_DEFEATING_KALISTHENE_ON_LOYALTY_DIFFICULTY_DESCRIPTION,
 										provider = { "n", 168430 },	-- Dactylis
 										coord = { 29.9, 38.8, ARCHONS_RISE },
 										groups = {
@@ -1271,7 +1471,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 									}),
 									n(172412, {	-- Craven Corinth
 										n(LOYALTY, {
-											description = "Requires defeating Than'tiok, Mad Mortimer, and Athanos on 'Courage' difficulty; and unlocking Azaruux.",
+											description = REQUIRES_DEFEATING_THANTIOK_MAD_MORTIMER_AND_ATHANOS_ON_DESCRIPTION,
 											groups = {
 												crit(48626, ach(14502)),	-- Pursuing Loyalty - Craven Corinth
 												i(184411),	-- Blueprint: Gilded Abacus
@@ -1297,7 +1497,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 									}),
 									n(172682, {	-- Splinterbark Nightmare
 										n(LOYALTY, {
-											description = "Requires defeating Than'tiok, Mad Mortimer, and Athanos on 'Courage' difficulty; and unlocking Azaruux.",
+											description = REQUIRES_DEFEATING_THANTIOK_MAD_MORTIMER_AND_ATHANOS_ON_DESCRIPTION,
 											groups = {
 												crit(51080, {	-- Defeat Splinterbark Nightmare in a Trial of Loyalty as Mikanikos
 													achievementID = 14852,	-- The Hoot of the Issue
@@ -1312,7 +1512,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 											i(184349),	-- Blueprint: Vial of Lichfrost
 										}),
 										n(LOYALTY, {
-											description = "Requires unlocking and defeating Azaruux.",
+											description = REQUIRES_UNLOCKING_AND_DEFEATING_AZARUUX_DESCRIPTION,
 											groups = {
 												crit(48628, ach(14502)),	-- Pursuing Loyalty - Thran'tiok
 												i(181238),	-- Blueprint: Charm of Focus
@@ -1525,7 +1725,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 							groups = {
 								n(REWARDS, {
 									title(439,	{	-- <Name> the Ascended
-										description = "Finish all fights on Humility Difficulty.",
+										description = FINISH_ALL_FIGHTS_ON_HUMILITY_DIFFICULTY_DESCRIPTION,
 									}),
 									n(171873, {	-- Athanos
 										n(HUMILITY, {
@@ -1732,7 +1932,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 								coord = { 26.4, 33.8, ARCHONS_RISE },
 								groups = {
 									i(184444, {	-- Supplies for the Path
-										description = "Contains around 15-20 of each rare-quality crafting material for Path of Ascension crafting.",
+										description = CONTAINS_AROUND_OF_EACH_RARE_QUALITY_CRAFTING_MATERIAL_DESCRIPTION,
 										cost = { { "c", 1819, 5 } },	-- 5x Medallion of Service
 										groups = {
 											i(CALLOUSED_BONE),

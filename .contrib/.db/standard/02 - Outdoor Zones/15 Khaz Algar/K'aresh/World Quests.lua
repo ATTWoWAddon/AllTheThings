@@ -2,6 +2,26 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local ONLY_THE_FIRST_BAG_OF_THE_WEEK_ON_DESCRIPTION = createLocalizationString({
+	readable = "Only the first Bag of the Week on your entire B.Net Account can contain a Pet or a Mount!",
+	constant = "ONLY_THE_FIRST_BAG_OF_THE_WEEK_ON_DESCRIPTION",
+	export = true,
+	text = {
+		en = "|cFFE50D12Only the first Bag of the Week on your entire B.Net Account can contain a Pet or a Mount!|r",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "|cFFE50D12整个战网账号每周只有第一个袋子可能开出宠物或坐骑！|r",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(KHAZ_ALGAR, KARESH, {
 	n(WORLD_QUESTS, {
 		groups = bubbleDownFiltered({
@@ -96,7 +116,7 @@ maproot(KHAZ_ALGAR, KARESH, {
 					i(241353),	-- Hydrobite (QI!)
 					--
 					i(245611, {	-- Wriggling Pinnacle Cache
-						description = "|cFFE50D12Only the first Bag of the Week on your entire B.Net Account can contain a Pet or a Mount!|r",
+						description = ONLY_THE_FIRST_BAG_OF_THE_WEEK_ON_DESCRIPTION,
 						sym = {	-- K'aresh Zone Reward
 							{"select","mapID",KHAZ_ALGAR},{"pop"},
 							{"where","mapID",KARESH},{"pop"},

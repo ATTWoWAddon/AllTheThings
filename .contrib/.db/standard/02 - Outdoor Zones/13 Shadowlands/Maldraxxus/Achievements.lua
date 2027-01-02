@@ -2,6 +2,98 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local CLOSE_TO_THE_TOP_LEFT_CORNER_OF_THE_DESCRIPTION = createLocalizationString({
+	readable = "Close to the top-left corner of the final boss's map. On the left side of the slime poo...",
+	constant = "CLOSE_TO_THE_TOP_LEFT_CORNER_OF_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Close to the top-left corner of the final boss's map. On the left side of the slime pool, kill a green ooze and then turn left. Hairball is in a tiny alcove filled with fish skeletons and candles.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在最终首领地图的左上角附近。在黏液池左侧杀死一只绿色软泥怪，然后左转。毛球就在一个堆满鱼骨和蜡烛的小壁龛里。",
+		-- TODO: tw = "",
+	},
+});
+local UNDER_THE_BRIDGE_DESCRIPTION = createLocalizationString({
+	readable = "Under the bridge.",
+	constant = "UNDER_THE_BRIDGE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Under the bridge.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在桥下。",
+		-- TODO: tw = "",
+	},
+});
+local LIME_IS_ON_THE_BONE_ARCH_THAT_RUNS_DESCRIPTION = createLocalizationString({
+	readable = "Lime is on the bone arch that runs over the road.",
+	constant = "LIME_IS_ON_THE_BONE_ARCH_THAT_RUNS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Lime is on the bone arch that runs over the road.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "青柠在横跨道路的骨质拱门上。",
+		-- TODO: tw = "",
+	},
+});
+local MOLDSTOPHELES_IS_ON_AN_OFFSHOOT_ON_THE_SIDE_DESCRIPTION = createLocalizationString({
+	readable = "Moldstopheles is on an offshoot on the side of the big mushroom.",
+	constant = "MOLDSTOPHELES_IS_ON_AN_OFFSHOOT_ON_THE_SIDE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Moldstopheles is on an offshoot on the side of the big mushroom.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "莫德斯托菲勒斯在大蘑菇侧面长出的分支上。",
+		-- TODO: tw = "",
+	},
+});
+local NAPPING_INSIDE_A_SMALL_CRATE_DESCRIPTION = createLocalizationString({
+	readable = "Napping inside a small crate.",
+	constant = "NAPPING_INSIDE_A_SMALL_CRATE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Napping inside a small crate.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "正在一个小木箱里打盹。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(SHADOWLANDS, MALDRAXXUS, {
 	timeline = { ADDED_9_0_2_LAUNCH },
 	groups = {
@@ -148,7 +240,7 @@ maproot(SHADOWLANDS, MALDRAXXUS, {
 			ach(14634, {	-- Nine Afterlives
 				i(184449),	-- Jiggles's Favorite Toy (TOY!)
 				crit(49425, {	-- Hairball
-					description = "Close to the top-left corner of the final boss's map. On the left side of the slime pool, kill a green ooze and then turn left. Hairball is in a tiny alcove filled with fish skeletons and candles.",
+					description = CLOSE_TO_THE_TOP_LEFT_CORNER_OF_THE_DESCRIPTION,
 					crs = { 174195 },	-- Hairball
 					maps = {
 						1674,	-- Plaguefall
@@ -160,7 +252,7 @@ maproot(SHADOWLANDS, MALDRAXXUS, {
 					crs = { 174221 },	-- Snots
 				}),
 				crit(49427, {	-- Pus-In-Boots
-					description = "Under the bridge.",
+					description = UNDER_THE_BRIDGE_DESCRIPTION,
 					coord = { 50.2, 60.2, MALDRAXXUS },
 					crs = { 174223 },	-- Pus-In-Boots
 				}),
@@ -173,7 +265,7 @@ maproot(SHADOWLANDS, MALDRAXXUS, {
 					crs = { 174226 },	-- Mr. Jigglesworth
 				}),
 				crit(49430, {	-- Lime
-					description = "Lime is on the bone arch that runs over the road.",
+					description = LIME_IS_ON_THE_BONE_ARCH_THAT_RUNS_DESCRIPTION,
 					coord = { 51.0, 27.5, MALDRAXXUS },
 					crs = { 174230 },	-- Lime
 				}),
@@ -182,12 +274,12 @@ maproot(SHADOWLANDS, MALDRAXXUS, {
 					crs = { 174234 },	-- Mayhem
 				}),
 				crit(49432, {	-- Moldstopheles
-					description = "Moldstopheles is on an offshoot on the side of the big mushroom.",
+					description = MOLDSTOPHELES_IS_ON_AN_OFFSHOOT_ON_THE_SIDE_DESCRIPTION,
 					coord = { 47.5, 33.7, MALDRAXXUS },
 					crs = { 174236 },	-- Moldstopheles
 				}),
 				crit(49433, {	-- Meowmalade
-					description = "Napping inside a small crate.",
+					description = NAPPING_INSIDE_A_SMALL_CRATE_DESCRIPTION,
 					coord = { 34.3, 53.1, MALDRAXXUS },
 					crs = { 174237 },	-- Meowmalade
 				}),

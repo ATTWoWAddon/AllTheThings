@@ -2,6 +2,80 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local ACHIEVEMENT_CAN_BE_COMPLETED_IN_DRAGON_SOUL_DESCRIPTION = createLocalizationString({
+	readable = "Achievement can be completed in Dragon Soul.",
+	constant = "ACHIEVEMENT_CAN_BE_COMPLETED_IN_DRAGON_SOUL_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Achievement can be completed in Dragon Soul.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "该成就可以在“巨龙之魂”中完成。",
+		-- TODO: tw = "",
+	},
+});
+local THE_PETS_IN_THIS_ACHIEVEMENT_CANNOT_BE_TRACKED_DESCRIPTION = createLocalizationString({
+	readable = "The Pets in this Achievement cannot be tracked correctly by ATT due to Blizzard. Once a...",
+	constant = "THE_PETS_IN_THIS_ACHIEVEMENT_CANNOT_BE_TRACKED_DESCRIPTION",
+	export = true,
+	text = {
+		en = "|cFFE50D12The Pets in this Achievement cannot be tracked correctly by ATT due to Blizzard. Once all the Pets received /love, the Achievement will be tracked correctly once again.|r",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "|cFFE50D12由于暴雪的原因，ATT无法正确追踪此成就中的宠物。一旦所有宠物都收到了/love，该成就将再次被正确追踪。|r",
+		-- TODO: tw = "",
+	},
+});
+local STRATHOLME_FOUND_IN_THE_ROOM_WITH_COMMANDER_MALOR_DESCRIPTION = createLocalizationString({
+	readable = "Stratholme: Found in the room with Commander Malor.",
+	constant = "STRATHOLME_FOUND_IN_THE_ROOM_WITH_COMMANDER_MALOR_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Stratholme: Found in the room with Commander Malor.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "斯坦索姆：位于马洛尔指挥官的房间里。",
+		-- TODO: tw = "",
+	},
+});
+local SCHOLOMANCE_EAST_SIDE_WALL_NEAR_NORTH_EAST_CORNER_DESCRIPTION = createLocalizationString({
+	readable = "Scholomance: East side wall, near north-east corner of Lilian Voss encounter room.",
+	constant = "SCHOLOMANCE_EAST_SIDE_WALL_NEAR_NORTH_EAST_CORNER_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Scholomance: East side wall, near north-east corner of Lilian Voss encounter room.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "通灵学院：东侧墙壁，靠近莉莉安·沃斯战斗房间的东北角。",
+		-- TODO: tw = "",
+	},
+});
+
 root(ROOTS.Zones, {
 	-- TODO: some of these are lacking lots of information! (crs/coords/etc.)
 	n(ACHIEVEMENTS, {
@@ -1339,7 +1413,7 @@ root(ROOTS.Zones, {
 		})),
 		ach(5518, {	-- Stood in the Fire
 			-- #IF AFTER MOP
-			description = "Achievement can be completed in Dragon Soul.",
+			description = ACHIEVEMENT_CAN_BE_COMPLETED_IN_DRAGON_SOUL_DESCRIPTION,
 			-- #ENDIF
 			timeline = { ADDED_4_0_3_LAUNCH },
 			maps = {
@@ -1557,7 +1631,7 @@ root(ROOTS.Zones, {
 			},
 		}),
 		ach(1206, {	-- To All The Squirrels I've Loved Before
-			description = "|cFFE50D12The Pets in this Achievement cannot be tracked correctly by ATT due to Blizzard. Once all the Pets received /love, the Achievement will be tracked correctly once again.|r",
+			description = THE_PETS_IN_THIS_ACHIEVEMENT_CANNOT_BE_TRACKED_DESCRIPTION,
 			-- TODO: really would prefer an actual coords for each criteria instead of maps
 			timeline = { ADDED_3_0_2 },
 			groups = {
@@ -2215,7 +2289,7 @@ root(ROOTS.Zones, {
 		}),
 		o(175741, {	-- Kil'jaeden and the Shadow Pact
 			-- #if AFTER CATA
-			description = "Stratholme: Found in the room with Commander Malor.",
+			description = STRATHOLME_FOUND_IN_THE_ROOM_WITH_COMMANDER_MALOR_DESCRIPTION,
 			-- #endif
 			coords = {
 				-- #if AFTER LEGION
@@ -2420,7 +2494,7 @@ root(ROOTS.Zones, {
 		}),
 		o(175747, {	-- The Invasion of Draenor
 			-- #if AFTER CATA
-			description = "Scholomance: East side wall, near north-east corner of Lilian Voss encounter room.",
+			description = SCHOLOMANCE_EAST_SIDE_WALL_NEAR_NORTH_EAST_CORNER_DESCRIPTION,
 			-- #endif
 			maps = { SCHOLOMANCE },
 		}),
@@ -2525,7 +2599,7 @@ root(ROOTS.Zones, {
 		}),
 		o(175737, {	-- The Seven Kingdoms
 			-- #if AFTER CATA
-			description = "Stratholme: Found in the room with Commander Malor.",
+			description = STRATHOLME_FOUND_IN_THE_ROOM_WITH_COMMANDER_MALOR_DESCRIPTION,
 			-- #endif
 			maps = {
 				-- #if BEFORE MOP

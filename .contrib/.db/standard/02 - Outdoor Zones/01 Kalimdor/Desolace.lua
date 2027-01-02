@@ -2,6 +2,188 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local FOUND_IN_THE_SOUTHEASTERN_AREA_OF_DESOLACE_IT_DESCRIPTION = createLocalizationString({
+	readable = "Found in the southeastern area of Desolace. It only spawns during the night between 6:3...",
+	constant = "FOUND_IN_THE_SOUTHEASTERN_AREA_OF_DESOLACE_IT_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Found in the southeastern area of Desolace. It only spawns during the night between 6:30pm to 6:30am realm time.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "分布于凄凉之地东南部。仅在服务器时间下午6:30至次日上午6:30的夜间时段刷新。",
+		-- TODO: tw = "",
+	},
+});
+local FOUND_IN_THE_SOUTHEASTERN_AREA_OF_DESOLACE_IT_41F32_DESCRIPTION = createLocalizationString({
+	readable = "Found in the southeastern area of Desolace. It only spawns during the night between 6:3...",
+	constant = "FOUND_IN_THE_SOUTHEASTERN_AREA_OF_DESOLACE_IT_41F32_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Found in the southeastern area of Desolace. It only spawns during the night between 6:30pm to 6:30am PST(US)/CEST(EU)/AEST(OCE).",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "分布于凄凉之地东南部。仅在夜间刷新，时间为下午6:30至次日上午6:30，分别按美国太平洋标准时间、欧洲中欧夏令时、大洋洲澳大利亚东部标准时间计算。",
+		-- TODO: tw = "",
+	},
+});
+local THE_BIGGEST_CONCENTRATION_CAN_BE_FOUND_IN_DESOLACE_DESCRIPTION = createLocalizationString({
+	readable = "The biggest concentration can be found in Desolace, the orange section of open world Ma...",
+	constant = "THE_BIGGEST_CONCENTRATION_CAN_BE_FOUND_IN_DESOLACE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "The biggest concentration can be found in Desolace, the orange section of open world Maraudon. Can also be found in Deepholm around Therazane's Throne, beneath Silvermarsh, as well as inside Fungal Deep.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "最密集的分布地点位于凄凉之地，即玛拉顿的户外橙色区域。也可以在深岩之洲的塞拉赞恩的王座周围、银沼下方以及真菌深渊内找到。",
+		-- TODO: tw = "",
+	},
+});
+local BLUBBERGUT_WILL_ONLY_SPAWN_IF_YOU_WALK_TO_DESCRIPTION = createLocalizationString({
+	readable = "Blubbergut will only spawn if you walk to the end of the dock to trigger the spawn event.",
+	constant = "BLUBBERGUT_WILL_ONLY_SPAWN_IF_YOU_WALK_TO_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Blubbergut will only spawn if you walk to the end of the dock to trigger the spawn event.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "只有走到码头尽头触发刷新事件，布拉伯古特才会出现。",
+		-- TODO: tw = "",
+	},
+});
+local IF_THERE_ARENT_ANY_MORE_KODOS_SPAWNING_YOU_DESCRIPTION = createLocalizationString({
+	readable = "If there aren't any more kodos spawning, you may have luck killing the spawns around Sh...",
+	constant = "IF_THERE_ARENT_ANY_MORE_KODOS_SPAWNING_YOU_DESCRIPTION",
+	export = true,
+	text = {
+		en = "If there aren't any more kodos spawning, you may have luck killing the spawns around Shok'thokar (65, 68), (64, 77) and Shadowbreak Ravine (78, 76).",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "如果不再有科多兽刷新，不妨试着击杀肖克索卡（65, 68）、（64, 77）以及破影峡谷（78, 76）周围的刷新怪。",
+		-- TODO: tw = "",
+	},
+});
+local IF_YOU_COMPLETED_THIS_QUEST_PRIOR_TO_GO_DESCRIPTION = createLocalizationString({
+	readable = "If you completed this quest prior to 8.0.1, go to Karnum's Glade and speak with Karnum...",
+	constant = "IF_YOU_COMPLETED_THIS_QUEST_PRIOR_TO_GO_DESCRIPTION",
+	export = true,
+	text = {
+		en = "If you completed this quest prior to 8.0.1, go to Karnum's Glade and speak with Karnum Marshweaver (57.4, 47.6) and he'll grant you the rep.\n\n - Crieve",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "如果你在8.0.1之前已完成此任务，请前往卡努姆林地，与卡努姆·织沼（57.4, 47.6）交谈，他会为你补上声望。\n\n - 克里夫",
+		-- TODO: tw = "",
+	},
+});
+local TO_PROGRESS_THIS_QUEST_YOU_MUST_TALK_TO_DESCRIPTION = createLocalizationString({
+	readable = "To progress this quest, you must talk to & ride Khan Leh'Prah.",
+	constant = "TO_PROGRESS_THIS_QUEST_YOU_MUST_TALK_TO_DESCRIPTION",
+	export = true,
+	text = {
+		en = "To progress this quest, you must talk to & ride Khan Leh'Prah.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "要推进此任务，你必须与勒普拉可汗交谈并骑上他。",
+		-- TODO: tw = "",
+	},
+});
+local BRENDOL_IS_STEALTHED_BE_VIGILANT_DESCRIPTION = createLocalizationString({
+	readable = "Brendol is stealthed. Be vigilant!",
+	constant = "BRENDOL_IS_STEALTHED_BE_VIGILANT_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Brendol is stealthed. Be vigilant!",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "布伦多尔处于潜行状态。保持警惕！",
+		-- TODO: tw = "",
+	},
+});
+local IF_YOU_ABANDON_THIS_QUEST_YOU_CAN_PICK_DESCRIPTION = createLocalizationString({
+	readable = "If you abandon this quest, you can pick it up again from Cenarion Researcher Korrah at...",
+	constant = "IF_YOU_ABANDON_THIS_QUEST_YOU_CAN_PICK_DESCRIPTION",
+	export = true,
+	text = {
+		en = "If you abandon this quest, you can pick it up again from Cenarion Researcher Korrah at Ethel Rethor.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "如果放弃此任务，你可以在埃瑟尔·雷瑟从塞纳里奥研究员科拉那里再次接取。",
+		-- TODO: tw = "",
+	},
+});
+local IF_YOU_ABANDON_THIS_QUEST_YOU_CAN_PICK_5F3C3_DESCRIPTION = createLocalizationString({
+	readable = "If you abandon this quest, you can pick it up again from Captain Pentigast at Nijel's P...",
+	constant = "IF_YOU_ABANDON_THIS_QUEST_YOU_CAN_PICK_5F3C3_DESCRIPTION",
+	export = true,
+	text = {
+		en = "If you abandon this quest, you can pick it up again from Captain Pentigast at Nijel's Point.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "如果放弃此任务，你可以在尼耶尔前哨站从彭提加斯特队长那里再次接取。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(KALIMDOR, DESOLACE, {
 	lore =
 		-- #if AFTER CATA
@@ -56,15 +238,14 @@ maproot(KALIMDOR, DESOLACE, {
 				pet(483),	-- Horny Toad (PET!)
 				pet(482),	-- Rock Viper (PET!)
 				pet(485, {	-- Stone Armadillo (PET!)
-					description =
 						-- #if BEFORE 5.1.0
-						"Found in the southeastern area of Desolace. It only spawns during the night between 6:30pm to 6:30am realm time.",
+						description = FOUND_IN_THE_SOUTHEASTERN_AREA_OF_DESOLACE_IT_DESCRIPTION,
 						-- #else
-						"Found in the southeastern area of Desolace. It only spawns during the night between 6:30pm to 6:30am PST(US)/CEST(EU)/AEST(OCE).",
+						description = FOUND_IN_THE_SOUTHEASTERN_AREA_OF_DESOLACE_IT_41F32_DESCRIPTION,
 						-- #endif
 				}),
 				pet(480, {	-- Topaz Shale Hatchling (PET!)
-					description = "The biggest concentration can be found in Desolace, the orange section of open world Maraudon. Can also be found in Deepholm around Therazane's Throne, beneath Silvermarsh, as well as inside Fungal Deep.",
+					description = THE_BIGGEST_CONCENTRATION_CAN_BE_FOUND_IN_DESOLACE_DESCRIPTION,
 					coords = {
 						{ 26.8, 43.5, DESOLACE },	-- Maraudon entrance
 						{ 69.4, 68.2, DEEPHOLM },	-- Cavern beneath Silvermarsh
@@ -400,7 +581,7 @@ maproot(KALIMDOR, DESOLACE, {
 				},
 			}),
 			q(14334, {	-- Blubbergut
-				description = "Blubbergut will only spawn if you walk to the end of the dock to trigger the spawn event.",
+				description = BLUBBERGUT_WILL_ONLY_SPAWN_IF_YOU_WALK_TO_DESCRIPTION,
 				sourceQuest = 14337,	-- Shadowprey Village
 				qg = 12031,	-- Mai'Lahii
 				coord = { 22.6, 71.9, DESOLACE },
@@ -504,7 +685,7 @@ maproot(KALIMDOR, DESOLACE, {
 			}),
 			q(1385, {	-- Brutal Politics
 				-- #if BEFORE 4.0.3
-				description = "Once you complete 'Khan Hratha' for the Gelkis Clan, you can accept and start working on this quest. Bare in mind that it is quite-the-grind to get back to Friendly. Best of luck to you!",
+				description = [[~L.ONCE_YOU_COMPLETE_KHAN_HRATHA_FOR_THE_GELKIS_DESCRIPTION]],
 				-- #endif
 				qg = 5396,	-- Captain Pentigast
 				coord = { 66.7, 11.0, DESOLACE },
@@ -513,7 +694,7 @@ maproot(KALIMDOR, DESOLACE, {
 				lvl = 30,
 			}),
 			q(14309, {	-- Calming the Kodo
-				description = "If there aren't any more kodos spawning, you may have luck killing the spawns around Shok'thokar (65, 68), (64, 77) and Shadowbreak Ravine (78, 76).",
+				description = IF_THERE_ARENT_ANY_MORE_KODOS_SPAWNING_YOU_DESCRIPTION,
 				sourceQuest = 14304,	-- Blood Theory
 				qg = 36048,	-- Thressa Amberglen
 				qi = 49144,	-- Soothing Broth (QI!)
@@ -719,7 +900,7 @@ maproot(KALIMDOR, DESOLACE, {
 				},
 			}),
 			q(14394, {	-- Death to Agogridon
-				description = "If you completed this quest prior to 8.0.1, go to Karnum's Glade and speak with Karnum Marshweaver (57.4, 47.6) and he'll grant you the rep.\n\n - Crieve",
+				description = IF_YOU_COMPLETED_THIS_QUEST_PRIOR_TO_GO_DESCRIPTION,
 				sourceQuest = 14393,	-- Into the Fray!
 				qg = 36398,	-- Khan Leh'Prah
 				coord = { 72.3, 67.4, DESOLACE },
@@ -768,7 +949,7 @@ maproot(KALIMDOR, DESOLACE, {
 				},
 			}),
 			q(14318, {	-- Delicate Negotiations
-				description = "To progress this quest, you must talk to & ride Khan Leh'Prah.",
+				description = TO_PROGRESS_THIS_QUEST_YOU_MUST_TALK_TO_DESCRIPTION,
 				sourceQuests = {
 					14314,	-- Breakout!
 					14316,	-- Cenarion Property
@@ -925,11 +1106,10 @@ maproot(KALIMDOR, DESOLACE, {
 			}),
 			q(5421, {	-- Fish in a Bucket
 				-- #if BEFORE CATA
-				description =
 					-- #if AFTER CLASSIC
-					"You must be on the quest 'Catch of the Day' to accept this quest. It becomes unavailable after you turn in that quest as well.",
+					description = [[~L.YOU_MUST_BE_ON_THE_QUEST_CATCH_OF_0E774_DESCRIPTION]],
 					-- #else
-					"You must be on the quest 'Catch of the Day' to accept this quest. It becomes unavailable after you turn in that quest as well.\n\nConsideration: You can make 55s for every 5 Shellfish you turn in and sell the fish on the AH. Up to you if your time is worth more or not. On densely populated servers, probably not a good idea.",
+					description = [[~L.YOU_MUST_BE_ON_THE_QUEST_CATCH_OF_DESCRIPTION]],
 					-- #endif
 				cost = { { "i", 13545, 5 } },	-- Shellfish
 				repeatable = true,
@@ -1133,7 +1313,7 @@ maproot(KALIMDOR, DESOLACE, {
 				groups = {
 					objective(1, {	-- 0/1 Brendol's Satchel
 						provider = { "i", 49221 },	-- Brendol's Satchel
-						description = "Brendol is stealthed. Be vigilant!",
+						description = BRENDOL_IS_STEALTHED_BE_VIGILANT_DESCRIPTION,
 						cr = 36353,	-- Brendol
 					}),
 				},
@@ -1371,7 +1551,7 @@ maproot(KALIMDOR, DESOLACE, {
 				timeline = { ADDED_4_0_3 },
 			}),
 			q(14282, {	-- Mystery Solved
-				description = "If you abandon this quest, you can pick it up again from Cenarion Researcher Korrah at Ethel Rethor.",
+				description = IF_YOU_ABANDON_THIS_QUEST_YOU_CAN_PICK_DESCRIPTION,
 				sourceQuest = 14268,	-- Deep Impact
 				qg = 35773,	-- Cenarion Researcher Korrah
 				coord = { 38.8, 27.0, DESOLACE },
@@ -1588,7 +1768,7 @@ maproot(KALIMDOR, DESOLACE, {
 				},
 			}),
 			q(14364, {	-- Putting Their Heads Together (A)
-				description = "If you abandon this quest, you can pick it up again from Captain Pentigast at Nijel's Point.",
+				description = IF_YOU_ABANDON_THIS_QUEST_YOU_CAN_PICK_5F3C3_DESCRIPTION,
 				sourceQuest = 14363,	-- You'll Know it When You See It
 				qg = 5396,	-- Captain Pentigast
 				coord = { 66.7, 10.9, DESOLACE },
@@ -1964,7 +2144,7 @@ maproot(KALIMDOR, DESOLACE, {
 			}),
 			q(1382, {	-- Strange Alliance
 				-- #if BEFORE 4.0.3
-				description = "Once you complete 'Khan Hratha' for the Magram Clan, you can accept and start working on this quest. Bare in mind that it is quite-the-grind to get back to Friendly. Best of luck to you!",
+				description = [[~L.ONCE_YOU_COMPLETE_KHAN_HRATHA_FOR_THE_MAGRAM_DESCRIPTION]],
 				-- #endif
 				qg = 5396,	-- Captain Pentigast
 				coord = { 66.7, 11.0, DESOLACE },
@@ -2397,7 +2577,7 @@ maproot(KALIMDOR, DESOLACE, {
 				},
 			}),
 			q(14363, {	-- You'll Know It When You See It (A)
-				description = "If you abandon this quest, you can pick it up again from Captain Pentigast at Nijel's Point.",
+				description = IF_YOU_ABANDON_THIS_QUEST_YOU_CAN_PICK_5F3C3_DESCRIPTION,
 				sourceQuest = 14361,	-- Peace of Mind
 				qg = 5396,	-- Captain Pentigast
 				coord = { 66.7, 10.9, DESOLACE },
@@ -2556,7 +2736,7 @@ maproot(KALIMDOR, DESOLACE, {
 				-- #if AFTER CATA
 				sourceQuest = 14334,	-- Blubbergut
 				-- #endif
-				description = "You can interact with Shellfish Traps only during the quest |cFFE50D12Fish in a Bucket|r (5421).\n\nIf you want to obtain the |cFFFFFFFFBig Iron Fishing Pole|r, |cFFFFFFFFDO NOT|r turn in the quest until you do.",
+				description = [[~L.YOU_CAN_INTERACT_WITH_SHELLFISH_TRAPS_ONLY_DURING_DESCRIPTION]],
 				coords = {
 					{ 20.3, 71.3, DESOLACE },
 					{ 23.4, 77.1, DESOLACE },

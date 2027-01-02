@@ -2,6 +2,44 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local FOUND_ON_THE_TABLE_NEXT_TO_ARCHMAGE_ARUGAL_CE3D3_DESCRIPTION = createLocalizationString({
+	readable = "Found on the table next to Archmage Arugal in Shadowfang Keep.",
+	constant = "FOUND_ON_THE_TABLE_NEXT_TO_ARCHMAGE_ARUGAL_CE3D3_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Found on the table next to Archmage Arugal in Shadowfang Keep.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "可在影牙城堡的大法师阿鲁高旁边的桌子上找到。",
+		-- TODO: tw = "",
+	},
+});
+local AFTER_COMPLETING_THE_HORN_OF_XELTHOS_REACH_LEVEL_DESCRIPTION = createLocalizationString({
+	readable = "After completing The Horn of Xelthos, reach level 30 and enter a major city to receive...",
+	constant = "AFTER_COMPLETING_THE_HORN_OF_XELTHOS_REACH_LEVEL_DESCRIPTION",
+	export = true,
+	text = {
+		en = "After completing The Horn of Xelthos, reach level 30 and enter a major city to receive a letter from 'C'. You can then pick this up at the Dead Drop in Silverpine Forest.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "完成“泽尔索斯号角”后，达到30级并进入一座主要城市，就会收到一封来自“C”的信。然后你就可以在银松森林的密件投放点取得它。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(MAP.EASTERN_KINGDOMS, MAP.SILVERPINE_FOREST, {
 	lore = "Silverpine Forest is a vast ancient wood that runs along Lordaeron's rugged western coast. The land ranges from fairly flat to hilly, and is nestled among even taller mountains. The forest is eerily silent save for the occasional unnatural howling echoing among the trees. Mossy overhangs shiver in the cold breeze, and the trees are all sickly or dying. Dilapidated farmsteads and abandoned mines dot the land, home now to the darker denizens of the woods.\n\nThis woodland is haunted and wild, characterized by its tall, silver-barked pines towering over grassy knolls. The Alliance once protected Silverpine Forest when it was verdant and lively. Now the place is shrouded in ghostly mists. Forsaken control the northern forest. What remains of the human population retains control of the southern forest, but they are desperate and their forces thinly stretched. Dalaran sends frequent expeditions into Silverpine to defend these people and study the undead plague and worgen curse — a mysterious affliction that causes its victims to transform into bloodthirsty, lycanthropic worgen when the moon rises.",
 	icon = 236830,
@@ -136,7 +174,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.SILVERPINE_FOREST, {
 							{ "i", 267361 },	-- Enchanted Silver Ingot
 							{ "o", 629065 },	-- Enchanted Silver Ingot
 						},
-						description = "Found on the table next to Archmage Arugal in Shadowfang Keep.",
+						description = FOUND_ON_THE_TABLE_NEXT_TO_ARCHMAGE_ARUGAL_CE3D3_DESCRIPTION,
 					}),
 					q(95042, {	-- Seeking the Kor Gem
 						qg = 259649,	-- Ulric Frostveil
@@ -689,7 +727,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.SILVERPINE_FOREST, {
 							{ "n", 1773 },	-- Rot Hide Mystic
 							{ "n", 1772 },	-- Rot Hide Gladerunner
 						},
-						description = "You must kill Rot Hide Mystics and Rot Hide Gladerunners until Nightlash spawns.",
+						description = [[~L.YOU_MUST_KILL_ROT_HIDE_MYSTICS_AND_ROT_DESCRIPTION]],
 						coord = { 45.8, 20.4, MAP.SILVERPINE_FOREST },
 						cr = 1983,	-- Nightlash
 					}),
@@ -736,7 +774,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.SILVERPINE_FOREST, {
 			}),
 			q(78676, {	-- The Eye of Bhossca (1/2)
 				sourceQuest = 78307,	-- The Horn of Xelthos (2/2)
-				description = "After completing The Horn of Xelthos, reach level 30 and enter a major city to receive a letter from 'C'. You can then pick this up at the Dead Drop in Silverpine Forest.",
+				description = AFTER_COMPLETING_THE_HORN_OF_XELTHOS_REACH_LEVEL_DESCRIPTION,
 				provider = { "o", 410369 },	-- Dead Drop
 				coord = { 47.1, 71.1, MAP.SILVERPINE_FOREST },
 				timeline = { TIMELINE.ADDED_1_60_1 },
@@ -961,13 +999,13 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.SILVERPINE_FOREST, {
 				races = HORDE_ONLY,
 				groups = {
 					i(8491, {	-- Black Tabby Cat (PET!)
-						description = "This item is only naturally accessible to Horde players due to the allegiance of the mobs that drop this item.",
+						description = [[~L.THIS_ITEM_IS_ONLY_NATURALLY_ACCESSIBLE_TO_HORDE_6B844_DESCRIPTION]],
 					}),
 					i(4437, {	-- Channeler's Staff
-						description = "This item is only naturally accessible to Horde players due to the allegiance of the mobs that drop this item.",
+						description = [[~L.THIS_ITEM_IS_ONLY_NATURALLY_ACCESSIBLE_TO_HORDE_6B844_DESCRIPTION]],
 					}),
 					i(4436, {	-- Jewel-encrusted Sash
-						description = "This item is only naturally accessible to Horde players due to the allegiance of the mobs that drop this item.",
+						description = [[~L.THIS_ITEM_IS_ONLY_NATURALLY_ACCESSIBLE_TO_HORDE_6B844_DESCRIPTION]],
 					}),
 				},
 			}),
@@ -1314,11 +1352,11 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.SILVERPINE_FOREST, {
 				},
 			}),
 			i(4767, {	-- Coppercloth Gloves
-				description = "This item is only naturally accessible to Horde players due to the allegiance of the mobs that drop this item.",
+				description = [[~L.THIS_ITEM_IS_ONLY_NATURALLY_ACCESSIBLE_TO_HORDE_6B844_DESCRIPTION]],
 				cr = 3578,	-- Dalaran Miner
 			}),
 			i(5110, {	-- Dalaran Wizard's Robe
-				description = "This item is only naturally accessible to Horde players due to the allegiance of the mobs that drop this item.",
+				description = [[~L.THIS_ITEM_IS_ONLY_NATURALLY_ACCESSIBLE_TO_HORDE_6B844_DESCRIPTION]],
 				crs = {
 					2120,	-- Archmage Ataeric
 					1867,	-- Dalaran Apprentice

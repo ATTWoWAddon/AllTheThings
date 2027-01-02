@@ -2,6 +2,26 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local KILL_OVERWORKED_COOKS_CLICK_FRYING_PANS_QUICKLY_HIT_DESCRIPTION = createLocalizationString({
+	readable = "Kill Overworked Cooks, click Frying Pans, quickly hit other nearby creatures.",
+	constant = "KILL_OVERWORKED_COOKS_CLICK_FRYING_PANS_QUICKLY_HIT_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Kill Overworked Cooks, click Frying Pans, quickly hit other nearby creatures.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "击杀操劳过度的厨师，点击煎锅，然后迅速攻击附近的其他生物。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(KHAZ_ALGAR, THE_RINGING_DEEPS, {
 	n(ACHIEVEMENTS, {
 		ach(40837),	-- Adventurer of The Ringing Deeps (automated)
@@ -20,7 +40,7 @@ maproot(KHAZ_ALGAR, THE_RINGING_DEEPS, {
 		ach(40628),	-- Notable Machines (automated)
 		ach(40473),	-- Not So Quick Fix (automated)
 		ach(40731, {	-- Panhandled
-			description = "Kill Overworked Cooks, click Frying Pans, quickly hit other nearby creatures.",
+			description = KILL_OVERWORKED_COOKS_CLICK_FRYING_PANS_QUICKLY_HIT_DESCRIPTION,
 			_nocoordshift = true,
 			coords = {
 				{ 54.2, 76.8, THE_RINGING_DEEPS },

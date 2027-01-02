@@ -2,6 +2,26 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local COMBINE_MATHYSTRAL_AMULET_FRAGMENTS_INTO_A_MATHYSTRAL_AMULET_DESCRIPTION = createLocalizationString({
+	readable = "Combine 20 Mathystral Amulet Fragments into a Mathystral Amulet, then use it at the Fat...",
+	constant = "COMBINE_MATHYSTRAL_AMULET_FRAGMENTS_INTO_A_MATHYSTRAL_AMULET_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Combine 20 Mathystral Amulet Fragments into a Mathystral Amulet, then use it at the Fathom Stone at the bottom of the spiral staircase in the Ruins of Mathystra to summon him.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "将 20 个玛西斯泰拉护符碎片合成为一个玛西斯泰拉护符，然后在玛西斯泰拉废墟螺旋楼梯底部的深渊石处使用它来召唤他。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(MAP.KALIMDOR, MAP.DARKSHORE, {
 	lore = "This rocky area stretches along Kalimdor's north coast. Rains, winds and rocky beaches make the place inhospitable. Old night elf ruins stand crumbling on the cliffs, and murlocs and naga lurk within. The night elf village of Auberdine serves as a friendly trading post.",
 	icon = 236739,
@@ -448,7 +468,7 @@ maproot(MAP.KALIMDOR, MAP.DARKSHORE, {
 			}),
 			q(994, {	-- Escape Through Force
 				altQuests = { 995 },	-- Escape Through Stealth
-				description = "This quest becomes unavailable if you complete Escape Through Stealth",
+				description = [[~L.THIS_QUEST_BECOMES_UNAVAILABLE_IF_YOU_COMPLETE_ESCAPE_DESCRIPTION]],
 				sourceQuest = 993,	-- A Lost Master (2/2)
 				qg = 3692,	-- Volcor
 				coord = { 45.0, 85.4, MAP.DARKSHORE },
@@ -463,7 +483,7 @@ maproot(MAP.KALIMDOR, MAP.DARKSHORE, {
 			}),
 			q(995, {	-- Escape Through Stealth
 				altQuests = { 994 },	-- Escape Through Force
-				description = "This quest becomes unavailable if you complete Escape Through Force",
+				description = [[~L.THIS_QUEST_BECOMES_UNAVAILABLE_IF_YOU_COMPLETE_ESCAPE_3D9EC_DESCRIPTION]],
 				sourceQuest = 993,	-- A Lost Master (2/2)
 				qg = 3692,	-- Volcor
 				coord = { 45.0, 85.4, MAP.DARKSHORE },
@@ -517,7 +537,7 @@ maproot(MAP.KALIMDOR, MAP.DARKSHORE, {
 				},
 			}),
 			q(1579, {	-- Gaffer Jacks
-				description = 'Requires fishing skill level 30',
+				description = [[~L.REQUIRES_FISHING_SKILL_LEVEL_DESCRIPTION]],
 				qg = 3666,	-- Wizbang Cranktoggle
 				coord = { 37.0, 44.0, MAP.DARKSHORE },
 				requireSkill = FISHING,
@@ -729,7 +749,7 @@ maproot(MAP.KALIMDOR, MAP.DARKSHORE, {
 				lvl = 12,
 			}),
 			q(960, {	-- Onu is meditating
-				description = "To complete this quest you must return to Onu after you complete The Master's Glaive, but before you turn in The Twilight Camp.",
+				description = [[~L.TO_COMPLETE_THIS_QUEST_YOU_MUST_RETURN_TO_DESCRIPTION]],
 				sourceQuest = 944,	-- The Master's Glaive
 				qg = 3616,	-- Onu
 				coord = { 43.5, 76.3, MAP.DARKSHORE },
@@ -741,7 +761,7 @@ maproot(MAP.KALIMDOR, MAP.DARKSHORE, {
 				},
 			}),
 			q(961, {	-- Onu is meditating
-				description = "To complete this quest you must return to Onu after you complete The Twilight Camp, but before you turn in Return to Onu.",
+				description = [[~L.TO_COMPLETE_THIS_QUEST_YOU_MUST_RETURN_TO_DDF1F_DESCRIPTION]],
 				sourceQuest = 949,	-- The Twilight Camp
 				qg = 3616,	-- Onu
 				coord = { 43.5, 76.3, MAP.DARKSHORE },
@@ -924,7 +944,7 @@ maproot(MAP.KALIMDOR, MAP.DARKSHORE, {
 				},
 			}),
 			q(1141, {	-- The Family and the Fishing Pole
-				description = "Talk to Gubber Blump after accepting the quest to learn Fishing. Buy a Fishing Pole for 23c and a Shiny Bauble for 50c from Gubber Blump. Start fishing next to Gubber Blump to catch the fish required for the quest.",
+				description = [[~L.TALK_TO_GUBBER_BLUMP_AFTER_ACCEPTING_THE_QUEST_DESCRIPTION]],
 				qg = 10216,	-- Gubber Blump
 				coord = { 36.1, 44.9, MAP.DARKSHORE },
 				requireSkill = FISHING,
@@ -1098,7 +1118,7 @@ maproot(MAP.KALIMDOR, MAP.DARKSHORE, {
 				},
 			}),
 			q(990, {	-- Trek to Ashenvale
-				description = "The quest giver appears after turning in Escape Through Stealth. It takes some time until she offers this quest. Maybe 30 to 60 seconds. After a while she runs away again and you have to wait for somebody else to trigger this event, if you missed accepting this quest.",
+				description = [[~L.THE_QUEST_GIVER_APPEARS_AFTER_TURNING_IN_ESCAPE_DESCRIPTION]],
 				qg = 3694,	-- Sentinel Selarin
 				coord = { 39.3, 43.5, MAP.DARKSHORE },
 				maps = { MAP.ASHENVALE },
@@ -1129,7 +1149,7 @@ maproot(MAP.KALIMDOR, MAP.DARKSHORE, {
 				groups = {
 					objective(1, {	-- 0/1 Murkdeep slain
 						provider = { "n", 10323 },	-- Murkdeep
-						description = "Kill the murlocs at the camp and then a few waves of murlocs before Murkblood and a friend show up.",
+						description = [[~L.KILL_THE_MURLOCS_AT_THE_CAMP_AND_THEN_DESCRIPTION]],
 						coord = { 35.4, 76.4, MAP.DARKSHORE },
 					}),
 					i(15404),	-- Breakwater Girdle
@@ -1175,7 +1195,7 @@ maproot(MAP.KALIMDOR, MAP.DARKSHORE, {
 		n(RARES, {
 			n(270294, {	-- Baron Marinous
 				coord = { 59.0, 22.9, MAP.DARKSHORE },
-				description = "Combine 20 Mathystral Amulet Fragments into a Mathystral Amulet, then use it at the Fathom Stone at the bottom of the spiral staircase in the Ruins of Mathystra to summon him.",
+				description = COMBINE_MATHYSTRAL_AMULET_FRAGMENTS_INTO_A_MATHYSTRAL_AMULET_DESCRIPTION,
 				cost = { { "i", 279277, 1 } },	-- Mathystral Amulet
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				groups = {
@@ -1284,7 +1304,7 @@ maproot(MAP.KALIMDOR, MAP.DARKSHORE, {
 		}),
 		n(TREASURES, {
 			o(13359, {	-- Cat Figurine
-				description = "Can be found scattered around the Ruins of Mathystra. Rarely spawns a Ghost Saber which can be tamed by a Hunter and can also drop a Glowing Cat Figurine.",
+				description = [[~L.CAN_BE_FOUND_SCATTERED_AROUND_THE_RUINS_OF_DESCRIPTION]],
 				coord = { 58.9, 21.2, MAP.DARKSHORE },
 				groups = {
 					i(5332, {	-- Glowing Cat Figurine

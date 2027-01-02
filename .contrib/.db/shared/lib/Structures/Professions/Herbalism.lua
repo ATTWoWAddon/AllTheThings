@@ -1,6 +1,27 @@
 ---------------
 -- HERBALISM --
 ---------------
+
+-- Descriptions used by this file.
+local THIS_CAN_DROP_FROM_ANY_HERB_GATHERING_NODE_DESCRIPTION = createLocalizationString({
+	readable = "This can drop from any herb gathering node on Draenor.",
+	constant = "THIS_CAN_DROP_FROM_ANY_HERB_GATHERING_NODE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This can drop from any herb gathering node on Draenor.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "这可以由德拉诺的任意草药采集点掉落。",
+		-- TODO: tw = "",
+	},
+});
+
 CLASSIC_HERBALISM = {
 	r(2383, {	-- Find Herbs [Rank 1]
 		-- #if NOT ANYCLASSIC
@@ -110,7 +131,7 @@ MOP_HERBALISM = applyclassicphase(MOP_PHASE_LANDFALL, bubbleDownFiltered({ timel
 	applyclassicphase(BFA_PHASE_ONE, r(265827, {timeline = {ADDED_8_0_1_LAUNCH}})),	-- Herb Gathering (Pandaria)
 }));
 DRAENOR_HERBALISM = applyclassicphase(WOD_PHASE_ONE, i(111350, {
-	description = "This can drop from any herb gathering node on Draenor.",
+	description = THIS_CAN_DROP_FROM_ANY_HERB_GATHERING_NODE_DESCRIPTION,
 	timeline = { ADDED_6_0_3_LAUNCH },
 	groups = {
 		r(158745, {	-- Herb Gathering (Draenor Master)

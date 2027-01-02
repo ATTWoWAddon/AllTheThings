@@ -2,6 +2,134 @@
 --   D U N G E O N S  &  R A I D S  M O D U L E    --
 -----------------------------------------------------
 
+-- Descriptions used by this file.
+local YOU_MUST_COMPLETE_THE_FULL_QUEST_CHAIN_BEFORE_DESCRIPTION = createLocalizationString({
+	readable = "You must complete the full quest chain before the quest item will drop from the boss.",
+	constant = "YOU_MUST_COMPLETE_THE_FULL_QUEST_CHAIN_BEFORE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "You must complete the full quest chain before the quest item will drop from the boss.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "你必须完成整个任务链，任务物品才会从首领身上掉落。",
+		-- TODO: tw = "",
+	},
+});
+local LOCATED_BY_A_BOOKSHELF_ON_THE_SECOND_FLOOR_DESCRIPTION = createLocalizationString({
+	readable = "Located by a bookshelf on the second floor of the library in Legion Karazhan, after kil...",
+	constant = "LOCATED_BY_A_BOOKSHELF_ON_THE_SECOND_FLOOR_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Located by a bookshelf on the second floor of the library in Legion Karazhan, after killing Mana Devourer.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "位于军团再临卡拉赞图书馆二楼的书架旁，需先击杀法力吞噬者。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_VENDOR_IS_LOCATED_IN_THE_LIVERY_STABLES_D2DD9_DESCRIPTION = createLocalizationString({
+	readable = "This vendor is located in the Livery Stables.",
+	constant = "THIS_VENDOR_IS_LOCATED_IN_THE_LIVERY_STABLES_D2DD9_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This vendor is located in the Livery Stables.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "该商人位于马厩内。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_IS_A_RARE_DROP_THAT_EVENTUALLY_LEADS_DESCRIPTION = createLocalizationString({
+	readable = "This is a rare drop that eventually leads to adding Moroes as a follower.",
+	constant = "THIS_IS_A_RARE_DROP_THAT_EVENTUALLY_LEADS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This is a rare drop that eventually leads to adding Moroes as a follower.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "这是稀有掉落，最终可让摩罗斯成为追随者。",
+		-- TODO: tw = "",
+	},
+});
+local GO_TO_OPERA_AND_COMPLETE_THE_ENCOUNTER_CLICK_DESCRIPTION = createLocalizationString({
+	readable = "1. Go to Opera and complete the encounter. Click the fragment in the audience. 2. Head...",
+	constant = "GO_TO_OPERA_AND_COMPLETE_THE_ENCOUNTER_CLICK_DESCRIPTION",
+	export = true,
+	text = {
+		en = "1. Go to Opera and complete the encounter. Click the fragment in the audience.\n\n2. Head towards Maiden. Click the fragment in the room just before the boss.\n\n3. Go to Moroes and complete the encounter. Click the fragment behind the table. Pick up the key that appears on the ground after Moroes dies.\n\n4. Go to the spider room (the far top-right corner of Servant's Quarters) and click the fragment.\n\n5. Go to Curator, complete the encounter, and click the fragment.\n\nRun down to where Nightbane was summoned in the Burning Crusade days. Medivh will be there.\n\nTalk to Medivh.\n",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "1. 前往歌剧院并完成该战斗。点击观众席上的碎片。\n\n2. 前往贞洁圣女方向。点击首领前那个房间里的碎片。\n\n3. 前往摩罗斯处并完成战斗。点击桌子后面的碎片。摩罗斯死后拿起地上出现的钥匙。\n\n4. 前往蜘蛛房间（仆从区最右上角），点击碎片。\n\n5. 前往馆长处，完成战斗，然后点击碎片。\n\n沿路跑下去，来到燃烧的远征时期召唤夜之魇的地方。麦迪文会在那里。\n\n与麦迪文交谈。\n",
+		-- TODO: tw = "",
+	},
+});
+local IN_ORDER_TO_SUMMON_NIGHTBANE_YOU_MUST_FIND_DESCRIPTION = createLocalizationString({
+	readable = "In order to summon Nightbane, you must find Soul Fragments scattered throughout Karazha...",
+	constant = "IN_ORDER_TO_SUMMON_NIGHTBANE_YOU_MUST_FIND_DESCRIPTION",
+	export = true,
+	text = {
+		en = "In order to summon Nightbane, you must find Soul Fragments scattered throughout Karazhan.\n\n1. Go to Opera and complete the encounter. Click the fragment in the audience.\n\n2. Head towards Maiden. Click the fragment in the room just before the boss.\n\n3. Go to Moroes and complete the encounter. Click the fragment behind the table. Pick up the key that appears on the ground after Moroes dies.\n\n4. Go to the spider room (the far top-right corner of Servant's Quarters) and click the fragment.\n\n5. Go to Curator, complete the encounter, and click the fragment.\n\nRun down to where Nightbane was summoned in the Burning Crusade days. Medivh will be there.\n\nTalk to Medivh.\n",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "要召唤夜之魇，你必须找到散落在卡拉赞各处的灵魂碎片。\n\n1. 前往歌剧院并完成该战斗。点击观众席上的碎片。\n\n2. 前往贞洁圣女方向。点击首领前那个房间里的碎片。\n\n3. 前往摩罗斯处并完成战斗。点击桌子后面的碎片。摩罗斯死后拿起地上出现的钥匙。\n\n4. 前往蜘蛛房间（仆从区最右上角），点击碎片。\n\n5. 前往馆长处，完成战斗，然后点击碎片。\n\n沿路跑下去，来到燃烧的远征时期召唤夜之魇的地方。麦迪文会在那里。\n\n与麦迪文交谈。\n",
+		-- TODO: tw = "",
+	},
+});
+local YOU_MUST_COMPLETE_THE_FULL_QUEST_CHAIN_BEFORE_BEB0D_DESCRIPTION = createLocalizationString({
+	readable = "You must complete the full quest chain before this will drop from the boss.",
+	constant = "YOU_MUST_COMPLETE_THE_FULL_QUEST_CHAIN_BEFORE_BEB0D_DESCRIPTION",
+	export = true,
+	text = {
+		en = "You must complete the full quest chain before this will drop from the boss.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "你必须完成整个任务链，此物品才会从首领身上掉落。",
+		-- TODO: tw = "",
+	},
+});
+
 root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 	inst(860, {	-- Return to Karazhan
 		coord = { 46.7, 70.1, DEADWIND_PASS },
@@ -82,7 +210,7 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 					lvl = 110,
 				}),
 				q(45296, {	-- No Bones About It
-					description = "You must complete the full quest chain before the quest item will drop from the boss.",
+					description = YOU_MUST_COMPLETE_THE_FULL_QUEST_CHAIN_BEFORE_DESCRIPTION,
 					sourceQuest = 45295,	-- Return to Karazhan: Clearing Out the Cobwebs
 					qs = 143556,	-- Charred Bone Fragments (QS!)
 					groups = {
@@ -320,14 +448,14 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 			}),
 			n(TREASURES, {
 				i(208048, {	-- Ritual of the Voidmaw Felhunter (CI!)
-					description = "Located by a bookshelf on the second floor of the library in Legion Karazhan, after killing Mana Devourer.",
+					description = LOCATED_BY_A_BOOKSHELF_ON_THE_SECOND_FLOOR_DESCRIPTION,
 					provider = { "o", 405286 },	-- Torn Page
 					timeline = { ADDED_10_1_5 },
 				}),
 			}),
 			n(VENDORS, {
 				n(114815, {	-- Koren
-					description = "This vendor is located in the Livery Stables.",
+					description = THIS_VENDOR_IS_LOCATED_IN_THE_LIVERY_STABLES_D2DD9_DESCRIPTION,
 					groups = {
 						i(31395),	-- Plans: Iceguard Helm (RECIPE!)
 						i(31393),	-- Plans: Iceguard Breastplate (RECIPE!)
@@ -361,7 +489,7 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 					groups = {
 						i(138797),	-- Illusion: Mongoose (ILLUSION!)
 						i(142246, {	-- Broken Pocket Watch
-							description = "This is a rare drop that eventually leads to adding Moroes as a follower.",
+							description = THIS_IS_A_RARE_DROP_THAT_EVENTUALLY_LEADS_DESCRIPTION,
 						}),
 					},
 				}),
@@ -566,7 +694,7 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 						},
 					}),
 					ach(11430, {	-- One Night in Karazhan
-						description = "1. Go to Opera and complete the encounter. Click the fragment in the audience.\n\n2. Head towards Maiden. Click the fragment in the room just before the boss.\n\n3. Go to Moroes and complete the encounter. Click the fragment behind the table. Pick up the key that appears on the ground after Moroes dies.\n\n4. Go to the spider room (the far top-right corner of Servant's Quarters) and click the fragment.\n\n5. Go to Curator, complete the encounter, and click the fragment.\n\nRun down to where Nightbane was summoned in the Burning Crusade days. Medivh will be there.\n\nTalk to Medivh.\n",
+						description = GO_TO_OPERA_AND_COMPLETE_THE_ENCOUNTER_CLICK_DESCRIPTION,
 						crs = {
 							115038,	-- Image of Medivh
 							115013,	-- Soul Fragment
@@ -688,12 +816,12 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 					},
 				}),
 				n(114895, {	-- Nightbane
-					description = "In order to summon Nightbane, you must find Soul Fragments scattered throughout Karazhan.\n\n1. Go to Opera and complete the encounter. Click the fragment in the audience.\n\n2. Head towards Maiden. Click the fragment in the room just before the boss.\n\n3. Go to Moroes and complete the encounter. Click the fragment behind the table. Pick up the key that appears on the ground after Moroes dies.\n\n4. Go to the spider room (the far top-right corner of Servant's Quarters) and click the fragment.\n\n5. Go to Curator, complete the encounter, and click the fragment.\n\nRun down to where Nightbane was summoned in the Burning Crusade days. Medivh will be there.\n\nTalk to Medivh.\n",
+					description = IN_ORDER_TO_SUMMON_NIGHTBANE_YOU_MUST_FIND_DESCRIPTION,
 					cr = 115038,	-- Image of Medivh
 					groups = {
 						i(142552),	-- Smoldering Ember Wyrm (MOUNT!)
 						i(143556, {	-- Charred Bone Fragments
-							description = "You must complete the full quest chain before this will drop from the boss.",
+							description = YOU_MUST_COMPLETE_THE_FULL_QUEST_CHAIN_BEFORE_BEB0D_DESCRIPTION,
 						}),
 						i(142303),	-- Chestplate of Impenetrable Darkness
 						i(142203),	-- Harness of Smoldering Betrayal

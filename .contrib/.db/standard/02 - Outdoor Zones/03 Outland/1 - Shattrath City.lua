@@ -1,3 +1,113 @@
+-- Descriptions used by this file.
+local THIS_DAILY_QUEST_IS_ONLY_AVAILABLE_TO_CHARACTERS_DESCRIPTION = createLocalizationString({
+	readable = "This daily quest is only available to characters with Herbalism, Mining, or Skinning.",
+	constant = "THIS_DAILY_QUEST_IS_ONLY_AVAILABLE_TO_CHARACTERS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This daily quest is only available to characters with Herbalism, Mining, or Skinning.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "此日常任务仅对学习了草药学、采矿或剥皮的角色开放。",
+		-- TODO: tw = "",
+	},
+});
+local IF_YOU_WANT_TO_SWITCH_FROM_ALDOR_TO_DESCRIPTION = createLocalizationString({
+	readable = "If you want to switch from Aldor to Scryers, use this quest to regain lost Scryers repu...",
+	constant = "IF_YOU_WANT_TO_SWITCH_FROM_ALDOR_TO_DESCRIPTION",
+	export = true,
+	text = {
+		en = "If you want to switch from Aldor to Scryers, use this quest to regain lost Scryers reputation.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "如果你想从奥尔多转投占星者，可以用这个任务重新获得失去的占星者声望。",
+		-- TODO: tw = "",
+	},
+});
+local IF_YOU_WANT_TO_SWITCH_FROM_SCRYERS_TO_DESCRIPTION = createLocalizationString({
+	readable = "If you want to switch from Scryers to Aldor, use this quest to regain lost Aldor reputa...",
+	constant = "IF_YOU_WANT_TO_SWITCH_FROM_SCRYERS_TO_DESCRIPTION",
+	export = true,
+	text = {
+		en = "If you want to switch from Scryers to Aldor, use this quest to regain lost Aldor reputation.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "如果你想从占星者转投奥尔多，可以用这个任务重新获得失去的奥尔多声望。",
+		-- TODO: tw = "",
+	},
+});
+local WALKS_AROUND_THE_TERRACE_OF_LIGHT_DESCRIPTION = createLocalizationString({
+	readable = "Walks around the Terrace of Light.",
+	constant = "WALKS_AROUND_THE_TERRACE_OF_LIGHT_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Walks around the |cFFFFD700Terrace of Light|r.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在|cFFFFD700圣光广场|r四处走动。",
+		-- TODO: tw = "",
+	},
+});
+local SPEAK_TO_HER_AND_TELL_HER_SHES_QUITE_DESCRIPTION = createLocalizationString({
+	readable = "Speak to her and tell her she's quite the cook to learn these recipes.",
+	constant = "SPEAK_TO_HER_AND_TELL_HER_SHES_QUITE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Speak to her and tell her she's quite the cook to learn these recipes.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "与她交谈，告诉她她真是个了不起的厨师，就能学会这些食谱。",
+		-- TODO: tw = "",
+	},
+});
+local SHE_WILL_ONLY_SELL_THESE_RECIPES_TO_THOSE_DESCRIPTION = createLocalizationString({
+	readable = "She will only sell these recipes to those who have completed the quests that reward them.",
+	constant = "SHE_WILL_ONLY_SELL_THESE_RECIPES_TO_THOSE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "She will only sell these recipes to those who have completed the quests that reward them.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "她只会把这些食谱卖给已经完成奖励它们的任务的玩家。",
+		-- TODO: tw = "",
+	},
+});
+
 ---------------------------------------------------
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
@@ -654,7 +764,7 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 			}),
 			n(FACTIONS, {
 				faction(936, {	-- Shattrath City
-					description = "This is a hidden reputation. It might not count towards reputation achievements.",
+					description = [[~L.THIS_IS_A_HIDDEN_REPUTATION_IT_MIGHT_NOT_DESCRIPTION]],
 					collectible = false,
 				}),
 				faction(FACTION_LOWER_CITY, {	-- Lower City
@@ -862,7 +972,7 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					},
 				}),
 				applyclassicphase(TBC_PHASE_FIVE, q(11875, {	-- Gaining the Advantage
-					description = "This daily quest is only available to characters with Herbalism, Mining, or Skinning.",
+					description = THIS_DAILY_QUEST_IS_ONLY_AVAILABLE_TO_CHARACTERS_DESCRIPTION,
 					qg = 19202,	-- Emissary Mordin
 					maxReputation = { FACTION_SHATTERED_SUN_OFFENSIVE, EXALTED },
 					maps = { BLADES_EDGE_MOUNTAINS, HELLFIRE_PENINSULA, ISLE_OF_QUELDANAS, NAGRAND, NETHERSTORM, SHADOWMOON_VALLEY, TEROKKAR_FOREST, ZANGARMARSH },
@@ -981,7 +1091,7 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					},
 				}),
 				q(10025, {	-- More Basilisk Eyes
-					description = "If you want to switch from Aldor to Scryers, use this quest to regain lost Scryers reputation.",
+					description = IF_YOU_WANT_TO_SWITCH_FROM_ALDOR_TO_DESCRIPTION,
 					sourceQuest = 10024,	-- Voren'thal's Visions
 					qg = 18596,	-- Arcanist Adyria
 					coord = { 54.8, 22.6, SHATTRATH_CITY },
@@ -1062,7 +1172,7 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					},
 				}),
 				q(10019, {	-- More Venom Sacs
-					description = "If you want to switch from Scryers to Aldor, use this quest to regain lost Aldor reputation.",
+					description = IF_YOU_WANT_TO_SWITCH_FROM_SCRYERS_TO_DESCRIPTION,
 					sourceQuest = 10017,	-- Strained Supplies
 					qg = 18597,	-- Sha'nir
 					coord = { 64.2, 15.4, SHATTRATH_CITY },
@@ -1225,7 +1335,7 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					},
 				}),
 				q(10017, {	-- Strained Supplies
-					description = "If you want to switch from Scryers to Aldor, use this quest to regain lost Aldor reputation.",
+					description = IF_YOU_WANT_TO_SWITCH_FROM_SCRYERS_TO_DESCRIPTION,
 					qg = 18597,	-- Sha'nir
 					coord = { 64.2, 15.4, SHATTRATH_CITY },
 					minReputation = { FACTION_THE_SCRYERS, NEUTRAL },
@@ -1355,7 +1465,7 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					minReputation = { FACTION_THE_SCRYERS, NEUTRAL },
 				}),
 				q(10024, {	-- Voren'thal's Visions
-					description = "If you want to switch from Aldor to Scryers, use this quest to regain lost Scryers reputation.",
+					description = IF_YOU_WANT_TO_SWITCH_FROM_ALDOR_TO_DESCRIPTION,
 					qg = 18596,	-- Arcanist Adyria
 					coord = { 54.8, 22.6, SHATTRATH_CITY },
 					minReputation = { FACTION_THE_ALDOR, NEUTRAL },
@@ -1678,7 +1788,7 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					},
 				}),
 				q(10231, {	-- What Book? I Don't See Any Book.
-					description = "Walks around the |cFFFFD700Terrace of Light|r.",
+					description = WALKS_AROUND_THE_TERRACE_OF_LIGHT_DESCRIPTION,
 					sourceQuest = 10228,	-- Ezekiel
 					qg = 19715,	-- Ezekiel
 					coord = { 59.3, 35.6, SHATTRATH_CITY },
@@ -2392,7 +2502,7 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					},
 				}),
 				n(19186, {	-- Kylene <Barmaid>
-					description = "Speak to her and tell her she's quite the cook to learn these recipes.",
+					description = SPEAK_TO_HER_AND_TELL_HER_SHES_QUITE_DESCRIPTION,
 					coord = { 75.6, 32.6, SHATTRATH_CITY },
 					groups = applyclassicphase(TBC_PHASE_TWO, sharedData({ requireSkill = COOKING, timeline = { ADDED_2_1_2, REMOVED_4_0_1} }, {
 						recipe(42302),	-- Fisherman's Feast (RECIPE!)
@@ -2434,7 +2544,7 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 				}),
 				-- #endif
 				n(115546, {	-- Lunelli <Keeper of Lost Recipes>
-					description = "She will only sell these recipes to those who have completed the quests that reward them.",
+					description = SHE_WILL_ONLY_SELL_THESE_RECIPES_TO_THOSE_DESCRIPTION,
 					coord = { 64.2, 71.4, SHATTRATH_CITY },
 					timeline = { ADDED_7_1_0 },
 					groups = sharedData({ timeline = { ADDED_7_1_5} }, {

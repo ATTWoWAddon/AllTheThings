@@ -2,6 +2,152 @@
 --   D U N G E O N S  &  R A I D S  M O D U L E    --
 -----------------------------------------------------
 
+-- Descriptions used by this file.
+local THESE_SPAWN_ON_ANY_DIFFICULTY_BUT_YOULL_ONLY_DESCRIPTION = createLocalizationString({
+	readable = "These spawn on any difficulty, but you'll only get one per run, making this achievement...",
+	constant = "THESE_SPAWN_ON_ANY_DIFFICULTY_BUT_YOULL_ONLY_DESCRIPTION",
+	export = true,
+	text = {
+		en = "These spawn on any difficulty, but you'll only get one per run, making this achievement a six-run minimum.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "这些在任何难度下都会刷新，但每次副本只能获得一个，因此该成就至少需要通关六次。",
+		-- TODO: tw = "",
+	},
+});
+local FOUND_IN_THE_CHAMBER_OF_WAR_ROOM_IMMEDIATELY_DESCRIPTION = createLocalizationString({
+	readable = "Found in the Chamber of War Room immediately after the Amalgam of Souls fight, on a des...",
+	constant = "FOUND_IN_THE_CHAMBER_OF_WAR_ROOM_IMMEDIATELY_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Found in the Chamber of War Room immediately after the Amalgam of Souls fight, on a desk by the southern part of the room.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在击败灵魂聚合体后紧邻的作战会议室里，房间南侧的一张书桌上。",
+		-- TODO: tw = "",
+	},
+});
+local FOUND_IN_THE_GRAND_HALL_TO_THE_LEFT_DESCRIPTION = createLocalizationString({
+	readable = "Found in the Grand Hall, to the left of the broken staircase, by the bookshelves.",
+	constant = "FOUND_IN_THE_GRAND_HALL_TO_THE_LEFT_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Found in the Grand Hall, to the left of the broken staircase, by the bookshelves.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "位于大厅内，破损楼梯的左侧，书架旁。",
+		-- TODO: tw = "",
+	},
+});
+local FOUND_IN_THE_GRAND_HALL_ITS_IN_THE_DESCRIPTION = createLocalizationString({
+	readable = "Found in the Grand Hall, it's in the hallway connecting to the stairwell that takes you...",
+	constant = "FOUND_IN_THE_GRAND_HALL_ITS_IN_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Found in the Grand Hall, it's in the hallway connecting to the stairwell that takes you to Illysanna Ravencrest, tucked in the back on a desk.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "位于大厅内，在通往伊莉萨娜·拉文凯斯所在楼梯间的走廊里，藏在后方的一张书桌上。",
+		-- TODO: tw = "",
+	},
+});
+local FOUND_IN_RAVENSHOLD_THE_ROOM_FILLED_WITH_WYRMTONGUE_DESCRIPTION = createLocalizationString({
+	readable = "Found in Ravenshold, the room filled with Wyrmtongue Trickster, on a table by three boo...",
+	constant = "FOUND_IN_RAVENSHOLD_THE_ROOM_FILLED_WITH_WYRMTONGUE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Found in Ravenshold, the room filled with Wyrmtongue Trickster, on a table by three bookshelves and two weapon racks.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "位于渡鸦堡，也就是满是龙舌欺诈者的房间内，靠三座书架和两个武器架的一张桌子上。",
+		-- TODO: tw = "",
+	},
+});
+local FOUND_IN_ROOKS_RISE_IN_THE_SMALL_ROUND_DESCRIPTION = createLocalizationString({
+	readable = "Found in Rook's Rise, in the small round room connected to the stairs leading to Lord R...",
+	constant = "FOUND_IN_ROOKS_RISE_IN_THE_SMALL_ROUND_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Found in Rook's Rise, in the small round room connected to the stairs leading to Lord Ravencrest's Chamber after defeating Smashspite the Hateful.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "位于黑鸦高台，在击败憎恶的粉碎者后，通往拉文凯斯领主之室的楼梯相连的小圆形房间内。",
+		-- TODO: tw = "",
+	},
+});
+local FOUND_IN_LORD_RAVENCRESTS_CHAMBER_ON_THE_DESK_DESCRIPTION = createLocalizationString({
+	readable = "Found in Lord Ravencrest's Chamber on the desk, at the end of the instance.",
+	constant = "FOUND_IN_LORD_RAVENCRESTS_CHAMBER_ON_THE_DESK_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Found in Lord Ravencrest's Chamber on the desk, at the end of the instance.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "位于副本尽头的拉文凯斯领主之室内的书桌上。",
+		-- TODO: tw = "",
+	},
+});
+local PREVENT_A_SOUL_FROM_TOUCHING_THE_BOSS_FOR_DESCRIPTION = createLocalizationString({
+	readable = "Prevent a soul from touching the boss for 60 seconds during the intermission phase.",
+	constant = "PREVENT_A_SOUL_FROM_TOUCHING_THE_BOSS_FOR_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Prevent a soul from touching the boss for 60 seconds during the intermission phase.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "转阶段时，至少留住一个灵魂，连续 60 秒不让它碰到首领。",
+		-- TODO: tw = "",
+	},
+});
+
 root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 	inst(740, {	-- Black Rook Hold
 		coord = { 38.4, 50.8, VALSHARAH },
@@ -9,27 +155,27 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 		groups = {
 			n(ACHIEVEMENTS, {
 				ach(10709, {	-- You Used to Scrawl Me In Your Fel Tome (automated)
-					description = "These spawn on any difficulty, but you'll only get one per run, making this achievement a six-run minimum.",
+					description = THESE_SPAWN_ON_ANY_DIFFICULTY_BUT_YOULL_ONLY_DESCRIPTION,
 				}),
 			}),
 			n(TREASURES, {
 				o(252385, {	-- Torn Page
-					description = "Found in the Chamber of War Room immediately after the Amalgam of Souls fight, on a desk by the southern part of the room.",
+					description = FOUND_IN_THE_CHAMBER_OF_WAR_ROOM_IMMEDIATELY_DESCRIPTION,
 				}),
 				o(252386, {	-- Worn-Edged Page
-					description = "Found in the Grand Hall, to the left of the broken staircase, by the bookshelves.",
+					description = FOUND_IN_THE_GRAND_HALL_TO_THE_LEFT_DESCRIPTION,
 				}),
 				o(252387, {	-- Dog-Eared Page
-					description = "Found in the Grand Hall, it's in the hallway connecting to the stairwell that takes you to Illysanna Ravencrest, tucked in the back on a desk.",
+					description = FOUND_IN_THE_GRAND_HALL_ITS_IN_THE_DESCRIPTION,
 				}),
 				o(252388, {	-- Singed Page
-					description = "Found in Ravenshold, the room filled with Wyrmtongue Trickster, on a table by three bookshelves and two weapon racks.",
+					description = FOUND_IN_RAVENSHOLD_THE_ROOM_FILLED_WITH_WYRMTONGUE_DESCRIPTION,
 				}),
 				o(252390, {	-- Ink-Splattered Page
-					description = "Found in Rook's Rise, in the small round room connected to the stairs leading to Lord Ravencrest's Chamber after defeating Smashspite the Hateful.",
+					description = FOUND_IN_ROOKS_RISE_IN_THE_SMALL_ROUND_DESCRIPTION,
 				}),
 				o(252391, {	-- Hastily-Scrawled Page
-					description = "Found in Lord Ravencrest's Chamber on the desk, at the end of the instance.",
+					description = FOUND_IN_LORD_RAVENCRESTS_CHAMBER_ON_THE_DESK_DESCRIPTION,
 				}),
 			}),
 			n(WORLD_QUESTS, {
@@ -296,7 +442,7 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 						creatureID = 98542,	-- Amalgam of Souls
 						groups = {
 							ach(10710, {	-- Black Rook Moan
-								description = "Prevent a soul from touching the boss for 60 seconds during the intermission phase.",
+								description = PREVENT_A_SOUL_FROM_TOUCHING_THE_BOSS_FOR_DESCRIPTION,
 								crs = { 99663 },	-- Frustrated Soul
 							}),
 							i(136714),	-- Amalgam's Seventh Spine

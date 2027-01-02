@@ -55,7 +55,7 @@ ExportDB.OnTooltipDB.ForLockpicking = [[~function(t, tooltipInfo)
 	end
 end]];
 root(ROOTS.Professions, lockpicking({
-	description = "Lockpicking needs to be leveled up by practicing on lockboxes found in the world and junkboxes looted by using your pickpocket ability on appropriately leveled mobs.",
+	description = [[~L.LOCKPICKING_NEEDS_TO_BE_LEVELED_UP_BY_PRACTICING_DESCRIPTION]],
 	-- TODO: Maybe add a thing in the tooltip for suggestions on where to level next?
 	-- This makes it ignore the profession requirement.
 	DontEnforceSkillRequirements = true,

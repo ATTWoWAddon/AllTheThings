@@ -2,6 +2,404 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local THIS_EXPLAINS_THE_DISAPPEARANCE_OF_NAXXRAMAS_FROM_THE_DESCRIPTION = createLocalizationString({
+	readable = "This explains the disappearance of Naxxramas from the Eastern Plaguelands.",
+	constant = "THIS_EXPLAINS_THE_DISAPPEARANCE_OF_NAXXRAMAS_FROM_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This explains the disappearance of Naxxramas from the Eastern Plaguelands.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "这解释了纳克萨玛斯从东瘟疫之地消失的原因。",
+		-- TODO: tw = "",
+	},
+});
+local OOZING_BAGS_WITH_THE_BIGGEST_CHANCE_OF_CONTAINING_DESCRIPTION = createLocalizationString({
+	readable = "Oozing Bags with the biggest chance of containing the battle pet Disgusting Oozeling dr...",
+	constant = "OOZING_BAGS_WITH_THE_BIGGEST_CHANCE_OF_CONTAINING_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Oozing Bags with the biggest chance of containing the battle pet Disgusting Oozeling drops from creatures between level 53-59. Chromie time may be required.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "53–59 级生物掉落的黏糊袋子，开出战斗宠物恶心黏泥怪的几率最高。可能需要克罗米时间线。",
+		-- TODO: tw = "",
+	},
+});
+local THE_SLIMES_CAN_STILL_BE_FARMED_DURING_THE_DESCRIPTION = createLocalizationString({
+	readable = "The slimes can still be farmed during the 'Massacre At Light's Point' quest at the Deat...",
+	constant = "THE_SLIMES_CAN_STILL_BE_FARMED_DURING_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "The slimes can still be farmed during the 'Massacre At Light's Point' quest at the Death Knight starting area.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在死亡骑士起始区域的“光之点大屠杀”任务期间仍可刷软泥怪。",
+		-- TODO: tw = "",
+	},
+});
+local WITH_BLIZZARD_READDED_VANILLA_NAXXRAMAS_AND_THE_TIER_5DE3F_DESCRIPTION = createLocalizationString({
+	readable = "With 10.1.5, Blizzard readded vanilla Naxxramas and the tier 3 crafts. Unlocking this c...",
+	constant = "WITH_BLIZZARD_READDED_VANILLA_NAXXRAMAS_AND_THE_TIER_5DE3F_DESCRIPTION",
+	export = true,
+	text = {
+		en = "With 10.1.5, Blizzard readded vanilla Naxxramas and the tier 3 crafts. Unlocking this content requires completing following stages:\n\nStage 1: Memory of Scholomance, this unlocks Old Scholomance on an accound-wide basis, see the instructions in it's header in Western Plaguelands.\n\nStage 2: Obtain your first Argent Dawn Commission, see the instructions in the subheader below.\n\nHereafter any of your characters may need to have an Argent Dawn Commission equipped for any progression if the game does not automatically provide you with a substituting buff.\n\nStage 3: Experience Sleight of Hand, see the instructions in the subheader below.\n\nThe stages 4-6 takes place in Naxxramas. It is recommended to proceed with a Gnome or Goblin due to required parkouring in tight spaces.\nRequired items:\nAt least 1x Stratholme Holy Water\n3x Dark Rune\n20x Invader's Scourgestones\n1x Black Coffee, bought in Shattrath (70.6, 51.8) / Stormwind (69.4, 65.4)\n2x Speed potions if you do not have an ability like Burning Rush.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "自10.1.5版本起，暴雪重新加入了原版纳克萨玛斯和T3制造装备。解锁此内容需要完成以下阶段：\n\n阶段1：通灵学院的回忆，这将在账号范围内解锁旧通灵学院，请参阅西瘟疫之地中其标题下的说明。\n\n阶段2：获得你的第一枚银色黎明委任徽章，请参阅下方子标题中的说明。\n\n此后，如果游戏没有自动为你提供替代增益效果，你的任何角色都可能需要装备银色黎明委任徽章才能继续推进。\n\n阶段3：体验“妙手空空”，请参阅下方子标题中的说明。\n\n阶段4-6在纳克萨玛斯中进行。由于需要在狭窄空间里跳跃，建议使用侏儒或地精进行。\n所需物品：\n至少1瓶斯坦索姆圣水\n3枚黑暗符文\n20枚入侵者天灾石\n1杯黑咖啡，可在沙塔斯（70.6，51.8）/暴风城（69.4，65.4）购买\n2瓶速度药水，前提是你没有类似燃烧冲刺的技能。",
+		-- TODO: tw = "",
+	},
+});
+local LOCATED_BY_CORRINS_CROSSING_IN_THE_EASTERN_PLAGUELANDS_DESCRIPTION = createLocalizationString({
+	readable = "Located by Corrin's Crossing in the Eastern Plaguelands, by the building that used to b...",
+	constant = "LOCATED_BY_CORRINS_CROSSING_IN_THE_EASTERN_PLAGUELANDS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Located by Corrin's Crossing in the Eastern Plaguelands, by the building that used to be the inn. The painting is on the first floor, by the wall beside the stairs leading to the second floor.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "位于东瘟疫之地的考林路口，靠近过去曾是旅馆的建筑。画在一楼，就在通往二楼的楼梯旁的墙边。",
+		-- TODO: tw = "",
+	},
+});
+local LOCATED_BY_A_MEAT_WAGON_IN_DARROWSHIRE_DESCRIPTION = createLocalizationString({
+	readable = "Located by a meat wagon in Darrowshire.",
+	constant = "LOCATED_BY_A_MEAT_WAGON_IN_DARROWSHIRE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Located by a meat wagon in Darrowshire.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "位于达隆郡的一辆肉车旁。",
+		-- TODO: tw = "",
+	},
+});
+local LOCATED_IN_LIVE_STRATHOLME_NEAR_EZRA_GRIMMS_TOBACCO_DESCRIPTION = createLocalizationString({
+	readable = "Located in live Stratholme, near Ezra Grimm's tobacco place (enter the instance, take a...",
+	constant = "LOCATED_IN_LIVE_STRATHOLME_NEAR_EZRA_GRIMMS_TOBACCO_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Located in live Stratholme, near Ezra Grimm's tobacco place (enter the instance, take a left and another left). By a cart next to where Ezra Grimm spawns.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "位于活人侧的斯坦索姆，靠近埃兹拉·格里姆的烟草店（进入副本后左转，再左转）。在埃兹拉·格里姆刷新处旁边的一辆手推车旁。",
+		-- TODO: tw = "",
+	},
+});
+local ENTER_OLD_SCHOLOMANCE_AND_GO_TO_THE_ROOM_DESCRIPTION = createLocalizationString({
+	readable = "1. Enter Old Scholomance and go to the room with Rattlegore (beneath The Great Ossuary)...",
+	constant = "ENTER_OLD_SCHOLOMANCE_AND_GO_TO_THE_ROOM_DESCRIPTION",
+	export = true,
+	text = {
+		en = "1. Enter Old Scholomance and go to the room with Rattlegore (beneath The Great Ossuary). On the southwestern pile of bones can you find and loot the tiny object 'Cracked Argent Dawn Commission'.\n\n2. Obtain 1x Righteous Orb and 4x Truesilver Bars, and use the 'Cracked Argent Dawn Commission' to repair it. Equip your new 'Argent Dawn Commission'.\n\n3. Kill Darkmaster Gandling in Old Scholomance and loot the quest item 'Darkmaster's Scourgestone'.\n\n4. Accept the quest, and turn it in to the Argent Crusade representative in Light's Hope Chapel or Chillwind Camp/The Bulwark.\n\n5. You now have unlocked the ability to obtain Invader's Scourgestones on an account-wide basis, but it might require an Argent Dawm Commission to be equipped unless Scholomance/Stratholme/Nazzramas automatically gives you the eligibility as a buff. Your alts can get theirs by interacting with Duke Nicholas Zverenhoff in Light's Hope Chapel if eligibility is not automatically provided as buffs in the given instances.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "1. 进入旧通灵学院，前往血骨傀儡所在的房间（在大藏骨堂下方）。在西南角的骨堆上，可以找到并拾取那个小物件“破裂的银色黎明委任徽章”。\n\n2. 获得1个正义宝珠和4块真银锭，使用“破裂的银色黎明委任徽章”将其修复。装备你新的“银色黎明委任徽章”。\n\n3. 在旧通灵学院击杀黑暗院长加丁，拾取任务物品“黑暗院长的天灾石”。\n\n4. 接受任务，并将其交给圣光之愿礼拜堂或寒风营地/亡灵壁垒的银色十字军代表。\n\n5. 你现在已在账号范围内解锁了获取入侵者天灾石的能力，但可能需要装备银色黎明委任徽章，除非通灵学院/斯坦索姆/纳克萨玛斯自动以增益效果的形式赋予你资格。如果你的小号没有在相应副本中自动获得增益资格，可以前往圣光之愿礼拜堂与尼古拉斯·兹维伦霍夫公爵互动来获取。",
+		-- TODO: tw = "",
+	},
+});
+local MAKE_SURE_YOU_HAVE_EQUIPPED_YOUR_ARGENT_DAWN_DESCRIPTION = createLocalizationString({
+	readable = "1. Make sure you have equipped your Argent Dawn Commission, and enter Stratholme throug...",
+	constant = "MAKE_SURE_YOU_HAVE_EQUIPPED_YOUR_ARGENT_DAWN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "1. Make sure you have equipped your Argent Dawn Commission, and enter Stratholme through the Main Gate.\n\n2. Kill mobs until Eye of Nazzramas spawns. Kill it and loot 'Ward of Naxxramas'.\n\n3. Interact with a Supply Crate to obtain 'Stratholme Holy Water'.\n\n4. Clear a path from Festival Lane through Market Row to Crusader's Square.\n\n5. Use your 'Ward of Naxxramas' in Crusader's square to obtain truesight and you should find a Dread Ward by the southern gate. (Prematurely killing any bosses in Undead Stratholme will prevent this spawn!)\n\n6. Use your 'Stratholme Holy Water' on the Dread Ward. This will trigger 'Sleight of Hand', and a five minute timer.\n\n7. You now have 5 minutes to do the following:\n7.1: Get back to Festival Lane and enter Elder's Square of the Undead seaction of Stratholme.\n7.2: Kill all bosses in Undead Stratholme. Remember to also take out the cultists inside the ziggurats.\n7.3: After killing Lord Aurius Rivendare in Slaughter Square, head into the southern gate where the Naxxramas portal is blocked off.\n7.4: An undead creature named 'Hand of Naxxramas' should be waiting for you, and an Extra Action Button should appear. Use it to burn the creature to dust before the timer tuns out.\n\n8. Travel to Light's Hope Chapel and find Archmage Angela Dosantos at 75.5, 52.8. Interact with her first, and she will offer a version of the quest named 'The Dread Citadel - Naxxramas' appropriate to your reputation with Argent Dawn. (Lower standing means she requires more gold and reagents from you, Exalted makes it free.)\n\n9. You have now unlocked the ability to obtain Corruptor's Scourgestones on an accound-wide basis, as well as a portal to Naxxramas at coordinates 35.7, 23.1.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "1. 确保你已装备银色黎明委任徽章，并从正门进入斯坦索姆。\n\n2. 击杀怪物直到纳克萨玛斯之眼刷新。击杀它并拾取“纳克萨玛斯结界”。\n\n3. 与补给箱互动以获得“斯坦索姆圣水”。\n\n4. 清理出一条从节日小径穿过市场街通往十字军广场的道路。\n\n5. 在十字军广场使用“纳克萨玛斯结界”以获得真实视野，你应该能在南门旁找到一个恐惧结界。（过早击杀亡灵斯坦索姆中的任何首领都会阻止它刷新！）\n\n6. 对恐惧结界使用“斯坦索姆圣水”。这将触发“妙手空空”，并开始一个五分钟计时。\n\n7. 你现在有5分钟时间完成以下步骤：\n7.1：返回节日小径，进入斯坦索姆亡灵区的长者广场。\n7.2：击杀亡灵斯坦索姆中的所有首领。记得也要干掉通灵塔里的教徒。\n7.3：在屠宰广场击杀奥里乌斯·瑞文戴尔领主后，前往纳克萨玛斯传送门被封住的南门。\n7.4：一个名为“纳克萨玛斯之手”的亡灵生物应该正在等着你，同时会出现一个额外动作按钮。在计时结束前使用它将该生物烧成灰烬。\n\n8. 前往圣光之愿礼拜堂，在75.5，52.8处找到大法师安吉拉·多桑托斯。先与她互动，她会提供与你银色黎明声望相对应的名为“恐惧之城 - 纳克萨玛斯”的任务版本。（声望越低，她要求的金币和材料越多；崇拜则免费。）\n\n9. 你现在已解锁账号范围内获取腐蚀者天灾石的能力，以及在坐标35.7，23.1处通往纳克萨玛斯的传送门。",
+		-- TODO: tw = "",
+	},
+});
+local WHEN_YOU_HAVE_BOTH_THE_WARD_AND_HOLY_DESCRIPTION = createLocalizationString({
+	readable = "When you have both the ward and holy water, head to the entrance of the Crusader's Cath...",
+	constant = "WHEN_YOU_HAVE_BOTH_THE_WARD_AND_HOLY_DESCRIPTION",
+	export = true,
+	text = {
+		en = "When you have both the ward and holy water, head to the entrance of the Crusader's Cathedral, but don't enter there - Instead, use your Ward of Naxxramas and turn to the left. If done correctly, you will see a Dread Ward of Naxxramas right next to the gates there, Once you find the Dread Ward, toss your  Stratholme Holy Water in it.\n\nIf done correctly, you will receive a zone-wide yell, and a debuff called  Sleight of Hand. Once you get this debuff, you have 5 minutes to run all the way to the Undead side of Stratholme, to the gate to the left of the Necropolis where Lord Aurius Rivendare is located. You MUST kill Lord Aurius Rivendare to open the gate. If you arrive in time, a Hand of Naxxramas NPC will be there, and you will be able to use your Argent Dawn Commission to burn it to a crisp.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "当你同时拥有结界和圣水后，前往十字军大教堂的入口，但不要从那里进去——而是使用你的纳克萨玛斯结界并转向左侧。如果操作正确，你会看到纳克萨玛斯恐惧结界就在大门旁边。一旦找到恐惧结界，就把你的斯坦索姆圣水扔向它。\n\n如果操作正确，你会听到一条全区范围的呼喊，并获得一个名为“妙手空空”的减益效果。一旦获得这个减益，你就有5分钟时间一路跑到斯坦索姆的亡灵区，前往奥里乌斯·瑞文戴尔领主所在通灵塔左侧的大门。你必须击杀奥里乌斯·瑞文戴尔领主才能打开大门。如果你及时到达，一个纳克萨玛斯之手的非玩家角色会等在那里，你可以使用银色黎明委任徽章将它烧成焦炭。",
+		-- TODO: tw = "",
+	},
+});
+local TALK_TO_ARCHMAGE_AFTER_DEFEATING_HAND_OF_NAXXRAMAS_DESCRIPTION = createLocalizationString({
+	readable = "Talk to Archmage after defeating Hand of Naxxramas",
+	constant = "TALK_TO_ARCHMAGE_AFTER_DEFEATING_HAND_OF_NAXXRAMAS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Talk to Archmage after defeating Hand of Naxxramas",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "击败纳克萨玛斯之手后与大法师交谈",
+		-- TODO: tw = "",
+	},
+});
+local SEE_STAGE_FORGOTTEN_KNOWLEDGE_IN_NAXXRAMAS_DESCRIPTION = createLocalizationString({
+	readable = "See Stage 6 'Forgotten Knowledge' in Naxxramas.",
+	constant = "SEE_STAGE_FORGOTTEN_KNOWLEDGE_IN_NAXXRAMAS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "See Stage 6 'Forgotten Knowledge' in Naxxramas.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "参见纳克萨玛斯中的第6阶段“被遗忘的知识”。",
+		-- TODO: tw = "",
+	},
+});
+local TO_UNLOCK_THIS_VENDOR_YOU_ARE_REQUIRED_TO_DESCRIPTION = createLocalizationString({
+	readable = "To unlock this vendor you are required to complete the 'Wards of the Dread Citadel' sta...",
+	constant = "TO_UNLOCK_THIS_VENDOR_YOU_ARE_REQUIRED_TO_DESCRIPTION",
+	export = true,
+	text = {
+		en = "To unlock this vendor you are required to complete the 'Wards of the Dread Citadel' stage 6 named 'Forgotten Knowledge in Naxxramas.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "要解锁此商人，你需要完成“恐惧之城结界”的第6阶段，名为“纳克萨玛斯中的被遗忘的知识”。",
+		-- TODO: tw = "",
+	},
+});
+local EQUIP_THE_FULL_CRAFTED_SET_OF_GLACIAL_CLOTH_DESCRIPTION = createLocalizationString({
+	readable = "Equip the full crafted set of Glacial (cloth), Icebane (plate), Icy Scale (mail), or Po...",
+	constant = "EQUIP_THE_FULL_CRAFTED_SET_OF_GLACIAL_CLOTH_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Equip the full crafted set of Glacial (cloth), Icebane (plate), Icy Scale (mail), or Polar (leather). Note that the tailor-crafted Glacial Cloak is required for any of the sets!",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "装备全套制造的冰川（布甲）、冰灾（板甲）、冰鳞（锁甲）或极地（皮甲）套装。注意，所有套装都需要裁缝制造的冰川披风！",
+		-- TODO: tw = "",
+	},
+});
+local ALTHOUGH_THIS_IS_AN_EXPLICIT_DROP_FROM_BOSSES_DESCRIPTION = createLocalizationString({
+	readable = "Although this is an explicit drop from bosses in Old Scholomance and Stratholme, it wil...",
+	constant = "ALTHOUGH_THIS_IS_AN_EXPLICIT_DROP_FROM_BOSSES_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Although this is an explicit drop from bosses in Old Scholomance and Stratholme, it will not drop from indoor bosses in Stratholme living, AKA the Scarlet section of the dungeon.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "尽管这是旧通灵学院和斯坦索姆首领的明确掉落物，但它不会从活人斯坦索姆（即副本的血色区）的室内首领身上掉落。",
+		-- TODO: tw = "",
+	},
+});
+local COLLECT_ALL_OTHER_TRAVELERS_THEN_SPEAK_TO_BEEZIL_DESCRIPTION = createLocalizationString({
+	readable = "Collect all other travelers, then speak to Beezil at Light Hope's Chapel.",
+	constant = "COLLECT_ALL_OTHER_TRAVELERS_THEN_SPEAK_TO_BEEZIL_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Collect all other travelers, then speak to Beezil at Light Hope's Chapel.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "收集所有其他旅行者，然后与圣光之愿礼拜堂的比兹尔交谈。",
+		-- TODO: tw = "",
+	},
+});
+local IF_YOU_ABANDON_THIS_QUEST_YOU_CAN_PICK_42FB2_DESCRIPTION = createLocalizationString({
+	readable = "If you abandon this quest, you can pick it up again at Fiona's Caravan at the zone entr...",
+	constant = "IF_YOU_ABANDON_THIS_QUEST_YOU_CAN_PICK_42FB2_DESCRIPTION",
+	export = true,
+	text = {
+		en = "If you abandon this quest, you can pick it up again at Fiona's Caravan at the zone entrance on the border with Western Plaguelands.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "如果你放弃此任务，可以在区域入口处、靠近西瘟疫之地边界处菲奥娜的篷车重新接取。",
+		-- TODO: tw = "",
+	},
+});
+local IF_YOU_ABANDON_THIS_QUEST_YOU_CAN_PICK_38745_DESCRIPTION = createLocalizationString({
+	readable = "If you abandon this quest, you can pick it up again from Betina Bigglezink at Light's S...",
+	constant = "IF_YOU_ABANDON_THIS_QUEST_YOU_CAN_PICK_38745_DESCRIPTION",
+	export = true,
+	text = {
+		en = "If you abandon this quest, you can pick it up again from Betina Bigglezink at Light's Shield Tower.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "如果你放弃此任务，可以在圣光之盾塔的贝蒂娜·比格辛克处重新接取。",
+		-- TODO: tw = "",
+	},
+});
+local IF_YOU_ABANDON_THIS_QUEST_YOU_CAN_PICK_FC2CE_DESCRIPTION = createLocalizationString({
+	readable = "If you abandon this quest, you can pick it up again from Vex'tul at Eastwall Tower.",
+	constant = "IF_YOU_ABANDON_THIS_QUEST_YOU_CAN_PICK_FC2CE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "If you abandon this quest, you can pick it up again from Vex'tul at Eastwall Tower.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "如果你放弃此任务，可以在东墙塔楼的维克斯图尔处重新接取。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_VERSION_OF_THE_QUEST_IS_ONLY_AVAILABLE_DESCRIPTION = createLocalizationString({
+	readable = "This version of the quest is only available to those that have not yet completed the Wr...",
+	constant = "THIS_VERSION_OF_THE_QUEST_IS_ONLY_AVAILABLE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This version of the quest is only available to those that have not yet completed the Wrath Gate.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "此版本的任务仅对尚未完成愤怒之门的玩家开放。",
+		-- TODO: tw = "",
+	},
+});
+local POSITION_OF_ARGUS_HIGHBEACON_DEPENDS_ON_THE_POSITION_DESCRIPTION = createLocalizationString({
+	readable = "Position of Argus Highbeacon depends on the position of Fionas Caravan and the order of...",
+	constant = "POSITION_OF_ARGUS_HIGHBEACON_DEPENDS_ON_THE_POSITION_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Position of Argus Highbeacon depends on the position of Fionas Caravan and the order of quests you completed.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "阿尔戈斯·高灯的位置取决于菲奥娜篷车的位置以及你完成任务的顺序。",
+		-- TODO: tw = "",
+	},
+});
+local BEFORE_BEING_ABLE_TO_FARM_FOR_THIS_COMPANION_DESCRIPTION = createLocalizationString({
+	readable = "Before being able to farm for this companion, players must complete a quest chain from...",
+	constant = "BEFORE_BEING_ABLE_TO_FARM_FOR_THIS_COMPANION_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Before being able to farm for this companion, players must complete a quest chain from Fiona. When asked to choose a buff from the carriage, choose Fiona's Lucky Charm. This gives a buff with a blue rabbit's foot while in the zone.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在能够刷这个伙伴之前，玩家必须完成菲奥娜的任务链。当被要求从马车中选择一个增益效果时，选择菲奥娜的幸运符。这会提供一个在该区域时带有蓝色兔脚的增益效果。",
+		-- TODO: tw = "",
+	},
+});
+
 local CRAFTSMANS_WRIT_QUEST = function(id, itemID, cost)
 	return applyclassicphase(PHASE_SIX, q(id, {	-- Craftsman's Writ - Quest
 		provider = { "i", itemID },	-- Craftsman's Writ - Item
@@ -222,7 +620,7 @@ maproot(EASTERN_KINGDOMS, EASTERN_PLAGUELANDS, {
 							coord = { 55.2, 46.2, THE_SCARLET_ENCLAVE },
 							groups = {
 								i(39317, {	-- News From The North
-									description = "This explains the disappearance of Naxxramas from the Eastern Plaguelands.",
+									description = THIS_EXPLAINS_THE_DISAPPEARANCE_OF_NAXXRAMAS_FROM_THE_DESCRIPTION,
 								}),
 							},
 						}),
@@ -836,11 +1234,10 @@ maproot(EASTERN_KINGDOMS, EASTERN_PLAGUELANDS, {
 					}),
 					-- #if AFTER CATA
 					i(20768, {	-- Oozing Bag
-						description =
 							-- #if AFTER BFA
-							"Oozing Bags with the biggest chance of containing the battle pet Disgusting Oozeling drops from creatures between level 53-59. Chromie time may be required.",
+							description = OOZING_BAGS_WITH_THE_BIGGEST_CHANCE_OF_CONTAINING_DESCRIPTION,
 							-- #else
-							"The slimes can still be farmed during the 'Massacre At Light's Point' quest at the Death Knight starting area.",
+							description = THE_SLIMES_CAN_STILL_BE_FARMED_DURING_THE_DESCRIPTION,
 							-- #endif
 						coord = { 34.2, 43.8, THE_SCARLET_ENCLAVE },
 						crs = {
@@ -884,13 +1281,13 @@ maproot(EASTERN_KINGDOMS, EASTERN_PLAGUELANDS, {
 		-- #endif
 		-- #if AFTER 10.1.5
 		header(HEADERS.Achievement, 18372, {	-- Wards of the Dread Citadel
-			description = "With 10.1.5, Blizzard readded vanilla Naxxramas and the tier 3 crafts. Unlocking this content requires completing following stages:\n\nStage 1: Memory of Scholomance, this unlocks Old Scholomance on an accound-wide basis, see the instructions in it's header in Western Plaguelands.\n\nStage 2: Obtain your first Argent Dawn Commission, see the instructions in the subheader below.\n\nHereafter any of your characters may need to have an Argent Dawn Commission equipped for any progression if the game does not automatically provide you with a substituting buff.\n\nStage 3: Experience Sleight of Hand, see the instructions in the subheader below.\n\nThe stages 4-6 takes place in Naxxramas. It is recommended to proceed with a Gnome or Goblin due to required parkouring in tight spaces.\nRequired items:\nAt least 1x Stratholme Holy Water\n3x Dark Rune\n20x Invader's Scourgestones\n1x Black Coffee, bought in Shattrath (70.6, 51.8) / Stormwind (69.4, 65.4)\n2x Speed potions if you do not have an ability like Burning Rush.",
+			description = WITH_BLIZZARD_READDED_VANILLA_NAXXRAMAS_AND_THE_TIER_5DE3F_DESCRIPTION,
 			groups = {
 				header(HEADERS.Achievement, 18368, {	-- Memory of Scholomance
 					groups = {
 						n(TREASURES, {
 							o(403536, {	-- The Road Ahead
-								description = "Located by Corrin's Crossing in the Eastern Plaguelands, by the building that used to be the inn. The painting is on the first floor, by the wall beside the stairs leading to the second floor.",
+								description = LOCATED_BY_CORRINS_CROSSING_IN_THE_EASTERN_PLAGUELANDS_DESCRIPTION,
 								sourceQuests = 76250,	-- Spectral Essence
 								coord = { 55.0, 64.1, EASTERN_PLAGUELANDS },
 								timeline = { ADDED_10_2_5 },
@@ -899,7 +1296,7 @@ maproot(EASTERN_KINGDOMS, EASTERN_PLAGUELANDS, {
 								},
 							}),
 							o(403534, {	-- Trampled Doll
-								description = "Located by a meat wagon in Darrowshire.",
+								description = LOCATED_BY_A_MEAT_WAGON_IN_DARROWSHIRE_DESCRIPTION,
 								sourceQuests = 76250,	-- Spectral Essence
 								coord = { 35.7, 83.6, EASTERN_PLAGUELANDS },
 								timeline = { ADDED_10_2_5 },
@@ -908,7 +1305,7 @@ maproot(EASTERN_KINGDOMS, EASTERN_PLAGUELANDS, {
 								},
 							}),
 							o(403533, {	-- Undelivered Shipment of Smokes
-								description = "Located in live Stratholme, near Ezra Grimm's tobacco place (enter the instance, take a left and another left). By a cart next to where Ezra Grimm spawns.",
+								description = LOCATED_IN_LIVE_STRATHOLME_NEAR_EZRA_GRIMMS_TOBACCO_DESCRIPTION,
 								maps = { STRATHOLME },
 								sourceQuests = { 76250 },	-- Spectral Essence
 								timeline = { ADDED_10_1_5 },
@@ -920,10 +1317,10 @@ maproot(EASTERN_KINGDOMS, EASTERN_PLAGUELANDS, {
 					},
 				}),
 				header(HEADERS.Item, 12846, {	-- Argent Dawn Commission
-					description = "1. Enter Old Scholomance and go to the room with Rattlegore (beneath The Great Ossuary). On the southwestern pile of bones can you find and loot the tiny object 'Cracked Argent Dawn Commission'.\n\n2. Obtain 1x Righteous Orb and 4x Truesilver Bars, and use the 'Cracked Argent Dawn Commission' to repair it. Equip your new 'Argent Dawn Commission'.\n\n3. Kill Darkmaster Gandling in Old Scholomance and loot the quest item 'Darkmaster's Scourgestone'.\n\n4. Accept the quest, and turn it in to the Argent Crusade representative in Light's Hope Chapel or Chillwind Camp/The Bulwark.\n\n5. You now have unlocked the ability to obtain Invader's Scourgestones on an account-wide basis, but it might require an Argent Dawm Commission to be equipped unless Scholomance/Stratholme/Nazzramas automatically gives you the eligibility as a buff. Your alts can get theirs by interacting with Duke Nicholas Zverenhoff in Light's Hope Chapel if eligibility is not automatically provided as buffs in the given instances.",
+					description = ENTER_OLD_SCHOLOMANCE_AND_GO_TO_THE_ROOM_DESCRIPTION,
 					groups = {
 						o(403567, {		-- Cracked Argent Dawn Commission
-							description = "Can be found at the top of the southwest bone pile in Rattlegore's room. From the Great Ossuary, you can drop down from the southwest hole leading to Rattlegore's room and look down, it's a small object on the pile.\n\nThis is not visible if your character already has an Argent Dawn Commission or a Rune/Seal of the Dawn!",
+							description = [[~L.CAN_BE_FOUND_AT_THE_TOP_OF_THE_DESCRIPTION]],
 							timeline = { ADDED_10_1_5 },
 							maps = { 306 },
 							groups = {
@@ -942,7 +1339,7 @@ maproot(EASTERN_KINGDOMS, EASTERN_PLAGUELANDS, {
 							groups = {
 								i(206373, {	-- Darkmaster's Scourgestone (QI!)
 									provider = { "i", 12846 },	-- Argent Dawn Commission
-									description = "Drops only with equipped Argent Dawn Commission",
+									description = [[~L.DROPS_ONLY_WITH_EQUIPPED_ARGENT_DAWN_COMMISSION_DESCRIPTION]],
 									timeline = { ADDED_10_1_5 },
 								}),
 							},
@@ -950,7 +1347,7 @@ maproot(EASTERN_KINGDOMS, EASTERN_PLAGUELANDS, {
 					},
 				}),
 				header(HEADERS.Spell, 413407, {	-- Sleight of Hand
-					description = "1. Make sure you have equipped your Argent Dawn Commission, and enter Stratholme through the Main Gate.\n\n2. Kill mobs until Eye of Nazzramas spawns. Kill it and loot 'Ward of Naxxramas'.\n\n3. Interact with a Supply Crate to obtain 'Stratholme Holy Water'.\n\n4. Clear a path from Festival Lane through Market Row to Crusader's Square.\n\n5. Use your 'Ward of Naxxramas' in Crusader's square to obtain truesight and you should find a Dread Ward by the southern gate. (Prematurely killing any bosses in Undead Stratholme will prevent this spawn!)\n\n6. Use your 'Stratholme Holy Water' on the Dread Ward. This will trigger 'Sleight of Hand', and a five minute timer.\n\n7. You now have 5 minutes to do the following:\n7.1: Get back to Festival Lane and enter Elder's Square of the Undead seaction of Stratholme.\n7.2: Kill all bosses in Undead Stratholme. Remember to also take out the cultists inside the ziggurats.\n7.3: After killing Lord Aurius Rivendare in Slaughter Square, head into the southern gate where the Naxxramas portal is blocked off.\n7.4: An undead creature named 'Hand of Naxxramas' should be waiting for you, and an Extra Action Button should appear. Use it to burn the creature to dust before the timer tuns out.\n\n8. Travel to Light's Hope Chapel and find Archmage Angela Dosantos at 75.5, 52.8. Interact with her first, and she will offer a version of the quest named 'The Dread Citadel - Naxxramas' appropriate to your reputation with Argent Dawn. (Lower standing means she requires more gold and reagents from you, Exalted makes it free.)\n\n9. You have now unlocked the ability to obtain Corruptor's Scourgestones on an accound-wide basis, as well as a portal to Naxxramas at coordinates 35.7, 23.1.",
+					description = MAKE_SURE_YOU_HAVE_EQUIPPED_YOUR_ARGENT_DAWN_DESCRIPTION,
 					groups = {
 						i(206377, {	-- Ward of Naxxramas
 							cr = 10411,	-- Eye of Naxxramas
@@ -958,7 +1355,7 @@ maproot(EASTERN_KINGDOMS, EASTERN_PLAGUELANDS, {
 							timeline = { ADDED_10_1_5 },
 						}),
 						n(206148, {	-- Hand of Naxxramas
-							description = "When you have both the ward and holy water, head to the entrance of the Crusader's Cathedral, but don't enter there - Instead, use your Ward of Naxxramas and turn to the left. If done correctly, you will see a Dread Ward of Naxxramas right next to the gates there, Once you find the Dread Ward, toss your  Stratholme Holy Water in it.\n\nIf done correctly, you will receive a zone-wide yell, and a debuff called  Sleight of Hand. Once you get this debuff, you have 5 minutes to run all the way to the Undead side of Stratholme, to the gate to the left of the Necropolis where Lord Aurius Rivendare is located. You MUST kill Lord Aurius Rivendare to open the gate. If you arrive in time, a Hand of Naxxramas NPC will be there, and you will be able to use your Argent Dawn Commission to burn it to a crisp.",
+							description = WHEN_YOU_HAVE_BOTH_THE_WARD_AND_HOLY_DESCRIPTION,
 							sourceQuests = { 76257 },	-- Darkmaster's Scourgestone
 							questID = 76261,
 							maps = { 318 },	-- Stratholme - Undead
@@ -969,7 +1366,7 @@ maproot(EASTERN_KINGDOMS, EASTERN_PLAGUELANDS, {
 							},
 						}),
 						n(16116, {	-- Archmage Angela Dosantos
-							description = "Talk to Archmage after defeating Hand of Naxxramas",
+							description = TALK_TO_ARCHMAGE_AFTER_DEFEATING_HAND_OF_NAXXRAMAS_DESCRIPTION,
 							sourceQuests = { 76261 },	-- Hand of Naxxramas
 							coord = { 75.5, 52.8, EASTERN_PLAGUELANDS },
 							questID = 76262,
@@ -1035,10 +1432,10 @@ maproot(EASTERN_KINGDOMS, EASTERN_PLAGUELANDS, {
 					},
 				}),
 				header(HEADERS.Spell, 413594, {	-- Forgotten Knowledge
-					description = "See Stage 6 'Forgotten Knowledge' in Naxxramas.",
+					description = SEE_STAGE_FORGOTTEN_KNOWLEDGE_IN_NAXXRAMAS_DESCRIPTION,
 					groups = {
 						n(16365, {	-- Master Craftsman Omarion <Brotherhood of the Light>
-							description = "To unlock this vendor you are required to complete the 'Wards of the Dread Citadel' stage 6 named 'Forgotten Knowledge in Naxxramas.",
+							description = TO_UNLOCK_THIS_VENDOR_YOU_ARE_REQUIRED_TO_DESCRIPTION,
 							sourceQuest = 76290,	-- Omarion's Second Handbook
 							coord = { 75.6, 52.0, EASTERN_PLAGUELANDS },
 							groups = sharedData({
@@ -1082,7 +1479,7 @@ maproot(EASTERN_KINGDOMS, EASTERN_PLAGUELANDS, {
 						}),
 						n(ACHIEVEMENTS, {
 							ach(18557, {	-- Never Bothered, Anyway
-								description = "Equip the full crafted set of Glacial (cloth), Icebane (plate), Icy Scale (mail), or Polar (leather). Note that the tailor-crafted Glacial Cloak is required for any of the sets!",
+								description = EQUIP_THE_FULL_CRAFTED_SET_OF_GLACIAL_CLOTH_DESCRIPTION,
 								timeline = { ADDED_10_1_5 },
 							}),
 							ach(18616, {	-- Putting Wilhelm Out of Business
@@ -1143,7 +1540,7 @@ maproot(EASTERN_KINGDOMS, EASTERN_PLAGUELANDS, {
 				}),
 				n(COMMON_BOSS_DROPS, {
 					i(206374, {	-- Invader's Scourgestone
-						description = "Although this is an explicit drop from bosses in Old Scholomance and Stratholme, it will not drop from indoor bosses in Stratholme living, AKA the Scarlet section of the dungeon.",
+						description = ALTHOUGH_THIS_IS_AN_EXPLICIT_DROP_FROM_BOSSES_DESCRIPTION,
 						maps = { STRATHOLME },
 						timeline = { ADDED_10_1_5 },
 					}),
@@ -1290,7 +1687,7 @@ maproot(EASTERN_KINGDOMS, EASTERN_PLAGUELANDS, {
 						sourceQuest = 27457,	-- An Opportune Alliance
 					}),
 					crit(17428, {	-- Beezil Linkspanner
-						description = "Collect all other travelers, then speak to Beezil at Light Hope's Chapel.",
+						description = COLLECT_ALL_OTHER_TRAVELERS_THEN_SPEAK_TO_BEEZIL_DESCRIPTION,
 						_npcs = { 46022 },	-- Beezil Linkspanner
 					}),
 					i(248796, {	-- Goldshire Food Cart (DECOR!)
@@ -1374,7 +1771,7 @@ maproot(EASTERN_KINGDOMS, EASTERN_PLAGUELANDS, {
 				cr = 44232,	-- Janice Myers <Flight Master>
 				coord = { 34.9, 67.9, EASTERN_PLAGUELANDS },
 				-- #else
-				description = "If Plaguewood Tower is controlled by your faction, you can fly to this tower.",
+				description = [[~L.IF_PLAGUEWOOD_TOWER_IS_CONTROLLED_BY_YOUR_FACTION_DESCRIPTION]],
 				collectible = false,
 				-- #endif
 			}),
@@ -1383,7 +1780,7 @@ maproot(EASTERN_KINGDOMS, EASTERN_PLAGUELANDS, {
 				cr = 44230,	-- Richard Trueflight <Flight Master>
 				coord = { 61.6, 43.8, EASTERN_PLAGUELANDS },
 				-- #else
-				description = "If Plaguewood Tower is controlled by your faction, you can fly to this tower.",
+				description = [[~L.IF_PLAGUEWOOD_TOWER_IS_CONTROLLED_BY_YOUR_FACTION_DESCRIPTION]],
 				collectible = false,
 				-- #endif
 			}),
@@ -1421,7 +1818,7 @@ maproot(EASTERN_KINGDOMS, EASTERN_PLAGUELANDS, {
 				cr = 28621,	-- Grayson Ironwing <Flight Master>
 				coord = { 51.4, 21.3, EASTERN_PLAGUELANDS },
 				-- #else
-				description = "If Plaguewood Tower is controlled by your faction, you can fly to this tower.",
+				description = [[~L.IF_PLAGUEWOOD_TOWER_IS_CONTROLLED_BY_YOUR_FACTION_DESCRIPTION]],
 				collectible = false,
 				-- #endif
 			}),
@@ -1443,7 +1840,7 @@ maproot(EASTERN_KINGDOMS, EASTERN_PLAGUELANDS, {
 					-- #endif
 				},
 				-- #if BEFORE 4.0.3.13277
-				description = "If this tower is controlled by your faction, you can fly from this tower to the other towers your faction controls.",
+				description = [[~L.IF_THIS_TOWER_IS_CONTROLLED_BY_YOUR_FACTION_DESCRIPTION]],
 				collectible = false,
 				-- #endif
 			}),
@@ -1517,7 +1914,7 @@ maproot(EASTERN_KINGDOMS, EASTERN_PLAGUELANDS, {
 				},
 			}),
 			q(27372, {	-- A Gift For Fiona
-				description = "If you abandon this quest, you can pick it up again at Fiona's Caravan at the zone entrance on the border with Western Plaguelands.",
+				description = IF_YOU_ABANDON_THIS_QUEST_YOU_CAN_PICK_42FB2_DESCRIPTION,
 				sourceQuest = 27371,	-- What I Do Best
 				qg = 45429,	-- Tarenar Sunstrike
 				coord = { 8.9, 66.5, EASTERN_PLAGUELANDS },
@@ -1977,7 +2374,7 @@ maproot(EASTERN_KINGDOMS, EASTERN_PLAGUELANDS, {
 				},
 			}),
 			q(27453, {	-- Catalysm
-				description = "If you abandon this quest, you can pick it up again from Betina Bigglezink at Light's Shield Tower.",
+				description = IF_YOU_ABANDON_THIS_QUEST_YOU_CAN_PICK_38745_DESCRIPTION,
 				sourceQuests = {
 					27452,	-- Dark Garb
 					27451,	-- To Kill With Purpose
@@ -2841,7 +3238,7 @@ maproot(EASTERN_KINGDOMS, EASTERN_PLAGUELANDS, {
 				},
 			}),
 			q(27482, {	-- Into the Flames
-				description = "If you abandon this quest, you can pick it up again from Vex'tul at Eastwall Tower.",
+				description = IF_YOU_ABANDON_THIS_QUEST_YOU_CAN_PICK_FC2CE_DESCRIPTION,
 				sourceQuest = 27481,	-- Out of the Ziggurat
 				qg = 45574,	-- Vex'tul (mobileNPC)
 				coords = {	-- Walks back-and-forth between these two points
@@ -2927,7 +3324,7 @@ maproot(EASTERN_KINGDOMS, EASTERN_PLAGUELANDS, {
 				},
 			}),
 			q(27454, {	-- Just a Drop in the Bucket
-				description = "If you abandon this quest, you can pick it up again from Betina Bigglezink at Light's Shield Tower.",
+				description = IF_YOU_ABANDON_THIS_QUEST_YOU_CAN_PICK_38745_DESCRIPTION,
 				sourceQuest = 27453,	-- Catalysm
 				qg = 11035,	-- Betina Bigglezink
 				coord = { 53.2, 54.6, EASTERN_PLAGUELANDS },
@@ -3686,7 +4083,7 @@ maproot(EASTERN_KINGDOMS, EASTERN_PLAGUELANDS, {
 			}),
 			q(6144, {	-- The Call to Command
 				-- #if AFTER 3.3.0
-				description = "This version of the quest is only available to those that have not yet completed the Wrath Gate.",
+				description = THIS_VERSION_OF_THE_QUEST_IS_ONLY_AVAILABLE_DESCRIPTION,
 				-- #endif
 				sourceQuests = {
 					6135,	-- Duskwing, Oh How I Hate Thee...
@@ -3804,7 +4201,7 @@ maproot(EASTERN_KINGDOMS, EASTERN_PLAGUELANDS, {
 			}),
 			q(6145, {	-- The Crimson Courier
 				-- #if AFTER 3.3.0
-				description = "This version of the quest is only available to those that have not yet completed the Wrath Gate.",
+				description = THIS_VERSION_OF_THE_QUEST_IS_ONLY_AVAILABLE_DESCRIPTION,
 				-- #endif
 				sourceQuest = 6144,	-- The Call to Command
 				qgs = {
@@ -3898,7 +4295,7 @@ maproot(EASTERN_KINGDOMS, EASTERN_PLAGUELANDS, {
 				},
 			})),
 			q(27532, {	-- The Plaguewood Tower
-				description = "Position of Argus Highbeacon depends on the position of Fionas Caravan and the order of quests you completed.",
+				description = POSITION_OF_ARGUS_HIGHBEACON_DEPENDS_ON_THE_POSITION_DESCRIPTION,
 				sourceQuest = 27522,	-- Beat it Out of Them
 				qg = 45451,	-- Argus Highbeacon
 				qi = 61362,	-- Highbeacon's Parcel
@@ -4057,7 +4454,7 @@ maproot(EASTERN_KINGDOMS, EASTERN_PLAGUELANDS, {
 					}),
 					i(15454),	-- Mortar and Pestle
 					i(15447, {	-- Living Rot
-						description = "PROTIP: Do NOT loot these until you have a couple of creatures killed nearby. The timer starts the second you pick it up.",
+						description = [[~L.PROTIP_DO_NOT_LOOT_THESE_UNTIL_YOU_HAVE_DESCRIPTION]],
 					}),
 				},
 			}),
@@ -4086,7 +4483,7 @@ maproot(EASTERN_KINGDOMS, EASTERN_PLAGUELANDS, {
 					}),
 					i(15454),	-- Mortar and Pestle
 					i(15447, {	-- Living Rot
-						description = "PROTIP: Do NOT loot these until you have a couple of creatures killed nearby. The timer starts the second you pick it up.",
+						description = [[~L.PROTIP_DO_NOT_LOOT_THESE_UNTIL_YOU_HAVE_DESCRIPTION]],
 					}),
 				},
 			}),
@@ -4330,7 +4727,7 @@ maproot(EASTERN_KINGDOMS, EASTERN_PLAGUELANDS, {
 				},
 			}),
 			applyclassicphase(PHASE_SIX, q(9165, {	-- Writ of Safe Passage
-				description = "Twice per day, Guard Didier starts a caravan westward. Simply protect him and the mules, but if any of them die, it's over. After the caravan arrives at its destination, he will offer this quest.",
+				description = [[~L.TWICE_PER_DAY_GUARD_DIDIER_STARTS_A_CARAVAN_DESCRIPTION]],
 				qg = 16226,	-- Guard Didier <Brotherhood of the Light>
 				coords = {
 					-- #if AFTER WRATH
@@ -4647,7 +5044,7 @@ maproot(EASTERN_KINGDOMS, EASTERN_PLAGUELANDS, {
 			}),
 		}),
 		n(REWARDS, {
-			description = "These are rewarded from multiple quests in the zone. Refer to the individual item tooltips for more information.",
+			description = [[~L.THESE_ARE_REWARDED_FROM_MULTIPLE_QUESTS_IN_THE_DESCRIPTION]],
 			groups = {
 				CRAFTSMANS_WRIT_QUEST(9188, 22609, { "i", 14104, 6 }),	-- Craftsman's Writ - Brightcloth Pants
 				CRAFTSMANS_WRIT_QUEST(9178, 22600, { "i", 12643, 120 }),	-- Craftsman's Writ - Dense Weightstone
@@ -4707,7 +5104,7 @@ maproot(EASTERN_KINGDOMS, EASTERN_PLAGUELANDS, {
 		n(TREASURES, {
 			-- #if BEFORE 4.0.3
 			o(176213, {	-- Blood of Heroes
-				description = "This item can be found sporatically on the ground in the Plaguelands.",
+				description = [[~L.THIS_ITEM_CAN_BE_FOUND_SPORATICALLY_ON_THE_DESCRIPTION]],
 				coords = {
 					-- Plaguewood
 					{ 34.5, 25.8, EASTERN_PLAGUELANDS },
@@ -4896,7 +5293,7 @@ maproot(EASTERN_KINGDOMS, EASTERN_PLAGUELANDS, {
 		}),
 		n(VENDORS, {
 			n(12384, {	-- Augustus the Touched
-				description = "Vendor will not sell anything until you complete his quest.",
+				description = [[~L.VENDOR_WILL_NOT_SELL_ANYTHING_UNTIL_YOU_COMPLETE_DESCRIPTION]],
 				sourceQuests = {
 					-- #if AFTER CATA
 					27534,	-- Augustus' Receipt Book
@@ -4913,7 +5310,7 @@ maproot(EASTERN_KINGDOMS, EASTERN_PLAGUELANDS, {
 				},
 				groups = {
 					i(15902, {	-- A Crazy Grab Bag
-						description = "Contains a random green item. In later expansions due to gold inflation, this might not be a bad purchase, but if you're trying to buy it before say Legion, don't bother.",
+						description = [[~L.CONTAINS_A_RANDOM_GREEN_ITEM_IN_LATER_EXPANSIONS_DESCRIPTION]],
 						cost = { { "g", 80000 } },	-- 8g
 						isLimited = true,
 					}),
@@ -5057,7 +5454,7 @@ maproot(EASTERN_KINGDOMS, EASTERN_PLAGUELANDS, {
 					},
 					{	-- Revered
 						i(18171, {	-- Arcane Mantle of the Dawn
-							description = "You must have first completed 'Mantles of the Dawn' in order to purchase this.",
+							description = [[~L.YOU_MUST_HAVE_FIRST_COMPLETED_MANTLES_OF_THE_DESCRIPTION]],
 							sourceQuests = {
 								5504,	-- Mantles of the Dawn
 								5507,	-- Mantles of the Dawn
@@ -5065,7 +5462,7 @@ maproot(EASTERN_KINGDOMS, EASTERN_PLAGUELANDS, {
 							},
 						}),
 						i(18169, {	-- Flame Mantle of the Dawn
-							description = "You must have first completed 'Mantles of the Dawn' in order to purchase this.",
+							description = [[~L.YOU_MUST_HAVE_FIRST_COMPLETED_MANTLES_OF_THE_DESCRIPTION]],
 							sourceQuests = {
 								5504,	-- Mantles of the Dawn
 								5507,	-- Mantles of the Dawn
@@ -5073,7 +5470,7 @@ maproot(EASTERN_KINGDOMS, EASTERN_PLAGUELANDS, {
 							},
 						}),
 						i(18170, {	-- Frost Mantle of the Dawn
-							description = "You must have first completed 'Mantles of the Dawn' in order to purchase this.",
+							description = [[~L.YOU_MUST_HAVE_FIRST_COMPLETED_MANTLES_OF_THE_DESCRIPTION]],
 							sourceQuests = {
 								5504,	-- Mantles of the Dawn
 								5507,	-- Mantles of the Dawn
@@ -5081,7 +5478,7 @@ maproot(EASTERN_KINGDOMS, EASTERN_PLAGUELANDS, {
 							},
 						}),
 						i(18172, {	-- Nature Mantle of the Dawn
-							description = "You must have first completed 'Mantles of the Dawn' in order to purchase this.",
+							description = [[~L.YOU_MUST_HAVE_FIRST_COMPLETED_MANTLES_OF_THE_DESCRIPTION]],
 							sourceQuests = {
 								5504,	-- Mantles of the Dawn
 								5507,	-- Mantles of the Dawn
@@ -5089,7 +5486,7 @@ maproot(EASTERN_KINGDOMS, EASTERN_PLAGUELANDS, {
 							},
 						}),
 						i(18173, {	-- Shadow Mantle of the Dawn
-							description = "You must have first completed 'Mantles of the Dawn' in order to purchase this.",
+							description = [[~L.YOU_MUST_HAVE_FIRST_COMPLETED_MANTLES_OF_THE_DESCRIPTION]],
 							sourceQuests = {
 								5504,	-- Mantles of the Dawn
 								5507,	-- Mantles of the Dawn
@@ -5105,7 +5502,7 @@ maproot(EASTERN_KINGDOMS, EASTERN_PLAGUELANDS, {
 					},
 					{	-- Exalted
 						i(18182, {	-- Chromatic Mantle of the Dawn
-							description = "You must have first completed 'Chromatic Mantle of the Dawn' in order to purchase this.",
+							description = [[~L.YOU_MUST_HAVE_FIRST_COMPLETED_CHROMATIC_MANTLE_OF_DESCRIPTION]],
 							sourceQuests = {
 								5517,	-- Chromatic Mantle of the Dawn
 								5521,	-- Chromatic Mantle of the Dawn
@@ -5139,12 +5536,12 @@ maproot(EASTERN_KINGDOMS, EASTERN_PLAGUELANDS, {
 			-- #endif
 			-- #if BEFORE 4.0.3
 			i(12843, {	-- Corruptor's Scourgestone / Inert Corruptor's Scourgestone
-				description = "Can drop from any Undead creature in the Plaguelands and associated dungeons so long as you are equipped with one of the Argent Dawn trinkets.",
+				description = [[~L.CAN_DROP_FROM_ANY_UNDEAD_CREATURE_IN_THE_DESCRIPTION]],
 				timeline = { DELETED_4_0_3 },
 			}),
 			-- #endif
 			i(61387, {	-- Hidden Stash
-				description = "Before being able to farm for this companion, players must complete a quest chain from Fiona. When asked to choose a buff from the carriage, choose Fiona's Lucky Charm. This gives a buff with a blue rabbit's foot while in the zone.",
+				description = BEFORE_BEING_ABLE_TO_FARM_FOR_THIS_COMPANION_DESCRIPTION,
 				timeline = { ADDED_4_0_3 },
 				groups = {
 					i(66076),	-- Mr. Grubbs (PET!)
@@ -5152,11 +5549,11 @@ maproot(EASTERN_KINGDOMS, EASTERN_PLAGUELANDS, {
 			}),
 			-- #if BEFORE 4.0.3
 			i(12841, {	-- Invader's Scourgestone / Inert Invader's Scourgestone
-				description = "Can drop from any Undead creature in the Plaguelands and associated dungeons so long as you are equipped with one of the Argent Dawn trinkets.",
+				description = [[~L.CAN_DROP_FROM_ANY_UNDEAD_CREATURE_IN_THE_DESCRIPTION]],
 				timeline = { REMOVED_4_0_3 },
 			}),
 			i(12840, {	-- Minion's Scourgestone / Inert Minion's Scourgestone
-				description = "Can drop from weak Undead creature in the Plaguelands and associated dungeons so long as you are equipped with one of the Argent Dawn trinkets.",
+				description = [[~L.CAN_DROP_FROM_WEAK_UNDEAD_CREATURE_IN_THE_DESCRIPTION]],
 				timeline = { REMOVED_4_0_3 },
 			}),
 			-- #endif
@@ -5240,12 +5637,12 @@ maproot(EASTERN_KINGDOMS, EASTERN_PLAGUELANDS, {
 			}),
 			-- #if BEFORE 4.0.3
 			i(12811, {	-- Righteous Orb
-				description = "Can drop from any Scarlet Crusade member in Stratholme in addition to the Scarlet Oracle and the Crimson Elite in the Plaguelands.",
+				description = [[~L.CAN_DROP_FROM_ANY_SCARLET_CRUSADE_MEMBER_IN_DESCRIPTION]],
 				cr = 12339,	-- Demetria <The Scarlet Oracle>
 			}),
 			-- #endif
 			i(16056, {	-- Schematic: Flawless Arcanite Rifle (RECIPE!)
-				description = "Can kill Mossflayer Scout and Mossflayer Cannibal to get Shadowhunters.",
+				description = [[~L.CAN_KILL_MOSSFLAYER_SCOUT_AND_MOSSFLAYER_CANNIBAL_TO_DESCRIPTION]],
 				coords = {
 					-- #if AFTER 10.1.7
 					{ 60.4, 17.8, EASTERN_PLAGUELANDS },

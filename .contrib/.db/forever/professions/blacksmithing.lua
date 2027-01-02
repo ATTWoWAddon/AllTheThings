@@ -17,7 +17,7 @@ profession(BLACKSMITHING, {
 		lvl = 40,
 	}, {
 		q(5283, {	-- The Art of the Armorsmith [A]
-			description = "You must have asked Myolor Sunderfury about armorsmithing to be offered this quest.\n\nUpon finishing this quest, you will become an Armorsmith and be locked out of becoming a Weaponsmith.",
+			description = [[~L.YOU_MUST_HAVE_ASKED_MYOLOR_SUNDERFURY_ABOUT_ARMORSMITHING_DESCRIPTION]],
 			altQuests = {
 				5301,	-- The Art of the Armorsmith [H]
 				5284,	-- The Way of the Weaponsmith [A]
@@ -40,7 +40,7 @@ profession(BLACKSMITHING, {
 			},
 		}),
 		q(5301, {	-- The Art of the Armorsmith [H]
-			description = "You must have asked Krathok Moltenfist about armorsmithing to be offered this quest.\n\nUpon finishing this quest, you will become an Armorsmith and be locked out of becoming a Weaponsmith.",
+			description = [[~L.YOU_MUST_HAVE_ASKED_KRATHOK_MOLTENFIST_ABOUT_ARMORSMITHING_DESCRIPTION]],
 			altQuests = {
 				5283,	-- The Art of the Armorsmith [A]
 				5284,	-- The Way of the Weaponsmith [A]
@@ -63,7 +63,7 @@ profession(BLACKSMITHING, {
 			},
 		}),
 		q(5284, {	-- The Way of the Weaponsmith [A]
-			description = "You must have asked Myolor Sunderfury about weaponsmithing to be offered this quest.\n\nUpon finishing this quest, you will become a Weaponsmith and be locked out of becoming an Armorsmith.",
+			description = [[~L.YOU_MUST_HAVE_ASKED_MYOLOR_SUNDERFURY_ABOUT_WEAPONSMITHING_DESCRIPTION]],
 			altQuests = {
 				5283,	-- The Art of the Armorsmith [A]
 				5301,	-- The Art of the Armorsmith [H]
@@ -89,7 +89,7 @@ profession(BLACKSMITHING, {
 			},
 		}),
 		q(5302, {	-- The Way of the Weaponsmith [H]
-			description = "You must have asked Krathok Moltenfist about weaponsmithing to be offered this quest.\n\nUpon finishing this quest, you will become a Weaponsmith and be locked out of becoming an Armorsmith.",
+			description = [[~L.YOU_MUST_HAVE_ASKED_KRATHOK_MOLTENFIST_ABOUT_WEAPONSMITHING_DESCRIPTION]],
 			altQuests = {
 				5283,	-- The Art of the Armorsmith [A]
 				5301,	-- The Art of the Armorsmith [H]

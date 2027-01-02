@@ -2,6 +2,170 @@
 --      E X P A N S I O N   F E A T U R E S    M O D U L E       --
 -------------------------------------------------------------------
 
+-- Descriptions used by this file.
+local YOU_WILL_BE_ABLE_TO_CHOOSE_ONE_OF_DESCRIPTION = createLocalizationString({
+	readable = "You will be able to choose one of these weapons when you turn in your class/race specif...",
+	constant = "YOU_WILL_BE_ABLE_TO_CHOOSE_ONE_OF_DESCRIPTION",
+	export = true,
+	text = {
+		en = "You will be able to choose one of these weapons when you turn in your class/race specific Victory quest. You will learn all of their transmogs regardless of your choice.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "交付你的职业/种族专属胜利任务时，你可以选择其中一把武器。无论你作何选择，你都会学会它们全部的幻化外观。",
+		-- TODO: tw = "",
+	},
+});
+local DEFEATING_THE_KRAKEN_DURING_GET_KRAKEN_REWARDS_THIS_DESCRIPTION = createLocalizationString({
+	readable = "Defeating the Kraken during Get Kraken rewards this item.",
+	constant = "DEFEATING_THE_KRAKEN_DURING_GET_KRAKEN_REWARDS_THIS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Defeating the Kraken during |cFFFFD700Get Kraken|r rewards this item.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在|cFFFFD700捕获海怪|r期间击败海怪，即可获得此物品。",
+		-- TODO: tw = "",
+	},
+});
+local THE_BATTERED_HILT_IS_A_SOMEWHAT_RARE_DROP_DESCRIPTION = createLocalizationString({
+	readable = "The Battered Hilt is a somewhat rare drop from the Icecrown dungeons 'Forge of Souls',...",
+	constant = "THE_BATTERED_HILT_IS_A_SOMEWHAT_RARE_DROP_DESCRIPTION",
+	export = true,
+	text = {
+		en = "The Battered Hilt is a somewhat rare drop from the Icecrown dungeons 'Forge of Souls', 'Pit of Saron', and 'The Halls of Reflection'. Alternatively it can also be bought from the Auction House.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "残破的剑柄是冰冠冰川地下城“灵魂洪炉”、“萨隆矿坑”和“映像大厅”的较稀有掉落物。也可以在拍卖行购买。",
+		-- TODO: tw = "",
+	},
+});
+local TURNING_IN_THIS_QUEST_TRIGGERS_A_LORE_EXPOSITION_DESCRIPTION = createLocalizationString({
+	readable = "Turning in this quest triggers a lore exposition.",
+	constant = "TURNING_IN_THIS_QUEST_TRIGGERS_A_LORE_EXPOSITION_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Turning in this quest triggers a lore exposition.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "交付此任务会触发一段背景故事演出。",
+		-- TODO: tw = "",
+	},
+});
+local JUST_ENTER_THE_INSTANCE_AND_A_SPECIAL_EVENT_DESCRIPTION = createLocalizationString({
+	readable = "Just enter the instance and a special event will unfold. There is no need to talk to Ja...",
+	constant = "JUST_ENTER_THE_INSTANCE_AND_A_SPECIAL_EVENT_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Just enter the instance and a special event will unfold. There is no need to talk to Jaina.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "只需进入副本，特殊事件就会展开。无需与吉安娜交谈。",
+		-- TODO: tw = "",
+	},
+});
+local IF_YOU_ACCIDENTALLY_ENTER_THE_RAID_BEFORE_TURNING_DESCRIPTION = createLocalizationString({
+	readable = "If you accidentally enter the raid before turning in the quest, you will have to use yo...",
+	constant = "IF_YOU_ACCIDENTALLY_ENTER_THE_RAID_BEFORE_TURNING_DESCRIPTION",
+	export = true,
+	text = {
+		en = "If you accidentally enter the raid before turning in the quest, you will have to use your hearthstone to get out or walk through the whole empty instance to a portal at the end.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "如果你在交付任务前不慎进入团队副本，就必须使用炉石离开，或者穿过整个空无一人的副本走到尽头的传送门。",
+		-- TODO: tw = "",
+	},
+});
+local THE_BATTERED_HILT_IS_A_SOMEWHAT_RARE_DROP_8873E_DESCRIPTION = createLocalizationString({
+	readable = "The Battered Hilt is a somewhat rare drop from the Icecrown dungeons 'The Forge of Soul...",
+	constant = "THE_BATTERED_HILT_IS_A_SOMEWHAT_RARE_DROP_8873E_DESCRIPTION",
+	export = true,
+	text = {
+		en = "The Battered Hilt is a somewhat rare drop from the Icecrown dungeons 'The Forge of Souls', 'The Pit of Saron', and 'The Halls of Reflection'. Alternatively it can also be bought from the Auction House.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "残破的剑柄是冰冠冰川地下城“灵魂洪炉”、“萨隆矿坑”和“映像大厅”的较稀有掉落物。也可以在拍卖行购买。",
+		-- TODO: tw = "",
+	},
+});
+local JUST_ENTER_THE_INSTANCE_AND_A_SPECIAL_EVENT_0C76B_DESCRIPTION = createLocalizationString({
+	readable = "Just enter the instance and a special event will unfold. There is no need to talk to Sy...",
+	constant = "JUST_ENTER_THE_INSTANCE_AND_A_SPECIAL_EVENT_0C76B_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Just enter the instance and a special event will unfold. There is no need to talk to Sylvanas.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "只需进入副本，特殊事件就会展开。无需与希尔瓦娜斯交谈。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_HORDE_ITEM_WILL_BE_AUTOMATICALLY_LEARNED_AFTER_DESCRIPTION = createLocalizationString({
+	readable = "This Horde item will be automatically learned after buying the Alliance version.",
+	constant = "THIS_HORDE_ITEM_WILL_BE_AUTOMATICALLY_LEARNED_AFTER_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This Horde item will be automatically learned after buying the Alliance version.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "购买联盟版本后，将自动学会这个部落物品。",
+		-- TODO: tw = "",
+	},
+});
+
 local ARGENT_TOURNAMENT = createHeader({
 	readable = "The Argent Tournament",
 	icon = 236689,
@@ -228,7 +392,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WRATH, applyclassicphase(WRATH
 						24800,	-- A Victory For The Sunreavers [Blood Elves]
 						24798,	-- A Victory For The Sunreavers [Blood Elves - Maces]
 					},
-					description = "You will be able to choose one of these weapons when you turn in your class/race specific Victory quest. You will learn all of their transmogs regardless of your choice.",
+					description = YOU_WILL_BE_ABLE_TO_CHOOSE_ONE_OF_DESCRIPTION,
 					maps = { NORTHREND_DALARAN },
 					groups = {
 						i(50050),	-- Cudgel of Furious Justice
@@ -1995,7 +2159,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WRATH, applyclassicphase(WRATH
 				}),
 
 				applyclassicphase(WRATH_PHASE_THREE, q(14095, {	-- Identifying the Remains
-					description = "Defeating the Kraken during |cFFFFD700Get Kraken|r rewards this item.",
+					description = DEFEATING_THE_KRAKEN_DURING_GET_KRAKEN_REWARDS_THIS_DESCRIPTION,
 					sourceAchievements = { 2771, 2817 },	-- Exalted Champion of the Horde / Exalted Champion of the Alliance
 					provider = { "i", 46955 },	-- Kraken Tooth
 					isDaily = true,
@@ -3720,7 +3884,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WRATH, applyclassicphase(WRATH
 			bubbleDownSelf({ races = ALLIANCE_ONLY }, {
 				groups = {
 					a(q(14443, {	-- The Battered Hilt (A)
-						description = "The Battered Hilt is a somewhat rare drop from the Icecrown dungeons 'Forge of Souls', 'Pit of Saron', and 'The Halls of Reflection'. Alternatively it can also be bought from the Auction House.",
+						description = THE_BATTERED_HILT_IS_A_SOMEWHAT_RARE_DROP_DESCRIPTION,
 						provider = { "i", 50379 },	-- Battered Hilt (A)
 						coord = { 74.2, 31.2, ICECROWN },
 					})),
@@ -3773,7 +3937,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WRATH, applyclassicphase(WRATH
 						},
 					}),
 					q(24454, {	-- Return To Caladis Brightspear
-						description = "Turning in this quest triggers a lore exposition.",
+						description = TURNING_IN_THIS_QUEST_TRIGGERS_A_LORE_EXPOSITION_DESCRIPTION,
 						sourceQuest = 20439,	-- A Meeting With The Magister (A)
 						qg = 36669,	-- Arcanist Tybalin
 						qi = 49698,	-- Ancient Dragonforged Blades
@@ -3812,7 +3976,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WRATH, applyclassicphase(WRATH
 						},
 					}),
 					q(24480, {	-- The Halls Of Reflection (A)
-						description = "Just enter the instance and a special event will unfold. There is no need to talk to Jaina.",
+						description = JUST_ENTER_THE_INSTANCE_AND_A_SPECIAL_EVENT_DESCRIPTION,
 						sourceQuest = 24476,	-- Tempering The Blade (A)
 						qg = 36624,	-- Caladis Brightspear <The Silver Covenant>
 						coord = { 74.2, 31.2, ICECROWN },
@@ -3828,7 +3992,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WRATH, applyclassicphase(WRATH
 						},
 					}),
 					q(24522, {	-- Journey To The Sunwell (A)
-						description = "If you accidentally enter the raid before turning in the quest, you will have to use your hearthstone to get out or walk through the whole empty instance to a portal at the end.",
+						description = IF_YOU_ACCIDENTALLY_ENTER_THE_RAID_BEFORE_TURNING_DESCRIPTION,
 						sourceQuest = 24480,	-- The Halls Of Reflection (A)
 						qg = 36624,	-- Caladis Brightspear <The Silver Covenant>
 						qi = 49870,	-- Tempered Quel'Delar
@@ -3905,7 +4069,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WRATH, applyclassicphase(WRATH
 			bubbleDownSelf({ races = HORDE_ONLY }, {
 				groups = {
 					q(24554, {	-- The Battered Hilt (H)
-						description = "The Battered Hilt is a somewhat rare drop from the Icecrown dungeons 'The Forge of Souls', 'The Pit of Saron', and 'The Halls of Reflection'. Alternatively it can also be bought from the Auction House.",
+						description = THE_BATTERED_HILT_IS_A_SOMEWHAT_RARE_DROP_8873E_DESCRIPTION,
 						qs = 50380,	-- Battered Hilt (H) (QS!)
 						coord = { 74.2, 31.2, ICECROWN },
 					}),
@@ -3959,7 +4123,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WRATH, applyclassicphase(WRATH
 						},
 					}),
 					q(24558, {	-- Return To Myralion Sunblaze
-						description = "Turning in this quest triggers a lore exposition.",
+						description = TURNING_IN_THIS_QUEST_TRIGGERS_A_LORE_EXPOSITION_DESCRIPTION,
 						sourceQuest = 24451,	-- An Audience With The Arcanist (H)
 						qg = 36670,	-- Magister Hathorel <The Sunreavers>
 						qi = 49698,	-- Ancient Dragonforged Blades
@@ -3998,7 +4162,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WRATH, applyclassicphase(WRATH
 						},
 					}),
 					q(24561, {	-- The Halls Of Reflection (H)
-						description = "Just enter the instance and a special event will unfold. There is no need to talk to Sylvanas.",
+						description = JUST_ENTER_THE_INSTANCE_AND_A_SPECIAL_EVENT_0C76B_DESCRIPTION,
 						sourceQuest = 24560,	-- Tempering The Blade (H)
 						qg = 36642,	-- Myralion Sunblaze <Sunreavers>
 						coord = { 74.2, 31.2, ICECROWN },
@@ -4014,7 +4178,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WRATH, applyclassicphase(WRATH
 						},
 					}),
 					q(24562, {	-- Journey To The Sunwell (H)
-						description = "If you accidentally enter the raid before turning in the quest, you will have to use your hearthstone to get out or walk through the whole empty instance to a portal at the end.",
+						description = IF_YOU_ACCIDENTALLY_ENTER_THE_RAID_BEFORE_TURNING_DESCRIPTION,
 						sourceQuest = 24561,	-- The Halls Of Reflection (H)
 						qg = 36642,	-- Myralion Sunblaze <Sunreavers>
 						qi = 49870,	-- Tempered Quel'Delar
@@ -4223,7 +4387,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WRATH, applyclassicphase(WRATH
 								timeline = { ADDED_8_1_0 },
 								groups = {
 									i(164933, {	-- Sen'jin Beakblade Longrifle
-										description = "This Horde item will be automatically learned after buying the Alliance version.",
+										description = THIS_HORDE_ITEM_WILL_BE_AUTOMATICALLY_LEARNED_AFTER_DESCRIPTION,
 									}),
 								},
 							})),

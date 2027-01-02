@@ -1,3 +1,23 @@
+-- Descriptions used by this file.
+local THESE_WERE_OBTAINED_BY_CREATING_A_LEVEL_CLASS_DESCRIPTION = createLocalizationString({
+	readable = "These were obtained by creating a Level 90 Class Trial for each class and specialization.",
+	constant = "THESE_WERE_OBTAINED_BY_CREATING_A_LEVEL_CLASS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "These were obtained by creating a Level 90 Class Trial for each class and specialization.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "这些是通过为每个职业和专精创建90级职业试玩角色获得的。",
+		-- TODO: tw = "",
+	},
+});
+
 -------------------------------------------
 --    C H A R A C T E R   M O D U L E    --
 -------------------------------------------
@@ -7,7 +27,7 @@ root(ROOTS.Character, n(CLASS_TRIAL, {
 	expansion(EXPANSION.MOP, bubbleDown({ u = REAL_MONEY }, {
 		header(HEADERS.Achievement, 6193, {
 			-- Note: [As of patch 6.0.1 Level 90 Boost does not reward this gear anymore]
-			description = "These were obtained by creating a Level 90 Class Trial for each class and specialization.",
+			description = THESE_WERE_OBTAINED_BY_CREATING_A_LEVEL_CLASS_DESCRIPTION,
 			timeline = { ADDED_5_4_7, REMOVED_6_0_2 },
 			groups = {
 				cl(DEATHKNIGHT, {

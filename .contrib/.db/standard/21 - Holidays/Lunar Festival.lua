@@ -3,6 +3,495 @@
 --------------------------------------------
 
 -- https://www.wowhead.com/event=327/lunar-festival
+
+-- Descriptions used by this file.
+local TO_PICK_UP_THIS_QUEST_YOU_MUST_HAVE_DESCRIPTION = createLocalizationString({
+	readable = "To pick up this quest, you must have collected the Crown of Courage transmog.",
+	constant = "TO_PICK_UP_THIS_QUEST_YOU_MUST_HAVE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "To pick up this quest, you must have collected the |cFF1eff00Crown of Courage|r transmog.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "要接取此任务，你必须已经收集到|cFF1eff00勇气花冠|r幻化。",
+		-- TODO: tw = "",
+	},
+});
+local TO_PICK_UP_THIS_QUEST_YOU_MUST_HAVE_E669F_DESCRIPTION = createLocalizationString({
+	readable = "To pick up this quest, you must have collected the Crown of Dark Blossoms transmog.",
+	constant = "TO_PICK_UP_THIS_QUEST_YOU_MUST_HAVE_E669F_DESCRIPTION",
+	export = true,
+	text = {
+		en = "To pick up this quest, you must have collected the |cFF1eff00Crown of Dark Blossoms|r transmog.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "要接取此任务，你必须已经收集到|cFF1eff00黑色末日花冠|r幻化。",
+		-- TODO: tw = "",
+	},
+});
+local TO_PICK_UP_THIS_QUEST_YOU_MUST_HAVE_31146_DESCRIPTION = createLocalizationString({
+	readable = "To pick up this quest, you must have collected the Crown of Good Fortune transmog.",
+	constant = "TO_PICK_UP_THIS_QUEST_YOU_MUST_HAVE_31146_DESCRIPTION",
+	export = true,
+	text = {
+		en = "To pick up this quest, you must have collected the |cFF1eff00Crown of Good Fortune|r transmog.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "要接取此任务，你必须已经收集到|cFF1eff00好运花冠|r幻化。",
+		-- TODO: tw = "",
+	},
+});
+local TO_PICK_UP_THIS_QUEST_YOU_MUST_HAVE_FA943_DESCRIPTION = createLocalizationString({
+	readable = "To pick up this quest, you must have collected the Crown of Prosperity transmog.",
+	constant = "TO_PICK_UP_THIS_QUEST_YOU_MUST_HAVE_FA943_DESCRIPTION",
+	export = true,
+	text = {
+		en = "To pick up this quest, you must have collected the |cFF1eff00Crown of Prosperity|r transmog.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "要接取此任务，你必须已经收集到|cFF1eff00繁荣花冠|r幻化。",
+		-- TODO: tw = "",
+	},
+});
+local ONLY_A_VERY_FEW_MOONWELLS_IN_FACTION_NEUTRAL_DESCRIPTION = createLocalizationString({
+	readable = "Only a very few moonwells in faction-neutral locations counts for this quest. If you ha...",
+	constant = "ONLY_A_VERY_FEW_MOONWELLS_IN_FACTION_NEUTRAL_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Only a very few moonwells in faction-neutral locations counts for this quest. If you happen to lose the 'Blessing of the Moon'-buff due to death, you can continue as you still have the buff and turn in the quest without having to revisit moonwells.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "只有极少数位于中立地点的月亮井会计入此任务。如果你碰巧因死亡失去了'月之祝福'增益，你仍可以继续，因为你依然拥有该增益，不用重新访问月亮井就能交任务。",
+		-- TODO: tw = "",
+	},
+});
+local INSIDE_THE_WINTERGRASP_ANTECHAMBER_INACCESSIBLE_UNLESS_YOUR_FACT_DESCRIPTION = createLocalizationString({
+	readable = "Inside the Wintergrasp Antechamber, inaccessible unless your faction controls the area.",
+	constant = "INSIDE_THE_WINTERGRASP_ANTECHAMBER_INACCESSIBLE_UNLESS_YOUR_FACT_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Inside the Wintergrasp Antechamber, inaccessible unless your faction controls the area.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "位于冬拥湖前厅内，除非你的阵营控制该区域，否则无法进入。",
+		-- TODO: tw = "",
+	},
+});
+local IN_ORDER_TO_VIEW_THIS_ELDER_VISIT_ZIDORMI_0552E_DESCRIPTION = createLocalizationString({
+	readable = "In order to view this Elder, visit Zidormi at 48.8, 24.4 in Darkshore to be able to vis...",
+	constant = "IN_ORDER_TO_VIEW_THIS_ELDER_VISIT_ZIDORMI_0552E_DESCRIPTION",
+	export = true,
+	text = {
+		en = "In order to view this Elder, visit Zidormi at 48.8, 24.4 in Darkshore to be able to visit the past version of Darnassus. The Elder is on the left side of the Cenarion Enclave.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "要见到这位长者，请前往黑海岸（48.8, 24.4）找希多尔米，切换到过去的达纳苏斯。长者位于塞纳里奥区的左侧。",
+		-- TODO: tw = "",
+	},
+});
+local CAN_BE_CHALLENGING_FOR_HORDE_PLAYERS_FLY_IN_DESCRIPTION = createLocalizationString({
+	readable = "Can be challenging for Horde players. Fly in and fly high without hesitation. Watch out...",
+	constant = "CAN_BE_CHALLENGING_FOR_HORDE_PLAYERS_FLY_IN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Can be challenging for Horde players. Fly in and fly high without hesitation. Watch out for guard movements in The Mystic Ward.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "对部落玩家来说可能颇具挑战。直接飞进去，尽量飞高，不要犹豫。注意秘法区的守卫动向。",
+		-- TODO: tw = "",
+	},
+});
+local IN_ORDER_TO_VIEW_THIS_ELDER_VISIT_ZIDORMI_63E6F_DESCRIPTION = createLocalizationString({
+	readable = "In order to view this Elder, visit Zidormi at 69.4, 62.7 to see Tirisfal Glades before...",
+	constant = "IN_ORDER_TO_VIEW_THIS_ELDER_VISIT_ZIDORMI_63E6F_DESCRIPTION",
+	export = true,
+	text = {
+		en = "In order to view this Elder, visit Zidormi at 69.4, 62.7 to see Tirisfal Glades before the Battle for Lordaeron. If Zidormi does not offer any dialogue options, travel towards Western Plaguelands and see if you get phased into pre-BfA Tirisfal.\n\nThe Elder is just inside the front door of the city. Alliance players can fly through the broken roof in front of the room. There are no guards in this area.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "要见到这位长者，请前往（69.4, 62.7）找希多尔米，以查看洛丹伦之战前的提瑞斯法林地。如果希多尔米没有提供任何对话选项，请前往西瘟疫之地，看看是否会被位面切换到《争霸艾泽拉斯》之前的提瑞斯法林地。\n\n长者就在城市正门内。联盟玩家可以从房间前方破损的屋顶飞进去。此区域没有守卫。",
+		-- TODO: tw = "",
+	},
+});
+local THE_ELDER_IS_ON_THE_SOUTHERN_END_OF_DESCRIPTION = createLocalizationString({
+	readable = "The Elder is on the southern end of the central upper platform in Orgrimmar near the fl...",
+	constant = "THE_ELDER_IS_ON_THE_SOUTHERN_END_OF_DESCRIPTION",
+	export = true,
+	text = {
+		en = "The Elder is on the southern end of the central upper platform in Orgrimmar near the flight master. A visual clue for flying Alliance players is to look for the towering gate separating Valley of Strength and the Drag.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "这位长者位于奥格瑞玛中央上层平台的南端，靠近飞行管理员。对于飞行的联盟玩家，一个直观的线索是寻找隔开力量谷和暗巷区的巨大城门。",
+		-- TODO: tw = "",
+	},
+});
+local FOUND_ON_THE_NORTHERN_SIDE_OF_THE_ELDER_DESCRIPTION = createLocalizationString({
+	readable = "Found on the northern side of The Elder Rise, easily accessible for flying players.",
+	constant = "FOUND_ON_THE_NORTHERN_SIDE_OF_THE_ELDER_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Found on the northern side of The Elder Rise, easily accessible for flying players.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "位于长者高地的北侧，飞行玩家可轻松抵达。",
+		-- TODO: tw = "",
+	},
+});
+local IN_ORDER_TO_VIEW_THIS_ELDER_VISIT_ZIDORMI_49E0B_DESCRIPTION = createLocalizationString({
+	readable = "In order to view this Elder, visit Zidormi at 48.1, 7.3 to see Blasted Lands before the...",
+	constant = "IN_ORDER_TO_VIEW_THIS_ELDER_VISIT_ZIDORMI_49E0B_DESCRIPTION",
+	export = true,
+	text = {
+		en = "In order to view this Elder, visit Zidormi at 48.1, 7.3 to see Blasted Lands before the invasion.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "要见到这位长者，请前往（48.1, 7.3）找希多尔米，以查看入侵前的诅咒之地。",
+		-- TODO: tw = "",
+	},
+});
+local IN_ORDER_TO_VIEW_THIS_ELDER_VISIT_ZIDORMI_0A765_DESCRIPTION = createLocalizationString({
+	readable = "In order to view this Elder, visit Zidormi at 69.4, 62.7 to see Tirisfal Glades before...",
+	constant = "IN_ORDER_TO_VIEW_THIS_ELDER_VISIT_ZIDORMI_0A765_DESCRIPTION",
+	export = true,
+	text = {
+		en = "In order to view this Elder, visit Zidormi at 69.4, 62.7 to see Tirisfal Glades before the Battle for Lordaeron. If Zidormi does not offer any dialogue options, travel towards Western Plaguelands and see if you get phased into pre-BfA Tirisfal.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "要见到这位长者，请前往（69.4, 62.7）找希多尔米，以查看洛丹伦之战前的提瑞斯法林地。如果希多尔米没有提供任何对话选项，请前往西瘟疫之地，看看是否会被位面切换到《争霸艾泽拉斯》之前的提瑞斯法林地。",
+		-- TODO: tw = "",
+	},
+});
+local FOUND_INSIDE_THE_WEEPING_CAVE_DESCRIPTION = createLocalizationString({
+	readable = "Found inside the Weeping Cave.",
+	constant = "FOUND_INSIDE_THE_WEEPING_CAVE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Found inside the Weeping Cave.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "位于悲泣洞穴内。",
+		-- TODO: tw = "",
+	},
+});
+local IN_ORDER_TO_VIEW_THIS_ELDER_VISIT_ZIDORMI_1A74C_DESCRIPTION = createLocalizationString({
+	readable = "In order to view this Elder, visit Zidormi at 48.8, 24.4 in Darkshore to be able to vis...",
+	constant = "IN_ORDER_TO_VIEW_THIS_ELDER_VISIT_ZIDORMI_1A74C_DESCRIPTION",
+	export = true,
+	text = {
+		en = "In order to view this Elder, visit Zidormi at 48.8, 24.4 in Darkshore to be able to visit the past version of Teldrassil. The Elder is on the left side of the Cenarion Enclave.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "要见到这位长者，请前往黑海岸（48.8, 24.4）找希多尔米，切换到过去的泰达希尔。长者位于塞纳里奥区的左侧。",
+		-- TODO: tw = "",
+	},
+});
+local IN_ORDER_TO_VIEW_THIS_ELDER_VISIT_ZIDORMI_AB1B7_DESCRIPTION = createLocalizationString({
+	readable = "In order to view this Elder, visit Zidormi at 48.8, 24.4 to see Darkshore before the ba...",
+	constant = "IN_ORDER_TO_VIEW_THIS_ELDER_VISIT_ZIDORMI_AB1B7_DESCRIPTION",
+	export = true,
+	text = {
+		en = "In order to view this Elder, visit Zidormi at 48.8, 24.4 to see Darkshore before the battle.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "要见到这位长者，请前往（48.8, 24.4）找希多尔米，以查看战斗前的黑海岸。",
+		-- TODO: tw = "",
+	},
+});
+local AFTER_DEFEATING_SKADI_THE_ELDER_IS_UNDERNEATH_THE_DESCRIPTION = createLocalizationString({
+	readable = "After defeating Skadi, the Elder is underneath the staircase before you enter the Ruine...",
+	constant = "AFTER_DEFEATING_SKADI_THE_ELDER_IS_UNDERNEATH_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "After defeating Skadi, the Elder is underneath the staircase before you enter the Ruined Court.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "击败斯卡迪后，长者在进入残破庭院前的楼梯下方。",
+		-- TODO: tw = "",
+	},
+});
+local ENTER_STRATHOLME_THROUGH_THE_MAIN_GATE_THE_ELDER_DESCRIPTION = createLocalizationString({
+	readable = "Enter Stratholme through the main gate. The Elder is in the northeast corner, east of T...",
+	constant = "ENTER_STRATHOLME_THROUGH_THE_MAIN_GATE_THE_ELDER_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Enter Stratholme through the main gate. The Elder is in the northeast corner, east of The Unforgiven.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "从正门进入斯坦索姆。长者位于东北角，在不可宽恕者的东侧。",
+		-- TODO: tw = "",
+	},
+});
+local WHEN_YOU_ENTER_THE_NEXUS_TURN_RIGHT_AND_DESCRIPTION = createLocalizationString({
+	readable = "When you enter the Nexus, turn right and loop around the Singing Grove. The Elder is ju...",
+	constant = "WHEN_YOU_ENTER_THE_NEXUS_TURN_RIGHT_AND_DESCRIPTION",
+	export = true,
+	text = {
+		en = "When you enter the Nexus, turn right and loop around the Singing Grove. The Elder is just before you reach Ormorok's platform.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "进入魔枢后右转，绕过歌唱树林。长者在到达奥尔莫洛克的平台前不远处。",
+		-- TODO: tw = "",
+	},
+});
+local AFTER_DEFEATING_KELESETH_CONTINUE_THROUGH_THE_MINING_TUNNEL_DESCRIPTION = createLocalizationString({
+	readable = "After defeating Keleseth, continue through the mining tunnel. Before heading up the sta...",
+	constant = "AFTER_DEFEATING_KELESETH_CONTINUE_THROUGH_THE_MINING_TUNNEL_DESCRIPTION",
+	export = true,
+	text = {
+		en = "After defeating Keleseth, continue through the mining tunnel. Before heading up the stairs to the next boss, turn left to find the Elder.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "击败凯雷塞斯后，继续穿过采矿隧道。在走上通往下一个首领的楼梯前左转，即可找到长者。",
+		-- TODO: tw = "",
+	},
+});
+local THE_ELDER_IS_JUST_INSIDE_THE_RAPTOR_PENS_DESCRIPTION = createLocalizationString({
+	readable = "The Elder is just inside the Raptor Pens, near King Dred.",
+	constant = "THE_ELDER_IS_JUST_INSIDE_THE_RAPTOR_PENS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "The Elder is just inside the Raptor Pens, near King Dred.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "长者就在迅猛龙围栏内，靠近暴龙之王爵德。",
+		-- TODO: tw = "",
+	},
+});
+local AFTER_DEFEATING_HADRONOX_JUMP_TO_THE_LOWER_LEVEL_DESCRIPTION = createLocalizationString({
+	readable = "After defeating Hadronox, jump to the lower level of the dungeon. The Elder is on the n...",
+	constant = "AFTER_DEFEATING_HADRONOX_JUMP_TO_THE_LOWER_LEVEL_DESCRIPTION",
+	export = true,
+	text = {
+		en = "After defeating Hadronox, jump to the lower level of the dungeon. The Elder is on the north side of the room where you land.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "击败哈多诺克斯后，跳到地下城的下层。长者在落地房间的北侧。",
+		-- TODO: tw = "",
+	},
+});
+local THE_ELDER_IS_ON_THE_PLATFORM_BEHIND_THE_DESCRIPTION = createLocalizationString({
+	readable = "The Elder is on the platform behind the second boss in the dungeon, Drakkari Colossus.",
+	constant = "THE_ELDER_IS_ON_THE_PLATFORM_BEHIND_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "The Elder is on the platform behind the second boss in the dungeon, Drakkari Colossus.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "长者在副本第二个首领达卡莱巨像身后的平台上。",
+		-- TODO: tw = "",
+	},
+});
+local TAKE_THE_CENTRAL_PATH_TO_REACH_THE_PORTAL_DESCRIPTION = createLocalizationString({
+	readable = "Take the central path to reach the Portal to Inner Maraudon. Once inside the dungeon, j...",
+	constant = "TAKE_THE_CENTRAL_PATH_TO_REACH_THE_PORTAL_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Take the central path to reach the Portal to Inner Maraudon. Once inside the dungeon, jump down and follow the path to reach the Elder in the far southeast corner of the map.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "沿中央道路前往通往玛拉顿深处的传送门。进入地下城后，向下跳并沿路前进，即可在地图最东南端的角落找到长者。",
+		-- TODO: tw = "",
+	},
+});
+local ONCE_INSIDE_SUNKEN_TEMPLE_TURN_LEFT_ELDER_STARSONG_DESCRIPTION = createLocalizationString({
+	readable = "Once inside Sunken Temple, turn left. Elder Starsong is in the small alcove to the nort...",
+	constant = "ONCE_INSIDE_SUNKEN_TEMPLE_TURN_LEFT_ELDER_STARSONG_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Once inside Sunken Temple, turn left. Elder Starsong is in the small alcove to the northeast.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "进入沉没的神庙后左转。星歌长者在东北方的小凹室里。",
+		-- TODO: tw = "",
+	},
+});
+local ONCE_INSIDE_LOWER_BLACKROCK_SPIRE_HEAD_DOWN_AND_DESCRIPTION = createLocalizationString({
+	readable = "Once inside Lower Blackrock Spire, head down and to the left. The Elder is just past th...",
+	constant = "ONCE_INSIDE_LOWER_BLACKROCK_SPIRE_HEAD_DOWN_AND_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Once inside Lower Blackrock Spire, head down and to the left. The Elder is just past the first bridge.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "进入黑石塔下层后，向下并往左走。长者就在第一座桥过去不远处。",
+		-- TODO: tw = "",
+	},
+});
+local THE_ELDER_IS_ON_THE_WESTERN_SIDE_OF_DESCRIPTION = createLocalizationString({
+	readable = "The Elder is on the western side of the Crystalline Quarry inside Halls of Stone.",
+	constant = "THE_ELDER_IS_ON_THE_WESTERN_SIDE_OF_DESCRIPTION",
+	export = true,
+	text = {
+		en = "The Elder is on the western side of the Crystalline Quarry inside Halls of Stone.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "长者在岩石大厅内的水晶矿坑西侧。",
+		-- TODO: tw = "",
+	},
+});
+
 LUNAR_FESTIVAL_HEADER = createHeader({
 	readable = "Lunar Festival",
 	constant = "LUNAR_FESTIVAL_HEADER",
@@ -330,7 +819,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.LUNAR_FESTIVAL, n(LUNAR_FESTIVAL_HEADER, 
 			},
 		}),
 		q(56903, {	-- Crown of Courage
-			description = "To pick up this quest, you must have collected the |cFF1eff00Crown of Courage|r transmog.",
+			description = TO_PICK_UP_THIS_QUEST_YOU_MUST_HAVE_DESCRIPTION,
 			sourceQuest = 56842,	-- Lunar Preservation
 			qg = 155759,	-- Myrael Lunarbloom
 			coord = { 53.1, 36.0, MOONGLADE },
@@ -361,7 +850,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.LUNAR_FESTIVAL, n(LUNAR_FESTIVAL_HEADER, 
 			},
 		}),
 		q(56905, {	-- Crown of Dark Blossoms
-			description = "To pick up this quest, you must have collected the |cFF1eff00Crown of Dark Blossoms|r transmog.",
+			description = TO_PICK_UP_THIS_QUEST_YOU_MUST_HAVE_E669F_DESCRIPTION,
 			sourceQuest = 56842,	-- Lunar Preservation
 			qg = 155759,	-- Myrael Lunarbloom
 			coord = { 53.1, 36.0, MOONGLADE },
@@ -392,7 +881,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.LUNAR_FESTIVAL, n(LUNAR_FESTIVAL_HEADER, 
 			},
 		}),
 		q(56906, {	-- Crown of Good Fortune
-			description = "To pick up this quest, you must have collected the |cFF1eff00Crown of Good Fortune|r transmog.",
+			description = TO_PICK_UP_THIS_QUEST_YOU_MUST_HAVE_31146_DESCRIPTION,
 			sourceQuest = 56842,	-- Lunar Preservation
 			qg = 155759,	-- Myrael Lunarbloom
 			coord = { 53.1, 36.0, MOONGLADE },
@@ -423,7 +912,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.LUNAR_FESTIVAL, n(LUNAR_FESTIVAL_HEADER, 
 			},
 		}),
 		q(56904, {	-- Crown of Prosperity
-			description = "To pick up this quest, you must have collected the |cFF1eff00Crown of Prosperity|r transmog.",
+			description = TO_PICK_UP_THIS_QUEST_YOU_MUST_HAVE_FA943_DESCRIPTION,
 			sourceQuest = 56842,	-- Lunar Preservation
 			qg = 155759,	-- Myrael Lunarbloom
 			coord = { 53.1, 36.0, MOONGLADE },
@@ -454,7 +943,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.LUNAR_FESTIVAL, n(LUNAR_FESTIVAL_HEADER, 
 			},
 		}),
 		q(8868, {	-- Elune's Blessing
-			description = "In order to summon Omen you need to fire 30 cluster rockets from the launcer at 63.73, 62.41. Any will do. The spawns Minion of Omen can be ignored.\n\nElune's Blessing is obtained from a ring of light appearing on Omen's corpse. The light does not disappear when the corpse despawns, so you might not need to fight Omen at all.",
+			description = [[~L.IN_ORDER_TO_SUMMON_OMEN_YOU_NEED_TO_DESCRIPTION]],
 			sourceQuest = 8883,	-- Valadar Starsong
 			qg = 15864,	-- Valadar Starsong <Coin of Ancestry Collector>
 			coord = { 53.6, 35.3, MOONGLADE },
@@ -647,7 +1136,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.LUNAR_FESTIVAL, n(LUNAR_FESTIVAL_HEADER, 
 			},
 		}),
 		q(56842, {	-- Lunar Preservation
-			description = "Only a very few moonwells in faction-neutral locations counts for this quest. If you happen to lose the 'Blessing of the Moon'-buff due to death, you can continue as you still have the buff and turn in the quest without having to revisit moonwells.",
+			description = ONLY_A_VERY_FEW_MOONWELLS_IN_FACTION_NEUTRAL_DESCRIPTION,
 			qg = 155759,	-- Myrael Lunarbloom
 			coord = { 53.1, 36.0, MOONGLADE },
 			timeline = { ADDED_8_3_0 },
@@ -756,7 +1245,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.LUNAR_FESTIVAL, n(LUNAR_FESTIVAL_HEADER, 
 			isYearly = true,
 		}),
 		q(8883, {	-- Valadar Starsong
-			description = "Picking up this Quest from a Quest Giver makes it unavailable at another one.\nIt does not matter which one.\nThere is no need (or point) to visit all of them. You need only one.",
+			description = [[~L.PICKING_UP_THIS_QUEST_FROM_A_QUEST_GIVER_DESCRIPTION]],
 			sourceQuest = 8867,	-- Lunar Fireworks
 			qg = 15895,	-- Lunar Festival Harbinger
 			coords = {
@@ -899,7 +1388,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.LUNAR_FESTIVAL, n(LUNAR_FESTIVAL_HEADER, 
 				coord = { 60.5, 27.7, GRIZZLY_HILLS },
 			}),
 			q(13026, {	-- Bluewolf the Elder
-				description = "Inside the Wintergrasp Antechamber, inaccessible unless your faction controls the area.",
+				description = INSIDE_THE_WINTERGRASP_ANTECHAMBER_INACCESSIBLE_UNLESS_YOUR_FACT_DESCRIPTION,
 				qg = 30368,	-- Elder Bluewolf
 				coord = { 49.0, 14.0, WINTERGRASP },
 			}),
@@ -967,7 +1456,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.LUNAR_FESTIVAL, n(LUNAR_FESTIVAL_HEADER, 
 		preWrathEldersHeader(ELDERS_OF_THE_ALLIANCE, 915, ADDED_1_9_0, {	-- Elders of the Alliance
 			q(8718, {	-- Bladeswift the Elder
 				-- #if AFTER BFA
-				description = "In order to view this Elder, visit Zidormi at 48.8, 24.4 in Darkshore to be able to visit the past version of Darnassus. The Elder is on the left side of the Cenarion Enclave.",
+				description = IN_ORDER_TO_VIEW_THIS_ELDER_VISIT_ZIDORMI_0552E_DESCRIPTION,
 				-- #endif
 				qg = 15598,	-- Elder Bladeswift
 				coords = {
@@ -980,7 +1469,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.LUNAR_FESTIVAL, n(LUNAR_FESTIVAL_HEADER, 
 			}),
 			q(8866, {	-- Bronzebeard the Elder
 				-- #if AFTER CATA
-				description = "Can be challenging for Horde players. Fly in and fly high without hesitation. Watch out for guard movements in The Mystic Ward.",
+				description = CAN_BE_CHALLENGING_FOR_HORDE_PLAYERS_FLY_IN_DESCRIPTION,
 				-- #endif
 				coords = {
 					-- #if AFTER CATA
@@ -1009,7 +1498,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.LUNAR_FESTIVAL, n(LUNAR_FESTIVAL_HEADER, 
 		preWrathEldersHeader(ELDERS_OF_THE_HORDE, 914, ADDED_1_9_0, {	-- Elders of the Horde
 			q(8648, {	-- Darkcore the Elder
 				-- #if AFTER BFA
-				description = "In order to view this Elder, visit Zidormi at 69.4, 62.7 to see Tirisfal Glades before the Battle for Lordaeron. If Zidormi does not offer any dialogue options, travel towards Western Plaguelands and see if you get phased into pre-BfA Tirisfal.\n\nThe Elder is just inside the front door of the city. Alliance players can fly through the broken roof in front of the room. There are no guards in this area.",
+				description = IN_ORDER_TO_VIEW_THIS_ELDER_VISIT_ZIDORMI_63E6F_DESCRIPTION,
 				-- #endif
 				qg = 15564,	-- Elder Darkcore
 				coords = {
@@ -1023,7 +1512,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.LUNAR_FESTIVAL, n(LUNAR_FESTIVAL_HEADER, 
 			}),
 			q(8677, {	-- Darkhorn the Elder
 				-- #if AFTER CATA
-				description = "The Elder is on the southern end of the central upper platform in Orgrimmar near the flight master. A visual clue for flying Alliance players is to look for the towering gate separating Valley of Strength and the Drag.",
+				description = THE_ELDER_IS_ON_THE_SOUTHERN_END_OF_DESCRIPTION,
 				-- #endif
 				coords = {
 					-- #if AFTER CATA
@@ -1036,7 +1525,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.LUNAR_FESTIVAL, n(LUNAR_FESTIVAL_HEADER, 
 			}),
 			q(8678, {	-- Wheathoof the Elder [Wrath+] / Proudhorn the Elder [Classic]
 				-- #if AFTER CATA
-				description = "Found on the northern side of The Elder Rise, easily accessible for flying players.",
+				description = FOUND_ON_THE_NORTHERN_SIDE_OF_THE_ELDER_DESCRIPTION,
 				-- #endif
 				coords = {
 					-- #if AFTER CATA
@@ -1051,7 +1540,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.LUNAR_FESTIVAL, n(LUNAR_FESTIVAL_HEADER, 
 		preWrathEldersHeader(ELDERS_OF_EASTERN_KINGDOMS, 912, ADDED_1_9_0, {	-- Elders of Eastern Kingdoms
 			q(8647, {	-- Bellowrage the Elder
 				-- #if AFTER WOD
-				description = "In order to view this Elder, visit Zidormi at 48.1, 7.3 to see Blasted Lands before the invasion.",
+				description = IN_ORDER_TO_VIEW_THIS_ELDER_VISIT_ZIDORMI_49E0B_DESCRIPTION,
 				-- #endif
 				qg = 15563,	-- Elder Bellowrage
 				coords = {
@@ -1086,7 +1575,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.LUNAR_FESTIVAL, n(LUNAR_FESTIVAL_HEADER, 
 			}),
 			q(8652, {	-- Graveborn the Elder
 				-- #if AFTER BFA
-				description = "In order to view this Elder, visit Zidormi at 69.4, 62.7 to see Tirisfal Glades before the Battle for Lordaeron. If Zidormi does not offer any dialogue options, travel towards Western Plaguelands and see if you get phased into pre-BfA Tirisfal.",
+				description = IN_ORDER_TO_VIEW_THIS_ELDER_VISIT_ZIDORMI_0A765_DESCRIPTION,
 				-- #endif
 				qg = 15568,	-- Elder Graveborn
 				coords = {
@@ -1113,7 +1602,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.LUNAR_FESTIVAL, n(LUNAR_FESTIVAL_HEADER, 
 			}),
 			q(8722, {	-- Meadowrun the Elder
 				-- #if AFTER CATA
-				description = "Found inside the Weeping Cave.",
+				description = FOUND_INSIDE_THE_WEEPING_CAVE_DESCRIPTION,
 				-- #endif
 				coords = {
 					-- #if AFTER CATA
@@ -1216,7 +1705,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.LUNAR_FESTIVAL, n(LUNAR_FESTIVAL_HEADER, 
 		preWrathEldersHeader(ELDERS_OF_KALIMDOR, 911, ADDED_1_9_0, {	-- Elders of Kalimdor
 			q(8715, {	-- Bladeleaf the Elder
 				-- #if AFTER BFA
-				description = "In order to view this Elder, visit Zidormi at 48.8, 24.4 in Darkshore to be able to visit the past version of Teldrassil. The Elder is on the left side of the Cenarion Enclave.",
+				description = IN_ORDER_TO_VIEW_THIS_ELDER_VISIT_ZIDORMI_1A74C_DESCRIPTION,
 				-- #endif
 				qg = 15595,	-- Elder Bladeleaf
 				coords = {
@@ -1229,7 +1718,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.LUNAR_FESTIVAL, n(LUNAR_FESTIVAL_HEADER, 
 			}),
 			q(8719, {	-- Bladesing the Elder
 				-- #if BEFORE BFA
-				description = "In order to view this Elder, visit Zidormi at 78.9, 21.9 to see Silithus before the Wound in the World.",
+				description = [[~L.IN_ORDER_TO_VIEW_THIS_ELDER_VISIT_ZIDORMI_DESCRIPTION]],
 				-- #endif
 				qg = 15599,	-- Elder Bladesing
 				coords = {
@@ -1327,7 +1816,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.LUNAR_FESTIVAL, n(LUNAR_FESTIVAL_HEADER, 
 			}),
 			q(8654, {	-- Primestone the Elder
 				-- #if AFTER BFA
-				description = "In order to view this Elder, visit Zidormi at 78.9, 21.9 to see Silithus before the Wound in the World.",
+				description = [[~L.IN_ORDER_TO_VIEW_THIS_ELDER_VISIT_ZIDORMI_DESCRIPTION]],
 				-- #endif
 				qg = 15570,	-- Elder Primestone
 				coords = {
@@ -1384,7 +1873,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.LUNAR_FESTIVAL, n(LUNAR_FESTIVAL_HEADER, 
 			}),
 			q(8721, {	-- Starweave the Elder
 				-- #if AFTER BFA
-				description = "In order to view this Elder, visit Zidormi at 48.8, 24.4 to see Darkshore before the battle.",
+				description = IN_ORDER_TO_VIEW_THIS_ELDER_VISIT_ZIDORMI_AB1B7_DESCRIPTION,
 				-- #endif
 				qg = 15601,	-- Elder Starweave
 				coords = {
@@ -1422,18 +1911,17 @@ root(ROOTS.Holidays, applyevent(EVENTS.LUNAR_FESTIVAL, n(LUNAR_FESTIVAL_HEADER, 
 		}),
 		preWrathEldersHeader(ELDERS_OF_THE_DUNGEONS, 910, ADDED_1_9_0, {	-- Elders of the Dungeons
 			q(13067, {	-- Chogan'gada the Elder
-				description = "After defeating Skadi, the Elder is underneath the staircase before you enter the Ruined Court.",
+				description = AFTER_DEFEATING_SKADI_THE_ELDER_IS_UNDERNEATH_THE_DESCRIPTION,
 				qg = 30538,	-- Elder Chogan'gada
 				coord = { 57.2, 46.6, HOWLING_FJORD },	-- Utgarde Pinnacle entrance
 				timeline = { ADDED_3_0_8 },
 				maps = { UTGARDE_PINNACLE, UTGARDE_PINNACLE_FLOOR2 },
 			}),
 			q(8727, {	-- Farwhisper the Elder
-				description =
 					-- #if AFTER CATA
-					"Enter Stratholme through the main gate. The Elder is in the northeast corner, east of The Unforgiven.",
+					description = ENTER_STRATHOLME_THROUGH_THE_MAIN_GATE_THE_ELDER_DESCRIPTION,
 					-- #else
-					"Located inside of Stratholme in Festival Lane. Fastest route to him is from the Service Entrance and then head towards The Unforgiven on Live side.",
+					description = [[~L.LOCATED_INSIDE_OF_STRATHOLME_IN_FESTIVAL_LANE_FASTEST_DESCRIPTION]],
 					-- #endif
 				coords = {
 					-- #if AFTER CATA
@@ -1448,63 +1936,61 @@ root(ROOTS.Holidays, applyevent(EVENTS.LUNAR_FESTIVAL, n(LUNAR_FESTIVAL_HEADER, 
 				maps = { STRATHOLME },
 			}),
 			q(13021, {	-- Igasho the Elder
-				description = "When you enter the Nexus, turn right and loop around the Singing Grove. The Elder is just before you reach Ormorok's platform.",
+				description = WHEN_YOU_ENTER_THE_NEXUS_TURN_RIGHT_AND_DESCRIPTION,
 				qg = 30536,	-- Elder Igasho
 				coord = { 27.5, 26.0, BOREAN_TUNDRA },	-- The Nexus entrance
 				timeline = { ADDED_3_0_8 },
 				maps = { THE_NEXUS },
 			}),
 			q(13017, {	-- Jarten the Elder
-				description = "After defeating Keleseth, continue through the mining tunnel. Before heading up the stairs to the next boss, turn left to find the Elder.",
+				description = AFTER_DEFEATING_KELESETH_CONTINUE_THROUGH_THE_MINING_TUNNEL_DESCRIPTION,
 				qg = 30531,	-- Elder Jarten
 				coord = { 57.9, 50.0, HOWLING_FJORD },	-- Utgarde Keep entrance path
 				timeline = { ADDED_3_0_8 },
 				maps = { UTGARDE_KEEP, UTGARDE_KEEP_FLOOR2, UTGARDE_KEEP_FLOOR3 },
 			}),
 			q(13023, {	-- Kilias the Elder
-				description = "The Elder is just inside the Raptor Pens, near King Dred.",
+				description = THE_ELDER_IS_JUST_INSIDE_THE_RAPTOR_PENS_DESCRIPTION,
 				qg = 30534,	-- Elder Kilias
 				coord = { 28.5, 86.9, ZULDRAK },	-- Drak'Tharon Keep entrance
 				timeline = { ADDED_3_0_8 },
 				maps = { DRAKTHARON_KEEP, DRAKTHARON_KEEP_FLOOR2 },
 			}),
 			q(8619, {	-- Morndeep the Elder
-				description = "Located inside Blackrock Depths at the Ring of Law, accessed through the Detention Block. From the entrance walk straight forward across the big central floor into the facing cave, and the Ring of Law can be accessed on the immediate left. \n\nWARNING: Approaching the Elder will also start the encounter, but you can escape the way you came before the gate closes.",
+				description = [[~L.LOCATED_INSIDE_BLACKROCK_DEPTHS_AT_THE_RING_OF_DESCRIPTION]],
 				qg = 15549,	-- Elder Morndeep
 				coord = { 39.06, 18.12, BLACKROCK_MOUNTAIN_LEVEL3 },
 				maps = { BLACKROCK_DEPTHS },
 			}),
 			q(13022, {	-- Nurgen the Elder
-				description = "After defeating Hadronox, jump to the lower level of the dungeon. The Elder is on the north side of the room where you land.",
+				description = AFTER_DEFEATING_HADRONOX_JUMP_TO_THE_LOWER_LEVEL_DESCRIPTION,
 				qg = 30533,	-- Elder Nurgen
 				coord = { 26.0, 50.7, DRAGONBLIGHT },	-- Azjol-Nerub entrance
 				timeline = { ADDED_3_0_8 },
 				maps = { AZJOL_NERUB, AZJOL_NERUB_FLOOR2, AZJOL_NERUB_FLOOR3 },
 			}),
 			q(13065, {	-- Ohanzee the Elder
-				description = "The Elder is on the platform behind the second boss in the dungeon, Drakkari Colossus.",
+				description = THE_ELDER_IS_ON_THE_PLATFORM_BEHIND_THE_DESCRIPTION,
 				qg = 30537,	-- Elder Ohanzee
 				coord = { 76.2, 21.1, ZULDRAK },	-- Gundrak entrance
 				timeline = { ADDED_3_0_8 },
 				maps = { GUNDRAK, GUNDRAK_FLOOR2 },
 			}),
 			q(8635, {	-- Splitrock the Elder
-				description =
 					-- #if AFTER CATA
-					"Take the central path to reach the Portal to Inner Maraudon. Once inside the dungeon, jump down and follow the path to reach the Elder in the far southeast corner of the map.",
+					description = TAKE_THE_CENTRAL_PATH_TO_REACH_THE_PORTAL_DESCRIPTION,
 					-- #else
-					"Inside of Maraudon. Located in the passage way across the water where Rotgrip can be found as if you were headed to Tinkerer from the water near Princess.",
+					description = [[~L.INSIDE_OF_MARAUDON_LOCATED_IN_THE_PASSAGE_WAY_DESCRIPTION]],
 					-- #endif
 				qg = 15556,	-- Elder Splitrock
 				coord = { 44.5, 77.1, MARAUDON_OUTDOOR_LEVEL2 },	-- Maraudon [Falls], Foulspore Cavern [Desolace]
 				maps = { MARAUDON },
 			}),
 			q(8713, {	-- Starsong the Elder
-				description =
 					-- #if AFTER CATA
-					"Once inside Sunken Temple, turn left. Elder Starsong is in the small alcove to the northeast.",
+					description = ONCE_INSIDE_SUNKEN_TEMPLE_TURN_LEFT_ELDER_STARSONG_DESCRIPTION,
 					-- #else
-					"Inside of Sunken Temple. From the entrance, take a left up the spiral staircase. You will need to fight and kill the first dragon pack. Continue down the hallway and hang left into the room with all the dragonkin and then again into the alcove.",
+					description = [[~L.INSIDE_OF_SUNKEN_TEMPLE_FROM_THE_ENTRANCE_TAKE_DESCRIPTION]],
 					-- #endif
 				coords = {
 					-- #if AFTER CATA
@@ -1517,11 +2003,10 @@ root(ROOTS.Holidays, applyevent(EVENTS.LUNAR_FESTIVAL, n(LUNAR_FESTIVAL_HEADER, 
 				maps = { SUNKEN_TEMPLE },
 			}),
 			q(8644, {	-- Stonefort the Elder
-				description =
 					-- #if AFTER WOD
-					"Once inside Lower Blackrock Spire, head down and to the left. The Elder is just past the first bridge.",
+					description = ONCE_INSIDE_LOWER_BLACKROCK_SPIRE_HEAD_DOWN_AND_DESCRIPTION,
 					-- #else
-					"Located in Lower Blackrock Spire in Hordemar City. He can be found on the left as you cross the first wooden bridge.",
+					description = [[~L.LOCATED_IN_LOWER_BLACKROCK_SPIRE_IN_HORDEMAR_CITY_DESCRIPTION]],
 					-- #endif
 				-- #if AFTER WOD
 				coord = { 80.5, 40.7, BLACKROCK_MOUNTAIN },
@@ -1537,7 +2022,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.LUNAR_FESTIVAL, n(LUNAR_FESTIVAL_HEADER, 
 				},
 			}),
 			q(8676, {	-- Wildmane the Elder
-				description = "Inside of Zul'Farrak. Located by the pool where Gahz'rilla is summoned.",
+				description = [[~L.INSIDE_OF_ZULFARRAK_LOCATED_BY_THE_POOL_WHERE_DESCRIPTION]],
 				qg = 15578,	-- Elder Wildmane
 				coords = {
 					-- #if AFTER CATA
@@ -1549,7 +2034,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.LUNAR_FESTIVAL, n(LUNAR_FESTIVAL_HEADER, 
 				maps = { ZULFARRAK },
 			}),
 			q(13066, {	-- Yurauk the Elder
-				description = "The Elder is on the western side of the Crystalline Quarry inside Halls of Stone.",
+				description = THE_ELDER_IS_ON_THE_WESTERN_SIDE_OF_DESCRIPTION,
 				qg = 30535,	-- Elder Yurauk
 				coord = { 39.6, 26.9, THE_STORM_PEAKS },	-- Halls of Stone entrance
 				timeline = { ADDED_3_0_8 },

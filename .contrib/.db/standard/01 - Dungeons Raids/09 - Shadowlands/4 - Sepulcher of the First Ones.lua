@@ -3,6 +3,99 @@
 -----------------------------------------------------
 
 ------ Encounter Constants ------
+
+-- Descriptions used by this file.
+local THE_CREATION_CATALYST_IS_A_SYSTEM_THAT_LETS_DESCRIPTION = createLocalizationString({
+	readable = "The Creation Catalyst is a system that lets you convert Items bought with Sandworn Reli...",
+	constant = "THE_CREATION_CATALYST_IS_A_SYSTEM_THAT_LETS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "The Creation Catalyst is a system that lets you convert Items bought with Sandworn Relics in Zereth Morthis & non-set Items from the Sepulcher of the First Ones Raid into your class' Transmog Set Items.\n\nThe catalyst is outside of the Raid in southern Zereth Mortis. Make sure to equip your item first before converting it.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "造物化生台是一个系统，可让你把在扎雷殁提斯用沙蚀圣物购买的物品以及初诞者圣墓团队副本中的非套装物品，转化为你职业的幻化套装物品。\n\n造物化生台位于扎雷殁提斯南部，在团队副本外面。转化前请务必先装备好你的物品。",
+		-- TODO: tw = "",
+	},
+});
+local KILLED_WHEN_HAVING_STACKS_OF_SYNERGY_DESCRIPTION = createLocalizationString({
+	readable = "Killed when having 3 stacks of Synergy",
+	constant = "KILLED_WHEN_HAVING_STACKS_OF_SYNERGY_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Killed when having 3 stacks of Synergy",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在拥有 3 层协同效果时将其击杀。",
+		-- TODO: tw = "",
+	},
+});
+local WHEN_TASKMASTER_XYPRO_HAS_STACKS_OF_SYNERGY_WHICH_DESCRIPTION = createLocalizationString({
+	readable = "When Taskmaster Xy'pro has 3 stacks of Synergy, which he gets from being nearby other m...",
+	constant = "WHEN_TASKMASTER_XYPRO_HAS_STACKS_OF_SYNERGY_WHICH_DESCRIPTION",
+	export = true,
+	text = {
+		en = "When Taskmaster Xy'pro has 3 stacks of Synergy, which he gets from being nearby other mobs, he gets another buff called Security Override which says he will drop the Security Override Orb.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "当工头赛普罗拥有 3 层协同效果时（他会因附近有其他怪物而获得此效果），他会获得另一个名为“安保超控”的增益，表明他会掉落安保超控宝珠。",
+		-- TODO: tw = "",
+	},
+});
+local PRIOR_TO_THE_VIGILANT_GUARDIAN_ENCOUNTER_UNDER_THE_DESCRIPTION = createLocalizationString({
+	readable = "Prior to the Vigilant Guardian encounter, under the north-eastern 'island' in a chain.",
+	constant = "PRIOR_TO_THE_VIGILANT_GUARDIAN_ENCOUNTER_UNDER_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Prior to the Vigilant Guardian encounter, under the north-eastern 'island' in a chain.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在警戒守护者战斗之前，位于东北方“岛屿”下方，被锁链拴着。",
+		-- TODO: tw = "",
+	},
+});
+local LOCATED_ON_THE_NORTH_SIDE_OF_THE_2ND_DESCRIPTION = createLocalizationString({
+	readable = "Located on the North side of the 2nd encounter area after defeating Halondrus.",
+	constant = "LOCATED_ON_THE_NORTH_SIDE_OF_THE_2ND_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Located on the North side of the 2nd encounter area after defeating Halondrus.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "击败哈隆杜斯后，位于第 2 个战斗区域的北侧。",
+		-- TODO: tw = "",
+	},
+});
+
 local VIGILANT_GUARDIAN = 2458;
 local SKOLEX_THE_INSATIABLE_RAVENER = 2465;
 local ARTIFICER_XYMOX = 2470;
@@ -342,7 +435,7 @@ end
 -- The upgrade track must sit on the Catalyst object itself: the runtime lookup selects by catalystID, finds the node carrying the matching trackID, then pops its Class headers.
 local CreationCatalyst = function(upgradeTrackID, groups)
 	return o(375368, {	-- Creation Catalyst Console
-		description = "The Creation Catalyst is a system that lets you convert Items bought with Sandworn Relics in Zereth Morthis & non-set Items from the Sepulcher of the First Ones Raid into your class' Transmog Set Items.\n\nThe catalyst is outside of the Raid in southern Zereth Mortis. Make sure to equip your item first before converting it.",
+		description = THE_CREATION_CATALYST_IS_A_SYSTEM_THAT_LETS_DESCRIPTION,
 		coord = { 47.4, 88.6, ZERETH_MORTIS },
 		sourceQuests = { 64842 },	-- Flora Frenzy
 		modelScale = 4,
@@ -673,10 +766,10 @@ root(ROOTS.Instances, expansion(EXPANSION.SL, {
 			})),
 			n(SPECIAL, {
 				i(189167, {	-- Glimmer of Satisfaction
-					description = "Eating a Empty Kettle of Stone Soup (/att i:187648) or Feast of Gluttonous Hedonism (/att i:172043) has a chance to spawn this item in your inventory.\nThe chance to Award Glimmer of Satisfaction happens whenever you either gain the 'Well Fed' buff or refresh the buff, so you can click again on the feast every ~12 seconds.",
+					description = [[~L.EATING_A_EMPTY_KETTLE_OF_STONE_SOUP_ATT_DESCRIPTION]],
 				}),
 				n(185032, {	-- Taskmaster Xy'pro <Cartel Xy>
-					description = "Killed when having 3 stacks of Synergy",
+					description = KILLED_WHEN_HAVING_STACKS_OF_SYNERGY_DESCRIPTION,
 					coord = { 22.0, 38.0, 2061 },
 					groups = {
 						i(190727),	-- Security Override Orb
@@ -685,7 +778,7 @@ root(ROOTS.Instances, expansion(EXPANSION.SL, {
 			}),
 			n(TREASURES, {
 				o(375893, {	-- High Value Cache
-					description = "When Taskmaster Xy'pro has 3 stacks of Synergy, which he gets from being nearby other mobs, he gets another buff called Security Override which says he will drop the Security Override Orb.",
+					description = WHEN_TASKMASTER_XYPRO_HAS_STACKS_OF_SYNERGY_WHICH_DESCRIPTION,
 					coord = { 22.0, 38.0, 2061 },
 					questID = 66285,
 					cost = { { "i", 190727, 1 } },	-- 1x Security Override Orb
@@ -696,14 +789,14 @@ root(ROOTS.Instances, expansion(EXPANSION.SL, {
 					},
 				}),
 				o(375905, {	-- Protoform Schematic
-					description = "Prior to the Vigilant Guardian encounter, under the north-eastern 'island' in a chain.",
+					description = PRIOR_TO_THE_VIGILANT_GUARDIAN_ENCOUNTER_UNDER_THE_DESCRIPTION,
 					coord = { 45.4, 32.6, 2047 },
 					groups = {
 						i(189461),	-- Schematic: Serenade (PS!)
 					},
 				}),
 				o(375907, {	-- Protoform Schematic
-					description = "Located on the North side of the 2nd encounter area after defeating Halondrus.",
+					description = LOCATED_ON_THE_NORTH_SIDE_OF_THE_2ND_DESCRIPTION,
 					coord = { 63.2, 51.9, 2061 },
 					groups = {
 						i(189476),	-- Schematic: Curious Crystalsniffer (PS!)

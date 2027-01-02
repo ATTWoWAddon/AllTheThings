@@ -1,6 +1,45 @@
 -----------------------------------------------------
 --   D U N G E O N S  &  R A I D S  M O D U L E    --
 -----------------------------------------------------
+
+-- Descriptions used by this file.
+local LOOT_IT_FROM_THE_HERBS_IN_THE_BARREL_DESCRIPTION = createLocalizationString({
+	readable = "Loot it from the herbs in the barrel on the far left behind Katrina Alliestar, the Herb...",
+	constant = "LOOT_IT_FROM_THE_HERBS_IN_THE_BARREL_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Loot it from the herbs in the barrel on the far left behind Katrina Alliestar, the Herbalism Trainer in the Undercity.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "从幽暗城草药学训练师卡特里娜·奥列斯塔身后最左侧桶里的草药中拾取。",
+		-- TODO: tw = "",
+	},
+});
+local FOUND_IN_ONE_OF_THESE_SPOTS_RANDOM_PER_DESCRIPTION = createLocalizationString({
+	readable = "Found in one of these spots, random per instance: - Top of the east tower, left of the...",
+	constant = "FOUND_IN_ONE_OF_THESE_SPOTS_RANDOM_PER_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Found in one of these spots, random per instance:\n\n- Top of the east tower, left of the doors. Enter it from the alley at the dungeon entrance.\n- Inside the closed crypt next to that tower. Opening it can spawn a banshee.\n- Top of the west tower, left of the doors, by the Abandoned's courtyard.\n- Bottom of the northwest tower, by the split staircase.\n- The gazebo in the far northwest, where Bjork patrols.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在以下地点之一出现，每个地下城实例随机：\n\n- 东塔顶部，门的左侧。从地下城入口处的小巷进入。\n- 该塔旁边的封闭墓穴内。打开它可能会刷出一个女妖。\n- 西塔顶部，门的左侧，靠近被遗弃者的庭院。\n- 西北塔底部，分段楼梯旁。\n- 最西北处的凉亭，比约克巡逻的地方。",
+		-- TODO: tw = "",
+	},
+});
+
 instanceroot(2999, {	-- Ruins of Lordaeron
 	lore = "The Forsaken are working to reclaim the shattered remains of Lordaeron, where treasured keepsakes and memories still lie among ruins haunted by the Scourge. With reports of a necromancer gathering power, adventurers are called to help secure the city and face the danger taking root within its walls.",
 	icon = [[~_.asset("ruinsoflordaeron")]],
@@ -180,7 +219,7 @@ instanceroot(2999, {	-- Ruins of Lordaeron
 							{ 54.1, 49.5, MAP.UNDERCITY },
 							{ 54.5, 49.8, MAP.UNDERCITY },
 						},
-						description = "Loot it from the herbs in the barrel on the far left behind Katrina Alliestar, the Herbalism Trainer in the Undercity.",
+						description = LOOT_IT_FROM_THE_HERBS_IN_THE_BARREL_DESCRIPTION,
 					}),
 					objective(3, {	-- 0/1 Essence of Agony
 						provider = { "i", 8923 },	-- Essence of Agony
@@ -213,7 +252,7 @@ instanceroot(2999, {	-- Ruins of Lordaeron
 		}),
 		n(TREASURES, {
 			o(614679, {	-- Crest of Lordaeron
-				description = "Found in one of these spots, random per instance:\n\n- Top of the east tower, left of the doors. Enter it from the alley at the dungeon entrance.\n- Inside the closed crypt next to that tower. Opening it can spawn a banshee.\n- Top of the west tower, left of the doors, by the Abandoned's courtyard.\n- Bottom of the northwest tower, by the split staircase.\n- The gazebo in the far northwest, where Bjork patrols.",
+				description = FOUND_IN_ONE_OF_THESE_SPOTS_RANDOM_PER_DESCRIPTION,
 				groups = {
 					i(268579, {	-- Crest of Lordaeron (QS!)
 						races = ALLIANCE_ONLY,

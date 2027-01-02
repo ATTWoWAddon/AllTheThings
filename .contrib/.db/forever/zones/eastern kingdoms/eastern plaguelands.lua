@@ -2,6 +2,26 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local ORTHAS_APPEARS_AFTER_YOU_KILL_A_SLACK_JAWED_DESCRIPTION = createLocalizationString({
+	readable = "Orthas appears after you kill a Slack-Jawed Ghoul, a dwarf-sized ghoul that wanders the...",
+	constant = "ORTHAS_APPEARS_AFTER_YOU_KILL_A_SLACK_JAWED_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Orthas appears after you kill a Slack-Jawed Ghoul, a dwarf-sized ghoul that wanders the zone.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "击杀一只垂颚食尸鬼后，奥萨斯就会出现；这种食尸鬼体型如矮人，在该区域四处游荡。",
+		-- TODO: tw = "",
+	},
+});
+
 local CRAFTSMANS_WRIT_QUEST = function(id, itemID, cost)
 	return q(id, {	-- Craftsman's Writ - Quest
 		provider = { "i", itemID },	-- Craftsman's Writ - Item
@@ -62,11 +82,11 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.EASTERN_PLAGUELANDS, {
 		}),
 		n(FLIGHT_PATHS, {
 			fp(87, {	-- Crown Guard Tower, Eastern Plaguelands
-				description = "If Plaguewood Tower is controlled by your faction, you can fly to this tower.",
+				description = [[~L.IF_PLAGUEWOOD_TOWER_IS_CONTROLLED_BY_YOUR_FACTION_DESCRIPTION]],
 				collectible = false,
 			}),
 			fp(86, {	-- Eastwall Tower, Eastern Plaguelands
-				description = "If Plaguewood Tower is controlled by your faction, you can fly to this tower.",
+				description = [[~L.IF_PLAGUEWOOD_TOWER_IS_CONTROLLED_BY_YOUR_FACTION_DESCRIPTION]],
 				collectible = false,
 			}),
 			fp(67, {	-- Light's Hope Chapel, Eastern Plaguelands
@@ -80,7 +100,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.EASTERN_PLAGUELANDS, {
 				races = HORDE_ONLY,
 			}),
 			fp(85, {	-- Northpass Tower, Eastern Plaguelands
-				description = "If Plaguewood Tower is controlled by your faction, you can fly to this tower.",
+				description = [[~L.IF_PLAGUEWOOD_TOWER_IS_CONTROLLED_BY_YOUR_FACTION_DESCRIPTION]],
 				collectible = false,
 			}),
 			fp(84, {	-- Plaguewood Tower, Eastern Plaguelands
@@ -88,7 +108,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.EASTERN_PLAGUELANDS, {
 					17209,	-- William Kielar <Spectral Gryphon Master>
 				},
 				coord = { 18.3, 24.5, MAP.EASTERN_PLAGUELANDS },
-				description = "If this tower is controlled by your faction, you can fly from this tower to the other towers your faction controls.",
+				description = [[~L.IF_THIS_TOWER_IS_CONTROLLED_BY_YOUR_FACTION_DESCRIPTION]],
 				collectible = false,
 			}),
 		}),
@@ -727,7 +747,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.EASTERN_PLAGUELANDS, {
 				},
 			}),
 			q(84318, {	-- Oi!
-				description = "Orthas appears after you kill a Slack-Jawed Ghoul, a dwarf-sized ghoul that wanders the zone.",
+				description = ORTHAS_APPEARS_AFTER_YOU_KILL_A_SLACK_JAWED_DESCRIPTION,
 				qg = 228619,	-- Orthas <Dwarven Spirit>
 				qi = 227687,	-- Orthas' Favorite Gold Tooth (PQI!)
 				coord = { 34.0, 55.9, MAP.EASTERN_PLAGUELANDS },
@@ -1174,7 +1194,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.EASTERN_PLAGUELANDS, {
 					}),
 					i(15454),	-- Mortar and Pestle
 					i(15447, {	-- Living Rot
-						description = "PROTIP: Do NOT loot these until you have a couple of creatures killed nearby. The timer starts the second you pick it up.",
+						description = [[~L.PROTIP_DO_NOT_LOOT_THESE_UNTIL_YOU_HAVE_DESCRIPTION]],
 					}),
 				},
 			}),
@@ -1503,7 +1523,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.EASTERN_PLAGUELANDS, {
 		--]=]
 		n(TREASURES, {
 			o(176213, {	-- Blood of Heroes
-				description = "This item can be found sporatically on the ground in the Plaguelands.",
+				description = [[~L.THIS_ITEM_CAN_BE_FOUND_SPORATICALLY_ON_THE_DESCRIPTION]],
 				coords = {
 					-- Plaguewood
 					{ 29.4, 19.5, MAP.EASTERN_PLAGUELANDS },
@@ -1674,7 +1694,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.EASTERN_PLAGUELANDS, {
 		}),
 		n(VENDORS, {
 			n(12384, {	-- Agustus the Touched
-				description = "Vendor will not sell anything until you complete his quest.",
+				description = [[~L.VENDOR_WILL_NOT_SELL_ANYTHING_UNTIL_YOU_COMPLETE_DESCRIPTION]],
 				sourceQuests = {
 					6164,	-- Augustus' Receipt Book
 				},
@@ -1685,7 +1705,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.EASTERN_PLAGUELANDS, {
 				},
 				groups = {
 					i(15902, {	-- A Crazy Grab Bag
-						description = "Contains a random green item. In later expansions due to gold inflation, this might not be a bad purchase, but if you're trying to buy it before say Legion, don't bother.",
+						description = [[~L.CONTAINS_A_RANDOM_GREEN_ITEM_IN_LATER_EXPANSIONS_DESCRIPTION]],
 						cost = { { "g", 80000 } },	-- 8g
 						isLimited = true,
 					}),
@@ -1742,7 +1762,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.EASTERN_PLAGUELANDS, {
 					},
 					{	-- Revered
 						i(18171, {	-- Arcane Mantle of the Dawn
-							description = "You must have first completed 'Mantles of the Dawn' in order to purchase this.",
+							description = [[~L.YOU_MUST_HAVE_FIRST_COMPLETED_MANTLES_OF_THE_DESCRIPTION]],
 							sourceQuests = {
 								5504,	-- Mantles of the Dawn
 								5507,	-- Mantles of the Dawn
@@ -1750,7 +1770,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.EASTERN_PLAGUELANDS, {
 							},
 						}),
 						i(18169, {	-- Flame Mantle of the Dawn
-							description = "You must have first completed 'Mantles of the Dawn' in order to purchase this.",
+							description = [[~L.YOU_MUST_HAVE_FIRST_COMPLETED_MANTLES_OF_THE_DESCRIPTION]],
 							sourceQuests = {
 								5504,	-- Mantles of the Dawn
 								5507,	-- Mantles of the Dawn
@@ -1758,7 +1778,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.EASTERN_PLAGUELANDS, {
 							},
 						}),
 						i(18170, {	-- Frost Mantle of the Dawn
-							description = "You must have first completed 'Mantles of the Dawn' in order to purchase this.",
+							description = [[~L.YOU_MUST_HAVE_FIRST_COMPLETED_MANTLES_OF_THE_DESCRIPTION]],
 							sourceQuests = {
 								5504,	-- Mantles of the Dawn
 								5507,	-- Mantles of the Dawn
@@ -1766,7 +1786,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.EASTERN_PLAGUELANDS, {
 							},
 						}),
 						i(18172, {	-- Nature Mantle of the Dawn
-							description = "You must have first completed 'Mantles of the Dawn' in order to purchase this.",
+							description = [[~L.YOU_MUST_HAVE_FIRST_COMPLETED_MANTLES_OF_THE_DESCRIPTION]],
 							sourceQuests = {
 								5504,	-- Mantles of the Dawn
 								5507,	-- Mantles of the Dawn
@@ -1774,7 +1794,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.EASTERN_PLAGUELANDS, {
 							},
 						}),
 						i(18173, {	-- Shadow Mantle of the Dawn
-							description = "You must have first completed 'Mantles of the Dawn' in order to purchase this.",
+							description = [[~L.YOU_MUST_HAVE_FIRST_COMPLETED_MANTLES_OF_THE_DESCRIPTION]],
 							sourceQuests = {
 								5504,	-- Mantles of the Dawn
 								5507,	-- Mantles of the Dawn
@@ -1790,7 +1810,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.EASTERN_PLAGUELANDS, {
 					},
 					{	-- Exalted
 						i(18182, {	-- Chromatic Mantle of the Dawn
-							description = "You must have first completed 'Chromatic Mantle of the Dawn' in order to purchase this.",
+							description = [[~L.YOU_MUST_HAVE_FIRST_COMPLETED_CHROMATIC_MANTLE_OF_DESCRIPTION]],
 							sourceQuests = {
 								5517,	-- Chromatic Mantle of the Dawn
 								5521,	-- Chromatic Mantle of the Dawn
@@ -1804,13 +1824,13 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.EASTERN_PLAGUELANDS, {
 		n(ZONE_DROPS, {
 			--i(22526),	-- Bone Fragments (Naxxramas patch, not in Forever yet)
 			i(12843, {	-- Corruptor's Scourgestone / Inert Corruptor's Scourgestone
-				description = "Can drop from any Undead creature in the Plaguelands and associated dungeons so long as you are equipped with one of the Argent Dawn trinkets.",
+				description = [[~L.CAN_DROP_FROM_ANY_UNDEAD_CREATURE_IN_THE_DESCRIPTION]],
 			}),
 			i(12841, {	-- Invader's Scourgestone / Inert Invader's Scourgestone
-				description = "Can drop from any Undead creature in the Plaguelands and associated dungeons so long as you are equipped with one of the Argent Dawn trinkets.",
+				description = [[~L.CAN_DROP_FROM_ANY_UNDEAD_CREATURE_IN_THE_DESCRIPTION]],
 			}),
 			i(12840, {	-- Minion's Scourgestone / Inert Minion's Scourgestone
-				description = "Can drop from weak Undead creature in the Plaguelands and associated dungeons so long as you are equipped with one of the Argent Dawn trinkets.",
+				description = [[~L.CAN_DROP_FROM_WEAK_UNDEAD_CREATURE_IN_THE_DESCRIPTION]],
 			}),
 			i(16242, {	-- Formula: Enchant Chest - Major Intellect (RECIPE!)
 				cr = 9452,	-- Scarlet Enchanter
@@ -1896,7 +1916,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.EASTERN_PLAGUELANDS, {
 				},
 			}),
 			i(12811, {	-- Righteous Orb
-				description = "Can drop from any Scarlet Crusade member in Stratholme in addition to the Scarlet Oracle and the Crimson Elite in the Plaguelands.",
+				description = [[~L.CAN_DROP_FROM_ANY_SCARLET_CRUSADE_MEMBER_IN_DESCRIPTION]],
 				cr = 12339,	-- Demetria <The Scarlet Oracle>
 			}),
 			i(264227, {	-- Schematic: EZ-Thro Dark Bomb (RECIPE!)
@@ -1908,7 +1928,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.EASTERN_PLAGUELANDS, {
 				timeline = { TIMELINE.ADDED_1_60_1 },
 			}),
 			i(16056, {	-- Schematic: Flawless Arcanite Rifle (RECIPE!)
-				description = "Can kill Mossflayer Scout and Mossflayer Cannibal to get Shadowhunters.",
+				description = [[~L.CAN_KILL_MOSSFLAYER_SCOUT_AND_MOSSFLAYER_CANNIBAL_TO_DESCRIPTION]],
 				coords = {
 					{ 63.9, 9.9, MAP.EASTERN_PLAGUELANDS },
 					{ 60.3, 14.8, MAP.EASTERN_PLAGUELANDS },

@@ -1,3 +1,707 @@
+-- Descriptions used by this file.
+local YOU_MUST_DO_THIS_IN_THE_MAN_VERSION_DESCRIPTION = createLocalizationString({
+	readable = "You must do this in the 10-man version of Naxxramas, with Instructor Razuvious still al...",
+	constant = "YOU_MUST_DO_THIS_IN_THE_MAN_VERSION_DESCRIPTION",
+	export = true,
+	text = {
+		en = "You must do this in the 10-man version of Naxxramas, with Instructor Razuvious still alive.\n\nOnce you have the Rotten Delicious apple, you need to go back to Valiance, and slowly approach it, while attempting to give the item. Once you're able to do so, the steed will eat the rotten apple, but that will not be enough, as it will still refuse you as its rider.\n\nClick on one of the Obedience Crystal near the boss to mind control one of the Understudy adds, and bring the mind-controlled add to Valiance, which will at that point mount Valiance. Bring the mounted add back to Razuvious, and then break the mind control by clicking on the mind-controlled pet portrait and selecting Dismiss.\n\nNow kill the boss and loot your new mount.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "你必须在10人模式的纳克萨玛斯中完成此内容，且教官拉苏维奥斯仍然存活。\n\n拿到腐烂的美味苹果后，你需要回到瓦兰斯身边，慢慢靠近它，并尝试喂给它该物品。当你成功喂食后，战马会吃下烂苹果，但这还不够，它仍会拒绝你作为骑手。\n\n点击首领附近的一颗服从水晶，精神控制一名死亡骑士学员，并将被精神控制的学员带到瓦兰斯身边，学员届时会骑上瓦兰斯。将被控制的学员带回拉苏维奥斯处，然后点击已精神控制的宠物头像并选择“解散”来解除精神控制。\n\n现在击杀首领，拾取你的新坐骑。",
+		-- TODO: tw = "",
+	},
+});
+local PULL_ABOMINATION_FROM_EACH_SECTION_AND_THEN_AOE_DESCRIPTION = createLocalizationString({
+	readable = "Pull 1 abomination from each section and then AOE them all when they get to you. Very e...",
+	constant = "PULL_ABOMINATION_FROM_EACH_SECTION_AND_THEN_AOE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Pull 1 abomination from each section and then AOE them all when they get to you. Very easy achievement.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "从每个区域各引1只憎恶，等它们都靠近你时用范围攻击一起击杀。非常简单的成就。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_ITEM_WAS_ORIGINALLY_AVAILABLE_IN_NAXXRAMAS_BUT_DESCRIPTION = createLocalizationString({
+	readable = "This item was originally available in Naxxramas 10, but after H+ was introduced to Wrat...",
+	constant = "THIS_ITEM_WAS_ORIGINALLY_AVAILABLE_IN_NAXXRAMAS_BUT_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This item was originally available in Naxxramas 10, but after H+ was introduced to Wrath Classic, it was removed.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "此物品最初可在10人纳克萨玛斯中获得，但在《巫妖王之怒》怀旧服引入英雄+难度后，它被移除了。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_ITEM_WAS_ORIGINALLY_UNAVAILABLE_UNTIL_PATCH_BUT_DESCRIPTION = createLocalizationString({
+	readable = "This item was originally unavailable until Patch 8.0.1, but after H+ was introduced to...",
+	constant = "THIS_ITEM_WAS_ORIGINALLY_UNAVAILABLE_UNTIL_PATCH_BUT_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This item was originally unavailable until Patch 8.0.1, but after H+ was introduced to Wrath Classic, it was added as a boss drop from Old Kingdom.\n\nInterestingly enough, its absence triggered the creation of the addon by Crieve after failing to get this transmog to drop after many many months of unsuccessfully farming for it.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "此物品在8.0.1补丁之前无法获取，但在《巫妖王之怒》怀旧服引入英雄+难度后，它被加入为古代王国的首领掉落。\n\n有趣的是，在连续许多个月都刷不到它之后，它的缺席促使克里夫创建了这个插件。",
+		-- TODO: tw = "",
+	},
+});
+local WITH_THE_RELEASE_OF_DEFENSE_PROTOCOL_ALPHA_LOOT_DESCRIPTION = createLocalizationString({
+	readable = "With the release of Defense Protocol Alpha, loot that originally dropped in 10 man Naxx...",
+	constant = "WITH_THE_RELEASE_OF_DEFENSE_PROTOCOL_ALPHA_LOOT_DESCRIPTION",
+	export = true,
+	text = {
+		en = "With the release of Defense Protocol Alpha, loot that originally dropped in 10 man Naxx was moved to the DPA level difficulty dungeons and 10 man Naxx itself was upgraded to drop its 25 man loot instead.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "随着“防御协议阿尔法”的推出，原本掉落于10人纳克萨玛斯的战利品被移至防御协议阿尔法难度地下城，而10人纳克萨玛斯本身则升级为掉落其25人模式的战利品。",
+		-- TODO: tw = "",
+	},
+});
+local MAKE_SURE_YOU_GO_THROUGH_WARDS_OF_THE_DESCRIPTION = createLocalizationString({
+	readable = "Make sure you go through 'Wards of the Dread Citadel' prior to farming this raid, then...",
+	constant = "MAKE_SURE_YOU_GO_THROUGH_WARDS_OF_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Make sure you go through 'Wards of the Dread Citadel' prior to farming this raid, then you will be able to obtain Scourgestones and special reagents during your grind. See the respective header for more information.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "确保在刷此团队副本之前完成“恐惧堡垒的结界”，之后你就可以在刷取过程中获得天灾石和特殊材料。更多信息请参见相应的标题。",
+		-- TODO: tw = "",
+	},
+});
+local WITH_BLIZZARD_READDED_VANILLA_NAXXRAMAS_AND_THE_TIER_DESCRIPTION = createLocalizationString({
+	readable = "With 10.1.5, Blizzard readded vanilla Naxxramas and the tier 3 crafts. Unlocking this c...",
+	constant = "WITH_BLIZZARD_READDED_VANILLA_NAXXRAMAS_AND_THE_TIER_DESCRIPTION",
+	export = true,
+	text = {
+		en = "With 10.1.5, Blizzard readded vanilla Naxxramas and the tier 3 crafts. Unlocking this content requires completing following stages:\n\nStages 1-3 takes place in Scholomance and Plaguelands, see instructions in the 'Wards of the Dread Citadel'-header in the respective zones.\n\nThe following stages takes place in Naxxramas, and you can get here from Eastern Plaguelands by using a portal at coordinates 35.7, 23.1. It is recommended to proceed with a Gnome or Goblin due to required parkouring in tight spaces.\nRequired items:\nAt least 1x Stratholme Holy Water\n3x Dark Rune\n20x Invader's Scourgestones\n1x Black Coffee, bought in Shattrath (70.6, 51.8) / Stormwind (69.4, 65.4)\n2x Speed potions if you do not have an ability like Burning Rush.\n\nStage 4: Makeshift Grappling Hook, see the instructions in the subheader below.\n\nStage 5: Mutually Beneficial Transactions, see the instructions in the subheader below.\n\nStage 6: Forgotten Knowledge, see the instructions in the subheader below.\n\nCongratulations, all is unlocked and welcome to the grind!",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在10.1.5补丁中，暴雪重新加入了经典旧世纳克萨玛斯以及第3阶套装制造。解锁此内容需要完成以下阶段：\n\n阶段1-3在通灵学院和瘟疫之地进行，具体操作说明请参见各自区域中“恐惧堡垒的结界”标题下的指引。\n\n接下来的阶段在纳克萨玛斯中进行，你可以从东瘟疫之地通过坐标35.7, 23.1处的传送门前往。由于需要在狭窄空间内跑酷，建议使用侏儒或地精角色进行。\n所需物品：\n至少1份斯坦索姆圣水\n3份黑暗符文\n20份入侵者天灾石\n1份黑咖啡，可在沙塔斯（70.6, 51.8）/暴风城（69.4, 65.4）购买\n如果你没有类似爆燃冲刺的技能，请准备2份加速药水。\n\n阶段4：简易抓钩，请参见下方子标题中的说明。\n\n阶段5：互利交易，请参见下方子标题中的说明。\n\n阶段6：被遗忘的知识，请参见下方子标题中的说明。\n\n恭喜，全部内容已解锁，欢迎开始刷刷刷！",
+		-- TODO: tw = "",
+	},
+});
+local FIRST_YOU_NEED_TO_CREATE_A_MAKESHIFT_GRAPPLING_DESCRIPTION = createLocalizationString({
+	readable = "1. First you need to create a Makeshift Grappling Hook from the following items: 1.1 Ab...",
+	constant = "FIRST_YOU_NEED_TO_CREATE_A_MAKESHIFT_GRAPPLING_DESCRIPTION",
+	export = true,
+	text = {
+		en = "1. First you need to create a Makeshift Grappling Hook from the following items:\n\n1.1 Abomination's Chain can be fished from any slime (green liquid), like the small pool just inside Arachnid Quarter.\n\n1.2 Faerlina's Sewing Kit drops from Grand Widow Faerlina in the Arachnid Quarter.\n\n1.3 Construct's Hook can be found on a handle under a vat of slime on the right side of the second room of the Construct Quarter.\n\n2. Use your Makeshift Grappling Hook to get access to grapple points inside Naxxramas on an account-wide basis.\n\n",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "1. 首先，你需要用以下物品制作一个简易抓钩：\n\n1.1 憎恶的锁链可以从任何软泥（绿色液体）中钓出，例如蜘蛛区入口不远处的小水池。\n\n1.2 法琳娜的缝纫包由蜘蛛区的黑女巫法琳娜掉落。\n\n1.3 构造体的钩子可以在构造区第二个房间右侧一个软泥大桶下方的把手上找到。\n\n2. 使用你的简易抓钩，即可在全账号范围内解锁纳克萨玛斯内的抓钩点。\n\n",
+		-- TODO: tw = "",
+	},
+});
+local CHANCE_TO_BE_FISHED_FROM_ANY_SLIME_IN_DESCRIPTION = createLocalizationString({
+	readable = "Chance to be fished from any slime in Naxxramas.",
+	constant = "CHANCE_TO_BE_FISHED_FROM_ANY_SLIME_IN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Chance to be fished from any slime in Naxxramas.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "有几率从纳克萨玛斯的任何软泥中钓出。",
+		-- TODO: tw = "",
+	},
+});
+local LOCATED_IN_THE_SECOND_ROOM_OF_THE_CONSTRUCT_DESCRIPTION = createLocalizationString({
+	readable = "Located in the second room of the Construct Quarter, by a vat of slime to the right.",
+	constant = "LOCATED_IN_THE_SECOND_ROOM_OF_THE_CONSTRUCT_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Located in the second room of the Construct Quarter, by a vat of slime to the right.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "位于构造区第二个房间内，就在右侧的软泥大桶旁。",
+		-- TODO: tw = "",
+	},
+});
+local KILL_ALL_BOSSES_IN_CONSTRUCT_QUARTER_AND_WALK_DESCRIPTION = createLocalizationString({
+	readable = "1. Kill all bosses in Construct Quarter, and walk back to the entrance of The Halls of...",
+	constant = "KILL_ALL_BOSSES_IN_CONSTRUCT_QUARTER_AND_WALK_DESCRIPTION",
+	export = true,
+	text = {
+		en = "1. Kill all bosses in Construct Quarter, and walk back to the entrance of The Halls of Reanimation.\n\n2. Walk up the slope to the platform on left side, and you should see two Grapple Point on two ledges to the left side. Grapple to the southern ledge.\n\n3. Speed-jump (Burning Rush/Speed potion) to the platform northeast of the ledge, and position yourself such that you are facing the corresponding platform to the northern ledge. Said platform is connected to a wall structure with two windows on the top. The left window ledge is the location of the next grappling point. Grapple up to it.\n\n4. Jump down to the brown ledge following the wall in a northeastern direction and around the corner, then over the skull on the wall, and back in a southeastern direction. The next grapple point is across the gap to a window ledge on left side, grapple to it.\n\n5. Follow the ledge in a southwestern direction and around the corner. You should see two pipe ends on the wall in front of you, the next grappling point on the left pipe. Grapple to it.\n\n6. Facing the position you grappled from, you should see Zackett Skullsmash on a window ledge. Jump down to the NPC.\n\n7. Use Stratholme Holy Water on Zackett Skullsmash and accept the quest Inconvenience Fee. You should have all required items on you and be able to turn it in immediately. This unlocks Zackett Skullsmash on an account-wide basis, and the Goblin will move to the central ring.\n\n8. You can safely get down by jumping down to the ledge above the entrance to the room, and leave through the Naxxramas Portal located where you killed Thaddius.\n\n",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "1. 击杀构造区的所有首领，然后走回复生大厅的入口。\n\n2. 沿斜坡走上左侧的平台，你应该能看到左侧两处岩台上的两个抓钩点。用抓钩飞向南侧的岩台。\n\n3. 加速跳跃（爆燃冲刺/加速药水）到岩台东北方的平台，并调整位置，使你面对与北侧岩台对应的平台。该平台连接着一面顶部有两扇窗户的墙壁结构，左侧的窗台就是下一个抓钩点的位置。用抓钩飞上去。\n\n4. 向下跳到棕色岩台，顺着墙壁朝东北方向前进并绕过拐角，再越过墙上的骷髅折向东南方向。下一个抓钩点在缺口对面左侧的窗台上，用抓钩飞过去。\n\n5. 沿岩台朝西南方向前进并绕过拐角。你应该能看到前方墙上有两个管道口，下一个抓钩点在左侧的管道上。用抓钩飞过去。\n\n6. 面向你刚才抓钩飞来的位置，你应该能看到扎基特·碎颅在一个窗台上。跳下去到这名角色身边。\n\n7. 对扎基特·碎颅使用斯坦索姆圣水，并接受任务“麻烦费”。你身上应该已经备齐了所有所需物品，可以立即交任务。这将在全账号范围内解锁扎基特·碎颅，同时这名地精会移动到中央环形区域。\n\n8. 你可以安全地跳到入口上方的岩台上，然后从你击杀塔迪乌斯位置处的纳克萨玛斯传送门离开。\n\n",
+		-- TODO: tw = "",
+	},
+});
+local INCLUDES_A_WIDE_RANGE_OF_BIND_ON_EQUIP_DESCRIPTION = createLocalizationString({
+	readable = "Includes a wide range of Bind on Equip (BoE) Belts from Classic, including those found...",
+	constant = "INCLUDES_A_WIDE_RANGE_OF_BIND_ON_EQUIP_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Includes a wide range of Bind on Equip (BoE) Belts from Classic, including those found in dungeons. We specifically feature items where Dented Tokens serve as the exclusive or optimal source.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "包含大量来自经典旧世的装备绑定腰带，也包括地下城中找到的那些。我们特别收录了以凹陷的徽记作为唯一或最佳获取途径的物品。",
+		-- TODO: tw = "",
+	},
+});
+local INCLUDES_A_WIDE_RANGE_OF_BIND_ON_EQUIP_E56A6_DESCRIPTION = createLocalizationString({
+	readable = "Includes a wide range of Bind on Equip (BoE) Boots from Classic, including those found...",
+	constant = "INCLUDES_A_WIDE_RANGE_OF_BIND_ON_EQUIP_E56A6_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Includes a wide range of Bind on Equip (BoE) Boots from Classic, including those found in dungeons. We specifically feature items where Dented Tokens serve as the exclusive or optimal source.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "包含大量来自经典旧世的装备绑定靴子，也包括地下城中找到的那些。我们特别收录了以凹陷的徽记作为唯一或最佳获取途径的物品。",
+		-- TODO: tw = "",
+	},
+});
+local INCLUDES_A_WIDE_RANGE_OF_BIND_ON_EQUIP_8C41D_DESCRIPTION = createLocalizationString({
+	readable = "Includes a wide range of Bind on Equip (BoE) Bracers from Classic, including those foun...",
+	constant = "INCLUDES_A_WIDE_RANGE_OF_BIND_ON_EQUIP_8C41D_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Includes a wide range of Bind on Equip (BoE) Bracers from Classic, including those found in dungeons. We specifically feature items where Dented Tokens serve as the exclusive or optimal source.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "包含大量来自经典旧世的装备绑定护腕，也包括地下城中找到的那些。我们特别收录了以凹陷的徽记作为唯一或最佳获取途径的物品。",
+		-- TODO: tw = "",
+	},
+});
+local INCLUDES_A_WIDE_RANGE_OF_BIND_ON_EQUIP_E54F2_DESCRIPTION = createLocalizationString({
+	readable = "Includes a wide range of Bind on Equip (BoE) Chestpieces from Classic, including those...",
+	constant = "INCLUDES_A_WIDE_RANGE_OF_BIND_ON_EQUIP_E54F2_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Includes a wide range of Bind on Equip (BoE) Chestpieces from Classic, including those found in dungeons. We specifically feature items where Dented Tokens serve as the exclusive or optimal source.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "包含大量来自经典旧世的装备绑定胸甲，也包括地下城中找到的那些。我们特别收录了以凹陷的徽记作为唯一或最佳获取途径的物品。",
+		-- TODO: tw = "",
+	},
+});
+local INCLUDES_A_WIDE_RANGE_OF_BIND_ON_EQUIP_D1138_DESCRIPTION = createLocalizationString({
+	readable = "Includes a wide range of Bind on Equip (BoE) Gauntlets from Classic, including those fo...",
+	constant = "INCLUDES_A_WIDE_RANGE_OF_BIND_ON_EQUIP_D1138_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Includes a wide range of Bind on Equip (BoE) Gauntlets from Classic, including those found in dungeons. We specifically feature items where Dented Tokens serve as the exclusive or optimal source.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "包含大量来自经典旧世的装备绑定护手，也包括地下城中找到的那些。我们特别收录了以凹陷的徽记作为唯一或最佳获取途径的物品。",
+		-- TODO: tw = "",
+	},
+});
+local INCLUDES_A_WIDE_RANGE_OF_BIND_ON_EQUIP_2C0ED_DESCRIPTION = createLocalizationString({
+	readable = "Includes a wide range of Bind on Equip (BoE) Helmets from Classic, including those foun...",
+	constant = "INCLUDES_A_WIDE_RANGE_OF_BIND_ON_EQUIP_2C0ED_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Includes a wide range of Bind on Equip (BoE) Helmets from Classic, including those found in dungeons. We specifically feature items where Dented Tokens serve as the exclusive or optimal source.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "包含大量来自经典旧世的装备绑定头盔，也包括地下城中找到的那些。我们特别收录了以凹陷的徽记作为唯一或最佳获取途径的物品。",
+		-- TODO: tw = "",
+	},
+});
+local INCLUDES_A_WIDE_RANGE_OF_BIND_ON_EQUIP_CAB21_DESCRIPTION = createLocalizationString({
+	readable = "Includes a wide range of Bind on Equip (BoE) Leggings from Classic, including those fou...",
+	constant = "INCLUDES_A_WIDE_RANGE_OF_BIND_ON_EQUIP_CAB21_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Includes a wide range of Bind on Equip (BoE) Leggings from Classic, including those found in dungeons. We specifically feature items where Dented Tokens serve as the exclusive or optimal source.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "包含大量来自经典旧世的装备绑定护腿，也包括地下城中找到的那些。我们特别收录了以凹陷的徽记作为唯一或最佳获取途径的物品。",
+		-- TODO: tw = "",
+	},
+});
+local INCLUDES_A_WIDE_RANGE_OF_BIND_ON_EQUIP_CE8FE_DESCRIPTION = createLocalizationString({
+	readable = "Includes a wide range of Bind on Equip (BoE) Spaulders from Classic, including those fo...",
+	constant = "INCLUDES_A_WIDE_RANGE_OF_BIND_ON_EQUIP_CE8FE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Includes a wide range of Bind on Equip (BoE) Spaulders from Classic, including those found in dungeons. We specifically feature items where Dented Tokens serve as the exclusive or optimal source.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "包含大量来自经典旧世的装备绑定护肩，也包括地下城中找到的那些。我们特别收录了以凹陷的徽记作为唯一或最佳获取途径的物品。",
+		-- TODO: tw = "",
+	},
+});
+local CAN_ALSO_DROP_FROM_ANY_DENTED_RAIDERS_TOKEN_DESCRIPTION = createLocalizationString({
+	readable = "Can also drop from any Dented Raider's Token. Changed to Bind on Account in 10.1.7",
+	constant = "CAN_ALSO_DROP_FROM_ANY_DENTED_RAIDERS_TOKEN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Can also drop from any Dented Raider's Token.\nChanged to Bind on Account in 10.1.7",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "也可以从任意凹陷的突袭者徽记中掉落。\n在10.1.7中改为账号绑定。",
+		-- TODO: tw = "",
+	},
+});
+local ENTER_THE_MILITARY_QUARTER_AND_WALK_STRAIGHT_INTO_DESCRIPTION = createLocalizationString({
+	readable = "1. Enter the Military Quarter and walk straight into the end wall of the second room. O...",
+	constant = "ENTER_THE_MILITARY_QUARTER_AND_WALK_STRAIGHT_INTO_DESCRIPTION",
+	export = true,
+	text = {
+		en = "1. Enter the Military Quarter and walk straight into the end wall of the second room. On your right side is a cage containing Omarion's Second Handbook. Loot it and accept the quest.\n\n2. Get back to the central ring and use the portal to Eastern Plaguelands, and turn in the quest in Light's Hope Chapel. This will reward you with the ability to collect the missing recipes and buy them from Master Craftsman Omarion on an account-wide basis.\n\n3. Now, you still need to collect the lost pages and return them to Omarion. There are 16 double-pages to collect, and the respective pages have descriptions giving information about where to find them. The pages are somewhat in order:\n\nArachnid Quarter:\nPages 3 and 4 -> Pages 5 and 6 ->\nPages 1 and 2 -> Pages 7 and 8.\n\nConstruct Quarter:\nPages 9 and 10 = Pages 11 and 12 =\nPages 13 and 14 -> Pages 15 and 16.\n\nPlague Quarter:\nPages 17 and 18 -> Pages 19 and 20 ->\nPages 21 and 22 -> Pages 23 and 24\n\nMilitary Quarter:\nPages 29 and 30 -> Pages 31 and 32 ->\nPages 25 and 26 -> Pages 27 and 28\n\n4. Return to Master Craftsman Omarion with the lost pages and all his recipes will become available on an account-wide basis.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "1. 进入军事区，一直向前走到第二个房间尽头的墙壁处。你的右侧有一个笼子，里面放着奥玛里恩的第二本手册。拾取它并接受任务。\n\n2. 回到中央环形区域，使用传送门前往东瘟疫之地，并在圣光之愿礼拜堂交付任务。完成后，你将在全账号范围内获得收集缺失配方并向大工匠奥玛里恩购买的资格。\n\n3. 现在，你仍然需要收集遗失的书页并将它们交还给奥玛里恩。一共有16组双页需要收集，每种书页都有相应的描述，提供关于其获取地点的信息。这些书页大致按顺序排列：\n\n蜘蛛区：\n第3和4页 -> 第5和6页 ->\n第1和2页 -> 第7和8页。\n\n构造区：\n第9和10页 = 第11和12页 =\n第13和14页 -> 第15和16页。\n\n瘟疫区：\n第17和18页 -> 第19和20页 ->\n第21和22页 -> 第23和24页\n\n军事区：\n第29和30页 -> 第31和32页 ->\n第25和26页 -> 第27和28页\n\n4. 带着遗失的书页回到大工匠奥玛里恩处，他的所有配方都将在全账号范围内解锁。",
+		-- TODO: tw = "",
+	},
+});
+local PAGES_AND_OF_OMARIONS_NOTES_CAN_BE_FOUND_DESCRIPTION = createLocalizationString({
+	readable = "Pages 1 and 2 of Omarion's Notes can be found in the Outer Ring of Naxxramas, inside th...",
+	constant = "PAGES_AND_OF_OMARIONS_NOTES_CAN_BE_FOUND_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Pages 1 and 2 of Omarion's Notes can be found in the Outer Ring of Naxxramas, inside the slime pool that separates the Construct and Arachnid Quarters, to the north of the instance. It will be at the bottom of the pool.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "奥玛里恩的笔记第1和2页可以在纳克萨玛斯外环找到，位于副本北侧、分隔构造区和蜘蛛区的软泥池内。它在水池底部。",
+		-- TODO: tw = "",
+	},
+});
+local PAGES_AND_OF_OMARIONS_NOTES_CAN_BE_FOUND_67C8B_DESCRIPTION = createLocalizationString({
+	readable = "Pages 3 and 4 of Omarion's notes can be found in the first room of the Arachnid Quarter...",
+	constant = "PAGES_AND_OF_OMARIONS_NOTES_CAN_BE_FOUND_67C8B_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Pages 3 and 4 of Omarion's notes can be found in the first room of the Arachnid Quarter, hidden within the ruined structure by the slime pool.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "奥玛里恩的笔记第3和4页可以在蜘蛛区的第一个房间找到，藏在软泥池旁的废墟结构内。",
+		-- TODO: tw = "",
+	},
+});
+local PAGES_AND_OF_OMARIONS_NOTES_CAN_BE_FOUND_9A612_DESCRIPTION = createLocalizationString({
+	readable = "Pages 5 and 6 of Omarion's Notes can be found just before entering Faerlina's room - In...",
+	constant = "PAGES_AND_OF_OMARIONS_NOTES_CAN_BE_FOUND_9A612_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Pages 5 and 6 of Omarion's Notes can be found just before entering Faerlina's room - Instead of taking a left to enter the boss room, take a right. Page is hidden beneath some spider eggs.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "奥玛里恩的笔记第5和6页就在进入法琳娜房间之前的位置——不要向左进入首领房间，而是向右走。书页藏在一些蜘蛛卵下面。",
+		-- TODO: tw = "",
+	},
+});
+local PAGES_AND_OF_OMARIONS_NOTES_CAN_BE_FOUND_887F4_DESCRIPTION = createLocalizationString({
+	readable = "Pages 7 and 8 of Omarion's Notes can be found in Maexxna's Room. Once you enter the roo...",
+	constant = "PAGES_AND_OF_OMARIONS_NOTES_CAN_BE_FOUND_887F4_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Pages 7 and 8 of Omarion's Notes can be found in Maexxna's Room. Once you enter the room, turn back to face the entrance and look up, there will be a grapple point just above the entrance. Grapple and walk around the outer ring to the eastern end of the room, where the notes will be waiting for you.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "奥玛里恩的笔记第7和8页可以在迈克斯纳的房间中找到。进入房间后，转身面向入口并向上看，入口正上方会有一个抓钩点。用抓钩荡上去，沿外环走到房间东端，笔记就在那里等着你。",
+		-- TODO: tw = "",
+	},
+});
+local PAGES_AND_OF_OMARIONS_NOTES_CAN_BE_FOUND_0AD69_DESCRIPTION = createLocalizationString({
+	readable = "Pages 9 and 10 of Omarion's Notes can be found just before the tunnel that leads to Glu...",
+	constant = "PAGES_AND_OF_OMARIONS_NOTES_CAN_BE_FOUND_0AD69_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Pages 9 and 10 of Omarion's Notes can be found just before the tunnel that leads to Gluth. Before you enter the tunnel, by the pipe after Grobbulus, there will be a grapple point. Simply grapple to it to reach the note.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "奥玛里恩的笔记第9和10页可以在通往格拉斯的隧道之前找到。进入隧道前，在格罗布鲁斯之后的管道旁会有一个抓钩点。只需抓钩上去即可拿到笔记。",
+		-- TODO: tw = "",
+	},
+});
+local PAGES_AND_OF_OMARIONS_NOTES_CAN_BE_FOUND_62B51_DESCRIPTION = createLocalizationString({
+	readable = "Pages 11 and 12 of Omarion's Notes can be found in Grobbulus's room. Climb the ramp beh...",
+	constant = "PAGES_AND_OF_OMARIONS_NOTES_CAN_BE_FOUND_62B51_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Pages 11 and 12 of Omarion's Notes can be found in Grobbulus's room. Climb the ramp behind the boss and turn back, you will see a grappling point to a small alcove near the ceiling of the room. Grapple there and walk to the end of the alcove to reach the note.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "奥玛里恩的笔记第11和12页可以在格罗布鲁斯的房间里找到。爬上首领身后的斜坡后转身，你会看到一个抓钩点，通向房间天花板附近的一个小凹室。用抓钩飞过去，走到凹室的尽头即可拿到笔记。",
+		-- TODO: tw = "",
+	},
+});
+local PAGES_AND_OF_OMARIONS_NOTES_CAN_BE_FOUND_41AA2_DESCRIPTION = createLocalizationString({
+	readable = "Pages 13 and 14 of Omarion's Notes can be found high on the ceiling on the corridor aft...",
+	constant = "PAGES_AND_OF_OMARIONS_NOTES_CAN_BE_FOUND_41AA2_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Pages 13 and 14 of Omarion's Notes can be found high on the ceiling on the corridor after Patchwerk. To reach the page, start by grabbing a grapple point by the tunnel leading to Gluth, at the broken portion to the left just before dropping to the boss, then follow a small grappling puzzle to get to the page.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "奥玛里恩的笔记第13和14页可以在帕奇维克之后的走廊高处、靠近天花板的位置找到。要到达书页处，先利用通往格拉斯的隧道旁的抓钩点：就在即将跳下首领平台前的左侧断口处，然后沿着一个小型抓钩解谜路线前进，即可到达书页。",
+		-- TODO: tw = "",
+	},
+});
+local PAGES_AND_OF_OMARIONS_NOTES_CAN_BE_FOUND_2C70C_DESCRIPTION = createLocalizationString({
+	readable = "Pages 15 and 16 of Omarion's Notes can be found in Thaddius's room, by grappling on you...",
+	constant = "PAGES_AND_OF_OMARIONS_NOTES_CAN_BE_FOUND_2C70C_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Pages 15 and 16 of Omarion's Notes can be found in Thaddius's room, by grappling on your way towards Zackett Skullsmash as described in the header 'Mutually Beneficial Transactions'. The note is by the second grapple point.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "奥玛里恩的笔记第15和16页可以在塔迪乌斯的房间里找到，按照“互利交易”标题所述，在前往扎基特·碎颅的途中使用抓钩即可。笔记就在第二个抓钩点旁。",
+		-- TODO: tw = "",
+	},
+});
+local PAGES_AND_OF_OMARIONS_NOTES_CAN_BE_FOUND_90884_DESCRIPTION = createLocalizationString({
+	readable = "Pages 17 and 18 of Omarion's Notes can be found in the first room of the Plague Quarter...",
+	constant = "PAGES_AND_OF_OMARIONS_NOTES_CAN_BE_FOUND_90884_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Pages 17 and 18 of Omarion's Notes can be found in the first room of the Plague Quarter, sitting by a meat wagon just to the left of the entrance. The page does blend in well with the wagon so it can be easy to miss.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "奥玛里恩的笔记第17和18页可以在瘟疫区的第一个房间里找到，就在入口左侧不远处的绞肉车旁。书页与绞肉车很容易混在一起，所以很容易被忽略。",
+		-- TODO: tw = "",
+	},
+});
+local PAGES_AND_OF_OMARIONS_NOTES_CAN_BE_FOUND_A5028_DESCRIPTION = createLocalizationString({
+	readable = "Pages 19 and 20 of Omarion's Notes can be found by the corridor between Noth and Heigan...",
+	constant = "PAGES_AND_OF_OMARIONS_NOTES_CAN_BE_FOUND_A5028_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Pages 19 and 20 of Omarion's Notes can be found by the corridor between Noth and Heigan in the Plague Quarter. On the mob gauntlet on the left side, there will be a slime pool covered by a sewer lid, and some mushrooms in the area. The note will be on top of one of the mushrooms.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "奥玛里恩的笔记第19和20页可以在瘟疫区诺斯与希尔盖之间的走廊旁找到。在左侧的小怪通道上，会有一个被下水道井盖盖住的软泥池，附近还有一些蘑菇。笔记就在其中一朵蘑菇的顶上。",
+		-- TODO: tw = "",
+	},
+});
+local PAGES_AND_OF_OMARIONS_NOTES_CAN_BE_FOUND_DBF53_DESCRIPTION = createLocalizationString({
+	readable = "Pages 21 and 22 of Omarion's Notes can be found in Loatheb's room, by a gate to the lef...",
+	constant = "PAGES_AND_OF_OMARIONS_NOTES_CAN_BE_FOUND_DBF53_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Pages 21 and 22 of Omarion's Notes can be found in Loatheb's room, by a gate to the left of where the boss is standing (when looking from the boss's room entrance).",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "奥玛里恩的笔记第21和22页可以在洛欧塞布的房间中找到，就在首领所站位置左侧的一道大门旁（从首领房间入口朝里看时）。",
+		-- TODO: tw = "",
+	},
+});
+local PAGES_AND_OF_OMARIONS_NOTES_CAN_BE_FOUND_4E179_DESCRIPTION = createLocalizationString({
+	readable = "Pages 23 and 24 of Omarion's Notes can be found by the platform overlooking Noth's room...",
+	constant = "PAGES_AND_OF_OMARIONS_NOTES_CAN_BE_FOUND_4E179_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Pages 23 and 24 of Omarion's Notes can be found by the platform overlooking Noth's room. The platform is accessible by reaching it via the Outer Ring.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "奥玛里恩的笔记第23和24页可以在俯瞰诺斯房间的平台上找到。该平台可以从外环到达。",
+		-- TODO: tw = "",
+	},
+});
+local PAGES_AND_OF_OMARIONS_NOTES_CAN_BE_FOUND_BF4EE_DESCRIPTION = createLocalizationString({
+	readable = "Pages 25 and 26 of Omarion's Notes can be found above the entrance to Gothik's room. Gr...",
+	constant = "PAGES_AND_OF_OMARIONS_NOTES_CAN_BE_FOUND_BF4EE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Pages 25 and 26 of Omarion's Notes can be found above the entrance to Gothik's room. Grapple to an upper alcove right at the entrance of the weapon mobs room after Razuvious, then carefully run along the small alcove all the way to Gothik's room to reach the page.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "奥玛里恩的笔记第25和26页可以在戈提克房间入口的上方找到。在拉苏维奥斯之后的武器小怪房间入口处，用抓钩飞上上方的凹室，然后沿着小凹室小心地一路跑到戈提克房间，即可到达书页处。",
+		-- TODO: tw = "",
+	},
+});
+local PAGES_AND_OF_OMARIONS_NOTES_CAN_BE_FOUND_56C1F_DESCRIPTION = createLocalizationString({
+	readable = "Pages 27 and 28 of Omarion's Notes can be found in the Four Horsemen room, by a sewer p...",
+	constant = "PAGES_AND_OF_OMARIONS_NOTES_CAN_BE_FOUND_56C1F_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Pages 27 and 28 of Omarion's Notes can be found in the Four Horsemen room, by a sewer pipe to the left as you enter the room.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "奥玛里恩的笔记第27和28页可以在天启四骑士的房间中找到，就在你进入房间时左侧的下水道管道旁。",
+		-- TODO: tw = "",
+	},
+});
+local PAGES_AND_OF_OMARIONS_NOTES_CAN_BE_FOUND_4DDD1_DESCRIPTION = createLocalizationString({
+	readable = "Pages 29 and 30 of Omarion's Notes can be found by the stables in Instructor Razuvious'...",
+	constant = "PAGES_AND_OF_OMARIONS_NOTES_CAN_BE_FOUND_4DDD1_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Pages 29 and 30 of Omarion's Notes can be found by the stables in Instructor Razuvious's room. Use the grapple point to an upper alcove by the nest just in front of the entrance of Razuvious's battle arena, then run along the alcove eastwards to reach the note.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "奥玛里恩的笔记第29和30页可以在教官拉苏维奥斯的房间里的马厩旁找到。用抓钩飞向拉苏维奥斯战斗场地入口正前方、巢穴旁的上层凹室，然后沿着凹室向东跑，即可到达笔记处。",
+		-- TODO: tw = "",
+	},
+});
+local PAGES_AND_OF_OMARIONS_NOTES_CAN_BE_FOUND_82463_DESCRIPTION = createLocalizationString({
+	readable = "Pages 31 and 32 of Omarion's Notes can be found in the room after Razuvious with all th...",
+	constant = "PAGES_AND_OF_OMARIONS_NOTES_CAN_BE_FOUND_82463_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Pages 31 and 32 of Omarion's Notes can be found in the room after Razuvious with all the enchanted weapons. By the right, next to the corner, by one of the window frames.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "奥玛里恩的笔记第31和32页可以在拉苏维奥斯之后那个满是魔法武器的房间里找到。在右侧靠近角落的地方，就在其中一个窗框旁。",
+		-- TODO: tw = "",
+	},
+});
+local LOCATED_INSIDE_A_CAGE_IN_THE_FIRST_MAJOR_DESCRIPTION = createLocalizationString({
+	readable = "Located inside a cage in the first major room of the Military Quarter.",
+	constant = "LOCATED_INSIDE_A_CAGE_IN_THE_FIRST_MAJOR_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Located inside a cage in the first major room of the Military Quarter.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "位于军事区第一个大厅内的一个笼子里。",
+		-- TODO: tw = "",
+	},
+});
+local FROZEN_RUNES_CAN_BE_FOUND_THROUGH_LOWER_NAXXRAMAS_DESCRIPTION = createLocalizationString({
+	readable = "31 Frozen Runes can be found through (Lower) Naxxramas: 6 in Arachnid Quarter, in which...",
+	constant = "FROZEN_RUNES_CAN_BE_FOUND_THROUGH_LOWER_NAXXRAMAS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "31 Frozen Runes can be found through (Lower) Naxxramas:\n\n6 in Arachnid Quarter, in which 4 are near or between the bosses. The last 2 can be found in the northwestern section of the Outer Ring.\n\n8 in Plague Quarter, in which 5 are near the bosses. The last 3 can be found through the Outer Ring.\n\n8 in Military Quarter, in which 5 are near or between the bosses. The last 3 can be found in the northwestern section of the Outer Ring.\n\n9 in Construct Quarter, in which 5 are near the bosses. The last 4 can be found through the Outer Ring.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在（下层）纳克萨玛斯各处一共可以找到31个冰冻符文：\n\n蜘蛛区有6个，其中4个位于首领附近或首领之间，最后2个可以在外环的西北部找到。\n\n瘟疫区有8个，其中5个位于首领附近，最后3个分布在外环各处。\n\n军事区有8个，其中5个位于首领附近或首领之间，最后3个可以在外环的西北部找到。\n\n构造区有9个，其中5个位于首领附近，最后4个分布在外环各处。",
+		-- TODO: tw = "",
+	},
+});
+
 -----------------------------------------------------
 --   D U N G E O N S  &  R A I D S  M O D U L E    --
 -----------------------------------------------------
@@ -85,7 +789,7 @@ local NAXX_10MAN_METADATA_AND_ACHIEVEMENTS = d(DIFFICULTY.LEGACY_RAID.PLAYER10_N
 		}),
 		n(SPECIAL, {
 			n(206712, {	-- Valiance
-				description = "You must do this in the 10-man version of Naxxramas, with Instructor Razuvious still alive.\n\nOnce you have the Rotten Delicious apple, you need to go back to Valiance, and slowly approach it, while attempting to give the item. Once you're able to do so, the steed will eat the rotten apple, but that will not be enough, as it will still refuse you as its rider.\n\nClick on one of the Obedience Crystal near the boss to mind control one of the Understudy adds, and bring the mind-controlled add to Valiance, which will at that point mount Valiance. Bring the mounted add back to Razuvious, and then break the mind control by clicking on the mind-controlled pet portrait and selecting Dismiss.\n\nNow kill the boss and loot your new mount.",
+				description = YOU_MUST_DO_THIS_IN_THE_MAN_VERSION_DESCRIPTION,
 				questID = 76378,
 				cost = { { "i", 208068, 1 } },	-- 1x Rotten Delicious
 				timeline = { ADDED_10_1_5 },
@@ -359,7 +1063,7 @@ local NAXX_10MAN_METADATA_AND_ACHIEVEMENTS = d(DIFFICULTY.LEGACY_RAID.PLAYER10_N
 					ach(2184, {	-- Just Can't Get Enough (10 player)
 						cr = 16428,	-- Unstoppable Abomination
 						-- #if AFTER MOP
-						description = "Pull 1 abomination from each section and then AOE them all when they get to you. Very easy achievement.",
+						description = PULL_ABOMINATION_FROM_EACH_SECTION_AND_THEN_AOE_DESCRIPTION,
 						-- #endif
 					}),
 					ach(5016, {	-- Just Can't Get Enough - Guild Edition
@@ -505,14 +1209,14 @@ local NAXX_10MAN_LOOT = d(DIFFICULTY.LEGACY_RAID.PLAYER10_NORMAL, {
 			i(39275),	-- Contagion Gloves
 			i(39262, {	-- Gauntlets of Combined Strength
 				-- #if ANYCLASSIC
-				description = "This item was originally available in Naxxramas 10, but after H+ was introduced to Wrath Classic, it was removed.",
+				description = THIS_ITEM_WAS_ORIGINALLY_AVAILABLE_IN_NAXXRAMAS_BUT_DESCRIPTION,
 				timeline = { ADDED_3_0_2, REMOVED_3_4_1 },
 				-- #endif
 			}),
 			i(39261),	-- Tainted Girdle of Mending
 			i(39263, {	-- Dissevered Leggings
 				-- #if BEFORE 8.0.1
-				description = "This item was originally unavailable until Patch 8.0.1, but after H+ was introduced to Wrath Classic, it was added as a boss drop from Old Kingdom.\n\nInterestingly enough, its absence triggered the creation of the addon by Crieve after failing to get this transmog to drop after many many months of unsuccessfully farming for it.",
+				description = THIS_ITEM_WAS_ORIGINALLY_UNAVAILABLE_UNTIL_PATCH_BUT_DESCRIPTION,
 				-- #endif
 				timeline = { CREATED_3_0_2, ADDED_8_0_1 },
 			}),
@@ -860,7 +1564,7 @@ local NAXX_25MAN_METADATA_AND_ACHIEVEMENTS = d(DIFFICULTY.LEGACY_RAID.PLAYER25_N
 					ach(2185, {	-- Just Can't Get Enough (25 player)
 						cr = 16428,	-- Unstoppable Abomination
 						-- #if AFTER MOP
-						description = "Pull 1 abomination from each section and then AOE them all when they get to you. Very easy achievement.",
+						description = PULL_ABOMINATION_FROM_EACH_SECTION_AND_THEN_AOE_DESCRIPTION,
 						-- #endif
 					}),
 					ach(5016, {	-- Just Can't Get Enough - Guild Edition
@@ -1346,7 +2050,7 @@ local NAXX_25MAN_LOOT = d(NAXX_25MAN_DIFFICULTY_ID, {
 -- Shared 10/25 Man Content
 -- #if AFTER 5.1.0
 local NAXX_SHARED_CONTENT = d(DIFFICULTY.LEGACY_RAID.MULTI.NORMAL, {
-	description = "With the release of Defense Protocol Alpha, loot that originally dropped in 10 man Naxx was moved to the DPA level difficulty dungeons and 10 man Naxx itself was upgraded to drop its 25 man loot instead.",
+	description = WITH_THE_RELEASE_OF_DEFENSE_PROTOCOL_ALPHA_LOOT_DESCRIPTION,
 	lvl = lvlsquish(80, 80, 30),
 	groups = {
 		-- #if NAXX_10MAN_DROPS_25MAN_LOOT
@@ -1429,7 +2133,7 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_O
 inst(754, {	-- Naxxramas
 	lore = "Naxxramas looms above the Dragonblight. A necropolis of black stone and frozen plague, torn from the earth and bound to the will of the Scourge. Within its halls, Kel'Thuzad commands the undead host, weaving plague and death from the citadel's frozen heart. It is a fortress of despair, its shadow falling upon Wintergarde Keep and its corridors echoing with the whispers of the damned, and with the cold promise of what awaits those who dare breach its gates.",
 	-- #if AFTER 10.1.5
-	description = "Make sure you go through 'Wards of the Dread Citadel' prior to farming this raid, then you will be able to obtain Scourgestones and special reagents during your grind. See the respective header for more information.",
+	description = MAKE_SURE_YOU_GO_THROUGH_WARDS_OF_THE_DESCRIPTION,
 	-- #endif
 	mapID = NAXXRAMAS,
 	coords = {
@@ -1449,15 +2153,15 @@ inst(754, {	-- Naxxramas
 		{
 			-- #if AFTER 10.1.5
 			header(HEADERS.Achievement, 18372, {		-- Wards of the Dread Citadel
-				description = "With 10.1.5, Blizzard readded vanilla Naxxramas and the tier 3 crafts. Unlocking this content requires completing following stages:\n\nStages 1-3 takes place in Scholomance and Plaguelands, see instructions in the 'Wards of the Dread Citadel'-header in the respective zones.\n\nThe following stages takes place in Naxxramas, and you can get here from Eastern Plaguelands by using a portal at coordinates 35.7, 23.1. It is recommended to proceed with a Gnome or Goblin due to required parkouring in tight spaces.\nRequired items:\nAt least 1x Stratholme Holy Water\n3x Dark Rune\n20x Invader's Scourgestones\n1x Black Coffee, bought in Shattrath (70.6, 51.8) / Stormwind (69.4, 65.4)\n2x Speed potions if you do not have an ability like Burning Rush.\n\nStage 4: Makeshift Grappling Hook, see the instructions in the subheader below.\n\nStage 5: Mutually Beneficial Transactions, see the instructions in the subheader below.\n\nStage 6: Forgotten Knowledge, see the instructions in the subheader below.\n\nCongratulations, all is unlocked and welcome to the grind!",
+				description = WITH_BLIZZARD_READDED_VANILLA_NAXXRAMAS_AND_THE_TIER_DESCRIPTION,
 				timeline = { ADDED_10_1_5 },
 				groups = {
 					header(HEADERS.Item, 206473, {	-- Makeshift Grappling Hook
-						description = "1. First you need to create a Makeshift Grappling Hook from the following items:\n\n1.1 Abomination's Chain can be fished from any slime (green liquid), like the small pool just inside Arachnid Quarter.\n\n1.2 Faerlina's Sewing Kit drops from Grand Widow Faerlina in the Arachnid Quarter.\n\n1.3 Construct's Hook can be found on a handle under a vat of slime on the right side of the second room of the Construct Quarter.\n\n2. Use your Makeshift Grappling Hook to get access to grapple points inside Naxxramas on an account-wide basis.\n\n",
+						description = FIRST_YOU_NEED_TO_CREATE_A_MAKESHIFT_GRAPPLING_DESCRIPTION,
 						groups = {
 							prof(FISHING, {
 								i(206471, {	-- Abomination's Chain
-									description = "Chance to be fished from any slime in Naxxramas.",
+									description = CHANCE_TO_BE_FISHED_FROM_ANY_SLIME_IN_DESCRIPTION,
 									sourceQuests = {
 										76263,	-- The Dread Citadel - Naxxramas [Honored]
 										76264,	-- The Dread Citadel - Naxxramas [Revered]
@@ -1483,7 +2187,7 @@ inst(754, {	-- Naxxramas
 							})),
 							n(TREASURES, {
 								o(403722, {	-- Conveniently Misplaced Hook
-									description = "Located in the second room of the Construct Quarter, by a vat of slime to the right.",
+									description = LOCATED_IN_THE_SECOND_ROOM_OF_THE_CONSTRUCT_DESCRIPTION,
 									sourceQuests = {
 										76263,	-- The Dread Citadel - Naxxramas [Honored]
 										76264,	-- The Dread Citadel - Naxxramas [Revered]
@@ -1513,21 +2217,21 @@ inst(754, {	-- Naxxramas
 						},
 					}),
 					header(HEADERS.Spell, 413989, {	-- Mutually Beneficial Transactions
-						description = "1. Kill all bosses in Construct Quarter, and walk back to the entrance of The Halls of Reanimation.\n\n2. Walk up the slope to the platform on left side, and you should see two Grapple Point on two ledges to the left side. Grapple to the southern ledge.\n\n3. Speed-jump (Burning Rush/Speed potion) to the platform northeast of the ledge, and position yourself such that you are facing the corresponding platform to the northern ledge. Said platform is connected to a wall structure with two windows on the top. The left window ledge is the location of the next grappling point. Grapple up to it.\n\n4. Jump down to the brown ledge following the wall in a northeastern direction and around the corner, then over the skull on the wall, and back in a southeastern direction. The next grapple point is across the gap to a window ledge on left side, grapple to it.\n\n5. Follow the ledge in a southwestern direction and around the corner. You should see two pipe ends on the wall in front of you, the next grappling point on the left pipe. Grapple to it.\n\n6. Facing the position you grappled from, you should see Zackett Skullsmash on a window ledge. Jump down to the NPC.\n\n7. Use Stratholme Holy Water on Zackett Skullsmash and accept the quest Inconvenience Fee. You should have all required items on you and be able to turn it in immediately. This unlocks Zackett Skullsmash on an account-wide basis, and the Goblin will move to the central ring.\n\n8. You can safely get down by jumping down to the ledge above the entrance to the room, and leave through the Naxxramas Portal located where you killed Thaddius.\n\n",
+						description = KILL_ALL_BOSSES_IN_CONSTRUCT_QUARTER_AND_WALK_DESCRIPTION,
 						groups = {
 							n(206572, {	-- Zackett Skullsmash
 								sourceQuests = { 76390 },	-- Inconvenience Fee
 								groups = {
 									i(206573, {	-- Dented Raider's Belt
 										cost = { { "i", DEATHS_BARGAINING_CHIP, 3 } },
-										description = "Includes a wide range of Bind on Equip (BoE) Belts from Classic, including those found in dungeons. We specifically feature items where Dented Tokens serve as the exclusive or optimal source.",
+										description = INCLUDES_A_WIDE_RANGE_OF_BIND_ON_EQUIP_DESCRIPTION,
 										groups = {
 											i(206609),	-- Lamented Crusader's Belt
 										},
 									}),
 									i(206575, {	-- Dented Raider's Boots
 										cost = { { "i", DEATHS_BARGAINING_CHIP, 3 } },
-										description = "Includes a wide range of Bind on Equip (BoE) Boots from Classic, including those found in dungeons. We specifically feature items where Dented Tokens serve as the exclusive or optimal source.",
+										description = INCLUDES_A_WIDE_RANGE_OF_BIND_ON_EQUIP_E56A6_DESCRIPTION,
 										groups = {
 											i(10402),	-- Blackened Defias Boots
 											i(206611),	-- Lamented Crusader's Boots
@@ -1537,14 +2241,14 @@ inst(754, {	-- Naxxramas
 									}),
 									i(206571, {	-- Dented Raider's Bracers
 										cost = { { "i", DEATHS_BARGAINING_CHIP, 3 } },
-										description = "Includes a wide range of Bind on Equip (BoE) Bracers from Classic, including those found in dungeons. We specifically feature items where Dented Tokens serve as the exclusive or optimal source.",
+										description = INCLUDES_A_WIDE_RANGE_OF_BIND_ON_EQUIP_8C41D_DESCRIPTION,
 										groups = {
 											i(206607),	-- Lamented Crusader's Bracers
 										},
 									}),
 									i(206570, {	-- Dented Raider's Chestpiece
 										cost = { { "i", DEATHS_BARGAINING_CHIP, 3 } },
-										description = "Includes a wide range of Bind on Equip (BoE) Chestpieces from Classic, including those found in dungeons. We specifically feature items where Dented Tokens serve as the exclusive or optimal source.",
+										description = INCLUDES_A_WIDE_RANGE_OF_BIND_ON_EQUIP_E54F2_DESCRIPTION,
 										groups = {
 											i(206606),	-- Lamented Crusader's Chestpiece
 											i(3019),	-- Noble's Robe
@@ -1552,7 +2256,7 @@ inst(754, {	-- Naxxramas
 									}),
 									i(206572, {	-- Dented Raider's Gauntlets
 										cost = { { "i", DEATHS_BARGAINING_CHIP, 3 } },
-										description = "Includes a wide range of Bind on Equip (BoE) Gauntlets from Classic, including those found in dungeons. We specifically feature items where Dented Tokens serve as the exclusive or optimal source.",
+										description = INCLUDES_A_WIDE_RANGE_OF_BIND_ON_EQUIP_D1138_DESCRIPTION,
 										groups = {
 											i(206608),	-- Lamented Crusader's Gauntlets
 											-- i(1944),	-- Metalworking Gloves				Added to original Source in 10.1.7
@@ -1561,14 +2265,14 @@ inst(754, {	-- Naxxramas
 									}),
 									i(206568, {	-- Dented Raider's Helmet
 										cost = { { "i", DEATHS_BARGAINING_CHIP, 3 } },
-										description = "Includes a wide range of Bind on Equip (BoE) Helmets from Classic, including those found in dungeons. We specifically feature items where Dented Tokens serve as the exclusive or optimal source.",
+										description = INCLUDES_A_WIDE_RANGE_OF_BIND_ON_EQUIP_2C0ED_DESCRIPTION,
 										groups = {
 											i(206604),	-- Lamented Crusader's Helmet
 										},
 									}),
 									i(206574, {	-- Dented Raider's Leggings
 										cost = { { "i", DEATHS_BARGAINING_CHIP, 3 } },
-										description = "Includes a wide range of Bind on Equip (BoE) Leggings from Classic, including those found in dungeons. We specifically feature items where Dented Tokens serve as the exclusive or optimal source.",
+										description = INCLUDES_A_WIDE_RANGE_OF_BIND_ON_EQUIP_CAB21_DESCRIPTION,
 										groups = {
 											-- i(1943),	-- Goblin Mail Leggings				Added to original Source in 10.1.7
 											-- i(2978),	-- Veteran Leggings					-- Likely added back. Add when confirmed
@@ -1577,7 +2281,7 @@ inst(754, {	-- Naxxramas
 									}),
 									i(206569, {	-- Dented Raider's Spaulders
 										cost = { { "i", DEATHS_BARGAINING_CHIP, 3 } },
-										description = "Includes a wide range of Bind on Equip (BoE) Spaulders from Classic, including those found in dungeons. We specifically feature items where Dented Tokens serve as the exclusive or optimal source.",
+										description = INCLUDES_A_WIDE_RANGE_OF_BIND_ON_EQUIP_CE8FE_DESCRIPTION,
 										groups = {
 											i(206605),	-- Lamented Crusader's Spaulders
 										},
@@ -1600,7 +2304,7 @@ inst(754, {	-- Naxxramas
 									}),
 									i(206579, {	-- Phylacterweave
 										-- Dont symlink it Dented tokens, makes it too spammy
-										description = "Can also drop from any Dented Raider's Token.\nChanged to Bind on Account in 10.1.7",
+										description = CAN_ALSO_DROP_FROM_ANY_DENTED_RAIDERS_TOKEN_DESCRIPTION,
 									}),
 									i(206565, {	-- Plagued Grain (TOY!)
 										cost = { { "i", DEATHS_BARGAINING_CHIP, 15 } },
@@ -1722,31 +2426,31 @@ inst(754, {	-- Naxxramas
 						},
 					}),
 					header(HEADERS.Spell, 413594, {	-- Forgotten Knowledge
-						description = "1. Enter the Military Quarter and walk straight into the end wall of the second room. On your right side is a cage containing Omarion's Second Handbook. Loot it and accept the quest.\n\n2. Get back to the central ring and use the portal to Eastern Plaguelands, and turn in the quest in Light's Hope Chapel. This will reward you with the ability to collect the missing recipes and buy them from Master Craftsman Omarion on an account-wide basis.\n\n3. Now, you still need to collect the lost pages and return them to Omarion. There are 16 double-pages to collect, and the respective pages have descriptions giving information about where to find them. The pages are somewhat in order:\n\nArachnid Quarter:\nPages 3 and 4 -> Pages 5 and 6 ->\nPages 1 and 2 -> Pages 7 and 8.\n\nConstruct Quarter:\nPages 9 and 10 = Pages 11 and 12 =\nPages 13 and 14 -> Pages 15 and 16.\n\nPlague Quarter:\nPages 17 and 18 -> Pages 19 and 20 ->\nPages 21 and 22 -> Pages 23 and 24\n\nMilitary Quarter:\nPages 29 and 30 -> Pages 31 and 32 ->\nPages 25 and 26 -> Pages 27 and 28\n\n4. Return to Master Craftsman Omarion with the lost pages and all his recipes will become available on an account-wide basis.",
+						description = ENTER_THE_MILITARY_QUARTER_AND_WALK_STRAIGHT_INTO_DESCRIPTION,
 						groups = {
 							o(403702, {	-- Lost Page
-								description = "Pages 1 and 2 of Omarion's Notes can be found in the Outer Ring of Naxxramas, inside the slime pool that separates the Construct and Arachnid Quarters, to the north of the instance. It will be at the bottom of the pool.",
+								description = PAGES_AND_OF_OMARIONS_NOTES_CAN_BE_FOUND_DESCRIPTION,
 								sourceQuests = { 76290 },	-- Omarion's Second Handbook
 								groups = {
 									i(206450),	-- Omarion's Notes - Pages 1 & 2 (CI!)
 								},
 							}),
 							o(403703, {	-- Lost Page
-								description = "Pages 3 and 4 of Omarion's notes can be found in the first room of the Arachnid Quarter, hidden within the ruined structure by the slime pool.",
+								description = PAGES_AND_OF_OMARIONS_NOTES_CAN_BE_FOUND_67C8B_DESCRIPTION,
 								sourceQuests = { 76290 },	-- Omarion's Second Handbook
 								groups = {
 									i(206451),	-- Omarion's Notes - Pages 3 & 4 (CI!)
 								},
 							}),
 							o(403704, {	-- Lost Page
-								description = "Pages 5 and 6 of Omarion's Notes can be found just before entering Faerlina's room - Instead of taking a left to enter the boss room, take a right. Page is hidden beneath some spider eggs.",
+								description = PAGES_AND_OF_OMARIONS_NOTES_CAN_BE_FOUND_9A612_DESCRIPTION,
 								sourceQuests = { 76290 },	-- Omarion's Second Handbook
 								groups = {
 									i(206452),	-- Omarion's Notes - Pages 5 & 6 (CI!)
 								},
 							}),
 							o(403705, {	-- Lost Page
-								description = "Pages 7 and 8 of Omarion's Notes can be found in Maexxna's Room. Once you enter the room, turn back to face the entrance and look up, there will be a grapple point just above the entrance. Grapple and walk around the outer ring to the eastern end of the room, where the notes will be waiting for you.",
+								description = PAGES_AND_OF_OMARIONS_NOTES_CAN_BE_FOUND_887F4_DESCRIPTION,
 								sourceQuests = {
 									76307,	-- Makeshift Grappling Hook
 									76290,	-- Omarion's Second Handbook
@@ -1756,7 +2460,7 @@ inst(754, {	-- Naxxramas
 								},
 							}),
 							o(403706, {	-- Lost Page
-								description = "Pages 9 and 10 of Omarion's Notes can be found just before the tunnel that leads to Gluth. Before you enter the tunnel, by the pipe after Grobbulus, there will be a grapple point. Simply grapple to it to reach the note.",
+								description = PAGES_AND_OF_OMARIONS_NOTES_CAN_BE_FOUND_0AD69_DESCRIPTION,
 								sourceQuests = {
 									76307,	-- Makeshift Grappling Hook
 									76290,	-- Omarion's Second Handbook
@@ -1766,7 +2470,7 @@ inst(754, {	-- Naxxramas
 								},
 							}),
 							o(403707, {	-- Lost Page
-								description = "Pages 11 and 12 of Omarion's Notes can be found in Grobbulus's room. Climb the ramp behind the boss and turn back, you will see a grappling point to a small alcove near the ceiling of the room. Grapple there and walk to the end of the alcove to reach the note.",
+								description = PAGES_AND_OF_OMARIONS_NOTES_CAN_BE_FOUND_62B51_DESCRIPTION,
 								sourceQuests = {
 									76307,	-- Makeshift Grappling Hook
 									76290,	-- Omarion's Second Handbook
@@ -1776,7 +2480,7 @@ inst(754, {	-- Naxxramas
 								},
 							}),
 							o(403708, {	-- Lost Page
-								description = "Pages 13 and 14 of Omarion's Notes can be found high on the ceiling on the corridor after Patchwerk. To reach the page, start by grabbing a grapple point by the tunnel leading to Gluth, at the broken portion to the left just before dropping to the boss, then follow a small grappling puzzle to get to the page.",
+								description = PAGES_AND_OF_OMARIONS_NOTES_CAN_BE_FOUND_41AA2_DESCRIPTION,
 								sourceQuests = {
 									76307,	-- Makeshift Grappling Hook
 									76290,	-- Omarion's Second Handbook
@@ -1786,7 +2490,7 @@ inst(754, {	-- Naxxramas
 								},
 							}),
 							o(403709, {	-- Lost Page
-								description = "Pages 15 and 16 of Omarion's Notes can be found in Thaddius's room, by grappling on your way towards Zackett Skullsmash as described in the header 'Mutually Beneficial Transactions'. The note is by the second grapple point.",
+								description = PAGES_AND_OF_OMARIONS_NOTES_CAN_BE_FOUND_2C70C_DESCRIPTION,
 								sourceQuests = {
 									76307,	-- Makeshift Grappling Hook
 									76290,	-- Omarion's Second Handbook
@@ -1796,35 +2500,35 @@ inst(754, {	-- Naxxramas
 								},
 							}),
 							o(403710, {	-- Lost Page
-								description = "Pages 17 and 18 of Omarion's Notes can be found in the first room of the Plague Quarter, sitting by a meat wagon just to the left of the entrance. The page does blend in well with the wagon so it can be easy to miss.",
+								description = PAGES_AND_OF_OMARIONS_NOTES_CAN_BE_FOUND_90884_DESCRIPTION,
 								sourceQuests = { 76290 },	-- Omarion's Second Handbook
 								groups = {
 									i(206458),	-- Omarion's Notes - Pages 17 & 18 (CI!)
 								},
 							}),
 							o(403711, {	-- Lost Page
-								description = "Pages 19 and 20 of Omarion's Notes can be found by the corridor between Noth and Heigan in the Plague Quarter. On the mob gauntlet on the left side, there will be a slime pool covered by a sewer lid, and some mushrooms in the area. The note will be on top of one of the mushrooms.",
+								description = PAGES_AND_OF_OMARIONS_NOTES_CAN_BE_FOUND_A5028_DESCRIPTION,
 								sourceQuests = { 76290 },	-- Omarion's Second Handbook
 								groups = {
 									i(206459),	-- Omarion's Notes - Pages 19 & 20 (CI!)
 								},
 							}),
 							o(403712, {	-- Lost Page
-								description = "Pages 21 and 22 of Omarion's Notes can be found in Loatheb's room, by a gate to the left of where the boss is standing (when looking from the boss's room entrance).",
+								description = PAGES_AND_OF_OMARIONS_NOTES_CAN_BE_FOUND_DBF53_DESCRIPTION,
 								sourceQuests = { 76290 },	-- Omarion's Second Handbook
 								groups = {
 									i(206460),	-- Omarion's Notes - Pages 21 & 22 (CI!)
 								},
 							}),
 							o(403713, {	-- Lost Page
-								description = "Pages 23 and 24 of Omarion's Notes can be found by the platform overlooking Noth's room. The platform is accessible by reaching it via the Outer Ring.",
+								description = PAGES_AND_OF_OMARIONS_NOTES_CAN_BE_FOUND_4E179_DESCRIPTION,
 								sourceQuests = { 76290 },	-- Omarion's Second Handbook
 								groups = {
 									i(206461),	-- Omarion's Notes - Pages 23 & 24 (CI!)
 								},
 							}),
 							o(403714, {	-- Lost Page
-								description = "Pages 25 and 26 of Omarion's Notes can be found above the entrance to Gothik's room. Grapple to an upper alcove right at the entrance of the weapon mobs room after Razuvious, then carefully run along the small alcove all the way to Gothik's room to reach the page.",
+								description = PAGES_AND_OF_OMARIONS_NOTES_CAN_BE_FOUND_BF4EE_DESCRIPTION,
 								sourceQuests = {
 									76307,	-- Makeshift Grappling Hook
 									76290,	-- Omarion's Second Handbook
@@ -1834,14 +2538,14 @@ inst(754, {	-- Naxxramas
 								},
 							}),
 							o(403715, {	-- Lost Page
-								description = "Pages 27 and 28 of Omarion's Notes can be found in the Four Horsemen room, by a sewer pipe to the left as you enter the room.",
+								description = PAGES_AND_OF_OMARIONS_NOTES_CAN_BE_FOUND_56C1F_DESCRIPTION,
 								sourceQuests = { 76290 },	-- Omarion's Second Handbook
 								groups = {
 									i(206463),	-- Omarion's Notes - Pages 27 & 28 (CI!)
 								},
 							}),
 							o(403716, {	-- Lost Page
-								description = "Pages 29 and 30 of Omarion's Notes can be found by the stables in Instructor Razuvious's room. Use the grapple point to an upper alcove by the nest just in front of the entrance of Razuvious's battle arena, then run along the alcove eastwards to reach the note.",
+								description = PAGES_AND_OF_OMARIONS_NOTES_CAN_BE_FOUND_4DDD1_DESCRIPTION,
 								sourceQuests = {
 									76307,	-- Makeshift Grappling Hook
 									76290,	-- Omarion's Second Handbook
@@ -1851,14 +2555,14 @@ inst(754, {	-- Naxxramas
 								},
 							}),
 							o(403717, {	-- Lost Page
-								description = "Pages 31 and 32 of Omarion's Notes can be found in the room after Razuvious with all the enchanted weapons. By the right, next to the corner, by one of the window frames.",
+								description = PAGES_AND_OF_OMARIONS_NOTES_CAN_BE_FOUND_82463_DESCRIPTION,
 								sourceQuests = { 76290 },	-- Omarion's Second Handbook
 								groups = {
 									i(206465),	-- Omarion's Notes - Pages 31 & 32 (CI!)
 								},
 							}),
 							o(403962, {	-- Omarion's Second Handbook
-								description = "Located inside a cage in the first major room of the Military Quarter.",
+								description = LOCATED_INSIDE_A_CAGE_IN_THE_FIRST_MAJOR_DESCRIPTION,
 								groups = {
 									i(206449),	-- Omarion's Second Handbook
 								},
@@ -2616,7 +3320,7 @@ inst(754, {	-- Naxxramas
 							sourceQuestNumRequired = 1,
 							groups = {
 								i(22682, {	-- Frozen Rune
-									description = "31 Frozen Runes can be found through (Lower) Naxxramas:\n\n6 in Arachnid Quarter, in which 4 are near or between the bosses. The last 2 can be found in the northwestern section of the Outer Ring.\n\n8 in Plague Quarter, in which 5 are near the bosses. The last 3 can be found through the Outer Ring.\n\n8 in Military Quarter, in which 5 are near or between the bosses. The last 3 can be found in the northwestern section of the Outer Ring.\n\n9 in Construct Quarter, in which 5 are near the bosses. The last 4 can be found through the Outer Ring.",
+									description = FROZEN_RUNES_CAN_BE_FOUND_THROUGH_LOWER_NAXXRAMAS_DESCRIPTION,
 									-- Arachnid Quarter: (6)
 										-- 1: Behind Anub'Rekhan
 										-- 2: To the left of Grand Widow Faerlina

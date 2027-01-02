@@ -2,6 +2,206 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local FOUND_IN_EVERLOOK_DESCRIPTION = createLocalizationString({
+	readable = "Found in Everlook.",
+	constant = "FOUND_IN_EVERLOOK_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Found in Everlook.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "可在永望镇找到。",
+		-- TODO: tw = "",
+	},
+});
+local CAN_MOST_COMMONLY_BE_FOUND_IN_FROSTWHISPER_GORGE_DESCRIPTION = createLocalizationString({
+	readable = "Can most commonly be found in Frostwhisper Gorge in southern Winterspring and Lake Kel'...",
+	constant = "CAN_MOST_COMMONLY_BE_FOUND_IN_FROSTWHISPER_GORGE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Can most commonly be found in Frostwhisper Gorge in southern Winterspring and Lake Kel'theril.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "最常见于冬泉谷南部的霜语峡谷和凯斯利尔湖。",
+		-- TODO: tw = "",
+	},
+});
+local STARTS_SPAWNING_DECEMBER_21ST_STOPS_SPAWNING_MARCH_20TH_DESCRIPTION = createLocalizationString({
+	readable = "Starts spawning December 21st. Stops spawning March 20th",
+	constant = "STARTS_SPAWNING_DECEMBER_21ST_STOPS_SPAWNING_MARCH_20TH_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Starts spawning December 21st. Stops spawning March 20th",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "12月21日开始刷新。3月20日停止刷新。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_QUEST_GETS_MARKED_AS_COMPLETED_WHEN_YOU_77D37_DESCRIPTION = createLocalizationString({
+	readable = "This quest gets marked as completed when you complete the quest 'Yetiphobia' (28722).",
+	constant = "THIS_QUEST_GETS_MARKED_AS_COMPLETED_WHEN_YOU_77D37_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This quest gets marked as completed when you complete the quest 'Yetiphobia' (28722).",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "完成“雪怪恐惧症”（28722）任务后，此任务会被标记为已完成。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_QUEST_GETS_MARKED_AS_COMPLETED_WHEN_YOU_A0F38_DESCRIPTION = createLocalizationString({
+	readable = "This quest gets marked as completed when you complete the quest 'Falling to Corruption'...",
+	constant = "THIS_QUEST_GETS_MARKED_AS_COMPLETED_WHEN_YOU_A0F38_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This quest gets marked as completed when you complete the quest 'Falling to Corruption' (28464).",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "完成“堕入腐蚀”（28464）任务后，此任务会被标记为已完成。",
+		-- TODO: tw = "",
+	},
+});
+local KILL_MOBS_AT_CLOSE_RANGE_UNTIL_YOU_RECEIVE_DESCRIPTION = createLocalizationString({
+	readable = "Kill mobs at close range until you receive an E'ko buff.",
+	constant = "KILL_MOBS_AT_CLOSE_RANGE_UNTIL_YOU_RECEIVE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Kill mobs at close range until you receive an E'ko buff.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "近距离击杀怪物，直到获得魂精增益。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_QUEST_MUST_REMAIN_IN_YOUR_QUEST_LOG_DESCRIPTION = createLocalizationString({
+	readable = "This quest must remain in your quest log to do the relevant daily quests.",
+	constant = "THIS_QUEST_MUST_REMAIN_IN_YOUR_QUEST_LOG_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This quest must remain in your quest log to do the relevant daily quests.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "此任务必须保留在任务日志中，才能接取相关日常任务。",
+		-- TODO: tw = "",
+	},
+});
+local LOOT_THE_FROZEN_SUPPLIES_IN_A_NOOK_AT_DESCRIPTION = createLocalizationString({
+	readable = "Loot the Frozen Supplies in a nook at the base of the pillar.",
+	constant = "LOOT_THE_FROZEN_SUPPLIES_IN_A_NOOK_AT_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Loot the Frozen Supplies in a nook at the base of the pillar.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在柱子底部的凹角处拾取冰冻的补给品。",
+		-- TODO: tw = "",
+	},
+});
+local MUST_HAVE_COMPLETED_THE_QUEST_BLACKROCK_DEPTHS_JEWEL_DESCRIPTION = createLocalizationString({
+	readable = "Must have completed the quest 'Blackrock Depths: Jewel of the Depths' before he'll sell...",
+	constant = "MUST_HAVE_COMPLETED_THE_QUEST_BLACKROCK_DEPTHS_JEWEL_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Must have completed the quest 'Blackrock Depths: Jewel of the Depths' before he'll sell you the plans.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "必须完成“黑石深渊：深渊之珠”任务后，他才会向你出售图纸。",
+		-- TODO: tw = "",
+	},
+});
+local AVAILABLE_FOR_PURCHASE_AFTER_YOU_COMPLETE_YETIPHOBIA_QUEST_DESCRIPTION = createLocalizationString({
+	readable = "Available for purchase after you complete Yetiphobia quest.",
+	constant = "AVAILABLE_FOR_PURCHASE_AFTER_YOU_COMPLETE_YETIPHOBIA_QUEST_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Available for purchase after you complete |cFFFFD700Yetiphobia|r quest.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "完成|cFFFFD700雪人恐惧症|r任务后即可购买。",
+		-- TODO: tw = "",
+	},
+});
+local DROPS_COMMONLY_FROM_ALL_WINTERFALL_FURBOLGS_AND_CAN_F1046_DESCRIPTION = createLocalizationString({
+	readable = "Drops commonly from all Winterfall furbolgs, and can be turned in to the NPC named Salf...",
+	constant = "DROPS_COMMONLY_FROM_ALL_WINTERFALL_FURBOLGS_AND_CAN_F1046_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Drops commonly from all Winterfall furbolgs, and can be turned in to the NPC named Salfa for Timbermaw Hold reputation. The initial turn in requires 10 Winterfall Spirit Beads, and all following require 5. Salfa can be found in the westernmost part of the zone, by the entrance to Timbermaw Hold.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "所有冬泉熊怪身上都较常掉落，可交给名叫萨尔法的非玩家角色以提升木喉要塞声望。首次上交需要10个冬泉灵魂珠串，之后每次需要5个。萨尔法可在该区域最西端、木喉要塞入口旁找到。",
+		-- TODO: tw = "",
+	},
+});
+
 ExportDB.OnTooltipDB.ForEverlook = [[~function(t, tooltipInfo)
 	local reputation = t.reputation;
 	if reputation < 42000 then
@@ -172,14 +372,14 @@ maproot(KALIMDOR, WINTERSPRING, {
 			groups = {
 				pet(487),	-- Alpine Chipmunk (PET!)
 				pet(1163, {	-- Anodized Robo Cub (PET!)
-					description = "Found in Everlook.",
+					description = FOUND_IN_EVERLOOK_DESCRIPTION,
 					timeline = { ADDED_5_1_0 },
 				}),
 				pet(634, {	-- Crystal Spider (PET!)
-					description = "Can most commonly be found in Frostwhisper Gorge in southern Winterspring and Lake Kel'theril.",
+					description = CAN_MOST_COMMONLY_BE_FOUND_IN_FROSTWHISPER_GORGE_DESCRIPTION,
 				}),
 				pet(69, {	-- Snowy Owl (PET!)
-					description = "Starts spawning December 21st. Stops spawning March 20th",
+					description = STARTS_SPAWNING_DECEMBER_21ST_STOPS_SPAWNING_MARCH_20TH_DESCRIPTION,
 				}),
 			},
 		}),
@@ -466,7 +666,7 @@ maproot(KALIMDOR, WINTERSPRING, {
 			}),
 			q(5163, {	-- Are We There, Yeti? (3/3)
 				-- #if AFTER CATA
-				description = "This quest gets marked as completed when you complete the quest 'Yetiphobia' (28722).",
+				description = THIS_QUEST_GETS_MARKED_AS_COMPLETED_WHEN_YOU_77D37_DESCRIPTION,
 				-- #endif
 				sourceQuest = 977,	-- Are We There, Yeti? (2/3)
 				qg = 10305,	-- Umi Rumplesnicker
@@ -808,7 +1008,7 @@ maproot(KALIMDOR, WINTERSPRING, {
 			}),
 			q(5084, {	-- Falling to Corruption
 				-- #if AFTER CATA
-				description = "This quest gets marked as completed when you complete the quest 'Falling to Corruption' (28464).",
+				description = THIS_QUEST_GETS_MARKED_AS_COMPLETED_WHEN_YOU_A0F38_DESCRIPTION,
 				-- #endif
 				sourceQuest = 5083,	-- Winterfall Firewater
 				qg = 9298,	-- Donova Snowden
@@ -1398,7 +1598,7 @@ maproot(KALIMDOR, WINTERSPRING, {
 			}),
 			q(5306, {	-- Snakestone of the Shadow Huntress
 				-- #if BEFORE 4.0.3
-				description = "Upon finishing this quest, you will become a Master Axesmith and be locked out of becoming a Master Hammersmith and Master Swordsmith.",
+				description = [[~L.UPON_FINISHING_THIS_QUEST_YOU_WILL_BECOME_A_F7F85_DESCRIPTION]],
 				-- #endif
 				-- #if BEFORE TBC
 				altQuests = {
@@ -1488,7 +1688,7 @@ maproot(KALIMDOR, WINTERSPRING, {
 				},
 			}),
 			q(28656, {	-- Strange Life Forces
-				description = "Kill mobs at close range until you receive an E'ko buff.",
+				description = KILL_MOBS_AT_CLOSE_RANGE_UNTIL_YOU_RECEIVE_DESCRIPTION,
 				qg = 10307,	-- Witch Doctor Mau'ari
 				coords = {
 					{ 46.3, 18.0, WINTERSPRING },
@@ -1513,7 +1713,7 @@ maproot(KALIMDOR, WINTERSPRING, {
 			}),
 			q(5305, {	-- Sweet Serenity
 				-- #if BEFORE 4.0.3
-				description = "Upon finishing this quest, you will become a Master Hammersmith and be locked out of becoming a Master Axesmith and Master Swordsmith.",
+				description = [[~L.UPON_FINISHING_THIS_QUEST_YOU_WILL_BECOME_A_09CD2_DESCRIPTION]],
 				-- #endif
 				-- #if BEFORE TBC
 				altQuests = {
@@ -1669,7 +1869,7 @@ maproot(KALIMDOR, WINTERSPRING, {
 				lvl = 53,
 			}),
 			q(29034, {	-- They Grow Up So Fast
-				description = "This quest must remain in your quest log to do the relevant daily quests.",
+				description = THIS_QUEST_MUST_REMAIN_IN_YOUR_QUEST_LOG_DESCRIPTION,
 				sourceQuest = 29032,	-- Get Them While They're Young
 				qg = 10618,	-- Rivern Frostwind
 				coord = { 46.6, 17.6, WINTERSPRING },
@@ -2240,7 +2440,7 @@ maproot(KALIMDOR, WINTERSPRING, {
 		-- #endif
 		n(TREASURES, {
 			o(240616, {	-- Frozen Supplies
-				description = "Loot the Frozen Supplies in a nook at the base of the pillar.",
+				description = LOOT_THE_FROZEN_SUPPLIES_IN_A_NOOK_AT_DESCRIPTION,
 				coord = { 68.0, 73.9, WINTERSPRING },
 				timeline = { ADDED_6_1_0 },
 				groups = {
@@ -2405,7 +2605,7 @@ maproot(KALIMDOR, WINTERSPRING, {
 			n(11184, {	-- Wixxrak <Weaponsmith & Gunsmith>
 				-- #if AFTER 7.1.5.23360
 				sourceQuest = 44952,	-- Blackrock Depths: Jewel of the Depths
-				description = "Must have completed the quest 'Blackrock Depths: Jewel of the Depths' before he'll sell you the plans.",
+				description = MUST_HAVE_COMPLETED_THE_QUEST_BLACKROCK_DEPTHS_JEWEL_DESCRIPTION,
 				-- #endif
 				coords = {
 					-- #if AFTER CATA
@@ -2467,7 +2667,7 @@ maproot(KALIMDOR, WINTERSPRING, {
 						-- #endif
 					}),
 					i(201794, {	-- Schematic: Tranquil Mechanical Yeti
-						description = "Available for purchase after you complete |cFFFFD700Yetiphobia|r quest.",
+						description = AVAILABLE_FOR_PURCHASE_AFTER_YOU_COMPLETE_YETIPHOBIA_QUEST_DESCRIPTION,
 						sourceQuest = 28722,	-- Yetiphobia
 						timeline = { ADDED_10_0_2 },
 						isLimited = true,
@@ -2475,7 +2675,7 @@ maproot(KALIMDOR, WINTERSPRING, {
 				},
 			}),
 			n(14742, {	-- Zap Farflinger <Unbalanced Engineer>
-				description = "Goblin Engineers can speak to Zap to learn the recipe.",
+				description = [[~L.GOBLIN_ENGINEERS_CAN_SPEAK_TO_ZAP_TO_LEARN_DESCRIPTION]],
 				requireSkill = GOBLIN_ENGINEERING,
 				coords = {
 					-- #if AFTER CATA
@@ -2726,11 +2926,10 @@ maproot(KALIMDOR, WINTERSPRING, {
 				},
 			}),
 			i(21383, {	-- Winterfall Spirit Beads
-				description =
 					-- #if AFTER CATA
-					"Drops commonly from all Winterfall furbolgs, and can be turned in to the NPC named Salfa for Timbermaw Hold reputation. The initial turn in requires 10 Winterfall Spirit Beads, and all following require 5. Salfa can be found in the westernmost part of the zone, by the entrance to Timbermaw Hold.",
+					description = DROPS_COMMONLY_FROM_ALL_WINTERFALL_FURBOLGS_AND_CAN_F1046_DESCRIPTION,
 					-- #else
-					"Drops commonly from all Winterfall furbolgs, and can be turned in to the NPC named Salfa for Timbermaw Hold reputation. Each turn in requires 5 Winterfall Spirit Beads. Salfa can be found in the westernmost part of the zone, by the entrance to Timbermaw Hold.",
+					description = [[~L.DROPS_COMMONLY_FROM_ALL_WINTERFALL_FURBOLGS_AND_CAN_DESCRIPTION]],
 					-- #endif
 				crs = {
 					10738,	-- High Chief Winterfall

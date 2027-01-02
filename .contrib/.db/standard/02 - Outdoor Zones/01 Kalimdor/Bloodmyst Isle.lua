@@ -2,6 +2,62 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local THE_LETTER_IS_MAILED_TO_YOU_WHEN_YOU_DESCRIPTION = createLocalizationString({
+	readable = "The letter is mailed to you when you complete the Urgent Delivery quest. If you abandon...",
+	constant = "THE_LETTER_IS_MAILED_TO_YOU_WHEN_YOU_DESCRIPTION",
+	export = true,
+	text = {
+		en = "The letter is mailed to you when you complete the |cFFFFD700Urgent Delivery|r quest. If you abandon it, you can get it at |cFFFFD700Odesyus' Landing|r in |cFFFFD700Azuremyst Isle|r.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "完成任务|cFFFFD700紧急投递|r后，这封信会邮寄给你。如果你放弃了它，可以在|cFFFFD700秘蓝岛|r的|cFFFFD700奥德修斯登陆点|r获取。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_QUEST_IS_OFFERED_TO_YOU_IF_YOU_DESCRIPTION = createLocalizationString({
+	readable = "This quest is offered to you if you don't receive the 'A Letter from the Admiral' in th...",
+	constant = "THIS_QUEST_IS_OFFERED_TO_YOU_IF_YOU_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This quest is offered to you if you don't receive the 'A Letter from the Admiral' in the mail or you destroy it and abandon the quest.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "如果你没有在邮件中收到“海军上将的来信”，或者将其销毁并放弃任务，就会为你提供此任务。",
+		-- TODO: tw = "",
+	},
+});
+local TZERAK_SPAWNS_AT_ON_THE_DEMON_SEAL_THEN_DESCRIPTION = createLocalizationString({
+	readable = "Tzerak spawns at 38.5, 82.3, on the demon seal, then walks through Nazzivian to get to...",
+	constant = "TZERAK_SPAWNS_AT_ON_THE_DEMON_SEAL_THEN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Tzerak spawns at 38.5, 82.3, on the demon seal, then walks through Nazzivian to get to the monument at 36.6, 72.5.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "泽拉克在坐标38.5、82.3处的恶魔封印上刷新，然后穿过纳兹维安，前往坐标36.6、72.5处的纪念碑。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(KALIMDOR, applyclassicphase(TBC_PHASE_ONE, {
 	m(BLOODMYST_ISLE, {
 		lore = "Bloodmyst Isle is a low-level zone covering the struggles of the Draenei to rebuild their civilization. It gets its distinctive red look from the corrupting red crystals found on the Exodar, the Draenei's spaceship that crashed.",
@@ -310,7 +366,7 @@ maproot(KALIMDOR, applyclassicphase(TBC_PHASE_ONE, {
 					groups = {
 						recipe(5394),	-- Healing Stream Totem
 						i(5177, {	-- Water Totem
-							description = "You must keep this in your bags forever.",
+							description = [[~L.YOU_MUST_KEEP_THIS_IN_YOUR_BAGS_FOREVER_DESCRIPTION]],
 						}),
 					},
 				}),
@@ -1046,7 +1102,7 @@ maproot(KALIMDOR, applyclassicphase(TBC_PHASE_ONE, {
 					},
 				}),
 				q(9672, {	-- The Bloodcurse Legacy [Mailbox]
-					description = "The letter is mailed to you when you complete the |cFFFFD700Urgent Delivery|r quest. If you abandon it, you can get it at |cFFFFD700Odesyus' Landing|r in |cFFFFD700Azuremyst Isle|r.",
+					description = THE_LETTER_IS_MAILED_TO_YOU_WHEN_YOU_DESCRIPTION,
 					sourceQuest = 9671,	-- Urgent Delivery
 					altQuests = { 9751 },	-- The Bloodcurse Legacy [Abandoned Other Quest]
 					qs = 24132,	-- A Letter from the Admiral (QS!)
@@ -1055,7 +1111,7 @@ maproot(KALIMDOR, applyclassicphase(TBC_PHASE_ONE, {
 					lvl = lvlsquish(15, 15, 1),
 				}),
 				q(9751, {	-- The Bloodcurse Legacy [Abandoned Other Quest]
-					description = "This quest is offered to you if you don't receive the 'A Letter from the Admiral' in the mail or you destroy it and abandon the quest.",
+					description = THIS_QUEST_IS_OFFERED_TO_YOU_IF_YOU_DESCRIPTION,
 					sourceQuest = 9671,	-- Urgent Delivery
 					altQuests = { 9672 },	-- The Bloodcurse Legacy [Mailbox]
 					qg = 17240,	-- Admiral Odesyus
@@ -1400,7 +1456,7 @@ maproot(KALIMDOR, applyclassicphase(TBC_PHASE_ONE, {
 					cr = 17496,	-- Cruelfin
 				}),
 				i(23900, {	-- Tzerak's Armor Plate
-					description = "Tzerak spawns at 38.5, 82.3, on the demon seal, then walks through Nazzivian to get to the monument at 36.6, 72.5.",
+					description = TZERAK_SPAWNS_AT_ON_THE_DEMON_SEAL_THEN_DESCRIPTION,
 					coords = {
 						{ 38.5, 82.3, BLOODMYST_ISLE },
 						{ 36.6, 72.5, BLOODMYST_ISLE },

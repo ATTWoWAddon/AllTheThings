@@ -2,6 +2,116 @@
 --   D U N G E O N S  &  R A I D S  M O D U L E    --
 -----------------------------------------------------
 
+-- Descriptions used by this file.
+local AS_SOON_AS_YOU_JUMP_INTO_THE_HOLE_DESCRIPTION = createLocalizationString({
+	readable = "As soon as you jump into the hole at the start of the dungeon, follow the cliff's path...",
+	constant = "AS_SOON_AS_YOU_JUMP_INTO_THE_HOLE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "As soon as you jump into the hole at the start of the dungeon, follow the cliff's path near |cFFFFD700Spiritwalker Ebonhorn|r to a hidden grotto and buy a |cFFFFD700Ketchum Tablet|r from the |cFFFFD700Mushroom Merchant|r.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "跳进地下城开始处的洞口后，沿着 |cFFFFD700灵魂行者黑角|r 附近的悬崖小路前往一处隐秘石窟，向 |cFFFFD700蘑菇商人|r 购买 |cFFFFD700凯彻姆石板|r。",
+		-- TODO: tw = "",
+	},
+});
+local DIVE_RIGHT_WHERE_THE_BARREL_RIDE_ENDS_AND_DESCRIPTION = createLocalizationString({
+	readable = "Dive right where the barrel ride ends and find a pathway to a somewhat hidden cave wher...",
+	constant = "DIVE_RIGHT_WHERE_THE_BARREL_RIDE_ENDS_AND_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Dive right where the barrel ride ends and find a pathway to a somewhat hidden cave where the snail is located at.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在木桶漂流的终点处潜入水中，找到一条通往某个有些隐蔽的洞穴的小路，蜗牛就在那里。",
+		-- TODO: tw = "",
+	},
+});
+local RACING_AROUND_A_STONE_PILLAR_AFTER_KILLING_ULAROGG_DESCRIPTION = createLocalizationString({
+	readable = "Racing around a stone pillar after killing Ularogg Cragshaper.",
+	constant = "RACING_AROUND_A_STONE_PILLAR_AFTER_KILLING_ULAROGG_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Racing around a stone pillar after killing Ularogg Cragshaper.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在击杀乌拉罗格·塑石者后，正绕着一根石柱赛跑。",
+		-- TODO: tw = "",
+	},
+});
+local FOLLOW_THE_LONG_WESTWARD_PATH_BEFORE_ULAROGG_CRAGSHAPER_DESCRIPTION = createLocalizationString({
+	readable = "Follow the long westward path before Ularogg Cragshaper to a cave. He is usually along...",
+	constant = "FOLLOW_THE_LONG_WESTWARD_PATH_BEFORE_ULAROGG_CRAGSHAPER_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Follow the long westward path before Ularogg Cragshaper to a cave. He is usually along the cave's back wall.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在乌拉罗格·塑石者之前，沿着向西延伸的长路前往一个洞穴。它通常待在洞穴后壁附近。",
+		-- TODO: tw = "",
+	},
+});
+local DIRECTLY_AFTER_THE_PREVIOUS_SNAILS_GO_INTO_THE_DESCRIPTION = createLocalizationString({
+	readable = "Directly after the previous 3 snails. Go into the water with the basalisks and go along...",
+	constant = "DIRECTLY_AFTER_THE_PREVIOUS_SNAILS_GO_INTO_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Directly after the previous 3 snails. Go into the water with the basalisks and go along the river to the back where there is a cave and more basalisks. Kill all of them and have some one use an ability on Sticky. He is up on top of the cave just chilling out. Once someone attacks him he falls down and you can smack him and claim your achievement.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "紧接在前 3 只蜗牛之后。跳入有石化蜥蜴的水中，沿河走到尽头，那里有一个洞穴和更多的石化蜥蜴。把它们全部杀掉，然后让人对黏黏使用一个技能。它正悠闲地在洞顶上待着。一旦有人攻击它，它就会掉下来，你就可以揍它并领取成就了。",
+		-- TODO: tw = "",
+	},
+});
+local AFTER_FIRST_BOSS_ROKMORA_BEFORE_ENTERING_A_BARREL_DESCRIPTION = createLocalizationString({
+	readable = "After first boss Rokmora, before entering a barrel, use the macro: /tar Scaly and then...",
+	constant = "AFTER_FIRST_BOSS_ROKMORA_BEFORE_ENTERING_A_BARREL_DESCRIPTION",
+	export = true,
+	text = {
+		en = "After first boss Rokmora, before entering a barrel, use the macro: /tar Scaly and then apply a target icon to him. It sits on a Mushroom on the left river bank and while riding in the barrel, you need to throw the fish at it while riding the barrel to make it fall into the water and come along with you.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "击败第一个首领洛克莫拉后，在进入木桶前，使用宏：/tar Scaly，然后给它标记一个团队标记。它待在河左岸的一朵蘑菇上；骑着木桶时，你需要在木桶里朝它扔鱼，让它掉进水里并跟着你走。",
+		-- TODO: tw = "",
+	},
+});
+
 root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 	inst(767, {	-- Neltharion's Lair
 		mapID = 731,
@@ -10,37 +120,37 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 		groups = {
 			n(ACHIEVEMENTS, {
 				ach(10996, {	-- Got to Ketchum All
-					description = "As soon as you jump into the hole at the start of the dungeon, follow the cliff's path near |cFFFFD700Spiritwalker Ebonhorn|r to a hidden grotto and buy a |cFFFFD700Ketchum Tablet|r from the |cFFFFD700Mushroom Merchant|r.",
+					description = AS_SOON_AS_YOU_JUMP_INTO_THE_HOLE_DESCRIPTION,
 					crs = { 111746	},	-- Mushroom Merchant
 					provider = { "i", 140212 },	-- Ketchum Tablet
 					groups = {
 						crit(31787, {	-- Sparky's imprint collected
 							provider = { "n", 111882 },	-- Sparky
-							description = "Dive right where the barrel ride ends and find a pathway to a somewhat hidden cave where the snail is located at.",
+							description = DIVE_RIGHT_WHERE_THE_BARREL_RIDE_ENDS_AND_DESCRIPTION,
 						}),
 						crit(31790, {	-- Turbax's imprint collected
 							provider = { "n", 105742 },	-- Turbax
-							description = "Racing around a stone pillar after killing Ularogg Cragshaper.",
+							description = RACING_AROUND_A_STONE_PILLAR_AFTER_KILLING_ULAROGG_DESCRIPTION,
 						}),
 						crit(31791, {	-- Whipsnap's imprint collected
 							provider = { "n", 105743 },	-- Whipsnap
-							description = "Racing around a stone pillar after killing Ularogg Cragshaper.",
+							description = RACING_AROUND_A_STONE_PILLAR_AFTER_KILLING_ULAROGG_DESCRIPTION,
 						}),
 						crit(31792, {	-- Blaze's imprint collected
 							provider = { "n", 105744 },	-- Blaze
-							description = "Racing around a stone pillar after killing Ularogg Cragshaper.",
+							description = RACING_AROUND_A_STONE_PILLAR_AFTER_KILLING_ULAROGG_DESCRIPTION,
 						}),
 						crit(31793, {	-- Slinky's imprint collected
 							provider = { "n", 111861 },	-- Slinky
-							description = "Follow the long westward path before Ularogg Cragshaper to a cave. He is usually along the cave's back wall.",
+							description = FOLLOW_THE_LONG_WESTWARD_PATH_BEFORE_ULAROGG_CRAGSHAPER_DESCRIPTION,
 						}),
 						crit(31794, {	-- Sticky's imprint collected
 							provider = { "n", 111864 },	-- Sticky
-							description = "Directly after the previous 3 snails. Go into the water with the basalisks and go along the river to the back where there is a cave and more basalisks. Kill all of them and have some one use an ability on Sticky. He is up on top of the cave just chilling out. Once someone attacks him he falls down and you can smack him and claim your achievement.",
+							description = DIRECTLY_AFTER_THE_PREVIOUS_SNAILS_GO_INTO_THE_DESCRIPTION,
 						}),
 						crit(32888, {	-- Scaly's Imprint Collected
 							provider = { "n", 113204 },	-- Scaly
-							description = "After first boss Rokmora, before entering a barrel, use the macro: /tar Scaly and then apply a target icon to him. It sits on a Mushroom on the left river bank and while riding in the barrel, you need to throw the fish at it while riding the barrel to make it fall into the water and come along with you.",
+							description = AFTER_FIRST_BOSS_ROKMORA_BEFORE_ENTERING_A_BARREL_DESCRIPTION,
 						}),
 						i(256913, {	-- Tauren Jeweler's Roller (DECOR!)
 							timeline = { ADDED_11_2_7 },

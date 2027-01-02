@@ -2,6 +2,80 @@
 --       E V E N T S    M O D U L E       --
 --------------------------------------------
 
+-- Descriptions used by this file.
+local LOCATED_IN_KARAZHAN_CAN_BE_FOUND_IN_THE_DESCRIPTION = createLocalizationString({
+	readable = "Located in Karazhan. Can be found in the Guardhouse, behind a Bloodstained Door above t...",
+	constant = "LOCATED_IN_KARAZHAN_CAN_BE_FOUND_IN_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Located in Karazhan.\n\nCan be found in the Guardhouse, behind a Bloodstained Door above the stables where Attumen resides, which can be accessed through the stairs after Attumen, or through the ballroom where Moroes resides.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "位于卡拉赞。\n\n可在守卫室中找到，就在阿图门所在马厩上方的染血之门后；击败阿图门后走楼梯，或穿过莫罗斯所在的舞厅，均可到达。",
+		-- TODO: tw = "",
+	},
+});
+local DROPS_FOR_EVERYONE_IN_THE_RAID_GET_ONE_DESCRIPTION = createLocalizationString({
+	readable = "Drops for everyone in the raid. Get one on all of your alts!",
+	constant = "DROPS_FOR_EVERYONE_IN_THE_RAID_GET_ONE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Drops for everyone in the raid. Get one on all of your alts!",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "团队副本中的每名玩家都会掉落一件。让你的所有小号都去拿一个吧！",
+		-- TODO: tw = "",
+	},
+});
+local ONLY_ONE_OF_THESE_DROPS_PER_RAID_HELP_DESCRIPTION = createLocalizationString({
+	readable = "Only ONE of these drops per raid. Help your friends get one on their account by bringin...",
+	constant = "ONLY_ONE_OF_THESE_DROPS_PER_RAID_HELP_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Only ONE of these drops per raid. Help your friends get one on their account by bringing your alts! Highly recommend 6-8 manning the boss for this item and hard reserving it for one person per raid group.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "每次团队副本只会掉落其中一件。带上你的小号，帮助你的朋友在他们的账号上获得一件吧！强烈建议以 6-8 人击杀该首领来获取此物品，并在每个团队中硬性将其预留给一名玩家。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_IS_PROBABLY_ONE_OF_THE_COOLEST_ITEMS_DESCRIPTION = createLocalizationString({
+	readable = "This is probably one of the coolest items in the game. DO NOT GET RID OF IT.",
+	constant = "THIS_IS_PROBABLY_ONE_OF_THE_COOLEST_ITEMS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This is probably one of the coolest items in the game. DO NOT GET RID OF IT.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "这大概是游戏中最酷的物品之一。千万不要把它丢掉。",
+		-- TODO: tw = "",
+	},
+});
+
 local THE_SCOURGE_INVASION = createHeader({
 	readable = "The Scourge Invasion",
 	icon = 135228,
@@ -234,7 +308,7 @@ local invasion = n(THE_SCOURGE_INVASION, bubbleDownFiltered({
 				},
 			}),
 			q(9292, {	-- Cracked Necrotic Crystal
-				description = "If you hear the yell across the city that they've invaded the Park, head for the canals between the Keep and the Park, that is where the elite abomination will be (heading from the Park to the Keep on the north side of the canal).\n\nWhen he dies, the crystal appears above his corpse and everyone (of the appropriate level) can click on it and get the quest regardless of who tagged him first.",
+				description = [[~L.IF_YOU_HEAR_THE_YELL_ACROSS_THE_CITY_DESCRIPTION]],
 				qg = 16431,	-- Cracked Necrotic Crystal
 				qi = 22949,	-- Cracked Necrotic Crystal
 				maps = { STORMWIND_CITY },
@@ -291,7 +365,7 @@ local invasion = n(THE_SCOURGE_INVASION, bubbleDownFiltered({
 				lvl = 45,
 			}),
 			q(9310, {	-- Faint Necrotic Crystal
-				description = "If you hear the yell across the city that they've invaded the Sewers, head for the canals between the Sewers and the Royal Quarter, that is where the elite abomination will be.\n\nWhen he dies, the crystal appears above his corpse and everyone (of the appropriate level) can click on it and get the quest regardless of who tagged him first.",
+				description = [[~L.IF_YOU_HEAR_THE_YELL_ACROSS_THE_CITY_AC581_DESCRIPTION]],
 				qg = 16531,	-- Faint Necrotic Crystal
 				qi = 22950,	-- Faint Necrotic Crystal
 				maps = { TIRISFAL_GLADES, UNDERCITY },
@@ -632,7 +706,7 @@ local invasion = n(THE_SCOURGE_INVASION, bubbleDownFiltered({
 				lvl = 65,
 			}),
 			q(9247, {	-- The Keeper's Call
-				description = "You should receive this in the mail at level 60.",
+				description = [[~L.YOU_SHOULD_RECEIVE_THIS_IN_THE_MAIL_AT_DESCRIPTION]],
 				qs = 22723,	-- A Letter from the Keeper of the Rolls [You get this in the mail.]
 				coord = { 81.1, 60.5, EASTERN_PLAGUELANDS },
 				cr = 16281,	-- Keeper of the Rolls <The Argent Dawn>
@@ -678,7 +752,7 @@ local invasion = n(THE_SCOURGE_INVASION, bubbleDownFiltered({
 			}),
 		}),
 		n(14684, {	-- Balzaphon
-			description = "Located in Stratholme.\n\nCan be found wandering in a circle around the fountain in the courtyard.",
+			description = [[~L.LOCATED_IN_STRATHOLME_CAN_BE_FOUND_WANDERING_IN_DESCRIPTION]],
 			maps = { STRATHOLME },
 			groups = {
 				i(23124),	-- Staff of Balzaphon
@@ -687,7 +761,7 @@ local invasion = n(THE_SCOURGE_INVASION, bubbleDownFiltered({
 			},
 		}),
 		n(14686, {	-- Lady Falther'ess
-			description = "Located in Razorfen Downs.\n\nCan be found inside one of the prison cells, before the skeleton pile. Looks like a human female until you talk to her upon she transforms into a Banshee.",
+			description = [[~L.LOCATED_IN_RAZORFEN_DOWNS_CAN_BE_FOUND_INSIDE_DESCRIPTION]],
 			maps = { RAZORFEN_DOWNS },
 			groups = {
 				i(23177),	-- Lady Falther'ess' Finger
@@ -695,7 +769,7 @@ local invasion = n(THE_SCOURGE_INVASION, bubbleDownFiltered({
 			},
 		}),
 		n(14695, {	-- Lord Blackwood
-			description = "Located in Scholomance.\n\nCan be found in the room just before the plagued hatchlings.",
+			description = [[~L.LOCATED_IN_SCHOLOMANCE_CAN_BE_FOUND_IN_THE_DESCRIPTION]],
 			maps = { SCHOLOMANCE },
 			groups = {
 				i(23156),	-- Blackwood's Thigh
@@ -704,7 +778,7 @@ local invasion = n(THE_SCOURGE_INVASION, bubbleDownFiltered({
 			},
 		}),
 		n(14690, {	-- Revanchion
-			description = "Located in Dire Maul West.\n\nCan be found in the corridor above and behind Tendris Warpwood, the same one Magister Kalendris is in.",
+			description = [[~L.LOCATED_IN_DIRE_MAUL_WEST_CAN_BE_FOUND_DESCRIPTION]],
 			maps = { DIRE_MAUL },
 			groups = {
 				i(23127),	-- Cloak of Revanchion
@@ -713,7 +787,7 @@ local invasion = n(THE_SCOURGE_INVASION, bubbleDownFiltered({
 			},
 		}),
 		n(14693, {	-- Scorn
-			description = "Located in Scarlet Monastery Graveyard.\n\nHe patrols the graveyard after killing the last boss.",
+			description = [[~L.LOCATED_IN_SCARLET_MONASTERY_GRAVEYARD_HE_PATROLS_THE_DESCRIPTION]],
 			maps = { SCARLET_MONASTERY },
 			groups = {
 				i(23168),	-- Scorn's Focal Dagger
@@ -722,7 +796,7 @@ local invasion = n(THE_SCOURGE_INVASION, bubbleDownFiltered({
 			},
 		}),
 		n(14682, {	-- Sever
-			description = "Located in Shadowfang Keep.\n\nCan be found in the room up the ramp to the right of the entrance to the Butcher's room in the courtyard.",
+			description = [[~L.LOCATED_IN_SHADOWFANG_KEEP_CAN_BE_FOUND_IN_DESCRIPTION]],
 			maps = { SHADOWFANG_KEEP },
 			groups = {
 				i(23171),	-- The Axe of Severing
@@ -730,7 +804,7 @@ local invasion = n(THE_SCOURGE_INVASION, bubbleDownFiltered({
 			},
 		}),
 		n(16143, {	-- Shadow of Doom
-			description = "To summon this mob, speak to the cultist and give them 8 runes. This will automatically tag that mob for your group.",
+			description = [[~L.TO_SUMMON_THIS_MOB_SPEAK_TO_THE_CULTIST_DESCRIPTION]],
 			cost = { { "i", 22484, 8 } },	-- Necrotic Rune
 			groups = {
 				i(22484),	-- Necrotic Rune
@@ -761,7 +835,7 @@ local invasion = n(THE_SCOURGE_INVASION, bubbleDownFiltered({
 			},
 		}),
 		n(28194, {	-- Prince Tenris Mirkblood
-			description = "Located in Karazhan.\n\nCan be found in the Guardhouse, behind a Bloodstained Door above the stables where Attumen resides, which can be accessed through the stairs after Attumen, or through the ballroom where Moroes resides.",
+			description = LOCATED_IN_KARAZHAN_CAN_BE_FOUND_IN_THE_DESCRIPTION,
 			timeline = { ADDED_WITH_WRATH_PREPATCH, REMOVED_AFTER_WRATH_PREPATCH },
 			maps = { KARAZHAN },
 			groups = {
@@ -775,13 +849,13 @@ local invasion = n(THE_SCOURGE_INVASION, bubbleDownFiltered({
 				}),
 				i(38658, {	-- Vampiric Batling (PET!)
 					-- #if ANYCLASSIC
-					description = "Drops for everyone in the raid. Get one on all of your alts!",
+					description = DROPS_FOR_EVERYONE_IN_THE_RAID_GET_ONE_DESCRIPTION,
 					-- #endif
 					timeline = { ADDED_WITH_WRATH_PREPATCH, REMOVED_AFTER_WRATH_PREPATCH },
 				}),
 				i(39769, {	-- Arcanite Ripper
 					-- #if ANYCLASSIC
-					description = "Only ONE of these drops per raid. Help your friends get one on their account by bringing your alts! Highly recommend 6-8 manning the boss for this item and hard reserving it for one person per raid group.",
+					description = ONLY_ONE_OF_THESE_DROPS_PER_RAID_HELP_DESCRIPTION,
 					-- #endif
 					timeline = { ADDED_WITH_WRATH_PREPATCH, REMOVED_AFTER_WRATH_PREPATCH },
 				}),
@@ -881,7 +955,7 @@ local invasion = n(THE_SCOURGE_INVASION, bubbleDownFiltered({
 				i(22975),	-- A Smudged Document
 				i(22977),	-- A Torn Letter
 				i(40110, {	-- Haunted Memento
-					description = "This is probably one of the coolest items in the game. DO NOT GET RID OF IT.",
+					description = THIS_IS_PROBABLY_ONE_OF_THE_COOLEST_ITEMS_DESCRIPTION,
 					timeline = { ADDED_WITH_WRATH_PREPATCH, REMOVED_AFTER_WRATH_PREPATCH },
 				}),
 			},
@@ -920,24 +994,24 @@ local invasion = n(THE_SCOURGE_INVASION, bubbleDownFiltered({
 			},
 		}),
 		n(REWARDS, {
-			description = "The reports are mailed to you about 48 hours after you turn in the random drop letter quests and there is one unique flavor message per letter. I'm not sure if speaking to the npcs mentioned in the responses leads to more flavor text, but someone should probably look into that.",
+			description = [[~L.THE_REPORTS_ARE_MAILED_TO_YOU_ABOUT_HOURS_DESCRIPTION]],
 			groups = {
 				i(23196, {	-- Greater Mark of the Dawn
-					description = "1 Stamina for every 2 levels for 1 Hour.\n\nAvailable after 150 Battles won.",
+					description = [[~L.STAMINA_FOR_EVERY_LEVELS_FOR_HOUR_AVAILABLE_AFTER_DESCRIPTION]],
 					crs = {
 						16436,	-- Argent Dawn Priest <The Argent Dawn>
 						16434,	-- Argent Dawn Champion <The Argent Dawn>
 					},
 				}),
 				i(23194, {	-- Lesser Mark of the Dawn
-					description = "1 Stamina for every 6 levels for 1 Hour.\n\nAvailable after 50 Battles won.",
+					description = [[~L.STAMINA_FOR_EVERY_LEVELS_FOR_HOUR_AVAILABLE_AFTER_C2AEF_DESCRIPTION]],
 					crs = {
 						16384,	-- Argent Dawn Initiate <The Argent Dawn>
 						16395,	-- Argent Dawn Paladin <The Argent Dawn>
 					},
 				}),
 				i(23195, {	-- Mark of the Dawn
-					description = "1 Stamina for every 3 levels for 1 Hour.\n\nAvailable after 100 Battles won.",
+					description = [[~L.STAMINA_FOR_EVERY_LEVELS_FOR_HOUR_AVAILABLE_AFTER_C49B2_DESCRIPTION]],
 					crs = {
 						16435,	-- Argent Dawn Cleric <The Argent Dawn>
 						16433,	-- Argent Dawn Crusader <The Argent Dawn>

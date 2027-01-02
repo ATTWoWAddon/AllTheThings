@@ -1,6 +1,26 @@
 -----------------------------------------------------
 --   D U N G E O N S  &  R A I D S  M O D U L E    --
 -----------------------------------------------------
+-- Descriptions used by this file.
+local SELLS_THE_TIER_0_5_PIECES_OF_YOUR_CLASS_FOR_GOLD_AFTER_DESCRIPTION = createLocalizationString({
+	readable = "Sells the Tier 0.5 pieces of your class for gold after you have completed the quests...",
+	constant = "SELLS_THE_TIER_0_5_PIECES_OF_YOUR_CLASS_FOR_GOLD_AFTER_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Sells the Tier 0.5 pieces of your class for gold after you have completed the quests for them.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "完成相应任务后，该商人会以金币出售你所在职业的 T0.5 套装部件。",
+		-- TODO: tw = "",
+	},
+});
+
 -- The Tier 0.5 pieces which Deliana and Mokvar sell for gold. The merchant window only lists those of the player's class.
 local TIER_ZERO_POINT_FIVE_VENDOR_ITEMS = {
 	227017,	-- Bands of The Five Thunders
@@ -2026,7 +2046,7 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 				MAP.BLACKROCK_MOUNTAIN,
 				MAP.BLACKROCK_SPIRE,
 			},
-			description = "Bodley is standing right outside the entrance to Blackrock Spire.",
+			description = [[~L.BODLEY_IS_STANDING_RIGHT_OUTSIDE_THE_ENTRANCE_TO_DESCRIPTION]],
 			cost = { { "i", 22115, 1 } },	-- Extra-Dimensional Ghost Revealer
 			lvl = 58,
 		},
@@ -2450,7 +2470,7 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 				}),
 				{
 					itemID = 21986,	-- Banner of Provocation
-					description = "Long after Classic is over, you can use this item to summon Unobtainable bosses and earn quite a bit of gold doing so for Transmog and other purposes. Save this item forever.",
+					description = [[~L.LONG_AFTER_CLASSIC_IS_OVER_YOU_CAN_USE_DESCRIPTION]],
 				},
 			},
 		}),
@@ -2765,7 +2785,7 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 	}),
 	n(VENDORS, {
 		n(230319, {	-- Deliana
-			description = "Sells the Tier 0.5 pieces of your class for gold after you have completed the quests for them.",
+			description = SELLS_THE_TIER_0_5_PIECES_OF_YOUR_CLASS_FOR_GOLD_AFTER_DESCRIPTION,
 			coord = { 43.5, 52.5, MAP.IRONFORGE },
 			timeline = { TIMELINE.ADDED_1_60_1 },
 			races = ALLIANCE_ONLY,
@@ -2773,7 +2793,7 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 			sym = {{ "select", "itemID", unpack(TIER_ZERO_POINT_FIVE_VENDOR_ITEMS) }},
 		}),
 		n(230317, {	-- Mokvar
-			description = "Sells the Tier 0.5 pieces of your class for gold after you have completed the quests for them.",
+			description = SELLS_THE_TIER_0_5_PIECES_OF_YOUR_CLASS_FOR_GOLD_AFTER_DESCRIPTION,
 			coord = { 35.0, 38.0, MAP.ORGRIMMAR },
 			timeline = { TIMELINE.ADDED_1_60_1 },
 			races = HORDE_ONLY,

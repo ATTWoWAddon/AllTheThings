@@ -3,6 +3,63 @@
 -----------------------------------------------------
 
 ------ Encounter Constants ------
+
+-- Descriptions used by this file.
+local THIS_IS_AN_EVENT_TRIGGERED_DUNGEON_WITH_THE_DESCRIPTION = createLocalizationString({
+	readable = "This is an event-triggered dungeon with the following steps: 1. Talk to Erozion at the...",
+	constant = "THIS_IS_AN_EVENT_TRIGGERED_DUNGEON_WITH_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This is an event-triggered dungeon with the following steps:\n\n1. Talk to Erozion at the beginning of the dungeon to obtain a Pack of Incendiary Bombs.\n\n2. Traverse to the internment camps in Durnholde Keep and interact with a barrel in each building to start a fire and summon the first boss Lieutenant Drake.\n\n3. Find Thrall in the basement of the keep and follow him for the remainder of the dungeon.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "这是一个由事件触发的副本，流程如下：\n\n1. 在副本入口与埃罗西安对话，获取一包燃烧弹。\n\n2. 前往敦霍尔德城堡的收容营，与每栋建筑中的木桶互动以纵火，并召唤第一个首领德拉克中尉。\n\n3. 在城堡地下室找到萨尔，并在副本剩余流程中跟随他。",
+		-- TODO: tw = "",
+	},
+});
+local CAN_BE_FOUND_INSIDE_SOUTHSHORE_TAVERN_DESCRIPTION = createLocalizationString({
+	readable = "Can be found inside Southshore tavern.",
+	constant = "CAN_BE_FOUND_INSIDE_SOUTHSHORE_TAVERN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Can be found inside Southshore tavern.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "可在南海镇旅店中找到。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_IS_A_NEUTRAL_ELITE_CREATURE_THAT_WANDERS_DESCRIPTION = createLocalizationString({
+	readable = "This is a neutral Elite Creature that wanders the road.",
+	constant = "THIS_IS_A_NEUTRAL_ELITE_CREATURE_THAT_WANDERS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This is a neutral Elite Creature that wanders the road.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "这是沿道路游荡的中立精英生物。",
+		-- TODO: tw = "",
+	},
+});
+
 local DRAKE = 538;
 local SKARLOC = 539;
 local EPOCH_HUNTER = 540;
@@ -27,7 +84,7 @@ local THOMAS_YANCE_GROUPS = {
 root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, {
 	inst(251, {	-- Old Hillsbrad Foothills
 		lore = "Old Hillsbrad Foothills is one of the timeways accessible in the Caverns of Time. The setting is seven years before WoW's present, to when the future Warchief Thrall was a slave of Aedelas Blackmoore, master of Durnholde Keep. The questing involves helping Thrall escape. The instance area in question spans from Southshore (where familiar personalities of WoW present can be found) to Tarren Mill.",
-		description = "This is an event-triggered dungeon with the following steps:\n\n1. Talk to Erozion at the beginning of the dungeon to obtain a Pack of Incendiary Bombs.\n\n2. Traverse to the internment camps in Durnholde Keep and interact with a barrel in each building to start a fire and summon the first boss Lieutenant Drake.\n\n3. Find Thrall in the basement of the keep and follow him for the remainder of the dungeon.",
+		description = THIS_IS_AN_EVENT_TRIGGERED_DUNGEON_WITH_THE_DESCRIPTION,
 		-- #if BEFORE MOP
 		zoneTextAreaID = 2367,	-- Old Hillsbrad Foothills
 		-- #endif
@@ -152,7 +209,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, 
 					i(22539),	-- Formula: Enchant Shield - Intellect (RECIPE!)
 				}),
 				n(20377, {	-- Barkeep Kelly <Bartender>
-					description = "Can be found inside Southshore tavern.",
+					description = CAN_BE_FOUND_INSIDE_SOUTHSHORE_TAVERN_DESCRIPTION,
 					groups = {
 						i(19222),	-- Cheap Beer
 						i(4600),	-- Cherry Grog
@@ -163,7 +220,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, 
 					},
 				}),
 				n(20378, {	-- Chef Jessen <Speciality Meat & Slop>
-					description = "Can be found inside Southshore tavern.",
+					description = CAN_BE_FOUND_INSIDE_SOUTHSHORE_TAVERN_DESCRIPTION,
 					groups = {
 						i(29412),	-- Jessen's Special Slop
 					},
@@ -186,7 +243,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, 
 					i(30458),	-- Stromgarde Muenster
 				}),
 				n(28132, {	-- Don Carlos
-					description = "This is a neutral Elite Creature that wanders the road.",
+					description = THIS_IS_A_NEUTRAL_ELITE_CREATURE_THAT_WANDERS_DESCRIPTION,
 					timeline = { ADDED_2_4_3 },
 					groups = { i(38329) },	-- Don Carlos' Hat
 				}),
@@ -252,7 +309,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, 
 					i(30590),	-- Enduring Chrysoprase
 				}),
 				n(28132, {	-- Don Carlos
-					description = "This is a neutral Elite Creature that wanders the road.",
+					description = THIS_IS_A_NEUTRAL_ELITE_CREATURE_THAT_WANDERS_DESCRIPTION,
 					timeline = { ADDED_2_4_3 },
 					groups = {
 						applyclassicphase(LEGION_PHASE_ONE, i(134019, { timeline = { ADDED_7_0_3 } })),	-- Don Carlos' Famous Hat (TOY!)
@@ -284,7 +341,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, 
 					i(30458),	-- Stromgarde Muenster
 				}),
 				n(28132, {	-- Don Carlos
-					description = "This is a neutral Elite Creature that wanders the road.",
+					description = THIS_IS_A_NEUTRAL_ELITE_CREATURE_THAT_WANDERS_DESCRIPTION,
 					timeline = { ADDED_2_4_3 },
 					groups = { i(38329) },	-- Don Carlos' Hat
 				}),
@@ -321,7 +378,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, 
 			}),
 			Difficulty(DIFFICULTY.DUNGEON.HEROIC, {
 				-- #if BEFORE 4.2.0
-				description = "You need to have a key to the instance in order to access this mode.",
+				description = [[~L.YOU_NEED_TO_HAVE_A_KEY_TO_THE_DESCRIPTION]],
 				attunement = {
 					-- #if CLASSIC_ANNIVERSARY
 					{ "i", 265849 },	-- Communal Key of Time
@@ -343,7 +400,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, 
 					i(30590),	-- Enduring Chrysoprase
 				}),
 				n(28132, {	-- Don Carlos
-					description = "This is a neutral Elite Creature that wanders the road.",
+					description = THIS_IS_A_NEUTRAL_ELITE_CREATURE_THAT_WANDERS_DESCRIPTION,
 					timeline = { ADDED_2_4_3 },
 					groups = {
 						applyclassicphase(LEGION_PHASE_ONE, i(134019, { timeline = { ADDED_7_0_3 } })),	-- Don Carlos' Famous Hat (TOY!)

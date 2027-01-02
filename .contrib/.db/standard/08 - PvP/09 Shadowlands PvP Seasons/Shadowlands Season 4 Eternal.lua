@@ -420,7 +420,7 @@ root(ROOTS.PVP, pvp(expansion(EXPANSION.SL, {
 					},
 				}),
 				n(CLASSES, {
-					description = "Can only be obtained from the Great Vault/Creation Catalyst. The Appearances are gained at 1800 rating.",
+					description = [[~L.CAN_ONLY_BE_OBTAINED_FROM_THE_GREAT_VAULT_DESCRIPTION]],
 					timeline = { ADDED_9_2_0, REMOVED_9_2_5 },
 					groups = bubbleDownFiltered({
 						bonusID = 7897,
@@ -564,7 +564,7 @@ root(ROOTS.PVP, pvp(expansion(EXPANSION.SL, {
 				timeline = { ADDED_9_2_5, REMOVED_10_0_0 },
 				groups = {
 					n(CLASSES,{
-						description = "Can only be obtained from the Great Vault/Creation Catalyst. The Appearances are gained at 1800 rating.",
+						description = [[~L.CAN_ONLY_BE_OBTAINED_FROM_THE_GREAT_VAULT_DESCRIPTION]],
 						groups = {
 							cl(DEATHKNIGHT, {
 								i(188864),	-- Carapace of the First Eidolon

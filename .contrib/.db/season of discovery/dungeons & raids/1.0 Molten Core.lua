@@ -2,6 +2,62 @@
 --  D U N G E O N S  &  R A I D S  M O D U L E    --
 -----------------------------------------------------
 
+-- Descriptions used by this file.
+local SPEAK_TO_THE_DUKE_TO_TURN_UP_THE_DESCRIPTION = createLocalizationString({
+	readable = "Speak to the Duke to Turn Up The Heat! (Or let your raid leader do that instead...) Als...",
+	constant = "SPEAK_TO_THE_DUKE_TO_TURN_UP_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Speak to the Duke to Turn Up The Heat! (Or let your raid leader do that instead...)\n\nAlso sells 'Core Forged' versions of the Tier 2 gear.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "与公爵交谈以“加大火力”！（或者让你的团队领袖代劳……）\n\n他还会出售第2阶装备的“熔火锻造”版本。",
+		-- TODO: tw = "",
+	},
+});
+local ONLY_AVAILABLE_ON_MOLTEN_HEAT_DIFFICULTY_CAN_DROP_DESCRIPTION = createLocalizationString({
+	readable = "Only available on Molten Heat difficulty. Can drop loot from any other Molten Core boss...",
+	constant = "ONLY_AVAILABLE_ON_MOLTEN_HEAT_DIFFICULTY_CAN_DROP_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Only available on Molten Heat difficulty.\n\nCan drop loot from any other Molten Core boss. It has no unique drops of its own.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "仅在“熔火高温”难度下可用。\n\n它可以掉落熔火之心其他任何首领的战利品。它本身没有专属掉落。",
+		-- TODO: tw = "",
+	},
+});
+local YOU_CAN_OPT_INTO_HEAT_LEVEL_BY_SPEAKING_DESCRIPTION = createLocalizationString({
+	readable = "You can opt into Heat Level 3 by speaking to Duke Hydraxis. Doing so will drop 'Molten'...",
+	constant = "YOU_CAN_OPT_INTO_HEAT_LEVEL_BY_SPEAKING_DESCRIPTION",
+	export = true,
+	text = {
+		en = "You can opt into Heat Level 3 by speaking to Duke Hydraxis. Doing so will drop 'Molten' variants of the weapons that have a neat molten appearance despite providing no difference in quality. (Cosmetic only!)",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "你可以通过与海达克西斯公爵交谈来选择进入3级高温。这样做会掉落武器的“熔火”变体，它们拥有炫酷的熔岩外观，但品质没有任何差异。（仅外观！）",
+		-- TODO: tw = "",
+	},
+});
+
 local TOKENS = {
 	INCANDESCENT = {	-- Priest, Mage, Warlock
 		HELM = 227532,	-- Incandescent Hood
@@ -132,7 +188,7 @@ instanceroot(741, {	-- Molten Core
 				lvl = 60,
 			}),
 			q(7487, {	-- Attunement to the Core [Old]
-				description = "Complete this quest to be able to quickly teleport to Molten Core by simply talking to Lothos.",
+				description = [[~L.COMPLETE_THIS_QUEST_TO_BE_ABLE_TO_QUICKLY_DESCRIPTION]],
 				qg = 14387,	-- Lothos Riftwaker
 				coord = { 54.2, 83.3, BLACKROCK_MOUNTAIN },
 				timeline = { ADDED_1_1_0, REMOVED_1_3_0 },
@@ -148,8 +204,7 @@ instanceroot(741, {	-- Molten Core
 				},
 			}),
 			q(7848, {	-- Attunement to the Core
-				description =
-					"Complete this quest to be able to quickly teleport to Molten Core by simply talking to Lothos.",
+				description = [[~L.COMPLETE_THIS_QUEST_TO_BE_ABLE_TO_QUICKLY_DESCRIPTION]],
 				qg = 14387,	-- Lothos Riftwaker
 				coord = { 54.2, 83.3, BLACKROCK_MOUNTAIN_LEVEL3 },
 				timeline = { ADDED_1_3_0 },
@@ -242,7 +297,7 @@ instanceroot(741, {	-- Molten Core
 				},
 			}),
 			q(7632, {	-- The Ancient Leaf
-				description = "To find Vartrus go to the Irontree Woods in Felwood, there is an island in the middle of the green sludge with a little hill on it, go up the hill and Vartrus will appear to you.",
+				description = [[~L.TO_FIND_VARTRUS_GO_TO_THE_IRONTREE_WOODS_DESCRIPTION]],
 				qg = 14524,	-- Vartrus the Ancient
 				coord = { 47.0, 24.48, FELWOOD },
 				cost = { { "i", 18703, 1 } },	-- Ancient Petrified Leaf
@@ -272,19 +327,19 @@ instanceroot(741, {	-- Molten Core
 		}),
 		n(REWARDS, {
 			i(17333, {	-- Aqual Quintessence
-				description = "Return to the Duke at Honored reputation after completing the Hands of the Enemy quest to receive this item from a dialog option.",
+				description = [[~L.RETURN_TO_THE_DUKE_AT_HONORED_REPUTATION_AFTER_DESCRIPTION]],
 				sourceQuest = 6824,	-- Hands of the Enemy
 				minReputation = { FACTION_HYDRAXIAN_WATERLORDS, HONORED },
 			}),
 			applyclassicphase(PHASE_THREE, i(22754, {	-- Eternal Quintessence
-				description = "Return to the Duke at Revered reputation to be given a version of your Quintessence that can be used more than once.",
+				description = [[~L.RETURN_TO_THE_DUKE_AT_REVERED_REPUTATION_TO_DESCRIPTION]],
 				sourceQuest = 6824,	-- Hands of the Enemy
 				minReputation = { FACTION_HYDRAXIAN_WATERLORDS, REVERED },
 			})),
 		}),
 		n(ZONE_DROPS, {
 			applyclassicphase(PHASE_FIVE, i(20951, {	-- Narain's Scrying Goggles
-				description = "For this to drop, you must be on the Scrying Goggles? No Problem! quest.",
+				description = [[~L.FOR_THIS_TO_DROP_YOU_MUST_BE_ON_DESCRIPTION]],
 			})),
 			i(17010),	-- Fiery Core
 			i(17011),	-- Lava Core
@@ -323,8 +378,7 @@ instanceroot(741, {	-- Molten Core
 		-- In Season of Discovery, this version of the instance has been deprecated and removed in favor of the raid.
 		d(DIFFICULTY.LEGACY_RAID.PLAYER40, bubbleDownTimelineEventSelf(REMOVED_1_15_1, {
 		n(ZONE_DROPS, sharedData({
-			description =
-				nil,
+				description = nil,
 		}, {
 			i(16802),	-- Arcanist Belt (Mage)
 			i(16799),	-- Arcanist Bindings (Mage)
@@ -498,7 +552,7 @@ instanceroot(741, {	-- Molten Core
 			groups = {
 				i(17074),	-- Shadowstrike
 				i(17223, {	-- Thunderstrike
-					description = "Use Shadowstrike to create this item.",
+					description = [[~L.USE_SHADOWSTRIKE_TO_CREATE_THIS_ITEM_DESCRIPTION]],
 					provider = { "i", 17074 },	-- Shadowstrike
 				}),
 				i(18878),	-- Sorcerous Dagger
@@ -568,7 +622,7 @@ instanceroot(741, {	-- Molten Core
 					timeline = { REMOVED_1_15_3 },
 				}),
 				i(19017, {	-- Essence of the Firelord
-					description = "For this to drop, you must be on the 'Thunderaan the Windseeker' quest.",
+					description = [[~L.FOR_THIS_TO_DROP_YOU_MUST_BE_ON_39DF1_DESCRIPTION]],
 					classes = SWORD_CLASSES,
 					b = 1,
 				}),
@@ -621,7 +675,7 @@ instanceroot(741, {	-- Molten Core
 				}),
 				n(227819, {	-- Duke Hydraxis
 					provider = { "n", 231178 },	-- Duke Hydraxis
-					description = "Speak to the Duke to Turn Up The Heat! (Or let your raid leader do that instead...)\n\nAlso sells 'Core Forged' versions of the Tier 2 gear.",
+					description = SPEAK_TO_THE_DUKE_TO_TURN_UP_THE_DESCRIPTION,
 					groups = {
 						cl(DRUID, {
 							-- DPS (Agility)
@@ -1259,7 +1313,7 @@ instanceroot(741, {	-- Molten Core
 					i(228128),	-- Hammer of The Black Anvil
 					i(228272),	-- Shadowstrike
 					i(228273, {	-- Thunderstrike
-						description = "Use Shadowstrike to create this item.",
+						description = [[~L.USE_SHADOWSTRIKE_TO_CREATE_THIS_ITEM_DESCRIPTION]],
 						provider = { "i", 228272 },	-- Shadowstrike
 					}),
 					i(228263),	-- Sorcerous Dagger
@@ -1325,7 +1379,7 @@ instanceroot(741, {	-- Molten Core
 							lvl = 60,
 						}),
 						i(18646, {	-- The Eye of Divinity
-							description = "Reagent for the Splinter of Nordrassil. Used by Priests to create Benediction and Anathema.",
+							description = [[~L.REAGENT_FOR_THE_SPLINTER_OF_NORDRASSIL_USED_BY_DESCRIPTION]],
 							classes = { PRIEST },
 						}),
 						i(17203),	-- Sulfuron Ingot
@@ -1411,10 +1465,10 @@ instanceroot(741, {	-- Molten Core
 					i(228297),	-- Shard of the Flame
 				}),
 				n(227939, {	-- The Molten Core
-					description = "Only available on Molten Heat difficulty.\n\nCan drop loot from any other Molten Core boss. It has no unique drops of its own.",
+					description = ONLY_AVAILABLE_ON_MOLTEN_HEAT_DIFFICULTY_CAN_DROP_DESCRIPTION,
 				}),
 				spell(458843, {	-- Molten Heat [Heat Level 3]
-					description = "You can opt into Heat Level 3 by speaking to Duke Hydraxis. Doing so will drop 'Molten' variants of the weapons that have a neat molten appearance despite providing no difference in quality. (Cosmetic only!)",
+					description = YOU_CAN_OPT_INTO_HEAT_LEVEL_BY_SPEAKING_DESCRIPTION,
 					groups = {
 						i(228462, {	-- Aurastone Hammer [Molten]
 							cr = 228432,	-- Garr
@@ -1500,7 +1554,7 @@ instanceroot(741, {	-- Molten Core
 							cr = 228430,	-- Magmadar
 						}),
 						i(229381, {	-- Thunderstrike [Molten]
-							description = "Use Shadowstrike to create this item.",
+							description = [[~L.USE_SHADOWSTRIKE_TO_CREATE_THIS_ITEM_DESCRIPTION]],
 							provider = { "i", 229380 },	-- Shadowstrike [Molten]
 						}),
 					},

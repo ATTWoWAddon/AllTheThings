@@ -2,6 +2,98 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local YOU_CAN_ONLY_GET_THE_CACHE_ONCE_A_DESCRIPTION = createLocalizationString({
+	readable = "You can only get the cache once a week, but you can continue to participate in the even...",
+	constant = "YOU_CAN_ONLY_GET_THE_CACHE_ONCE_A_DESCRIPTION",
+	export = true,
+	text = {
+		en = "You can only get the cache once a week, but you can continue to participate in the events for achievement credit individual boss loot.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "宝箱每周只能拾取一次，但你可以继续参与事件，以获取成就进度以及各个首领的单独战利品。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_TORMENTOR_CAN_SOMETIMES_SPAWN_INSTEAD_OF_ANOTHER_DESCRIPTION = createLocalizationString({
+	readable = "This tormentor can sometimes spawn instead of another tormentor ( which are on the achi...",
+	constant = "THIS_TORMENTOR_CAN_SOMETIMES_SPAWN_INSTEAD_OF_ANOTHER_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This tormentor can sometimes spawn instead of another tormentor ( which are on the achievement ). Shares loot table with Malleus Grakizz",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "这个折磨者有时会替代另一个折磨者刷新（后者属于成就要求）。它与马勒斯·格拉基兹共享掉落列表。",
+		-- TODO: tw = "",
+	},
+});
+local THE_WEEKLY_LOCKOUT_PERTAINS_ONLY_TO_EPIC_GEAR_DESCRIPTION = createLocalizationString({
+	readable = "The Weekly lockout pertains only to Epic Gear Loot, Rare Gear loot can be farmed regard...",
+	constant = "THE_WEEKLY_LOCKOUT_PERTAINS_ONLY_TO_EPIC_GEAR_DESCRIPTION",
+	export = true,
+	text = {
+		en = "The Weekly lockout pertains only to Epic Gear Loot, Rare Gear loot can be farmed regardless.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "每周锁定仅针对史诗品质的装备战利品，精良品质的装备战利品不受此限制，可以随意刷取。",
+		-- TODO: tw = "",
+	},
+});
+local A_POSSIBLE_BOSS_FOR_THE_WRATH_OF_THE_DESCRIPTION = createLocalizationString({
+	readable = "A possible boss for the 'Wrath of the Jailer' event.",
+	constant = "A_POSSIBLE_BOSS_FOR_THE_WRATH_OF_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "A possible boss for the 'Wrath of the Jailer' event.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "可能是“典狱长之怒”事件的首领之一。",
+		-- TODO: tw = "",
+	},
+});
+local WHAT_CONTROLS_THE_AVAILABILITY_OF_PARTS_IS_CURRENTLY_DESCRIPTION = createLocalizationString({
+	readable = "What controls the availability of parts is currently unknown. They appear to spawn in P...",
+	constant = "WHAT_CONTROLS_THE_AVAILABILITY_OF_PARTS_IS_CURRENTLY_DESCRIPTION",
+	export = true,
+	text = {
+		en = "What controls the availability of parts is currently unknown. They appear to spawn in Perdition Hold and the surrounding area, next to dead Prime Guards. If you cannot find parts at any of the provided coordinates, try using |cFFFFFFFF/tar Prime Guard|r.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "目前尚不清楚是什么决定了这些部件的出现。它们似乎会在破灭堡及周边区域、死去的精锐守卫旁边刷新。如果在所有提供的坐标处都找不到部件，请尝试使用|cFFFFFFFF/tar Prime Guard|r。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(SHADOWLANDS, THE_MAW, {
 	timeline = { ADDED_9_0_2_LAUNCH },
 	groups = {
@@ -47,7 +139,7 @@ maproot(SHADOWLANDS, THE_MAW, {
 				}),
 			}),
 			header(HEADERS.Quest, 64305, {	-- The Tormentors of Torghast
-				description = "You can only get the cache once a week, but you can continue to participate in the events for achievement credit individual boss loot.",
+				description = YOU_CAN_ONLY_GET_THE_CACHE_ONCE_A_DESCRIPTION,
 				icon = 3257863,
 				questID = 63854,
 				timeline = { ADDED_9_1_0 },
@@ -157,7 +249,7 @@ maproot(SHADOWLANDS, THE_MAW, {
 						},
 					}),
 					n(177370, {	-- Grievous Soul Crusher
-						description = "This tormentor can sometimes spawn instead of another tormentor ( which are on the achievement ). Shares loot table with Malleus Grakizz",
+						description = THIS_TORMENTOR_CAN_SOMETIMES_SPAWN_INSTEAD_OF_ANOTHER_DESCRIPTION,
 						-- repeatable = true,
 						groups = {
 							i(186218),	-- Fire-Tempered Armor Cinch
@@ -264,7 +356,7 @@ maproot(SHADOWLANDS, THE_MAW, {
 			}),
 			header(HEADERS.Spell, 347208, {
 				icon = 3257863,
-				description = "The Weekly lockout pertains only to Epic Gear Loot, Rare Gear loot can be farmed regardless.",
+				description = THE_WEEKLY_LOCKOUT_PERTAINS_ONLY_TO_EPIC_GEAR_DESCRIPTION,
 				questID = 63414,
 				isWeekly = true,
 				groups = {
@@ -289,7 +381,7 @@ maproot(SHADOWLANDS, THE_MAW, {
 						},
 					}),
 					n(175846, {	-- Dathlane the Herald <Torghast Executioner>
-						description = "A possible boss for the 'Wrath of the Jailer' event.",
+						description = A_POSSIBLE_BOSS_FOR_THE_WRATH_OF_THE_DESCRIPTION,
 						questID = 64126,
 						isWeekly = true,
 						groups = {
@@ -298,7 +390,7 @@ maproot(SHADOWLANDS, THE_MAW, {
 						},
 					}),
 					n(175877, {	-- Lumisende <Torghast Executioner>
-						description = "A possible boss for the 'Wrath of the Jailer' event.",
+						description = A_POSSIBLE_BOSS_FOR_THE_WRATH_OF_THE_DESCRIPTION,
 						questID = 64125,
 						isWeekly = true,
 						groups = {
@@ -307,7 +399,7 @@ maproot(SHADOWLANDS, THE_MAW, {
 						},
 					}),
 					n(175881, {	-- Naelcrotix <Torghast Executioner>
-						description = "A possible boss for the 'Wrath of the Jailer' event.",
+						description = A_POSSIBLE_BOSS_FOR_THE_WRATH_OF_THE_DESCRIPTION,
 						questID = 64124,
 						isWeekly = true,
 						groups = {
@@ -316,7 +408,7 @@ maproot(SHADOWLANDS, THE_MAW, {
 						},
 					}),
 					n(176173, {	-- Zograthos <Torghast Executioner>
-						description = "A possible boss for the 'Wrath of the Jailer' event.",
+						description = A_POSSIBLE_BOSS_FOR_THE_WRATH_OF_THE_DESCRIPTION,
 						questID = 64123,
 						isWeekly = true,
 						groups = {
@@ -327,7 +419,7 @@ maproot(SHADOWLANDS, THE_MAW, {
 				},
 			}),
 			i(186188, {	-- Lil' Abom (PET!)
-				description = "What controls the availability of parts is currently unknown. They appear to spawn in Perdition Hold and the surrounding area, next to dead Prime Guards. If you cannot find parts at any of the provided coordinates, try using |cFFFFFFFF/tar Prime Guard|r.",
+				description = WHAT_CONTROLS_THE_AVAILABILITY_OF_PARTS_IS_CURRENTLY_DESCRIPTION,
 				timeline = { ADDED_9_1_0 },
 				cost = {
 					{ "i", 186183, 1 },	-- Lil' Abom Head

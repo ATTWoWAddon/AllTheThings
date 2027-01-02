@@ -2,6 +2,62 @@
 --      E X P A N S I O N   F E A T U R E S    M O D U L E       --
 -------------------------------------------------------------------
 
+-- Descriptions used by this file.
+local THESE_ITEMS_ARE_STILL_OBTAINABLE_BY_CONVERTING_DRAGONFLIGHT_DESCRIPTION = createLocalizationString({
+	readable = "These items are still obtainable by converting Dragonflight Mythic Dungeon items in the...",
+	constant = "THESE_ITEMS_ARE_STILL_OBTAINABLE_BY_CONVERTING_DRAGONFLIGHT_DESCRIPTION",
+	export = true,
+	text = {
+		en = "These items are still obtainable by converting Dragonflight Mythic Dungeon items in the Catalyst",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "这些物品仍可通过在催化剂中转化巨龙时代史诗地下城物品获得。",
+		-- TODO: tw = "",
+	},
+});
+local THESE_ITEMS_ARE_OBTAINED_BY_UPGRADING_YOUR_CATALYST_DESCRIPTION = createLocalizationString({
+	readable = "These items are obtained by upgrading your Catalyst PvP Gear to 9/9 upgrades. |CFFFF000...",
+	constant = "THESE_ITEMS_ARE_OBTAINED_BY_UPGRADING_YOUR_CATALYST_DESCRIPTION",
+	export = true,
+	text = {
+		en = "These items are obtained by upgrading your Catalyst PvP Gear to 9/9 upgrades.\n|CFFFF0000Requires 2400 rating in any PvP Bracket.|r",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "这些物品通过将催化剂生成的玩家对战装备升级至9/9级获得。\n|CFFFF0000需要在任一玩家对战组别中达到2400评分。|r",
+		-- TODO: tw = "",
+	},
+});
+local THESE_ITEMS_ARE_OBTAINED_BY_CATALYSING_A_PVP_DESCRIPTION = createLocalizationString({
+	readable = "These items are obtained by catalysing a PVP from the Great Vault after reaching 2400 i...",
+	constant = "THESE_ITEMS_ARE_OBTAINED_BY_CATALYSING_A_PVP_DESCRIPTION",
+	export = true,
+	text = {
+		en = "These items are obtained by catalysing a PVP from the Great Vault after reaching 2400 in any bracket.\n|CFFFF0000Requires 2400 rating in any PvP Bracket.|r",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "这些物品通过在任一玩家对战组别达到2400评分后，催化转化一件来自宏伟宝库的玩家对战装备获得。\n|CFFFF0000需要在任一玩家对战组别中达到2400评分。|r",
+		-- TODO: tw = "",
+	},
+});
+
 local VAULT_OF_THE_INCARNATES = 2390;
 local ABERRUS_THE_SHADOWED_CRUCIBLE = 2403;
 local ADMIRDRASSIL_THE_DREAMS_HOPE = 2502;
@@ -17,7 +73,7 @@ end
 
 root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 	o(382621, {	-- Revival Catalyst Console
-		description = "Help us gather information of what is/isn't available via doing reports in ATT Discord. Especially the alternative sets and if the PvP transmog is available somewhere else.",
+		description = [[~L.HELP_US_GATHER_INFORMATION_OF_WHAT_IS_ISNT_DESCRIPTION]],
 		coord = { 60.6, 53.8, THALDRASZUS },
 		modelScale = 4,
 		sourceQuests = { 72360 },	-- Reviving the Machine
@@ -2607,7 +2663,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 					-- #else
 					-- Blizzard forgot to remove season 4 from dungeons, so all of these are possible to gain from Mythic difficulty
 					d(DIFFICULTY.RAID.NORMAL, {
-						description = "These items are still obtainable by converting Dragonflight Mythic Dungeon items in the Catalyst",
+						description = THESE_ITEMS_ARE_STILL_OBTAINABLE_BY_CONVERTING_DRAGONFLIGHT_DESCRIPTION,
 						groups = bubbleDown({ modID = 3 }, {
 							cl(DEATHKNIGHT, {
 								-- "Tier Slots"
@@ -3296,7 +3352,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 						}),
 					})),
 					n(PVP_ELITE, bubbleDown({ bonusID = 7532 }, {	-- "Tier Slots"
-						description = "These items are obtained by upgrading your Catalyst PvP Gear to 9/9 upgrades.\n|CFFFF0000Requires 2400 rating in any PvP Bracket.|r",
+						description = THESE_ITEMS_ARE_OBTAINED_BY_UPGRADING_YOUR_CATALYST_DESCRIPTION,
 						groups = {
 							cl(DEATHKNIGHT, {
 								i(202461),	-- Lingering Phantom's Dreadhorns
@@ -3392,7 +3448,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 						},
 					})),
 					n(PVP_ELITE, bubbleDown({ bonusID = 7532 }, {	-- "Off Slots"
-						description = "These items are obtained by upgrading your Catalyst PvP Gear to 9/9 upgrades.\n|CFFFF0000Requires 2400 rating in any PvP Bracket.|r",
+						description = THESE_ITEMS_ARE_OBTAINED_BY_UPGRADING_YOUR_CATALYST_DESCRIPTION,
 						groups = {
 							cl(DEATHKNIGHT, {
 								i(202458),	-- Lingering Phantom's Deathlink
@@ -3653,7 +3709,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 						}),
 					})),
 					n(PVP_ELITE, bubbleDown({ bonusID = 7532 }, {	-- "Tier Slots"
-						description = "These items are obtained by upgrading your Catalyst PvP Gear to 9/9 upgrades.\n|CFFFF0000Requires 2400 rating in any PvP Bracket.|r",
+						description = THESE_ITEMS_ARE_OBTAINED_BY_UPGRADING_YOUR_CATALYST_DESCRIPTION,
 						groups = {
 							cl(DEATHKNIGHT, {
 								i(207203),	-- Casket of the Risen Nightmare
@@ -3749,7 +3805,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 						},
 					})),
 					n(PVP_ELITE, bubbleDown({ bonusID = 7532 }, {	-- "Off Slots"
-						description = "These items are obtained by upgrading your Catalyst PvP Gear to 9/9 upgrades.\n|CFFFF0000Requires 2400 rating in any PvP Bracket.|r",
+						description = THESE_ITEMS_ARE_OBTAINED_BY_UPGRADING_YOUR_CATALYST_DESCRIPTION,
 						groups = {
 							cl(DEATHKNIGHT, {
 								i(207202),	-- Graveboots of the Risen Nightmare
@@ -4012,7 +4068,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 						}),
 					}),
 					n(PVP_ELITE, bubbleDown({ bonusID = 7532 }, {	-- "Tier Slots"
-						description = "These items are obtained by catalysing a PVP from the Great Vault after reaching 2400 in any bracket.\n|CFFFF0000Requires 2400 rating in any PvP Bracket.|r",
+						description = THESE_ITEMS_ARE_OBTAINED_BY_CATALYSING_A_PVP_DESCRIPTION,
 						groups = {
 							cl(DEATHKNIGHT, {
 								i(217221),	-- Casket of the Risen Nightmare
@@ -4108,7 +4164,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 						},
 					})),
 					n(PVP_ELITE, bubbleDown({ bonusID = 7532 }, {	-- "Off Slots"
-						description = "These items are obtained by catalysing a PVP from the Great Vault after reaching 2400 in any bracket.\n|CFFFF0000Requires 2400 rating in any PvP Bracket.|r",
+						description = THESE_ITEMS_ARE_OBTAINED_BY_CATALYSING_A_PVP_DESCRIPTION,
 						groups = {
 							cl(DEATHKNIGHT, {
 								i(207202),	-- Graveboots of the Risen Nightmare

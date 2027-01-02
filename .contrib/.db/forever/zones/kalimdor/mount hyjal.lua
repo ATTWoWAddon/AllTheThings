@@ -2,6 +2,152 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local CLICK_THE_CROW_EFFIGY_HERE_TO_SUMMON_JEREMAN_DESCRIPTION = createLocalizationString({
+	readable = "Click the Crow Effigy here to summon Jereman.",
+	constant = "CLICK_THE_CROW_EFFIGY_HERE_TO_SUMMON_JEREMAN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Click the Crow Effigy here to summon Jereman.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在此处点击乌鸦雕像以召唤杰瑞曼。",
+		-- TODO: tw = "",
+	},
+});
+local USE_THE_TENDER_NIGHTSABER_HAUNCH_HERE_TO_SUMMON_DESCRIPTION = createLocalizationString({
+	readable = "Use the Tender Nightsaber Haunch here to summon Ghansurok.",
+	constant = "USE_THE_TENDER_NIGHTSABER_HAUNCH_HERE_TO_SUMMON_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Use the Tender Nightsaber Haunch here to summon Ghansurok.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在此处使用嫩夜刃豹腿肉以召唤甘苏洛克。",
+		-- TODO: tw = "",
+	},
+});
+local TARGET_A_WILD_CHICKEN_IN_ELDERWILD_AND_SPAM_DESCRIPTION = createLocalizationString({
+	readable = "Target a Wild Chicken in Elderwild and spam /chicken at it until it turns friendly and...",
+	constant = "TARGET_A_WILD_CHICKEN_IN_ELDERWILD_AND_SPAM_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Target a Wild Chicken in Elderwild and spam |cFFFFD700/chicken|r at it until it turns friendly and offers this quest. Pick the berries from the bush by the tree, then |cFFFFD700/cheer|r at the chicken before handing them over, or you won't get the egg. If you forget, you can do the quest again.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "选中长者荒野中的一只野生鸡，不断对它输入 |cFFFFD700/chicken|r，直到它变为友方并提供此任务。从树旁的灌木丛中摘取浆果，然后在把浆果交给它之前对这只鸡输入 |cFFFFD700/cheer|r，否则你拿不到鸡蛋。如果忘了，你可以重新做这个任务。",
+		-- TODO: tw = "",
+	},
+});
+local USE_THE_EYE_OF_ENDLESS_INFLUENCE_ON_BETHRAZEL_DESCRIPTION = createLocalizationString({
+	readable = "Use the Eye of Endless Influence on Bethra'zel to weaken him (he becomes Bethra'zel the...",
+	constant = "USE_THE_EYE_OF_ENDLESS_INFLUENCE_ON_BETHRAZEL_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Use the Eye of Endless Influence on Bethra'zel to weaken him (he becomes Bethra'zel the Feeble) so he can be killed.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "对贝斯拉泽尔使用无尽影响之眼来削弱他（他会变成虚弱的贝斯拉泽尔），这样就能击杀他了。",
+		-- TODO: tw = "",
+	},
+});
+local USE_THE_EYE_OF_ENDLESS_INFLUENCE_ON_MAZZOGORE_DESCRIPTION = createLocalizationString({
+	readable = "Use the Eye of Endless Influence on Mazzogore to weaken him (he becomes Mazzogore the W...",
+	constant = "USE_THE_EYE_OF_ENDLESS_INFLUENCE_ON_MAZZOGORE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Use the Eye of Endless Influence on Mazzogore to weaken him (he becomes Mazzogore the Weak) so he can be killed.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "对马佐戈雷使用无尽影响之眼来削弱他（他会变成虚弱的马佐戈雷），这样就能击杀他了。",
+		-- TODO: tw = "",
+	},
+});
+local TURNING_IT_IN_REQUIRES_SKILL_IN_BLACKSMITHING_LEATHERWORKING_DESCRIPTION = createLocalizationString({
+	readable = "Turning it in requires 300 skill in Blacksmithing, Leatherworking or Tailoring.",
+	constant = "TURNING_IT_IN_REQUIRES_SKILL_IN_BLACKSMITHING_LEATHERWORKING_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Turning it in requires 300 skill in Blacksmithing, Leatherworking or Tailoring.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "交还此任务需要锻造、制皮或裁缝技能达到 300 点。",
+		-- TODO: tw = "",
+	},
+});
+local INTERACT_WITH_THE_CORRUPTED_TREE_TO_SUMMON_SUNDERBARK_DESCRIPTION = createLocalizationString({
+	readable = "Interact with the Corrupted Tree to summon Sunderbark, then plant the seed in his remains.",
+	constant = "INTERACT_WITH_THE_CORRUPTED_TREE_TO_SUMMON_SUNDERBARK_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Interact with the Corrupted Tree to summon Sunderbark, then plant the seed in his remains.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "与被腐蚀的树互动以召唤桑德巴克，然后把种子种在他的残骸中。",
+		-- TODO: tw = "",
+	},
+});
+local OFFERS_ONLY_THE_SCHEMATIC_YOU_DIDNT_CHOOSE_FROM_DESCRIPTION = createLocalizationString({
+	readable = "Offers only the schematic you didn't choose from Choice Ammunition.",
+	constant = "OFFERS_ONLY_THE_SCHEMATIC_YOU_DIDNT_CHOOSE_FROM_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Offers only the schematic you didn't choose from Choice Ammunition.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "只会提供你在“选择弹药”时没有选择的那张工程学图纸。",
+		-- TODO: tw = "",
+	},
+});
+
 ExportDB.OnTooltipDB.ForBarkskinBurrow = [[~function(t, tooltipInfo)
 	local reputation = t.reputation;
 	if reputation < 42000 then
@@ -105,7 +251,7 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 			}),
 			q(96964, {	-- A Clever Creature
 				sourceQuest = 96931,	-- Heading Up the Mountain
-				description = "Click the Crow Effigy here to summon Jereman.",
+				description = CLICK_THE_CROW_EFFIGY_HERE_TO_SUMMON_JEREMAN_DESCRIPTION,
 				qg = 267158,	-- Jereman <Wild God>
 				coord = { 41.4, 45.0, MAP.MOUNT_HYJAL },
 				lvl = 54,
@@ -413,7 +559,7 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				lvl = 56,
 				groups = {
 					objective(1, {	-- 0/1 Ghansurok baited with Nightsaber meat
-						description = "Use the Tender Nightsaber Haunch here to summon Ghansurok.",
+						description = USE_THE_TENDER_NIGHTSABER_HAUNCH_HERE_TO_SUMMON_DESCRIPTION,
 						provider = { "i", 274151 },	-- Tender Nightsaber Haunch
 						coord = { 69.4, 21.7, MAP.MOUNT_HYJAL },
 						cr = 249493,	-- Nightsaber Guardian
@@ -776,7 +922,7 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				},
 			}),
 			q(96601, {	-- CLUCK! CLUCK!
-				description = "Target a Wild Chicken in Elderwild and spam |cFFFFD700/chicken|r at it until it turns friendly and offers this quest. Pick the berries from the bush by the tree, then |cFFFFD700/cheer|r at the chicken before handing them over, or you won't get the egg. If you forget, you can do the quest again.",
+				description = TARGET_A_WILD_CHICKEN_IN_ELDERWILD_AND_SPAM_DESCRIPTION,
 				qg = 265796,	-- Wild Chicken
 				coords = {
 					{ 12.4, 49.2, MAP.MOUNT_HYJAL },
@@ -921,7 +1067,7 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				lvl = 54,
 				groups = {
 					objective(1, {	-- 0/1 Bethra'zel slain
-						description = "Use the Eye of Endless Influence on Bethra'zel to weaken him (he becomes Bethra'zel the Feeble) so he can be killed.",
+						description = USE_THE_EYE_OF_ENDLESS_INFLUENCE_ON_BETHRAZEL_DESCRIPTION,
 						providers = {
 							{ "n", 263427 },	-- Bethra'zel the Feeble
 							{ "i", 271879 },	-- Eye of Endless Influence
@@ -930,7 +1076,7 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 						cr = 263394,	-- Bethra'zel
 					}),
 					objective(2, {	-- 0/1 Mazzogore slain
-						description = "Use the Eye of Endless Influence on Mazzogore to weaken him (he becomes Mazzogore the Weak) so he can be killed.",
+						description = USE_THE_EYE_OF_ENDLESS_INFLUENCE_ON_MAZZOGORE_DESCRIPTION,
 						providers = {
 							{ "n", 263426 },	-- Mazzogore the Weak
 							{ "i", 271879 },	-- Eye of Endless Influence
@@ -1960,7 +2106,7 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				},
 			}),
 			q(96351, {	-- Skill Issue
-				description = "Turning it in requires 300 skill in Blacksmithing, Leatherworking or Tailoring.",
+				description = TURNING_IT_IN_REQUIRES_SKILL_IN_BLACKSMITHING_LEATHERWORKING_DESCRIPTION,
 				qg = 255151,	-- Rhylin Stonethorn
 				coord = { 70.6, 51.2, MAP.MOUNT_HYJAL },
 				minReputation = { FACTION_FOREVER_GUARDIANS_OF_HYJAL, FRIENDLY },	-- Guardians of Hyjal, Friendly.
@@ -2141,7 +2287,7 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 			}),
 			q(96939, {	-- The Balance of Life and Death
 				sourceQuest = 96931,	-- Heading Up the Mountain
-				description = "Click the Crow Effigy here to summon Jereman.",
+				description = CLICK_THE_CROW_EFFIGY_HERE_TO_SUMMON_JEREMAN_DESCRIPTION,
 				qg = 267158,	-- Jereman <Wild God>
 				coord = { 41.4, 45.0, MAP.MOUNT_HYJAL },
 				lvl = 54,
@@ -2186,7 +2332,7 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				lvl = 55,
 				groups = {
 					objective(1, {	-- 0/1 Seed planted in Sunderbark's remains
-						description = "Interact with the Corrupted Tree to summon Sunderbark, then plant the seed in his remains.",
+						description = INTERACT_WITH_THE_CORRUPTED_TREE_TO_SUMMON_SUNDERBARK_DESCRIPTION,
 						providers = {
 							{ "i", 248975 },	-- Seed of the Ancients
 							{ "o", 659742 },	-- Corrupted Tree
@@ -2658,7 +2804,7 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 			}),
 			q(96978, {	-- Violent Venison
 				sourceQuest = 96931,	-- Heading Up the Mountain
-				description = "Click the Crow Effigy here to summon Jereman.",
+				description = CLICK_THE_CROW_EFFIGY_HERE_TO_SUMMON_JEREMAN_DESCRIPTION,
 				qg = 267158,	-- Jereman <Wild God>
 				coord = { 41.4, 45.0, MAP.MOUNT_HYJAL },
 				lvl = 54,
@@ -2797,7 +2943,7 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				},
 			}),
 			q(96415, {	-- Your Aim is Always True
-				description = "Offers only the schematic you didn't choose from Choice Ammunition.",
+				description = OFFERS_ONLY_THE_SCHEMATIC_YOU_DIDNT_CHOOSE_FROM_DESCRIPTION,
 				sourceQuest = 96414,	-- Choice Ammunition
 				qg = 264797,	-- Aisarra Nightmeadow <Keeper of Knowledge>
 				coord = { 71.0, 51.2, MAP.MOUNT_HYJAL },

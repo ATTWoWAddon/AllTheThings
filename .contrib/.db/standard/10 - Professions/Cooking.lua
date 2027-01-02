@@ -1,6 +1,99 @@
 -----------------------------------------------------
 --       P R O F E S S I O N S   M O D U L E       --
 -----------------------------------------------------
+
+-- Descriptions used by this file.
+local SUMMON_NOMI_ONCE_PER_DAY_USING_YOUR_COOKING_DESCRIPTION = createLocalizationString({
+	readable = "Summon Nomi once per day using your Cooking School Bell, complete the daily he gives an...",
+	constant = "SUMMON_NOMI_ONCE_PER_DAY_USING_YOUR_COOKING_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Summon Nomi once per day using your Cooking School Bell, complete the daily he gives and you'll soon (42+ days later), earn your Apron.\n\nThen this little bastard will learn nothing and burn all of your food in Dalaran.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "每天使用你的烹饪学校铃铛召唤一次诺米，完成他给的日常任务，你很快就会（42天以上后）获得你的围裙。\n\n然后这个小混蛋什么也学不会，还会把你达拉然的所有食物都烧焦。",
+		-- TODO: tw = "",
+	},
+});
+local IF_YOU_COOKED_WITH_NOMI_WHILE_QUESTING_IN_DESCRIPTION = createLocalizationString({
+	readable = "If you cooked with Nomi while questing in Pandaria, you will receive this quest instead...",
+	constant = "IF_YOU_COOKED_WITH_NOMI_WHILE_QUESTING_IN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "If you cooked with Nomi while questing in Pandaria, you will receive this quest instead of 'Too Many Chefs'.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "如果在潘达利亚做任务时曾与诺米一起烹饪，你将接到此任务，而不是“厨师太多”。",
+		-- TODO: tw = "",
+	},
+});
+local IF_YOU_DID_NOT_COOK_WITH_NOMI_WHILE_DESCRIPTION = createLocalizationString({
+	readable = "If you did not cook with Nomi while questing in Pandaria, you will receive this quest i...",
+	constant = "IF_YOU_DID_NOT_COOK_WITH_NOMI_WHILE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "If you did not cook with Nomi while questing in Pandaria, you will receive this quest instead of 'The Prodigal Sous Chef'.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "如果在潘达利亚做任务时没有与诺米一起烹饪，你将接到此任务，而不是“大方的副厨师长”。",
+		-- TODO: tw = "",
+	},
+});
+local ROLAND_WILL_ALSO_TEACH_YOUR_ALTS_THE_RECIPES_DESCRIPTION = createLocalizationString({
+	readable = "Roland will also teach your alts the recipes for Deviously Deviled Eggs and Charitable...",
+	constant = "ROLAND_WILL_ALSO_TEACH_YOUR_ALTS_THE_RECIPES_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Roland will also teach your alts the recipes for Deviously Deviled Eggs and Charitable Cheddar, if you learned the recipes via the original source.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "如果你通过原始来源学会了配方，罗兰也会教你的小号制作狡黠魔鬼蛋和慈善切达干酪。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_QUEST_CAN_ONLY_BE_PICKED_UP_PRIOR_9A538_DESCRIPTION = createLocalizationString({
+	readable = "This quest can only be picked up PRIOR to learning Dragon Isles Cooking.",
+	constant = "THIS_QUEST_CAN_ONLY_BE_PICKED_UP_PRIOR_9A538_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This quest can only be picked up PRIOR to learning Dragon Isles Cooking.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "此任务只能在学会巨龙群岛烹饪之前接取。",
+		-- TODO: tw = "",
+	},
+});
+
 local function AwardsCost(amount)
 	return {
 		-- #if AFTER 5.0.4
@@ -234,7 +327,7 @@ root(ROOTS.Professions, prof(COOKING, bubbleDownSelf({ requireSkill = COOKING },
 		achpart(7326, 7327),	-- The Pandaren Gourmet (15)
 		ach(7327),	-- The Pandaren Gourmet (30)
 		header(HEADERS.Faction, 1357, {	-- Nomi
-			description = "Summon Nomi once per day using your Cooking School Bell, complete the daily he gives and you'll soon (42+ days later), earn your Apron.\n\nThen this little bastard will learn nothing and burn all of your food in Dalaran.",
+			description = SUMMON_NOMI_ONCE_PER_DAY_USING_YOUR_COOKING_DESCRIPTION,
 			provider = { "i", 86425 },	-- Cooking School Bell
 			sourceQuest = 31521,	-- To Be a Master
 			groups = {
@@ -588,14 +681,14 @@ root(ROOTS.Professions, prof(COOKING, bubbleDownSelf({ requireSkill = COOKING },
 				},
 			}),
 			q(40989, {	-- The Prodigal Sous Chef
-				description = "If you cooked with Nomi while questing in Pandaria, you will receive this quest instead of 'Too Many Chefs'.",
+				description = IF_YOU_COOKED_WITH_NOMI_WHILE_QUESTING_IN_DESCRIPTION,
 				provider = { "n", 102546 },	-- Nomi
 				groups = {
 					i(133826),	-- Recipe: Dried Mackerel Strips [Rank 1] (RECIPE!)
 				},
 			}),
 			q(40988, {	-- Too Many Chefs
-				description = "If you did not cook with Nomi while questing in Pandaria, you will receive this quest instead of 'The Prodigal Sous Chef'.",
+				description = IF_YOU_DID_NOT_COOK_WITH_NOMI_WHILE_DESCRIPTION,
 				provider = { "n", 102546 },	-- Nomi
 				groups = {
 					i(133826),	-- Recipe: Dried Mackerel Strips [Rank 1] (RECIPE!)
@@ -661,7 +754,7 @@ root(ROOTS.Professions, prof(COOKING, bubbleDownSelf({ requireSkill = COOKING },
 				cost = {{ "i", 204848, 50 }},	-- 50x Charitable Cheddar
 				groups = {
 					i(204894, {	-- Roland (PET!)
-						description = "Roland will also teach your alts the recipes for Deviously Deviled Eggs and Charitable Cheddar, if you learned the recipes via the original source.",
+						description = ROLAND_WILL_ALSO_TEACH_YOUR_ALTS_THE_RECIPES_DESCRIPTION,
 						groups = {
 							r(407100),	-- Charitable Cheddar
 							r(403018),	-- Deviously Deviled Eggs
@@ -672,13 +765,13 @@ root(ROOTS.Professions, prof(COOKING, bubbleDownSelf({ requireSkill = COOKING },
 		}),
 		n(QUESTS, {
 			q(72251, {	-- Dragon Isles Cooking
-				description = "This quest can only be picked up PRIOR to learning Dragon Isles Cooking.",
+				description = THIS_QUEST_CAN_ONLY_BE_PICKED_UP_PRIOR_9A538_DESCRIPTION,
 				provider = { "n", 193121 },	-- Head Chef Stacks
 				coord = { 47.1, 82.7, THE_WAKING_SHORES },
 				lockCriteria = { 1, "spellID", 366256 },	-- Dragon Isles Cooking
 			}),
 			q(72250, {	-- Dragon Isles Cooking
-				description = "This quest can only be picked up PRIOR to learning Dragon Isles Cooking.",
+				description = THIS_QUEST_CAN_ONLY_BE_PICKED_UP_PRIOR_9A538_DESCRIPTION,
 				provider = { "n", 198094 },	-- Head Chef Stacks
 				coord = { 76.4, 35.7, THE_WAKING_SHORES },
 				lockCriteria = { 1, "spellID", 366256 },	-- Dragon Isles Cooking

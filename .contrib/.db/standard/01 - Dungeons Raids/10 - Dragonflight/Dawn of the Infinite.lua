@@ -2,6 +2,44 @@
 --   D U N G E O N S  &  R A I D S  M O D U L E    --
 -----------------------------------------------------
 
+-- Descriptions used by this file.
+local HAS_A_DROP_CHANCE_ON_MYTHIC_DIFFICULTY_THIS_DESCRIPTION = createLocalizationString({
+	readable = "Has a 100% drop chance on Mythic Difficulty. This Item turns into one (1) unlearned Ite...",
+	constant = "HAS_A_DROP_CHANCE_ON_MYTHIC_DIFFICULTY_THIS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Has a 100% drop chance on Mythic Difficulty. This Item turns into one (1) unlearned Item based on ItemID/SourceID from before Dragonflight (10.0).\nOnly items with no alternative source will be attached to the Quantum Tokens.\n\n|cFF1EFF0CPossible Items: The Quantum token will transform into an item from one of these sources:\nAny available Raid\nAny Dungeon (including removed Deadmines&Stockades)\nCrate Items from lowlevel PvP (including removed)\nEvents such as Dungeon Timewalking (including removed Events)\nGarrison Tokens (WoD)\nIsland Expeditions\nNever obtainable Items (if listed in the appearance journal)\nOutdoor Drops&Rewards (including removed)\nSatchel Items from random leveling Dungeons (including removed)\nScenarios (MoP&Torghast)|r\n\n|CFFFF0000Impossible Items: The Quantum Token will not grant you an item from these sources:\nAppearances not listed in the Journal\nChallenge Mode Items\nDragonflight+ Items\nCrafted Items\nQuest Rewards\nRemoved Raids\nVendor Items\nTier3 Set Items|r\n\n|cFFFF0000If you come across an Item that has been removed from the game or was previously unavailable,\nplease notify us on the ATT Discord.|r",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在史诗难度下掉率为 100%。此物品会根据巨龙时代（10.0）之前的物品编号/来源编号，转化为一件（1）尚未学会的物品。\n只有没有其他来源的物品才会被附加到量子代币上。\n\n|cFF1EFF0C可能获得的物品：量子代币将转化为来自以下来源之一的物品：\n任意可用的团队副本\n任意地下城（包括已移除的死亡矿井和暴风城监狱）\n低等级玩家对战中的箱子物品（包括已移除的）\n活动，例如地下城时光漫游（包括已移除的活动）\n要塞代币（德拉诺之王）\n海岛探险\n从未可获得的物品（如果列在外观日志中）\n户外掉落和奖励（包括已移除的）\n随机练级地下城中的背包物品（包括已移除的）\n场景战役（熊猫人之谜和托加斯特）|r\n\n|CFFFF0000无法获得的物品：量子代币不会给予你来自这些来源的物品：\n未列在日志中的外观\n挑战模式物品\n巨龙时代及以后版本的物品\n制造物品\n任务奖励\n已移除的团队副本\n商人出售的物品\nT3 套装物品|r\n\n|cFFFF0000如果你遇到了已被移出游戏或之前无法获得的物品，\n请在 ATT Discord 上告知我们。|r",
+		-- TODO: tw = "",
+	},
+});
+local TURNS_INTO_ONE_UNLEARNED_DUNGEON_MOUNT_FROM_BEFORE_DESCRIPTION = createLocalizationString({
+	readable = "Turns into one (1) unlearned Dungeon Mount from before Dragonflight.",
+	constant = "TURNS_INTO_ONE_UNLEARNED_DUNGEON_MOUNT_FROM_BEFORE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Turns into one (1) unlearned Dungeon Mount from before Dragonflight.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "转化为一只（1）巨龙时代之前尚未学会的地下城坐骑。",
+		-- TODO: tw = "",
+	},
+});
+
 local DIVERGENT = createHeader({
 	readable = "Divergent",
 	icon = 4630469,
@@ -34,7 +72,7 @@ local DIVERGENT = createHeader({
 });
 
 local QUANTUM_GROUP = sharedData({
-	description = "Has a 100% drop chance on Mythic Difficulty. This Item turns into one (1) unlearned Item based on ItemID/SourceID from before Dragonflight (10.0).\nOnly items with no alternative source will be attached to the Quantum Tokens.\n\n|cFF1EFF0CPossible Items: The Quantum token will transform into an item from one of these sources:\nAny available Raid\nAny Dungeon (including removed Deadmines&Stockades)\nCrate Items from lowlevel PvP (including removed)\nEvents such as Dungeon Timewalking (including removed Events)\nGarrison Tokens (WoD)\nIsland Expeditions\nNever obtainable Items (if listed in the appearance journal)\nOutdoor Drops&Rewards (including removed)\nSatchel Items from random leveling Dungeons (including removed)\nScenarios (MoP&Torghast)|r\n\n|CFFFF0000Impossible Items: The Quantum Token will not grant you an item from these sources:\nAppearances not listed in the Journal\nChallenge Mode Items\nDragonflight+ Items\nCrafted Items\nQuest Rewards\nRemoved Raids\nVendor Items\nTier3 Set Items|r\n\n|cFFFF0000If you come across an Item that has been removed from the game or was previously unavailable,\nplease notify us on the ATT Discord.|r",
+	description = HAS_A_DROP_CHANCE_ON_MYTHIC_DIFFICULTY_THIS_DESCRIPTION,
 },{
 	-- Please use 'ig()' to make sure Mythic ModID isn't attached to all of these sourced items
 	-- If the item needs different/other ModID or BonusID you need to use 'i()' instead
@@ -700,7 +738,7 @@ local QUANTUM_GROUP = sharedData({
 		}),
 	}),
 	i(208216, {	-- Reins of the Quantum Courser
-		description = "Turns into one (1) unlearned Dungeon Mount from before Dragonflight.",
+		description = TURNS_INTO_ONE_UNLEARNED_DUNGEON_MOUNT_FROM_BEFORE_DESCRIPTION,
 		filter = MISC,	-- Not an actual Mount itself
 		sym = {{"select","itemID",
 			-- Dungeon

@@ -2,6 +2,26 @@
 --   D U N G E O N S  &  R A I D S  M O D U L E    --
 -----------------------------------------------------
 
+-- Descriptions used by this file.
+local THE_REVIVAL_CATALYST_IS_A_SYSTEM_THAT_LETS_DESCRIPTION = createLocalizationString({
+	readable = "The Revival Catalyst is a system that lets you convert non-set items from the Vault of...",
+	constant = "THE_REVIVAL_CATALYST_IS_A_SYSTEM_THAT_LETS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "The Revival Catalyst is a system that lets you convert non-set items from the Vault of the Incarnates Raid into your class' Tier Transmog Set.\n\nThe catalyst is in Tyrhold in Thaldraszus, Dragon Isles.\n\nMake sure to equip your item first before converting it.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "复兴化生台是一个系统，可让你把化身地窟团队副本中的非套装物品转化为你职业的套装幻化。\n\n化生台位于巨龙群岛索德拉苏斯的提尔要塞。\n\n转化前请务必先装备好你的物品。",
+		-- TODO: tw = "",
+	},
+});
+
 local SymRaidVault = function(ClassID, DiffID)
 	return {{"sub","instance_tier",1200,DiffID,ClassID}};
 end
@@ -330,7 +350,7 @@ local TIMELINE_LFR = { ADDED_10_0_2_LAUNCH, REMOVED_11_0_2, ADDED_12_0_5 }
 -- The upgrade track must sit on the Catalyst object itself: the runtime lookup selects by catalystID, finds the node carrying the matching trackID, then pops its Class headers.
 local RevivalCatalyst = function(upgradeTrackID, groups)
 	return o(382621, {	-- Revival Catalyst Console
-		description = "The Revival Catalyst is a system that lets you convert non-set items from the Vault of the Incarnates Raid into your class' Tier Transmog Set.\n\nThe catalyst is in Tyrhold in Thaldraszus, Dragon Isles.\n\nMake sure to equip your item first before converting it.",
+		description = THE_REVIVAL_CATALYST_IS_A_SYSTEM_THAT_LETS_DESCRIPTION,
 		coord = { 60.6, 53.8, THALDRASZUS },
 		modelScale = 4,
 		catalystID = 3,	-- ItemBonus.Value_0 DF:S1

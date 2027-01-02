@@ -2,13 +2,465 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local YOU_CAN_REACH_IT_WITH_DOOR_OF_SHADOWS_DESCRIPTION = createLocalizationString({
+	readable = "You can reach it with Door of Shadows or by jumping down from the road above.",
+	constant = "YOU_CAN_REACH_IT_WITH_DOOR_OF_SHADOWS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "You can reach it with Door of Shadows or by jumping down from the road above.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "你可以使用暗影之门到达那里，也可以从上方道路跳下去。",
+		-- TODO: tw = "",
+	},
+});
+local A_REPEATABLE_TREASURE_CHEST_THAT_DOES_NOT_SHOW_DESCRIPTION = createLocalizationString({
+	readable = "A repeatable treasure chest that does not show up on the minimap.",
+	constant = "A_REPEATABLE_TREASURE_CHEST_THAT_DOES_NOT_SHOW_DESCRIPTION",
+	export = true,
+	text = {
+		en = "A repeatable treasure chest that does not show up on the minimap.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "一个可重复获取的宝箱，不会显示在小地图上。",
+		-- TODO: tw = "",
+	},
+});
+local USE_THE_BOUNDING_SHROOM_AT_TO_REACH_THE_034E8_DESCRIPTION = createLocalizationString({
+	readable = "Use the Bounding Shroom at 47.0, 58.3 to reach the treasure.",
+	constant = "USE_THE_BOUNDING_SHROOM_AT_TO_REACH_THE_034E8_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Use the Bounding Shroom at 47.0, 58.3 to reach the treasure.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "使用 47.0, 58.3 处的弹跳蘑菇到达宝藏。",
+		-- TODO: tw = "",
+	},
+});
+local USE_THE_ANIMA_CANISTER_TO_DRAIN_ANIMA_FROM_DESCRIPTION = createLocalizationString({
+	readable = "Use the Anima Canister to drain anima from Silent Observers, and then use the Extra Act...",
+	constant = "USE_THE_ANIMA_CANISTER_TO_DRAIN_ANIMA_FROM_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Use the Anima Canister to drain anima from Silent Observers, and then use the Extra Action Button next to the Chamber Guardian.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "使用心能罐从沉默的观察者身上吸取心能，然后在密室守卫身旁使用额外动作按钮。",
+		-- TODO: tw = "",
+	},
+});
+local TAKE_THE_FORBIDDEN_INK_FROM_THE_LIBRARY_AT_DESCRIPTION = createLocalizationString({
+	readable = "Take the [Forbidden Ink] from the library at 37.6, 68.7 and give it to the Lost Quill.",
+	constant = "TAKE_THE_FORBIDDEN_INK_FROM_THE_LIBRARY_AT_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Take the |cFFFFFFFF[Forbidden Ink]|r from the library at |cFFFFFFFF37.6, 68.7|r and give it to the Lost Quill.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "取得|cFFFFFFFF[禁忌墨水]|r，它位于|cFFFFFFFF37.6, 68.7|r的图书馆，然后把它交给迷失的羽毛笔。",
+		-- TODO: tw = "",
+	},
+});
+local CLICK_THE_FISHING_ROD_TO_SPAWN_MUCKRIBBON_DESCRIPTION = createLocalizationString({
+	readable = "Click the fishing rod to spawn Muckribbon.",
+	constant = "CLICK_THE_FISHING_ROD_TO_SPAWN_MUCKRIBBON_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Click the fishing rod to spawn Muckribbon.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "点击鱼竿即可生成泥带。",
+		-- TODO: tw = "",
+	},
+});
+local OPENING_A_CRYPT_DOOR_WITH_THE_ATONEMENT_CRYPT_DESCRIPTION = createLocalizationString({
+	readable = "Opening a Crypt Door with the Atonement Crypt Key has a chance to reveal a Mirror that...",
+	constant = "OPENING_A_CRYPT_DOOR_WITH_THE_ATONEMENT_CRYPT_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Opening a Crypt Door with the Atonement Crypt Key has a chance to reveal a Mirror that leads to this chest.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "用赎罪地窖钥匙打开地窖门时，有几率出现一面通向这个宝箱的镜子。",
+		-- TODO: tw = "",
+	},
+});
+local THERE_IS_A_GREEDY_SOUL_THAT_WANDERS_UP_DESCRIPTION = createLocalizationString({
+	readable = "There is a Greedy Soul that wanders up and down the road. Kill it, and it will drop the...",
+	constant = "THERE_IS_A_GREEDY_SOUL_THAT_WANDERS_UP_DESCRIPTION",
+	export = true,
+	text = {
+		en = "There is a Greedy Soul that wanders up and down the road. Kill it, and it will drop the treasure.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "有一个贪婪之魂在道路上来回游荡。击杀它，它就会掉落宝藏。",
+		-- TODO: tw = "",
+	},
+});
+local OPENING_A_CRYPT_DOOR_WITH_THE_ATONEMENT_CRYPT_F5EBB_DESCRIPTION = createLocalizationString({
+	readable = "Opening a Crypt Door with the Atonement Crypt Key has a chance to reveal this treasure.",
+	constant = "OPENING_A_CRYPT_DOOR_WITH_THE_ATONEMENT_CRYPT_F5EBB_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Opening a Crypt Door with the Atonement Crypt Key has a chance to reveal this treasure.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "用赎罪地窖钥匙打开地窖门时，有几率发现此宝藏。",
+		-- TODO: tw = "",
+	},
+});
+local A_REPEATABLE_TREASURE_CHEST_THAT_DOES_NOT_SHOW_021F0_DESCRIPTION = createLocalizationString({
+	readable = "A repeatable treasure chest that does not show up on the minimap. The items in Parish C...",
+	constant = "A_REPEATABLE_TREASURE_CHEST_THAT_DOES_NOT_SHOW_021F0_DESCRIPTION",
+	export = true,
+	text = {
+		en = "A repeatable treasure chest that does not show up on the minimap.\n\nThe items in Parish Chests can be looted from other Revendreth treasures, but Parish Chests are up every day.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "一个可重复获取的宝箱，不会显示在小地图上。\n\n教区宝箱中的物品也可以从雷文德斯的其他宝藏中拾取，但教区宝箱每天都会刷新。",
+		-- TODO: tw = "",
+	},
+});
+local DEFEAT_THE_MOBS_TO_MAKE_THE_TREASURE_LOOTABLE_DESCRIPTION = createLocalizationString({
+	readable = "Defeat the mobs to make the treasure lootable.",
+	constant = "DEFEAT_THE_MOBS_TO_MAKE_THE_TREASURE_LOOTABLE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Defeat the mobs to make the treasure lootable.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "击败怪物即可使宝藏变为可拾取状态。",
+		-- TODO: tw = "",
+	},
+});
+local TAKE_THE_MIRROR_PORTAL_IN_THORNHILL_MANOR_AT_DESCRIPTION = createLocalizationString({
+	readable = "Take the mirror portal in Thornhill Manor at 58.8, 30.3. Once inside Redelav Tower, hea...",
+	constant = "TAKE_THE_MIRROR_PORTAL_IN_THORNHILL_MANOR_AT_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Take the mirror portal in Thornhill Manor at |cFFFFFFFF58.8, 30.3|r. Once inside Redelav Tower, head all the way to the top floor. The portrait is on a small table at |cFFFFFFFF58.0, 27.8|r.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "使用位于|cFFFFFFFF58.8, 30.3|r的荆棘山庄园内的镜面传送门。进入雷德拉夫高塔后，一直前往最顶层。肖像画放在|cFFFFFFFF58.0, 27.8|r的一张小桌子上。",
+		-- TODO: tw = "",
+	},
+});
+local HUG_THE_CLIFF_FROM_THE_NEARBY_FLIGHT_PATH_DESCRIPTION = createLocalizationString({
+	readable = "Hug the cliff from the nearby flight path around the building. Drops 2 random green zon...",
+	constant = "HUG_THE_CLIFF_FROM_THE_NEARBY_FLIGHT_PATH_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Hug the cliff from the nearby flight path around the building.\nDrops 2 random green zone drops.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "从附近的飞行点贴着悬崖绕过建筑。\n掉落 2 件随机的绿色品质区域掉落物品。",
+		-- TODO: tw = "",
+	},
+});
+local FIND_THE_SMALL_ALCOVE_AT_ON_THE_WALL_DESCRIPTION = createLocalizationString({
+	readable = "Find the small alcove at 65.7, 42.9. On the wall behind a dark red oval rug is a single...",
+	constant = "FIND_THE_SMALL_ALCOVE_AT_ON_THE_WALL_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Find the small alcove at |cFFFFFFFF65.7, 42.9|r. On the wall behind a dark red oval rug is a single |cFFFFFFFFFlickering Candle|r. Click it to open up a secret passage beneath the rug. To exit after you collect the treasure, click the candle on the right-hand side of the stairs where you entered.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "找到|cFFFFFFFF65.7, 42.9|r处的小壁龛。在深红色椭圆形地毯后面的墙上，有一支单独的|cFFFFFFFF摇曳的蜡烛|r。点击它即可打开地毯下方的秘密通道。收集完宝藏后要离开，请点击你进入时经过的楼梯右侧的蜡烛。",
+		-- TODO: tw = "",
+	},
+});
+local FIND_A_DREDGERS_HAMMER_IN_THE_SURROUNDING_AREA_DESCRIPTION = createLocalizationString({
+	readable = "Find a Dredger's Hammer in the surrounding area (they sparkle), and use it to open the...",
+	constant = "FIND_A_DREDGERS_HAMMER_IN_THE_SURROUNDING_AREA_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Find a |cFFFFFFFFDredger's Hammer|r in the surrounding area (they sparkle), and use it to open the |cFFFFFFFFJammed Door|r in front of the treasure.\nRequires |cFFFFD700It Used to Be Quiet Here|r completed in order to see hammers.\n\nIf the door closes behind you, use the |cFFFFFFFFEscape Shovel|r on the wall.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在周边区域找到一把|cFFFFFFFF泥仆的锤子|r（它们会闪光），并用它打开宝藏前那扇|cFFFFFFFF卡住的门|r。\n需要完成|cFFFFD700这里曾经很安静|r才能看见锤子。\n\n如果门在你身后关上了，请使用墙上的|cFFFFFFFF逃生铲|r。",
+		-- TODO: tw = "",
+	},
+});
+local ENTER_THE_CRYPT_AT_DOWNSTAIRS_GO_THROUGH_THE_DESCRIPTION = createLocalizationString({
+	readable = "Enter the crypt at 41.9, 50.0. Downstairs, go through the right-hand door. On the left...",
+	constant = "ENTER_THE_CRYPT_AT_DOWNSTAIRS_GO_THROUGH_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Enter the crypt at |cFFFFFFFF41.9, 50.0|r. Downstairs, go through the right-hand door. On the left side of the room is a bookshelf with a |cFFFFFFFFNondescript Book|r. Click the book, and the treasure will appear.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在|cFFFFFFFF41.9, 50.0|r进入地窖。下楼后穿过右侧的门。房间左侧有一个书架，上面放着一本|cFFFFFFFF不起眼的书|r。点击这本书，宝藏就会出现。",
+		-- TODO: tw = "",
+	},
+});
+local DESTROY_THE_CRACKED_CRATE_IN_THE_SMALL_ALCOVE_DESCRIPTION = createLocalizationString({
+	readable = "Destroy the Cracked Crate in the small alcove at 74.6, 62.6. Turn the Hidden Valve foun...",
+	constant = "DESTROY_THE_CRACKED_CRATE_IN_THE_SMALL_ALCOVE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Destroy the |cFFFFFFFFCracked Crate|r in the small alcove at |cFFFFFFFF74.6, 62.6|r. Turn the |cFFFFFFFFHidden Valve|r found inside, and find the treasure in the hidden chamber that opens up in the floor.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "摧毁|cFFFFFFFF破裂的箱子|r，它位于|cFFFFFFFF74.6, 62.6|r的小壁龛里。转动在里面找到的|cFFFFFFFF隐藏阀门|r，然后在地板上打开的隐藏密室中找到宝藏。",
+		-- TODO: tw = "",
+	},
+});
+local DO_NOT_TAKE_THE_MIRROR_PORTAL_TO_THE_DESCRIPTION = createLocalizationString({
+	readable = "Do not take the mirror portal! To the right of the mirror, there is a Hanging Chain. Cl...",
+	constant = "DO_NOT_TAKE_THE_MIRROR_PORTAL_TO_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Do not take the mirror portal!  To the right of the mirror, there is a |cFFFFFFFFHanging Chain|r. Clicking the chain will pull you up to the tiny alcove above the treasure. Click the |cFFFFFFFFGrinchin Calligraphy Set|r on the desk to pick up the |cFFFFFFFFHouse Grinchin Ring|r, which will allow you to loot the treasure.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "不要走镜面传送门！在镜子右侧有一根|cFFFFFFFF悬挂的锁链|r。点击锁链会把你拉到宝藏上方的小壁龛。点击桌子上的|cFFFFFFFF笑颏书法套件|r，拾取|cFFFFFFFF笑颏家族戒指|r，这样你就可以拾取宝藏了。",
+		-- TODO: tw = "",
+	},
+});
+local ENTER_THE_CRYPT_AT_DOWNSTAIRS_GO_THROUGH_THE_57824_DESCRIPTION = createLocalizationString({
+	readable = "Enter the crypt at 55.2, 34.7. Downstairs, go through the right-hand door and defeat Lo...",
+	constant = "ENTER_THE_CRYPT_AT_DOWNSTAIRS_GO_THROUGH_THE_57824_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Enter the crypt at |cFFFFFFFF55.2, 34.7|r. Downstairs, go through the right-hand door and defeat Lord Darion.\n\nWhen you turn to leave the room, you will see a painting on either side of the door. The one on the right side is a |cFFFFFFFFFlickering Portrait|r, and it has a hidden lever behind it that will open the door to the treasure. There are two more Venthyr guarding the chest.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在|cFFFFFFFF55.2, 34.7|r进入地窖。下楼后穿过右侧的门，击败达里安勋爵。\n\n当你转身离开房间时，会看到门两侧各挂着一幅画。右边那幅是一幅|cFFFFFFFF闪烁的肖像|r，它后面有一个隐藏的拉杆，可以打开通往宝藏的门。还有两名温西尔守卫着宝箱。",
+		-- TODO: tw = "",
+	},
+});
+local LORD_SCOWL_IS_IMPRISONED_IN_A_CAGE_NEXT_DESCRIPTION = createLocalizationString({
+	readable = "Lord Scowl is imprisoned in a cage next to the treasure. Pick up a book from a nearby f...",
+	constant = "LORD_SCOWL_IS_IMPRISONED_IN_A_CAGE_NEXT_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Lord Scowl is imprisoned in a cage next to the treasure. Pick up a book from a nearby fallen cage, climb up the tree, give the book to Lord Scowl, and he will kick the treasure down to the ground for you.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "怒容勋爵被关在宝藏旁的一个笼子里。从附近倒下的笼子里捡起一本书，爬上树，把书交给怒容勋爵，他就会把宝藏踢到地面上给你。",
+		-- TODO: tw = "",
+	},
+});
+local YOU_CAN_JUMP_DOWN_FROM_THE_LEDGE_ABOVE_DESCRIPTION = createLocalizationString({
+	readable = "You can jump down from the ledge above or use the Bounding Shroom at 52.5, 59.2 to reac...",
+	constant = "YOU_CAN_JUMP_DOWN_FROM_THE_LEDGE_ABOVE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "You can jump down from the ledge above or use the Bounding Shroom at |cFFFFFFFF52.5, 59.2|r to reach the treasure.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "你可以从上方岩架跳下去，或使用|cFFFFFFFF52.5, 59.2|r处的弹跳蘑菇到达宝藏。",
+		-- TODO: tw = "",
+	},
+});
+local GO_UP_THE_STAIRS_THAT_START_AT_DESCRIPTION = createLocalizationString({
+	readable = "Go up the stairs that start at 41.3, 44.9.",
+	constant = "GO_UP_THE_STAIRS_THAT_START_AT_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Go up the stairs that start at 41.3, 44.9.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "沿着从 41.3, 44.9 开始的楼梯向上走。",
+		-- TODO: tw = "",
+	},
+});
+local USE_THE_INGRESS_AND_EGRESS_RITES_AT_TO_DESCRIPTION = createLocalizationString({
+	readable = "Use the Ingress And Egress Rites at 63.0, 72.1 to see the Chest.",
+	constant = "USE_THE_INGRESS_AND_EGRESS_RITES_AT_TO_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Use the Ingress And Egress Rites at |cFFFFFFFF63.0, 72.1|r to see the Chest.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "使用|cFFFFFFFF63.0, 72.1|r处的进出仪式，即可看到宝箱。",
+		-- TODO: tw = "",
+	},
+});
+local READ_THE_NOTE_WHAT_SAYS_WHERE_YOU_PUT_DESCRIPTION = createLocalizationString({
+	readable = "Read the Note What Says Where You Put The Key near the treasure to figure out where the...",
+	constant = "READ_THE_NOTE_WHAT_SAYS_WHERE_YOU_PUT_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Read the |cFFFFFFFFNote What Says Where You Put The Key|r near the treasure to figure out where the key is.\n\n- 'By one of those big lamps' = |cFFFFFFFF43.8, 41.4|r / |cFFFFFFFF41.6, 41.2|r\n- 'In another storehouse' = |cFFFFFFFF38.2, 43.7|r",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "阅读宝藏附近的|cFFFFFFFF写着钥匙放在哪里的字条|r，以弄清钥匙的位置。\n\n- “在其中一盏大灯旁” = |cFFFFFFFF43.8, 41.4|r / |cFFFFFFFF41.6, 41.2|r\n- “在另一间库房里” = |cFFFFFFFF38.2, 43.7|r",
+		-- TODO: tw = "",
+	},
+});
+local USE_THE_NEARBY_BOUNDING_SHROOM_TO_GET_UP_DESCRIPTION = createLocalizationString({
+	readable = "Use the nearby Bounding Shroom to get up to the treasure.",
+	constant = "USE_THE_NEARBY_BOUNDING_SHROOM_TO_GET_UP_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Use the nearby Bounding Shroom to get up to the treasure.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "使用附近的弹跳蘑菇到达宝藏处。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(SHADOWLANDS, REVENDRETH, {
 	timeline = { ADDED_9_0_2_LAUNCH },
 	groups = {
 		n(TREASURES, {
 			i(180866),	-- Gilded Wader (PET!)
 			o(349797, {	-- Abandoned Curios
-				description = "You can reach it with Door of Shadows or by jumping down from the road above.",
+				description = YOU_CAN_REACH_IT_WITH_DOOR_OF_SHADOWS_DESCRIPTION,
 				sourceQuests = { 57159 },	-- A Reflection of Truth
 				coord = { 51.8, 59.5, REVENDRETH },
 				questID = 59888,
@@ -49,7 +501,7 @@ maproot(SHADOWLANDS, REVENDRETH, {
 				},
 			}),
 			o(353791, {	-- Castle Strongbox
-				description = "A repeatable treasure chest that does not show up on the minimap.",
+				description = A_REPEATABLE_TREASURE_CHEST_THAT_DOES_NOT_SHOW_DESCRIPTION,
 				coords = {
 					{ 37.7, 36.5, REVENDRETH },
 					{ 38.3, 39.3, REVENDRETH },
@@ -150,12 +602,12 @@ maproot(SHADOWLANDS, REVENDRETH, {
 				questID = 59883,
 			}),
 			o(349795, {	-- Fleeing Soul's Bundle
-				description = "Use the Bounding Shroom at 47.0, 58.3 to reach the treasure.",
+				description = USE_THE_BOUNDING_SHROOM_AT_TO_REACH_THE_034E8_DESCRIPTION,
 				coord = { 46.4, 58.1, REVENDRETH },
 				questID = 59886,
 			}),
 			o(358298, {	-- Forbidden Chamber Lockbox
-				description = "Use the Anima Canister to drain anima from Silent Observers, and then use the Extra Action Button next to the Chamber Guardian.",
+				description = USE_THE_ANIMA_CANISTER_TO_DRAIN_ANIMA_FROM_DESCRIPTION,
 				crs = {
 					173786,	-- Chamber Guardian
 					173838,	-- Silent Observer
@@ -167,7 +619,7 @@ maproot(SHADOWLANDS, REVENDRETH, {
 				},
 			}),
 			o(357467, {	-- Forbidden Ink
-				description = "Take the |cFFFFFFFF[Forbidden Ink]|r from the library at |cFFFFFFFF37.6, 68.7|r and give it to the Lost Quill.",
+				description = TAKE_THE_FORBIDDEN_INK_FROM_THE_LIBRARY_AT_DESCRIPTION,
 				crs = { 173449 },	-- Lost Quill
 				coord = { 37.7, 69.2, REVENDRETH },
 				questID = 61990,
@@ -177,7 +629,7 @@ maproot(SHADOWLANDS, REVENDRETH, {
 				},
 			}),
 			o(357565, {	-- Forgotten Angler's Rod
-				description = "Click the fishing rod to spawn Muckribbon.",
+				description = CLICK_THE_FISHING_ROD_TO_SPAWN_MUCKRIBBON_DESCRIPTION,
 				crs = { 173634 },	-- Muckribbon
 				coord = { 73.7, 75.4, REVENDRETH },
 				questID = 62196,
@@ -186,7 +638,7 @@ maproot(SHADOWLANDS, REVENDRETH, {
 				},
 			}),
 			o(339283, {	-- Forgotten Noble's Chest
-				description = "Opening a Crypt Door with the Atonement Crypt Key has a chance to reveal a Mirror that leads to this chest.",
+				description = OPENING_A_CRYPT_DOOR_WITH_THE_ATONEMENT_CRYPT_DESCRIPTION,
 				sourceQuests = { 57928 },	-- Atonement Crypt Key
 				coord = { 45.8, 47.8, REVENDRETH },
 				questID = 60949,
@@ -200,7 +652,7 @@ maproot(SHADOWLANDS, REVENDRETH, {
 				},
 			}),
 			o(349796, {	-- Gilded Plum Chest
-				description = "There is a Greedy Soul that wanders up and down the road. Kill it, and it will drop the treasure.",
+				description = THERE_IS_A_GREEDY_SOUL_THAT_WANDERS_UP_DESCRIPTION,
 				crs = { 166680 },	-- Greedy Soul
 				coord = { 75.2, 56.1, REVENDRETH },
 				questID = 59887,
@@ -209,7 +661,7 @@ maproot(SHADOWLANDS, REVENDRETH, {
 				},
 			}),
 			o(353799, {	-- Hopebreaker Pack
-				description = "A repeatable treasure chest that does not show up on the minimap.",
+				description = A_REPEATABLE_TREASURE_CHEST_THAT_DOES_NOT_SHOW_DESCRIPTION,
 				coords = {
 					{ 37.7, 68.6, REVENDRETH },
 					{ 38.0, 71.0, REVENDRETH },
@@ -290,7 +742,7 @@ maproot(SHADOWLANDS, REVENDRETH, {
 				},
 			}),
 			o(337237, {	-- Lost Vault
-				description = "Opening a Crypt Door with the Atonement Crypt Key has a chance to reveal this treasure.",
+				description = OPENING_A_CRYPT_DOOR_WITH_THE_ATONEMENT_CRYPT_F5EBB_DESCRIPTION,
 				sourceQuests = { 57928 },	-- Atonement Crypt Key
 				coords = {{70.3, 54.6,REVENDRETH}},	-- one possible spawn, but all doors are in similar area
 				cost = { { "i", 172957, 1 } },	-- 1x Atonement Crypt Key
@@ -312,7 +764,7 @@ maproot(SHADOWLANDS, REVENDRETH, {
 				},
 			}),
 			o(353793, {	-- Parish Chest
-				description = "A repeatable treasure chest that does not show up on the minimap.\n\nThe items in Parish Chests can be looted from other Revendreth treasures, but Parish Chests are up every day.",
+				description = A_REPEATABLE_TREASURE_CHEST_THAT_DOES_NOT_SHOW_021F0_DESCRIPTION,
 				coords = {
 					{ 64.9, 43.4, REVENDRETH },
 					{ 65.0, 47.2, REVENDRETH },
@@ -368,38 +820,38 @@ maproot(SHADOWLANDS, REVENDRETH, {
 				}),
 			-- Objects
 				o(354115, {	-- Pugilist's Prize
-					description = "Defeat the mobs to make the treasure lootable.",
+					description = DEFEAT_THE_MOBS_TO_MAKE_THE_TREASURE_LOOTABLE_DESCRIPTION,
 					coord = { 38.4, 29.8, REVENDRETH },
 					questID = 60956,
 					isDaily = true,
 				}),
 				o(354116, {	-- Pugilist's Prize
-					description = "Defeat the mobs to make the treasure lootable.",
+					description = DEFEAT_THE_MOBS_TO_MAKE_THE_TREASURE_LOOTABLE_DESCRIPTION,
 					coord = { 35.8, 67.5, REVENDRETH },
 					questID = 60705,
 					isDaily = true,	-- repeatable?
 				}),
 				o(354121, {	-- Pugilist's Prize
-					description = "Defeat the mobs to make the treasure lootable.",
+					description = DEFEAT_THE_MOBS_TO_MAKE_THE_TREASURE_LOOTABLE_DESCRIPTION,
 					coord = { 71.3, 80.2, REVENDRETH },
 					questID = 60951,
 					isDaily = true,	-- repeatable?
 				}),
 				o(354122, {	-- Pugilist's Prize
-					description = "Defeat the mobs to make the treasure lootable.",
+					description = DEFEAT_THE_MOBS_TO_MAKE_THE_TREASURE_LOOTABLE_DESCRIPTION,
 					coord = { 66.6, 36.3, REVENDRETH },
 					questID = 60952,
 					isDaily = true,
 				}),
 				o(354123, {	-- Pugilist's Prize
-					description = "Defeat the mobs to make the treasure lootable.",
+					description = DEFEAT_THE_MOBS_TO_MAKE_THE_TREASURE_LOOTABLE_DESCRIPTION,
 					coord = { 48.7, 63.8, REVENDRETH },
 					questID = 60953,
 					isDaily = true,	-- repeatable?
 				}),
 			}),
 			o(358318, {	-- R. Suavel Dredger Portrait
-				description = "Take the mirror portal in Thornhill Manor at |cFFFFFFFF58.8, 30.3|r. Once inside Redelav Tower, head all the way to the top floor. The portrait is on a small table at |cFFFFFFFF58.0, 27.8|r.",
+				description = TAKE_THE_MIRROR_PORTAL_IN_THORNHILL_MANOR_AT_DESCRIPTION,
 				coords = {
 					{ 58.8, 30.3, REVENDRETH },	-- Mirror entrance
 					{ 58.0, 27.8, REVENDRETH },	-- Actual object
@@ -416,7 +868,7 @@ maproot(SHADOWLANDS, REVENDRETH, {
 				},
 			}),
 			o(353796, {	-- Reliquary of Remembrance
-				description = "A repeatable treasure chest that does not show up on the minimap.",
+				description = A_REPEATABLE_TREASURE_CHEST_THAT_DOES_NOT_SHOW_DESCRIPTION,
 				coords = {
 					{ 62.5, 29.0, REVENDRETH },
 					{ 63.4, 34.2, REVENDRETH },
@@ -458,12 +910,12 @@ maproot(SHADOWLANDS, REVENDRETH, {
 				},
 			}),
 			o(349794, {	-- Remlate's Hidden Cache
-				description = "Hug the cliff from the nearby flight path around the building.\nDrops 2 random green zone drops.",
+				description = HUG_THE_CLIFF_FROM_THE_NEARBY_FLIGHT_PATH_DESCRIPTION,
 				coord = { 61.5, 58.6, REVENDRETH },
 				questID = 59885,
 			}),
 			o(351487, {	-- Secret Treasure
-				description = "Find the small alcove at |cFFFFFFFF65.7, 42.9|r. On the wall behind a dark red oval rug is a single |cFFFFFFFFFlickering Candle|r. Click it to open up a secret passage beneath the rug. To exit after you collect the treasure, click the candle on the right-hand side of the stairs where you entered.",
+				description = FIND_THE_SMALL_ALCOVE_AT_ON_THE_WALL_DESCRIPTION,
 				coord = { 66.5, 42.8, REVENDRETH },
 				questID = 60197,
 				isDaily = true,	-- repeatable??
@@ -475,7 +927,7 @@ maproot(SHADOWLANDS, REVENDRETH, {
 				},
 			}),
 			o(351540, {	-- Secret Treasure
-				description = "Find a |cFFFFFFFFDredger's Hammer|r in the surrounding area (they sparkle), and use it to open the |cFFFFFFFFJammed Door|r in front of the treasure.\nRequires |cFFFFD700It Used to Be Quiet Here|r completed in order to see hammers.\n\nIf the door closes behind you, use the |cFFFFFFFFEscape Shovel|r on the wall.",
+				description = FIND_A_DREDGERS_HAMMER_IN_THE_SURROUNDING_AREA_DESCRIPTION,
 				sourceQuests = { 60487 },	-- It Used to Be Quiet Here
 				coord = { 73.8, 46.3, REVENDRETH },
 				questID = 60196,
@@ -487,7 +939,7 @@ maproot(SHADOWLANDS, REVENDRETH, {
 				},
 			}),
 			o(351541, {	-- Secret Treasure
-				description = "Enter the crypt at |cFFFFFFFF41.9, 50.0|r. Downstairs, go through the right-hand door. On the left side of the room is a bookshelf with a |cFFFFFFFFNondescript Book|r. Click the book, and the treasure will appear.",
+				description = ENTER_THE_CRYPT_AT_DOWNSTAIRS_GO_THROUGH_THE_DESCRIPTION,
 				coord = { 42.5, 50.3, REVENDRETH },
 				questID = 60198,
 				isDaily = true,
@@ -499,7 +951,7 @@ maproot(SHADOWLANDS, REVENDRETH, {
 				},
 			}),
 			o(351542, {	-- Secret Treasure
-				description = "Destroy the |cFFFFFFFFCracked Crate|r in the small alcove at |cFFFFFFFF74.6, 62.6|r. Turn the |cFFFFFFFFHidden Valve|r found inside, and find the treasure in the hidden chamber that opens up in the floor.",
+				description = DESTROY_THE_CRACKED_CRATE_IN_THE_SMALL_ALCOVE_DESCRIPTION,
 				coord = { 74.0, 61.9, REVENDRETH },
 				questID = 60199,
 				isDaily = true,
@@ -517,7 +969,7 @@ maproot(SHADOWLANDS, REVENDRETH, {
 				groups = { i(180173) },	-- House Grinchin Ring
 			}),
 			o(351543, {	-- Secret Treasure
-				description = "Do not take the mirror portal!  To the right of the mirror, there is a |cFFFFFFFFHanging Chain|r. Clicking the chain will pull you up to the tiny alcove above the treasure. Click the |cFFFFFFFFGrinchin Calligraphy Set|r on the desk to pick up the |cFFFFFFFFHouse Grinchin Ring|r, which will allow you to loot the treasure.",
+				description = DO_NOT_TAKE_THE_MIRROR_PORTAL_TO_THE_DESCRIPTION,
 				crs = { 169865 },	-- Treasure Guardian <House Grinchin>
 				coord = { 50.2, 49.0, REVENDRETH },
 				isDaily = true,
@@ -530,7 +982,7 @@ maproot(SHADOWLANDS, REVENDRETH, {
 				},
 			}),
 			o(351544, {	-- Secret Treasure
-				description = "Enter the crypt at |cFFFFFFFF55.2, 34.7|r. Downstairs, go through the right-hand door and defeat Lord Darion.\n\nWhen you turn to leave the room, you will see a painting on either side of the door. The one on the right side is a |cFFFFFFFFFlickering Portrait|r, and it has a hidden lever behind it that will open the door to the treasure. There are two more Venthyr guarding the chest.",
+				description = ENTER_THE_CRYPT_AT_DOWNSTAIRS_GO_THROUGH_THE_57824_DESCRIPTION,
 				coord = { 55.3, 35.9, REVENDRETH },
 				questID = 60201,
 				isDaily = true,
@@ -547,7 +999,7 @@ maproot(SHADOWLANDS, REVENDRETH, {
 				},
 			}),
 			o(351545, {	-- Secret Treasure
-				description = "Lord Scowl is imprisoned in a cage next to the treasure. Pick up a book from a nearby fallen cage, climb up the tree, give the book to Lord Scowl, and he will kick the treasure down to the ground for you.",
+				description = LORD_SCOWL_IS_IMPRISONED_IN_A_CAGE_NEXT_DESCRIPTION,
 				crs = { 169993 },	-- Lord Scowl
 				provider = { "i", 180220 },	-- Historical Treatise
 				coord = { 27.7, 48.7, REVENDRETH },
@@ -572,7 +1024,7 @@ maproot(SHADOWLANDS, REVENDRETH, {
 				},
 			}),
 			o(337241, {	-- Stashed Equipment
-				description = "Opening a Crypt Door with the Atonement Crypt Key has a chance to reveal this treasure.",
+				description = OPENING_A_CRYPT_DOOR_WITH_THE_ATONEMENT_CRYPT_F5EBB_DESCRIPTION,
 				sourceQuests = { 57928 },	-- Atonement Crypt Key
 				cost = { { "i", 172957, 1 } },	-- 1x Atonement Crypt Key
 				groups = {
@@ -589,7 +1041,7 @@ maproot(SHADOWLANDS, REVENDRETH, {
 				},
 			}),
 			o(353797, {	-- Stone Legion Supplies
-				description = "A repeatable treasure chest that does not show up on the minimap.",
+				description = A_REPEATABLE_TREASURE_CHEST_THAT_DOES_NOT_SHOW_DESCRIPTION,
 				coords = {
 					{ 26.3, 13.3, REVENDRETH },
 					{ 26.4, 17.2, REVENDRETH },
@@ -718,7 +1170,7 @@ maproot(SHADOWLANDS, REVENDRETH, {
 					isDaily = true,
 				}),
 				o(354190, {	-- Stoneborn Satchel
-					description = "You can jump down from the ledge above or use the Bounding Shroom at |cFFFFFFFF52.5, 59.2|r to reach the treasure.",
+					description = YOU_CAN_JUMP_DOWN_FROM_THE_LEDGE_ABOVE_DESCRIPTION,
 					coord = { 53.6, 57.3, REVENDRETH },
 					questID = 60983,
 					isDaily = true,	-- repeatable?
@@ -743,7 +1195,7 @@ maproot(SHADOWLANDS, REVENDRETH, {
 				}),
 			}),
 			o(357487, {	-- Stylish Parasol
-				description = "Go up the stairs that start at 41.3, 44.9.",
+				description = GO_UP_THE_STAIRS_THAT_START_AT_DESCRIPTION,
 				coord = { 38.4, 44.2, REVENDRETH },
 				questID = 61999,
 				groups = {
@@ -752,7 +1204,7 @@ maproot(SHADOWLANDS, REVENDRETH, {
 				},
 			}),
 			o(357697, {	-- Taskmaster's Trove
-				description = "Use the Ingress And Egress Rites at |cFFFFFFFF63.0, 72.1|r to see the Chest.",
+				description = USE_THE_INGRESS_AND_EGRESS_RITES_AT_TO_DESCRIPTION,
 				coords = {
 					{ 63.0, 72.1, REVENDRETH },
 					{ 62.8, 75.3, REVENDRETH },
@@ -772,7 +1224,7 @@ maproot(SHADOWLANDS, REVENDRETH, {
 			}),
 			header(HEADERS.Object, 352703, {	-- The Harvest
 				o(352703, {	-- The Harvest
-					description = "Read the |cFFFFFFFFNote What Says Where You Put The Key|r near the treasure to figure out where the key is.\n\n- 'By one of those big lamps' = |cFFFFFFFF43.8, 41.4|r / |cFFFFFFFF41.6, 41.2|r\n- 'In another storehouse' = |cFFFFFFFF38.2, 43.7|r",
+					description = READ_THE_NOTE_WHAT_SAYS_WHERE_YOU_PUT_DESCRIPTION,
 					coord = { 38.5, 39.9, REVENDRETH },
 					cost = { { "i", 179823, 1 } },	-- The Harvest Key
 					questID = 60579,
@@ -835,7 +1287,7 @@ maproot(SHADOWLANDS, REVENDRETH, {
 				},
 			}),
 			o(349793, {	-- Wayfarer's Abandoned Spoils
-				description = "Use the nearby Bounding Shroom to get up to the treasure.",
+				description = USE_THE_NEARBY_BOUNDING_SHROOM_TO_GET_UP_DESCRIPTION,
 				coord = { 68.4, 64.4, REVENDRETH },
 				questID = 59884,
 			}),

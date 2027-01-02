@@ -2,6 +2,26 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local YOU_MUST_KEEP_THIS_IN_YOUR_BAGS_FOR_DESCRIPTION = createLocalizationString({
+	readable = "You must keep this in your bags for the Fel Creep, Tainted Vitriol, and Corrupted Soul...",
+	constant = "YOU_MUST_KEEP_THIS_IN_YOUR_BAGS_FOR_DESCRIPTION",
+	export = true,
+	text = {
+		en = "You must keep this in your bags for the Fel Creep, Tainted Vitriol, and Corrupted Soul Shards to drop from the various means of gathering.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "你必须把这个物品留在背包中，才能让魔化蔓藤、污染硫酸和腐蚀灵魂碎片通过各种采集方式掉落。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(MAP.KALIMDOR, MAP.FELWOOD, {
 	lore = "Once a wooded paradise, Felwood bears a ten-thousand-year-old curse. The trees, land and creatures are twisted and evil, violent and wild. Cursed ancients and furbolg maul any who come close, and satyrs hold depraved court near tainted moonwells. The animals within are mad and brutal and have no fear of humanoids. The undead and demons that survived the Third War fled here as well, and hide in the deep tangles. Felwood is a chaos of battling creatures, and blood soaks the ground. The infamous Shadow Council, a group of orc warlocks loyal to the Burning Legion, hides somewhere within.\n\nAlliance heroes, particularly druids, make forays into the cursed wood in attempts to destroy some of the larger menaces, root out the Shadow Council, and perhaps, some day, restore the land to its former legacy.",
 	icon = 236763,
@@ -40,13 +60,13 @@ maproot(MAP.KALIMDOR, MAP.FELWOOD, {
 		}),
 		prof(HERBALISM, {
 			i(11514, {	-- Fel Creep
-				description = "In order for this to drop while Herbing, you must have the Cenarion Beacon in your bags.",
+				description = [[~L.IN_ORDER_FOR_THIS_TO_DROP_WHILE_HERBING_DESCRIPTION]],
 				provider = { "i", 11511 },	-- Cenarion Beacon
 			}),
 		}),
 		prof(MINING, {
 			i(11513, {	-- Tainted Vitriol
-				description = "In order for this to drop while Mining, you must have the Cenarion Beacon in your bags.",
+				description = [[~L.IN_ORDER_FOR_THIS_TO_DROP_WHILE_MINING_DESCRIPTION]],
 				provider = { "i", 11511 },	-- Cenarion Beacon
 			}),
 		}),
@@ -261,7 +281,7 @@ maproot(MAP.KALIMDOR, MAP.FELWOOD, {
 						},
 					}),
 					i(11511, {	-- Cenarion Beacon
-						description = "You must keep this in your bags for the Fel Creep, Tainted Vitriol, and Corrupted Soul Shards to drop from the various means of gathering.",
+						description = YOU_MUST_KEEP_THIS_IN_YOUR_BAGS_FOR_DESCRIPTION,
 					}),
 				},
 			},
@@ -341,7 +361,7 @@ maproot(MAP.KALIMDOR, MAP.FELWOOD, {
 							{ "i", 12565 },	-- Winna's Kitten Carrier
 						},
 						coord = { 32.0, 66.0, MAP.FELWOOD },
-						description = "When you get back to Winna, the cat stops, and you have to TALK TO THE CAT.",
+						description = [[~L.WHEN_YOU_GET_BACK_TO_WINNA_THE_CAT_DESCRIPTION]],
 					}),
 				},
 			}),
@@ -857,11 +877,11 @@ maproot(MAP.KALIMDOR, MAP.FELWOOD, {
 							{ "i", 220167 },	-- Shimmering Grave Dust
 							{ "o", 441222 },	-- Grave Mound
 						},
-						description = "You can find this after killing Princess in Maraudon, right in front of Zaetar's Spirit next to his feet.",
+						description = [[~L.YOU_CAN_FIND_THIS_AFTER_KILLING_PRINCESS_IN_DESCRIPTION]],
 					}),
 					objective(3, {	-- 0/1 Triple-Brewed Molten Lager
 						provider = { "i", 220168 },	-- Triple-Brewed Molten Lager
-						description = "Sold by Plugger Spazzring in Blackrock Depths.",
+						description = [[~L.SOLD_BY_PLUGGER_SPAZZRING_IN_BLACKROCK_DEPTHS_DESCRIPTION]],
 					}),
 					q(81944, {	-- A Newly Discovered Purpose...
 						qg = 214529,	-- Brave Stonetorch
@@ -904,7 +924,7 @@ maproot(MAP.KALIMDOR, MAP.FELWOOD, {
 				groups = {
 					{
 						itemID = 11445,	-- Flute of the Ancients
-						description = "You need to save this flute for the 'Ancient Spirit' escort quest, then you can safely discard it.",
+						description = [[~L.YOU_NEED_TO_SAVE_THIS_FLUTE_FOR_THE_DESCRIPTION]],
 					},
 				},
 			}),
@@ -1716,11 +1736,11 @@ maproot(MAP.KALIMDOR, MAP.FELWOOD, {
 				},
 			}),
 			i(11515, {	-- Corrupted Soul Shard
-				description = "In order for this to drop by killing mobs, you must have the Cenarion Beacon in your bags.",
+				description = [[~L.IN_ORDER_FOR_THIS_TO_DROP_BY_KILLING_DESCRIPTION]],
 				provider = { "i", 11511 },	-- Cenarion Beacon
 			}),
 			i(21377, {	-- Deadwood Headdress Feather
-				description = "Drops commonly from all Deadwood furbolgs, and can be turned in to the NPCs named Grazle and Nafien for Timbermaw Hold reputation. Each turn in requires 5 Deadwood Headdress Feathers. Grazle can be found in the southmost part of the zone, in the Emerald Sanctuary. Nafien can be found in the northernmost part of the zone, by the entrance to Timbermaw Hold.",
+				description = [[~L.DROPS_COMMONLY_FROM_ALL_DEADWOOD_FURBOLGS_AND_CAN_DESCRIPTION]],
 				crs = {
 					9462,	-- Chieftain Bloodmaw
 					7157,	-- Deadwood Avenger

@@ -2,6 +2,242 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local MOST_COMMON_AS_SECONDARY_PET_IN_TWILIGHT_HIGHLANDS_DESCRIPTION = createLocalizationString({
+	readable = "Most common as secondary pet in Twilight Highlands. The given coordinates only indicate...",
+	constant = "MOST_COMMON_AS_SECONDARY_PET_IN_TWILIGHT_HIGHLANDS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Most common as secondary pet in Twilight Highlands. The given coordinates only indicates the wider areas where they can be found as primary pets.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在暮光高地作为次要宠物最为常见。所给坐标仅表示其作为主要宠物时可能出现的较大范围。",
+		-- TODO: tw = "",
+	},
+});
+local COMMONLY_FOUND_IN_THE_FORESTS_OF_TWILIGHT_HIGHLANDS_DESCRIPTION = createLocalizationString({
+	readable = "Commonly found in the forests of Twilight Highlands.",
+	constant = "COMMONLY_FOUND_IN_THE_FORESTS_OF_TWILIGHT_HIGHLANDS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Commonly found in the forests of Twilight Highlands.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "常见于暮光高地的森林中。",
+		-- TODO: tw = "",
+	},
+});
+local COMMONLY_FOUND_AROUND_VERMILLION_REDOUBT_IN_TWILIGHT_HIGHLANDS_DESCRIPTION = createLocalizationString({
+	readable = "Commonly found around Vermillion Redoubt in Twilight Highlands.",
+	constant = "COMMONLY_FOUND_AROUND_VERMILLION_REDOUBT_IN_TWILIGHT_HIGHLANDS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Commonly found around Vermillion Redoubt in Twilight Highlands.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "常见于暮光高地的朱红堡垒附近。",
+		-- TODO: tw = "",
+	},
+});
+local MOST_COMMONLY_FOUND_THOROUGH_THE_VERALL_RIVER_VALLEY_DESCRIPTION = createLocalizationString({
+	readable = "Most commonly found thorough the Verall River valley in Twilight Highlands. Can also be...",
+	constant = "MOST_COMMONLY_FOUND_THOROUGH_THE_VERALL_RIVER_VALLEY_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Most commonly found thorough the Verall River valley in Twilight Highlands. Can also be found scattered around north of the river valley, as well as around Badlands and Tanaris.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "最常见于暮光高地的维拉尔河谷。在河谷以北以及荒芜之地和塔纳利斯周边也能零散发现。",
+		-- TODO: tw = "",
+	},
+});
+local FOUND_WITHIN_THE_BREACHES_CAUSED_BY_TWILIGHT_CULTISTS_DESCRIPTION = createLocalizationString({
+	readable = "Found within the breaches caused by Twilight cultists.",
+	constant = "FOUND_WITHIN_THE_BREACHES_CAUSED_BY_TWILIGHT_CULTISTS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Found within the breaches caused by Twilight cultists.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "可在暮光教徒造成的裂隙中找到。",
+		-- TODO: tw = "",
+	},
+});
+local COMMONLY_FOUND_IN_AREAS_DEFILED_BY_TWILIGHT_CULTISTS_DESCRIPTION = createLocalizationString({
+	readable = "Commonly found in areas defiled by Twilight cultists or their allies in Twilight Highla...",
+	constant = "COMMONLY_FOUND_IN_AREAS_DEFILED_BY_TWILIGHT_CULTISTS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Commonly found in areas defiled by Twilight cultists or their allies in Twilight Highlands and Deepholm.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "常见于暮光高地和深岩之洲中被暮光教徒或其盟友污染的区域。",
+		-- TODO: tw = "",
+	},
+});
+local FOUND_OUTSIDE_GRIM_BATOL_PHASING_MIGHT_REQUIRE_QUESTING_DESCRIPTION = createLocalizationString({
+	readable = "Found outside Grim Batol, phasing might require questing through Twilight Highlands. On...",
+	constant = "FOUND_OUTSIDE_GRIM_BATOL_PHASING_MIGHT_REQUIRE_QUESTING_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Found outside Grim Batol, phasing might require questing through Twilight Highlands. Only spawns as Uncommon pets, if you want a Rare quality pet you have to upgrade with a battlestone.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "可在格瑞姆巴托外找到，受位面影响可能需要完成暮光高地的任务线。野外只刷新优秀品质的宠物，要升至精良品质需使用战斗石。",
+		-- TODO: tw = "",
+	},
+});
+local FOUND_IN_THE_ALLIANCE_VILLAGES_KIRTHAVEN_AND_THUNDERMAR_DESCRIPTION = createLocalizationString({
+	readable = "Found in the Alliance villages Kirthaven and Thundermar. Horde players CANNOT interact...",
+	constant = "FOUND_IN_THE_ALLIANCE_VILLAGES_KIRTHAVEN_AND_THUNDERMAR_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Found in the Alliance villages Kirthaven and Thundermar. Horde players CANNOT interact with the hatchlings to initiate pet battle due to faction alignment, any attempts will only attack them. If you absolutely want to get this pet with a Horde character, they can appear as secondary pets near the villages.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "可在联盟村庄基尔哈文和桑德玛尔找到。由于阵营归属，部落玩家不能与蛮锤狮鹫幼崽互动来开启宠物对战，任何尝试都只会攻击它们。如果你非常想用部落角色获得此宠物，它们可能会作为次要宠物出现在村庄附近。",
+		-- TODO: tw = "",
+	},
+});
+local VERY_COMMON_PET_IN_THE_FORESTS_OF_TWILIGHT_DESCRIPTION = createLocalizationString({
+	readable = "Very common pet in the forests of Twilight Highlands.",
+	constant = "VERY_COMMON_PET_IN_THE_FORESTS_OF_TWILIGHT_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Very common pet in the forests of Twilight Highlands.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "暮光高地森林中非常常见的宠物。",
+		-- TODO: tw = "",
+	},
+});
+local YOU_MUST_DIE_FOR_THIS_QUEST_TO_CONTINUE_DESCRIPTION = createLocalizationString({
+	readable = "You must die for this quest to continue.",
+	constant = "YOU_MUST_DIE_FOR_THIS_QUEST_TO_CONTINUE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "You must die for this quest to continue.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "你必须死亡才能继续此任务。",
+		-- TODO: tw = "",
+	},
+});
+local MUST_BE_ON_IF_THE_KEY_FITS_TO_DESCRIPTION = createLocalizationString({
+	readable = "Must be on If the Key Fits to receive this quest.",
+	constant = "MUST_BE_ON_IF_THE_KEY_FITS_TO_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Must be on |cFFFFD700If the Key Fits|r to receive this quest.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "必须处于|cFFFFD700如果钥匙合用|r任务阶段才能接到此任务。",
+		-- TODO: tw = "",
+	},
+});
+local AETHARON_CAN_BE_FOUND_ON_A_FLOATING_ISLAND_DESCRIPTION = createLocalizationString({
+	readable = "Aetharon can be found on a floating island above the ground.",
+	constant = "AETHARON_CAN_BE_FOUND_ON_A_FLOATING_ISLAND_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Aetharon can be found on a floating island above the ground.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "埃萨隆位于地面之上的一座浮岛上。",
+		-- TODO: tw = "",
+	},
+});
+local YOU_CAN_RECEIVE_A_FACTION_REP_DISCOUNT_BY_DESCRIPTION = createLocalizationString({
+	readable = "You can receive a faction rep discount by purchasing this item from Craw MacGraw.",
+	constant = "YOU_CAN_RECEIVE_A_FACTION_REP_DISCOUNT_BY_DESCRIPTION",
+	export = true,
+	text = {
+		en = "You can receive a faction rep discount by purchasing this item from |cFFFFFFFFCraw MacGraw|r.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "从|cFFFFFFFF克劳·麦克格劳|r处购买此物品可以享受阵营声望折扣。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(EASTERN_KINGDOMS, TWILIGHT_HIGHLANDS, {
 	lore = "Twilight Highlands is a new zone in Cataclysm. It is currently home of the Wildhammer dwarves and the Dragonmaw Orcs, both whom inhabited Grim Batol in the recent past. Twilight Cultists have also inhabited the area, sensing the presence of the Old Gods nearby, which is explored in the questline related to Consumed by Nightmare. There's also a Ring of Blood-style quest series that rewards a good weapon: Round Three. Fight!",
 	timeline = { ADDED_4_0_3 },
@@ -126,7 +362,7 @@ maproot(EASTERN_KINGDOMS, TWILIGHT_HIGHLANDS, {
 			}},
 			groups = {
 				pet(550, {	-- Highlands Mouse (PET!)
-					description = "Most common as secondary pet in Twilight Highlands. The given coordinates only indicates the wider areas where they can be found as primary pets.",
+					description = MOST_COMMON_AS_SECONDARY_PET_IN_TWILIGHT_HIGHLANDS_DESCRIPTION,
 					coords = {
 						{ 45.6, 41.3, TWILIGHT_HIGHLANDS },	-- Southwestern Ruins of Thundermar
 						{ 50.6, 32.2, TWILIGHT_HIGHLANDS },	-- Northeastern Ruins of Thundermar
@@ -136,7 +372,7 @@ maproot(EASTERN_KINGDOMS, TWILIGHT_HIGHLANDS, {
 					},
 				}),
 				pet(823, {	-- Highlands Skunk (PET!)
-					description = "Commonly found in the forests of Twilight Highlands.",
+					description = COMMONLY_FOUND_IN_THE_FORESTS_OF_TWILIGHT_HIGHLANDS_DESCRIPTION,
 					coords = {
 						{ 45.6, 41.3, TWILIGHT_HIGHLANDS },	-- Southwestern Ruins of Thundermar
 						{ 50.6, 32.2, TWILIGHT_HIGHLANDS },	-- Northeastern Ruins of Thundermar
@@ -147,7 +383,7 @@ maproot(EASTERN_KINGDOMS, TWILIGHT_HIGHLANDS, {
 					},
 				}),
 				pet(645, {	-- Highlands Turkey (PET!)
-					description = "Commonly found around Vermillion Redoubt in Twilight Highlands.",
+					description = COMMONLY_FOUND_AROUND_VERMILLION_REDOUBT_IN_TWILIGHT_HIGHLANDS_DESCRIPTION,
 					coords = {
 						{ 46.5, 25.1, TWILIGHT_HIGHLANDS },	-- North of Thundermaw
 						{ 29.8, 25.13, TWILIGHT_HIGHLANDS },	-- Vermillion Redoubt
@@ -156,7 +392,7 @@ maproot(EASTERN_KINGDOMS, TWILIGHT_HIGHLANDS, {
 					},
 				}),
 				pet(431, {	-- Rattlesnake (PET!)
-					description = "Most commonly found thorough the Verall River valley in Twilight Highlands. Can also be found scattered around north of the river valley, as well as around Badlands and Tanaris.",
+					description = MOST_COMMONLY_FOUND_THOROUGH_THE_VERALL_RIVER_VALLEY_DESCRIPTION,
 					coords = {
 						{ 48.9, 36.55, TANARIS },	-- South of Gadgetzan
 						{ 65.75, 41.0, TWILIGHT_HIGHLANDS },	-- Verall Delta
@@ -165,7 +401,7 @@ maproot(EASTERN_KINGDOMS, TWILIGHT_HIGHLANDS, {
 					},
 				}),
 				pet(552, {	-- Twilight Fiendling (PET!)
-					description = "Found within the breaches caused by Twilight cultists.",
+					description = FOUND_WITHIN_THE_BREACHES_CAUSED_BY_TWILIGHT_CULTISTS_DESCRIPTION,
 					coords = {
 						{ 59.6, 51.0, TWILIGHT_HIGHLANDS },	-- The Devouring Breach
 						{ 40.2, 47.6, TWILIGHT_HIGHLANDS },	-- The Twilight Breach
@@ -173,7 +409,7 @@ maproot(EASTERN_KINGDOMS, TWILIGHT_HIGHLANDS, {
 					},
 				}),
 				pet(470, {	-- Twilight Spider (PET!)
-					description = "Commonly found in areas defiled by Twilight cultists or their allies in Twilight Highlands and Deepholm.",
+					description = COMMONLY_FOUND_IN_AREAS_DEFILED_BY_TWILIGHT_CULTISTS_DESCRIPTION,
 					coords = {
 						{ 68.5, 16.0, AZSHARA },	-- Sable Ridge
 						{ 40.1, 71.0, DEEPHOLM },	-- Master's Gate
@@ -187,19 +423,19 @@ maproot(EASTERN_KINGDOMS, TWILIGHT_HIGHLANDS, {
 					},
 				}),
 				pet(2677, {	-- Twilight Whelpling (PET!)
-					description = "Found outside Grim Batol, phasing might require questing through Twilight Highlands. Only spawns as Uncommon pets, if you want a Rare quality pet you have to upgrade with a battlestone.",
+					description = FOUND_OUTSIDE_GRIM_BATOL_PHASING_MIGHT_REQUIRE_QUESTING_DESCRIPTION,
 					coord = { 19.5, 58.6, TWILIGHT_HIGHLANDS },	-- Outside Grim Batol
 					timeline = { ADDED_8_2_0 },
 				}),
 				pet(548, {	-- Wildhammer Gryphon Hatchling (PET!)
-					description = "Found in the Alliance villages Kirthaven and Thundermar. Horde players CANNOT interact with the hatchlings to initiate pet battle due to faction alignment, any attempts will only attack them. If you absolutely want to get this pet with a Horde character, they can appear as secondary pets near the villages.",
+					description = FOUND_IN_THE_ALLIANCE_VILLAGES_KIRTHAVEN_AND_THUNDERMAR_DESCRIPTION,
 					coords = {
 						{ 56.4, 15.8, TWILIGHT_HIGHLANDS },	-- Kirthaven
 						{ 48.4, 28.6, TWILIGHT_HIGHLANDS },	-- Thundermar
 					},
 				}),
 				pet(549, {	-- Yellow-Bellied Marmot (PET!)
-					description = "Very common pet in the forests of Twilight Highlands.",
+					description = VERY_COMMON_PET_IN_THE_FORESTS_OF_TWILIGHT_DESCRIPTION,
 					coords = {
 						{ 45.6, 41.3, TWILIGHT_HIGHLANDS },	-- Southwestern Ruins of Thundermar
 						{ 50.6, 32.2, TWILIGHT_HIGHLANDS },	-- Northeastern Ruins of Thundermar
@@ -339,13 +575,13 @@ maproot(EASTERN_KINGDOMS, TWILIGHT_HIGHLANDS, {
 					i(22739),	-- Tome of Polymorph: Turtle (CI!)
 				}),
 				i(68050, {	-- Shatterscale Mightfish
-					description = "Can be caught by fishing in lava using a special lure.",
+					description = [[~L.CAN_BE_CAUGHT_BY_FISHING_IN_LAVA_USING_DESCRIPTION]],
 					provider = { "i", 68049 },	-- Heat-Treated Spinning Lure
 					coord = { 41.0, 79.1, TWILIGHT_HIGHLANDS },	-- Cannon's Inferno
 				}),
 			}),
 			prof(MINING, {
-				description = "Elementium Veins (0.05% Drop Rate) and Rich Elementium Veins (0.08% Drop Rate) require a mining skill of 475-500.",
+				description = [[~L.ELEMENTIUM_VEINS_DROP_RATE_AND_RICH_ELEMENTIUM_VEINS_DESCRIPTION]],
 				groups = {
 					i(67282),	-- Elementium Geode (PET!)
 				},
@@ -933,7 +1169,7 @@ maproot(EASTERN_KINGDOMS, TWILIGHT_HIGHLANDS, {
 				},
 			}),
 			q(27377, {	-- Devoured
-				description = "You must die for this quest to continue.",
+				description = YOU_MUST_DIE_FOR_THIS_QUEST_TO_CONTINUE_DESCRIPTION,
 				sourceQuest = 27376,	-- The Maw of Iso'rath
 				qg = 47991,	-- Earthcaller Yevaa
 				coord = { 48.3, 14.5, TWILIGHT_HIGHLANDS },
@@ -1331,7 +1567,7 @@ maproot(EASTERN_KINGDOMS, TWILIGHT_HIGHLANDS, {
 				coord = { 59.0, 69.8, TWILIGHT_HIGHLANDS },
 			}),
 			q(27500, {	-- Four Heads are Better Than None (A)
-				description = "Automatically granted.",
+				description = [[~L.AUTOMATICALLY_GRANTED_DESCRIPTION]],
 				sourceQuests = {
 					27498,	-- Signal the Attack (Automatically granted)
 					27588,	-- Signal the Attack (Kurdran Wildhammer)
@@ -1390,7 +1626,7 @@ maproot(EASTERN_KINGDOMS, TWILIGHT_HIGHLANDS, {
 				},
 			}),
 			q(27501, {	-- Four Heads are Better than None (H)
-				description = "Automatically granted.",
+				description = [[~L.AUTOMATICALLY_GRANTED_DESCRIPTION]],
 				sourceQuests = {
 					27499,	-- Signal the Attack (Automatically granted)
 					27590,	-- Signal the Attack (Warlord Zaela)
@@ -1624,7 +1860,7 @@ maproot(EASTERN_KINGDOMS, TWILIGHT_HIGHLANDS, {
 				},
 			}),
 			q(27638, {	-- Just You and Garona
-				description = "Automatically granted.",
+				description = [[~L.AUTOMATICALLY_GRANTED_DESCRIPTION]],
 				sourceQuest = 27503,	-- Up to the Citadel
 				races = HORDE_ONLY,
 			}),
@@ -1635,7 +1871,7 @@ maproot(EASTERN_KINGDOMS, TWILIGHT_HIGHLANDS, {
 				races = HORDE_ONLY,
 			}),
 			q(27636, {	-- Just You and Mathias
-				description = "Automatically granted.",
+				description = [[~L.AUTOMATICALLY_GRANTED_DESCRIPTION]],
 				sourceQuest = 27502,	-- Up to the Citadel
 				races = ALLIANCE_ONLY,
 			}),
@@ -2136,7 +2372,7 @@ maproot(EASTERN_KINGDOMS, TWILIGHT_HIGHLANDS, {
 				races = HORDE_ONLY,
 			}),
 			q(28107, {	-- Paving the Way (A)
-				description = "Must be on |cFFFFD700If the Key Fits|r to receive this quest.",
+				description = MUST_BE_ON_IF_THE_KEY_FITS_TO_DESCRIPTION,
 				sourceQuest = 28108,	-- If the Key Fits
 				qg = 47611,	-- Highbank Lieutenant
 				coord = { 26.0, 38.9, TWILIGHT_HIGHLANDS },
@@ -2198,7 +2434,7 @@ maproot(EASTERN_KINGDOMS, TWILIGHT_HIGHLANDS, {
 				},
 			}),
 			q(27659, {	-- Portal Overlord
-				description = "Aetharon can be found on a floating island above the ground.",
+				description = AETHARON_CAN_BE_FOUND_ON_A_FLOATING_ISLAND_DESCRIPTION,
 				sourceQuests = { 27657, 27658 },	-- Help From the Earthcaller (A/H)
 				qg = 46242,	-- Earthcaller Yevaa
 				coord = { 37.5, 88.6, TWILIGHT_HIGHLANDS },
@@ -2519,7 +2755,7 @@ maproot(EASTERN_KINGDOMS, TWILIGHT_HIGHLANDS, {
 				},
 			}),
 			q(27498, {	-- Signal the Attack (A)
-				description = "Automatically granted.",
+				description = [[~L.AUTOMATICALLY_GRANTED_DESCRIPTION]],
 				sourceQuest = 27494,	-- Move the Mountain
 				races = ALLIANCE_ONLY,
 				groups = {
@@ -2529,7 +2765,7 @@ maproot(EASTERN_KINGDOMS, TWILIGHT_HIGHLANDS, {
 				},
 			}),
 			q(27499, {	-- Signal the Attack (H)
-				description = "Automatically granted.",
+				description = [[~L.AUTOMATICALLY_GRANTED_DESCRIPTION]],
 				sourceQuest = 27495,	-- Move the Mountain
 				races = HORDE_ONLY,
 				groups = {
@@ -3437,7 +3673,7 @@ maproot(EASTERN_KINGDOMS, TWILIGHT_HIGHLANDS, {
 						cost = { { "g", 10000000 } },	-- 1,000g
 					}),
 					i(246108, {	-- Embellished Dwarven Tome (DECOR!)
-						description = "You can receive a faction rep discount by purchasing this item from |cFFFFFFFFCraw MacGraw|r.",
+						description = YOU_CAN_RECEIVE_A_FACTION_REP_DISCOUNT_BY_DESCRIPTION,
 						minReputation = { FACTION_WILDHAMMER_CLAN, HONORED },
 						cost = { { "g", 20000000 } },	-- 2,000g
 					}),
@@ -3445,7 +3681,7 @@ maproot(EASTERN_KINGDOMS, TWILIGHT_HIGHLANDS, {
 						cost = { { "g", 15000000 } },	-- 1,500g
 					}),
 					i(246425, {	-- Round Dwarven Table (DECOR!)
-						description = "You can receive a faction rep discount by purchasing this item from |cFFFFFFFFCraw MacGraw|r.",
+						description = YOU_CAN_RECEIVE_A_FACTION_REP_DISCOUNT_BY_DESCRIPTION,
 						minReputation = { FACTION_WILDHAMMER_CLAN, FRIENDLY },
 						cost = { { "g", 4000000 } },	-- 400g
 					}),
@@ -3509,7 +3745,7 @@ maproot(EASTERN_KINGDOMS, TWILIGHT_HIGHLANDS, {
 						i(62430),	-- Gryphon Talon Gauntlets
 						i(62427),	-- Band of Singing Grass
 						i(62422, {	-- Arcanum of the Wildhammer
-							description = "This version is only visible on the vendor when you aren't at the required reputation to purchase it yet on your current character.",
+							description = [[~L.THIS_VERSION_IS_ONLY_VISIBLE_ON_THE_VENDOR_DESCRIPTION]],
 							timeline = { REMOVED_5_0_4 },
 							filterID = CONSUMABLES,
 						}),
@@ -3547,7 +3783,7 @@ maproot(EASTERN_KINGDOMS, TWILIGHT_HIGHLANDS, {
 						i(62420),	-- Withered Dream Belt
 						i(62418),	-- Boots of Sullen Rock
 						i(62368, {	-- Arcanum of the Dragonmaw
-							description = "This version is only visible on the vendor when you aren't at the required reputation to purchase it yet on your current character.",
+							description = [[~L.THIS_VERSION_IS_ONLY_VISIBLE_ON_THE_VENDOR_DESCRIPTION]],
 							timeline = { REMOVED_5_0_4 },
 							filterID = CONSUMABLES,
 						}),

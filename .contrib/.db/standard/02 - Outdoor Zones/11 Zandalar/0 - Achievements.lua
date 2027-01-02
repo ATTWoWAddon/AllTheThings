@@ -2,6 +2,44 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local THIS_RARE_SHARES_RESPAWN_WITH_THUDERFOOT_AND_KILTAWAN_DESCRIPTION = createLocalizationString({
+	readable = "This rare shares respawn with Thuderfoot (67.73 29.03) and Kil'Tawan (69.2 30.4) so kil...",
+	constant = "THIS_RARE_SHARES_RESPAWN_WITH_THUDERFOOT_AND_KILTAWAN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This rare shares respawn with Thuderfoot (67.73 29.03) and Kil'Tawan (69.2 30.4) so kill them if you need it. To make things worse they don't spawn every day.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "这只稀有怪物与雷足(67.73 29.03)及基尔塔万(69.2 30.4)共享刷新，所以如果你需要它，就去击杀它们。更糟的是，它们并非每天都会刷新。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_RARE_SHARES_RESPAWN_WITH_AZURESAIL_AND_KILTAWAN_DESCRIPTION = createLocalizationString({
+	readable = "This rare shares respawn with Azuresail (67.10 26.57) and Kil'Tawan (69.2 30.4) so kill...",
+	constant = "THIS_RARE_SHARES_RESPAWN_WITH_AZURESAIL_AND_KILTAWAN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This rare shares respawn with Azuresail (67.10 26.57) and Kil'Tawan (69.2 30.4) so kill them if you need it. To make things worse they don't spawn every day.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "这只稀有怪物与碧蓝之帆(67.10 26.57)及基尔塔万(69.2 30.4)共享刷新，所以如果你需要它，就去击杀它们。更糟的是，它们并非每天都会刷新。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(ZANDALAR, {
 	n(ACHIEVEMENTS, {
 		timeline = { ADDED_8_0_1 },
@@ -137,7 +175,7 @@ maproot(ZANDALAR, {
 			ach(13048, {	-- Life Finds a Way... To Die!
 				crit(41676, {		-- Azuresail the Diemetrodon slain
 					coord = { 67.10, 26.57, ZULDAZAR },
-					description = "This rare shares respawn with Thuderfoot (67.73 29.03) and Kil'Tawan (69.2 30.4) so kill them if you need it. To make things worse they don't spawn every day.",
+					description = THIS_RARE_SHARES_RESPAWN_WITH_THUDERFOOT_AND_KILTAWAN_DESCRIPTION,
 				}),
 				crit(41677, {		-- King K'tal the Devilsaur slain
 					coord = { 71.24, 21.84, ZULDAZAR },
@@ -156,7 +194,7 @@ maproot(ZANDALAR, {
 				}),
 				crit(41675, {		-- Thuderfoot the Brutosaur slain
 					coord = { 67.73, 29.03, ZULDAZAR },
-					description = "This rare shares respawn with Azuresail (67.10 26.57) and Kil'Tawan (69.2 30.4) so kill them if you need it. To make things worse they don't spawn every day.",
+					description = THIS_RARE_SHARES_RESPAWN_WITH_AZURESAIL_AND_KILTAWAN_DESCRIPTION,
 				}),
 				crit(41672, {		-- Queenfeather the Ravasaur slain
 					coord = { 71.13, 40.34, ZULDAZAR },

@@ -2,6 +2,26 @@
 --      P L A Y E R   V S   P L A Y E R      --
 -----------------------------------------------
 
+-- Descriptions used by this file.
+local REWARDED_FROM_THE_FIRST_ARENA_WIN_INCLUDING_TRAINING_DESCRIPTION = createLocalizationString({
+	readable = "Rewarded from the first Arena win, including training grounds.",
+	constant = "REWARDED_FROM_THE_FIRST_ARENA_WIN_INCLUDING_TRAINING_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Rewarded from the first Arena win, including training grounds.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "首次竞技场获胜时奖励，包括训练场。",
+		-- TODO: tw = "",
+	},
+});
+
 root(ROOTS.PVP, pvp(expansion(EXPANSION.MID, {
 	n(SEASON_VENOMOUS_PVP, {
 		timeline = { ADDED_12_1_0 },
@@ -855,7 +875,7 @@ root(ROOTS.PVP, pvp(expansion(EXPANSION.MID, {
 			n(REWARDS, {
 				i(275634, {	-- Artisan's Consortium Flyer (QS!)
 					timeline = { REMOVED_12_2_0 },
-					description = "Rewarded from the first Arena win, including training grounds.",
+					description = REWARDED_FROM_THE_FIRST_ARENA_WIN_INCLUDING_TRAINING_DESCRIPTION,
 				}),
 			}),
 		},

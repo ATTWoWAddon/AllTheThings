@@ -103,7 +103,7 @@ maproot(KALIMDOR, THOUSAND_NEEDLES, {
 				},
 			}),
 			q(4881, {	-- Assassination Plot
-				description = "The item that starts this quest is dropped by Galak Messengers.",
+				description = [[~L.THE_ITEM_THAT_STARTS_THIS_QUEST_IS_DROPPED_DESCRIPTION]],
 				qs = 12564,	-- Assassination Note (QS!)
 				coord = { 21.2, 32.0, THOUSAND_NEEDLES },
 				races = HORDE_ONLY,
@@ -126,7 +126,7 @@ maproot(KALIMDOR, THOUSAND_NEEDLES, {
 				lvl = 30,
 				groups = {
 					i(5178, {	-- Air Totem
-						description = "You must keep this in your bags forever.",
+						description = [[~L.YOU_MUST_KEEP_THIS_IN_YOUR_BAGS_FOREVER_DESCRIPTION]],
 					}),
 				},
 			}),
@@ -138,7 +138,7 @@ maproot(KALIMDOR, THOUSAND_NEEDLES, {
 				lvl = 30,
 				groups = {
 					i(5178, {	-- Air Totem
-						description = "You must keep this in your bags forever.",
+						description = [[~L.YOU_MUST_KEEP_THIS_IN_YOUR_BAGS_FOREVER_DESCRIPTION]],
 					}),
 				},
 			}),
@@ -225,7 +225,7 @@ maproot(KALIMDOR, THOUSAND_NEEDLES, {
 				groups = {
 					objective(1, {	-- Secret phrase found
 						provider = { "n", 6626 },	-- "Plucky" Johnson
-						description = "Target Plucky and then use /beckon at him.",
+						description = [[~L.TARGET_PLUCKY_AND_THEN_USE_BECKON_AT_HIM_DESCRIPTION]],
 						coord = { 79.6, 75.6, THOUSAND_NEEDLES },
 					}),
 				},
@@ -644,7 +644,7 @@ maproot(KALIMDOR, THOUSAND_NEEDLES, {
 				lvl = 25,
 				groups = {
 					objective(1, {	-- Answer Braug Dimspirit's question correctly
-						description = "The answer is Neltharion.",
+						description = [[~L.THE_ANSWER_IS_NELTHARION_DESCRIPTION]],
 					}),
 				},
 			}),
@@ -664,7 +664,7 @@ maproot(KALIMDOR, THOUSAND_NEEDLES, {
 				lvl = 25,
 				groups = {
 					objective(1, {	-- Answer Parqual Fintallas' question correctly
-						description = "The answer is Nerzhul.",
+						description = [[~L.THE_ANSWER_IS_NERZHUL_DESCRIPTION]],
 					}),
 				},
 			}),
@@ -781,7 +781,7 @@ maproot(KALIMDOR, THOUSAND_NEEDLES, {
 				},
 			}),
 			q(1191, {	-- Zamek's Distraction
-				description = "This quest is repeatable, but can only be completed while you have the quest \"Keeping Pace\" in your quest log.",
+				description = [[~L.THIS_QUEST_IS_REPEATABLE_BUT_CAN_ONLY_BE_9D32E_DESCRIPTION]],
 				altQuests = { 1190 },	-- Keeping Pace
 				qg = 4709,	-- Zamek
 				coord = { 79.8, 77.0, THOUSAND_NEEDLES },

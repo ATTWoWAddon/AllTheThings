@@ -2,6 +2,44 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local GO_INTO_THE_NORTHEASTERN_CRYPT_HEAD_DOWN_AND_DESCRIPTION = createLocalizationString({
+	readable = "Go into the northeastern crypt (23.6, 35.0), head down, and take a left into the first...",
+	constant = "GO_INTO_THE_NORTHEASTERN_CRYPT_HEAD_DOWN_AND_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Go into the northeastern crypt (23.6, 35.0), head down, and take a left into the first big room (approximately 26.0, 30.9).",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "进入东北方向的墓穴（23.6, 35.0），向下走，然后左转进入第一个大房间（大约26.0, 30.9）。",
+		-- TODO: tw = "",
+	},
+});
+local WITH_BOTH_RINGS_KNEEL_IN_FRONT_OF_THE_DESCRIPTION = createLocalizationString({
+	readable = "With both rings, /kneel in front of the statue in the middle of Raven Hill Cemetery.",
+	constant = "WITH_BOTH_RINGS_KNEEL_IN_FRONT_OF_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "With both rings, /kneel in front of the statue in the middle of Raven Hill Cemetery.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "带着两枚戒指，在乌鸦岭墓地中央的雕像前使用 /kneel。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(EASTERN_KINGDOMS, DUSKWOOD, {
 	lore = "Duskwood is a zone in Southern Eastern Kingdoms, warped and cursed due to the Scythe of Elune. Beneath the eternal blanket of darkness which gave Duskwood its current name, the Scythe's effects have transformed what was once a beautiful part of Elwynn Forest into a land covered in gnarled trees and inhabited by the hideous undead and extradimensional Worgen, brought along with the black fog hanging over the woods. Ogres moving in from Deadwind Pass have brought up even more problems.",
 	icon = 236757,
@@ -454,7 +492,7 @@ maproot(EASTERN_KINGDOMS, DUSKWOOD, {
 				lvl = 20,
 			}),
 			q(90, {	-- Seasoned Wolf Kabobs
-				description = "Buy the Stormwind Seasoning Herbs from Felicia Gump in Stormwind at 64.3, 60.5.",
+				description = [[~L.BUY_THE_STORMWIND_SEASONING_HERBS_FROM_FELICIA_GUMP_DESCRIPTION]],
 				qg = 272,	-- Chef Grual
 				coord = { 73.8, 43.5, DUSKWOOD },
 				races = ALLIANCE_ONLY,
@@ -914,8 +952,7 @@ maproot(EASTERN_KINGDOMS, DUSKWOOD, {
 				},
 			})),
 			n(771, {	-- Commander Felstrom
-				description =
-					"Spawns in the Dawning Wood Catacombs.",
+				description = [[~L.SPAWNS_IN_THE_DAWNING_WOOD_CATACOMBS_DESCRIPTION]],
 				coords = {
 					{ 18.0, 38.0, DUSKWOOD },
 				},
@@ -932,8 +969,7 @@ maproot(EASTERN_KINGDOMS, DUSKWOOD, {
 				},
 			})),
 			n(507, {	-- Fenros
-				description =
-					"Patrols between the coordinates.",
+				description = [[~L.PATROLS_BETWEEN_THE_COORDINATES_DESCRIPTION]],
 				coords = {
 					{ 59.8, 26.8, DUSKWOOD },
 					{ 63.8, 51.6, DUSKWOOD },
@@ -944,8 +980,7 @@ maproot(EASTERN_KINGDOMS, DUSKWOOD, {
 				},
 			}),
 			n(503, {	-- Lord Malathrom
-				description =
-					"Spawns in the Dawning Wood Catacombs.",
+				description = [[~L.SPAWNS_IN_THE_DAWNING_WOOD_CATACOMBS_DESCRIPTION]],
 				coords = {
 					{ 25.6, 30.2, DUSKWOOD },
 				},
@@ -955,8 +990,7 @@ maproot(EASTERN_KINGDOMS, DUSKWOOD, {
 				},
 			}),
 			n(521, {	-- Lupos
-				description =
-					"Spawns randomly in the north-east area of the zone.",
+				description = [[~L.SPAWNS_RANDOMLY_IN_THE_NORTH_EAST_AREA_OF_DESCRIPTION]],
 				coords = {
 					{ 20.0, 25.4, DUSKWOOD },
 					{ 38.4, 26.2, DUSKWOOD },
@@ -978,7 +1012,7 @@ maproot(EASTERN_KINGDOMS, DUSKWOOD, {
 				},
 			}),
 			n(534, {	-- Nefaru
-				description = "Spawns randomly in the south and south-eastern part of the zone.",
+				description = [[~L.SPAWNS_RANDOMLY_IN_THE_SOUTH_AND_SOUTH_EASTERN_DESCRIPTION]],
 				coords = {
 					{ 63.6, 82.4, DUSKWOOD },
 				},
@@ -994,7 +1028,7 @@ maproot(EASTERN_KINGDOMS, DUSKWOOD, {
 				coord = { 16.7, 28.5, DUSKWOOD },
 			})),
 			applyclassicphase(SOD_PHASE_ONE, i(210568, {	-- Decrepit Phylactery
-				description = "Go into the northeastern crypt (23.6, 35.0), head down, and take a left into the first big room (approximately 26.0, 30.9).",
+				description = GO_INTO_THE_NORTHEASTERN_CRYPT_HEAD_DOWN_AND_DESCRIPTION,
 				provider = { "o", 411348 },	-- Dusty Coffer
 				coord = { 26.0, 31.0, DUSKWOOD },
 			})),
@@ -1004,7 +1038,7 @@ maproot(EASTERN_KINGDOMS, DUSKWOOD, {
 				classes = { ROGUE },
 			})),
 			applyclassicphase(SOD_PHASE_ONE, i(210252, {	-- Rune of Shiving
-				description = "With both rings, /kneel in front of the statue in the middle of Raven Hill Cemetery.",
+				description = WITH_BOTH_RINGS_KNEEL_IN_FRONT_OF_THE_DESCRIPTION,
 				providers = {
 					-- { "o",  },	-- TODO: Find ObjectID
 					{ "i", 210250 },	-- Engraved Gold Ring

@@ -2,6 +2,278 @@
 --   D U N G E O N S  &  R A I D S  M O D U L E    --
 -----------------------------------------------------
 
+-- Descriptions used by this file.
+local TO_UNLOCK_THE_ZULGURUB_CONTENT_OF_PATCH_KILL_DESCRIPTION = createLocalizationString({
+	readable = "To unlock the Zul'Gurub content of patch 10.0.7: 1. Kill any two bosses to spawn Jin'do...",
+	constant = "TO_UNLOCK_THE_ZULGURUB_CONTENT_OF_PATCH_KILL_DESCRIPTION",
+	export = true,
+	text = {
+		en = "To unlock the Zul'Gurub content of patch 10.0.7:\n\n1. Kill any two bosses to spawn Jin'do the Godbreaker. Cache of Madness does not count.\n\n2. Head to the Altar of the Light, and enter the ground floor using either side entrance.\n\n3. Look for a gong by the southern entrance. On the ground in front of it lies a Shattered Hakkari Bijou. Loot it.\n\n4. Go upstairs towards Jin'do the Godbreaker, and kill at least one Gurubashi Spirit Warrior on your way. (You will need it for the encounter!)\n\n5. Pull Jin'do the Godbreaker and burst him down until Phase 2 begins. (This phase begins even if you oneshot him.)\n\n6. Walk back downstairs and inside the ground floor where you found the Shattered Hakkari Bijou, and a Fragmented Hakkari Bijou lays in its place. Loot it.\n\n7. Finish the boss encounter above by pulling a Gurubashi Spirit up to Hakkari's Chains, and wait until they break the chain protection with their ability 'Body Slam'. Then you can 'kill' the chains, and kill Jin'do.\n\n8. Combine the Shattered Hakkari Bijou with the Fragmented Hakkari Bijou, and accept the quest 'Restored Hakkari Bijou'.\n\n9. Travel to Dazar'alor in Zandalar. |CFFFF0000Beware Alliance players, this is a Horde city!|r You can get here using the ship service from Echo Isles in Durotar. From the Port of Zuldazar, fly eastwards to the south-facing building entrances. Above the transmogrifier shop is the Yojamba Exchange, where you can turn in the quest at Rin'wosho the Trader.\n\n10. Zul'Gurub is now unlocked for your account, and the vendor Rin'Wosho with his wares can now be found at the beginning of the dungeon.\n\n11. Protip: Start the Gurubashi Tribute farm as early as possible as it is a decent source for coins. See the header for Brazier of Madness for more information.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "要解锁 10.0.7 版本的祖尔格拉布内容：\n\n1. 击杀任意两名首领以召唤破神者金度。疯狂宝箱不计入。\n\n2. 前往圣光祭坛，从任意一侧的入口进入底层。\n\n3. 在南侧入口旁寻找一面锣。它前方的地上放着一颗破碎的哈卡莱宝石。拾取它。\n\n4. 上楼朝破神者金度方向前进，途中至少击杀一名古拉巴什灵魂战士。（这场战斗会用到它！）\n\n5. 对破神者金度开怪并集火猛攻，直到第 2 阶段开始。（即使你秒杀他，此阶段也会开始。）\n\n6. 走回楼下，进入你找到碎裂的哈卡莱宝石的底层，在原处会放着一颗碎裂的哈卡莱宝石。拾取它。\n\n7. 完成上方首领战的方法是：将一名古拉巴什灵魂拉到哈卡莱的锁链处，等待它们用‘蛮力撞击’技能击破锁链保护。然后你就可以‘摧毁’锁链，再击杀金度。\n\n8. 将破碎的哈卡莱宝石与碎裂的哈卡莱宝石合成，并接受任务‘修复的哈卡莱宝石’。\n\n9. 前往赞达拉的达萨罗。|CFFFF0000联盟玩家请当心，这是一座部落城市！|r 你可以从杜隆塔尔的回音群岛乘船抵达这里。从祖达萨港向东飞往朝南的建筑入口。幻化商店上方就是尤亚姆巴交易所，你可以在那里向商人林沃斯交任务。\n\n10. 祖尔格拉布现已对你的账号解锁，商人林沃斯和他的货物现在可以在副本入口处找到。\n\n11. 小贴士：尽早开始刷古拉巴什贡品，因为这是一个相当不错的硬币来源。更多信息请参阅“疯狂之缘的火盆”章节。",
+		-- TODO: tw = "",
+	},
+});
+local TO_GET_STARTED_FARMING_GURUBASHI_TRIBUTES_FOR_RECIPES_DESCRIPTION = createLocalizationString({
+	readable = "To get started farming Gurubashi Tributes for recipes: 1. Go to the site of the boss Ca...",
+	constant = "TO_GET_STARTED_FARMING_GURUBASHI_TRIBUTES_FOR_RECIPES_DESCRIPTION",
+	export = true,
+	text = {
+		en = "To get started farming Gurubashi Tributes for recipes:\n\n1. Go to the site of the boss Cache of Madness.\n\n2. By the eastern wall is an altar. Here hangs Tablet of Madness, which teaches Alchemists with 300 skill points in classic alchemy how to create Gurubashi Mojo Madness.\n\n3. On the left side of the altar is an interactable brazier, which gives you the toy Brazier of Madness.\n\n4. The four main bosses Venoxis, Mandokir, Kilnara and Zanzil have piles of skull near them. Use the toy Brazier of Madness near one of these piles, and consume a Gurubashi Mojo Madness. This will transform you to a troll for one hour, and make you able to interact with the different piles of skulls to offer bijous for Gurubashi Tributes. The transformation will make you friendly to the mobs in the dungeon, so this should be done after killing the bosses.\n\n5. The different piles requires different bijous, and rewards 1-2 recipes and/or 3-7 coins. For more information see the header for Gurubashi Tribute.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "开始刷古拉巴什贡品以获取配方的步骤如下：\n\n1. 前往首领疯狂宝箱所在的位置。\n\n2. 东墙边有一座祭坛。上面挂着疯狂石板，它可以教会经典旧世炼金术达到 300 技能点的炼金师如何制作古拉巴什疯狂魔精。\n\n3. 祭坛左侧有一个可交互的火盆，它会给予你玩具疯狂之缘的火盆。\n\n4. 四位主要首领温诺希斯、曼多基尔、基尔娜拉和赞吉尔附近都有头骨堆。在其中一个头骨堆附近使用玩具疯狂之缘的火盆，并饮用一份古拉巴什疯狂魔精。这会把你变成一名巨魔，持续一小时，并使你能够与不同的头骨堆交互，献上宝石以换取古拉巴什贡品。变身会让你与副本中的怪物变为友好关系，所以应在击杀首领之后再进行。\n\n5. 不同的头骨堆需要不同的宝石，并奖励 1-2 份配方和/或 3-7 枚硬币。更多信息请参阅“古拉巴什贡品”章节。",
+		-- TODO: tw = "",
+	},
+});
+local VENOXIS_AVAILABLE_OFFERINGS_2X_SILVER_BIJOU_3X_GREEN_DESCRIPTION = createLocalizationString({
+	readable = "Venoxis' available offerings: 2x Silver Bijou / 3x Green Bijou / 3x Gold Bijou. Coords:...",
+	constant = "VENOXIS_AVAILABLE_OFFERINGS_2X_SILVER_BIJOU_3X_GREEN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Venoxis' available offerings: 2x Silver Bijou / 3x Green Bijou / 3x Gold Bijou. Coords: 51.5, 55.8 Behind the Boss\n\nMandokir's available offerings: 2x Bronze Bijou / 3x Red Bijou / 3x Gold Bijou. Coords: 60.8, 80.9 Right side of Boss\n\nKilnara's available offerings: 2x Orange Bijou / 3x Yellow Bijou / 3x Gold Bijou. Coords: 47.5, 22.1 Behind Boss at the wall\n\nZanzil's available offerings: 2x Purple Bijou / 3x Blue Bijou / 3x Gold Bijou. Coords: 30.4, 19.9 North side of the Boss room, at the left wall.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "温诺希斯附近可献上的祭品：2 个银色哈卡莱宝石 / 3 个绿色哈卡莱宝石 / 3 个金色哈卡莱宝石。坐标：51.5, 55.8，首领身后\n\n曼多基尔附近可献上的祭品：2 个青铜哈卡莱宝石 / 3 个红色哈卡莱宝石 / 3 个金色哈卡莱宝石。坐标：60.8, 80.9，首领右侧\n\n基尔娜拉附近可献上的祭品：2 个橙色哈卡莱宝石 / 3 个黄色哈卡莱宝石 / 3 个金色哈卡莱宝石。坐标：47.5, 22.1，首领身后靠墙处\n\n赞吉尔附近可献上的祭品：2 个紫色哈卡莱宝石 / 3 个蓝色哈卡莱宝石 / 3 个金色哈卡莱宝石。坐标：30.4, 19.9，首领房间北侧靠左墙处。",
+		-- TODO: tw = "",
+	},
+});
+local CAN_DROP_FROM_HIGH_PRIEST_VENOXIS_BLOODLORD_MANDOKIR_DESCRIPTION = createLocalizationString({
+	readable = "Can drop from High Priest Venoxis, Bloodlord Mandokir, High Priestess Kilnara, Zanzil,...",
+	constant = "CAN_DROP_FROM_HIGH_PRIEST_VENOXIS_BLOODLORD_MANDOKIR_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Can drop from High Priest Venoxis, Bloodlord Mandokir, High Priestess Kilnara, Zanzil, and Jin'do the Godbreaker after completing the quest 'Restored Hakkari Bijou'.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "完成‘修复的哈卡莱宝石’任务后，可从高阶祭司温诺希斯、血领主曼多基尔、高阶祭司基尔娜拉、赞吉尔和破神者金度处掉落。",
+		-- TODO: tw = "",
+	},
+});
+local YOU_CAN_FISH_ONLY_OUT_OF_THE_CACHES_DESCRIPTION = createLocalizationString({
+	readable = "You can fish only 1 out of the 2 caches per day. Requires the Mudskunk Aroma Buff which...",
+	constant = "YOU_CAN_FISH_ONLY_OUT_OF_THE_CACHES_DESCRIPTION",
+	export = true,
+	text = {
+		en = "You can fish only 1 out of the 2 caches per day. Requires the Mudskunk Aroma Buff which you randomly receive near the water.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "每天你只能从 2 个宝箱中钓出 1 个。需要泥臭鼬香气增益效果，你会在水边随机获得该效果。",
+		-- TODO: tw = "",
+	},
+});
+local ANCIENT_BATS_CAN_BE_FOUND_ON_THE_FOLLOWING_DESCRIPTION = createLocalizationString({
+	readable = "Ancient Bats can be found on the following locations in Zul'Gurub: * Pack of 2 by cross...",
+	constant = "ANCIENT_BATS_CAN_BE_FOUND_ON_THE_FOLLOWING_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Ancient Bats can be found on the following locations in Zul'Gurub:\n* Pack of 2 by crossroads between the first two bridges.\n* Pack of 2 behind a tree just north down the path from the mentioned crossroad.\n* Pack of 3 between a wall and a hut on the eastern side of the second bridge.\n* Pack of 3 in the southwestern corner of Mandokir's Domain.\n* Pack of 2 in the northeastern corner of Mandokir's Domain.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "远古蝙蝠可在祖尔格拉布的以下位置找到：\n* 前两座桥之间的十字路口旁，一群 2 只。\n* 从上述十字路口沿路向北走不远处的一棵树后，一群 2 只。\n* 第二座桥东侧的墙与小屋之间，一群 3 只。\n* 曼多基尔领地的西南角，一群 3 只。\n* 曼多基尔领地的东北角，一群 2 只。",
+		-- TODO: tw = "",
+	},
+});
+local ANCIENT_TIGERS_CAN_BE_FOUND_ON_THE_FOLLOWING_DESCRIPTION = createLocalizationString({
+	readable = "Ancient Tigers can be found on the following locations in Zul'Gurub: * Pack of 2 west o...",
+	constant = "ANCIENT_TIGERS_CAN_BE_FOUND_ON_THE_FOLLOWING_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Ancient Tigers can be found on the following locations in Zul'Gurub:\n* Pack of 2 west of the stairs by Mortaxx.\n* Pack of 2 east of the stairs by Mortaxx.\n* Pack of 3 east of the inn.\n* Pack of 3 northwest of the inn.\n* Pack of 3 outside of the eastern outer wall of Temple of Bethekk.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "远古老虎可在祖尔格拉布的以下位置找到：\n* 莫塔克斯旁的楼梯西侧，一群 2 只。\n* 莫塔克斯旁的楼梯东侧，一群 2 只。\n* 旅店东侧，一群 3 只。\n* 旅店西北侧，一群 3 只。\n* 贝瑟克神庙东侧外墙外，一群 3 只。",
+		-- TODO: tw = "",
+	},
+});
+local COLLECT_BOTH_COMBINE_THEM_DELIVER_THEM_TO_RINWOSHO_DESCRIPTION = createLocalizationString({
+	readable = "Collect both, combine them & deliver them to Rin'wosho in Zandalar at 55.0 86.8",
+	constant = "COLLECT_BOTH_COMBINE_THEM_DELIVER_THEM_TO_RINWOSHO_DESCRIPTION",
+	export = true,
+	text = {
+		en = " Collect both, combine them & deliver them to Rin'wosho in Zandalar at 55.0 86.8",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = " 集齐两件物品，将它们合成，然后交给位于赞达拉 55.0 86.8 处的林沃斯",
+		-- TODO: tw = "",
+	},
+});
+local CAN_BE_LOOTED_NEAR_THE_CACHE_OF_MADNESS_DESCRIPTION = createLocalizationString({
+	readable = "Can be looted near the Cache of Madness event, to the left of the altar at 61.2, 45.6.",
+	constant = "CAN_BE_LOOTED_NEAR_THE_CACHE_OF_MADNESS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Can be looted near the Cache of Madness event, to the left of the altar at 61.2, 45.6.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "可在疯狂宝箱事件附近、祭坛左侧坐标 61.2, 45.6 处拾取。",
+		-- TODO: tw = "",
+	},
+});
+local THE_FIRST_BIJOU_NAMED_FRAGMENTED_HAKKARI_BIJOU_IS_DESCRIPTION = createLocalizationString({
+	readable = "The first Bijou named 'Fragmented Hakkari Bijou' is near the gong in the middle of the...",
+	constant = "THE_FIRST_BIJOU_NAMED_FRAGMENTED_HAKKARI_BIJOU_IS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "The first Bijou named 'Fragmented Hakkari Bijou' is near the gong in the middle of the pyramid at roughly 48.6, 42.3.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "第一颗名为‘碎裂的哈卡莱宝石’的宝石位于金字塔中央的锣附近，坐标约为 48.6, 42.3。",
+		-- TODO: tw = "",
+	},
+});
+local THE_SECOND_BIJOU_NAMED_SHATTERED_HAKKARI_BIJOU_IS_DESCRIPTION = createLocalizationString({
+	readable = "The second Bijou named 'Shattered Hakkari Bijou' is at the same spot, but during phase...",
+	constant = "THE_SECOND_BIJOU_NAMED_SHATTERED_HAKKARI_BIJOU_IS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "The second Bijou named 'Shattered Hakkari Bijou' is at the same spot, but during phase 2 of the Jin'do Boss Encounter. In the middle of the pyramid at roughly 48.6, 42.3 ",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "第二颗名为‘破碎的哈卡莱宝石’的宝石位于同一位置，但需在金度首领战的第 2 阶段。在金字塔中央，坐标约为 48.6, 42.3 ",
+		-- TODO: tw = "",
+	},
+});
+local CAN_BE_LOOTED_NEAR_THE_CACHE_OF_MADNESS_3D264_DESCRIPTION = createLocalizationString({
+	readable = "Can be looted near the Cache of Madness event, above the altar at 61.2, 45.6. Alchemist...",
+	constant = "CAN_BE_LOOTED_NEAR_THE_CACHE_OF_MADNESS_3D264_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Can be looted near the Cache of Madness event, above the altar at 61.2, 45.6.\nAlchemists with 300 classic skill can interact with the Tablet of Madness to learn the recipe.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "可在疯狂宝箱事件附近、祭坛上方坐标 61.2, 45.6 处拾取。\n经典旧世炼金术达到 300 点的炼金师可以与疯狂石板交互，学习该配方。",
+		-- TODO: tw = "",
+	},
+});
+local YOU_NEED_ARCHAEOLOGY_AND_A_TROLL_TABLET_TO_DESCRIPTION = createLocalizationString({
+	readable = "You need 425 Archaeology and a Troll Tablet to activate the \"Call of the Raptor\" buff w...",
+	constant = "YOU_NEED_ARCHAEOLOGY_AND_A_TROLL_TABLET_TO_DESCRIPTION",
+	export = true,
+	text = {
+		en = "You need 425 Archaeology and a Troll Tablet to activate the \"Call of the Raptor\" buff which summons raptor hatchlings to attack your enemies.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "你需要 425 点考古学和一块巨魔石板，才能激活“迅猛龙的召唤”增益效果，召唤迅猛龙幼崽攻击你的敌人。",
+		-- TODO: tw = "",
+	},
+});
+local LOOT_THE_RATS_AND_THROW_THEM_TO_THE_DESCRIPTION = createLocalizationString({
+	readable = "Loot the rats and throw them to the awake Pride of Bethekk during the boss fight for th...",
+	constant = "LOOT_THE_RATS_AND_THROW_THEM_TO_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Loot the rats and throw them to the awake Pride of Bethekk during the boss fight for the achievement 'Here, Kitty Kitty...'. Only one rat per cat counts.\n\nThe Temple Rat in the room adjacent to the boss room can be looted through the wall when it wanders close enough.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在首领战中拾取老鼠并扔给醒着的贝瑟克的骄傲，以获得成就‘来呀，小猫咪……’。每只猫只计一只老鼠。\n\n与首领房间相邻的房间里有一只神庙老鼠，当它游荡到足够近时，你可以隔墙拾取它。",
+		-- TODO: tw = "",
+	},
+});
+local CFFFF0000AT_LEAST_ONE_MUST_BE_KILLED_PRIOR_TO_DESCRIPTION = createLocalizationString({
+	readable = "|CFFFF0000At least one MUST be killed prior to Jin'do the Godbreaker encounter Phase 2...",
+	constant = "CFFFF0000AT_LEAST_ONE_MUST_BE_KILLED_PRIOR_TO_DESCRIPTION",
+	export = true,
+	text = {
+		en = "|CFFFF0000At least one MUST be killed prior to Jin'do the Godbreaker encounter Phase 2 start, otherwise fight will be impossible.|r\n\nIn Phase 2 their spirits will spawn and they must be pulled up to Hakkar's chains in order to break them with their ability 'Body Slam'.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "|CFFFF0000必须在破神者金度战斗的第 2 阶段开始前至少击杀一个，否则这场战斗将无法进行。|r\n\n在第 2 阶段，它们的灵魂会出现，必须将其拉到哈卡的锁链处，以便它们用‘蛮力撞击’技能击破锁链。",
+		-- TODO: tw = "",
+	},
+});
+
 local CACHE_OF_MADNESS = createHeader({	-- This is the header for the event boss Cache of Madness.
 	readable = "Cache of Madness",
 	icon = 441139,
@@ -98,7 +370,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CATA, {
 		groups = {
 			Difficulty(DIFFICULTY.DUNGEON.HEROIC).AddGroups({
 				header(HEADERS.Achievement, 17366, {	-- Relics of a Fallen Empire
-					description = "To unlock the Zul'Gurub content of patch 10.0.7:\n\n1. Kill any two bosses to spawn Jin'do the Godbreaker. Cache of Madness does not count.\n\n2. Head to the Altar of the Light, and enter the ground floor using either side entrance.\n\n3. Look for a gong by the southern entrance. On the ground in front of it lies a Shattered Hakkari Bijou. Loot it.\n\n4. Go upstairs towards Jin'do the Godbreaker, and kill at least one Gurubashi Spirit Warrior on your way. (You will need it for the encounter!)\n\n5. Pull Jin'do the Godbreaker and burst him down until Phase 2 begins. (This phase begins even if you oneshot him.)\n\n6. Walk back downstairs and inside the ground floor where you found the Shattered Hakkari Bijou, and a Fragmented Hakkari Bijou lays in its place. Loot it.\n\n7. Finish the boss encounter above by pulling a Gurubashi Spirit up to Hakkari's Chains, and wait until they break the chain protection with their ability 'Body Slam'. Then you can 'kill' the chains, and kill Jin'do.\n\n8. Combine the Shattered Hakkari Bijou with the Fragmented Hakkari Bijou, and accept the quest 'Restored Hakkari Bijou'.\n\n9. Travel to Dazar'alor in Zandalar. |CFFFF0000Beware Alliance players, this is a Horde city!|r You can get here using the ship service from Echo Isles in Durotar. From the Port of Zuldazar, fly eastwards to the south-facing building entrances. Above the transmogrifier shop is the Yojamba Exchange, where you can turn in the quest at Rin'wosho the Trader.\n\n10. Zul'Gurub is now unlocked for your account, and the vendor Rin'Wosho with his wares can now be found at the beginning of the dungeon.\n\n11. Protip: Start the Gurubashi Tribute farm as early as possible as it is a decent source for coins. See the header for Brazier of Madness for more information.",
+					description = TO_UNLOCK_THE_ZULGURUB_CONTENT_OF_PATCH_KILL_DESCRIPTION,
 					timeline = { ADDED_10_0_7 },
 					groups = {
 						n(ACHIEVEMENTS, {
@@ -115,7 +387,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CATA, {
 							}),
 						}),
 						header(HEADERS.Item, 203757, {	-- Brazier of Madness
-							description = "To get started farming Gurubashi Tributes for recipes:\n\n1. Go to the site of the boss Cache of Madness.\n\n2. By the eastern wall is an altar. Here hangs Tablet of Madness, which teaches Alchemists with 300 skill points in classic alchemy how to create Gurubashi Mojo Madness.\n\n3. On the left side of the altar is an interactable brazier, which gives you the toy Brazier of Madness.\n\n4. The four main bosses Venoxis, Mandokir, Kilnara and Zanzil have piles of skull near them. Use the toy Brazier of Madness near one of these piles, and consume a Gurubashi Mojo Madness. This will transform you to a troll for one hour, and make you able to interact with the different piles of skulls to offer bijous for Gurubashi Tributes. The transformation will make you friendly to the mobs in the dungeon, so this should be done after killing the bosses.\n\n5. The different piles requires different bijous, and rewards 1-2 recipes and/or 3-7 coins. For more information see the header for Gurubashi Tribute.",
+							description = TO_GET_STARTED_FARMING_GURUBASHI_TRIBUTES_FOR_RECIPES_DESCRIPTION,
 							cost = {
 								{ "i", BLUE_HAKKARI_BIJOU, 1 },
 								{ "i", BRONZE_HAKKARI_BIJOU, 1 },
@@ -129,7 +401,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CATA, {
 							},
 							groups = {
 								i(203959, {	-- Gurubashi Tribute
-									description = "Venoxis' available offerings: 2x Silver Bijou / 3x Green Bijou / 3x Gold Bijou. Coords: 51.5, 55.8 Behind the Boss\n\nMandokir's available offerings: 2x Bronze Bijou / 3x Red Bijou / 3x Gold Bijou. Coords: 60.8, 80.9 Right side of Boss\n\nKilnara's available offerings: 2x Orange Bijou / 3x Yellow Bijou / 3x Gold Bijou. Coords: 47.5, 22.1 Behind Boss at the wall\n\nZanzil's available offerings: 2x Purple Bijou / 3x Blue Bijou / 3x Gold Bijou. Coords: 30.4, 19.9 North side of the Boss room, at the left wall.",
+									description = VENOXIS_AVAILABLE_OFFERINGS_2X_SILVER_BIJOU_3X_GREEN_DESCRIPTION,
 									groups = {
 										-- Epic
 										i(203838),	-- Ancient Formula: Mindslave's Reach (RECIPE!)
@@ -168,7 +440,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CATA, {
 							},
 						}),
 						n(COMMON_BOSS_DROPS, {
-							description = "Can drop from High Priest Venoxis, Bloodlord Mandokir, High Priestess Kilnara, Zanzil, and Jin'do the Godbreaker after completing the quest 'Restored Hakkari Bijou'.",
+							description = CAN_DROP_FROM_HIGH_PRIEST_VENOXIS_BLOODLORD_MANDOKIR_DESCRIPTION,
 							-- Danny Donkey: Description above replaces crs below as otherwise the 10.0.7 common boss drops will appear under the respective bosses for all players after 10.0.7, even those who have not unlocked 'Relics of a Fallen Empire'.
 							-- crs = {
 								-- 52155,	-- High Priest Venoxis
@@ -232,7 +504,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CATA, {
 								i(BLOODSCALP_COIN),
 								i(GURUBASHI_COIN),
 								i(203743, {	-- Jostled Gurubashi Cache
-									description = "You can fish only 1 out of the 2 caches per day. Requires the Mudskunk Aroma Buff which you randomly receive near the water.",
+									description = YOU_CAN_FISH_ONLY_OUT_OF_THE_CACHES_DESCRIPTION,
 									sym = {{"select","itemID",
 										-- Items
 										19945,	-- Lizardscale Eyepatch
@@ -258,7 +530,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CATA, {
 								i(SKULLSPLITTER_COIN),
 								i(VILEBRANCH_COIN),
 								i(203742, {	-- Waterlogged Gurubashi Cache
-									description = "You can fish only 1 out of the 2 caches per day. Requires the Mudskunk Aroma Buff which you randomly receive near the water.",
+									description = YOU_CAN_FISH_ONLY_OUT_OF_THE_CACHES_DESCRIPTION,
 									groups = {
 										i(19945),	-- Lizardscale Eyepatch
 										i(19947),	-- Nat Pagle's Broken Reel
@@ -272,11 +544,11 @@ root(ROOTS.Instances, expansion(EXPANSION.CATA, {
 							})),
 							prof(SKINNING, {
 								i(19767, {	-- Primal Bat Leather
-									description = "Ancient Bats can be found on the following locations in Zul'Gurub:\n* Pack of 2 by crossroads between the first two bridges.\n* Pack of 2 behind a tree just north down the path from the mentioned crossroad.\n* Pack of 3 between a wall and a hut on the eastern side of the second bridge.\n* Pack of 3 in the southwestern corner of Mandokir's Domain.\n* Pack of 2 in the northeastern corner of Mandokir's Domain.",
+									description = ANCIENT_BATS_CAN_BE_FOUND_ON_THE_FOLLOWING_DESCRIPTION,
 									cr = 202341,	-- Ancient Bat
 								}),
 								i(19768, {	-- Primal Tiger Leather
-									description = "Ancient Tigers can be found on the following locations in Zul'Gurub:\n* Pack of 2 west of the stairs by Mortaxx.\n* Pack of 2 east of the stairs by Mortaxx.\n* Pack of 3 east of the inn.\n* Pack of 3 northwest of the inn.\n* Pack of 3 outside of the eastern outer wall of Temple of Bethekk.",
+									description = ANCIENT_TIGERS_CAN_BE_FOUND_ON_THE_FOLLOWING_DESCRIPTION,
 									cr = 202339,	-- Ancient Tiger
 								}),
 							}),
@@ -307,7 +579,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CATA, {
 								},
 							}),
 							q(74576, {	-- Restored Hakkari Bijou
-								description = " Collect both, combine them & deliver them to Rin'wosho in Zandalar at 55.0 86.8",
+								description = COLLECT_BOTH_COMBINE_THEM_DELIVER_THEM_TO_RINWOSHO_DESCRIPTION,
 								qs = 203737,	-- Restored Hakkari Bijou (QS!)
 								coord = { 55.0, 86.8, DAZARALOR },
 							}),
@@ -362,11 +634,11 @@ root(ROOTS.Instances, expansion(EXPANSION.CATA, {
 						}),
 						n(TREASURES, {
 							o(387496, {	-- Brazier of Madness
-								description = "Can be looted near the Cache of Madness event, to the left of the altar at 61.2, 45.6.",
+								description = CAN_BE_LOOTED_NEAR_THE_CACHE_OF_MADNESS_DESCRIPTION,
 								groups = { i(203757) },	-- Brazier of Madness (TOY!)
 							}),
 							o(386669, {	-- Fragmented Hakkari Bijou
-								description = "The first Bijou named 'Fragmented Hakkari Bijou' is near the gong in the middle of the pyramid at roughly 48.6, 42.3.",
+								description = THE_FIRST_BIJOU_NAMED_FRAGMENTED_HAKKARI_BIJOU_IS_DESCRIPTION,
 								groups = { i(203736) },	-- Fragmented Hakkari Bijou
 							}),
 							i(203737, {	-- Restored Hakkari Bijou
@@ -376,11 +648,11 @@ root(ROOTS.Instances, expansion(EXPANSION.CATA, {
 								},
 							}),
 							o(386668, {	-- Shattered Hakkari Bijou
-								description = "The second Bijou named 'Shattered Hakkari Bijou' is at the same spot, but during phase 2 of the Jin'do Boss Encounter. In the middle of the pyramid at roughly 48.6, 42.3 ",
+								description = THE_SECOND_BIJOU_NAMED_SHATTERED_HAKKARI_BIJOU_IS_DESCRIPTION,
 								groups = { i(203735) },	-- Shattered Hakkari Bijou
 							}),
 							o(180368, {	-- Tablet of Madness
-								description = "Can be looted near the Cache of Madness event, above the altar at 61.2, 45.6.\nAlchemists with 300 classic skill can interact with the Tablet of Madness to learn the recipe.",
+								description = CAN_BE_LOOTED_NEAR_THE_CACHE_OF_MADNESS_3D264_DESCRIPTION,
 								requireSkill = ALCHEMY,
 								groups = { recipe(24266) },	-- Gurubashi Mojo Madness
 							}),
@@ -809,7 +1081,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CATA, {
 						},
 					}),
 					q(29262, {	-- Zul'Gurub Voodoo
-						description = "You need 425 Archaeology and a Troll Tablet to activate the \"Call of the Raptor\" buff which summons raptor hatchlings to attack your enemies.",
+						description = YOU_NEED_ARCHAEOLOGY_AND_A_TROLL_TABLET_TO_DESCRIPTION,
 						provider = { "o", 208550 },	-- Voodoo Pile
 						isDaily = true,
 						groups = {
@@ -922,7 +1194,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CATA, {
 					i(69611),	-- Sash of Anguish
 					i(68824),	-- Swift Zulian Panther (MOUNT!)
 					n(53088, {	-- Temple Rat
-						description = "Loot the rats and throw them to the awake Pride of Bethekk during the boss fight for the achievement 'Here, Kitty Kitty...'. Only one rat per cat counts.\n\nThe Temple Rat in the room adjacent to the boss room can be looted through the wall when it wanders close enough.",
+						description = LOOT_THE_RATS_AND_THROW_THEM_TO_THE_DESCRIPTION,
 					}),
 				}),
 				BossOnly(ZANZIL, {
@@ -948,7 +1220,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CATA, {
 					i(69623),	-- Vestments of the Soulflayer
 					i(69627),	-- Zulian Ward
 					n(52167, {	-- Gurubashi Spirit Warrior
-						description = "|CFFFF0000At least one MUST be killed prior to Jin'do the Godbreaker encounter Phase 2 start, otherwise fight will be impossible.|r\n\nIn Phase 2 their spirits will spawn and they must be pulled up to Hakkar's chains in order to break them with their ability 'Body Slam'.",
+						description = CFFFF0000AT_LEAST_ONE_MUST_BE_KILLED_PRIOR_TO_DESCRIPTION,
 					}),
 				}),
 			}),

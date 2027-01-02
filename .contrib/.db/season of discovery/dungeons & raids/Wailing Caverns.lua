@@ -17,7 +17,7 @@ instanceroot(240, {	-- Wailing Caverns
 	lvl = 10,
 	groups = {
 		n(QUESTS, {
-			description = "To get to the quest giver hub outside the instance:\n\nWhen facing the mouth of the cave, you should see that the entrance looks like a skull. The questgivers are in the left eye. To get there, climb up the mountain, drop onto the head, drop onto the brow, drop onto the nose, face the instance, and go into the eye on the left",
+			description = [[~L.TO_GET_TO_THE_QUEST_GIVER_HUB_OUTSIDE_DESCRIPTION]],
 			groups = {
 				q(1487, {	-- Deviate Eradication
 					qg = 5768,	-- Ebru <Disciple of Naralex>
@@ -91,7 +91,7 @@ instanceroot(240, {	-- Wailing Caverns
 					lvl = 10,
 				}),
 				q(3370, {	-- In Nightmares [A]
-					description = "She lives in a house on top of the mountain.",
+					description = [[~L.SHE_LIVES_IN_A_HOUSE_ON_TOP_OF_DESCRIPTION]],
 					sourceQuest = 6981,	-- The Glowing Shard
 					qg = 8418,	-- Falla Sagewind
 					coord = { 48.2, 32.8, THE_BARRENS },
@@ -106,7 +106,7 @@ instanceroot(240, {	-- Wailing Caverns
 					},
 				}),
 				q(3369, {	-- In Nightmares [H]
-					description = "She lives in a house on top of the mountain.",
+					description = [[~L.SHE_LIVES_IN_A_HOUSE_ON_TOP_OF_DESCRIPTION]],
 					sourceQuest = 6981,	-- The Glowing Shard
 					qg = 8418,	-- Falla Sagewind
 					coord = { 48.2, 32.8, THE_BARRENS },
@@ -217,16 +217,17 @@ instanceroot(240, {	-- Wailing Caverns
 			}),
 		}),
 		n(ZONE_DROPS, {
+
 			n(3840, {	-- Druid of the Fang
 				i(10413),	-- Gloves of the Fang
 			}),
 		}),
 		prof(SKINNING, {
 			i(6470, {	-- Deviate Scale
-				description = "Can drop-, as well as be skinned from all deviates within the Wailing Caverns.",
+				description = [[~L.CAN_DROP_AS_WELL_AS_BE_SKINNED_FROM_DESCRIPTION]],
 			}),
 			i(6471, {	-- Perfect Deviate Scale
-				description = "Can drop-, as well as be skinned from all deviates within the Wailing Caverns, although the droprate is low.",
+				description = [[~L.CAN_DROP_AS_WELL_AS_BE_SKINNED_FROM_F10B9_DESCRIPTION]],
 			}),
 		}),
 		e(474, {	-- Lady Anacondra

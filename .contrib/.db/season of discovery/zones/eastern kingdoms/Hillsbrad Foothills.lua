@@ -2,6 +2,26 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local USE_AQUATIC_FORM_OR_A_SWIM_SPEED_POTION_DESCRIPTION = createLocalizationString({
+	readable = "Use Aquatic Form (or a swim speed potion) to click the statues one after another. Start...",
+	constant = "USE_AQUATIC_FORM_OR_A_SWIM_SPEED_POTION_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Use Aquatic Form (or a swim speed potion) to click the statues one after another. Start at the eastern statue and swim to the western statue as the western statue's island can be climbed from the east, making it a direct line from eastern to western.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "使用水栖形态（或游泳速度药水）依次点击雕像。从东边的雕像开始，游向西边的雕像，因为西边雕像所在的岛屿可以从东侧登上去，这样从东到西就是一条直线。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(EASTERN_KINGDOMS, HILLSBRAD_FOOTHILLS, {
 	lore =
 		"Hillsbrad Foothills is a mid-level zone most suitable for players around level 25. The hills are home to the towns of Southshore and Hillsbrad Fields (Alliance), and Tarren Mill (Horde). Some notable locations, such as Durnholde Keep and Azurelode Mine can also be found here. Since this area lies outside of Thoradin's Wall, it is considered as a crossroads between Alliance and Horde players, which makes combat between the two factions likely.\n\nHillsbrad is relatively safe and stable. Its hills are green and pastoral, its meadows fertile and its soil rich. Humans loyal to the Alliance control Hillsbrad from the town of Southshore, though the Syndicate, murlocs and Forsaken threaten their serenity.",
@@ -506,7 +526,7 @@ maproot(EASTERN_KINGDOMS, HILLSBRAD_FOOTHILLS, {
 				groups = {
 					objective(1, {	-- 0/10 Murloc Head
 						provider = { "i", 3716 },	-- Murloc Head
-						description = "Running joke is that since all adventurers take from the Murlocs is their heads, that's why the drop rate is so low - there's a bunch of headless murlocs running around!",
+						description = [[~L.RUNNING_JOKE_IS_THAT_SINCE_ALL_ADVENTURERS_TAKE_DESCRIPTION]],
 						crs = {
 							14276,	-- Scargil
 							2375,	-- Torn Fin Coastrunner
@@ -1075,8 +1095,7 @@ maproot(EASTERN_KINGDOMS, HILLSBRAD_FOOTHILLS, {
 				races = ALLIANCE_ONLY,
 				groups = {
 					i(6055, {	-- Recipe: Fire Protection Potion (RECIPE!)
-						description =
-							"This item can be sold on the Neutral Auction House to Alliance Alchemists for a... nominal fee.\n\nOnly naturally accessible to Horde players.",
+						description = [[~L.THIS_ITEM_CAN_BE_SOLD_ON_THE_NEUTRAL_D4622_DESCRIPTION]],
 						isLimited = true,
 					}),
 				},
@@ -1203,7 +1222,7 @@ maproot(EASTERN_KINGDOMS, HILLSBRAD_FOOTHILLS, {
 				},
 			})),
 			applyclassicphase(SOD_PHASE_ONE, i(210026, {	-- Symbol of the Third Owl
-				description = "Use Aquatic Form (or a swim speed potion) to click the statues one after another. Start at the eastern statue and swim to the western statue as the western statue's island can be climbed from the east, making it a direct line from eastern to western.",
+				description = USE_AQUATIC_FORM_OR_A_SWIM_SPEED_POTION_DESCRIPTION,
 				providers = {
 					{ "o", 409942 },	-- Twin Owl Statue (West)
 					{ "o", 409949 },	-- Twin Owl Statue (East)
@@ -1217,7 +1236,7 @@ maproot(EASTERN_KINGDOMS, HILLSBRAD_FOOTHILLS, {
 		}),
 		n(ZONE_DROPS, {
 			i(3668, {	-- Assassin's Contract
-				description = "The assassins spawn as part of a random world event. AFK in Southshore and eventually they'll spawn nearby.",
+				description = [[~L.THE_ASSASSINS_SPAWN_AS_PART_OF_A_RANDOM_DESCRIPTION]],
 				coord = { 50.8, 58.8, HILLSBRAD_FOOTHILLS },
 				races = ALLIANCE_ONLY,
 				cr = 2434,	-- Shadowy Assassin

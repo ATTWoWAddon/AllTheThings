@@ -37,7 +37,7 @@ local function BrightlyColoredEgg(groups)
 		}
 	end
 
-	egg.description = "These eggs can be found spread out in all of the starting zones."
+	egg.description = [[~L.THESE_EGGS_CAN_BE_FOUND_SPREAD_OUT_IN_DESCRIPTION]]
 	egg.maps = {
 		DUROTAR,
 		MULGORE,

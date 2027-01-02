@@ -2,6 +2,26 @@
 --   D U N G E O N S  &  R A I D S  M O D U L E    --
 -----------------------------------------------------
 
+-- Descriptions used by this file.
+local AFTER_KILLING_CORDANA_FELSONG_TAKE_ELUNES_LIGHT_TO_DESCRIPTION = createLocalizationString({
+	readable = "After killing Cordana Felsong, take Elune's Light to the hallway connecting Glazer and...",
+	constant = "AFTER_KILLING_CORDANA_FELSONG_TAKE_ELUNES_LIGHT_TO_DESCRIPTION",
+	export = true,
+	text = {
+		en = "After killing |cFFFFD700Cordana Felsong|r, take Elune's Light to the hallway connecting |cFFFFD700Glazer|r and |cFFFFD700Ash'golm|r and follow the spirit until it reaches the end of the hall. Kill the spectre that spawns, then repeat the process 2 more times.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "击杀|cFFFFD700科达娜·邪歌|r后，把艾露恩之光带到连接|cFFFFD700格雷泽|r和|cFFFFD700阿什高姆|r的走廊，跟随灵魂直到它到达走廊尽头。杀死生成的幽灵，然后重复此过程 2 次。",
+		-- TODO: tw = "",
+	},
+});
+
 root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 	inst(707, {	-- Vault of the Wardens
 		coord = { 48.0, 82.1, AZSUNA },
@@ -208,7 +228,7 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 				groups = {
 					n(ACHIEVEMENTS, {
 						ach(10707, {	-- A Specter, Illuminated
-							description = "After killing |cFFFFD700Cordana Felsong|r, take Elune's Light to the hallway connecting |cFFFFD700Glazer|r and |cFFFFD700Ash'golm|r and follow the spirit until it reaches the end of the hall. Kill the spectre that spawns, then repeat the process 2 more times.",
+							description = AFTER_KILLING_CORDANA_FELSONG_TAKE_ELUNES_LIGHT_TO_DESCRIPTION,
 							crs = { 108996 },	-- Specter of Vengeance
 						}),
 					}),

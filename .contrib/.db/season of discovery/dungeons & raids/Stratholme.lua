@@ -104,7 +104,7 @@ instanceroot(236, {	-- Stratholme
 				lvl = 52,
 			}),
 			q(5243, {	-- Houses of the Holy
-				description = "When mousing over the crates, look for 'Requires: Disarm Trap'. If you see this, it's a trap and shouldn't be touched.\n\nIf you are a dwarf, use find treasure and on the mini map it will show a dot for the holy water in the crate. It will only show crates with items in it on the mini map and not bad crates.",
+				description = [[~L.WHEN_MOUSING_OVER_THE_CRATES_LOOK_FOR_REQUIRES_DESCRIPTION]],
 				qg = 11036,	-- Leonid Barthalomew the Revered <The Argent Dawn>
 				coord = { 81.6, 57.8, EASTERN_PLAGUELANDS },
 				lvl = 55,
@@ -333,13 +333,13 @@ instanceroot(236, {	-- Stratholme
 		n(ZONE_DROPS, {
 			applyclassicphase(PHASE_SIX, i(22526)),	-- Bone Fragments
 			i(12843, {	-- Corruptor's Scourgestone / Inert Corruptor's Scourgestone
-				description = "Can drop from any Undead creature in the Plaguelands and associated dungeons so long as you are equipped with one of the Argent Dawn trinkets.",
+				description = [[~L.CAN_DROP_FROM_ANY_UNDEAD_CREATURE_IN_THE_DESCRIPTION]],
 			}),
 			i(12841, {	-- Invader's Scourgestone / Inert Invader's Scourgestone
-				description = "Can drop from any Undead creature in the Plaguelands and associated dungeons so long as you are equipped with one of the Argent Dawn trinkets.",
+				description = [[~L.CAN_DROP_FROM_ANY_UNDEAD_CREATURE_IN_THE_DESCRIPTION]],
 			}),
 			i(12840, {	-- Minion's Scourgestone / Inert Minion's Scourgestone
-				description = "Can drop from weak Undead creature in the Plaguelands and associated dungeons so long as you are equipped with one of the Argent Dawn trinkets.",
+				description = [[~L.CAN_DROP_FROM_WEAK_UNDEAD_CREATURE_IN_THE_DESCRIPTION]],
 			}),
 			i(13174),	-- Plagued Flesh Sample
 			i(12735, {	-- Frayed Abomination Stitching
@@ -517,11 +517,11 @@ instanceroot(236, {	-- Stratholme
 			groups = {
 				n(ZONE_DROPS, {
 					i(12811, {	-- Righteous Orb
-						description = "Can drop from any Scarlet Crusade member in Stratholme in addition to the Scarlet Oracle and the Crimson Elite in the Plaguelands.",
+						description = [[~L.CAN_DROP_FROM_ANY_SCARLET_CRUSADE_MEMBER_IN_DESCRIPTION]],
 					}),
 					i(12734, {	-- Enchanted Scarlet Thread
 						provider = { "o", 175966 },	-- Enchanted Scarlet Thread
-						description = "These can be found in 4 places in the Scarlet Enclave.\n\n1&2: Malor's Room on the Table\n3: In the next room before you split to Cannon Master or Archivist.\n4: In Archivist's room on a box in the back.",
+						description = [[~L.THESE_CAN_BE_FOUND_IN_PLACES_IN_THE_DESCRIPTION]],
 					}),
 					i(16249, {	-- Formula: Enchant 2H Weapon - Major Intellect (RECIPE!)
 						cr = 10422,	-- Crimson Sorcerer / Risen Sorcerer [CATA+]
@@ -547,13 +547,13 @@ instanceroot(236, {	-- Stratholme
 					}),
 				}),
 				n(11058, {	-- Fras Siabi / Ezra Grimm
-					description = "In order to summon this boss, one of your party members must be on the quest.",
+					description = [[~L.IN_ORDER_TO_SUMMON_THIS_BOSS_ONE_OF_DESCRIPTION]],
 					groups = {
 						i(13172),	-- Siabi's Premium Tobacco / Grimm's Premium Tobacco
 					},
 				}),
 				n(11082, {	-- Stratholme Courier
-					description = "Drops 3 random keys used to open postboxes found throughout Stratholme. All 3 of the postboxes must be opened to spawn the Postmaster.",
+					description = [[~L.DROPS_RANDOM_KEYS_USED_TO_OPEN_POSTBOXES_FOUND_DESCRIPTION]],
 					groups = {
 						i(13303),	-- Crusaders' Square Postbox Key
 						i(13305),	-- Elders' Square Postbox Key
@@ -564,8 +564,7 @@ instanceroot(236, {	-- Stratholme
 					},
 				}),
 				n(11143, {	-- Postmaster Malown
-					description =
-						"Use the keys dropped by the Courier to open 3 mailboxes in the instance to get Postmaster Malown to spawn.",
+					description = [[~L.USE_THE_KEYS_DROPPED_BY_THE_COURIER_TO_DESCRIPTION]],
 					cost = {
 						{ "i", 13303, 1 },	-- Crusaders' Square Postbox Key
 						{ "i", 13305, 1 },	-- Elders' Square Postbox Key
@@ -696,21 +695,21 @@ instanceroot(236, {	-- Stratholme
 				n(11032, {	-- Malor the Zealous [Classic] / Commander Malor [CATA+]
 					i(12845, {	-- Medallion of Faith
 						provider = { "o", 176112 },	-- Malor's Strongbox
-						description = "Located in Malor's Strongbox. Can be turned in to Aurius on the Dead side of Stratholme to have him aide you during the Baron Rivendare encounter.",
+						description = [[~L.LOCATED_IN_MALORS_STRONGBOX_CAN_BE_TURNED_IN_DESCRIPTION]],
 					}),
 				}),
 				n(11120, {	-- Crimson Hammersmith [Classic] / Risen Hammersmith [CATA+]
 					provider = { "o", 176325 },	-- Blacksmithing Plans
-					description = "Found in the Hoard on the way to Cannon Master Willey.",
+					description = [[~L.FOUND_IN_THE_HOARD_ON_THE_WAY_TO_DESCRIPTION]],
 					groups = {
 						i(18781),	-- Bottom Half of Advanced Armorsmithing: Volume II
 						i(13351),	-- Crimson Hammersmith's Apron
 						i(12827, {	-- Plans: Serenity (RECIPE!)
-							description = "You must be a Blacksmith in order to loot this from the Plans on the floor.",
+							description = [[~L.YOU_MUST_BE_A_BLACKSMITH_IN_ORDER_TO_DESCRIPTION]],
 							timeline = { REMOVED_1_15_3 },
 						}),
 						applyclassicphase(SOD_PHASE_FOUR, i(228308, {	-- Plans: Tranquility (RECIPE!)
-							description = "You must be a Blacksmith in order to loot this from the Plans on the floor.",
+							description = [[~L.YOU_MUST_BE_A_BLACKSMITH_IN_ORDER_TO_DESCRIPTION]],
 							timeline = { ADDED_1_15_3 },
 						})),
 					},
@@ -761,7 +760,7 @@ instanceroot(236, {	-- Stratholme
 					creatureID = 10811,	-- Archivist Galford [Classic] / Instructor Galford [CATA+]
 					groups = {
 						i(14679, {	-- Of Love and Family
-							description = "Found on the wall near Archivist Galford.",
+							description = [[~L.FOUND_ON_THE_WALL_NEAR_ARCHIVIST_GALFORD_DESCRIPTION]],
 						}),
 						applyclassicphase(PHASE_SIX_CLASS_BOOKS, {
 							itemID = 22897,	-- Tome of Conjure Food VII
@@ -845,8 +844,7 @@ instanceroot(236, {	-- Stratholme
 					crs = {
 						16101,	-- Jarien
 					},
-					description =
-						"This boss can be summoned using the Brazier of Beckoning or the Brazier of Invocation, which can summon any of the spirits. Unfortunately, after the modifications made to the instance with 4.0.3, these drops become truly unobtainable even with the brazier.",
+					description = [[~L.THIS_BOSS_CAN_BE_SUMMONED_USING_THE_BRAZIER_DESCRIPTION]],
 					cost = {
 						{ "i", 22051, 1 },	-- Brazier of Beckoning [Jarien & Sothos]
 					},
@@ -882,10 +880,10 @@ instanceroot(236, {	-- Stratholme
 					},
 				})),
 				applyclassicphase(PHASE_SIX, n(16387, {	-- Atiesh <Hand of Sargeras>
-					description = "Summoned and defeated as part of the Atiesh quest chain to get the Greatstaff of the Guardian.",
+					description = [[~L.SUMMONED_AND_DEFEATED_AS_PART_OF_THE_ATIESH_DESCRIPTION]],
 					groups = {
 						i(22736, {	-- Andonisus, Reaper of Souls
-							description = "He drops this midway through the encounter and one lucky DPS can wield this. However, it is a conjured item and will disappear after a few minutes.",
+							description = [[~L.HE_DROPS_THIS_MIDWAY_THROUGH_THE_ENCOUNTER_AND_DESCRIPTION]],
 							collectible = false,
 						}),
 					},
@@ -927,7 +925,7 @@ instanceroot(236, {	-- Stratholme
 					groups = {
 						i(13176, {	-- Scourge Data
 							provider = { "o", 176249 },	-- Scourge Data
-							description = "Located in the Ziggurat behind the boss.",
+							description = [[~L.LOCATED_IN_THE_ZIGGURAT_BEHIND_THE_BOSS_DESCRIPTION]],
 						}),
 						i(18738),	-- Carapace Spine Crossbow
 						i(13529),	-- Husk of Nerub'enkan
@@ -957,16 +955,16 @@ instanceroot(236, {	-- Stratholme
 						-- This is what it should be, but since tooltips for objects with EXACTLY THE SAME NAME are wonky in the same instance (due to a lack of coordinates....), this is necessary to make the tooltips make more sense.
 						-- { "o", 176327 },	-- Blacksmithing Plans
 					},
-					description = "Found outside of Baroness Anastari's ziggurat.",
+					description = [[~L.FOUND_OUTSIDE_OF_BARONESS_ANASTARIS_ZIGGURAT_DESCRIPTION]],
 					groups = {
 						i(18783),	-- Bottom Half of Advanced Armorsmithing: Volume III
 						i(13350),	-- Insignia of the Black Guard
 						i(12830, {	-- Plans: Corruption (RECIPE!)
-							description = "You must be a Blacksmith in order to loot this from the Plans on the floor. This will despawn once a player interacts with it.",
+							description = [[~L.YOU_MUST_BE_A_BLACKSMITH_IN_ORDER_TO_37156_DESCRIPTION]],
 							timeline = { REMOVED_1_15_3 },
 						}),
 						applyclassicphase(SOD_PHASE_FOUR, i(228306, {	-- Plans: Desecration (RECIPE!)
-							description = "You must be a Blacksmith in order to loot this from the Plans on the floor. This will despawn once a player interacts with it.",
+							description = [[~L.YOU_MUST_BE_A_BLACKSMITH_IN_ORDER_TO_37156_DESCRIPTION]],
 							timeline = { ADDED_1_15_3 },
 						})),
 					},
@@ -989,7 +987,7 @@ instanceroot(236, {	-- Stratholme
 						}),
 						i(16704),	-- Dreadmist Sandals
 						i(13514, {	-- Wail of the Banshee
-							description = "This can be used on raid bosses and in PVP... Probably not a bad idea to keep on you.",
+							description = [[~L.THIS_CAN_BE_USED_ON_RAID_BOSSES_AND_DESCRIPTION]],
 						}),
 					},
 				}),
@@ -1016,7 +1014,7 @@ instanceroot(236, {	-- Stratholme
 				}),
 				e(454, {	-- Magistrate Barthilas
 					creatureID = 10435,	-- Magistrate Barthilas
-					description = "If you enter from the Main Gate side, you can fight this boss first, otherwise he runs to the Slaughter House.",
+					description = [[~L.IF_YOU_ENTER_FROM_THE_MAIN_GATE_SIDE_DESCRIPTION]],
 					groups = {
 						i(12382),	-- Key to the City
 						applyclassicphase(SOD_PHASE_FOUR, i(228516, {	-- Peacemaker

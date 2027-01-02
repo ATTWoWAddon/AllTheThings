@@ -2,6 +2,170 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local DIALOGUE_BECOMES_AVAILABLE_AFTER_ACCEPTING_GROUND_POUNDERS_DESCRIPTION = createLocalizationString({
+	readable = "Dialogue becomes available after accepting 'Ground Pounders' (79146).",
+	constant = "DIALOGUE_BECOMES_AVAILABLE_AFTER_ACCEPTING_GROUND_POUNDERS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Dialogue becomes available after accepting 'Ground Pounders' (79146).",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "接取“撼地勇士”（79146）后对话可用。",
+		-- TODO: tw = "",
+	},
+});
+local DIALOGUE_BECOMES_AVAILABLE_AFTER_COMPLETING_TITANIC_FAILSAFE_DESCRIPTION = createLocalizationString({
+	readable = "Dialogue becomes available after completing 'Titanic Failsafe' (79157).",
+	constant = "DIALOGUE_BECOMES_AVAILABLE_AFTER_COMPLETING_TITANIC_FAILSAFE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Dialogue becomes available after completing 'Titanic Failsafe' (79157).",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "完成“泰坦安全措施”（79157）后对话可用。",
+		-- TODO: tw = "",
+	},
+});
+local DIALOGUE_BECOMES_AVAILABLE_AFTER_COMPLETING_RETURN_TO_DORNOGAL_DESCRIPTION = createLocalizationString({
+	readable = "Dialogue becomes available after completing 'Return to Dornogal' (83503).",
+	constant = "DIALOGUE_BECOMES_AVAILABLE_AFTER_COMPLETING_RETURN_TO_DORNOGAL_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Dialogue becomes available after completing 'Return to Dornogal' (83503).",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "完成“返回多恩诺嘉尔”（83503）后对话可用。",
+		-- TODO: tw = "",
+	},
+});
+local DIALOGUE_BECOMES_AVAILABLE_AFTER_ACCEPTING_MAGIC_STEALING_KOBOLD_DESCRIPTION = createLocalizationString({
+	readable = "Dialogue becomes available after accepting 'Magic-stealing Kobolds' (83553). Wait for K...",
+	constant = "DIALOGUE_BECOMES_AVAILABLE_AFTER_ACCEPTING_MAGIC_STEALING_KOBOLD_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Dialogue becomes available after accepting 'Magic-stealing Kobolds' (83553). Wait for Kalecgos to cast his Mirror Images and fly away.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "接取“偷魔法的狗头人”（83553）后对话可用。等待卡雷苟斯施放镜像术并飞走。",
+		-- TODO: tw = "",
+	},
+});
+local DIALOGUE_BECOMES_AVAILABLE_AFTER_COMPLETING_FAREWELL_CITY_OF_DESCRIPTION = createLocalizationString({
+	readable = "Dialogue becomes available after completing 'Farewell, City of Magic' (83773). Go back...",
+	constant = "DIALOGUE_BECOMES_AVAILABLE_AFTER_COMPLETING_FAREWELL_CITY_OF_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Dialogue becomes available after completing 'Farewell, City of Magic' (83773). Go back to Khadgar in Foundation Hall, Dornogal.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "完成“暂别魔法之城”（83773）后对话可用。返回多恩诺嘉尔基石大厅的卡德加处。",
+		-- TODO: tw = "",
+	},
+});
+local DIALOGUE_BECOMES_AVAILABLE_AFTER_ACCEPTING_OFF_TO_TAZAVESH_DESCRIPTION = createLocalizationString({
+	readable = "Dialogue becomes available after accepting 'Off to Tazavesh' (85002). Don't click on th...",
+	constant = "DIALOGUE_BECOMES_AVAILABLE_AFTER_ACCEPTING_OFF_TO_TAZAVESH_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Dialogue becomes available after accepting 'Off to Tazavesh' (85002).\nDon't click on the portal immediately.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "接取“前往塔扎维什”（85002）后对话可用。\n不要立刻点击传送门。",
+		-- TODO: tw = "",
+	},
+});
+local DIALOGUE_BECOMES_AVAILABLE_AFTER_ACCEPTING_OFF_TO_TAZAVESH_12B9D_DESCRIPTION = createLocalizationString({
+	readable = "Dialogue becomes available after accepting 'Off to Tazavesh, Again' (85213), after asking Ve'nari...",
+	constant = "DIALOGUE_BECOMES_AVAILABLE_AFTER_ACCEPTING_OFF_TO_TAZAVESH_12B9D_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Dialogue becomes available after accepting 'Off to Tazavesh, Again' (85213) from Arator, then asking Ve'nari about getting to the Maw (objective 1) and speaking with Alleria (objective 2).",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "从阿拉托尔处接取“再次前往塔扎维什”（85213），然后向维娜丽询问前往噬渊的路线（目标 1），并与奥蕾莉亚交谈（目标 2），对话即可开启。",
+		-- TODO: tw = "",
+	},
+});
+local DIALOGUE_BECOMES_AVAILABLE_AFTER_ACCEPTING_THE_LONG_VIGIL_DESCRIPTION = createLocalizationString({
+	readable = "Dialogue becomes available after accepting 'The Long Vigil' (84943) and 'Preludes and P...",
+	constant = "DIALOGUE_BECOMES_AVAILABLE_AFTER_ACCEPTING_THE_LONG_VIGIL_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Dialogue becomes available after accepting 'The Long Vigil' (84943) and 'Preludes and Preparations' (84944).",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "接取“漫长的守望”（84943）和“前序与准备”（84944）后对话可用。",
+		-- TODO: tw = "",
+	},
+});
+local DIALOGUE_BECOMES_AVAILABLE_AFTER_ACCEPTING_THE_ELEVENTH_HOUR_DESCRIPTION = createLocalizationString({
+	readable = "Dialogue becomes available after accepting 'The Eleventh Hour' (84949).",
+	constant = "DIALOGUE_BECOMES_AVAILABLE_AFTER_ACCEPTING_THE_ELEVENTH_HOUR_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Dialogue becomes available after accepting 'The Eleventh Hour' (84949).",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "接取“最后关头”（84949）后对话可用。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(KHAZ_ALGAR, {
 	n(QUESTS, {
 		q(81930, {	-- The War Within [A]
@@ -387,7 +551,7 @@ maproot(KHAZ_ALGAR, {
 				}),
 				------ Stay awhile and listen ------
 				hqt(84813, {	-- Stay awhile and listen: Rooktender Lufsela
-					description = "Dialogue becomes available after accepting 'Ground Pounders' (79146).",
+					description = DIALOGUE_BECOMES_AVAILABLE_AFTER_ACCEPTING_GROUND_POUNDERS_DESCRIPTION,
 					name = "Stay awhile and listen: Rooktender Lufsela",
 					sourceQuests = { 79129 },	-- Rook Rally
 					provider = { "n", 215039 },	-- Rooktender Lufsela
@@ -535,7 +699,7 @@ maproot(KHAZ_ALGAR, {
 				------ Stay awhile and listen ------
 				hqt(82541, {	-- Stay awhile and listen: Merrix <Councilward>
 					name = "Stay awhile and listen: Merrix <Councilward>",
-					description = "Dialogue becomes available after completing 'Titanic Failsafe' (79157).",
+					description = DIALOGUE_BECOMES_AVAILABLE_AFTER_COMPLETING_TITANIC_FAILSAFE_DESCRIPTION,
 					sourceQuests = { 79157 },	-- Titanic Failsafe
 					provider = { "n", 214916 },	-- Merrix <Councilward>
 					coord = { 31.8, 61.0, DORNOGAL },
@@ -911,14 +1075,14 @@ maproot(KHAZ_ALGAR, {
 				------ Stay awhile and listen ------
 				hqt(84139, {	-- Stay awhile and listen: Anduin Wrynn
 					name = "Stay awhile and listen: Anduin Wrynn",
-					description = "Dialogue becomes available after completing 'Return to Dornogal' (83503).",
+					description = DIALOGUE_BECOMES_AVAILABLE_AFTER_COMPLETING_RETURN_TO_DORNOGAL_DESCRIPTION,
 					sourceQuests = { 83503 },	-- Return to Dornogal
 					provider = { "n", 225897 },	-- Anduin Wrynn
 					coord = { 25.4, 66.2, DORNOGAL },
 				}),
 				hqt(84754, {	-- Stay awhile and listen: Alleria Windrunner
 					name = "Stay awhile and listen: Alleria Windrunner",
-					description = "Dialogue becomes available after completing 'Return to Dornogal' (83503).",
+					description = DIALOGUE_BECOMES_AVAILABLE_AFTER_COMPLETING_RETURN_TO_DORNOGAL_DESCRIPTION,
 					sourceQuests = { 83503 },	-- Return to Dornogal
 					provider = { "n", 227758 },	-- Alleria Windrunner
 					coord = { 42.4, 26.9, DORNOGAL },
@@ -1300,7 +1464,7 @@ maproot(KHAZ_ALGAR, {
 				------ Stay awhile and listen ------
 				hqt(86818, {	-- Stay awhile and listen: Archamge Aethas Sunreaver
 					name = "Stay awhile and listen: Archmage Aethas Sunreaver",
-					description = "Dialogue becomes available after accepting 'Magic-stealing Kobolds' (83553). Wait for Kalecgos to cast his Mirror Images and fly away.",
+					description = DIALOGUE_BECOMES_AVAILABLE_AFTER_ACCEPTING_MAGIC_STEALING_KOBOLD_DESCRIPTION,
 					sourceQuests = { 83539 },	-- Feeling Blue
 					provider = { "n", 226895 },	-- Archmage Aethas Sunreaver
 					coord = { 29.7, 57.9, ISLE_OF_DORN },
@@ -1508,7 +1672,7 @@ maproot(KHAZ_ALGAR, {
 				------ Stay awhile and listen ------
 				hqt(86819, {	-- Stay awhile and listen: Archmage Khadgar
 					name = "Stay awhile and listen: Archmage Khadgar",
-					description = "Dialogue becomes available after completing 'Farewell, City of Magic' (83773). Go back to Khadgar in Foundation Hall, Dornogal.",
+					description = DIALOGUE_BECOMES_AVAILABLE_AFTER_COMPLETING_FAREWELL_CITY_OF_DESCRIPTION,
 					sourceQuests = { 83773 },	-- Farewell, City of Magic
 					provider = { "n", 227436 },	-- Archmage Khadgar
 					coord = { 42.6, 27.2, DORNOGAL },
@@ -1581,7 +1745,7 @@ maproot(KHAZ_ALGAR, {
 				------ Stay awhile and listen ------
 				hqt(87322, {	-- Stay awhile and listen: Arator
 					name = "Stay awhile and listen: Arator",
-					description = "Dialogue becomes available after accepting 'Off to Tazavesh' (85002).\nDon't click on the portal immediately.",
+					description = DIALOGUE_BECOMES_AVAILABLE_AFTER_ACCEPTING_OFF_TO_TAZAVESH_DESCRIPTION,
 					sourceQuests = {
 						84998,	-- Bringer of the Void
 						85001,	-- Blessings Be Upon You
@@ -1769,7 +1933,7 @@ maproot(KHAZ_ALGAR, {
 				------ Stay awhile and listen ------
 				hqt(87378, {	-- Stay awhile and listen: Alleria Windrunner
 					name = "Stay awhile and listen: Alleria Windrunner",
-					description = "Dialogue becomes available after accepting 'Off to Tazavesh, Again' (85196), right after talking to Ve'nari.",
+					description = DIALOGUE_BECOMES_AVAILABLE_AFTER_ACCEPTING_OFF_TO_TAZAVESH_12B9D_DESCRIPTION,
 					sourceQuest = 85212,	-- A Void Test of Wills
 					qg = 233885,	-- Alleria Windrunner
 					coord = { 60.8, 28.0, KARESH },
@@ -1925,7 +2089,7 @@ maproot(KHAZ_ALGAR, {
 				------ Stay awhile and listen ------
 				hqt(91850, {	-- Stay awhile and listen: Arator
 					name = "Stay awhile and listen: Arator",
-					description = "Dialogue becomes available after accepting 'The Long Vigil' (84943) and 'Preludes and Preparations' (84944).",
+					description = DIALOGUE_BECOMES_AVAILABLE_AFTER_ACCEPTING_THE_LONG_VIGIL_DESCRIPTION,
 					sourceQuests = {
 						84943,	-- The Long Vigil
 						84944,	-- Preludes and Preparations
@@ -1974,7 +2138,7 @@ maproot(KHAZ_ALGAR, {
 				------ Stay awhile and listen ------
 				hqt(87418, {	-- Stay awhile and listen: Arator
 					name = "Stay awhile and listen: Arator",
-					description = "Dialogue becomes available after accepting 'The Eleventh Hour' (84949).",
+					description = DIALOGUE_BECOMES_AVAILABLE_AFTER_ACCEPTING_THE_ELEVENTH_HOUR_DESCRIPTION,
 					sourceQuest = 84949,	-- The Eleventh Hour
 					qg = 233567,	-- Arator
 					coord = { 60.7, 92.5, KARESH_TAZAVESH },

@@ -2,6 +2,26 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local HAS_A_CHANCE_TO_BE_OFFERED_BY_A_DESCRIPTION = createLocalizationString({
+	readable = "Has a chance to be offered by a Recruitable Animate when using the Ani-Matter Orb provi...",
+	constant = "HAS_A_CHANCE_TO_BE_OFFERED_BY_A_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Has a chance to be offered by a Recruitable Animate when using the |cffffffffAni-Matter Orb|r provided by 'Synder Sixfold' at |cffffffff26.3, 42.7|r.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "使用由|cffffffff26.3, 42.7|r处的“辛德尔·六叠”所提供的|cffffffff心能物质之球|r时，可招募的活化体有几率提供此任务。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(SHADOWLANDS, MALDRAXXUS, {
 	timeline = { ADDED_9_0_2_LAUNCH },
 	groups = {
@@ -1425,7 +1445,7 @@ maproot(SHADOWLANDS, MALDRAXXUS, {
 			}),
 			------ Miscellaneous ------
 			q(57284, {	-- Blade of Blades
-				description = "Has a chance to be offered by a Recruitable Animate when using the |cffffffffAni-Matter Orb|r provided by 'Synder Sixfold' at |cffffffff26.3, 42.7|r.",
+				description = HAS_A_CHANCE_TO_BE_OFFERED_BY_A_DESCRIPTION,
 				sourceQuests = { 57245 },	-- Ani-Matter Animator
 				qgs = {
 					157168,	-- Stubborn Animate
@@ -1449,7 +1469,7 @@ maproot(SHADOWLANDS, MALDRAXXUS, {
 				},
 			}),
 			q(57278, {	-- Bring Me Their Heads
-				description = "Has a chance to be offered by a Recruitable Animate when using the |cffffffffAni-Matter Orb|r provided by 'Synder Sixfold' at |cffffffff26.3, 42.7|r.",
+				description = HAS_A_CHANCE_TO_BE_OFFERED_BY_A_DESCRIPTION,
 				sourceQuests = { 57245 },	-- Ani-Matter Animator
 				qgs = {
 					157168,	-- Stubborn Animate

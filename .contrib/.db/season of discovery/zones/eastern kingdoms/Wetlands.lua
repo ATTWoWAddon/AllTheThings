@@ -2,6 +2,26 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local GETTING_TO_THIS_LOCATION_IS_A_REAL_PAIN_DESCRIPTION = createLocalizationString({
+	readable = "Getting to this location is a real pain. From the Wetlands, swim along the coast around...",
+	constant = "GETTING_TO_THIS_LOCATION_IS_A_REAL_PAIN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Getting to this location is a real pain. From the Wetlands, swim along the coast around Dun Morogh until you reach the dock.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "前往这个位置非常麻烦。从湿地出发，沿海岸绕丹莫罗游过去，直到抵达码头。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(EASTERN_KINGDOMS, WETLANDS, {
 	lore =
 	"The Wetlands is a large, wet zone below Stonewrought Dam and north of Loch Modan, covered with small rivers, lakes, and ponds. Bordered on three sides by mountains, the Wetlands are open to the ocean to the west. Adventurers seeking a route to the Wetlands must either come through sieged Dun Algaz from Loch Modan or cross the damaged Thandol Span from Arathi Highlands. The northern slopes of Wetlands are generally classed within mountains of Khaz Modan.\n\nThe Wetlands is a vast, cold swamp. Mists cloak the ground, and the overcast sky makes the land a uniform gray. Many Ironforge strongholds once stood in this region, but war has reduced them to rubble. Wild creatures, murlocs and renegade orcs now control the land. Menethil Harbor, a city on the west coast, is the Alliance's only presence in this dreary region.",
@@ -275,7 +295,7 @@ maproot(EASTERN_KINGDOMS, WETLANDS, {
 				lvl = 23,
 			}),
 			applyclassicphase(SOD_PHASE_TWO, q(79945, {	-- Orders from the Grand Crusader
-				description = "Getting to this location is a real pain. From the Wetlands, swim along the coast around Dun Morogh until you reach the dock.",
+				description = GETTING_TO_THIS_LOCATION_IS_A_REAL_PAIN_DESCRIPTION,
 				sourceQuest = 79972,	-- Speak to Harold HQT
 				providers = {
 					{ "i", 215468 },	-- Orders from the Grand Crusader
@@ -588,7 +608,7 @@ maproot(EASTERN_KINGDOMS, WETLANDS, {
 				},
 			}),
 			q(299, {	-- Uncovering the Past
-				description = "The quest items spawn randomly in the dig site below.",
+				description = [[~L.THE_QUEST_ITEMS_SPAWN_RANDOMLY_IN_THE_DIG_DESCRIPTION]],
 				qg = 1077,	-- Prospector Whelgar
 				coord = { 38.8, 52.2, WETLANDS },
 				races = ALLIANCE_ONLY,

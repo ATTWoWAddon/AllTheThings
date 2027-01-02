@@ -2,6 +2,26 @@
 --        P R O M O T I O N S   M O D U L E        --
 -----------------------------------------------------
 
+-- Descriptions used by this file.
+local PLAY_WARCRAFT_RUMBLE_ON_YOUR_PHONE_UNTIL_YOU_DESCRIPTION = createLocalizationString({
+	readable = "Play Warcraft Rumble on your phone until you defeat Hogger. Restart the App & you recei...",
+	constant = "PLAY_WARCRAFT_RUMBLE_ON_YOUR_PHONE_UNTIL_YOU_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Play Warcraft Rumble on your phone until you defeat Hogger. Restart the App & you receive the pet.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在手机上游玩《魔兽大作战》直到击败霍格。重启应用即可获得该宠物。",
+		-- TODO: tw = "",
+	},
+});
+
 local WARCRAFT_RUMBLE = createHeader({
 	readable = "Warcraft Rumble",
 	icon = 4226119,
@@ -38,7 +58,7 @@ root(ROOTS.Promotions, n(WARCRAFT_RUMBLE, {
 	groups = {
 		n(ACHIEVEMENTS, {
 			ach(15344, {	-- "S.A.F.E" Pilot
-				description = "Play Warcraft Rumble on your phone until you defeat Hogger. Restart the App & you receive the pet.",
+				description = PLAY_WARCRAFT_RUMBLE_ON_YOUR_PHONE_UNTIL_YOU_DESCRIPTION,
 				-- ToDO: Use provider?
 				groups = {
 					-- #if AFTER 11.2.5

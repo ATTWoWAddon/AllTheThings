@@ -2,11 +2,265 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local FOR_THIS_WEEKLY_QUEST_COMBINE_REAGENTS_SCAVENGED_FROM_DESCRIPTION = createLocalizationString({
+	readable = "For this weekly quest, combine reagents scavenged from Nazjatar (Strange Mineralized Wa...",
+	constant = "FOR_THIS_WEEKLY_QUEST_COMBINE_REAGENTS_SCAVENGED_FROM_DESCRIPTION",
+	export = true,
+	text = {
+		en = "For this weekly quest, combine reagents scavenged from Nazjatar (|cFF0070ddStrange Mineralized Water|r, |cFF0070ddStrange Oceanic Sediment|r, and |cFF0070ddStrange Volcanic Rock|r) to create various elemental amalgamations.\n\nKill each one to fulfill the requirements for |cFFFFFF00Periodic Destruction|r, part of the |cFFFFFF00Undersea Usurper|r achievement, or target specific ones to collect their unique drops!\n\nHover over the name of the mob you want to summon for a description that outlines which Arcanocrystals to activate.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在这个每周任务中，将采集自纳沙塔尔的材料（|cFF0070dd奇异矿化水|r、|cFF0070dd奇异海洋沉积物|r和|cFF0070dd奇异火山岩|r）组合起来，制造出各种元素融合体。\n\n击杀每一个融合体，以满足|cFFFFFF00周期性毁灭|r（成就|cFFFFFF00海底篡位者|r的一部分）的要求，或者以特定融合体为目标来收集它们的独特掉落！\n\n将鼠标悬停在你想召唤的生物名称上，即可查看说明，了解需要激活哪些奥术水晶。",
+		-- TODO: tw = "",
+	},
+});
+local ACTIVATE_NO_CRYSTALS_DESCRIPTION = createLocalizationString({
+	readable = "Activate no crystals.",
+	constant = "ACTIVATE_NO_CRYSTALS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Activate no crystals.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "不激活任何水晶。",
+		-- TODO: tw = "",
+	},
+});
+local ACTIVATE_LESSER_PYROCLASMIC_RED_ARCANOCRYSTAL_DESCRIPTION = createLocalizationString({
+	readable = "Activate Lesser Pyroclasmic (Red) Arcanocrystal.",
+	constant = "ACTIVATE_LESSER_PYROCLASMIC_RED_ARCANOCRYSTAL_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Activate Lesser Pyroclasmic (Red) Arcanocrystal.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "激活次级炽焰（红色）奥术水晶。",
+		-- TODO: tw = "",
+	},
+});
+local ACTIVATE_LESSER_LITHIC_YELLOW_ARCANOCRYSTAL_DESCRIPTION = createLocalizationString({
+	readable = "Activate Lesser Lithic (Yellow) Arcanocrystal.",
+	constant = "ACTIVATE_LESSER_LITHIC_YELLOW_ARCANOCRYSTAL_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Activate Lesser Lithic (Yellow) Arcanocrystal.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "激活次级石质（黄色）奥术水晶。",
+		-- TODO: tw = "",
+	},
+});
+local ACTIVATE_LESSER_LITHIC_YELLOW_AND_GREATER_LITHIC_YELLOW_DESCRIPTION = createLocalizationString({
+	readable = "Activate Lesser Lithic (Yellow) and Greater Lithic (Yellow) Arcanocrystals.",
+	constant = "ACTIVATE_LESSER_LITHIC_YELLOW_AND_GREATER_LITHIC_YELLOW_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Activate Lesser Lithic (Yellow) and Greater Lithic (Yellow) Arcanocrystals.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "激活次级石质（黄色）和强效石质（黄色）奥术水晶。",
+		-- TODO: tw = "",
+	},
+});
+local ACTIVATE_LESSER_PYROCLASMIC_RED_AND_GREATER_LITHIC_YELLOW_DESCRIPTION = createLocalizationString({
+	readable = "Activate Lesser Pyroclasmic (Red) and Greater Lithic (Yellow) Arcanocrystals.",
+	constant = "ACTIVATE_LESSER_PYROCLASMIC_RED_AND_GREATER_LITHIC_YELLOW_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Activate Lesser Pyroclasmic (Red) and Greater Lithic (Yellow) Arcanocrystals.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "激活次级炽焰（红色）和强效石质（黄色）奥术水晶。",
+		-- TODO: tw = "",
+	},
+});
+local ACTIVATE_LESSER_BENTHIC_BLUE_AND_GREATER_PYROCLASMIC_RED_DESCRIPTION = createLocalizationString({
+	readable = "Activate Lesser Benthic (Blue) and Greater Pyroclasmic (Red) Arcanocrystals.",
+	constant = "ACTIVATE_LESSER_BENTHIC_BLUE_AND_GREATER_PYROCLASMIC_RED_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Activate Lesser Benthic (Blue) and Greater Pyroclasmic (Red) Arcanocrystals.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "激活次级底栖（蓝色）和强效炽焰（红色）奥术水晶。",
+		-- TODO: tw = "",
+	},
+});
+local ACTIVATE_LESSER_BENTHIC_BLUE_AND_GREATER_BENTHIC_BLUE_DESCRIPTION = createLocalizationString({
+	readable = "Activate Lesser Benthic (Blue) and Greater Benthic (Blue) Arcanocrystals.",
+	constant = "ACTIVATE_LESSER_BENTHIC_BLUE_AND_GREATER_BENTHIC_BLUE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Activate Lesser Benthic (Blue) and Greater Benthic (Blue) Arcanocrystals.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "激活次级底栖（蓝色）和强效底栖（蓝色）奥术水晶。",
+		-- TODO: tw = "",
+	},
+});
+local ACTIVATE_LESSER_LITHIC_YELLOW_AND_GREATER_PYROCLASMIC_RED_DESCRIPTION = createLocalizationString({
+	readable = "Activate Lesser Lithic (Yellow) and Greater Pyroclasmic (Red) Arcanocrystals.",
+	constant = "ACTIVATE_LESSER_LITHIC_YELLOW_AND_GREATER_PYROCLASMIC_RED_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Activate Lesser Lithic (Yellow) and Greater Pyroclasmic (Red) Arcanocrystals.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "激活次级石质（黄色）和强效炽焰（红色）奥术水晶。",
+		-- TODO: tw = "",
+	},
+});
+local ACTIVATE_LESSER_LITHIC_YELLOW_AND_GREATER_BENTHIC_BLUE_DESCRIPTION = createLocalizationString({
+	readable = "Activate Lesser Lithic (Yellow) and Greater Benthic (Blue) Arcanocrystals.",
+	constant = "ACTIVATE_LESSER_LITHIC_YELLOW_AND_GREATER_BENTHIC_BLUE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Activate Lesser Lithic (Yellow) and Greater Benthic (Blue) Arcanocrystals.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "激活次级石质（黄色）和强效底栖（蓝色）奥术水晶。",
+		-- TODO: tw = "",
+	},
+});
+local ACTIVATE_LESSER_PYROCLASMIC_RED_AND_GREATER_PYROCLASMIC_RED_DESCRIPTION = createLocalizationString({
+	readable = "Activate Lesser Pyroclasmic (Red) and Greater Pyroclasmic (Red) Arcanocrystals.",
+	constant = "ACTIVATE_LESSER_PYROCLASMIC_RED_AND_GREATER_PYROCLASMIC_RED_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Activate Lesser Pyroclasmic (Red) and Greater Pyroclasmic (Red) Arcanocrystals.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "激活次级炽焰（红色）和强效炽焰（红色）奥术水晶。",
+		-- TODO: tw = "",
+	},
+});
+local ACTIVATE_LESSER_BENTHIC_BLUE_ARCANOCRYSTAL_DESCRIPTION = createLocalizationString({
+	readable = "Activate Lesser Benthic (Blue) Arcanocrystal.",
+	constant = "ACTIVATE_LESSER_BENTHIC_BLUE_ARCANOCRYSTAL_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Activate Lesser Benthic (Blue) Arcanocrystal.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "激活次级底栖（蓝色）奥术水晶。",
+		-- TODO: tw = "",
+	},
+});
+local ACTIVATE_LESSER_PYROCLASMIC_RED_AND_GREATER_BENTHIC_BLUE_DESCRIPTION = createLocalizationString({
+	readable = "Activate Lesser Pyroclasmic (Red) and Greater Benthic (Blue) Arcanocrystals.",
+	constant = "ACTIVATE_LESSER_PYROCLASMIC_RED_AND_GREATER_BENTHIC_BLUE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Activate Lesser Pyroclasmic (Red) and Greater Benthic (Blue) Arcanocrystals.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "激活次级炽焰（红色）和强效底栖（蓝色）奥术水晶。",
+		-- TODO: tw = "",
+	},
+});
+local ACTIVATE_LESSER_BENTHIC_BLUE_AND_GREATER_LITHIC_YELLOW_DESCRIPTION = createLocalizationString({
+	readable = "Activate Lesser Benthic (Blue) and Greater Lithic (Yellow) Arcanocrystals.",
+	constant = "ACTIVATE_LESSER_BENTHIC_BLUE_AND_GREATER_LITHIC_YELLOW_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Activate Lesser Benthic (Blue) and Greater Lithic (Yellow) Arcanocrystals.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "激活次级底栖（蓝色）和强效石质（黄色）奥术水晶。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(NAZJATAR, {
 	timeline = { ADDED_8_2_0 },
 	groups = {
 		q(55121, {	-- The Laboratory of Mardivas
-			description = "For this weekly quest, combine reagents scavenged from Nazjatar (|cFF0070ddStrange Mineralized Water|r, |cFF0070ddStrange Oceanic Sediment|r, and |cFF0070ddStrange Volcanic Rock|r) to create various elemental amalgamations.\n\nKill each one to fulfill the requirements for |cFFFFFF00Periodic Destruction|r, part of the |cFFFFFF00Undersea Usurper|r achievement, or target specific ones to collect their unique drops!\n\nHover over the name of the mob you want to summon for a description that outlines which Arcanocrystals to activate.",
+			description = FOR_THIS_WEEKLY_QUEST_COMBINE_REAGENTS_SCAVENGED_FROM_DESCRIPTION,
 			icon = 132774,	-- Strange Mineralized Water
 			sourceQuests = { 57086 },	-- Legacy of the Mad Mage
 			provider = { "o", 322533 },	-- Mardivas's Tome of the Elements
@@ -33,23 +287,23 @@ maproot(NAZJATAR, {
 				}),
 				currency(1721),	-- Prismatic Manapearl x5
 				n(155139, {	-- Arcane Amalgamation
-					description = "Activate no crystals.",
+					description = ACTIVATE_NO_CRYSTALS_DESCRIPTION,
 					groups = { i(170477) },	-- Mardivas's Universally Lauded Tote
 				}),
 				n(150926, {	-- Burning Amalgamation
-					description = "Activate Lesser Pyroclasmic (Red) Arcanocrystal.",
+					description = ACTIVATE_LESSER_PYROCLASMIC_RED_ARCANOCRYSTAL_DESCRIPTION,
 					cr = 154991,	-- Lesser Pyroclasmic Arcanocrystal
 					cost = { { "i", 169333, 1 } },	-- Strange Volcanic Rock
 					groups = { i(170126) },	-- Igneous Longbow
 				}),
 				n(150862, {	-- Dusty Amalgamation
-					description = "Activate Lesser Lithic (Yellow) Arcanocrystal.",
+					description = ACTIVATE_LESSER_LITHIC_YELLOW_ARCANOCRYSTAL_DESCRIPTION,
 					cr = 155009,	-- Lesser Lithic Arcanocrystal
 					cost = { { "i", 169334, 1 } },	-- Strange Oceanic Sediment
 					groups = { i(170383) },	-- Coralspine Bulwark
 				}),
 				n(150864, {	-- Herald of Salgos
-					description = "Activate Lesser Lithic (Yellow) and Greater Lithic (Yellow) Arcanocrystals.",
+					description = ACTIVATE_LESSER_LITHIC_YELLOW_AND_GREATER_LITHIC_YELLOW_DESCRIPTION,
 					crs = {
 						155009,	-- Lesser Lithic Arcanocrystal
 						155031,	-- Greater Lithic Arcanocrystal
@@ -58,7 +312,7 @@ maproot(NAZJATAR, {
 					groups = { i(170125) },	-- Behemoth Claw of the Abyss
 				}),
 				n(150928, {	-- Moghiea
-					description = "Activate Lesser Pyroclasmic (Red) and Greater Lithic (Yellow) Arcanocrystals.",
+					description = ACTIVATE_LESSER_PYROCLASMIC_RED_AND_GREATER_LITHIC_YELLOW_DESCRIPTION,
 					crs = {
 						154991,	-- Lesser Pyroclasmic Arcanocrystal
 						155031,	-- Greater Lithic Arcanocrystal
@@ -70,7 +324,7 @@ maproot(NAZJATAR, {
 					groups = { i(170128) },	-- Majestic Shirakess Greatstaff
 				}),
 				n(151157, {	-- Omus
-					description = "Activate Lesser Benthic (Blue) and Greater Pyroclasmic (Red) Arcanocrystals.",
+					description = ACTIVATE_LESSER_BENTHIC_BLUE_AND_GREATER_PYROCLASMIC_RED_DESCRIPTION,
 					crs = {
 						154970,	-- Lesser Benthic Arcanocrystal
 						155025,	-- Greater Pyroclasmic Arcanocrystal
@@ -85,7 +339,7 @@ maproot(NAZJATAR, {
 					},
 				}),
 				n(150856, {	-- Osgen <Shifter of Tides>
-					description = "Activate Lesser Benthic (Blue) and Greater Benthic (Blue) Arcanocrystals.",
+					description = ACTIVATE_LESSER_BENTHIC_BLUE_AND_GREATER_BENTHIC_BLUE_DESCRIPTION,
 					crs = {
 						154970,	-- Lesser Benthic Arcanocrystal
 						154979,	-- Greater Benthic Arcanocrystal
@@ -94,7 +348,7 @@ maproot(NAZJATAR, {
 					groups = { i(170130) },	-- Glaive of Swells
 				}),
 				n(151154, {	-- Salgos the Eternal
-					description = "Activate Lesser Lithic (Yellow) and Greater Pyroclasmic (Red) Arcanocrystals.",
+					description = ACTIVATE_LESSER_LITHIC_YELLOW_AND_GREATER_PYROCLASMIC_RED_DESCRIPTION,
 					crs = {
 						155009,	-- Lesser Lithic Arcanocrystal
 						155025,	-- Greater Pyroclasmic Arcanocrystal
@@ -106,7 +360,7 @@ maproot(NAZJATAR, {
 					groups = { i(170129) },	-- Salgos' Volatile Basher
 				}),
 				n(150863, {	-- Spawn of Salgos
-					description = "Activate Lesser Lithic (Yellow) and Greater Benthic (Blue) Arcanocrystals.",
+					description = ACTIVATE_LESSER_LITHIC_YELLOW_AND_GREATER_BENTHIC_BLUE_DESCRIPTION,
 					crs = {
 						155009,	-- Lesser Lithic Arcanocrystal
 						154979,	-- Greater Benthic Arcanocrystal
@@ -118,7 +372,7 @@ maproot(NAZJATAR, {
 					groups = { i(170124) },	-- Coral-Sharpened Greatsword
 				}),
 				n(151155, {	-- Ungormath <The Malevolent>
-					description = "Activate Lesser Pyroclasmic (Red) and Greater Pyroclasmic (Red) Arcanocrystals.",
+					description = ACTIVATE_LESSER_PYROCLASMIC_RED_AND_GREATER_PYROCLASMIC_RED_DESCRIPTION,
 					crs = {
 						154991,	-- Lesser Pyroclasmic Arcanocrystal
 						155025,	-- Greater Pyroclasmic Arcanocrystal
@@ -127,13 +381,13 @@ maproot(NAZJATAR, {
 					groups = { i(170131) },	-- Tidal Wand of Malevolence
 				}),
 				n(150846, {	-- Watery Amalgamation
-					description = "Activate Lesser Benthic (Blue) Arcanocrystal.",
+					description = ACTIVATE_LESSER_BENTHIC_BLUE_ARCANOCRYSTAL_DESCRIPTION,
 					cr = 154970,	-- Lesser Benthic Arcanocrystal
 					cost = { { "i", 169332, 1 } },	-- Strange Mineralized Water
 					groups = { i(170138) },	-- Scroll of Violent Tides
 				}),
 				n(150927, {	-- Xue <The Cinder>
-					description = "Activate Lesser Pyroclasmic (Red) and Greater Benthic (Blue) Arcanocrystals.",
+					description = ACTIVATE_LESSER_PYROCLASMIC_RED_AND_GREATER_BENTHIC_BLUE_DESCRIPTION,
 					crs = {
 						154991,	-- Lesser Pyroclasmic Arcanocrystal
 						154979,	-- Greater Benthic Arcanocrystal
@@ -148,7 +402,7 @@ maproot(NAZJATAR, {
 					},
 				}),
 				n(150848, {	-- Zomera
-					description = "Activate Lesser Benthic (Blue) and Greater Lithic (Yellow) Arcanocrystals.",
+					description = ACTIVATE_LESSER_BENTHIC_BLUE_AND_GREATER_LITHIC_YELLOW_DESCRIPTION,
 					crs = {
 						154970,	-- Lesser Benthic Arcanocrystal
 						155031,	-- Greater Lithic Arcanocrystal

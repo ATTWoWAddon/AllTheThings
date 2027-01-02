@@ -2,6 +2,80 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local YOU_NEED_FLOWERS_BUT_ONLY_CAN_BE_UP_DESCRIPTION = createLocalizationString({
+	readable = "You need 5 flowers, but only 2 can be up at any given time. Realmhop recommended.",
+	constant = "YOU_NEED_FLOWERS_BUT_ONLY_CAN_BE_UP_DESCRIPTION",
+	export = true,
+	text = {
+		en = "You need 5 flowers, but only 2 can be up at any given time. Realmhop recommended.\n\n",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "你需要5朵花，但在任意时刻最多只有2朵存在。建议切换位面。\n\n",
+		-- TODO: tw = "",
+	},
+});
+local FOUND_ONLY_WHEN_THE_AYLAAG_CAMP_IS_IN_DESCRIPTION = createLocalizationString({
+	readable = "Found only when the Aylaag Camp is in this location. Used to summon Quackers the Terrible.",
+	constant = "FOUND_ONLY_WHEN_THE_AYLAAG_CAMP_IS_IN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Found only when the Aylaag Camp is in this location. Used to summon Quackers the Terrible.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "仅当艾拉格营地在此位置时才能找到。用于召唤可怕的嘎嘎。",
+		-- TODO: tw = "",
+	},
+});
+local FOUND_ONLY_WHEN_AYLAAG_CAMP_IS_UP_IN_DESCRIPTION = createLocalizationString({
+	readable = "Found only when Aylaag Camp is up in this area, pet Ellam until progress bar is at 100%...",
+	constant = "FOUND_ONLY_WHEN_AYLAAG_CAMP_IS_UP_IN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Found only when Aylaag Camp is up in this area, pet Ellam until progress bar is at 100%, provides Maruuk Centaur reputation.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "仅当艾拉格营地在此区域开放时才能找到，抚摸艾拉姆直到进度条达到100%，提供马鲁克半人马声望。",
+		-- TODO: tw = "",
+	},
+});
+local COMBINE_CRYSTALLINE_PETALS_INTO_THE_SLUMBER_INCENSE_TALK_DESCRIPTION = createLocalizationString({
+	readable = "Combine 5 Crystalline Petals into the Slumber Incense. Talk to the Ancient Stone (North...",
+	constant = "COMBINE_CRYSTALLINE_PETALS_INTO_THE_SLUMBER_INCENSE_TALK_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Combine 5 Crystalline Petals into the Slumber Incense.\nTalk to the Ancient Stone (Northern Waypoint) to gain the Lucid Dreaming Buff for 20 seconds.\nWhen under the effect of this buff you can walk on water and see colorful flowers on the river near the Ancient Stone, walking over a flower will refresh the buff.\nYou need to reach the cave at the southern Waypoint before the buff expires to open the Emerald Chest, which contains the Everliving Wooden Key.\n|cFFFFFFFFYou should be mounted for this.|r",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "将5片水晶花瓣合成安眠熏香。\n与远古之石（北部路标）交谈，获得持续20秒的清醒梦境增益效果。\n在该增益效果作用下，你可以在水面上行走，并看到远古之石附近河流上的彩色花朵，走过一朵花会刷新该增益效果。\n你需要在增益效果消失前抵达南部路标处的洞穴，打开翡翠宝箱，其中装有永生木钥匙。\n|cFFFFFFFF你应该骑乘坐骑来完成此步骤。|r",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(DRAGON_ISLES, OHNAHRAN_PLAINS, {
 	timeline = { ADDED_10_0_2_LAUNCH },
 	groups = {
@@ -44,7 +118,7 @@ maproot(DRAGON_ISLES, OHNAHRAN_PLAINS, {
 				},
 			}),
 			o(376581, {	-- Clan Chest
-				description = "Does not show on minimap.\nEach 'cluster' of nearby coords has an independent spawn.\nPersists 90 sec once opened.\nRespawn: 60m",
+				description = [[~L.DOES_NOT_SHOW_ON_MINIMAP_EACH_CLUSTER_OF_DESCRIPTION]],
 				coords = {
 					{ 25.0, 37.8, OHNAHRAN_PLAINS },
 					{ 25.3, 37.4, OHNAHRAN_PLAINS },
@@ -96,7 +170,7 @@ maproot(DRAGON_ISLES, OHNAHRAN_PLAINS, {
 				},
 			}),
 			o(378088, {	-- Crystalline Flower
-				description = "You need 5 flowers, but only 2 can be up at any given time. Realmhop recommended.\n\n",
+				description = YOU_NEED_FLOWERS_BUT_ONLY_CAN_BE_UP_DESCRIPTION,
 				coords = {
 					{ 27.2, 45.6, OHNAHRAN_PLAINS },
 					{ 26.61, 48.76, OHNAHRAN_PLAINS },
@@ -132,7 +206,7 @@ maproot(DRAGON_ISLES, OHNAHRAN_PLAINS, {
 			}),
 			o(381575, {	-- Duck Trap Kit
 				coord = { 70.0, 64.0, OHNAHRAN_PLAINS },
-				description = "Found only when the Aylaag Camp is in this location. Used to summon Quackers the Terrible.",
+				description = FOUND_ONLY_WHEN_THE_AYLAAG_CAMP_IS_IN_DESCRIPTION,
 				groups = {
 					i(194740, {	-- Duck Trap Kit
 						i(194712, {	-- Empty Duck Trap
@@ -143,14 +217,14 @@ maproot(DRAGON_ISLES, OHNAHRAN_PLAINS, {
 			}),
 			o(376416, {	-- Ellam's Favorite Toys
 				coord = { 78.3, 29.2, OHNAHRAN_PLAINS },
-				description = "Found only when Aylaag Camp is up in this area, pet Ellam until progress bar is at 100%, provides Maruuk Centaur reputation.",
+				description = FOUND_ONLY_WHEN_AYLAAG_CAMP_IS_UP_IN_DESCRIPTION,
 			}),
 			o(378047, {	-- Emerald Chest
 				coords = {
 					{ 67.03, 43.72, OHNAHRAN_PLAINS },	-- Stone
 					{ 66.97, 50.36, OHNAHRAN_PLAINS },	-- Trasure
 				},
-				description = "Combine 5 Crystalline Petals into the Slumber Incense.\nTalk to the Ancient Stone (Northern Waypoint) to gain the Lucid Dreaming Buff for 20 seconds.\nWhen under the effect of this buff you can walk on water and see colorful flowers on the river near the Ancient Stone, walking over a flower will refresh the buff.\nYou need to reach the cave at the southern Waypoint before the buff expires to open the Emerald Chest, which contains the Everliving Wooden Key.\n|cFFFFFFFFYou should be mounted for this.|r",
+				description = COMBINE_CRYSTALLINE_PETALS_INTO_THE_SLUMBER_INCENSE_TALK_DESCRIPTION,
 				cost = { { "i", 195542, 1 } },	-- 1x Slumber Incense
 				groups = {
 					i(195041),	-- Everliving Wooden Key

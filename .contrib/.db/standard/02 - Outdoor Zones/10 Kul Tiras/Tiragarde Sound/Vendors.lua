@@ -2,6 +2,26 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local MUST_HAVE_MILLION_GOLD_IN_YOUR_INVENTORY_BEFORE_DESCRIPTION = createLocalizationString({
+	readable = "Must have 1 million gold in your inventory before he will talk to you. You do NOT lose...",
+	constant = "MUST_HAVE_MILLION_GOLD_IN_YOUR_INVENTORY_BEFORE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Must have 1 million gold in your inventory before he will talk to you. You do NOT lose any gold in this transaction.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "你的物品栏中必须拥有 100 万金币，他才会与你交谈。这笔交易不会扣除你的任何金币。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(KUL_TIRAS, TIRAGARDE_SOUND, {
 	timeline = { ADDED_8_0_1 },
 	groups = {
@@ -65,11 +85,11 @@ maproot(KUL_TIRAS, TIRAGARDE_SOUND, {
 			}),
 			n(134446, {	-- Francois
 				coord = { 52.8, 31.1, TIRAGARDE_SOUND },
-				description = "Must have 1 million gold in your inventory before he will talk to you. You do NOT lose any gold in this transaction.",
+				description = MUST_HAVE_MILLION_GOLD_IN_YOUR_INVENTORY_BEFORE_DESCRIPTION,
 				groups = { i(158077) },	-- Francois (PET!)
 			}),
 			n(142838, {	-- Grumpy Grimble
-				description = "When you have 150 BfA Inscription, speak to the NPC and he will teach you the technique.",
+				description = [[~L.WHEN_YOU_HAVE_BFA_INSCRIPTION_SPEAK_TO_THE_DESCRIPTION]],
 				coord = { 49.8, 36.8, TIRAGARDE_SOUND },
 				groups = { i(162030) },	-- Technique: Glyph of the Humble Flyer (RECIPE!)
 			}),

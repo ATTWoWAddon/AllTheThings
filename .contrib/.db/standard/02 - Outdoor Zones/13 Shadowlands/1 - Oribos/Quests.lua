@@ -2,6 +2,458 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local IN_ORDER_TO_GUARANTEE_THIS_QUEST_IS_OFFERED_DESCRIPTION = createLocalizationString({
+	readable = "In order to guarantee this quest is offered, the safest way is this: Level a character...",
+	constant = "IN_ORDER_TO_GUARANTEE_THIS_QUEST_IS_OFFERED_DESCRIPTION",
+	export = true,
+	text = {
+		en = "In order to guarantee this quest is offered, the safest way is this: Level a character to approximately 59.7 (meaning Level 59, about 70% experience gained). From there, start the Shadowlands intro (SKIPPING THE MAW), and complete quests in Oribos until you create portals back to Orgrimmar and Stormwind. You should have hit level 60- from there, return to your Capital City, log out and back in, and the quest should pop up.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "为了确保能接到这个任务，最稳妥的方法如下：将角色等级提升到大约 59.7 级（即 59 级，经验值约 70%）。然后开始暗影国度引导任务（跳过噬渊），在奥利波斯完成任务，直到开启返回奥格瑞玛和暴风城的传送门。此时你应该已经达到 60 级——接着返回你的主城，登出后再重新登录，任务应该就会弹出。",
+		-- TODO: tw = "",
+	},
+});
+local PROVIDED_AUTOMATICALLY_WHEN_ZONING_OR_CHANGING_FLOORS_IN_DESCRIPTION = createLocalizationString({
+	readable = "Provided automatically when zoning or changing floors in Oribos.",
+	constant = "PROVIDED_AUTOMATICALLY_WHEN_ZONING_OR_CHANGING_FLOORS_IN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Provided automatically when zoning or changing floors in Oribos.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在奥利波斯切换区域或楼层时自动获得。",
+		-- TODO: tw = "",
+	},
+});
+local AUTOMATICALLY_ACCEPTED_WHEN_ZONING_INTO_ORIBOS_AFTER_COMPLETION_DESCRIPTION = createLocalizationString({
+	readable = "Automatically accepted when zoning into Oribos after completion of 'Crossing Fate'.",
+	constant = "AUTOMATICALLY_ACCEPTED_WHEN_ZONING_INTO_ORIBOS_AFTER_COMPLETION_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Automatically accepted when zoning into Oribos after completion of 'Crossing Fate'.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "完成“跨越命运”后，进入奥利波斯时自动接受。",
+		-- TODO: tw = "",
+	},
+});
+local CAN_BE_FOUND_IN_SECRET_FISH_BUBBLES_ANYWHERE_DESCRIPTION = createLocalizationString({
+	readable = "Can be found in Secret Fish Bubbles anywhere in Shadowlands zones. You must be wearing...",
+	constant = "CAN_BE_FOUND_IN_SECRET_FISH_BUBBLES_ANYWHERE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Can be found in Secret Fish Bubbles anywhere in Shadowlands zones. You must be wearing the Secret Fish Goggles to see/loot the bubbles.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "可在暗影国度各区域的秘密鱼气泡中找到。必须佩戴隐秘之鱼护目镜才能看到并拾取这些气泡。",
+		-- TODO: tw = "",
+	},
+});
+local TO_GET_THIS_QUEST_YOU_HAVE_TO_CHOOSE_DESCRIPTION = createLocalizationString({
+	readable = "To get this Quest, you have to choose 'Replay Storyline' and pick 'Skip Storyline' righ...",
+	constant = "TO_GET_THIS_QUEST_YOU_HAVE_TO_CHOOSE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "To get this Quest, you have to choose 'Replay Storyline' and pick 'Skip Storyline' right after.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "要获得此任务，你必须选择“重玩剧情”，然后立即选择“跳过剧情”。",
+		-- TODO: tw = "",
+	},
+});
+local OFFERED_PRIOR_TO_COMPLETING_ANY_ZONE_META_QUEST_DESCRIPTION = createLocalizationString({
+	readable = "Offered prior to completing any Zone Meta-quest.",
+	constant = "OFFERED_PRIOR_TO_COMPLETING_ANY_ZONE_META_QUEST_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Offered prior to completing any Zone Meta-quest.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "尚未完成任何区域援助总任务时提供。",
+		-- TODO: tw = "",
+	},
+});
+local OFFERED_AFTER_COMPLETING_ZONE_META_QUEST_DESCRIPTION = createLocalizationString({
+	readable = "Offered after completing 1 Zone Meta-quest.",
+	constant = "OFFERED_AFTER_COMPLETING_ZONE_META_QUEST_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Offered after completing 1 Zone Meta-quest.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "完成 1 个区域援助总任务后提供。",
+		-- TODO: tw = "",
+	},
+});
+local OFFERED_AFTER_COMPLETING_ZONE_META_QUESTS_DESCRIPTION = createLocalizationString({
+	readable = "Offered after completing 2 Zone Meta-quests.",
+	constant = "OFFERED_AFTER_COMPLETING_ZONE_META_QUESTS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Offered after completing 2 Zone Meta-quests.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "完成 2 个区域援助总任务后提供。",
+		-- TODO: tw = "",
+	},
+});
+local OFFERED_AFTER_COMPLETING_ZONE_META_QUESTS_1CEFB_DESCRIPTION = createLocalizationString({
+	readable = "Offered after completing 3 Zone Meta-quests.",
+	constant = "OFFERED_AFTER_COMPLETING_ZONE_META_QUESTS_1CEFB_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Offered after completing 3 Zone Meta-quests.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "完成 3 个区域援助总任务后提供。",
+		-- TODO: tw = "",
+	},
+});
+local PROVIDED_TO_A_CHARACTER_WHICH_IS_NOT_ALIGNED_DESCRIPTION = createLocalizationString({
+	readable = "Provided to a character which is not aligned with the Night Fae Covenant",
+	constant = "PROVIDED_TO_A_CHARACTER_WHICH_IS_NOT_ALIGNED_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Provided to a character which is not aligned with the Night Fae Covenant",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "提供给未选择法夜盟约的角色",
+		-- TODO: tw = "",
+	},
+});
+local PROVIDED_TO_A_CHARACTER_WHICH_IS_ALIGNED_WITH_DESCRIPTION = createLocalizationString({
+	readable = "Provided to a character which is aligned with the Night Fae Covenant",
+	constant = "PROVIDED_TO_A_CHARACTER_WHICH_IS_ALIGNED_WITH_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Provided to a character which is aligned with the Night Fae Covenant",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "提供给选择了法夜盟约的角色",
+		-- TODO: tw = "",
+	},
+});
+local PROVIDED_TO_A_CHARACTER_WHICH_IS_NOT_ALIGNED_AD484_DESCRIPTION = createLocalizationString({
+	readable = "Provided to a character which is not aligned with the Kyrian Covenant",
+	constant = "PROVIDED_TO_A_CHARACTER_WHICH_IS_NOT_ALIGNED_AD484_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Provided to a character which is not aligned with the Kyrian Covenant",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "提供给未选择格里恩盟约的角色",
+		-- TODO: tw = "",
+	},
+});
+local PROVIDED_TO_A_CHARACTER_WHICH_IS_ALIGNED_WITH_949AE_DESCRIPTION = createLocalizationString({
+	readable = "Provided to a character which is aligned with the Kyrian Covenant",
+	constant = "PROVIDED_TO_A_CHARACTER_WHICH_IS_ALIGNED_WITH_949AE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Provided to a character which is aligned with the Kyrian Covenant",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "提供给选择了格里恩盟约的角色",
+		-- TODO: tw = "",
+	},
+});
+local PROVIDED_TO_A_CHARACTER_WHICH_IS_NOT_ALIGNED_1C0B0_DESCRIPTION = createLocalizationString({
+	readable = "Provided to a character which is not aligned with the Necrolord Covenant",
+	constant = "PROVIDED_TO_A_CHARACTER_WHICH_IS_NOT_ALIGNED_1C0B0_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Provided to a character which is not aligned with the Necrolord Covenant",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "提供给未选择通灵领主盟约的角色",
+		-- TODO: tw = "",
+	},
+});
+local PROVIDED_TO_A_CHARACTER_WHICH_IS_ALIGNED_WITH_2A959_DESCRIPTION = createLocalizationString({
+	readable = "Provided to a character which is aligned with the Necrolord Covenant",
+	constant = "PROVIDED_TO_A_CHARACTER_WHICH_IS_ALIGNED_WITH_2A959_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Provided to a character which is aligned with the Necrolord Covenant",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "提供给选择了通灵领主盟约的角色",
+		-- TODO: tw = "",
+	},
+});
+local PROVIDED_TO_A_CHARACTER_WHICH_IS_NOT_ALIGNED_54F16_DESCRIPTION = createLocalizationString({
+	readable = "Provided to a character which is not aligned with the Venthyr Covenant",
+	constant = "PROVIDED_TO_A_CHARACTER_WHICH_IS_NOT_ALIGNED_54F16_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Provided to a character which is not aligned with the Venthyr Covenant",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "提供给未选择温西尔盟约的角色",
+		-- TODO: tw = "",
+	},
+});
+local PROVIDED_TO_A_CHARACTER_WHICH_IS_ALIGNED_WITH_4F2A0_DESCRIPTION = createLocalizationString({
+	readable = "Provided to a character which is aligned with the Venthyr Covenant",
+	constant = "PROVIDED_TO_A_CHARACTER_WHICH_IS_ALIGNED_WITH_4F2A0_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Provided to a character which is aligned with the Venthyr Covenant",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "提供给选择了温西尔盟约的角色",
+		-- TODO: tw = "",
+	},
+});
+local AUTO_ACCEPTED_IF_ENTERING_ARDENWEALD_AFTER_CHOOSING_A_DESCRIPTION = createLocalizationString({
+	readable = "Auto-accepted if entering Ardenweald after choosing a different Zone",
+	constant = "AUTO_ACCEPTED_IF_ENTERING_ARDENWEALD_AFTER_CHOOSING_A_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Auto-accepted if entering Ardenweald after choosing a different Zone",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在选择其他区域后进入炽蓝仙野时自动接受",
+		-- TODO: tw = "",
+	},
+});
+local AUTO_ACCEPTED_IF_ENTERING_BASTION_AFTER_CHOOSING_A_DESCRIPTION = createLocalizationString({
+	readable = "Auto-accepted if entering Bastion after choosing a different Zone",
+	constant = "AUTO_ACCEPTED_IF_ENTERING_BASTION_AFTER_CHOOSING_A_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Auto-accepted if entering Bastion after choosing a different Zone",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在选择其他区域后进入晋升堡垒时自动接受",
+		-- TODO: tw = "",
+	},
+});
+local AUTO_ACCEPTED_IF_ENTERING_MALDRAXXUS_AFTER_CHOOSING_A_DESCRIPTION = createLocalizationString({
+	readable = "Auto-accepted if entering Maldraxxus after choosing a different Zone",
+	constant = "AUTO_ACCEPTED_IF_ENTERING_MALDRAXXUS_AFTER_CHOOSING_A_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Auto-accepted if entering Maldraxxus after choosing a different Zone",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在选择其他区域后进入玛卓克萨斯时自动接受",
+		-- TODO: tw = "",
+	},
+});
+local AUTO_ACCEPTED_IF_ENTERING_REVENDRETH_AFTER_CHOOSING_A_DESCRIPTION = createLocalizationString({
+	readable = "Auto-accepted if entering Revendreth after choosing a different Zone",
+	constant = "AUTO_ACCEPTED_IF_ENTERING_REVENDRETH_AFTER_CHOOSING_A_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Auto-accepted if entering Revendreth after choosing a different Zone",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在选择其他区域后进入雷文德斯时自动接受",
+		-- TODO: tw = "",
+	},
+});
+local AVAILABLE_WHILE_SWITCHING_BACK_TO_KYRIAN_COVENANT_DESCRIPTION = createLocalizationString({
+	readable = "Available while switching back to Kyrian Covenant",
+	constant = "AVAILABLE_WHILE_SWITCHING_BACK_TO_KYRIAN_COVENANT_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Available while switching back to Kyrian Covenant",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "切换回格里恩盟约期间可用",
+		-- TODO: tw = "",
+	},
+});
+local AVAILABLE_WHILE_SWITCHING_BACK_TO_VENTHYR_COVENANT_DESCRIPTION = createLocalizationString({
+	readable = "Available while switching back to Venthyr Covenant",
+	constant = "AVAILABLE_WHILE_SWITCHING_BACK_TO_VENTHYR_COVENANT_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Available while switching back to Venthyr Covenant",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "切换回温西尔盟约期间可用",
+		-- TODO: tw = "",
+	},
+});
+local AVAILABLE_WHILE_SWITCHING_BACK_TO_NIGHT_FAE_COVENANT_DESCRIPTION = createLocalizationString({
+	readable = "Available while switching back to Night Fae Covenant",
+	constant = "AVAILABLE_WHILE_SWITCHING_BACK_TO_NIGHT_FAE_COVENANT_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Available while switching back to Night Fae Covenant",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "切换回法夜盟约期间可用",
+		-- TODO: tw = "",
+	},
+});
+local AVAILABLE_WHILE_SWITCHING_BACK_TO_NECROLORDS_COVENANT_DESCRIPTION = createLocalizationString({
+	readable = "Available while switching back to Necrolords Covenant",
+	constant = "AVAILABLE_WHILE_SWITCHING_BACK_TO_NECROLORDS_COVENANT_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Available while switching back to Necrolords Covenant",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "切换回通灵领主盟约期间可用",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(SHADOWLANDS, ORIBOS, {
 	timeline = { ADDED_9_0_2_LAUNCH },
 	groups = {
@@ -10,7 +462,7 @@ maproot(SHADOWLANDS, ORIBOS, {
 				icon = 3847780,
 				groups = {
 					q(62801, {	-- The Call of Fate
-						description = "In order to guarantee this quest is offered, the safest way is this: Level a character to approximately 59.7 (meaning Level 59, about 70% experience gained). From there, start the Shadowlands intro (SKIPPING THE MAW), and complete quests in Oribos until you create portals back to Orgrimmar and Stormwind. You should have hit level 60- from there, return to your Capital City, log out and back in, and the quest should pop up.",
+						description = IN_ORDER_TO_GUARANTEE_THIS_QUEST_IS_OFFERED_DESCRIPTION,
 						sourceQuests = { 59770 },	-- Stand as One
 						-- TODO: confirm whether you HAVE to hit 60 on that exact quest
 						-- altQuests = { 60129 },	-- Stranger in an Even Stranger Land
@@ -258,7 +710,7 @@ maproot(SHADOWLANDS, ORIBOS, {
 					},
 				}),
 				q(61557, {	-- An Echo in the Darkness
-					description = "Provided automatically when zoning or changing floors in Oribos.",
+					description = PROVIDED_AUTOMATICALLY_WHEN_ZONING_OR_CHANGING_FLOORS_IN_DESCRIPTION,
 					sourceQuests = {
 						60501,	-- Redemption for the Redeemer
 						61730,	-- The Captive King
@@ -323,12 +775,12 @@ maproot(SHADOWLANDS, ORIBOS, {
 				timeline = { ADDED_9_2_5 },
 			}),
 			q(66661, {	-- It's Just a Coin, What Could it Cost?
-				description = "Automatically accepted when zoning into Oribos after completion of 'Crossing Fate'.",
+				description = AUTOMATICALLY_ACCEPTED_WHEN_ZONING_INTO_ORIBOS_AFTER_COMPLETION_DESCRIPTION,
 				sourceQuests = { 66648 },	-- Crossing Fate
 				timeline = { ADDED_9_2_5, REMOVED_10_0_2_LAUNCH },
 			}),
 			q(51355, {	-- Secretest Fish
-				description = "Can be found in Secret Fish Bubbles anywhere in Shadowlands zones. You must be wearing the Secret Fish Goggles to see/loot the bubbles.",
+				description = CAN_BE_FOUND_IN_SECRET_FISH_BUBBLES_ANYWHERE_DESCRIPTION,
 				qs = 158932,	-- Secretest Fish (QS!)
 				maps = {
 					ARDENWEALD,
@@ -387,7 +839,7 @@ maproot(SHADOWLANDS, ORIBOS, {
 				-- character so it isn't actually a Threads quest
 			}),
 			q(63771, {	-- Fate's Reminder
-				description = "To get this Quest, you have to choose 'Replay Storyline' and pick 'Skip Storyline' right after.",
+				description = TO_GET_THIS_QUEST_YOU_HAVE_TO_CHOOSE_DESCRIPTION,
 				sourceQuests = { 62704 },	-- The Threads of Fate
 				altQuests = { 62713 },	-- Becoming a Skip character will exclude this Quest from being available
 				timeline = { ADDED_9_0_5, REMOVED_10_0_2, ADDED_11_1_0 },
@@ -415,7 +867,7 @@ maproot(SHADOWLANDS, ORIBOS, {
 			}),
 			------ Zone Choice Quests ------
 			q(62159, {	-- Aiding the Shadowlands
-				description = "Offered prior to completing any Zone Meta-quest.",
+				description = OFFERED_PRIOR_TO_COMPLETING_ANY_ZONE_META_QUEST_DESCRIPTION,
 				sourceQuests = { 62000 },	-- Choosing Your Purpose
 				provider = { "n", 159478 },	-- Tal-Inara
 				coord = { 38.8, 70.0, ORIBOS },
@@ -429,7 +881,7 @@ maproot(SHADOWLANDS, ORIBOS, {
 				DisablePartySync = true,
 			}),
 			q(63208, {	-- The Next Step
-				description = "Offered after completing 1 Zone Meta-quest.",
+				description = OFFERED_AFTER_COMPLETING_ZONE_META_QUEST_DESCRIPTION,
 				sourceQuests = { 62159 },	-- Aiding the Shadowlands
 				provider = { "n", 159478 },	-- Tal-Inara
 				coord = { 38.8, 69.9, ORIBOS },
@@ -442,7 +894,7 @@ maproot(SHADOWLANDS, ORIBOS, {
 				isBreadcrumb = true,
 			}),
 			q(63209, {	-- Furthering the Purpose
-				description = "Offered after completing 2 Zone Meta-quests.",
+				description = OFFERED_AFTER_COMPLETING_ZONE_META_QUESTS_DESCRIPTION,
 				sourceQuests = { 63208 },	-- The Next Step
 				provider = { "n", 159478 },	-- Tal-Inara
 				coord = { 38.8, 69.9, ORIBOS },
@@ -455,7 +907,7 @@ maproot(SHADOWLANDS, ORIBOS, {
 				isBreadcrumb = true,
 			}),
 			q(63210, {	-- The Last Step
-				description = "Offered after completing 3 Zone Meta-quests.",
+				description = OFFERED_AFTER_COMPLETING_ZONE_META_QUESTS_1CEFB_DESCRIPTION,
 				sourceQuests = { 63209 },	-- Furthering the Purpose
 				provider = { "n", 159478 },	-- Tal-Inara
 				coord = { 38.8, 69.9, ORIBOS },
@@ -513,14 +965,14 @@ maproot(SHADOWLANDS, ORIBOS, {
 			------ Zone Travel Breadcrumbs ------
 			------ Ardenweald ------
 			q(62739, {	-- Restoring Balance [Non-Night Fae]
-				description = "Provided to a character which is not aligned with the Night Fae Covenant",
+				description = PROVIDED_TO_A_CHARACTER_WHICH_IS_NOT_ALIGNED_DESCRIPTION,
 				sourceQuests = { 62277 },	-- Ardenweald
 				provider = { "n", 159478 },	-- Tal-Inara
 				coord = { 38.8, 70.0, ORIBOS },
 				isBreadcrumb = true,
 			}),
 			q(63036, {	-- Restoring Balance [Night Fae]
-				description = "Provided to a character which is aligned with the Night Fae Covenant",
+				description = PROVIDED_TO_A_CHARACTER_WHICH_IS_ALIGNED_WITH_DESCRIPTION,
 				sourceQuests = { 62277 },	-- Ardenweald
 				provider = { "n", 159478 },	-- Tal-Inara
 				coord = { 38.8, 70.0, ORIBOS },
@@ -529,14 +981,14 @@ maproot(SHADOWLANDS, ORIBOS, {
 			}),
 			------ Bastion ------
 			q(62707, {	-- The Elysian Fields [Non-Kyrian]
-				description = "Provided to a character which is not aligned with the Kyrian Covenant",
+				description = PROVIDED_TO_A_CHARACTER_WHICH_IS_NOT_ALIGNED_AD484_DESCRIPTION,
 				sourceQuests = { 62275 },	-- Bastion
 				provider = { "n", 159478 },	-- Tal-Inara
 				coord = { 38.8, 70.0, ORIBOS },
 				isBreadcrumb = true,
 			}),
 			q(63034, {	-- The Elysian Fields [Kyrian]
-				description = "Provided to a character which is aligned with the Kyrian Covenant",
+				description = PROVIDED_TO_A_CHARACTER_WHICH_IS_ALIGNED_WITH_949AE_DESCRIPTION,
 				sourceQuests = { 62275 },	-- Bastion
 				provider = { "n", 159478 },	-- Tal-Inara
 				coord = { 38.8, 70.0, ORIBOS },
@@ -545,14 +997,14 @@ maproot(SHADOWLANDS, ORIBOS, {
 			}),
 			------ Maldraxxus ------
 			q(62738, {	-- A Fresh Blade [Non-Necrolord]
-				description = "Provided to a character which is not aligned with the Necrolord Covenant",
+				description = PROVIDED_TO_A_CHARACTER_WHICH_IS_NOT_ALIGNED_1C0B0_DESCRIPTION,
 				sourceQuests = { 62278 },	-- Maldraxxus
 				provider = { "n", 159478 },	-- Tal-Inara
 				coord = { 38.8, 70.0, ORIBOS },
 				isBreadcrumb = true,
 			}),
 			q(63035, {	-- A Fresh Blade [Necrolord]
-				description = "Provided to a character which is aligned with the Necrolord Covenant",
+				description = PROVIDED_TO_A_CHARACTER_WHICH_IS_ALIGNED_WITH_2A959_DESCRIPTION,
 				sourceQuests = { 62278 },	-- Maldraxxus
 				provider = { "n", 159478 },	-- Tal-Inara
 				coord = { 38.8, 70.0, ORIBOS },
@@ -561,14 +1013,14 @@ maproot(SHADOWLANDS, ORIBOS, {
 			}),
 			------ Revendreth ------
 			q(62740, {	-- Dark Aspirations [Non-Venthyr]
-				description = "Provided to a character which is not aligned with the Venthyr Covenant",
+				description = PROVIDED_TO_A_CHARACTER_WHICH_IS_NOT_ALIGNED_54F16_DESCRIPTION,
 				sourceQuests = { 62279 },	-- Revendreth
 				provider = { "n", 159478 },	-- Tal-Inara
 				coord = { 38.8, 70.0, ORIBOS },
 				isBreadcrumb = true,
 			}),
 			q(63037, {	-- Dark Aspirations [Venthyr]
-				description = "Provided to a character which is aligned with the Venthyr Covenant",
+				description = PROVIDED_TO_A_CHARACTER_WHICH_IS_ALIGNED_WITH_4F2A0_DESCRIPTION,
 				sourceQuests = { 62279 },	-- Revendreth
 				provider = { "n", 159478 },	-- Tal-Inara
 				coord = { 38.8, 70.0, ORIBOS },
@@ -594,7 +1046,7 @@ maproot(SHADOWLANDS, ORIBOS, {
 			------ Zone Meta Quests (keep in Oribos for visibility to players who may skip storyline I suppose) ------
 			------ Ardenweald ------
 			q(62763, {	-- Support the Court
-				description = "Auto-accepted if entering Ardenweald after choosing a different Zone",
+				description = AUTO_ACCEPTED_IF_ENTERING_ARDENWEALD_AFTER_CHOOSING_A_DESCRIPTION,
 				sourceQuests = {
 					62159,	-- Aiding the Shadowlands
 					62704,	-- The Threads of Fate
@@ -635,7 +1087,7 @@ maproot(SHADOWLANDS, ORIBOS, {
 			}),
 			------ Bastion ------
 			q(62723, {	-- Bolstering Bastion
-				description = "Auto-accepted if entering Bastion after choosing a different Zone",
+				description = AUTO_ACCEPTED_IF_ENTERING_BASTION_AFTER_CHOOSING_A_DESCRIPTION,
 				sourceQuests = {
 					62159,	-- Aiding the Shadowlands
 					62704,	-- The Threads of Fate
@@ -680,7 +1132,7 @@ maproot(SHADOWLANDS, ORIBOS, {
 			}),
 			------ Maldraxxus ------
 			q(62748, {	-- Rallying Maldraxxus
-				description = "Auto-accepted if entering Maldraxxus after choosing a different Zone",
+				description = AUTO_ACCEPTED_IF_ENTERING_MALDRAXXUS_AFTER_CHOOSING_A_DESCRIPTION,
 				sourceQuests = {
 					62159,	-- Aiding the Shadowlands
 					62704,	-- The Threads of Fate
@@ -725,7 +1177,7 @@ maproot(SHADOWLANDS, ORIBOS, {
 			}),
 			------ Revendreth ------
 			q(62778, {	-- Reinforcing Revendreth
-				description = "Auto-accepted if entering Revendreth after choosing a different Zone",
+				description = AUTO_ACCEPTED_IF_ENTERING_REVENDRETH_AFTER_CHOOSING_A_DESCRIPTION,
 				sourceQuests = {
 					62159,	-- Aiding the Shadowlands
 					62704,	-- The Threads of Fate
@@ -903,7 +1355,7 @@ maproot(SHADOWLANDS, ORIBOS, {
 		})),
 		n(QUESTS, sharedData({ isWeekly = true }, {
 			q(62043, {	-- Prove Your Worth
-				description = "Available while switching back to Kyrian Covenant",
+				description = AVAILABLE_WHILE_SWITCHING_BACK_TO_KYRIAN_COVENANT_DESCRIPTION,
 				provider = { "n", 171787 },	-- Polemarch Adrestes
 				coord = { 36.2, 64.2, ORIBOS },
 				groups = {
@@ -926,7 +1378,7 @@ maproot(SHADOWLANDS, ORIBOS, {
 				},
 			}),
 			q(62061, {	-- Prove Your Worth
-				description = "Available while switching back to Venthyr Covenant",
+				description = AVAILABLE_WHILE_SWITCHING_BACK_TO_VENTHYR_COVENANT_DESCRIPTION,
 				provider = { "n", 171589 },	-- General Draven
 				coord = { 44.9, 68.9, ORIBOS },
 				groups = {
@@ -949,7 +1401,7 @@ maproot(SHADOWLANDS, ORIBOS, {
 				},
 			}),
 			q(62060, {	-- Prove Your Worth
-				description = "Available while switching back to Night Fae Covenant",
+				description = AVAILABLE_WHILE_SWITCHING_BACK_TO_NIGHT_FAE_COVENANT_DESCRIPTION,
 				provider = { "n", 171795 },	-- Lady Moonberry
 				coord = { 39.8, 60.9, ORIBOS },
 				groups = {
@@ -972,7 +1424,7 @@ maproot(SHADOWLANDS, ORIBOS, {
 				},
 			}),
 			q(62059, {	-- Prove Your Worth
-				description = "Available while switching back to Necrolords Covenant",
+				description = AVAILABLE_WHILE_SWITCHING_BACK_TO_NECROLORDS_COVENANT_DESCRIPTION,
 				provider = { "n", 171821 },	-- Secutor Mevix
 				coord = { 43.0, 74.3, ORIBOS },
 				groups = {
@@ -995,7 +1447,7 @@ maproot(SHADOWLANDS, ORIBOS, {
 				},
 			}),
 			q(62368, {	-- Rebuild Our Trust
-				description = "Available while switching back to Kyrian Covenant",
+				description = AVAILABLE_WHILE_SWITCHING_BACK_TO_KYRIAN_COVENANT_DESCRIPTION,
 				sourceQuests = { 62043 },	-- Prove Your Worth
 				provider = { "n", 171787 },	-- Polemarch Adrestes
 				coord = { 36.2, 64.2, ORIBOS },
@@ -1019,7 +1471,7 @@ maproot(SHADOWLANDS, ORIBOS, {
 				},
 			}),
 			q(62389, {	-- Rebuild Our Trust
-				description = "Available while switching back to Venthyr Covenant",
+				description = AVAILABLE_WHILE_SWITCHING_BACK_TO_VENTHYR_COVENANT_DESCRIPTION,
 				sourceQuests = { 62061 },	-- Prove Your Worth
 				provider = { "n", 171589 },	-- General Draven
 				coord = { 44.9, 68.9, ORIBOS },
@@ -1043,7 +1495,7 @@ maproot(SHADOWLANDS, ORIBOS, {
 				},
 			}),
 			q(62392, {	-- Rebuild Our Trust
-				description = "Available while switching back to Night Fae Covenant",
+				description = AVAILABLE_WHILE_SWITCHING_BACK_TO_NIGHT_FAE_COVENANT_DESCRIPTION,
 				sourceQuests = { 62060 },	-- Prove Your Worth
 				provider = { "n", 171795 },	-- Lady Moonberry
 				coord = { 39.8, 60.9, ORIBOS },
@@ -1067,7 +1519,7 @@ maproot(SHADOWLANDS, ORIBOS, {
 				},
 			}),
 			q(62393, {	-- Rebuild Our Trust
-				description = "Available while switching back to Necrolords Covenant",
+				description = AVAILABLE_WHILE_SWITCHING_BACK_TO_NECROLORDS_COVENANT_DESCRIPTION,
 				sourceQuests = { 62059 },	-- Prove Your Worth
 				provider = { "n", 171821 },	-- Secutor Mevix
 				coord = { 43.0, 74.3, ORIBOS },

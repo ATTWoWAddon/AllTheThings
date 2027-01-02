@@ -2,6 +2,26 @@
 --   D U N G E O N S  &  R A I D S  M O D U L E    --
 -----------------------------------------------------
 
+-- Descriptions used by this file.
+local THESE_CAN_DROP_FROM_ANY_OF_THE_BOSSES_DESCRIPTION = createLocalizationString({
+	readable = "These can drop from any of the bosses on any difficulty.",
+	constant = "THESE_CAN_DROP_FROM_ANY_OF_THE_BOSSES_DESCRIPTION",
+	export = true,
+	text = {
+		en = "These can drop from any of the bosses on any difficulty.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "这些物品可以从任意难度的任意首领身上掉落。",
+		-- TODO: tw = "",
+	},
+});
+
 root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_ONE, {
 	inst(753, {	-- Vault of Archavon
 		lore = "Overlooking the frozen plains of the Great Dragonblight and the inhospitable wastes of Borean Tundra lies a region known to the denizens of Northrend as Wintergrasp. Seated atop a high plateau, Wintergrasp has remained undisturbed for ages, its icy winds howling unheard amongst the ancient titan fortifications that dot the landscape. The fortress with its domed watchtowers guards the entrance to the Vault of Archavon, which contains titan relics of untold power, protected by ancient giants. It is their task to protect the artifacts, and they are bitter about the intrusion by both sides.\n\nHowever, an abundance of elemental materials and its strategically important titan fortifications are making Wintergrasp the focus of a vicious tug-of-war between the Horde and the Alliance. And then there are the persistent rumors of an ancient titan vault beneath Wintergrasp's keep. One can only marvel at the thought of what treasures may be waiting there...",
@@ -15,7 +35,7 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_O
 		lvl = 80,
 		groups = {
 			n(COMMON_BOSS_DROPS, {
-				description = "These can drop from any of the bosses on any difficulty.",
+				description = THESE_CAN_DROP_FROM_ANY_OF_THE_BOSSES_DESCRIPTION,
 				crs = {
 					35013,	-- Koralon the Flame Watcher
 					33993,	-- Emalon the Storm Watcher

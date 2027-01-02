@@ -2,6 +2,386 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local COMPLETING_THE_ACHIEVEMENT_WILL_ALLOW_YOU_TO_BUY_606F4_DESCRIPTION = createLocalizationString({
+	readable = "Completing the Achievement will allow you to buy 'Spires of Arak Treasure Map' from Gra...",
+	constant = "COMPLETING_THE_ACHIEVEMENT_WILL_ALLOW_YOU_TO_BUY_606F4_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Completing the Achievement will allow you to buy 'Spires of Arak Treasure Map' from Grakis in Stormshield.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "完成该成就后，即可在暴风之盾的格拉基斯处购买“阿兰卡峰林藏宝图”。",
+		-- TODO: tw = "",
+	},
+});
+local COMPLETING_THE_ACHIEVEMENT_WILL_ALLOW_YOU_TO_BUY_027CA_DESCRIPTION = createLocalizationString({
+	readable = "Completing the Achievement will allow you to buy 'Spires of Arak Treasure Map' from Sri...",
+	constant = "COMPLETING_THE_ACHIEVEMENT_WILL_ALLOW_YOU_TO_BUY_027CA_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Completing the Achievement will allow you to buy 'Spires of Arak Treasure Map' from Srikka in Warspear.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "完成该成就后，即可在战争之矛的斯丽卡处购买“阿兰卡峰林藏宝图”。",
+		-- TODO: tw = "",
+	},
+});
+local GRANTED_AUTOMATICALLY_IF_YOURE_IN_THE_ZONE_WHEN_DESCRIPTION = createLocalizationString({
+	readable = "Granted automatically. If you're in the zone when you hit exalted, leave the zone and r...",
+	constant = "GRANTED_AUTOMATICALLY_IF_YOURE_IN_THE_ZONE_WHEN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Granted automatically. If you're in the zone when you hit exalted, leave the zone and return.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "自动获得。如果你达到崇拜时仍在该区域内，请离开该区域后再返回。",
+		-- TODO: tw = "",
+	},
+});
+local AVAILABLE_ONCE_YOU_PICK_UP_THE_GAVEL_DURING_DESCRIPTION = createLocalizationString({
+	readable = "Available once you pick up the gavel during The Kaliri Whisperer.",
+	constant = "AVAILABLE_ONCE_YOU_PICK_UP_THE_GAVEL_DURING_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Available once you pick up the gavel during |cFFFFD700The Kaliri Whisperer|r.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在 |cFFFFD700卡利里低语者|r 中拾起法槌后即可获得。",
+		-- TODO: tw = "",
+	},
+});
+local LOCATED_INSIDE_THE_VOID_PORTAL_PHASE_DESCRIPTION = createLocalizationString({
+	readable = "Located inside the void portal phase.",
+	constant = "LOCATED_INSIDE_THE_VOID_PORTAL_PHASE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Located inside the void portal phase.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "位于虚空传送门相位内。",
+		-- TODO: tw = "",
+	},
+});
+local CLICK_ON_THE_FEL_TOME_TO_SUMMON_DESCRIPTION = createLocalizationString({
+	readable = "Click on the Fel Tome to summon.",
+	constant = "CLICK_ON_THE_FEL_TOME_TO_SUMMON_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Click on the Fel Tome to summon.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "点击邪能魔典进行召唤。",
+		-- TODO: tw = "",
+	},
+});
+local LOCATED_INSIDE_THE_VOID_PORTAL_PHASE_REQUIRES_PEOPLE_DESCRIPTION = createLocalizationString({
+	readable = "Located inside the void portal phase. Requires 3 people to click orb.",
+	constant = "LOCATED_INSIDE_THE_VOID_PORTAL_PHASE_REQUIRES_PEOPLE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Located inside the void portal phase. Requires 3 people to click orb.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "位于虚空传送门相位内。需要 3 人点击宝珠。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_RARE_CAN_SOMETIMES_BUG_OUT_IF_YOU_DESCRIPTION = createLocalizationString({
+	readable = "This rare can sometimes bug out. If you fly in fast enough, you can still kill enough w...",
+	constant = "THIS_RARE_CAN_SOMETIMES_BUG_OUT_IF_YOU_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This rare can sometimes bug out. If you fly in fast enough, you can still kill enough wasps to get her to spawn. Melee classes may find this near impossible.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "这个稀有怪有时会出现故障。如果你飞得足够快，仍然可以击杀足够多的黄蜂让她刷新。近战职业可能会觉得这几乎不可能。",
+		-- TODO: tw = "",
+	},
+});
+local THE_KEY_IS_ON_A_STONE_BEHIND_A_DESCRIPTION = createLocalizationString({
+	readable = "The key is on a stone behind a skeleton in front of the closed mine, south of the garri...",
+	constant = "THE_KEY_IS_ON_A_STONE_BEHIND_A_DESCRIPTION",
+	export = true,
+	text = {
+		en = "The key is on a stone behind a skeleton in front of the closed mine, south of the garrison. (37.7, 56.3)",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "钥匙在要塞以南那座关闭的矿洞前，位于一具骷髅后面的石头上。(37.7, 56.3)",
+		-- TODO: tw = "",
+	},
+});
+local MUST_ESTABLISH_YOUR_OUTPOST_TO_GET_THIS_TREASURE_DESCRIPTION = createLocalizationString({
+	readable = "Must establish your outpost to get this treasure.",
+	constant = "MUST_ESTABLISH_YOUR_OUTPOST_TO_GET_THIS_TREASURE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Must establish your outpost to get this treasure.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "必须先建立你的前哨站才能获得此宝藏。",
+		-- TODO: tw = "",
+	},
+});
+local ON_A_SHELF_ABOVE_THE_DOORWAY_DESCRIPTION = createLocalizationString({
+	readable = "On a shelf above the doorway.",
+	constant = "ON_A_SHELF_ABOVE_THE_DOORWAY_DESCRIPTION",
+	export = true,
+	text = {
+		en = "On a shelf above the doorway.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在门道上方的架子上。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_TREASURE_IS_BUGGED_AS_OF_THE_HAMMER_DESCRIPTION = createLocalizationString({
+	readable = "This treasure is bugged as of 8.0.1. The hammer can be seen in the cart from a distance...",
+	constant = "THIS_TREASURE_IS_BUGGED_AS_OF_THE_HAMMER_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This treasure is bugged as of 8.0.1. The hammer can be seen in the cart from a distance but disappears when you approach it due to zone phasing. If you fly in fast enough, you can still loot it.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "自 8.0.1 起此宝藏存在漏洞。远处可以看到推车里的锤子，但靠近后会因区域相位而消失。如果你飞得足够快，仍然可以拾取它。",
+		-- TODO: tw = "",
+	},
+});
+local DRINK_AN_ELIXIR_OF_SHADOW_SIGHT_NEAR_THE_DESCRIPTION = createLocalizationString({
+	readable = "Drink an Elixir of Shadow Sight near the Shrine to get the Gift of Anzu.",
+	constant = "DRINK_AN_ELIXIR_OF_SHADOW_SIGHT_NEAR_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Drink an Elixir of Shadow Sight near the Shrine to get the Gift of Anzu.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在神殿附近饮用暗影视界药剂，即可获得安苏的赐福。",
+		-- TODO: tw = "",
+	},
+});
+local MUST_HAVE_ARCHAEOLOGY_DESCRIPTION = createLocalizationString({
+	readable = "Must have archaeology.",
+	constant = "MUST_HAVE_ARCHAEOLOGY_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Must have archaeology.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "必须学习考古学。",
+		-- TODO: tw = "",
+	},
+});
+local REQUIRES_ARCHAEOLOGY_DESCRIPTION = createLocalizationString({
+	readable = "Requires archaeology.",
+	constant = "REQUIRES_ARCHAEOLOGY_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Requires archaeology.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "需要考古学。",
+		-- TODO: tw = "",
+	},
+});
+local BUY_ROOBY_TREATS_FROM_MIRIL_DUMONDE_IN_THE_DESCRIPTION = createLocalizationString({
+	readable = "Buy 3 Rooby Treats from Miril Dumonde in the basement of the inn and feed them to Rooby...",
+	constant = "BUY_ROOBY_TREATS_FROM_MIRIL_DUMONDE_IN_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Buy 3 Rooby Treats from Miril Dumonde in the basement of the inn and feed them to Rooby on the main floor of the inn. Follow Rooby and feed him each time he stops until he leaves his treasure.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在旅店地下室向米莉尔·杜蒙德购买 3 个鲁比的零食，然后喂给旅店主层的鲁比。跟着鲁比，每当它停下就喂它，直到它留下宝藏。",
+		-- TODO: tw = "",
+	},
+});
+local SOME_NORTH_LOCATIONS_ARE_PHASED_UNTIL_COMPLETING_ORDERS_DESCRIPTION = createLocalizationString({
+	readable = "Some North locations are phased until completing 'Orders From On High' (34658)",
+	constant = "SOME_NORTH_LOCATIONS_ARE_PHASED_UNTIL_COMPLETING_ORDERS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Some North locations are phased until completing 'Orders From On High' (34658)",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在完成“高等鸦人首领”(34658) 之前，部分北部地点处于相位中。",
+		-- TODO: tw = "",
+	},
+});
+local SPAWNS_WHEN_YOU_KILL_A_DARTING_SWIFT_FEATHER_DESCRIPTION = createLocalizationString({
+	readable = "Spawns when you kill a Darting Swift Feather that has the Caught Fish buff.",
+	constant = "SPAWNS_WHEN_YOU_KILL_A_DARTING_SWIFT_FEATHER_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Spawns when you kill a Darting Swift Feather that has the Caught Fish buff.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "击杀带有“抓到鱼”增益效果的飞掠迅羽后会刷新。",
+		-- TODO: tw = "",
+	},
+});
+local USE_THE_SMUGGLING_RUN_ABILITY_TO_SUMMON_DESCRIPTION = createLocalizationString({
+	readable = "Use the Smuggling Run! ability to summon.",
+	constant = "USE_THE_SMUGGLING_RUN_ABILITY_TO_SUMMON_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Use the |cFFFFD700Smuggling Run!|r ability to summon.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "使用 |cFFFFD700走私行动！|r 技能进行召唤。",
+		-- TODO: tw = "",
+	},
+});
+local VENDOR_ONLY_SELLS_ADMIRAL_TAYLORS_GREATSWORD_TO_THOSE_DESCRIPTION = createLocalizationString({
+	readable = "Vendor only sells Admiral Taylor's Greatsword to those who have completed the associate...",
+	constant = "VENDOR_ONLY_SELLS_ADMIRAL_TAYLORS_GREATSWORD_TO_THOSE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Vendor only sells Admiral Taylor's Greatsword to those who have completed the associated quest.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "只有完成相关任务的玩家才能从该商人处购买泰勒上将的巨剑。",
+		-- TODO: tw = "",
+	},
+});
+local ITEMS_WILL_BE_UNAVAILABLE_UNTIL_YOU_COMPLETE_THE_DESCRIPTION = createLocalizationString({
+	readable = "Items will be unavailable until you complete the pet battle daily quest Vesharr.",
+	constant = "ITEMS_WILL_BE_UNAVAILABLE_UNTIL_YOU_COMPLETE_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Items will be unavailable until you complete the pet battle daily quest |cFFFFD700Vesharr|r.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在完成宠物对战日常任务 |cFFFFD700维莎尔|r 之前，这些物品将无法获得。",
+		-- TODO: tw = "",
+	},
+});
+
 local COMMON_TREASURE_SYM = {{"select","itemID",
 	-- Weapons
 	116593,	-- Bloodmane Axe
@@ -84,13 +464,13 @@ maproot(DRAENOR, SPIRES_OF_ARAK, {
 			ach(9433),	-- A-VOID-ance
 			ach(9469),	-- Arakkoa Outcasts
 			ach(8925, {	-- Between Arak and a Hard Place (Alliance)
-				description = "Completing the Achievement will allow you to buy 'Spires of Arak Treasure Map' from Grakis in Stormshield.",
+				description = COMPLETING_THE_ACHIEVEMENT_WILL_ALLOW_YOU_TO_BUY_606F4_DESCRIPTION,
 				races = ALLIANCE_ONLY,
 				sym = {{ "achievement_criteria" }},
 				groups = { follower(218) },	-- Talonpriest Ishaal
 			}),
 			ach(8926, {	-- Between Arak and a Hard Place (Horde)
-				description = "Completing the Achievement will allow you to buy 'Spires of Arak Treasure Map' from Srikka in Warspear.",
+				description = COMPLETING_THE_ACHIEVEMENT_WILL_ALLOW_YOU_TO_BUY_027CA_DESCRIPTION,
 				races = HORDE_ONLY,
 				sym = {{ "achievement_criteria" }},
 				groups = { follower(218) },	-- Talonpriest Ishaal
@@ -132,7 +512,7 @@ maproot(DRAENOR, SPIRES_OF_ARAK, {
 				pet(1462),	-- Bloodsting Wasp (PET!)
 				pet(1573),	-- Golden Dawnfeather (PET!)
 				pet(1592, {	-- Sapphire Firefly (PET!)
-					description = "Only one is up at a time. Once captured or killed, it immediately respawns.",
+					description = [[~L.ONLY_ONE_IS_UP_AT_A_TIME_ONCE_DESCRIPTION]],
 					coords = {
 						{ 37.8, 41.8, SPIRES_OF_ARAK },
 						{ 45.0, 35.0, SPIRES_OF_ARAK },
@@ -1014,7 +1394,7 @@ maproot(DRAENOR, SPIRES_OF_ARAK, {
 				},
 			}),
 			q(37177, {	-- Call of the Talon King
-				description = "Granted automatically. If you're in the zone when you hit exalted, leave the zone and return.",
+				description = GRANTED_AUTOMATICALLY_IF_YOURE_IN_THE_ZONE_WHEN_DESCRIPTION,
 				qg = 84122,	-- Shade of Terokk
 				coord = { 46.6, 46.7, SPIRES_OF_ARAK },
 				minReputation = { FACTION_ARAKKOA_OUTCASTS, EXALTED },
@@ -1293,7 +1673,7 @@ maproot(DRAENOR, SPIRES_OF_ARAK, {
 				groups = { pet(1532) },	-- Ikky (PET!)
 			}),
 			q(34838, {	-- Ikky's Egg
-				description = "Available once you pick up the gavel during |cFFFFD700The Kaliri Whisperer|r.",
+				description = AVAILABLE_ONCE_YOU_PICK_UP_THE_GAVEL_DURING_DESCRIPTION,
 				sourceQuest = 34884,	-- The Kaliri Whisperer (must pick up gavel)
 				qg = 80470,	-- Kaliri Egg
 				coord = { 45.4, 36.6, SPIRES_OF_ARAK },
@@ -1420,7 +1800,7 @@ maproot(DRAENOR, SPIRES_OF_ARAK, {
 				},
 			}),
 			q(34885, {	-- Mother of Thorns
-				description = "Available once you pick up the gavel during |cFFFFD700The Kaliri Whisperer|r.",
+				description = AVAILABLE_ONCE_YOU_PICK_UP_THE_GAVEL_DURING_DESCRIPTION,
 				sourceQuest = 34884,	-- The Kaliri Whisperer (must pick up gavel)
 				qg = 80233,	-- Skizzik
 				coord = { 45.4, 36.3, SPIRES_OF_ARAK },
@@ -2663,14 +3043,14 @@ maproot(DRAENOR, SPIRES_OF_ARAK, {
 				groups = { i(118200) },	-- Vile Branch of Festerbloom
 			}),
 			n(85036, {	-- Formless Nightmare
-				description = "Located inside the void portal phase.",
+				description = LOCATED_INSIDE_THE_VOID_PORTAL_PHASE_DESCRIPTION,
 				questID = 37360,
 				isDaily = true,
 				coord = { 72.2, 19.6, SPIRES_OF_ARAK },
 				groups = { i(119373) },	-- Nightmare-Chain Bracers
 			}),
 			n(86978, {	-- Gaze
-				description = "Click on the Fel Tome to summon.",
+				description = CLICK_ON_THE_FEL_TOME_TO_SUMMON_DESCRIPTION,
 				questID = 36943,
 				coord = { 25.2, 24.2, SPIRES_OF_ARAK },
 				groups = { i(118696) },	-- Eye of Gaze
@@ -2710,7 +3090,7 @@ maproot(DRAENOR, SPIRES_OF_ARAK, {
 				groups = { i(118735) },	-- Bloodbathed Outcast Robes
 			}),
 			n(85037, {	-- Kenos the Unraveler
-				description = "Located inside the void portal phase. Requires 3 people to click orb.",
+				description = LOCATED_INSIDE_THE_VOID_PORTAL_PHASE_REQUIRES_PEOPLE_DESCRIPTION,
 				questID = 37361,
 				isDaily = true,
 				coord = { 70.6, 24.2, SPIRES_OF_ARAK },
@@ -2797,7 +3177,7 @@ maproot(DRAENOR, SPIRES_OF_ARAK, {
 			n(84912, {	-- Sunderthorn
 				questID = 36298,
 				coord = { 58.6, 45.0, SPIRES_OF_ARAK },
-				description = "This rare can sometimes bug out. If you fly in fast enough, you can still kill enough wasps to get her to spawn. Melee classes may find this near impossible.",
+				description = THIS_RARE_CAN_SOMETIMES_BUG_OUT_IF_YOU_DESCRIPTION,
 				groups = { i(116855) },	-- Stingtail's Toxic Stinger
 			}),
 			n(85520, {	-- Swarmleaf
@@ -2840,7 +3220,7 @@ maproot(DRAENOR, SPIRES_OF_ARAK, {
 				groups = { i(116913) },	-- Peon's Mining Pick
 			}),
 			o(235365, {	-- Admiral Taylor's Coffer
-				description = "The key is on a stone behind a skeleton in front of the closed mine, south of the garrison. (37.7, 56.3)",
+				description = THE_KEY_IS_ON_A_STONE_BEHIND_A_DESCRIPTION,
 				questID = 36462,
 				coord = { 36.2, 54.4, SPIRES_OF_ARAK },
 				groups = { i(119348) },	-- Admiral Taylor's Garrison Log
@@ -2851,7 +3231,7 @@ maproot(DRAENOR, SPIRES_OF_ARAK, {
 				groups = { i(116835) },	-- Assassin's Spear
 			}),
 			o(232989, {	-- Basket of Arakkoa Goods
-				description = "Must establish your outpost to get this treasure.",
+				description = MUST_ESTABLISH_YOUR_OUTPOST_TO_GET_THIS_TREASURE_DESCRIPTION,
 				questID = 35627,
 				coords = {
 					{ 40.1, 60.3, SPIRES_OF_ARAK },	-- Alliance
@@ -2859,7 +3239,7 @@ maproot(DRAENOR, SPIRES_OF_ARAK, {
 				},
 			}),
 			o(234473, {	-- Campaign Contributions
-				description = "On a shelf above the doorway.",
+				description = ON_A_SHELF_ABOVE_THE_DOORWAY_DESCRIPTION,
 				questID = 36367,
 				coord = { 55.5, 90.8, SPIRES_OF_ARAK },
 			}),
@@ -2927,11 +3307,11 @@ maproot(DRAENOR, SPIRES_OF_ARAK, {
 			o(235289, {	-- Garrison Workman's Hammer
 				questID = 36451,
 				coord = { 41.8, 50.5, SPIRES_OF_ARAK },
-				description = "This treasure is bugged as of 8.0.1. The hammer can be seen in the cart from a distance but disappears when you approach it due to zone phasing. If you fly in fast enough, you can still loot it.",
+				description = THIS_TREASURE_IS_BUGGED_AS_OF_THE_HAMMER_DESCRIPTION,
 				groups = { i(116918) },	-- Garrison Workman's Hammer
 			}),
 			o(234618, {	-- Gift of Anzu
-				description = "Drink an Elixir of Shadow Sight near the Shrine to get the Gift of Anzu.",
+				description = DRINK_AN_ELIXIR_OF_SHADOW_SIGHT_NEAR_THE_DESCRIPTION,
 				cost = {{ "i", 115463, 1 }},	-- Elixir of Shadow Sight
 				questID = 36381,
 				coord = { 61.1, 55.3, SPIRES_OF_ARAK },
@@ -2939,7 +3319,7 @@ maproot(DRAENOR, SPIRES_OF_ARAK, {
 				groups = { i(118240) },	-- Anzu's Scything Talon
 			}),
 			n(86961, {	-- Gift of Anzu
-				description = "Drink an Elixir of Shadow Sight near the Shrine to get the Gift of Anzu.",
+				description = DRINK_AN_ELIXIR_OF_SHADOW_SIGHT_NEAR_THE_DESCRIPTION,
 				cost = {{ "i", 115463, 1 }},	-- Elixir of Shadow Sight
 				questID = 36386,
 				coord = { 48.6, 44.4, SPIRES_OF_ARAK },
@@ -2947,7 +3327,7 @@ maproot(DRAENOR, SPIRES_OF_ARAK, {
 				groups = { i(118237) },	-- Anzu's Malice
 			}),
 			n(86941, {	-- Gift of Anzu
-				description = "Drink an Elixir of Shadow Sight near the Shrine to get the Gift of Anzu.",
+				description = DRINK_AN_ELIXIR_OF_SHADOW_SIGHT_NEAR_THE_DESCRIPTION,
 				cost = {{ "i", 115463, 1 }},	-- Elixir of Shadow Sight
 				questID = 36388,
 				coord = { 42.42, 26.69, SPIRES_OF_ARAK },
@@ -2955,7 +3335,7 @@ maproot(DRAENOR, SPIRES_OF_ARAK, {
 				groups = { i(118242) },	-- Anzu's Scorn
 			}),
 			n(86962, {	-- Gift of Anzu
-				description = "Drink an Elixir of Shadow Sight near the Shrine to get the Gift of Anzu.",
+				description = DRINK_AN_ELIXIR_OF_SHADOW_SIGHT_NEAR_THE_DESCRIPTION,
 				cost = {{ "i", 115463, 1 }},	-- Elixir of Shadow Sight
 				questID = 36389,
 				coord = { 46.9, 40.46, SPIRES_OF_ARAK },
@@ -2963,7 +3343,7 @@ maproot(DRAENOR, SPIRES_OF_ARAK, {
 				groups = { i(118238) },	-- Anzu's Reach
 			}),
 			n(86953, {	-- Gift of Anzu
-				description = "Drink an Elixir of Shadow Sight near the Shrine to get the Gift of Anzu.",
+				description = DRINK_AN_ELIXIR_OF_SHADOW_SIGHT_NEAR_THE_DESCRIPTION,
 				cost = {{ "i", 115463, 1 }},	-- Elixir of Shadow Sight
 				questID = 36390,
 				coord = { 57.01, 78.93, SPIRES_OF_ARAK },
@@ -2971,7 +3351,7 @@ maproot(DRAENOR, SPIRES_OF_ARAK, {
 				groups = { i(118241) },	-- Anzu's Piercing Talon
 			}),
 			n(86956, {	-- Gift of Anzu
-				description = "Drink an Elixir of Shadow Sight near the Shrine to get the Gift of Anzu.",
+				description = DRINK_AN_ELIXIR_OF_SHADOW_SIGHT_NEAR_THE_DESCRIPTION,
 				cost = {{ "i", 115463, 1 }},	-- Elixir of Shadow Sight
 				questID = 36392,
 				coord = { 52.0, 19.7, SPIRES_OF_ARAK },
@@ -3069,40 +3449,40 @@ maproot(DRAENOR, SPIRES_OF_ARAK, {
 				questID = 36355,
 				icon = 1002596,
 				coord = { 43.2, 27.2, SPIRES_OF_ARAK },
-				description = "Must have archaeology.",
+				description = MUST_HAVE_ARCHAEOLOGY_DESCRIPTION,
 			}),
 			o(234454, {	-- Relics of the Outcasts
-				description = "Requires archaeology.",
+				description = REQUIRES_ARCHAEOLOGY_DESCRIPTION,
 				questID = 36359,
 				icon = 1002596,
 				coord = { 60.2, 53.8, SPIRES_OF_ARAK },
 			}),
 			o(234446, {	-- Relics of the Outcasts
-				description = "Requires archaeology.",
+				description = REQUIRES_ARCHAEOLOGY_DESCRIPTION,
 				questID = 36354,
 				icon = 1002596,
 				coord = { 45.9, 44.2, SPIRES_OF_ARAK },
 			}),
 			o(234451, {	-- Relics of the Outcasts
-				description = "Requires archaeology.",
+				description = REQUIRES_ARCHAEOLOGY_DESCRIPTION,
 				questID = 36356,
 				icon = 1002596,
 				coord = { 67.5, 39.9, SPIRES_OF_ARAK },
 			}),
 			o(234455, {	-- Relics of the Outcasts
-				description = "Requires archaeology.",
+				description = REQUIRES_ARCHAEOLOGY_DESCRIPTION,
 				questID = 36360,
 				icon = 1002596,
 				coord = { 51.8, 48.9, SPIRES_OF_ARAK },
 			}),
 			o(234155, {	-- Relics of the Outcasts
-				description = "Requires archaeology.",
+				description = REQUIRES_ARCHAEOLOGY_DESCRIPTION,
 				questID = 36245,
 				icon = 1002596,
 				coord = { 43.0, 16.5, SPIRES_OF_ARAK },
 			}),
 			o(233975, {	-- Rooby's Roo
-				description = "Buy 3 Rooby Treats from Miril Dumonde in the basement of the inn and feed them to Rooby on the main floor of the inn. Follow Rooby and feed him each time he stops until he leaves his treasure.",
+				description = BUY_ROOBY_TREATS_FROM_MIRIL_DUMONDE_IN_THE_DESCRIPTION,
 				questID = 36657,
 				coord = { 37.3, 50.7, SPIRES_OF_ARAK },
 				groups = { i(116887) },	-- Rooby Roo's Ruby Rollar
@@ -3137,7 +3517,7 @@ maproot(DRAENOR, SPIRES_OF_ARAK, {
 				coord = { 60.9, 84.6, SPIRES_OF_ARAK },
 			}),
 			o(380963, {	-- Small Pile of Ash
-				description = "Some North locations are phased until completing 'Orders From On High' (34658)",
+				description = SOME_NORTH_LOCATIONS_ARE_PHASED_UNTIL_COMPLETING_ORDERS_DESCRIPTION,
 				sourceQuest = 34658,	-- Orders From On High
 				timeline = { ADDED_10_0_7 },
 				coords = {
@@ -3154,13 +3534,13 @@ maproot(DRAENOR, SPIRES_OF_ARAK, {
 				groups = { i(199097) },	-- Sacred Phoenix Ash
 			}),
 			o(235135, {	-- Smuggled Apexis Artifacts
-				description = "Requires archaeology.",
+				description = REQUIRES_ARCHAEOLOGY_DESCRIPTION,
 				questID = 36433,
 				icon = 1002596,
 				coord = { 56.3, 45.3, SPIRES_OF_ARAK },
 			}),
 			o(233805, {	-- Spiced Barbed Trout
-				description = "Spawns when you kill a Darting Swift Feather that has the Caught Fish buff.",
+				description = SPAWNS_WHEN_YOU_KILL_A_DARTING_SWIFT_FEATHER_DESCRIPTION,
 				cr = 84013,	-- Darting Swift Feather
 				coord = { 54.4, 10.3, SPIRES_OF_ARAK },
 				groups = { i(114238) },	-- Spiced Barbed Trout
@@ -3174,13 +3554,13 @@ maproot(DRAENOR, SPIRES_OF_ARAK, {
 				coord = { 57.8, 22.2, SPIRES_OF_ARAK },
 			}),
 			o(235104, {	-- Sun-Touched Cache
-				description = "Requires archaeology.",
+				description = REQUIRES_ARCHAEOLOGY_DESCRIPTION,
 				questID = 36421,
 				icon = 1002596,
 				coord = { 34.1, 27.5, SPIRES_OF_ARAK },
 			}),
 			o(235105, {	-- Sun-Touched Cache
-				description = "Requires archaeology.",
+				description = REQUIRES_ARCHAEOLOGY_DESCRIPTION,
 				questID = 36422,
 				icon = 1002596,
 				coord = { 33.3, 27.3, SPIRES_OF_ARAK },
@@ -3199,7 +3579,7 @@ maproot(DRAENOR, SPIRES_OF_ARAK, {
 		n(VENDORS, {
 			n(SMUGGLERS_DEN, {
 				n(82459, {	-- Honest Jim
-					description = "Use the |cFFFFD700Smuggling Run!|r ability to summon.",
+					description = USE_THE_SMUGGLING_RUN_ABILITY_TO_SUMMON_DESCRIPTION,
 					races = ALLIANCE_ONLY,
 					groups = {
 						i(113096, {	-- Bloodmane Charm (TOY!)
@@ -3240,7 +3620,7 @@ maproot(DRAENOR, SPIRES_OF_ARAK, {
 					},
 				}),
 				n(84243, {	-- Linny "The Skinny" Leadpockets
-					description = "Use the |cFFFFD700Smuggling Run!|r ability to summon.",
+					description = USE_THE_SMUGGLING_RUN_ABILITY_TO_SUMMON_DESCRIPTION,
 					races = HORDE_ONLY,
 					groups = {
 						i(113096, {	-- Bloodmane Charm (TOY!)
@@ -3282,7 +3662,7 @@ maproot(DRAENOR, SPIRES_OF_ARAK, {
 				}),
 			}),
 			n(82432, {	-- Miril Dumonde
-				description = "Vendor only sells Admiral Taylor's Greatsword to those who have completed the associated quest.",
+				description = VENDOR_ONLY_SELLS_ADMIRAL_TAYLORS_GREATSWORD_TO_THOSE_DESCRIPTION,
 				coord = { 37.6, 50.8, SPIRES_OF_ARAK },
 				groups = { i(118080) },	-- Admiral Taylor's Greatsword
 			}),
@@ -3308,7 +3688,7 @@ maproot(DRAENOR, SPIRES_OF_ARAK, {
 				},
 			}),
 			n(87123, {	-- Vesharr
-				description = "Items will be unavailable until you complete the pet battle daily quest |cFFFFD700Vesharr|r.",
+				description = ITEMS_WILL_BE_UNAVAILABLE_UNTIL_YOU_COMPLETE_THE_DESCRIPTION,
 				coord = { 46.4, 45.2, SPIRES_OF_ARAK },
 				groups = {
 					i(120051),	-- Kaliri Hatchling (PET!)

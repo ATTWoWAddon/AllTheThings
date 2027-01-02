@@ -1,3 +1,41 @@
+-- Descriptions used by this file.
+local IT_IS_ADVISED_TO_USE_THE_NPC_FILLER_DESCRIPTION = createLocalizationString({
+	readable = "It is advised to use the NPC Filler for the Mini List to allow these Items to fill prop...",
+	constant = "IT_IS_ADVISED_TO_USE_THE_NPC_FILLER_DESCRIPTION",
+	export = true,
+	text = {
+		en = "It is advised to use the |cffffffffNPC Filler for the Mini List|r to allow these Items to fill properly under NPCs within your current Housing Neighborhood.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "建议使用|cffffffff迷你列表的非玩家角色填充|r，让这些物品正确填充到你当前住宅社区中各个非玩家角色名下。",
+		-- TODO: tw = "",
+	},
+});
+local YOU_CAN_BUY_THIS_DECOR_AFTER_YOU_HAVE_DESCRIPTION = createLocalizationString({
+	readable = "You can buy this decor after you have interacted with Pepe that is sitting on the Bulle...",
+	constant = "YOU_CAN_BUY_THIS_DECOR_AFTER_YOU_HAVE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "You can buy this decor after you have interacted with Pepe that is sitting on the Bulletin Board.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "与公告板上的佩佩互动后，就可以购买这个装饰品了。",
+		-- TODO: tw = "",
+	},
+});
+
 ---------------------------------------------
 --      H O U S I N G    M O D U L E       --
 ---------------------------------------------
@@ -29,7 +67,7 @@ end
 
 root(ROOTS.Housing, {
 	n(COMMON_VENDOR_ITEMS, {
-		description = "It is advised to use the |cffffffffNPC Filler for the Mini List|r to allow these Items to fill properly under NPCs within your current Housing Neighborhood.",
+		description = IT_IS_ADVISED_TO_USE_THE_NPC_FILLER_DESCRIPTION,
 		timeline = { ADDED_11_2_7 },
 	}),
 	n_CommonVendorItems({
@@ -634,7 +672,7 @@ root(ROOTS.Housing, {
 			i(277149),	-- Crude Pet Cage (DECOR!)
 			i(277163),	-- Loyal Companion's Plinth (DECOR!)
 			i(276246, {	-- Mechanically Indistinguishable Pepe (DECOR!)
-				description = "You can buy this decor after you have interacted with Pepe that is sitting on the Bulletin Board.",
+				description = YOU_CAN_BUY_THIS_DECOR_AFTER_YOU_HAVE_DESCRIPTION,
 				cost = { { "c", 3363, 10 } },	-- 10x Community Coupons
 				decorID = 25546,	-- This item is not linked in Wago data to the proper decorID
 			}),

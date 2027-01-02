@@ -2,6 +2,26 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local REWARDED_FROM_ANY_AWAKENED_ZONE_ACTIVITY_DESCRIPTION = createLocalizationString({
+	readable = "Rewarded from any 'Awakened' Zone Activity",
+	constant = "REWARDED_FROM_ANY_AWAKENED_ZONE_ACTIVITY_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Rewarded from any 'Awakened' Zone Activity",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "完成任意“觉醒”区域活动即可获得奖励。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(DRAGON_ISLES, {
 	n(ZONE_DROPS, {	-- Drops available from pretty much anywhere in Dragon Isles
 		timeline = { ADDED_10_0_2_LAUNCH },
@@ -54,7 +74,7 @@ maproot(DRAGON_ISLES, {
 				timeline = { ADDED_10_2_6_SEASON_FOUR },
 			}),
 			i(215362, {	-- Cache of Storms
-				description = "Rewarded from any 'Awakened' Zone Activity",
+				description = REWARDED_FROM_ANY_AWAKENED_ZONE_ACTIVITY_DESCRIPTION,
 				timeline = { ADDED_10_2_6_SEASON_FOUR },
 				sym = {
 					-- DF > Zone Rewards (Armors)

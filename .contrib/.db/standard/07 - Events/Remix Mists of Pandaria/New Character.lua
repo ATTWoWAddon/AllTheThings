@@ -2,6 +2,26 @@
 --     W O R L D   E V E N T S   M O D U L E       --
 -----------------------------------------------------
 
+-- Descriptions used by this file.
+local THESE_ITEMS_ARE_IN_THE_BOX_YOU_GET_DESCRIPTION = createLocalizationString({
+	readable = "These items are in the box you get when you make a new character. Their IDs are differe...",
+	constant = "THESE_ITEMS_ARE_IN_THE_BOX_YOU_GET_DESCRIPTION",
+	export = true,
+	text = {
+		en = "These items are in the box you get when you make a new character. Their IDs are different than the starter gear that is on you!",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "这些物品位于创建新角色时获得的箱子中。它们的编号与你身上初始装备的编号不同！",
+		-- TODO: tw = "",
+	},
+});
+
 root(ROOTS.WorldEvents, applyevent(EVENTS.REMIX_MOP, n(REMIX_MOP, {
 	n(NEW_CHARACTER, {
 		cl(DEATHKNIGHT, {
@@ -84,7 +104,7 @@ root(ROOTS.WorldEvents, applyevent(EVENTS.REMIX_MOP, n(REMIX_MOP, {
 			i(210339),	-- Timerunner's Staff
 		}),
 		n(REWARDS, {
-			description = "These items are in the box you get when you make a new character. Their IDs are different than the starter gear that is on you!",
+			description = THESE_ITEMS_ARE_IN_THE_BOX_YOU_GET_DESCRIPTION,
 			groups = {
 				-- TODO: The users would benefit from knowing what class to make to access these rewards. Description could be used to clarify this easily.
 				filter(ONE_HANDED_AXES, {

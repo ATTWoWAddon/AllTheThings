@@ -2,6 +2,314 @@
 --     H O L I D A Y S  M O D U L E       --
 --------------------------------------------
 
+-- Descriptions used by this file.
+local DOES_NOT_GIVE_PROGRESSION_TOWARDS_TRAVELERS_LOG_LOVE_DESCRIPTION = createLocalizationString({
+	readable = "Does NOT give progression towards 'Traveler's Log - Love is in the Air: Throw Rose Peta...",
+	constant = "DOES_NOT_GIVE_PROGRESSION_TOWARDS_TRAVELERS_LOG_LOVE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Does NOT give progression towards 'Traveler's Log - Love is in the Air: Throw Rose Petals on Players'.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "不会推进'旅行者日志——爱意弥漫：向玩家抛撒玫瑰花瓣'的进度。",
+		-- TODO: tw = "",
+	},
+});
+local BRING_VERNON_A_SHINY_NEW_WEAPON_FROM_THE_DESCRIPTION = createLocalizationString({
+	readable = "Bring Vernon a Shiny New Weapon from the table.",
+	constant = "BRING_VERNON_A_SHINY_NEW_WEAPON_FROM_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Bring Vernon a Shiny New Weapon from the table.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "从桌上拿一件闪亮的新武器给维农·威特洛克。",
+		-- TODO: tw = "",
+	},
+});
+local BRING_BRATLEY_A_MYSTERY_GIFT_FLOWER_FROM_THE_DESCRIPTION = createLocalizationString({
+	readable = "Bring Bratley a Mystery Gift (Flower) from the table.",
+	constant = "BRING_BRATLEY_A_MYSTERY_GIFT_FLOWER_FROM_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Bring Bratley a Mystery Gift (Flower) from the table.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "从桌上拿一份神秘礼物（鲜花）给布拉特利。",
+		-- TODO: tw = "",
+	},
+});
+local HUG_THEODERIC_WHILE_HOLDING_A_GIFT_FROM_THE_DESCRIPTION = createLocalizationString({
+	readable = "/hug Theoderic while holding a gift from the table.",
+	constant = "HUG_THEODERIC_WHILE_HOLDING_A_GIFT_FROM_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "/hug Theoderic while holding a gift from the table.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "手持桌上的礼物，选中西奥戴利克·普雷斯科特后输入 /hug。",
+		-- TODO: tw = "",
+	},
+});
+local BRING_CLARISSA_A_BARREL_OF_WINE_FROM_THE_DESCRIPTION = createLocalizationString({
+	readable = "Bring Clarissa a Barrel of Wine from the table.",
+	constant = "BRING_CLARISSA_A_BARREL_OF_WINE_FROM_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Bring Clarissa a Barrel of Wine from the table.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "从桌上拿一桶葡萄酒给克拉丽莎。",
+		-- TODO: tw = "",
+	},
+});
+local BRING_BRONT_A_SHINY_NEW_WEAPON_FROM_THE_DESCRIPTION = createLocalizationString({
+	readable = "Bring Bront a Shiny New Weapon from the table, then duel him.",
+	constant = "BRING_BRONT_A_SHINY_NEW_WEAPON_FROM_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Bring Bront a Shiny New Weapon from the table, then duel him.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "从桌上拿一件闪亮的新武器给布朗特，然后与他决斗。",
+		-- TODO: tw = "",
+	},
+});
+local BOW_TO_WILBER_DESCRIPTION = createLocalizationString({
+	readable = "/bow to Wilber.",
+	constant = "BOW_TO_WILBER_DESCRIPTION",
+	export = true,
+	text = {
+		en = "/bow to Wilber.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "向威尔波·坎贝尔使用 /bow。",
+		-- TODO: tw = "",
+	},
+});
+local BRING_ANGUS_BACK_HIS_PUPPY_DESCRIPTION = createLocalizationString({
+	readable = "Bring Angus back his puppy.",
+	constant = "BRING_ANGUS_BACK_HIS_PUPPY_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Bring Angus back his puppy.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "把安格斯的小狗带回去还给他。",
+		-- TODO: tw = "",
+	},
+});
+local EXHAUST_RIZZIS_DIALOGUE_WHILE_HOLDING_A_GIFT_FROM_DESCRIPTION = createLocalizationString({
+	readable = "Exhaust Rizzi's dialogue while holding a gift from the table.",
+	constant = "EXHAUST_RIZZIS_DIALOGUE_WHILE_HOLDING_A_GIFT_FROM_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Exhaust Rizzi's dialogue while holding a gift from the table.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "手持从桌上拿的礼物，听莉齐说完所有对话。",
+		-- TODO: tw = "",
+	},
+});
+local BRING_HALENE_A_MYSTERY_GIFT_FLOWER_FROM_THE_DESCRIPTION = createLocalizationString({
+	readable = "Bring Halene a Mystery Gift (Flower) from the table.",
+	constant = "BRING_HALENE_A_MYSTERY_GIFT_FLOWER_FROM_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Bring Halene a Mystery Gift (Flower) from the table.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "从桌上拿一份神秘礼物（鲜花）给哈琳。",
+		-- TODO: tw = "",
+	},
+});
+local BRING_VERILAS_A_MYSTERY_GIFT_SEALED_LETTER_FROM_DESCRIPTION = createLocalizationString({
+	readable = "Bring Verilas a Mystery Gift (Sealed Letter) from the table.",
+	constant = "BRING_VERILAS_A_MYSTERY_GIFT_SEALED_LETTER_FROM_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Bring Verilas a Mystery Gift (Sealed Letter) from the table.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "从桌上拿一份神秘礼物（密封信函）给维利拉斯·血日。",
+		-- TODO: tw = "",
+	},
+});
+local YOU_CAN_DONATE_ONCE_PER_DAY_WITH_A_DESCRIPTION = createLocalizationString({
+	readable = "You can donate once per day with a maximum of 10.000 gold",
+	constant = "YOU_CAN_DONATE_ONCE_PER_DAY_WITH_A_DESCRIPTION",
+	export = true,
+	text = {
+		en = "You can donate once per day with a maximum of 10.000 gold",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "每天可以捐赠一次，最多10000金币。",
+		-- TODO: tw = "",
+	},
+});
+local FISHED_IN_OLIVIAS_POND_DURING_EVENT_DESCRIPTION = createLocalizationString({
+	readable = "Fished in Olivia's pond during event.",
+	constant = "FISHED_IN_OLIVIAS_POND_DURING_EVENT_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Fished in Olivia's pond during event.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "可在活动期间从奥利维亚的池塘中钓到。",
+		-- TODO: tw = "",
+	},
+});
+local PERFUMES_AND_COLOGNES_CAN_BE_LOOTED_FROM_ANY_DESCRIPTION = createLocalizationString({
+	readable = "Perfumes and Colognes can be looted from any killed creature related to the Holiday.",
+	constant = "PERFUMES_AND_COLOGNES_CAN_BE_LOOTED_FROM_ANY_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Perfumes and Colognes can be looted from any killed creature related to the Holiday.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "香水和古龙水可以从任何被击杀的节日相关生物身上拾取。",
+		-- TODO: tw = "",
+	},
+});
+local WITH_A_LOVELY_CHARM_COLLECTORS_KIT_IN_YOUR_DESCRIPTION = createLocalizationString({
+	readable = "With a Lovely Charm Collector's Kit in your inventory, go out and kill mobs near your c...",
+	constant = "WITH_A_LOVELY_CHARM_COLLECTORS_KIT_IN_YOUR_DESCRIPTION",
+	export = true,
+	text = {
+		en = "With a Lovely Charm Collector's Kit in your inventory, go out and kill mobs near your character's level.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "背包中带有可爱的情人符工具箱时，外出击杀与你角色等级相近的怪物。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_BOX_DOESNT_ACTUALLY_EXIST_WITHOUT_RDF_THE_DESCRIPTION = createLocalizationString({
+	readable = "This box doesn't actually exist without RDF. The loot normally contained within drop di...",
+	constant = "THIS_BOX_DOESNT_ACTUALLY_EXIST_WITHOUT_RDF_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This box doesn't actually exist without RDF. The loot normally contained within drop directly from the boss this year.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "没有随机地下城查找器时，这个箱子实际上并不存在。今年，通常装在箱内的战利品会直接从首领身上掉落。",
+		-- TODO: tw = "",
+	},
+});
+local YOU_CAN_LOOT_THE_HEART_SHAPED_BOX_ONCE_DESCRIPTION = createLocalizationString({
+	readable = "You can loot the Heart-Shaped Box once a day per character by queueing for the encounte...",
+	constant = "YOU_CAN_LOOT_THE_HEART_SHAPED_BOX_ONCE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "You can loot the Heart-Shaped Box once a day per character by queueing for the encounter in the Dungeon Finder.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "每天每个角色可通过在地下城查找器中排队进入该遭遇战，拾取一次心形礼盒。",
+		-- TODO: tw = "",
+	},
+});
+
 LOVE_IS_IN_THE_AIR_HEADER = createHeader({
 	readable = "Love is in the Air",
 	constant = "LOVE_IS_IN_THE_AIR_HEADER",
@@ -40,7 +348,7 @@ local POUCH_OF_RED_ROSE_PETALS = applyevent(EVENTS.LOVE_IS_IN_THE_AIR, i(188693,
 local POUCH_OF_EBON_ROSE_PETALS = applyevent(EVENTS.LOVE_IS_IN_THE_AIR, i(188692, {	-- Pouch of Ebon Rose Petals
 	timeline = { ADDED_9_1_5 },
 	-- #if AFTER 10.2.5
-	description = "Does NOT give progression towards 'Traveler's Log - Love is in the Air: Throw Rose Petals on Players'.",
+	description = DOES_NOT_GIVE_PROGRESSION_TOWARDS_TRAVELERS_LOG_LOVE_DESCRIPTION,
 	-- #endif
 }));
 local BOSS_GROUPS = {};
@@ -264,7 +572,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.LOVE_IS_IN_THE_AIR, n(LOVE_IS_IN_THE_AIR_
 					maps = { FERALAS },
 					groups = {
 						crit(64676, {	-- Novelty
-							description = "Bring Vernon a Shiny New Weapon from the table.",
+							description = BRING_VERNON_A_SHINY_NEW_WEAPON_FROM_THE_DESCRIPTION,
 							providers = {
 								{ "o", 411691 },	-- Shiny New Weapon
 								{ "n", 212812 },	-- Vernon Whitlock
@@ -272,7 +580,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.LOVE_IS_IN_THE_AIR, n(LOVE_IS_IN_THE_AIR_
 							coord = { 69.01, 72.4, FERALAS },
 						}),
 						crit(64680, {	-- Beauty
-							description = "Bring Bratley a Mystery Gift (Flower) from the table.",
+							description = BRING_BRATLEY_A_MYSTERY_GIFT_FLOWER_FROM_THE_DESCRIPTION,
 							providers = {
 								{ "n", 212817 },	-- Bratley Graston
 								{ "i", 211922 },	-- Bouquet of Flowers
@@ -280,12 +588,12 @@ root(ROOTS.Holidays, applyevent(EVENTS.LOVE_IS_IN_THE_AIR, n(LOVE_IS_IN_THE_AIR_
 							coord = { 69.09, 72.93, FERALAS },
 						}),
 						crit(64681, {	-- Comfort
-							description = "/hug Theoderic while holding a gift from the table.",
+							description = HUG_THEODERIC_WHILE_HOLDING_A_GIFT_FROM_THE_DESCRIPTION,
 							provider = { "n", 214853 },	-- Theoderic Prescott
 							coord = { 69.95, 74.1, FERALAS },
 						}),
 						crit(64677, {	-- Festivity
-							description = "Bring Clarissa a Barrel of Wine from the table.",
+							description = BRING_CLARISSA_A_BARREL_OF_WINE_FROM_THE_DESCRIPTION,
 							providers = {
 								{ "n", 212815 },	-- Clarissa Buchannan
 								{ "o", 411744 },	-- Barrel of Wine
@@ -293,7 +601,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.LOVE_IS_IN_THE_AIR, n(LOVE_IS_IN_THE_AIR_
 							coord = { 69.16, 72.66, FERALAS },
 						}),
 						crit(64679, {	-- Challenge
-							description = "Bring Bront a Shiny New Weapon from the table, then duel him.",
+							description = BRING_BRONT_A_SHINY_NEW_WEAPON_FROM_THE_DESCRIPTION,
 							providers = {
 								{ "n", 214850 },	-- Bront Axecrusher
 								{ "o", 411691 },	-- Shiny New Weapon
@@ -301,12 +609,12 @@ root(ROOTS.Holidays, applyevent(EVENTS.LOVE_IS_IN_THE_AIR, n(LOVE_IS_IN_THE_AIR_
 							coord = { 69.64, 73.35, FERALAS },
 						}),
 						crit(64682, {	-- Respect
-							description = "/bow to Wilber.",
+							description = BOW_TO_WILBER_DESCRIPTION,
 							provider = { "n", 212813 },	-- Wilber Campbell
 							coord = { 69.19, 72.62, FERALAS },
 						}),
 						crit(64678, {	-- Companionship
-							description = "Bring Angus back his puppy.",
+							description = BRING_ANGUS_BACK_HIS_PUPPY_DESCRIPTION,
 							providers = {
 								{ "n", 212811 },	-- Angus Flagonshot
 								{ "n", 212850 },	-- Lost Puppy
@@ -314,12 +622,12 @@ root(ROOTS.Holidays, applyevent(EVENTS.LOVE_IS_IN_THE_AIR, n(LOVE_IS_IN_THE_AIR_
 							coord = { 69.78, 74.08, FERALAS },
 						}),
 						crit(64683, {	-- Attention
-							description = "Exhaust Rizzi's dialogue while holding a gift from the table.",
+							description = EXHAUST_RIZZIS_DIALOGUE_WHILE_HOLDING_A_GIFT_FROM_DESCRIPTION,
 							provider = { "n", 215151 },	-- Rizzi
 							coord = { 68.75, 72.1, FERALAS },
 						}),
 						crit(64736, {	-- Style
-							description = "Bring Halene a Mystery Gift (Flower) from the table.",
+							description = BRING_HALENE_A_MYSTERY_GIFT_FLOWER_FROM_THE_DESCRIPTION,
 							providers = {
 								{ "n", 215148 },	-- Halene Mistrunner
 								{ "i", 211922 },	-- Bouquet of Flowers
@@ -327,7 +635,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.LOVE_IS_IN_THE_AIR, n(LOVE_IS_IN_THE_AIR_
 							coord = { 68.78, 73.66, FERALAS },
 						}),
 						crit(64703, {	-- Praise
-							description = "Bring Verilas a Mystery Gift (Sealed Letter) from the table.",
+							description = BRING_VERILAS_A_MYSTERY_GIFT_SEALED_LETTER_FROM_DESCRIPTION,
 							provider = { "i", 211923 },	-- Sealed Letter
 							coord = { 68.95, 73.32, FERALAS },
 						}),
@@ -382,7 +690,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.LOVE_IS_IN_THE_AIR, n(LOVE_IS_IN_THE_AIR_
 					cost = { { "i", 22200, 10 } },	-- 10x Silver Shafted Arrow
 				}),
 				ach(19400, {	-- Support Your Local Artisans
-					description = "You can donate once per day with a maximum of 10.000 gold",
+					description = YOU_CAN_DONATE_ONCE_PER_DAY_WITH_A_DESCRIPTION,
 					providers = {
 						{ "n", 213457 },	-- Galvus Ironhammer <Artisan's Consortium> [A]
 						{ "n", 214508 },	-- Torgando Featherhoof <Artisan's Consortium> [H]
@@ -439,7 +747,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.LOVE_IS_IN_THE_AIR, n(LOVE_IS_IN_THE_AIR_
 		-- #if AFTER 10.2.5
 		prof(FISHING, {
 			i(211383, {	-- Luvkip
-				description = "Fished in Olivia's pond during event.",
+				description = FISHED_IN_OLIVIAS_POND_DURING_EVENT_DESCRIPTION,
 				timeline = { ADDED_10_2_5 },
 			}),
 		}),
@@ -1953,7 +2261,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.LOVE_IS_IN_THE_AIR, n(LOVE_IS_IN_THE_AIR_
 				{ "i", 22166 },	-- Gift of Adoration: Undercity
 				{ "i", 22157 },	-- Pledge of Adoration: Undercity
 			},
-			description = "These items are contained within the Gifts and Pledges of Adoration.",
+			description = [[~L.THESE_ITEMS_ARE_CONTAINED_WITHIN_THE_GIFTS_AND_DESCRIPTION]],
 			-- #endif
 			groups = {
 				i(21813, {	-- Bag of Heart Candies
@@ -2016,7 +2324,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.LOVE_IS_IN_THE_AIR, n(LOVE_IS_IN_THE_AIR_
 			},
 		}),
 		n(DROPS, {
-			description = "Perfumes and Colognes can be looted from any killed creature related to the Holiday.",
+			description = PERFUMES_AND_COLOGNES_CAN_BE_LOOTED_FROM_ANY_DESCRIPTION,
 			timeline = { ADDED_10_2_5 },
 			groups = {
 				i(49859),	-- "Bravado" Cologne
@@ -2592,7 +2900,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.LOVE_IS_IN_THE_AIR, n(LOVE_IS_IN_THE_AIR_
 		-- #endif
 		n(ZONE_DROPS, {
 			-- #if BEFORE 3.3.2.11403
-			description = "Apply a perfume or cologne buff to your character and speak to a guard in a major city to receive one of these items. Items exclusively found within each container will be listed within.",
+			description = [[~L.APPLY_A_PERFUME_OR_COLOGNE_BUFF_TO_YOUR_DESCRIPTION]],
 			timeline = { REMOVED_3_3_2 },
 			cost = {
 				{ "i", 21833, 1 },	-- Cologne Bottle
@@ -2603,7 +2911,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.LOVE_IS_IN_THE_AIR, n(LOVE_IS_IN_THE_AIR_
 			groups = {
 				i(49655, {	-- Lovely Charm
 					provider = { "i", 49661 },	-- Lovely Charm Collector's Kit
-					description = "With a Lovely Charm Collector's Kit in your inventory, go out and kill mobs near your character's level.",
+					description = WITH_A_LOVELY_CHARM_COLLECTORS_KIT_IN_YOUR_DESCRIPTION,
 					timeline = { ADDED_3_3_2, REMOVED_10_2_5 },
 				}),
 				i(49916, {	-- Lovely Charm Bracelet (Cosmetic)
@@ -3070,7 +3378,7 @@ for i,o in ipairs({
 
 			-- #if BEFORE CATA
 			i(54537, {	-- Heart-Shaped Box
-				description = "This box doesn't actually exist without RDF. The loot normally contained within drop directly from the boss this year.",
+				description = THIS_BOX_DOESNT_ACTUALLY_EXIST_WITHOUT_RDF_THE_DESCRIPTION,
 				sym = {{ "select", "itemID", 50250, 49715, 50446, 50741, 50471 }},
 				timeline = { CREATED_3_3_0 },
 			}),
@@ -3087,7 +3395,7 @@ for i,o in ipairs({
 			-- #else
 			i(54537, {	-- Heart-Shaped Box
 				-- #if BEFORE 10.0.5
-				description = "You can loot the Heart-Shaped Box once a day per character by queueing for the encounter in the Dungeon Finder.",
+				description = YOU_CAN_LOOT_THE_HEART_SHAPED_BOX_ONCE_DESCRIPTION,
 				-- #endif
 				timeline = { ADDED_3_3_0 },
 				-- Minimum level this box drops (not 100% sure)
@@ -3111,28 +3419,28 @@ for i,o in ipairs({
 						name = "X-45 Heartbreaker Attempt (Daily Accountwide)",
 						timeline = { ADDED_10_0_5 },
 						isDaily = true,
-						description = "This item is only eligible to drop for the first attempt per day per Warband, but every eligible failed attempt increases the drop chance.\n\nYou can increase your chances by using additional (starter edition) licenses on your Battle.net account. These allow you to queue with up to 5 characters at the same time, by logging into multiple instances of the game simultaneously.",
+						description = [[~L.THIS_ITEM_IS_ONLY_ELIGIBLE_TO_DROP_FOR_DESCRIPTION]],
 						groups = { i(211413) },	-- X-45 Heartbreaker (MOUNT!)
 					}),
 					hqt(86172, {	-- Love Witch's Sweeper Attempt (Daily Accountwide)
 						name = "Love Witch's Sweeper Attempt (Daily Accountwide)",
 						timeline = { ADDED_11_0_7 },
 						isDaily = true,
-						description = "This item is only eligible to drop for the first attempt per day per Warband, but every eligible failed attempt increases the drop chance.\n\nYou can increase your chances by using additional (starter edition) licenses on your Battle.net account. These allow you to queue with up to 5 characters at the same time, by logging into multiple instances of the game simultaneously.",
+						description = [[~L.THIS_ITEM_IS_ONLY_ELIGIBLE_TO_DROP_FOR_DESCRIPTION]],
 						groups = { i(236043) },	-- Love Witch's Sweeper (MOUNT!)
 					}),
 					hqt(79104, {	-- Renewed Proto-Drake: Love Armor Attempt (Daily Accountwide)
 						name = "Renewed Proto-Drake: Love Armor Attempt (Daily Accountwide)",
 						timeline = { ADDED_10_2_5 },
 						isDaily = true,
-						description = "This item is only eligible to drop for the first attempt per day per Warband, but every eligible failed attempt increases the drop chance.\n\nYou can increase your chances by using additional (starter edition) licenses on your Battle.net account. These allow you to queue with up to 5 characters at the same time, by logging into multiple instances of the game simultaneously.",
+						description = [[~L.THIS_ITEM_IS_ONLY_ELIGIBLE_TO_DROP_FOR_DESCRIPTION]],
 						groups = { i(211812) },	-- Renewed Proto-Drake: Love Armor
 					}),
 					hqt(93466, {	-- Spring Butterfly Attempt (Daily Accountwide)
 						name = "Spring Butterfly Attempt (Daily Accountwide)",
 						timeline = { ADDED_12_0_0 },
 						isDaily = true,
-						description = "This item is only eligible to drop for the first attempt per day per Warband, but every eligible failed attempt increases the drop chance.\n\nYou can increase your chances by using additional (starter edition) licenses on your Battle.net account. These allow you to queue with up to 5 characters at the same time, by logging into multiple instances of the game simultaneously.",
+						description = [[~L.THIS_ITEM_IS_ONLY_ELIGIBLE_TO_DROP_FOR_DESCRIPTION]],
 						groups = { i(256312) },	-- Spring Butterfly (MOUNT!)
 					}),
 					i(50250, { timeline = { ADDED_3_3_0 } }),	-- X-45 Heartbreaker (MOUNT!)

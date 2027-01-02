@@ -2,6 +2,188 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local IN_A_TREE_DESCRIPTION = createLocalizationString({
+	readable = "In a tree.",
+	constant = "IN_A_TREE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "In a tree.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在一棵树上。",
+		-- TODO: tw = "",
+	},
+});
+local FIND_AND_CLICK_ONE_OF_THE_SPARKLING_NOXIOUS_DESCRIPTION = createLocalizationString({
+	readable = "Find and click one of the sparkling Noxious Moths in Mauler's Outlook. There is a Preca...",
+	constant = "FIND_AND_CLICK_ONE_OF_THE_SPARKLING_NOXIOUS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Find and click one of the sparkling |cFFFFFFFFNoxious Moths|r in Mauler's Outlook. There is a |cFFFFFFFFPrecarious Silk Nest|r stuck in the branches of a tree. Use the Extra Action Button ability granted by the moth to ride a Shardhide into the tree to dislodge the nest.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在掠夺者瞭望台找到并点击一只闪闪发光的|cFFFFFFFF剧毒飞蛾|r。树上枝桠间卡着一个|cFFFFFFFF摇摇欲坠的丝巢|r。使用飞蛾赋予的额外动作按钮技能，骑上裂皮兽，朝挂着巢穴的树干撞去，把巢撞下来。",
+		-- TODO: tw = "",
+	},
+});
+local THE_COORDINATES_PROVIDED_ARE_FOR_THE_START_OF_DESCRIPTION = createLocalizationString({
+	readable = "The coordinates provided are for the start of the path to the treasure. Walk and jump a...",
+	constant = "THE_COORDINATES_PROVIDED_ARE_FOR_THE_START_OF_DESCRIPTION",
+	export = true,
+	text = {
+		en = "The coordinates provided are for the start of the path to the treasure. Walk and jump along the floating debris until you reach it.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "提供的坐标是通往宝藏的路径起点。沿着漂浮的残骸行走和跳跃，直到抵达宝藏。",
+		-- TODO: tw = "",
+	},
+});
+local USE_A_GOBLIN_GLIDER_AT_TO_ACCESS_THE_DESCRIPTION = createLocalizationString({
+	readable = "Use a Goblin Glider at 63.8, 28.9 to access the island.",
+	constant = "USE_A_GOBLIN_GLIDER_AT_TO_ACCESS_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Use a |cFFFFFFFFGoblin Glider|r at |cFFFFFFFF63.8, 28.9|r to access the island.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在|cFFFFFFFF63.8, 28.9|r使用|cFFFFFFFF地精滑翔器|r即可到达该岛屿。",
+		-- TODO: tw = "",
+	},
+});
+local IN_THE_CAVE_DESCRIPTION = createLocalizationString({
+	readable = "In the cave.",
+	constant = "IN_THE_CAVE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "In the cave.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在洞穴里。",
+		-- TODO: tw = "",
+	},
+});
+local ON_THE_EDGE_OF_THE_LOWER_CLIFF_DESCRIPTION = createLocalizationString({
+	readable = "On the edge of the lower cliff.",
+	constant = "ON_THE_EDGE_OF_THE_LOWER_CLIFF_DESCRIPTION",
+	export = true,
+	text = {
+		en = "On the edge of the lower cliff.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在较低悬崖的边缘。",
+		-- TODO: tw = "",
+	},
+});
+local CLIMB_ACROSS_THE_TREE_TO_REACH_THE_NEST_DESCRIPTION = createLocalizationString({
+	readable = "Climb across the tree to reach the nest.",
+	constant = "CLIMB_ACROSS_THE_TREE_TO_REACH_THE_NEST_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Climb across the tree to reach the nest.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "攀爬穿过这棵树，到达巢穴。",
+		-- TODO: tw = "",
+	},
+});
+local TO_OPEN_THE_TREASURE_CLIMB_UP_THE_OUTSIDE_DESCRIPTION = createLocalizationString({
+	readable = "To open the treasure, climb up the outside of the building and loot the Small Offering...",
+	constant = "TO_OPEN_THE_TREASURE_CLIMB_UP_THE_OUTSIDE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "To open the treasure, climb up the outside of the building and loot the |cFFFFFFFFSmall Offering Key|r at |cFFFFFFFF43.5 67.5|r.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "要打开宝藏，请爬到建筑外侧，并在|cFFFFFFFF43.5 67.5|r处拾取|cFFFFFFFF小型供品钥匙|r。",
+		-- TODO: tw = "",
+	},
+});
+local PILES_OF_BONES_RELIC_CACHES_AND_SHARDHIDE_STASHES_DESCRIPTION = createLocalizationString({
+	readable = "Piles of Bones, Relic Caches, and Shardhide Stashes all share a series of 5 daily quest...",
+	constant = "PILES_OF_BONES_RELIC_CACHES_AND_SHARDHIDE_STASHES_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Piles of Bones, Relic Caches, and Shardhide Stashes all share a series of 5 daily quests.\n\nThe daily lockout is ONLY for receiving Relic Fragments - you can still loot the treasures after the final quest is collected for the day; you just won't receive any fragments.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "骨堆、遗物宝箱和裂皮兽藏匿物都共享同一系列 5 个日常任务。\n\n每日锁定仅针对获得遗物碎片——当天达到共享的拾取次数上限后，仍可继续拾取这些宝藏，只是不再获得遗物碎片。",
+		-- TODO: tw = "",
+	},
+});
+local REQUIRES_COLLECTING_THREE_SPECTRAL_KEYS_USE_YOUR_PREFERRED_DESCRIPTION = createLocalizationString({
+	readable = "Requires collecting three Spectral Keys. Use your preferred method of daily quest track...",
+	constant = "REQUIRES_COLLECTING_THREE_SPECTRAL_KEYS_USE_YOUR_PREFERRED_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Requires collecting three |cFFFFFFFFSpectral Keys|r. Use your preferred method of daily quest tracking to see the locations of the keys.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "需要收集三把|cFFFFFFFF幽灵钥匙|r。使用你惯用的日常任务追踪方式查看这些钥匙的位置。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(SHADOWLANDS, KORTHIA, {
 	timeline = { ADDED_9_1_0 },
 	groups = {
@@ -11,12 +193,12 @@ maproot(SHADOWLANDS, KORTHIA, {
 				i(185962),	-- Rune Chit
 			}),
 			o(369194, {	-- Anima Laden Egg
-				description = "In a tree.",
+				description = IN_A_TREE_DESCRIPTION,
 				coord = { 29.5, 53.5, KORTHIA },
 				questID = 64244,
 			}),
 			o(369183, {	-- Dislodged Nest
-				description = "Find and click one of the sparkling |cFFFFFFFFNoxious Moths|r in Mauler's Outlook. There is a |cFFFFFFFFPrecarious Silk Nest|r stuck in the branches of a tree. Use the Extra Action Button ability granted by the moth to ride a Shardhide into the tree to dislodge the nest.",
+				description = FIND_AND_CLICK_ONE_OF_THE_SPARKLING_NOXIOUS_DESCRIPTION,
 				coord = { 47.5, 29.2, KORTHIA },
 				questID = 64241,
 				groups = {
@@ -24,7 +206,7 @@ maproot(SHADOWLANDS, KORTHIA, {
 				},
 			}),
 			o(369204, {	-- Displaced Relic
-				description = "The coordinates provided are for the start of the path to the treasure. Walk and jump along the floating debris until you reach it.",
+				description = THE_COORDINATES_PROVIDED_ARE_FOR_THE_START_OF_DESCRIPTION,
 				coord = { 47.4, 78.3, KORTHIA },
 				questID = 64252,
 				groups = {
@@ -32,7 +214,7 @@ maproot(SHADOWLANDS, KORTHIA, {
 				},
 			}),
 			o(369149, {	-- Forgotten Feather
-				description = "Use a |cFFFFFFFFGoblin Glider|r at |cFFFFFFFF63.8, 28.9|r to access the island.",
+				description = USE_A_GOBLIN_GLIDER_AT_TO_ACCESS_THE_DESCRIPTION,
 				coord = { 68.9, 29.9, KORTHIA },
 				questID = 64234,
 				groups = {
@@ -44,7 +226,7 @@ maproot(SHADOWLANDS, KORTHIA, {
 				questID = 64222,
 			}),
 			o(369225, {	-- Infested Vestige
-				description = "At the back of the cave.",
+				description = [[~L.AT_THE_BACK_OF_THE_CAVE_DESCRIPTION]],
 				coord = { 40.1, 59.0, KORTHIA },
 				questID = 64264,
 				groups = {
@@ -123,7 +305,7 @@ maproot(SHADOWLANDS, KORTHIA, {
 				}),
 			}),
 			o(369185, {	-- Korthian Relic Box
-				description = "In the cave.",
+				description = IN_THE_CAVE_DESCRIPTION,
 				coord = { 41.2, 43.2, KORTHIA },
 				cost = { { "i", 186984, 1 } },	-- Korthite Crystal Key
 				groups = {
@@ -131,7 +313,7 @@ maproot(SHADOWLANDS, KORTHIA, {
 				},
 			}),
 			o(369245, {	-- Korthian Relic Box
-				description = "On the edge of the lower cliff.",
+				description = ON_THE_EDGE_OF_THE_LOWER_CLIFF_DESCRIPTION,
 				coord = { 33.0, 41.9, KORTHIA },
 				cost = { { "i", 187612, 1 } },	-- Key of Flowing Waters
 				groups = {
@@ -146,7 +328,7 @@ maproot(SHADOWLANDS, KORTHIA, {
 				},
 			}),
 			o(369340, {	-- Korthian Relic Box
-				description = "In the cave.",
+				description = IN_THE_CAVE_DESCRIPTION,
 				coord = { 43.5, 57.4, KORTHIA },
 				cost = { { "i", 187614, 1 } },	-- Key of Many Thoughts
 				groups = {
@@ -239,7 +421,7 @@ maproot(SHADOWLANDS, KORTHIA, {
 					isDaily = true,
 				}),
 				o(369335, {	-- Nest of Unusual Materials
-					description = "Climb across the tree to reach the nest.",
+					description = CLIMB_ACROSS_THE_TREE_TO_REACH_THE_NEST_DESCRIPTION,
 					coord = { 52.4, 43.8, KORTHIA },
 					questID = 64360,
 					isDaily = true,
@@ -256,7 +438,7 @@ maproot(SHADOWLANDS, KORTHIA, {
 				}),
 			}),
 			o(369232, {	-- Offering Box
-				description = "To open the treasure, climb up the outside of the building and loot the |cFFFFFFFFSmall Offering Key|r at |cFFFFFFFF43.5 67.5|r.",
+				description = TO_OPEN_THE_TREASURE_CLIMB_UP_THE_OUTSIDE_DESCRIPTION,
 				coord = { 45.3, 67.1, KORTHIA },
 				questID = 64268,
 				cost = { { "i", 187033, 1 } },	-- Small Offering Key
@@ -273,7 +455,7 @@ maproot(SHADOWLANDS, KORTHIA, {
 				},
 			}),
 			o(369297, {	-- Pile of Bones
-				description = "Piles of Bones, Relic Caches, and Shardhide Stashes all share a series of 5 daily quests.\n\nThe daily lockout is ONLY for receiving Relic Fragments - you can still loot the treasures after the final quest is collected for the day; you just won't receive any fragments.",
+				description = PILES_OF_BONES_RELIC_CACHES_AND_SHARDHIDE_STASHES_DESCRIPTION,
 				providers = {
 					{ "o", 369295 },	-- Pile of Bones
 				},
@@ -306,7 +488,7 @@ maproot(SHADOWLANDS, KORTHIA, {
 				},
 			}),
 			o(369292, {	-- Relic Cache
-				description = "Piles of Bones, Relic Caches, and Shardhide Stashes all share a series of 5 daily quests.\n\nThe daily lockout is ONLY for receiving Relic Fragments - you can still loot the treasures after the final quest is collected for the day; you just won't receive any fragments.",
+				description = PILES_OF_BONES_RELIC_CACHES_AND_SHARDHIDE_STASHES_DESCRIPTION,
 				providers = {
 					{ "o", 369292 },	-- Relic Cache
 					{ "o", 369294 },	-- Relic Cache
@@ -346,7 +528,7 @@ maproot(SHADOWLANDS, KORTHIA, {
 				},
 			}),
 			o(369296, {	-- Shardhide Stash
-				description = "Piles of Bones, Relic Caches, and Shardhide Stashes all share a series of 5 daily quests.\n\nThe daily lockout is ONLY for receiving Relic Fragments - you can still loot the treasures after the final quest is collected for the day; you just won't receive any fragments.",
+				description = PILES_OF_BONES_RELIC_CACHES_AND_SHARDHIDE_STASHES_DESCRIPTION,
 				coords = {
 					{ 45.8, 30.1, KORTHIA },
 					{ 46.7, 30.6, KORTHIA },
@@ -364,7 +546,7 @@ maproot(SHADOWLANDS, KORTHIA, {
 				},
 			}),
 			o(369200, {	-- Spectral Bound Chest
-				description = "Requires collecting three |cFFFFFFFFSpectral Keys|r. Use your preferred method of daily quest tracking to see the locations of the keys.",
+				description = REQUIRES_COLLECTING_THREE_SPECTRAL_KEYS_USE_YOUR_PREFERRED_DESCRIPTION,
 				isDaily = true,
 				questID = 64247,
 				coord = { 62.1, 55.4, KORTHIA },

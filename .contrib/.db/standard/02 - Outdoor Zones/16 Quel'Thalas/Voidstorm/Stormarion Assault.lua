@@ -2,6 +2,26 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local SPAWNS_RANDOMLY_AROUND_STORMARION_CITADEL_DESCRIPTION = createLocalizationString({
+	readable = "Spawns randomly around Stormarion Citadel.",
+	constant = "SPAWNS_RANDOMLY_AROUND_STORMARION_CITADEL_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Spawns randomly around Stormarion Citadel.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在斯托玛里昂要塞周围随机刷新。",
+		-- TODO: tw = "",
+	},
+});
+
 local STORMARION_ASSAULT = createHeader({
 	readable = "Stormarion Assault",
 	icon = 7431083,
@@ -250,7 +270,7 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.VOIDSTORM, {
 		}),
 		n(TREASURES, {
 			o(566083, {	-- Stormarion Supplies
-				description = "Spawns randomly around Stormarion Citadel.",
+				description = SPAWNS_RANDOMLY_AROUND_STORMARION_CITADEL_DESCRIPTION,
 			}),
 			o(618828, {	-- Stormarion Fragment
 				coord = { 27.1, 68.3, MAP.MIDNIGHT.VOIDSTORM },

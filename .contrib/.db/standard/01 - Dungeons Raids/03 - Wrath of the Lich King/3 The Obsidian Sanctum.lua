@@ -2,6 +2,26 @@
 --   D U N G E O N S  &  R A I D S  M O D U L E    --
 -----------------------------------------------------
 
+-- Descriptions used by this file.
+local CONTAINS_GOLD_DESCRIPTION = createLocalizationString({
+	readable = "Contains gold.",
+	constant = "CONTAINS_GOLD_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Contains gold.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "包含金币。",
+		-- TODO: tw = "",
+	},
+});
+
 local TWILIGHT_ASSIST = createHeader({
 	readable = "Twilight Assist",
 	icon = 236469,
@@ -163,7 +183,7 @@ local SARTH_10MAN_LOOT = d(DIFFICULTY.LEGACY_RAID.PLAYER10_NORMAL, {
 			i(40430),	-- Majestic Dragon Figurine
 			i(43345),	-- Dragon Hide Bag
 			i(43347, {	-- Satchel of Spoils
-				description = "Contains gold.",
+				description = CONTAINS_GOLD_DESCRIPTION,
 			}),
 		},
 	}),
@@ -257,7 +277,7 @@ local SARTH_25MAN_LOOT = d(SARTH_25MAN_DIFFICULTY_ID, {
 			i(40432),	-- Illustration of the Dragon Soul
 			i(43345),	-- Dragon Hide Bag
 			i(43346, {	-- Large Satchel of Spoils
-				description = "Contains gold.",
+				description = CONTAINS_GOLD_DESCRIPTION,
 			}),
 		},
 	}),

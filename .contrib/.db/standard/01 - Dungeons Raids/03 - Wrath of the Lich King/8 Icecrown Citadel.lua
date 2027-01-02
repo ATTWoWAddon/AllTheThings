@@ -2,6 +2,314 @@
 --   D U N G E O N S  &  R A I D S  M O D U L E    --
 -----------------------------------------------------
 
+-- Descriptions used by this file.
+local THESE_QUESTS_CAN_ONLY_BE_COMPLETED_ON_MAN_DESCRIPTION = createLocalizationString({
+	readable = "These quests can only be completed on 25-Man Normal or Heroic difficulty.",
+	constant = "THESE_QUESTS_CAN_ONLY_BE_COMPLETED_ON_MAN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "These quests can only be completed on 25-Man Normal or Heroic difficulty.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "这些任务只能在25人普通或英雄难度下完成。",
+		-- TODO: tw = "",
+	},
+});
+local THESE_CAN_DROP_FROM_ANY_OF_THE_BOSSES_64E82_DESCRIPTION = createLocalizationString({
+	readable = "These can drop from any of the bosses on 25-Man Normal or Heroic. You need 50 of these,...",
+	constant = "THESE_CAN_DROP_FROM_ANY_OF_THE_BOSSES_64E82_DESCRIPTION",
+	export = true,
+	text = {
+		en = "These can drop from any of the bosses on 25-Man Normal or Heroic. You need 50 of these, so this quest will take you several weeks to finish.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "这些物品由25人普通或英雄难度下的任意首领掉落。你需要50个，所以这个任务要花上好几周才能完成。",
+		-- TODO: tw = "",
+	},
+});
+local DROPPED_BY_THE_LICH_KING_ON_MAN_DIFFICULTY_DESCRIPTION = createLocalizationString({
+	readable = "Dropped by the Lich King on 25-Man difficulty while on the quest The Lich King's Last S...",
+	constant = "DROPPED_BY_THE_LICH_KING_ON_MAN_DIFFICULTY_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Dropped by the Lich King on 25-Man difficulty while on the quest |cFFefc400The Lich King's Last Stand|r. Only your first kill will trigger the item to drop. You do NOT need to have Shadowmourne equipped.\n\nThis item contains a lot of BoE cosmetic items that sell very well. During its time, this was used to reward other members of the raid for assisting the guild master (more than likely) with Shadowmourne for the many months it took to complete the quest chain.\n\nIn addition to being very rewarding, these quests were some of the most treasured throughout World of Warcraft's long history.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在25人难度下，当你正在进行任务|cFFefc400巫妖王的最后一战|r时，该物品会由巫妖王掉落。只有你的首次击杀才会触发该物品掉落。你不需要装备影之哀伤。\n\n这件物品包含许多能卖个好价钱的装绑外观物品。在当时，它被用来奖励团队副本中的其他成员，感谢他们在完成这条任务链所需的数月时间里，协助（多半就是）公会会长制作影之哀伤。\n\n除了奖励非常丰厚之外，这些任务也是《魔兽世界》漫长历史中最令人珍视的任务之一。",
+		-- TODO: tw = "",
+	},
+});
+local ALEXANDROS_DARION_MY_SON_AT_LAST_I_AM_DESCRIPTION = createLocalizationString({
+	readable = "Alexandros: Darion, my son. At last I am able to lay my eyes upon you again. The Lich K...",
+	constant = "ALEXANDROS_DARION_MY_SON_AT_LAST_I_AM_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Alexandros: Darion, my son. At last I am able to lay my eyes upon you again. The Lich King tormented me without end, Darion. Endlessly he sought to break my will, to force me to serve him, to bind me to his blade. Finally, when events demanded his full attention, he left me. The one memory I clung to Darion, the one thought that kept me from giving in, it was your sacrifice, my son. That again saved me from eternal peril.\n\nDarion: Father, father, I… I feared for your sanity, father, for you, I would give my life a thousand times.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "亚历山德罗斯：达里安，我的儿子。我终于能再次亲眼见到你了。巫妖王无休止地折磨我，达里安。他不断地想击垮我的意志，逼我为他效命，把我束缚在他的剑中。最终，当其他事务迫使他全神贯注时，他离开了我。达里安，我始终紧紧抓住的那段记忆，那个让我没有屈服的念头，是你的牺牲，我的儿子。正是它再次将我从永恒的危难中拯救出来。\n\n达里安：父亲，父亲，我……我曾担心您的神智，父亲；为了您，我愿献出一千次生命。",
+		-- TODO: tw = "",
+	},
+});
+local JAINA_WHATS_THIS_HE_HE_KEPT_IT_ALL_DESCRIPTION = createLocalizationString({
+	readable = "Jaina: What's this? He... he kept it.. all this time he kept it! <Cries> I knew! <Cries...",
+	constant = "JAINA_WHATS_THIS_HE_HE_KEPT_IT_ALL_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Jaina: What's this?\nHe... he kept it.. all this time he kept it!\n<Cries> I knew!\n<Cries> I sensed a part of him still alive... trapped... struggling. Oh Arthas!\nPerhaps he might someday remember from what he once was...\nBy the Light may he at last find rest, free from the icy grip of that terrible blade!",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "吉安娜：这是什么？\n他……他一直留着它……这么多年来他一直留着它！\n<哭泣>我就知道！\n<哭泣>我感觉到他的一部分仍然活着……被困住……在挣扎。哦，阿尔萨斯！\n也许有一天，他能记起自己曾经的模样……\n愿圣光让他最终得以安息，摆脱那柄可怕利刃冰冷的桎梏！",
+		-- TODO: tw = "",
+	},
+});
+local MURADIN_OH_LAD_HOW_I_MISSED_THOSE_ENDLESS_DESCRIPTION = createLocalizationString({
+	readable = "Muradin: Oh lad, how I missed those endless days in Lordaeron, sharpening your skill wi...",
+	constant = "MURADIN_OH_LAD_HOW_I_MISSED_THOSE_ENDLESS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Muradin: Oh lad, how I missed those endless days in Lordaeron, sharpening your skill with this dull blade. Forging you into a weapon meant to withstand the demands of a great destiny. Heh… You sure put them skills to use, didn't you lad?\n\nIf only I'd been able to stop you that day, how different things migha' been. If only I'da never discovered that accursed blade. Farewell, Arthas, my brother.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "穆拉丁：哦，孩子，我多么怀念在洛丹伦的那些漫长岁月，用这把钝剑磨炼你的技艺，将你锻造成一件足以承受伟大命运重托的武器。嘿……你确实把这些本领都用上了，不是吗，孩子？\n\n要是我那天能拦住你，事情会多么不同啊。要是我从未发现那把被诅咒的剑就好了。再见了，阿尔萨斯，我的兄弟。",
+		-- TODO: tw = "",
+	},
+});
+local SYLVANAS_SO_IT_IS_DONE_I_HAD_NOT_DESCRIPTION = createLocalizationString({
+	readable = "Sylvanas: So, it is done. I had not dared to trust my senses. Too many times has the Li...",
+	constant = "SYLVANAS_SO_IT_IS_DONE_I_HAD_NOT_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Sylvanas: So, it is done. I had not dared to trust my senses. Too many times has the Lich King made me to be a fool. Finally, he has been made to pay for the atrocities he imposed upon my people.\n\nMay Azeroth never fail to remember the horrible price we paid for our weakness, for our pride. But what now, Hero? What of those freed from his grasp but still shackled to their mortal coils?\n\nLeave me. I have much to ponder.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "希尔瓦娜斯：那么，结束了。我此前不敢信任自己的感知。巫妖王已经太多次让我沦为傻瓜。终于，他为自己强加于我的子民身上的暴行付出了代价。\n\n愿艾泽拉斯永远铭记我们为软弱和傲慢付出的惨痛代价。但如今又当如何，英雄？那些摆脱了他的控制、却仍被凡人之躯束缚的人又该如何？\n\n离开我吧。我还有很多事需要思考。",
+		-- TODO: tw = "",
+	},
+});
+local UTHER_ARTHAS_ALAS_HERO_OF_AZEROTH_YOU_GIVE_DESCRIPTION = createLocalizationString({
+	readable = "Uther: Arthas... Alas, hero of Azeroth. You give me a greater gift than you know. Long...",
+	constant = "UTHER_ARTHAS_ALAS_HERO_OF_AZEROTH_YOU_GIVE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Uther: Arthas... Alas, hero of Azeroth. You give me a greater gift than you know. Long have I struggled to forgive the prince for his terrible transgressions. My soul has been wracked with unbearable anxiety, dark thoughts, distancing me from the light.\n\nI recall clearly... the gleam of pride in his eye as he stood before me, eager to defeat the enemies of the light... eager to defend his people, no matter the cost. It is this memory of Arthas that I choose to keep in my heart.\n\nI shall always be in your debt, friend. Thank you.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "乌瑟尔：阿尔萨斯……唉，艾泽拉斯的英雄。你给予我的馈赠远比你想象的更珍贵。长久以来，我一直在努力原谅王子犯下的可怕罪过。我的灵魂饱受难以承受的焦虑和黑暗念头的煎熬，使我远离圣光。\n\n我清楚地记得……他站在我面前时眼中闪烁的骄傲光芒，他渴望击败圣光的敌人……渴望不惜一切代价保卫他的人民。我选择珍藏于心的，正是关于阿尔萨斯的这段记忆。\n\n朋友，我永远欠你一份情。谢谢你。",
+		-- TODO: tw = "",
+	},
+});
+local IF_THE_QUEST_DOES_NOT_APPEAR_WHEN_YOU_DESCRIPTION = createLocalizationString({
+	readable = "If the quest does not appear when you hit Friendly, you may have to relog.",
+	constant = "IF_THE_QUEST_DOES_NOT_APPEAR_WHEN_YOU_DESCRIPTION",
+	export = true,
+	text = {
+		en = "If the quest does not appear when you hit Friendly, you may have to relog.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "如果你达到友善声望时任务没有出现，你可能需要重新登录。",
+		-- TODO: tw = "",
+	},
+});
+local REWARDED_FOR_COMPLETING_THE_WEEKLY_RAID_QUESTS_DESCRIPTION = createLocalizationString({
+	readable = "Rewarded for completing the Weekly Raid quests.",
+	constant = "REWARDED_FOR_COMPLETING_THE_WEEKLY_RAID_QUESTS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Rewarded for completing the Weekly Raid quests.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "完成周常团队副本任务后获得。",
+		-- TODO: tw = "",
+	},
+});
+local SUBMITTING_A_SPEEDRUN_TO_HTTPS_WOW_BLIZZARD_CN_DESCRIPTION = createLocalizationString({
+	readable = "Submitting a Speedrun to https://wow.blizzard.cn/iccspeedrun/#/ will grant you this title.",
+	constant = "SUBMITTING_A_SPEEDRUN_TO_HTTPS_WOW_BLIZZARD_CN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Submitting a Speedrun to https://wow.blizzard.cn/iccspeedrun/#/ will grant you this title.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "向 https://wow.blizzard.cn/iccspeedrun/#/ 提交速通成绩即可获得此头衔。",
+		-- TODO: tw = "",
+	},
+});
+local SUBMITTING_A_SPEEDRUN_TO_HTTPS_WOW_BLIZZARD_CN_904BA_DESCRIPTION = createLocalizationString({
+	readable = "Submitting a Speedrun to https://wow.blizzard.cn/iccspeedrun/#/ and finishing in the To...",
+	constant = "SUBMITTING_A_SPEEDRUN_TO_HTTPS_WOW_BLIZZARD_CN_904BA_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Submitting a Speedrun to https://wow.blizzard.cn/iccspeedrun/#/ and finishing in the Top 16 will grant you this title.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "向 https://wow.blizzard.cn/iccspeedrun/#/ 提交速通成绩并最终排名进入前16名，即可获得此头衔。",
+		-- TODO: tw = "",
+	},
+});
+local SUBMITTING_A_SPEEDRUN_TO_HTTPS_WOW_BLIZZARD_CN_FC540_DESCRIPTION = createLocalizationString({
+	readable = "Submitting a Speedrun to https://wow.blizzard.cn/iccspeedrun/#/ and finishing in the To...",
+	constant = "SUBMITTING_A_SPEEDRUN_TO_HTTPS_WOW_BLIZZARD_CN_FC540_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Submitting a Speedrun to https://wow.blizzard.cn/iccspeedrun/#/ and finishing in the Top 3 will grant you this title.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "向 https://wow.blizzard.cn/iccspeedrun/#/ 提交速通成绩并最终排名进入前3名，即可获得此头衔。",
+		-- TODO: tw = "",
+	},
+});
+local CAN_DROP_FROM_ALL_BOSSES_IN_ICECROWN_CITADEL_DESCRIPTION = createLocalizationString({
+	readable = "Can drop from all bosses in Icecrown Citadel except in 10 player raid size on Normal di...",
+	constant = "CAN_DROP_FROM_ALL_BOSSES_IN_ICECROWN_CITADEL_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Can drop from all bosses in Icecrown Citadel except in 10 player raid size on Normal difficulty.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "除10人普通难度外，冰冠堡垒的所有首领都可以掉落此物品。",
+		-- TODO: tw = "",
+	},
+});
+local AFTER_YOU_KILL_DEATHBRINGER_SAURFANG_THIS_VENDOR_SHOWS_DESCRIPTION = createLocalizationString({
+	readable = "After you kill Deathbringer Saurfang, this vendor shows up in the camp.",
+	constant = "AFTER_YOU_KILL_DEATHBRINGER_SAURFANG_THIS_VENDOR_SHOWS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "After you kill Deathbringer Saurfang, this vendor shows up in the camp.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "击杀死亡使者萨鲁法尔后，这名商人会出现在营地中。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_CAN_DROP_FROM_FESTERGUT_ON_MAN_NORMAL_DESCRIPTION = createLocalizationString({
+	readable = "This can drop from Festergut on 25-Man Normal or Heroic.",
+	constant = "THIS_CAN_DROP_FROM_FESTERGUT_ON_MAN_NORMAL_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This can drop from Festergut on 25-Man Normal or Heroic.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "此物品可以由25人普通或英雄难度下的烂肠掉落。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_CAN_DROP_FROM_ROTFACE_ON_MAN_NORMAL_DESCRIPTION = createLocalizationString({
+	readable = "This can drop from Rotface on 25-Man Normal or Heroic.",
+	constant = "THIS_CAN_DROP_FROM_ROTFACE_ON_MAN_NORMAL_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This can drop from Rotface on 25-Man Normal or Heroic.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "此物品可以由25人普通或英雄难度下的腐面掉落。",
+		-- TODO: tw = "",
+	},
+});
+
 local STORMING_THE_CITADEL = createHeader({
 	readable = "Storming the Citadel",
 	icon = 343640,
@@ -83,7 +391,7 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_F
 		groups = {
 			applyclassicphase(WRATH_PHASE_FOUR_SHADOWMOURNE,
 			header(HEADERS.Item, 49623, {	-- Shadowmourne
-				description = "These quests can only be completed on 25-Man Normal or Heroic difficulty.",
+				description = THESE_QUESTS_CAN_ONLY_BE_COMPLETED_ON_MAN_DESCRIPTION,
 				classes = { WARRIOR, PALADIN, DEATHKNIGHT },
 				isRaid = true,
 				lvl = 80,
@@ -162,7 +470,7 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_F
 						},
 					}),
 					q(24548, {	-- The Splintered Throne
-						description = "These can drop from any of the bosses on 25-Man Normal or Heroic. You need 50 of these, so this quest will take you several weeks to finish.",
+						description = THESE_CAN_DROP_FROM_ANY_OF_THE_BOSSES_64E82_DESCRIPTION,
 						sourceQuest = 24757,	-- Frost Infusion
 						qg = 37120,	-- Highlord Darion Mograine
 						groups = {
@@ -198,7 +506,7 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_F
 						},
 					}),
 					q(24914, {	-- Personal Property
-						description = "Dropped by the Lich King on 25-Man difficulty while on the quest |cFFefc400The Lich King's Last Stand|r. Only your first kill will trigger the item to drop. You do NOT need to have Shadowmourne equipped.\n\nThis item contains a lot of BoE cosmetic items that sell very well. During its time, this was used to reward other members of the raid for assisting the guild master (more than likely) with Shadowmourne for the many months it took to complete the quest chain.\n\nIn addition to being very rewarding, these quests were some of the most treasured throughout World of Warcraft's long history.",
+						description = DROPPED_BY_THE_LICH_KING_ON_MAN_DIFFICULTY_DESCRIPTION,
 						sourceQuest = 24549,	-- Shadowmourne...
 						qs = 51315,	-- Sealed Chest (QS!)
 						groups = {
@@ -212,7 +520,7 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_F
 						},
 					}),
 					q(24915, {	-- Mograine's Reunion
-						description = "Alexandros: Darion, my son. At last I am able to lay my eyes upon you again. The Lich King tormented me without end, Darion. Endlessly he sought to break my will, to force me to serve him, to bind me to his blade. Finally, when events demanded his full attention, he left me. The one memory I clung to Darion, the one thought that kept me from giving in, it was your sacrifice, my son. That again saved me from eternal peril.\n\nDarion: Father, father, I… I feared for your sanity, father, for you, I would give my life a thousand times.",
+						description = ALEXANDROS_DARION_MY_SON_AT_LAST_I_AM_DESCRIPTION,
 						sourceQuest = 24914,	-- Personal Property
 						qg = 37120,	-- Highlord Darion Mograine
 						groups = {
@@ -225,7 +533,7 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_F
 						},
 					}),
 					q(24916, {	-- Jaina's Locket
-						description = "Jaina: What's this?\nHe... he kept it.. all this time he kept it!\n<Cries> I knew!\n<Cries> I sensed a part of him still alive... trapped... struggling. Oh Arthas!\nPerhaps he might someday remember from what he once was...\nBy the Light may he at last find rest, free from the icy grip of that terrible blade!",
+						description = JAINA_WHATS_THIS_HE_HE_KEPT_IT_ALL_DESCRIPTION,
 						sourceQuest = 24914,	-- Personal Property
 						qg = 38606,	-- Lady Jaina Proudmoore
 						groups = {
@@ -241,7 +549,7 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_F
 						},
 					}),
 					q(24917, {	-- Muradin's Lament
-						description = "Muradin: Oh lad, how I missed those endless days in Lordaeron, sharpening your skill with this dull blade. Forging you into a weapon meant to withstand the demands of a great destiny. Heh… You sure put them skills to use, didn't you lad?\n\nIf only I'd been able to stop you that day, how different things migha' been. If only I'da never discovered that accursed blade. Farewell, Arthas, my brother.",
+						description = MURADIN_OH_LAD_HOW_I_MISSED_THOSE_ENDLESS_DESCRIPTION,
 						sourceQuest = 24914,	-- Personal Property
 						qg = 38607,	-- Muradin Bronzebeard
 						groups = {
@@ -252,7 +560,7 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_F
 						},
 					}),
 					q(24918, {	-- Sylvanas' Vengeance
-						description = "Sylvanas: So, it is done. I had not dared to trust my senses. Too many times has the Lich King made me to be a fool. Finally, he has been made to pay for the atrocities he imposed upon my people.\n\nMay Azeroth never fail to remember the horrible price we paid for our weakness, for our pride. But what now, Hero? What of those freed from his grasp but still shackled to their mortal coils?\n\nLeave me. I have much to ponder.",
+						description = SYLVANAS_SO_IT_IS_DONE_I_HAD_NOT_DESCRIPTION,
 						sourceQuest = 24914,	-- Personal Property
 						qg = 38609,	-- Lady Sylvanas Windrunner
 						groups = {
@@ -263,7 +571,7 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_F
 						},
 					}),
 					q(24919, {	-- The Lightbringer's Redemption
-						description = "Uther: Arthas... Alas, hero of Azeroth. You give me a greater gift than you know. Long have I struggled to forgive the prince for his terrible transgressions. My soul has been wracked with unbearable anxiety, dark thoughts, distancing me from the light.\n\nI recall clearly... the gleam of pride in his eye as he stood before me, eager to defeat the enemies of the light... eager to defend his people, no matter the cost. It is this memory of Arthas that I choose to keep in my heart.\n\nI shall always be in your debt, friend. Thank you.",
+						description = UTHER_ARTHAS_ALAS_HERO_OF_AZEROTH_YOU_GIVE_DESCRIPTION,
 						sourceQuest = 24914,	-- Personal Property
 						qg = 38608,	-- Uther the Lightbringer
 						groups = {
@@ -376,7 +684,7 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_F
 			}),
 			n(QUESTS, {
 				q(24815, {	-- Choose Your Path
-					description = "If the quest does not appear when you hit Friendly, you may have to relog.",
+					description = IF_THE_QUEST_DOES_NOT_APPEAR_WHEN_YOU_DESCRIPTION,
 					qg = 38316,	-- Ormus the Penitent
 					minReputation = { FACTION_THE_ASHEN_VERDICT, FRIENDLY },	-- The Ashen Verdict
 					groups = {
@@ -928,7 +1236,7 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_F
 					24870,	-- Securing the Ramparts [10] (H)
 					24877,	-- Securing the Ramparts [25] (H)
 				},
-				description = "Rewarded for completing the Weekly Raid quests.",
+				description = REWARDED_FOR_COMPLETING_THE_WEEKLY_RAID_QUESTS_DESCRIPTION,
 				groups = {
 					i(52006, {	-- Sack of Frosty Treasures
 						timeline = { REMOVED_4_0_1 },
@@ -960,13 +1268,13 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_F
 			cnONLY(n(SPECIAL, {
 				groups = {
 					title(675, {	-- Northbound Rush, %s
-						description = "Submitting a Speedrun to https://wow.blizzard.cn/iccspeedrun/#/ will grant you this title."
+						description = SUBMITTING_A_SPEEDRUN_TO_HTTPS_WOW_BLIZZARD_CN_DESCRIPTION
 					}),
 					title(674, {	-- Dawn's Vanguard, %s
-						description = "Submitting a Speedrun to https://wow.blizzard.cn/iccspeedrun/#/ and finishing in the Top 16 will grant you this title."
+						description = SUBMITTING_A_SPEEDRUN_TO_HTTPS_WOW_BLIZZARD_CN_904BA_DESCRIPTION
 					}),
 					title(673, {	-- The Overlord of Dawn, %s
-						description = "Submitting a Speedrun to https://wow.blizzard.cn/iccspeedrun/#/ and finishing in the Top 3 will grant you this title."
+						description = SUBMITTING_A_SPEEDRUN_TO_HTTPS_WOW_BLIZZARD_CN_FC540_DESCRIPTION
 					}),
 				},
 			})),
@@ -1268,7 +1576,7 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_F
 					currency(341),	-- Emblem of Frost
 					-- #endif
 					i(PRIMORDIAL_SARONITE, {
-						description = "Can drop from all bosses in Icecrown Citadel except in 10 player raid size on Normal difficulty.",
+						description = CAN_DROP_FROM_ALL_BOSSES_IN_ICECROWN_CITADEL_DESCRIPTION,
 					}),
 				},
 			}),
@@ -1295,7 +1603,7 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_F
 						},
 					}),
 					n(37904, {	-- Brazie Getz
-						description = "After you kill Deathbringer Saurfang, this vendor shows up in the camp.",
+						description = AFTER_YOU_KILL_DEATHBRINGER_SAURFANG_THIS_VENDOR_SHOWS_DESCRIPTION,
 						races = ALLIANCE_ONLY,
 						groups = {
 							i(49926),	-- Brazie's Black Book of Secrets
@@ -2104,7 +2412,7 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_F
 						creatureID = 36626,	-- Festergut
 						groups = {
 							i(50226, {	-- Festergut's Acidic Blood
-								description = "This can drop from Festergut on 25-Man Normal or Heroic.",
+								description = THIS_CAN_DROP_FROM_FESTERGUT_ON_MAN_NORMAL_DESCRIPTION,
 								classes = { WARRIOR, PALADIN, DEATHKNIGHT },
 							}),
 							ach(4615),	-- Flu Shot Shortage (25 player)
@@ -2130,7 +2438,7 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_F
 						creatureID = 36627,	-- Rotface
 						groups = {
 							i(50231, {	-- Rotface's Acidic Blood
-								description = "This can drop from Rotface on 25-Man Normal or Heroic.",
+								description = THIS_CAN_DROP_FROM_ROTFACE_ON_MAN_NORMAL_DESCRIPTION,
 								classes = { WARRIOR, PALADIN, DEATHKNIGHT },
 							}),
 							ach(4614),	-- Dances with Oozes (25 player)
@@ -2447,7 +2755,7 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_F
 						creatureID = 36626,	-- Festergut
 						groups = {
 							i(50226, {	-- Festergut's Acidic Blood
-								description = "This can drop from Festergut on 25-Man Normal or Heroic.",
+								description = THIS_CAN_DROP_FROM_FESTERGUT_ON_MAN_NORMAL_DESCRIPTION,
 								classes = { WARRIOR, PALADIN, DEATHKNIGHT },
 							}),
 							ach(4615),	-- Flu Shot Shortage (25 player)
@@ -2473,7 +2781,7 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_F
 						creatureID = 36627,	-- Rotface
 						groups = {
 							i(50231, {	-- Rotface's Acidic Blood
-								description = "This can drop from Rotface on 25-Man Normal or Heroic.",
+								description = THIS_CAN_DROP_FROM_ROTFACE_ON_MAN_NORMAL_DESCRIPTION,
 								classes = { WARRIOR, PALADIN, DEATHKNIGHT },
 							}),
 							ach(4614),	-- Dances with Oozes (25 player)

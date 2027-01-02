@@ -2,6 +2,62 @@
 --     H O L I D A Y S  M O D U L E       --
 --------------------------------------------
 
+-- Descriptions used by this file.
+local USE_THE_BLOSSOMING_BRANCH_ON_SOMEONE_ELSE_AND_DESCRIPTION = createLocalizationString({
+	readable = "Use the Blossoming Branch on someone else and hopefully they return the favor.",
+	constant = "USE_THE_BLOSSOMING_BRANCH_ON_SOMEONE_ELSE_AND_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Use the Blossoming Branch on someone else and hopefully they return the favor.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "对别人使用开花的树枝，但愿对方也能回敬你。",
+		-- TODO: tw = "",
+	},
+});
+local DRAG_THE_LARGE_GOLDEN_EGG_TO_THE_LARGE_DESCRIPTION = createLocalizationString({
+	readable = "Drag the large Golden Egg to the Large Duck Nest to spawn the boss.",
+	constant = "DRAG_THE_LARGE_GOLDEN_EGG_TO_THE_LARGE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Drag the large Golden Egg to the Large Duck Nest to spawn the boss.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "把巨大的金蛋拖到大型鸭巢处，以召唤首领。",
+		-- TODO: tw = "",
+	},
+});
+local A_LARGE_GOLDEN_EGG_WILL_SPAWN_SOMEWHERE_NEARBY_DESCRIPTION = createLocalizationString({
+	readable = "A large golden egg will spawn somewhere nearby that you have to drag to the nest. It is...",
+	constant = "A_LARGE_GOLDEN_EGG_WILL_SPAWN_SOMEWHERE_NEARBY_DESCRIPTION",
+	export = true,
+	text = {
+		en = "A large golden egg will spawn somewhere nearby that you have to drag to the nest. It is about the same size as a player character and very easy to see. Multiple people can help drag the egg (more people makes it go faster). It works kinda similar to Tuskarr harpoon fishing.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "附近某处会生成一枚巨大的金蛋，你必须把它拖到巢穴。它大约和玩家角色一样大，非常容易看见。多个人可以一起帮忙拖蛋（人越多速度越快）。它的原理有点像海象人的鱼叉捕鱼。",
+		-- TODO: tw = "",
+	},
+});
+
 NOBLEGARDEN_HEADER = createHeader({
 	readable = "Noblegarden",
 	constant = "NOBLEGARDEN_HEADER",
@@ -73,7 +129,7 @@ local function BrightlyColoredEgg(groups)
 	end
 	-- #ENDIF
 
-	egg.description = "These eggs can be found spread out in all of the starting zones."
+	egg.description = [[~L.THESE_EGGS_CAN_BE_FOUND_SPREAD_OUT_IN_DESCRIPTION]]
 	egg.maps = {
 		DUROTAR,
 		MULGORE,
@@ -320,7 +376,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.NOBLEGARDEN, n(NOBLEGARDEN_HEADER, {
 			timeline = { ADDED_3_0_2 },
 		}),
 		ach(2416, {	-- Hard Boiled
-			description = "Use the Blossoming Branch on someone else and hopefully they return the favor.",
+			description = USE_THE_BLOSSOMING_BRANCH_ON_SOMEONE_ELSE_AND_DESCRIPTION,
 			provider = { "i", 44792 },	-- Blossoming Branch
 			timeline = { ADDED_3_0_2 },
 			maps = { UNGORO_CRATER },
@@ -389,7 +445,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.NOBLEGARDEN, n(NOBLEGARDEN_HEADER, {
 					{ "n", 216836 },	-- Golden Egg
 					{ "n", 219936 },	-- [DNT] Vignette
 				},
-				description = "Drag the large Golden Egg to the Large Duck Nest to spawn the boss.",
+				description = DRAG_THE_LARGE_GOLDEN_EGG_TO_THE_LARGE_DESCRIPTION,
 				coord = { 30.3, 91.4, ELWYNN_FOREST },
 				races = ALLIANCE_ONLY,
 				groups = { a(i(210594)) },	-- Noblegarden Trinket (QS!)
@@ -399,13 +455,13 @@ root(ROOTS.Holidays, applyevent(EVENTS.NOBLEGARDEN, n(NOBLEGARDEN_HEADER, {
 					{ "n", 218736 },	-- Golden Egg
 					{ "n", 219928 },	-- [DNT] Vignette
 				},
-				description = "Drag the large Golden Egg to the Large Duck Nest to spawn the boss.",
+				description = DRAG_THE_LARGE_GOLDEN_EGG_TO_THE_LARGE_DESCRIPTION,
 				coord = { 44.4, 35.1, DUROTAR },
 				races = HORDE_ONLY,
 				groups = { h(i(216932)) },	-- Noblegarden Trinket (QS!)
 			}),
 			n(216836, {	-- Golden Egg
-				description = "A large golden egg will spawn somewhere nearby that you have to drag to the nest. It is about the same size as a player character and very easy to see. Multiple people can help drag the egg (more people makes it go faster). It works kinda similar to Tuskarr harpoon fishing.",
+				description = A_LARGE_GOLDEN_EGG_WILL_SPAWN_SOMEWHERE_NEARBY_DESCRIPTION,
 				coords = {
 					{ 31.0, 85.0, ELWYNN_FOREST },
 					{ 34.91, 87.96, ELWYNN_FOREST },
@@ -415,7 +471,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.NOBLEGARDEN, n(NOBLEGARDEN_HEADER, {
 				},
 			}),
 			n(218736, {	-- Golden Egg
-				description = "A large golden egg will spawn somewhere nearby that you have to drag to the nest. It is about the same size as a player character and very easy to see. Multiple people can help drag the egg (more people makes it go faster). It works kinda similar to Tuskarr harpoon fishing.",
+				description = A_LARGE_GOLDEN_EGG_WILL_SPAWN_SOMEWHERE_NEARBY_DESCRIPTION,
 				coords = {
 					{ 44.8, 32.0, DUROTAR },
 					{ 46.2, 33.4, DUROTAR },	-- confirmed starting point

@@ -4,6 +4,45 @@
 
 --- Need Zone Drop, AOTC Mount //Braghe
 ------ Encounter Constants ------
+
+-- Descriptions used by this file.
+local DIALOGUE_BECOMES_AVAILABLE_AFTER_DEFEATING_DIMENSIUS_DESCRIPTION = createLocalizationString({
+	readable = "Dialogue becomes available after defeating Dimensius.",
+	constant = "DIALOGUE_BECOMES_AVAILABLE_AFTER_DEFEATING_DIMENSIUS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Dialogue becomes available after defeating Dimensius.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "击败迪门修斯后，此对话可用。",
+		-- TODO: tw = "",
+	},
+});
+local HAS_A_SMALL_CHANCE_DROPPING_AS_PERSONAL_LOOT_70A39_DESCRIPTION = createLocalizationString({
+	readable = "Has a small chance dropping as Personal Loot from Nexus-King Salhadaar once you have re...",
+	constant = "HAS_A_SMALL_CHANCE_DROPPING_AS_PERSONAL_LOOT_70A39_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Has a small chance dropping as Personal Loot from Nexus-King Salhadaar once you have reached Renown 12 with the Manaforge Vandals.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "当你在法力熔炉破坏者的名望达到 12 级后，有较小几率从节点之王萨哈达尔身上以个人拾取方式掉落。",
+		-- TODO: tw = "",
+	},
+});
+
 local PLEXUS = 2684;
 local LOOMITHAR = 2686;
 local NAAZINDHRI = 2685;
@@ -356,7 +395,7 @@ InstanceHelper.ExtraLoots = {
 -- The upgrade track must sit on the Catalyst object itself: the runtime lookup selects by catalystID, finds the node carrying the matching trackID, then pops its Class headers.
 local TheCatalyst = function(upgradeTrackID, groups)
 	return o(456208, {	-- The Catalyst
-		description = "This allows converting certain pieces of gear into Tier items for your Class.\n\nMake sure to equip your item first before converting it.",
+		description = [[~L.THIS_ALLOWS_CONVERTING_CERTAIN_PIECES_OF_GEAR_INTO_DESCRIPTION]],
 		coord = { 50.0, 54.2, DORNOGAL },
 		modelScale = 4,
 		catalystID = 11,	-- ItemBonus.Value_0 TWW:S3
@@ -689,7 +728,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TWW, {
 					}),
 					hqt(91064, {	-- Stay awhile and listen: Alleria Windrunnner
 						name = "Stay awhile and listen: Alleria Windrunnner",
-						description = "Dialogue becomes available after defeating Dimensius.",
+						description = DIALOGUE_BECOMES_AVAILABLE_AFTER_DEFEATING_DIMENSIUS_DESCRIPTION,
 						qg = 242456,	-- Alleria Windrunner
 					}),
 				}),
@@ -714,7 +753,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TWW, {
 				BossOnly(SALHADAAR, {
 					i(243365),	-- Maw of the Void
 					i(246727, {	-- Ethereal Essence Sliver
-						description = "Has a small chance dropping as Personal Loot from Nexus-King Salhadaar once you have reached Renown 12 with the Manaforge Vandals.",
+						description = HAS_A_SMALL_CHANCE_DROPPING_AS_PERSONAL_LOOT_70A39_DESCRIPTION,
 						minReputation = { FACTION_MANAFORGE_VANDALS, 12 },
 					}),
 				}),

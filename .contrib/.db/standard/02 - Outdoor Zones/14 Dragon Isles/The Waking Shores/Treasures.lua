@@ -2,6 +2,170 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local FOUND_ON_THE_RIGHT_FOOT_OF_THE_STATUE_DESCRIPTION = createLocalizationString({
+	readable = "Found on the right foot of the statue.",
+	constant = "FOUND_ON_THE_RIGHT_FOOT_OF_THE_STATUE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Found on the right foot of the statue.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在雕像的右脚上。",
+		-- TODO: tw = "",
+	},
+});
+local CAN_ALMOST_BE_ANYWHERE_IN_THE_ZONE_WONT_DESCRIPTION = createLocalizationString({
+	readable = "Can almost be anywhere in the zone, won't show up via treasure tracking.",
+	constant = "CAN_ALMOST_BE_ANYWHERE_IN_THE_ZONE_WONT_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Can almost be anywhere in the zone, won't show up via treasure tracking.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "几乎可以出现在该区域的任何地方，无法通过宝藏追踪显示。",
+		-- TODO: tw = "",
+	},
+});
+local USE_NEARBY_FRAGRANT_PLANT_TO_ATTRACT_BUBBLE_DRIFTER_DESCRIPTION = createLocalizationString({
+	readable = "Use nearby Fragrant Plant to attract Bubble Drifter.",
+	constant = "USE_NEARBY_FRAGRANT_PLANT_TO_ATTRACT_BUBBLE_DRIFTER_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Use nearby Fragrant Plant to attract Bubble Drifter.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "使用附近的芳香植物吸引气泡漂游者。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_TREASURE_WILL_DROP_THE_CORRESPONDING_CHEST_PIECE_DESCRIPTION = createLocalizationString({
+	readable = "This treasure will drop the corresponding chest piece for your armor class. Players wil...",
+	constant = "THIS_TREASURE_WILL_DROP_THE_CORRESPONDING_CHEST_PIECE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This treasure will drop the corresponding chest piece for your armor class. Players will have to collect it four times total for all appearances.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "这个宝藏会掉落与你护甲类型对应的胸甲。玩家总共需要收集四次才能获得所有外观。",
+		-- TODO: tw = "",
+	},
+});
+local BEHIND_A_PILE_OF_STONES_UNDERNEATH_THE_DRAGON_DESCRIPTION = createLocalizationString({
+	readable = "Behind a pile of stones underneath the dragon statue.",
+	constant = "BEHIND_A_PILE_OF_STONES_UNDERNEATH_THE_DRAGON_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Behind a pile of stones underneath the dragon statue.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在龙雕像下方的一堆石头后面。",
+		-- TODO: tw = "",
+	},
+});
+local ONLY_AVAILABLE_WHEN_WORLD_QUEST_BRIGHTBLADES_BONES_IS_DESCRIPTION = createLocalizationString({
+	readable = "Only available when world quest Brightblade's Bones (66070) is active.",
+	constant = "ONLY_AVAILABLE_WHEN_WORLD_QUEST_BRIGHTBLADES_BONES_IS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Only available when world quest |cffffffffBrightblade's Bones|r (66070) is active.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "仅在世界任务|cffffffff辉刃之骨|r (66070) 激活时可用。",
+		-- TODO: tw = "",
+	},
+});
+local STAND_ON_THE_HANDHOLD_STICKING_OUT_OF_THE_DESCRIPTION = createLocalizationString({
+	readable = "Stand on the Handhold sticking out of the waterfall and walk forward to find this treas...",
+	constant = "STAND_ON_THE_HANDHOLD_STICKING_OUT_OF_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Stand on the Handhold sticking out of the waterfall and walk forward to find this treasure (It's very hidden behind the water).",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "站在从瀑布中伸出的攀爬点上，向前走就能找到这个宝藏（它非常隐蔽，藏在水流后面）。",
+		-- TODO: tw = "",
+	},
+});
+local UNDERNEATH_THE_OBSIDIAN_CITADEL_DESCRIPTION = createLocalizationString({
+	readable = "Underneath the Obsidian Citadel.",
+	constant = "UNDERNEATH_THE_OBSIDIAN_CITADEL_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Underneath the Obsidian Citadel.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在黑曜石堡垒下方。",
+		-- TODO: tw = "",
+	},
+});
+local UNDERNEATH_THE_TAIL_OF_THE_DRAGON_STATUE_DESCRIPTION = createLocalizationString({
+	readable = "Underneath the tail of the dragon statue.",
+	constant = "UNDERNEATH_THE_TAIL_OF_THE_DRAGON_STATUE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Underneath the tail of the dragon statue.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在龙雕像的尾巴下方。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(DRAGON_ISLES, THE_WAKING_SHORES, {
 	timeline = { ADDED_10_0_2_LAUNCH },
 	groups = {
@@ -14,13 +178,13 @@ maproot(DRAGON_ISLES, THE_WAKING_SHORES, {
 			}),
 			o(379296, {	-- Broken Banding
 				coord = { 81.0, 30.4, THE_WAKING_SHORES },
-				description = "Found on the right foot of the statue.",
+				description = FOUND_ON_THE_RIGHT_FOOT_OF_THE_STATUE_DESCRIPTION,
 				groups = {
 					i(198475),	-- Broken Banding
 				},
 			}),
 			o(381071, {	-- Box of Rocks
-				description = "Can almost be anywhere in the zone, won't show up via treasure tracking.",
+				description = CAN_ALMOST_BE_ANYWHERE_IN_THE_ZONE_WONT_DESCRIPTION,
 				coords = {
 					{ 20.0, 40.0, THE_WAKING_SHORES },
 					{ 23.4, 58.5, THE_WAKING_SHORES },
@@ -63,14 +227,14 @@ maproot(DRAGON_ISLES, THE_WAKING_SHORES, {
 				groups = { i(199216) },	-- A Box of Rocks
 			}),
 			o(381065, {	-- Broken Waygate
-				description = "In a cave.",
+				description = [[~L.IN_A_CAVE_6F95A_DESCRIPTION]],
 				coord = { 34.7, 45.8, THE_WAKING_SHORES },
 				provider = { "i", 204278 },	-- Neltharion's Toolkit
 				questID = 74978,
 			}),
 			n(195939, {	-- Bubble Drifter
 				coord = { 40.6, 41.2, THE_WAKING_SHORES },
-				description = "Use nearby Fragrant Plant to attract Bubble Drifter.",
+				description = USE_NEARBY_FRAGRANT_PLANT_TO_ATTRACT_BUBBLE_DRIFTER_DESCRIPTION,
 				questID = 70599,
 				cost = { { "i", 199061, 1 } },	-- 1x A Guide to Rare Fish
 				groups = {
@@ -80,7 +244,7 @@ maproot(DRAGON_ISLES, THE_WAKING_SHORES, {
 			o(380654, {	-- Dead Man's Chestplate
 				coord = { 69.3, 46.5, THE_WAKING_SHORES },
 				questID = 70346,
-				description = "This treasure will drop the corresponding chest piece for your armor class. Players will have to collect it four times total for all appearances.",
+				description = THIS_TREASURE_WILL_DROP_THE_CORRESPONDING_CHEST_PIECE_DESCRIPTION,
 				groups = {
 					i(202191),	-- Dead Man's Breastplate
 					i(202190),	-- Dead Man's Chains
@@ -90,7 +254,7 @@ maproot(DRAGON_ISLES, THE_WAKING_SHORES, {
 			}),
 			o(380518, {	-- Dislodged Dragoneye
 				coord = { 60.5, 57.8, THE_WAKING_SHORES },
-				description = "Behind a pile of stones underneath the dragon statue.",
+				description = BEHIND_A_PILE_OF_STONES_UNDERNEATH_THE_DRAGON_DESCRIPTION,
 				groups = {
 					i(198626),	-- Dislodged Dragoneye
 				},
@@ -154,7 +318,7 @@ maproot(DRAGON_ISLES, THE_WAKING_SHORES, {
 				},
 			}),
 			o(385022, {	-- Eroded Fossil
-				description = "Only available when world quest |cffffffffBrightblade's Bones|r (66070) is active.",
+				description = ONLY_AVAILABLE_WHEN_WORLD_QUEST_BRIGHTBLADES_BONES_IS_DESCRIPTION,
 				coords = {
 					{ 26.0, 94.6, THE_WAKING_SHORES },
 					{ 21.6, 92.1, THE_WAKING_SHORES },
@@ -178,7 +342,7 @@ maproot(DRAGON_ISLES, THE_WAKING_SHORES, {
 			}),
 			o(381355, {	-- Finely Carved Wing
 				coord = { 47.2, 88.6, THE_WAKING_SHORES },
-				description = "Underneath the dragon statue.",
+				description = [[~L.UNDERNEATH_THE_DRAGON_STATUE_DESCRIPTION]],
 				groups = {
 					i(199841),	-- Finely Carved Wing
 				},
@@ -195,7 +359,7 @@ maproot(DRAGON_ISLES, THE_WAKING_SHORES, {
 				},
 			}),
 			o(375668, {	-- Misty Treasure Chest
-				description = "Stand on the Handhold sticking out of the waterfall and walk forward to find this treasure (It's very hidden behind the water).",
+				description = STAND_ON_THE_HANDHOLD_STICKING_OUT_OF_THE_DESCRIPTION,
 				coord = { 58.6, 53.1, THE_WAKING_SHORES },
 				questID = 65646,
 				groups = {
@@ -248,7 +412,7 @@ maproot(DRAGON_ISLES, THE_WAKING_SHORES, {
 			}),
 			o(380648, {	-- Odd Book
 				sourceQuests = { 70134 },	-- Memories
-				description = "Underneath the Obsidian Citadel.",
+				description = UNDERNEATH_THE_OBSIDIAN_CITADEL_DESCRIPTION,
 				coord = { 23.2, 60.5, THE_WAKING_SHORES },
 				groups = {
 					i(198661),	-- Partially Destroyed Diary
@@ -261,7 +425,7 @@ maproot(DRAGON_ISLES, THE_WAKING_SHORES, {
 				}
 			}),
 			o(382325, {	-- Onyx Gem Cluster
-				description = "Inside the cave.",
+				description = [[~L.INSIDE_THE_CAVE_DESCRIPTION]],
 				coords = {
 					{ 29.4, 52.6, THE_WAKING_SHORES },	-- Cave Entrance
 					{ 29.4, 47.0, THE_WAKING_SHORES },	-- Onyx Gem Cluster
@@ -274,7 +438,7 @@ maproot(DRAGON_ISLES, THE_WAKING_SHORES, {
 				},
 			}),
 			o(385021, {	-- Petrified Dragon Egg
-				description = "Only available when world quest |cffffffffBrightblade's Bones|r (66070) is active.",
+				description = ONLY_AVAILABLE_WHEN_WORLD_QUEST_BRIGHTBLADES_BONES_IS_DESCRIPTION,
 				coords = {
 					{ 33.4, 77.1, THE_WAKING_SHORES },
 					{ 23.0, 88.8, THE_WAKING_SHORES },
@@ -294,7 +458,7 @@ maproot(DRAGON_ISLES, THE_WAKING_SHORES, {
 			}),
 			o(380430, {	-- Tail Fragment
 				coord = { 58.2, 68.3, THE_WAKING_SHORES },
-				description = "Underneath the tail of the dragon statue.",
+				description = UNDERNEATH_THE_TAIL_OF_THE_DRAGON_STATUE_DESCRIPTION,
 				groups = {
 					i(198543),	-- Tail Fragments
 				},

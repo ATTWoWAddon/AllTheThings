@@ -5,6 +5,404 @@
 -- Tier tokens are weird in Firelands since they can directly create Tier pieces which are otherwise sold for gold... so we don't really want to put
 -- the 'cost' on the Tier items sold for gold since it would make it appear that they are sold using the Tier Token, when they are not.
 
+-- Descriptions used by this file.
+local THIS_QUEST_IS_AUTO_ACCEPTED_UPON_KILLING_A_DESCRIPTION = createLocalizationString({
+	readable = "This quest is auto accepted upon killing a Molten Lord.",
+	constant = "THIS_QUEST_IS_AUTO_ACCEPTED_UPON_KILLING_A_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This quest is auto accepted upon killing a Molten Lord.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "击杀熔火领主后会自动接取此任务。",
+		-- TODO: tw = "",
+	},
+});
+local LOCATED_INSIDE_PORTAL_TOWER_THIS_IS_A_REALLY_DESCRIPTION = createLocalizationString({
+	readable = "Located inside Portal tower. This is a really great quest to pick up on a character tha...",
+	constant = "LOCATED_INSIDE_PORTAL_TOWER_THIS_IS_A_REALLY_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Located inside Portal tower.\n\nThis is a really great quest to pick up on a character that you don't plan to ever get the legendary on. So long as you never finish this quest you have a very very convenient port to the heart of the Caverns of Time from Stormwind or Orgrimmar.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "位于传送门塔内。\n\n对于一个你并不打算获取传说武器的角色来说，这是一个非常值得接取的任务。只要你不完成这个任务，就能获得一个非常非常方便的传送门，从暴风城或奥格瑞玛直达时光之穴的中心。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_IS_A_REALLY_GREAT_QUEST_TO_PICK_DESCRIPTION = createLocalizationString({
+	readable = "This is a really great quest to pick up on a character that you don't plan to ever get...",
+	constant = "THIS_IS_A_REALLY_GREAT_QUEST_TO_PICK_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This is a really great quest to pick up on a character that you don't plan to ever get the legendary on. So long as you never finish this quest you have a very very convenient port to the heart of the Caverns of Time from Stormwind or Orgrimmar.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "对于一个你并不打算获取传说武器的角色来说，这是一个非常值得接取的任务。只要你不完成这个任务，就能获得一个非常非常方便的传送门，从暴风城或奥格瑞玛直达时光之穴的中心。",
+		-- TODO: tw = "",
+	},
+});
+local DEFEAT_VOLCANUS_AND_RECOVER_THE_BRANCH_OF_NORDRASSIL_DESCRIPTION = createLocalizationString({
+	readable = "Defeat Volcanus and recover the Branch of Nordrassil. In order to summon him, you need...",
+	constant = "DEFEAT_VOLCANUS_AND_RECOVER_THE_BRANCH_OF_NORDRASSIL_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Defeat Volcanus and recover the Branch of Nordrassil. In order to summon him, you need to open the Circle of Thorns portal. You can do this by completing the Delegation Tracker quest or by having someone else that has previously opened their own portal open the portal for you.\n\nNOTE: You will be locked out of doing the same for others should you choose to go this route.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "击败沃尔卡努斯并夺回诺达希尔的分枝。要召唤他，你需要打开荆棘之环传送门。你可以通过完成“委派追踪”任务来打开它，或者让之前开启过自己传送门的人为你打开。\n\n注意：如果你选择这条途径，你以后将无法再为其他人做同样的事。",
+		-- TODO: tw = "",
+	},
+});
+local DEFEAT_VOLCANUS_AND_RECOVER_THE_BRANCH_OF_NORDRASSIL_3487E_DESCRIPTION = createLocalizationString({
+	readable = "Defeat Volcanus and recover the Branch of Nordrassil. In order to summon him, you need...",
+	constant = "DEFEAT_VOLCANUS_AND_RECOVER_THE_BRANCH_OF_NORDRASSIL_3487E_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Defeat Volcanus and recover the Branch of Nordrassil. In order to summon him, you need to open the Circle of Thorns portal.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "击败沃尔卡努斯并夺回诺达希尔的分枝。要召唤他，你需要打开荆棘之环传送门。",
+		-- TODO: tw = "",
+	},
+});
+local COMPLETING_THIS_QUEST_MEANS_THAT_YOU_PERSONALLY_UNLOCKED_DESCRIPTION = createLocalizationString({
+	readable = "Completing this quest means that you personally unlocked the Circle of Thorns Portal an...",
+	constant = "COMPLETING_THIS_QUEST_MEANS_THAT_YOU_PERSONALLY_UNLOCKED_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Completing this quest means that you personally unlocked the Circle of Thorns Portal and can open the portal for others in the future instead of taking the lazy route and having someone else open the portal for you.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "完成此任务意味着你亲自解锁了荆棘之环传送门，将来可以替他人打开传送门，而不是贪图省事，让别人替你打开。",
+		-- TODO: tw = "",
+	},
+});
+local GATHER_ESSENCES_BY_KILLING_THE_BOSSES_AND_SYPHONING_DESCRIPTION = createLocalizationString({
+	readable = "Gather Essences by killing the bosses and syphoning the essences with your staff.",
+	constant = "GATHER_ESSENCES_BY_KILLING_THE_BOSSES_AND_SYPHONING_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Gather Essences by killing the bosses and syphoning the essences with your staff.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "通过击杀首领并用你的法杖汲取它们的精华来收集精华。",
+		-- TODO: tw = "",
+	},
+});
+local THE_HEART_SPAWNS_AFTER_KILLING_RAGNAROS_FOR_ANYONE_DESCRIPTION = createLocalizationString({
+	readable = "The heart spawns after killing Ragnaros for anyone on the quest once you have obtained...",
+	constant = "THE_HEART_SPAWNS_AFTER_KILLING_RAGNAROS_FOR_ANYONE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "The heart spawns after killing Ragnaros for anyone on the quest once you have obtained 250 smoldering essences, regardless of raid size or difficulty. Only one person can loot the heart per lockout.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "一旦你收集到250个闷燃精华，击杀拉格纳罗斯后便会生成烈焰之心，任何正在进行该任务的玩家都可以拾取，无论团队规模或难度如何。每次副本锁定只有一个人可以拾取烈焰之心。",
+		-- TODO: tw = "",
+	},
+});
+local USE_ON_TOP_OF_THE_WEB_JUST_BEFORE_DESCRIPTION = createLocalizationString({
+	readable = "Use on top of the web just before she uses Smoldering Devastation at 0 Energy. Loot the...",
+	constant = "USE_ON_TOP_OF_THE_WEB_JUST_BEFORE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Use on top of the web just before she uses Smoldering Devastation at 0 Energy. Loot the Charged Chitinous Focus afterwards.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "当她的能量为0并即将施放“阴燃毁灭”时，在蛛网上方使用。之后拾取充能几丁焦镜。",
+		-- TODO: tw = "",
+	},
+});
+local WHILE_FIGHTING_BETHTILAC_YOU_LOOT_THE_OBSIDIAN_FLECKED_DESCRIPTION = createLocalizationString({
+	readable = "While fighting Beth'tilac you loot the Obsidian-Flecked Chitin Fragments, three of whic...",
+	constant = "WHILE_FIGHTING_BETHTILAC_YOU_LOOT_THE_OBSIDIAN_FLECKED_DESCRIPTION",
+	export = true,
+	text = {
+		en = "While fighting Beth'tilac you loot the Obsidian-Flecked Chitin Fragments, three of which spawn when a Cinderweb Drone is killed. Gather them and create a Dull Chitinous Focus.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "与贝丝缇拉克战斗时，你会拾取到黑斑几丁碎片；每击杀一只烬网工虫会生成三个。收集它们并合成黯淡几丁焦镜。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_ENCOUNTER_DOES_NOT_DROP_ANY_LOOT_DIRECTLY_DESCRIPTION = createLocalizationString({
+	readable = "This encounter does not drop any loot directly, instead, the Branch of Nordrassil is sp...",
+	constant = "THIS_ENCOUNTER_DOES_NOT_DROP_ANY_LOOT_DIRECTLY_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This encounter does not drop any loot directly, instead, the Branch of Nordrassil is spawned on the ground after he is defeated.\n\nOnly available when someone in your party that has completed their Circle of Thorns Portal quest opens the portal. NOTE: You can have someone that has completed their staff AND opened THEIR OWN PORTAL during Delegation open the portal for you. HOWEVER, this means that you specifically will not be able to do the same for other players in the future.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "这场战斗不会直接掉落任何战利品，而是在他被击败后，会在地面上生成诺达希尔的分枝。\n\n只有当你的队伍中有人完成了自己的荆棘之环传送门任务并开启传送门时才能进行。注意：你可以让某个已经完成自己的法杖，并且在“委派”任务期间开启了自己传送门的人为你开启传送门。但是，这意味着你本人以后将无法再为其他玩家这样做。",
+		-- TODO: tw = "",
+	},
+});
+local YOU_ONLY_HAVE_THIS_TITLE_FOR_AS_LONG_DESCRIPTION = createLocalizationString({
+	readable = "You only have this title for as long as you are in tree form. :(",
+	constant = "YOU_ONLY_HAVE_THIS_TITLE_FOR_AS_LONG_DESCRIPTION",
+	export = true,
+	text = {
+		en = "You only have this title for as long as you are in tree form. :(",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "你只有在保持树人形态时才会拥有这个头衔。 :(",
+		-- TODO: tw = "",
+	},
+});
+local USE_JUST_BEFORE_HE_USES_CONCUSSIVE_STOMP_STOMP_DESCRIPTION = createLocalizationString({
+	readable = "Use just before he uses Concussive Stomp. (STOMP NOW!) He has to stand on it almost dir...",
+	constant = "USE_JUST_BEFORE_HE_USES_CONCUSSIVE_STOMP_STOMP_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Use just before he uses Concussive Stomp. (STOMP NOW!) He has to stand on it almost directly so make sure you're pretty close before using it. Loot the Charged Rhyolite Focus afterwards.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在他即将使用“震荡践踏”前使用。（现在就要践踏了！）他必须几乎正好站在它上面，所以使用前一定要离得很近。之后拾取充能火岩焦镜。",
+		-- TODO: tw = "",
+	},
+});
+local RHYOLITE_FRAGMENTS_WHICH_RANDOMLY_SPAWN_AROUND_THE_EDGE_DESCRIPTION = createLocalizationString({
+	readable = "Rhyolite Fragments which randomly spawn around the edge of the area after killing mobs...",
+	constant = "RHYOLITE_FRAGMENTS_WHICH_RANDOMLY_SPAWN_AROUND_THE_EDGE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Rhyolite Fragments which randomly spawn around the edge of the area after killing mobs spawned during the encounter. Gather three of them and create a Dull Rhyolite Focus.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在战斗中击杀刷新的小怪后，区域边缘会随机生成火岩碎片。集齐三个碎片，合成黯淡火岩焦镜。",
+		-- TODO: tw = "",
+	},
+});
+local USE_WHEN_SHE_IS_ON_THE_GROUND_AND_DESCRIPTION = createLocalizationString({
+	readable = "Use when she is on the ground and close to full resources during Burnout. Loot the Char...",
+	constant = "USE_WHEN_SHE_IS_ON_THE_GROUND_AND_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Use when she is on the ground and close to full resources during Burnout. Loot the Charged Pyreshell Focus afterwards.\n\nIf she stays grounded and you need more fragments or need to charge your focus, you can fly out of the instance to reset, no more Eggs will spawn at this time.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "当她处于“燃尽”阶段、落在地面且能量接近全满时使用。之后拾取充能赤壳焦镜。\n\n如果她一直留在地面，而你需要更多碎片或需要为焦镜充能，可以飞出副本以重置战斗；此时不会再有更多的蛋生成。",
+		-- TODO: tw = "",
+	},
+});
+local A_PYRESHELL_FRAGMENT_SPAWNS_WHENEVER_A_MOLTEN_EGG_DESCRIPTION = createLocalizationString({
+	readable = "A Pyreshell Fragment spawns whenever a Molten Egg hatches during the encounter. Gather...",
+	constant = "A_PYRESHELL_FRAGMENT_SPAWNS_WHENEVER_A_MOLTEN_EGG_DESCRIPTION",
+	export = true,
+	text = {
+		en = "A Pyreshell Fragment spawns whenever a Molten Egg hatches during the encounter. Gather three and create a Dull Pyreshell Focus.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "战斗期间，每当一枚熔火之卵孵化，都会生成一个赤壳碎片。集齐三个并合成黯淡赤壳焦镜。",
+		-- TODO: tw = "",
+	},
+});
+local USE_JUST_BEFORE_HE_USES_HURL_SPEAR_THE_DESCRIPTION = createLocalizationString({
+	readable = "Use just before he uses Hurl Spear. The spear has to hit the focus so make sure you're...",
+	constant = "USE_JUST_BEFORE_HE_USES_HURL_SPEAR_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Use just before he uses Hurl Spear. The spear has to hit the focus so make sure you're close. Once the fire has died down loot the Charged Emberstone Focus.\n\nNOTE: This requires at least two targets:\nA mage can use the Frost Elemental.\nA shaman can summon the Earth Elemental.\nA Warlock can use its pet.\nA Priest or Druid needs a friend. :(",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在他使用“掷矛”之前使用。长矛必须击中焦镜，所以务必靠近。等火焰熄灭后，拾取充能烬石焦镜。\n\n注意：这至少需要两个目标：\n法师可以使用冰霜元素。\n萨满祭司可以召唤大地元素。\n术士可以使用自己的宠物。\n牧师或德鲁伊则需要一位朋友帮忙。 :(",
+		-- TODO: tw = "",
+	},
+});
+local AN_EMBERSTONE_FRAGMENT_SPAWNS_WHENEVER_A_CRYSTAL_PRISON_DESCRIPTION = createLocalizationString({
+	readable = "An Emberstone Fragment spawns whenever a Crystal Prison Trap is destroyed. Gather three...",
+	constant = "AN_EMBERSTONE_FRAGMENT_SPAWNS_WHENEVER_A_CRYSTAL_PRISON_DESCRIPTION",
+	export = true,
+	text = {
+		en = "An Emberstone Fragment spawns whenever a Crystal Prison Trap is destroyed. Gather three of them and create a Dull Emberstone Focus.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "每当一个水晶牢笼陷阱被摧毁，就会生成一个烬石碎片。集齐三个并合成黯淡烬石焦镜。",
+		-- TODO: tw = "",
+	},
+});
+local IF_YOU_AIM_TO_DO_THIS_ACHIEVEMENT_DO_DESCRIPTION = createLocalizationString({
+	readable = "If you aim to do this achievement, do not move past the Circle of Thorns Portal unprepa...",
+	constant = "IF_YOU_AIM_TO_DO_THIS_ACHIEVEMENT_DO_DESCRIPTION",
+	export = true,
+	text = {
+		en = "If you aim to do this achievement, do not move past the Circle of Thorns Portal unprepared! The objective is to reach and interact with the two orbs of flame on each side of the Druids of Flame without getting hit by the AoE effect. You avoid getting hit by not standing on it's way, you have to duck beneath it with /kneel or any other emotes lowering your height. Any shrinking effects from toys does not counts. If the orbs disappear you have failed and need to reset the instance.\n\nAlthough some classes might be able to solo it, being two is easier.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "如果你打算完成这个成就，不要在毫无准备的情况下越过荆棘之环传送门！目标是抵达并交互火焰德鲁伊两侧的两个火焰宝珠，同时不被范围效果命中。避免被命中的方法是不要站在它的行进路线上，你必须用 /kneel 或其他能降低身高的表情动作蹲下躲避。玩具提供的任何缩小效果都不算数。如果宝珠消失，你就失败了，需要重置副本。\n\n虽然某些职业或许能够单刷，但两人完成会更容易。",
+		-- TODO: tw = "",
+	},
+});
+local DROPS_COMMONLY_FROM_FIRELANDS_BOSSES_DESCRIPTION = createLocalizationString({
+	readable = "Drops commonly from Firelands bosses.",
+	constant = "DROPS_COMMONLY_FROM_FIRELANDS_BOSSES_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Drops commonly from Firelands bosses.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "火焰之地的首领经常掉落。",
+		-- TODO: tw = "",
+	},
+});
+local BRING_THIS_VENDOR_CRYSTALLIZED_FIRESTONES_FROM_THE_BOSSES_DESCRIPTION = createLocalizationString({
+	readable = "Bring this vendor Crystallized Firestones from the bosses and the BoE and she'll upgrad...",
+	constant = "BRING_THIS_VENDOR_CRYSTALLIZED_FIRESTONES_FROM_THE_BOSSES_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Bring this vendor Crystallized Firestones from the bosses and the BoE and she'll upgrade it to the Heroic version.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "把从首领处获得的结晶火焰石和装绑物品交给这名商人，她就会把它升级为英雄版本。",
+		-- TODO: tw = "",
+	},
+});
+local YOU_CAN_USE_THIS_ITEM_TO_UPGRADE_CERTAIN_DESCRIPTION = createLocalizationString({
+	readable = "You can use this item to upgrade certain normal mode BoE items to Heroic BoP versions.",
+	constant = "YOU_CAN_USE_THIS_ITEM_TO_UPGRADE_CERTAIN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "You can use this item to upgrade certain normal mode BoE items to Heroic BoP versions.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "你可以使用此物品将某些普通模式的装绑物品升级为英雄模式的拾取后绑定版本。",
+		-- TODO: tw = "",
+	},
+});
+
 local HELM_CONQ = i(71675, {	-- Helm of the Fiery Conqueror
 	sym = {{"select","itemID",
 		71282,	-- Balespider's Hood
@@ -92,26 +490,26 @@ root(ROOTS.Instances, expansion(EXPANSION.CATA, {
 				lvl = 85,
 				groups = {
 					a(q(29453, {	-- Your Time Has Come [A]
-						description = "This quest is auto accepted upon killing a Molten Lord.",
+						description = THIS_QUEST_IS_AUTO_ACCEPTED_UPON_KILLING_A_DESCRIPTION,
 						qg = 53115,	-- Molten Lord
 						maps = { STORMWIND_CITY },
 						isBreadcrumb = true,	-- for A Legendary Engagement
 					})),
 					h(q(29452, {	-- Your Time Has Come [H]
-						description = "This quest is auto accepted upon killing a Molten Lord.",
+						description = THIS_QUEST_IS_AUTO_ACCEPTED_UPON_KILLING_A_DESCRIPTION,
 						qg = 53115,	-- Molten Lord
 						maps = { ORGRIMMAR },
 						isBreadcrumb = true,	-- for A Legendary Engagement
 					})),
 					a(q(29132, {	-- A Legendary Engagement [A]
-						description = "Located inside Portal tower.\n\nThis is a really great quest to pick up on a character that you don't plan to ever get the legendary on. So long as you never finish this quest you have a very very convenient port to the heart of the Caverns of Time from Stormwind or Orgrimmar.",
+						description = LOCATED_INSIDE_PORTAL_TOWER_THIS_IS_A_REALLY_DESCRIPTION,
 						sourceQuest = 29453,	-- Your Time Has Come [A]
 						qg = 52408,	-- Coridormi
 						coord = { 47.2, 91.2, STORMWIND_CITY },
 						maps = { CAVERNS_OF_TIME },
 					})),
 					h(q(29129, {	-- A Legendary Engagement [H]
-						description = "This is a really great quest to pick up on a character that you don't plan to ever get the legendary on. So long as you never finish this quest you have a very very convenient port to the heart of the Caverns of Time from Stormwind or Orgrimmar.",
+						description = THIS_IS_A_REALLY_GREAT_QUEST_TO_PICK_DESCRIPTION,
 						sourceQuest = 29452,	-- Your Time Has Come [H]
 						qg = 52382,	-- Ziradormi
 						coord = { 48.8, 70.1, ORGRIMMAR },
@@ -170,13 +568,12 @@ root(ROOTS.Instances, expansion(EXPANSION.CATA, {
 						maps = { 370, MOUNT_HYJAL },	-- The Nexus (Scenario Map)
 					}),
 					q(29234, {	-- Delegation
-						description =
 							-- #IF ANYCLASSIC
-							"Defeat Volcanus and recover the Branch of Nordrassil. In order to summon him, you need to open the Circle of Thorns portal. You can do this by completing the Delegation Tracker quest or by having someone else that has previously opened their own portal open the portal for you.\n\nNOTE: You will be locked out of doing the same for others should you choose to go this route.",
+							description = DEFEAT_VOLCANUS_AND_RECOVER_THE_BRANCH_OF_NORDRASSIL_DESCRIPTION,
 							-- #ELSE
 							-- In Retail it is required to complete and open the Portal yourself (or someone else also on Delegation who gathers the components themselves)
 							-- but that is a very niche scenario that likely no one would actually perform on purpose so doesn't merit being in the description
-							"Defeat Volcanus and recover the Branch of Nordrassil. In order to summon him, you need to open the Circle of Thorns portal.",
+							description = DEFEAT_VOLCANUS_AND_RECOVER_THE_BRANCH_OF_NORDRASSIL_3487E_DESCRIPTION,
 							-- #ENDIF
 						sourceQuests = {
 							29225,	-- Actionable Intelligence
@@ -199,7 +596,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CATA, {
 						questID = 29432,	-- Delegation Tracker HQT
 						lockCriteria = { 1, "questID", 29234 },	-- Delegation
 						-- #IF ANYCLASSIC
-						description = "Completing this quest means that you personally unlocked the Circle of Thorns Portal and can open the portal for others in the future instead of taking the lazy route and having someone else open the portal for you.",
+						description = COMPLETING_THIS_QUEST_MEANS_THAT_YOU_PERSONALLY_UNLOCKED_DESCRIPTION,
 						-- #ENDIF
 						cost = {
 							{ "i", 71017, 1 },	-- Charged Chitinous Focus
@@ -278,7 +675,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CATA, {
 						groups = {
 							objective(1, {	-- 0/250 Smouldering Essences Collected
 								provider = { "i", 71085 },	-- Runestaff of Nordrassil
-								description = "Gather Essences by killing the bosses and syphoning the essences with your staff.",
+								description = GATHER_ESSENCES_BY_KILLING_THE_BOSSES_AND_SYPHONING_DESCRIPTION,
 								crs = {
 									53691,	-- Shannox
 									52498,	-- Beth'tilac <The Red Widow>
@@ -293,7 +690,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CATA, {
 									{ "i", 69848 },	-- Heart of Flame
 									{ "n", 54293 },	-- Heart of Ragnaros
 								},
-								description = "The heart spawns after killing Ragnaros for anyone on the quest once you have obtained 250 smoldering essences, regardless of raid size or difficulty. Only one person can loot the heart per lockout.",
+								description = THE_HEART_SPAWNS_AFTER_KILLING_RAGNAROS_FOR_ANYONE_DESCRIPTION,
 							}),
 						},
 					},
@@ -479,11 +876,11 @@ root(ROOTS.Instances, expansion(EXPANSION.CATA, {
 							cost = { { "i", 70998, 1 } },	-- Dull Chitinous Focus
 						}),
 						i(70998, {	-- Dull Chitinous Focus
-							description = "Use on top of the web just before she uses Smoldering Devastation at 0 Energy. Loot the Charged Chitinous Focus afterwards.",
+							description = USE_ON_TOP_OF_THE_WEB_JUST_BEFORE_DESCRIPTION,
 							cost = { { "i", 70999, 3 } },	-- Obsidian-Flecked Chitin Fragment
 						}),
 						i(70999, {	-- Obsidian-Flecked Chitin Fragment
-							description = "While fighting Beth'tilac you loot the Obsidian-Flecked Chitin Fragments, three of which spawn when a Cinderweb Drone is killed. Gather them and create a Dull Chitinous Focus.",
+							description = WHILE_FIGHTING_BETHTILAC_YOU_LOOT_THE_OBSIDIAN_FLECKED_DESCRIPTION,
 							provider = { "o", 209037 },	-- Obsidian-Flecked Chitin
 							cr = 52581,	-- Cinderweb Drone
 						}),
@@ -491,10 +888,10 @@ root(ROOTS.Instances, expansion(EXPANSION.CATA, {
 				}),
 				n(53833, {	-- Volcanus <Firelord>
 					sourceQuest = 29432,	-- Circle of Thorns Portal (Delegation Tracker HQT)
-					description = "This encounter does not drop any loot directly, instead, the Branch of Nordrassil is spawned on the ground after he is defeated.\n\nOnly available when someone in your party that has completed their Circle of Thorns Portal quest opens the portal. NOTE: You can have someone that has completed their staff AND opened THEIR OWN PORTAL during Delegation open the portal for you. HOWEVER, this means that you specifically will not be able to do the same for other players in the future.",
+					description = THIS_ENCOUNTER_DOES_NOT_DROP_ANY_LOOT_DIRECTLY_DESCRIPTION,
 					groups = {
 						title(146, {	-- <Name>, Blessed Defender of Nordrassil
-							description = "You only have this title for as long as you are in tree form. :(",
+							description = YOU_ONLY_HAVE_THIS_TITLE_FOR_AS_LONG_DESCRIPTION,
 							collectible = false,
 						}),
 						i(69646, {	-- Branch of Nordrassil
@@ -513,11 +910,11 @@ root(ROOTS.Instances, expansion(EXPANSION.CATA, {
 							cost = { { "i", 70996, 1 } },	-- Dull Rhyolite Focus
 						}),
 						i(70996, {	-- Dull Rhyolite Focus
-							description = "Use just before he uses Concussive Stomp. (STOMP NOW!) He has to stand on it almost directly so make sure you're pretty close before using it. Loot the Charged Rhyolite Focus afterwards.",
+							description = USE_JUST_BEFORE_HE_USES_CONCUSSIVE_STOMP_STOMP_DESCRIPTION,
 							cost = { { "i", 70997, 3 } },	-- Rhyolite Fragment
 						}),
 						i(70997, {	-- Rhyolite Fragment
-							description = "Rhyolite Fragments which randomly spawn around the edge of the area after killing mobs spawned during the encounter. Gather three of them and create a Dull Rhyolite Focus.",
+							description = RHYOLITE_FRAGMENTS_WHICH_RANDOMLY_SPAWN_AROUND_THE_EDGE_DESCRIPTION,
 							provider = { "o", 209033 },	-- Rhyolite Fragment
 						}),
 					},
@@ -539,11 +936,11 @@ root(ROOTS.Instances, expansion(EXPANSION.CATA, {
 							cost = { { "i", 70995, 1 } },	-- Dull Pyreshell Focus
 						}),
 						i(70995, {	-- Dull Pyreshell Focus
-							description = "Use when she is on the ground and close to full resources during Burnout. Loot the Charged Pyreshell Focus afterwards.\n\nIf she stays grounded and you need more fragments or need to charge your focus, you can fly out of the instance to reset, no more Eggs will spawn at this time.",
+							description = USE_WHEN_SHE_IS_ON_THE_GROUND_AND_DESCRIPTION,
 							cost = { { "i", 70994, 3 } },	-- Pyreshell Fragment
 						}),
 						i(70994, {	-- Pyreshell Fragment
-							description = "A Pyreshell Fragment spawns whenever a Molten Egg hatches during the encounter. Gather three and create a Dull Pyreshell Focus.",
+							description = A_PYRESHELL_FRAGMENT_SPAWNS_WHENEVER_A_MOLTEN_EGG_DESCRIPTION,
 							provider = { "o", 209036 },	-- Pyreshell Fragment
 						}),
 					},
@@ -569,11 +966,11 @@ root(ROOTS.Instances, expansion(EXPANSION.CATA, {
 							cost = { { "i", 71001, 1 } },	-- Dull Emberstone Focus
 						}),
 						i(71001, {	-- Dull Emberstone Focus
-							description = "Use just before he uses Hurl Spear. The spear has to hit the focus so make sure you're close. Once the fire has died down loot the Charged Emberstone Focus.\n\nNOTE: This requires at least two targets:\nA mage can use the Frost Elemental.\nA shaman can summon the Earth Elemental.\nA Warlock can use its pet.\nA Priest or Druid needs a friend. :(",
+							description = USE_JUST_BEFORE_HE_USES_HURL_SPEAR_THE_DESCRIPTION,
 							cost = { { "i", 71000, 3 } },	-- Emberstone Fragment
 						}),
 						i(71000, {	-- Emberstone Fragment
-							description = "An Emberstone Fragment spawns whenever a Crystal Prison Trap is destroyed. Gather three of them and create a Dull Emberstone Focus.",
+							description = AN_EMBERSTONE_FRAGMENT_SPAWNS_WHENEVER_A_CRYSTAL_PRISON_DESCRIPTION,
 							provider = { "o", 209035 },	-- Emberstone Fragment
 						}),
 					},
@@ -591,7 +988,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CATA, {
 					creatureID = 52571,
 					groups = {
 						ach(5799, {	-- Only the Penitent...
-							description = "If you aim to do this achievement, do not move past the Circle of Thorns Portal unprepared! The objective is to reach and interact with the two orbs of flame on each side of the Druids of Flame without getting hit by the AoE effect. You avoid getting hit by not standing on it's way, you have to duck beneath it with /kneel or any other emotes lowering your height. Any shrinking effects from toys does not counts. If the orbs disappear you have failed and need to reset the instance.\n\nAlthough some classes might be able to solo it, being two is easier.",
+							description = IF_YOU_AIM_TO_DO_THIS_ACHIEVEMENT_DO_DESCRIPTION,
 						}),
 						i(152978, {	-- Infernal Pyreclaw (PET!)
 							timeline = { ADDED_7_3_0 },
@@ -640,7 +1037,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CATA, {
 							i(71775),	-- Smoldering Censer of Purity
 							i(71780),	-- Zoid's Firelit Greatsword
 							ig(69237, {	-- Living Ember
-								description = "Drops commonly from Firelands bosses.",
+								description = DROPS_COMMONLY_FROM_FIRELANDS_BOSSES_DESCRIPTION,
 							}),
 						},
 					}),
@@ -790,7 +1187,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CATA, {
 				groups = {
 					n(VENDORS, {
 						n(54402, {	-- Lurah Wrathvine
-							description = "Bring this vendor Crystallized Firestones from the bosses and the BoE and she'll upgrade it to the Heroic version.",
+							description = BRING_THIS_VENDOR_CRYSTALLIZED_FIRESTONES_FROM_THE_BOSSES_DESCRIPTION,
 							groups = {
 								i(69113, {	-- Apparatus of Khaz'goroth
 									cost = {
@@ -959,7 +1356,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CATA, {
 							i(71781),	-- Zoid's Firelit Greatsword
 							ig(69237),	-- Living Ember
 							i(71617, {	-- Crystallized Firestone
-								description = "You can use this item to upgrade certain normal mode BoE items to Heroic BoP versions.",
+								description = YOU_CAN_USE_THIS_ITEM_TO_UPGRADE_CERTAIN_DESCRIPTION,
 							}),
 						},
 					}),

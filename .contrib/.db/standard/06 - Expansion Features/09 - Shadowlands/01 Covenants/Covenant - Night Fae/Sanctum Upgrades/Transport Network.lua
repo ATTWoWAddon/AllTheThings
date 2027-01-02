@@ -2,6 +2,26 @@
 --      E X P A N S I O N   F E A T U R E S    M O D U L E       --
 -------------------------------------------------------------------
 
+-- Descriptions used by this file.
+local SPEAK_TO_MIXY_MAK_TO_MIX_A_DRINK_DESCRIPTION = createLocalizationString({
+	readable = "Speak to Mixy Mak to mix a drink using this for you to relax.",
+	constant = "SPEAK_TO_MIXY_MAK_TO_MIX_A_DRINK_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Speak to Mixy Mak to mix a drink using this for you to relax.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "与米克西·马克交谈，用这个为你调一杯饮品放松一下。",
+		-- TODO: tw = "",
+	},
+});
+
 root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect = "SL_COV_NFA" }, {
 	n(NIGHT_FAE, {
 		n(SANCTUM_UPGRADES, {
@@ -169,7 +189,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 								q(62453, {	-- Into the Unknown (4)
 									groups = {
 										i(183961, {	-- Gorm "Juice" (QI!)
-											description = "Speak to Mixy Mak to mix a drink using this for you to relax."
+											description = SPEAK_TO_MIXY_MAK_TO_MIX_A_DRINK_DESCRIPTION
 										}),
 									},
 								}),

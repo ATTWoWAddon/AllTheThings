@@ -99,8 +99,7 @@ maproot(KALIMDOR, SILITHUS, {
 				lvl = 40,
 				groups = {
 					i(20645, {	-- Nature's Whisper
-						description =
-							"This is a reward that is mailed to you in about a day after completing the quest A Terrible Purpose. Keep this for your Nature Resist set.",
+						description = [[~L.THIS_IS_A_REWARD_THAT_IS_MAILED_TO_DESCRIPTION]],
 					}),
 				},
 			})),
@@ -1640,8 +1639,7 @@ maproot(KALIMDOR, SILITHUS, {
 		}),
 		n(RARES, {
 			o(180456, {	-- Lesser Wind Stone
-				description =
-					"Summons one of 4 Abyssal Templars. The ritual requires a Twilight Trappings set. To guarantee that a specific Templar is summoned, a Crest of Beckoning can be used.",
+				description = [[~L.SUMMONS_ONE_OF_ABYSSAL_TEMPLARS_THE_RITUAL_REQUIRES_DESCRIPTION]],
 				cost = {
 					{ "i", 20408, 1 },	-- Twilight Cultist Cowl
 					{ "i", 20406, 1 },	-- Twilight Cultist Mantle
@@ -1699,8 +1697,7 @@ maproot(KALIMDOR, SILITHUS, {
 				},
 			}),
 			o(180461, {	-- Wind Stone
-				description =
-					"Summons one of 4 Abyssal Dukes. The ritual requires a Twilight Trappings set and a medallion of station. To guarantee that a specific Duke is summoned, a Signet of Beckoning can be used.",
+				description = [[~L.SUMMONS_ONE_OF_ABYSSAL_DUKES_THE_RITUAL_REQUIRES_DESCRIPTION]],
 				cost = {
 					{ "i", 20422, 1 },	-- Twilight Cultist Medallion of Station
 					{ "i", 20408, 1 },	-- Twilight Cultist Cowl
@@ -1757,8 +1754,7 @@ maproot(KALIMDOR, SILITHUS, {
 				},
 			}),
 			applyclassicphase(PHASE_THREE_SILITHUS_EXPEDITION_QUESTS, o(180466, {	-- Greater Wind Stone
-				description =
-					"Summons one of 4 Abyssal High Council bosses. The ritual requires a Twilight Trappings set, a medallion of station, and a ring of lordship. To guarantee that a specific High Council is summoned, a Scepter of Beckoning can be used.",
+				description = [[~L.SUMMONS_ONE_OF_ABYSSAL_HIGH_COUNCIL_BOSSES_THE_DESCRIPTION]],
 				cost = {
 					{ "i", 20451, 1 },	-- Twilight Cultist Ring of Lordship
 					{ "i", 20422, 1 },	-- Twilight Cultist Medallion of Station
@@ -1898,7 +1894,7 @@ maproot(KALIMDOR, SILITHUS, {
 			}),
 		}),
 		n(REWARDS, {
-			description = "These are rewarded from multiple quests in the zone. Refer to the individual item tooltips for more information.",
+			description = [[~L.THESE_ARE_REWARDED_FROM_MULTIPLE_QUESTS_IN_THE_DESCRIPTION]],
 			groups = {
 				applyclassicphase(PHASE_FIVE_SILITHUS_FIELD_DUTY_QUESTS, i(20808, {	-- Combat Assignment
 					groups = {
@@ -2007,7 +2003,7 @@ maproot(KALIMDOR, SILITHUS, {
 					},
 				})),
 				applyclassicphase(PHASE_THREE_SILITHUS_EXPEDITION_QUESTS, i(20469, {	-- Decoded True Believer Clippings
-					description = "This will arrive in your mailbox approximately 12-24 hours if either of the quests are turned in.",
+					description = [[~L.THIS_WILL_ARRIVE_IN_YOUR_MAILBOX_APPROXIMATELY_HOURS_DESCRIPTION]],
 					sourceQuests = {
 						8324,	-- Still Believing
 						8323,	-- True Believers

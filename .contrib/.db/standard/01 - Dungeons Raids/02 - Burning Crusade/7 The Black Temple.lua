@@ -2,6 +2,44 @@
 --   D U N G E O N S  &  R A I D S  M O D U L E    --
 -----------------------------------------------------
 
+-- Descriptions used by this file.
+local ONCE_YOU_HAVE_BOTH_SIMPLY_EQUIP_THEM_FOR_DESCRIPTION = createLocalizationString({
+	readable = "Once you have both, simply equip them for this achievement.",
+	constant = "ONCE_YOU_HAVE_BOTH_SIMPLY_EQUIP_THEM_FOR_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Once you have both, simply equip them for this achievement.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "集齐两件后，只需装备它们即可获得此成就。",
+		-- TODO: tw = "",
+	},
+});
+local FOLLOWING_PATCH_BLIZZARD_SEEMS_TO_HAVE_CHANGED_SOMETHING_DESCRIPTION = createLocalizationString({
+	readable = "Following patch 11.1.7, Blizzard seems to have changed something such that this can no...",
+	constant = "FOLLOWING_PATCH_BLIZZARD_SEEMS_TO_HAVE_CHANGED_SOMETHING_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Following patch 11.1.7, Blizzard seems to have changed something such that this can no longer be collected, though it continues to function properly for the related Achievement",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在11.1.7补丁之后，暴雪似乎做出了某些改动，导致该物品已无法再被收集，不过它对于相关成就仍能正常生效",
+		-- TODO: tw = "",
+	},
+});
+
 root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_THREE, {
 	inst(751, {	-- The Black Temple
 		lore = "When Illidan the Betrayer fled to Outland after the Third War, he ousted the Temple's ruler - the pit lord Magtheridon - and claimed his throne as the lord of the blasted world. Following his defeat at the hands of Arthas Menethil, Illidan returned to the Black Temple where he resides to this day. Neither his activities nor mental state are known at this time. While Malfurion has stated that Illidan has become mad and delusional, believing that he killed Arthas and accomplished the mission Kil'jaeden had sent him on.\n\nDespite the bitter retribution of his enemies, Illidan has begun to tighten his grip on Outland from within the profaned sanctum, where he awaits any and all who would challenge his rule.",
@@ -434,7 +472,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_THREE
 									{ "i", 32837 },	-- Warglaive of Azzinoth (LEGENDARY! MH)
 									{ "i", 32838 },	-- Warglaive of Azzinoth (LEGENDARY! OH)
 								},
-								description = "Once you have both, simply equip them for this achievement.",
+								description = ONCE_YOU_HAVE_BOTH_SIMPLY_EQUIP_THEM_FOR_DESCRIPTION,
 								classes = { DEATHKNIGHT, DEMONHUNTER, MONK, ROGUE, WARRIOR },
 							})),
 							i(122196, {	-- Music Roll: The Burning Legion
@@ -442,13 +480,13 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_THREE
 							}),
 							applyclassicphase(TBC_PHASE_THREE_GLAIVEPRIO, i(32837, {	-- Warglaive of Azzinoth (LEGENDARY! MH)
 								-- #if AFTER 11.1.7
-								description = "Following patch 11.1.7, Blizzard seems to have changed something such that this can no longer be collected, though it continues to function properly for the related Achievement",
+								description = FOLLOWING_PATCH_BLIZZARD_SEEMS_TO_HAVE_CHANGED_SOMETHING_DESCRIPTION,
 								collectible=false,
 								-- #endif
 							})),
 							applyclassicphase(TBC_PHASE_THREE_GLAIVEPRIO, i(32838, {	-- Warglaive of Azzinoth (LEGENDARY! OH)
 								-- #if AFTER 11.1.7
-								description = "Following patch 11.1.7, Blizzard seems to have changed something such that this can no longer be collected, though it continues to function properly for the related Achievement",
+								description = FOLLOWING_PATCH_BLIZZARD_SEEMS_TO_HAVE_CHANGED_SOMETHING_DESCRIPTION,
 								collectible=false,
 								-- #endif
 							})),

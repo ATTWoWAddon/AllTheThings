@@ -2,6 +2,386 @@
 --      E X P A N S I O N   F E A T U R E S    M O D U L E       --
 -------------------------------------------------------------------
 
+-- Descriptions used by this file.
+local THE_TILLERS_ARE_A_GROUP_OF_PANDAREN_FARMERS_DESCRIPTION = createLocalizationString({
+	readable = "The Tillers are a group of pandaren farmers who harvest and produce crops to feed their...",
+	constant = "THE_TILLERS_ARE_A_GROUP_OF_PANDAREN_FARMERS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "The Tillers are a group of pandaren farmers who harvest and produce crops to feed their people. They were seemingly founded by a man only referred to as \"the Tiller\".",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "阡陌客是一群熊猫人农夫，他们种植和收获作物来养活自己的族人。这个组织似乎是由一个只被称为“农夫”的人创立的。",
+		-- TODO: tw = "",
+	},
+});
+local EACH_TREE_IS_A_ONE_TIME_USE_VANITY_DESCRIPTION = createLocalizationString({
+	readable = "Each tree is a one-time use vanity item that lasts three minutes.",
+	constant = "EACH_TREE_IS_A_ONE_TIME_USE_VANITY_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Each tree is a one-time use vanity item that lasts three minutes.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "每棵树都是一次性使用的装饰物品，持续三分钟。",
+		-- TODO: tw = "",
+	},
+});
+local ENIGMA_SEEDS_WILL_RESULT_IN_A_FOOLS_CAP_DESCRIPTION = createLocalizationString({
+	readable = "Enigma Seeds will result in a Fool's Cap, Green Tea Leaf, Rain Poppy, Silkweed, Snow Li...",
+	constant = "ENIGMA_SEEDS_WILL_RESULT_IN_A_FOOLS_CAP_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Enigma Seeds will result in a Fool's Cap, Green Tea Leaf, Rain Poppy, Silkweed, Snow Lily or a Golden Lotus being grown in the plot. As with herbing, Golden Lotus will result in only 1 received, while the rest 2-4 will be received. Unlike gathering them in the wild, however, Golden Lotuses harvested from an Enigma Seed will not give the [Luck of the Lotus] buff.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "神秘种子会在田地里种出愚人菇、绿茶叶、雨粟花、柔丝草、雪百合或黄金莲。与采集草药一样，黄金莲只会获得 1 个，其余草药则会获得 2-4 个。不过，与野外采集不同，从神秘种子收获的黄金莲不会给予[莲花好运]增益效果。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_SEED_IS_ACQUIRED_BY_HARVESTING_CROPS_AT_DESCRIPTION = createLocalizationString({
+	readable = "This seed is acquired by harvesting crops at Sunsong Ranch, albeit very rarely.",
+	constant = "THIS_SEED_IS_ACQUIRED_BY_HARVESTING_CROPS_AT_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This seed is acquired by harvesting crops at Sunsong Ranch, albeit very rarely.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "这种种子通过收获日歌农场的作物获得，但概率非常低。",
+		-- TODO: tw = "",
+	},
+});
+local CAN_ONLY_BE_HARVESTED_ALONG_WITH_NORMAL_CROPS_DESCRIPTION = createLocalizationString({
+	readable = "Can only be harvested along with normal crops or Portal Shard crops.",
+	constant = "CAN_ONLY_BE_HARVESTED_ALONG_WITH_NORMAL_CROPS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Can only be harvested along with normal crops or Portal Shard crops.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "只能与普通作物或传送门碎片作物一起收获时获得。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_IS_THE_WITHOUT_A_DOUBT_THE_MOST_DESCRIPTION = createLocalizationString({
+	readable = "This is the without a doubt the most efficient way to farm motes as a solo player every...",
+	constant = "THIS_IS_THE_WITHOUT_A_DOUBT_THE_MOST_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This is the without a doubt the most efficient way to farm motes as a solo player every day. The rest of the seeds are trash in comparison.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "毫无疑问，这是独行玩家每天刷取微粒最有效率的方式。相比之下，其他种子都是垃圾。",
+		-- TODO: tw = "",
+	},
+});
+local ONCE_YOU_HIT_BEST_FRIEND_WITH_SHO_YOU_DESCRIPTION = createLocalizationString({
+	readable = "Once you hit Best Friend with Sho you receive this in the mail.",
+	constant = "ONCE_YOU_HIT_BEST_FRIEND_WITH_SHO_YOU_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Once you hit Best Friend with Sho you receive this in the mail.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "当你与阿烁成为挚友后，就会通过邮件收到此物。",
+		-- TODO: tw = "",
+	},
+});
+local ONCE_YOU_HIT_BEST_FRIEND_WITH_OLD_HILLPAW_DESCRIPTION = createLocalizationString({
+	readable = "Once you hit Best Friend with Old Hillpaw you receive this in the mail.",
+	constant = "ONCE_YOU_HIT_BEST_FRIEND_WITH_OLD_HILLPAW_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Once you hit Best Friend with Old Hillpaw you receive this in the mail.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "当你与老农山掌成为挚友后，就会通过邮件收到此物。",
+		-- TODO: tw = "",
+	},
+});
+local YOU_NEVER_HAVE_TO_LOOT_A_VINTAGE_BUG_DESCRIPTION = createLocalizationString({
+	readable = "You never have to loot a Vintage Bug Sprayer ever again!",
+	constant = "YOU_NEVER_HAVE_TO_LOOT_A_VINTAGE_BUG_DESCRIPTION",
+	export = true,
+	text = {
+		en = "You never have to loot a Vintage Bug Sprayer ever again!",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "你再也不用拾取老式杀虫喷雾了！",
+		-- TODO: tw = "",
+	},
+});
+local ALSO_REQUIRES_REPUTATION_LEVEL_OF_BEST_FRIENDS_WITH_DESCRIPTION = createLocalizationString({
+	readable = "Also requires reputation level of \"Best Friends\" with whomever you want assisting you o...",
+	constant = "ALSO_REQUIRES_REPUTATION_LEVEL_OF_BEST_FRIENDS_WITH_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Also requires reputation level of \"Best Friends\" with whomever you want assisting you on the farm.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "还要求你希望来农场帮忙的每个人都达到“挚友”声望等级。",
+		-- TODO: tw = "",
+	},
+});
+local ONLY_AVAILABLE_ON_DAYS_THAT_BARNABY_FLETCHER_IS_DESCRIPTION = createLocalizationString({
+	readable = "Only available on days that Barnaby Fletcher is visiting the Market.",
+	constant = "ONLY_AVAILABLE_ON_DAYS_THAT_BARNABY_FLETCHER_IS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Only available on days that Barnaby Fletcher is visiting the Market.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "仅在巴纳比·弗莱彻来访集市的日子可用。",
+		-- TODO: tw = "",
+	},
+});
+local MUST_HAVE_ALL_TILLERS_VOTES_COLLECTED_TO_START_DESCRIPTION = createLocalizationString({
+	readable = "Must have all Tillers votes collected to start this quest.",
+	constant = "MUST_HAVE_ALL_TILLERS_VOTES_COLLECTED_TO_START_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Must have all Tillers votes collected to start this quest.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "必须集齐所有阡陌客的选票才能开始此任务。",
+		-- TODO: tw = "",
+	},
+});
+local MUST_ALSO_HAVE_A_FULLY_UNLOCKED_FARM_DESCRIPTION = createLocalizationString({
+	readable = "Must also have a fully unlocked farm.",
+	constant = "MUST_ALSO_HAVE_A_FULLY_UNLOCKED_FARM_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Must also have a fully unlocked farm.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "还必须拥有完全解锁的农场。",
+		-- TODO: tw = "",
+	},
+});
+local CONTAINS_A_NUMBER_OF_PANDARIAN_RARE_QUALITY_GEMS_DESCRIPTION = createLocalizationString({
+	readable = "Contains a number of Pandarian rare quality Gems.",
+	constant = "CONTAINS_A_NUMBER_OF_PANDARIAN_RARE_QUALITY_GEMS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Contains a number of Pandarian rare quality Gems.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "包含若干潘达利亚精良品质宝石。",
+		-- TODO: tw = "",
+	},
+});
+local AVAILABLE_ONLY_ON_DAYS_WHERE_BARNABY_FLETCHER_IS_DESCRIPTION = createLocalizationString({
+	readable = "Available only on days where Barnaby Fletcher is in Halfhill.",
+	constant = "AVAILABLE_ONLY_ON_DAYS_WHERE_BARNABY_FLETCHER_IS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Available only on days where Barnaby Fletcher is in Halfhill.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "仅在巴纳比·弗莱彻来到半山的日子可用。",
+		-- TODO: tw = "",
+	},
+});
+local YOU_NEVER_HAVE_TO_LOOT_A_RUSTY_WATERING_DESCRIPTION = createLocalizationString({
+	readable = "You never have to loot a Rusty Watering Can ever again!",
+	constant = "YOU_NEVER_HAVE_TO_LOOT_A_RUSTY_WATERING_DESCRIPTION",
+	export = true,
+	text = {
+		en = "You never have to loot a Rusty Watering Can ever again!",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "你再也不用拾取生锈的浇水壶了！",
+		-- TODO: tw = "",
+	},
+});
+local REQUIRES_A_REPUTATION_LEVEL_OF_EXALTED_WITH_THE_DESCRIPTION = createLocalizationString({
+	readable = "Requires a reputation level of Exalted with The Tillers and Best Friend with all Halfhi...",
+	constant = "REQUIRES_A_REPUTATION_LEVEL_OF_EXALTED_WITH_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Requires a reputation level of Exalted with The Tillers and Best Friend with all Halfhill farmers to drop.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "需要与阡陌客达到崇拜声望，并与所有半山农夫成为挚友，才会掉落。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_QUEST_BECOMES_AVAILABLE_WHEN_YOU_HAVE_THE_DESCRIPTION = createLocalizationString({
+	readable = "This quest becomes available when you have the food in your inventory.",
+	constant = "THIS_QUEST_BECOMES_AVAILABLE_WHEN_YOU_HAVE_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This quest becomes available when you have the food in your inventory.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "当你的背包中拥有该食物时，此任务即可接取。",
+		-- TODO: tw = "",
+	},
+});
+local CAN_BE_FOUND_ALL_AROUND_PANDARIA_DESCRIPTION = createLocalizationString({
+	readable = "Can be found all around Pandaria.",
+	constant = "CAN_BE_FOUND_ALL_AROUND_PANDARIA_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Can be found all around Pandaria.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "可在潘达利亚各地找到。",
+		-- TODO: tw = "",
+	},
+});
+local YOU_CAN_USE_THIS_TO_UPROOT_PLANTED_CROPS_DESCRIPTION = createLocalizationString({
+	readable = "You can use this to uproot planted crops that you don't want, such as for the daily tha...",
+	constant = "YOU_CAN_USE_THIS_TO_UPROOT_PLANTED_CROPS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "You can use this to uproot planted crops that you don't want, such as for the daily that Yoon gives you to plant more Songbells instead!",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "你可以用它来拔除已种下但不想要的作物，例如农夫老愚给你的日常任务要求改种更多歌铃花时！",
+		-- TODO: tw = "",
+	},
+});
+local YOU_DONT_NEED_TO_KEEP_THIS_IN_YOUR_DESCRIPTION = createLocalizationString({
+	readable = "You don't need to keep this in your bags.",
+	constant = "YOU_DONT_NEED_TO_KEEP_THIS_IN_YOUR_DESCRIPTION",
+	export = true,
+	text = {
+		en = "You don't need to keep this in your bags.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "你不需要将此物留在背包中。",
+		-- TODO: tw = "",
+	},
+});
+
 local HARVESTING = createHeader({
 	readable = "Harvesting",
 	icon = 134427,
@@ -35,7 +415,7 @@ local HARVESTING = createHeader({
 
 root(ROOTS.ExpansionFeatures, applyclassicphase(MOP_PHASE_ONE, expansion(EXPANSION.MOP, {
 	header(HEADERS.Faction, FACTION_THE_TILLERS, {
-		description = "The Tillers are a group of pandaren farmers who harvest and produce crops to feed their people. They were seemingly founded by a man only referred to as \"the Tiller\".",
+		description = THE_TILLERS_ARE_A_GROUP_OF_PANDAREN_FARMERS_DESCRIPTION,
 		maps = { VALLEY_OF_THE_FOUR_WINDS },
 		icon = 645198,
 		lvl = lvlsquish(85, 85, 10),
@@ -189,12 +569,12 @@ root(ROOTS.ExpansionFeatures, applyclassicphase(MOP_PHASE_ONE, expansion(EXPANSI
 						ach(7293),	-- Till the Break of Dawn (Halfhill)
 					}),
 					n(66175, {	-- Autumn Blossom Tree
-						description = "Each tree is a one-time use vanity item that lasts three minutes.",
+						description = EACH_TREE_IS_A_ONE_TIME_USE_VANITY_DESCRIPTION,
 						cost = { { "i", 85267, 1 } },	-- 1x Autumn Blossom Sapling
 						cr = 66172,	-- Autumn Blossom Sapling
 					}),
 					n(65916, {	-- Growing Enigma Seed
-						description = "Enigma Seeds will result in a Fool's Cap, Green Tea Leaf, Rain Poppy, Silkweed, Snow Lily or a Golden Lotus being grown in the plot. As with herbing, Golden Lotus will result in only 1 received, while the rest 2-4 will be received. Unlike gathering them in the wild, however, Golden Lotuses harvested from an Enigma Seed will not give the [Luck of the Lotus] buff.",
+						description = ENIGMA_SEEDS_WILL_RESULT_IN_A_FOOLS_CAP_DESCRIPTION,
 						cost = { { "i", 85216, 1 } },	-- 1x Enigma Seed
 						groups = {
 							i(79011, {	-- Fool's Cap
@@ -226,7 +606,7 @@ root(ROOTS.ExpansionFeatures, applyclassicphase(MOP_PHASE_ONE, expansion(EXPANSI
 						},
 					}),
 					i(85219, {	-- Ominous Seed
-						description = "This seed is acquired by harvesting crops at Sunsong Ranch, albeit very rarely.",
+						description = THIS_SEED_IS_ACQUIRED_BY_HARVESTING_CROPS_AT_DESCRIPTION,
 						crs = {
 							66152,	-- Ominous Seedling
 							66161,	-- Terrible Turnip
@@ -239,9 +619,9 @@ root(ROOTS.ExpansionFeatures, applyclassicphase(MOP_PHASE_ONE, expansion(EXPANSI
 						timeline = { ADDED_5_3_0, REMOVED_7_0_3_LAUNCH },
 						-- Wouter NOTE: in MoP Classic, this started dropping in Phase 2 (Landfall) already
 						-- #if BEFORE 5.5.3
-						description = "This is not supposed to be in the game until Phase 4 and doesn't work yet, keep it in your bank until then.",
+						description = [[~L.THIS_IS_NOT_SUPPOSED_TO_BE_IN_THE_DESCRIPTION]],
 						-- #elseif BEFORE LEGION
-						description = "Can only be harvested along with normal crops or Portal Shard crops.",
+						description = CAN_ONLY_BE_HARVESTED_ALONG_WITH_NORMAL_CROPS_DESCRIPTION,
 						-- #endif
 					})),
 					applyclassicphase(MOP_PHASE_LANDFALL, n(67482, {	-- Portal Shard
@@ -292,7 +672,7 @@ root(ROOTS.ExpansionFeatures, applyclassicphase(MOP_PHASE_ONE, expansion(EXPANSI
 						},
 					}),
 					n(66043, {	-- Songbell
-						description = "This is the without a doubt the most efficient way to farm motes as a solo player every day. The rest of the seeds are trash in comparison.",
+						description = THIS_IS_THE_WITHOUT_A_DOUBT_THE_MOST_DESCRIPTION,
 						cost = { { "i", 89233, 1 } },	-- 1x Songbell Seed
 						cr = 66040,	-- Growing Songbell
 						groups = {
@@ -300,7 +680,7 @@ root(ROOTS.ExpansionFeatures, applyclassicphase(MOP_PHASE_ONE, expansion(EXPANSI
 						},
 					}),
 					n(66192, {	-- Spring Blossom Tree
-						description = "Each tree is a one-time use vanity item that lasts three minutes.",
+						description = EACH_TREE_IS_A_ONE_TIME_USE_VANITY_DESCRIPTION,
 						cost = { { "i", 85268, 1 } },	-- 1x Spring Blossom Sapling
 						cr = 66189,	-- Spring Blossom Sapling
 					}),
@@ -312,7 +692,7 @@ root(ROOTS.ExpansionFeatures, applyclassicphase(MOP_PHASE_ONE, expansion(EXPANSI
 						},
 					}),
 					n(66173, {	-- Winter Blossom Tree
-						description = "Each tree is a one-time use vanity item that lasts three minutes.",
+						description = EACH_TREE_IS_A_ONE_TIME_USE_VANITY_DESCRIPTION,
 						cost = { { "i", 85269, 1 } },	-- 1x Winter Blossom Sapling
 						cr = 66171,	-- Winter Blossom Sapling
 					}),
@@ -430,20 +810,20 @@ root(ROOTS.ExpansionFeatures, applyclassicphase(MOP_PHASE_ONE, expansion(EXPANSI
 			}),
 			n(MAILBOX, {
 				i(85497, {	-- Chirping Package
-					description = "Once you hit Best Friend with Sho you receive this in the mail.",
+					description = ONCE_YOU_HIT_BEST_FRIEND_WITH_SHO_YOU_DESCRIPTION,
 					minReputation = { FACTION_SHO, 6 },	-- Sho, Best Friend.
 					groups = {
 						i(85222),	-- Red Cricket (PET!)
 					},
 				}),
 				i(90042, {	-- Straw Hat
-					description = "Once you hit Best Friend with Old Hillpaw you receive this in the mail.",
+					description = ONCE_YOU_HIT_BEST_FRIEND_WITH_OLD_HILLPAW_DESCRIPTION,
 					minReputation = { FACTION_OLD_HILLPAW, 6 },	-- Old Hillpaw, Best Friend.
 				}),
 			}),
 			n(QUESTS, {
 				q(31937, {	-- "Thunder King" Pest Repellers
-					description = "You never have to loot a Vintage Bug Sprayer ever again!",
+					description = YOU_NEVER_HAVE_TO_LOOT_A_VINTAGE_BUG_DESCRIPTION,
 					sourceQuest = 30523,	-- Growing the Farm II: The Broken Wagon
 					provider = { "o", 215162 },	-- Pest Repeller
 					qs = 89813,	-- "Thunder King" Pest Repellers (QS!)
@@ -483,7 +863,7 @@ root(ROOTS.ExpansionFeatures, applyclassicphase(MOP_PHASE_ONE, expansion(EXPANSI
 					},
 				}),
 				q(30534, {	-- A Second Hand
-					description = "Also requires reputation level of \"Best Friends\" with whomever you want assisting you on the farm.",
+					description = ALSO_REQUIRES_REPUTATION_LEVEL_OF_BEST_FRIENDS_WITH_DESCRIPTION,
 					sourceQuest = 30529,	-- Growing the Farm III: The Mossy Boulder
 					provider = { "o", 215705 },	-- Tillers Shrine
 					coord = { 52.1, 49.0, VALLEY_OF_THE_FOUR_WINDS },
@@ -506,7 +886,7 @@ root(ROOTS.ExpansionFeatures, applyclassicphase(MOP_PHASE_ONE, expansion(EXPANSI
 					},
 				}),
 				applyclassicphase(MOP_PHASE_LANDFALL, q(32189, {	-- A Shabby New Face
-					description = "Only available on days that Barnaby Fletcher is visiting the Market.",
+					description = ONLY_AVAILABLE_ON_DAYS_THAT_BARNABY_FLETCHER_IS_DESCRIPTION,
 					qg = 58718,	-- Merchant Greenfield
 					coord = { 52.8, 52.0, VALLEY_OF_THE_FOUR_WINDS },
 					timeline = { ADDED_5_1_0 },
@@ -753,7 +1133,7 @@ root(ROOTS.ExpansionFeatures, applyclassicphase(MOP_PHASE_ONE, expansion(EXPANSI
 					minReputation = { FACTION_THE_TILLERS, REVERED },
 				}),
 				q(30529, {	-- Growing the Farm III: The Mossy Boulder
-					description = "Must have all Tillers votes collected to start this quest.",
+					description = MUST_HAVE_ALL_TILLERS_VOTES_COLLECTED_TO_START_DESCRIPTION,
 					sourceQuest = 30528,	-- Haohan's Vote V: Chief Yip-Yip
 					qg = 58646,	-- Farmer Yoon
 					coord = { 52.2, 48.8, VALLEY_OF_THE_FOUR_WINDS },
@@ -845,7 +1225,7 @@ root(ROOTS.ExpansionFeatures, applyclassicphase(MOP_PHASE_ONE, expansion(EXPANSI
 					},
 				}),
 				q(32682, {	-- Inherit the Earth
-					description = "Must also have a fully unlocked farm.",
+					description = MUST_ALSO_HAVE_A_FULLY_UNLOCKED_FARM_DESCRIPTION,
 					sourceQuest = 30529,	-- Growing the Farm III: The Mossy Boulder
 					qg = 64597,	-- Nana Mudclaw
 					coord = { 54.6, 47.0, VALLEY_OF_THE_FOUR_WINDS },
@@ -1164,12 +1544,12 @@ root(ROOTS.ExpansionFeatures, applyclassicphase(MOP_PHASE_ONE, expansion(EXPANSI
 					},
 					groups = {
 						i(86428, {	-- Old Man Thistle's Treasure
-							description = "Contains a number of Pandarian rare quality Gems.",
+							description = CONTAINS_A_NUMBER_OF_PANDARIAN_RARE_QUALITY_GEMS_DESCRIPTION,
 						}),
 					},
 				}),
 				applyclassicphase(MOP_PHASE_LANDFALL, q(32198, {	-- One Magical, Flying Kingdom's Trash...
-					description = "Available only on days where Barnaby Fletcher is in Halfhill.",
+					description = AVAILABLE_ONLY_ON_DAYS_WHERE_BARNABY_FLETCHER_IS_DESCRIPTION,
 					sourceQuest = 32189,	-- A Shabby New Face
 					qg = 67565,	-- Barnaby Fletcher
 					coord = { 53.2, 51.4, VALLEY_OF_THE_FOUR_WINDS },
@@ -1184,7 +1564,7 @@ root(ROOTS.ExpansionFeatures, applyclassicphase(MOP_PHASE_ONE, expansion(EXPANSI
 					coord = { 53.2, 51.8, VALLEY_OF_THE_FOUR_WINDS },
 				}),
 				q(31936, {	-- The "Jinyu Princess" Irrigation System
-					description = "You never have to loot a Rusty Watering Can ever again!",
+					description = YOU_NEVER_HAVE_TO_LOOT_A_RUSTY_WATERING_DESCRIPTION,
 					sourceQuest = 30516,	-- Growing the Farm I: A Little Problem
 					provider = { "o", 215135 },	-- Sprinkler
 					qs = 89812,	-- "Jinyu Princess" Irrigation System (QS!)
@@ -1236,7 +1616,7 @@ root(ROOTS.ExpansionFeatures, applyclassicphase(MOP_PHASE_ONE, expansion(EXPANSI
 					},
 				}),
 				q(31312, {	-- The Old Map
-					description = "Requires a reputation level of Exalted with The Tillers and Best Friend with all Halfhill farmers to drop.",
+					description = REQUIRES_A_REPUTATION_LEVEL_OF_EXALTED_WITH_THE_DESCRIPTION,
 					qs = 86404,	-- Old Map (QS!)
 					coord = { 43.4, 29.1, VALLEY_OF_THE_FOUR_WINDS },
 					minReputation = { FACTION_THE_TILLERS, EXALTED },	-- The Tillers
@@ -1444,7 +1824,7 @@ root(ROOTS.ExpansionFeatures, applyclassicphase(MOP_PHASE_ONE, expansion(EXPANSI
 				isDaily = true,
 			}, {
 				q(30402, {	-- A Dish for Chee Chee
-					description = "This quest becomes available when you have the food in your inventory.",
+					description = THIS_QUEST_BECOMES_AVAILABLE_WHEN_YOU_HAVE_THE_DESCRIPTION,
 					coords = {
 						{ 53.0, 52.0, VALLEY_OF_THE_FOUR_WINDS },
 						{ 34.4, 46.8, VALLEY_OF_THE_FOUR_WINDS },
@@ -1489,7 +1869,7 @@ root(ROOTS.ExpansionFeatures, applyclassicphase(MOP_PHASE_ONE, expansion(EXPANSI
 				isDaily = true,
 			}, {
 				q(30386, {	-- A Dish for Ella
-					description = "This quest becomes available when you have the food in your inventory.",
+					description = THIS_QUEST_BECOMES_AVAILABLE_WHEN_YOU_HAVE_THE_DESCRIPTION,
 					coords = {
 						{ 53.0, 51.6, VALLEY_OF_THE_FOUR_WINDS },
 						{ 31.6, 58.0, VALLEY_OF_THE_FOUR_WINDS },
@@ -1534,7 +1914,7 @@ root(ROOTS.ExpansionFeatures, applyclassicphase(MOP_PHASE_ONE, expansion(EXPANSI
 				isDaily = true,
 			}, {
 				q(30421, {	-- A Dish for Farmer Fung
-					description = "This quest becomes available when you have the food in your inventory.",
+					description = THIS_QUEST_BECOMES_AVAILABLE_WHEN_YOU_HAVE_THE_DESCRIPTION,
 					coords = {
 						{ 48.3, 33.9, VALLEY_OF_THE_FOUR_WINDS },
 						{ 48.2, 33.8, VALLEY_OF_THE_FOUR_WINDS },
@@ -1578,7 +1958,7 @@ root(ROOTS.ExpansionFeatures, applyclassicphase(MOP_PHASE_ONE, expansion(EXPANSI
 				isDaily = true,
 			}, {
 				q(30427, {	-- A Dish for Fish
-					description = "This quest becomes available when you have the food in your inventory.",
+					description = THIS_QUEST_BECOMES_AVAILABLE_WHEN_YOU_HAVE_THE_DESCRIPTION,
 					coords = {
 						{ 52.8, 51.8, VALLEY_OF_THE_FOUR_WINDS },
 						{ 41.6, 30.0, VALLEY_OF_THE_FOUR_WINDS },
@@ -1622,7 +2002,7 @@ root(ROOTS.ExpansionFeatures, applyclassicphase(MOP_PHASE_ONE, expansion(EXPANSI
 				isDaily = true,
 			}, {
 				q(30390, {	-- A Dish for Gina
-					description = "This quest becomes available when you have the food in your inventory.",
+					description = THIS_QUEST_BECOMES_AVAILABLE_WHEN_YOU_HAVE_THE_DESCRIPTION,
 					groups = {
 						objective(1, {	-- 0/5 Swirling Mist Soup
 							cost = {{ "i", 74644, 5 }},	-- 5x Swirling Mist Soup
@@ -1677,7 +2057,7 @@ root(ROOTS.ExpansionFeatures, applyclassicphase(MOP_PHASE_ONE, expansion(EXPANSI
 				isDaily = true,
 			}, {
 				q(30414, {	-- A Dish for Haohan
-					description = "This quest becomes available when you have the food in your inventory.",
+					description = THIS_QUEST_BECOMES_AVAILABLE_WHEN_YOU_HAVE_THE_DESCRIPTION,
 					coords = {
 						{ 53.0, 51.7, VALLEY_OF_THE_FOUR_WINDS },
 						{ 44.6, 34.0, VALLEY_OF_THE_FOUR_WINDS },
@@ -1714,7 +2094,7 @@ root(ROOTS.ExpansionFeatures, applyclassicphase(MOP_PHASE_ONE, expansion(EXPANSI
 				isDaily = true,
 			}, {
 				q(30439, {	-- A Dish for Jogu
-					description = "This quest becomes available when you have the food in your inventory.",
+					description = THIS_QUEST_BECOMES_AVAILABLE_WHEN_YOU_HAVE_THE_DESCRIPTION,
 					groups = {
 						objective(1, {	-- 0/5 Sauteed Carrots
 							cost = {{ "i", 74643, 5 }},	-- 5x Sauteed Carrots
@@ -1762,7 +2142,7 @@ root(ROOTS.ExpansionFeatures, applyclassicphase(MOP_PHASE_ONE, expansion(EXPANSI
 				isDaily = true,
 			}, {
 				q(30396, {	-- A Dish for Old Hillpaw
-					description = "This quest becomes available when you have the food in your inventory.",
+					description = THIS_QUEST_BECOMES_AVAILABLE_WHEN_YOU_HAVE_THE_DESCRIPTION,
 					coords = {
 						{ 53.1, 51.9, VALLEY_OF_THE_FOUR_WINDS },
 						{ 31.0, 53.0, VALLEY_OF_THE_FOUR_WINDS },
@@ -1802,7 +2182,7 @@ root(ROOTS.ExpansionFeatures, applyclassicphase(MOP_PHASE_ONE, expansion(EXPANSI
 				isDaily = true,
 			}, {
 				q(30408, {	-- A Dish for Sho
-					description = "This quest becomes available when you have the food in your inventory.",
+					description = THIS_QUEST_BECOMES_AVAILABLE_WHEN_YOU_HAVE_THE_DESCRIPTION,
 					coords = {
 						{ 53.1, 52.0, VALLEY_OF_THE_FOUR_WINDS },
 						{ 29.6, 30.6, VALLEY_OF_THE_FOUR_WINDS },
@@ -1849,7 +2229,7 @@ root(ROOTS.ExpansionFeatures, applyclassicphase(MOP_PHASE_ONE, expansion(EXPANSI
 				isDaily = true,
 			}, {
 				q(30433, {	-- A Dish for Tina
-					description = "This quest becomes available when you have the food in your inventory.",
+					description = THIS_QUEST_BECOMES_AVAILABLE_WHEN_YOU_HAVE_THE_DESCRIPTION,
 					coords = {
 						{ 53.0, 51.8, VALLEY_OF_THE_FOUR_WINDS },
 						{ 45.0, 33.8, VALLEY_OF_THE_FOUR_WINDS },
@@ -2679,7 +3059,7 @@ root(ROOTS.ExpansionFeatures, applyclassicphase(MOP_PHASE_ONE, expansion(EXPANSI
 			})),
 			n(TREASURES, {
 				o(210565, {	-- Dark Soil
-					description = "Can be found all around Pandaria.",
+					description = CAN_BE_FOUND_ALL_AROUND_PANDARIA_DESCRIPTION,
 					coords = {
 						{ 66.3, 70.9, DREAD_WASTES },
 						{ 68.9, 48.6, KUN_LAI_SUMMIT },
@@ -2706,11 +3086,11 @@ root(ROOTS.ExpansionFeatures, applyclassicphase(MOP_PHASE_ONE, expansion(EXPANSI
 					},
 				}),
 				o(215719, {	-- Dented Shovel
-					description = "You can use this to uproot planted crops that you don't want, such as for the daily that Yoon gives you to plant more Songbells instead!",
+					description = YOU_CAN_USE_THIS_TO_UPROOT_PLANTED_CROPS_DESCRIPTION,
 					coord = { 52.0, 48.3, VALLEY_OF_THE_FOUR_WINDS },
 					groups = {
 						i(89880, {	-- Dented Shovel
-							description = "You don't need to keep this in your bags.",
+							description = YOU_DONT_NEED_TO_KEEP_THIS_IN_YOUR_DESCRIPTION,
 						}),
 					},
 				}),
@@ -2718,7 +3098,7 @@ root(ROOTS.ExpansionFeatures, applyclassicphase(MOP_PHASE_ONE, expansion(EXPANSI
 					coord = { 52.1, 48.5, VALLEY_OF_THE_FOUR_WINDS },
 					groups = {
 						i(79104, {	-- Rusty Watering Can
-							description = "You don't need to keep this in your bags.",
+							description = YOU_DONT_NEED_TO_KEEP_THIS_IN_YOUR_DESCRIPTION,
 						}),
 					},
 				}),
@@ -2726,7 +3106,7 @@ root(ROOTS.ExpansionFeatures, applyclassicphase(MOP_PHASE_ONE, expansion(EXPANSI
 					coord = { 52.0, 48.5, VALLEY_OF_THE_FOUR_WINDS },
 					groups = {
 						i(80513, {	-- Vintage Bug Sprayer
-							description = "You don't need to keep this in your bags.",
+							description = YOU_DONT_NEED_TO_KEEP_THIS_IN_YOUR_DESCRIPTION,
 						}),
 					},
 				}),

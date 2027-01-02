@@ -2,6 +2,80 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local GO_FISHING_FOR_A_BIT_IN_THE_POOLS_DESCRIPTION = createLocalizationString({
+	readable = "Go fishing for a bit in the Pools of Vision beneath the Spirit Rise.",
+	constant = "GO_FISHING_FOR_A_BIT_IN_THE_POOLS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Go fishing for a bit in the Pools of Vision beneath the Spirit Rise.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在灵魂高地下的预见之池钓一会儿鱼。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_QUEST_BECOMES_AVAILABLE_AT_CLASSIC_SKINNING_SKILL_DESCRIPTION = createLocalizationString({
+	readable = "This quest becomes available at Classic Skinning skill level 1 when the character level...",
+	constant = "THIS_QUEST_BECOMES_AVAILABLE_AT_CLASSIC_SKINNING_SKILL_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This quest becomes available at Classic Skinning skill level 1 when the character level requirement is met.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "满足角色等级要求后，经典剥皮技能达到1级时即可接取此任务。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_QUEST_BECOMES_AVAILABLE_AT_CLASSIC_LEATHERWORKING_SKILL_DESCRIPTION = createLocalizationString({
+	readable = "This quest becomes available at Classic Leatherworking skill level 10 when the characte...",
+	constant = "THIS_QUEST_BECOMES_AVAILABLE_AT_CLASSIC_LEATHERWORKING_SKILL_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This quest becomes available at Classic Leatherworking skill level 10 when the character level requirement is met.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "满足角色等级要求后，经典制皮技能达到10级时即可接取此任务。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_RECIPE_IS_NOT_SOULBOUND_AND_CAN_BE_8DEBE_DESCRIPTION = createLocalizationString({
+	readable = "This recipe is not soulbound and can be mailed to both Alliance and Horde alts.",
+	constant = "THIS_RECIPE_IS_NOT_SOULBOUND_AND_CAN_BE_8DEBE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This recipe is not soulbound and can be mailed to both Alliance and Horde alts.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "此配方不绑定，可以邮寄给联盟和部落的小号。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(KALIMDOR, THUNDER_BLUFF, {
 	lore = "Thunder Bluff is the Tauren capital city located in the northern part of the region of Mulgore. The whole of the city is built on bluffs several hundred feet above the surrounding landscape, and is accessible by elevators on the southwestern and northeastern sides.",
 	icon =
@@ -94,7 +168,7 @@ maproot(KALIMDOR, THUNDER_BLUFF, {
 		n(PROFESSIONS, {
 			prof(FISHING, {
 				i(122214, {	-- Music Roll: Mulgore Plains
-					description = "Go fishing for a bit in the Pools of Vision beneath the Spirit Rise.",
+					description = GO_FISHING_FOR_A_BIT_IN_THE_POOLS_DESCRIPTION,
 					coord = { 28.61, 24.61, THUNDER_BLUFF },
 					timeline = { ADDED_6_1_0 },
 					races = HORDE_ONLY,
@@ -357,11 +431,10 @@ maproot(KALIMDOR, THUNDER_BLUFF, {
 				},
 			}),
 			q(768, {	-- Gathering Leather
-				description =
 					-- #if AFTER 8.0.1
-					"This quest becomes available at Classic Skinning skill level 1 when the character level requirement is met.",
+					description = THIS_QUEST_BECOMES_AVAILABLE_AT_CLASSIC_SKINNING_SKILL_DESCRIPTION,
 					-- #else
-					"This quest becomes available at Skinning skill level 1 when the character level requirement is met.",
+					description = [[~L.THIS_QUEST_BECOMES_AVAILABLE_AT_SKINNING_SKILL_LEVEL_DESCRIPTION]],
 					-- #endif
 				qg = 3050,	-- Veren Tallstrider
 				coord = { 44.0, 44.6, THUNDER_BLUFF },
@@ -405,11 +478,10 @@ maproot(KALIMDOR, THUNDER_BLUFF, {
 				-- #endif
 			}),
 			q(769, {	-- Kodo Hide Bag
-				description =
 					-- #if AFTER 8.0.1
-					"This quest becomes available at Classic Leatherworking skill level 10 when the character level requirement is met.",
+					description = THIS_QUEST_BECOMES_AVAILABLE_AT_CLASSIC_LEATHERWORKING_SKILL_DESCRIPTION,
 					-- #else
-					"This quest becomes available at Leatherworking skill level 10 when the character level requirement is met.",
+					description = [[~L.THIS_QUEST_BECOMES_AVAILABLE_AT_LEATHERWORKING_SKILL_LEVEL_DESCRIPTION]],
 					-- #endif
 				qg = 3050,	-- Veren Tallstrider
 				coord = { 44.0, 44.6, THUNDER_BLUFF },
@@ -424,11 +496,10 @@ maproot(KALIMDOR, THUNDER_BLUFF, {
 						provider = { "i", 2320 },	-- Coarse Thread
 					}),
 					i(5083, {	-- Pattern: Kodo Hide Bag (RECIPE!)
-						description =
 							-- #if AFTER 9.2.5
-							"This recipe is not soulbound and can be mailed to both Alliance and Horde alts.",
+							description = THIS_RECIPE_IS_NOT_SOULBOUND_AND_CAN_BE_8DEBE_DESCRIPTION,
 							-- #else
-							"This recipe is not soulbound and can be mailed to Horde alts.",
+							description = [[~L.THIS_RECIPE_IS_NOT_SOULBOUND_AND_CAN_BE_DESCRIPTION]],
 							-- #endif
 					}),
 				},

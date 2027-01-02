@@ -3,6 +3,45 @@
 -----------------------------------------------------
 
 ------ Encounter Constants ------
+
+-- Descriptions used by this file.
+local THIS_QUEST_CAN_ONLY_BE_COMPLETED_ON_HEROIC_DESCRIPTION = createLocalizationString({
+	readable = "This quest can only be completed on Heroic Difficulty.",
+	constant = "THIS_QUEST_CAN_ONLY_BE_COMPLETED_ON_HEROIC_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This quest can only be completed on Heroic Difficulty.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "此任务只能在英雄难度下完成。",
+		-- TODO: tw = "",
+	},
+});
+local USE_THE_AMULET_THAT_HE_DROPS_ON_THE_DESCRIPTION = createLocalizationString({
+	readable = "Use the Amulet that he drops on the brazier near his throne to gather the ember.",
+	constant = "USE_THE_AMULET_THAT_HE_DROPS_ON_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Use the Amulet that he drops on the brazier near his throne to gather the ember.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "使用他掉落的护符点燃他王座附近的火盆，以收集余烬。",
+		-- TODO: tw = "",
+	},
+});
+
 local NETHEKURSE = 566;
 local OMROGG = 568;
 local KARGATH = 569;
@@ -222,7 +261,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, 
 					},
 				}),
 				applyclassicphase(TBC_PHASE_FOUR, q(9524, {	-- Imprisoned in the Citadel [Alliance]
-					description = "This quest can only be completed on Heroic Difficulty.",
+					description = THIS_QUEST_CAN_ONLY_BE_COMPLETED_ON_HEROIC_DESCRIPTION,
 					qg = 17288,	-- Randy Whizzlesprocket
 					timeline = { REMOVED_4_3_0 },
 					races = ALLIANCE_ONLY,
@@ -234,7 +273,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, 
 					},
 				})),
 				applyclassicphase(TBC_PHASE_FOUR, q(9525, {	-- Imprisoned in the Citadel [Horde]
-					description = "This quest can only be completed on Heroic Difficulty.",
+					description = THIS_QUEST_CAN_ONLY_BE_COMPLETED_ON_HEROIC_DESCRIPTION,
 					qg = 17294,	-- Drisella
 					timeline = { REMOVED_4_3_0 },
 					races = HORDE_ONLY,
@@ -435,7 +474,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, 
 				}),
 				BossOnly(NETHEKURSE, {
 					i(23726, {	-- Fel Ember (QI!)
-						description = "Use the Amulet that he drops on the brazier near his throne to gather the ember.",
+						description = USE_THE_AMULET_THAT_HE_DROPS_ON_THE_DESCRIPTION,
 						cost = { { "i", 23735, 1 } },	-- 1x Grand Warlock's Amulet
 					}),
 					--
@@ -518,7 +557,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, 
 				}),
 				BossOnly(NETHEKURSE, {
 					i(23726, {	-- Fel Ember (QI!)
-						description = "Use the Amulet that he drops on the brazier near his throne to gather the ember.",
+						description = USE_THE_AMULET_THAT_HE_DROPS_ON_THE_DESCRIPTION,
 						cost = { { "i", 23735, 1 } },	-- Grand Warlock's Amulet
 					}),
 					--
@@ -564,7 +603,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, 
 			}),
 			Difficulty(DIFFICULTY.DUNGEON.HEROIC, {
 				-- #if BEFORE 4.2.0
-				description = "You need to have 2 keys to the instance in order to access this mode.",
+				description = [[~L.YOU_NEED_TO_HAVE_KEYS_TO_THE_INSTANCE_DESCRIPTION]],
 				aqd = {
 					attunement = {
 						{ "i", 30622 },	-- Flamewrought Key [A]

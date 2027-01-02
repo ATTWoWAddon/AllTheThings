@@ -2,6 +2,62 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local DO_NOT_GET_IN_THE_BOX_THE_BOX_DESCRIPTION = createLocalizationString({
+	readable = "DO NOT GET IN THE BOX. The box will change which phase your character is in, and waste...",
+	constant = "DO_NOT_GET_IN_THE_BOX_THE_BOX_DESCRIPTION",
+	export = true,
+	text = {
+		en = "|cffFF0000DO NOT GET IN THE BOX.|r\nThe box will change which phase your character is in, and waste a lot of time.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "|cffFF0000不要进入箱子。|r\n箱子会改变你的角色所在的位面，并浪费大量时间。",
+		-- TODO: tw = "",
+	},
+});
+local ADDED_TO_EMERALD_ENCRUSTED_CHEST_IN_MITHRETHIS_RARE_DESCRIPTION = createLocalizationString({
+	readable = "Added to Emerald Encrusted Chest in 7.0. & Mith'rethis Rare in Hinterlands in 9.0.",
+	constant = "ADDED_TO_EMERALD_ENCRUSTED_CHEST_IN_MITHRETHIS_RARE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Added to Emerald Encrusted Chest in 7.0. & Mith'rethis Rare in Hinterlands in 9.0.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在7.0版本加入翡翠镶边宝箱，在9.0版本加入辛特兰的稀有怪米斯雷西斯。",
+		-- TODO: tw = "",
+	},
+});
+local BUY_AT_LEAST_ONE_OF_THESE_BEFORE_YOU_DESCRIPTION = createLocalizationString({
+	readable = "Buy at least one of these before you enter the Dark Portal!",
+	constant = "BUY_AT_LEAST_ONE_OF_THESE_BEFORE_YOU_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Buy at least one of these before you enter the Dark Portal!",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "进入黑暗之门之前至少购买一个！",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(EASTERN_KINGDOMS, BLASTED_LANDS, {
 	lore = "The Blasted Lands bear that name for a reason: they were twisted by the magic that brought the Dark Portal into being, spewing the rampaging Horde into Azeroth.\n\nThis wasted desert of red clay is home to the original Dark Portal. The portal still stands, and leads to Outland — the remains of the orcs' sundered homeworld, Draenor. Nethergarde Keep, a Stormwind fortress of dour mages and paladins, keeps watch over the portal and the demons and ogres that would abuse its power.\n\nNow, the wretched land hosts few inhabitants and no significant settlements. Magic that leaked through the Dark Portal warped the Blasted Lands, leaving an infertile desert landscape. Hardy desert species like Basilisks, Scorpions and Hyenas have since colonized the area. The red rocks of the region do not come by their color naturally. The original tan color was transmuted into the unearthly crimson by searing heat and chaotic energies when the Dark Portal was destroyed.",
 	icon =
@@ -844,7 +900,7 @@ maproot(EASTERN_KINGDOMS, BLASTED_LANDS, {
 				},
 			}),
 			q(25681, {	-- Some People Just Need Killing
-				description = "|cffFF0000DO NOT GET IN THE BOX.|r\nThe box will change which phase your character is in, and waste a lot of time.",
+				description = DO_NOT_GET_IN_THE_BOX_THE_BOX_DESCRIPTION,
 				sourceQuest = 25680,	-- That's Not Us
 				qg = 41134,	-- Tak'arili
 				coord = { 62.2, 1.4, BLASTED_LANDS },
@@ -1654,24 +1710,24 @@ maproot(EASTERN_KINGDOMS, BLASTED_LANDS, {
 					{ 56.6, 53.2, BLASTED_LANDS },
 				},
 				-- #else
-				description = "Patrols all over the zone. You may even find him in Stormwind thanks to clever kiting by a Hunter.",
+				description = [[~L.PATROLS_ALL_OVER_THE_ZONE_YOU_MAY_EVEN_DESCRIPTION]],
 				-- #endif
 			}),
 		}),
 		n(REWARDS, {
 			i(10752, {	-- Emerald Encrusted Chest
-				description = "Reward for turning in Flawless Draenethyst Sphere to Kum'isha the Collector.\n\nContains a random green, blue, or epic world drop item.",
+				description = [[~L.REWARD_FOR_TURNING_IN_FLAWLESS_DRAENETHYST_SPHERE_TO_DESCRIPTION]],
 				groups = {
 					-- #if AFTER 7.0.3
 					i(17050, {	-- Chan's Imperial Robes
-						description = "Added to Emerald Encrusted Chest in 7.0. & Mith'rethis Rare in Hinterlands in 9.0.",
+						description = ADDED_TO_EMERALD_ENCRUSTED_CHEST_IN_MITHRETHIS_RARE_DESCRIPTION,
 						timeline = { REMOVED_4_0_3, ADDED_7_0_3 },
 					}),
 					-- #endif
 				},
 			}),
 			i(12122, {	-- Kum'isha's Junk
-				description = "Reward for turning in an Imperfect Draenethyst Fragment to Kum'isha the Collector.\n\nContains a random green world drop item.",
+				description = [[~L.REWARD_FOR_TURNING_IN_AN_IMPERFECT_DRAENETHYST_FRAGMENT_DESCRIPTION]],
 			}),
 		}),
 		-- #if AFTER 10.2.5
@@ -1698,7 +1754,7 @@ maproot(EASTERN_KINGDOMS, BLASTED_LANDS, {
 				races = ALLIANCE_ONLY,
 				groups = {
 					i(23848, {	-- Nethergarde Bitter
-						description = "Buy at least one of these before you enter the Dark Portal!",
+						description = BUY_AT_LEAST_ONE_OF_THESE_BEFORE_YOU_DESCRIPTION,
 						timeline = { ADDED_2_0_1 },
 					}),
 				},
@@ -1781,7 +1837,7 @@ maproot(EASTERN_KINGDOMS, BLASTED_LANDS, {
 				},
 			})),
 			i(8244, {	-- Flawless Draenethyst Sphere
-				description = "A very rare zone drop. It has a higher chance to drop from Rare Creatures.",
+				description = [[~L.A_VERY_RARE_ZONE_DROP_IT_HAS_A_DESCRIPTION]],
 				crs = {
 					7846,	-- Teremus the Devourer
 					7664,	-- Razelikh the Defiler
@@ -1800,7 +1856,7 @@ maproot(EASTERN_KINGDOMS, BLASTED_LANDS, {
 				-- #endif
 			}),
 			i(10593, {	-- Imperfect Draenethyst Fragment (drops from pretty much the whole zone)
-				description = "A rare zone drop from any creature in the zone.",
+				description = [[~L.A_RARE_ZONE_DROP_FROM_ANY_CREATURE_IN_DESCRIPTION]],
 			}),
 			i(57178, {	-- Nightstalker Leg
 				timeline = { ADDED_4_0_3 },

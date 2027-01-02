@@ -12,7 +12,7 @@ instanceroot(2804, applyclassicphase(SOD_PHASE_FIVE, {	-- The Crystal Vale
 	groups = {
 		n(QUESTS, {
 			q(7785, {	-- Examine the Vessel
-				description = "This quest becomes available once you have looted either of the two Bindings of the Windseeker.\n\nWARNING: You may want to immediately travel to Silithus when you do as the Essence of the Firelord only drops from Ragnaros if you are on this quest!",
+				description = [[~L.THIS_QUEST_BECOMES_AVAILABLE_ONCE_YOU_HAVE_LOOTED_DESCRIPTION]],
 				qg = 14347,	-- Highlord Demitrian
 				provider = { "i", 19016 },	-- Vessel of Rebirth
 				coords = {
@@ -27,7 +27,7 @@ instanceroot(2804, applyclassicphase(SOD_PHASE_FIVE, {	-- The Crystal Vale
 				classes = SWORD_CLASSES,
 			}),
 			q(85442, {	-- Examine the Vessel
-				description = "This quest becomes available once you have looted either of the two Bindings of the Windseeker.\n\nWARNING: You may want to immediately travel to Silithus when you do as the Essence of the Firelord only drops from Ragnaros if you are on this quest!",
+				description = [[~L.THIS_QUEST_BECOMES_AVAILABLE_ONCE_YOU_HAVE_LOOTED_DESCRIPTION]],
 				qg = 232309,	-- Highlord Demitrian
 				provider = { "i", 19016 },	-- Vessel of Rebirth
 				maps = { MOLTEN_CORE },
@@ -140,7 +140,7 @@ instanceroot(2804, applyclassicphase(SOD_PHASE_FIVE, {	-- The Crystal Vale
 		}),
 		n(14435, {	-- Prince Thunderaan <The Wind Seeker>
 			sourceQuest = 7786,	-- Thunderaan the Windseeker
-			description = "This is a 40-man raid boss.",
+			description = [[~L.THIS_IS_A_MAN_RAID_BOSS_DESCRIPTION]],
 			modelScale = 20,
 			timeline = { REMOVED_1_15_4 },
 			groups = { i(19018) },	-- Dormant Wind Kissed Blade

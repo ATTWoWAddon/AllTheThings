@@ -840,7 +840,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, applyclassicphase(PHASE_FOUR,
 					}),
 				})),
 				q(8240, {	-- A Bijou for Zanza
-					description = "Costs 1 bijou of any color per turn in. There are 9 colors and 8 (+1 for Shaman/Paladin) classes in the game, as such, some guilds assign specific classes specific color bijous and treat one as a wild card.",
+					description = [[~L.COSTS_BIJOU_OF_ANY_COLOR_PER_TURN_IN_DESCRIPTION]],
 					qg = 15070,	-- Vinchaxa <Servitor of Zanza>
 					coord = { 14.5, 15.8, STRANGLETHORN_VALE },
 					cost = {
@@ -878,7 +878,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, applyclassicphase(PHASE_FOUR,
 					},
 				}),
 				q(8196, {	-- Essence Mangoes
-					description = "No. Stop. WHAT ARE YOU DOING! Do not waste your token on this FOR THE LOVE OF GOD!\n - Crieve",
+					description = [[~L.NO_STOP_WHAT_ARE_YOU_DOING_DO_NOT_DESCRIPTION]],
 					qg = 14921,	-- Rin'wosho the Trader <Zandalar Supplies & Repair>
 					coord = { 15.1, 16.0, STRANGLETHORN_VALE },
 					minReputation = { FACTION_ZANDALAR_TRIBE, HONORED },
@@ -950,7 +950,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, applyclassicphase(PHASE_FOUR,
 					},
 				}),
 				q(8183, {	-- The Heart of Hakkar
-					description = "Turning this quest in will cause a world buff to drop for those on the island or in Booty Bay. Announce when you're going to do this for folks looking to get WBs for raid!",
+					description = [[~L.TURNING_THIS_QUEST_IN_WILL_CAUSE_A_WORLD_DESCRIPTION]],
 					qs = 19802,	-- The Heart of Hakkar (QS!)
 					maps = { STRANGLETHORN_VALE },
 					lvl = 58,
@@ -1392,7 +1392,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, applyclassicphase(PHASE_FOUR,
 				}),
 			}),
 			o(180229, {	-- Jinxed Hoodoo Pile
-				description = "These can randomly mind control a nearby player. Be careful.\n\nAlso don't kill them! (Looking at you, Diz!)",
+				description = [[~L.THESE_CAN_RANDOMLY_MIND_CONTROL_A_NEARBY_PLAYER_DESCRIPTION]],
 				groups = {
 					i(19727, {	-- Blood Scythe
 						requireSkill = HERBALISM,
@@ -1459,16 +1459,16 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, applyclassicphase(PHASE_FOUR,
 				i(22637),	-- Primal Hakkari Idol
 			}),
 			o(180368, {	-- Tablet of Madness
-				description = "Alchemists with 300 skill can interact with the Tablet of Madness to learn the recipe.",
+				description = [[~L.ALCHEMISTS_WITH_SKILL_CAN_INTERACT_WITH_THE_TABLET_DESCRIPTION]],
 				requireSkill = ALCHEMY,
 				groups = { recipe(24266) },	-- Gurubashi Mojo Madness
 			}),
 			o(180327, {	-- Brazier of Madness
-				description = "There are tablets on the walls describing each boss; one of these tablets will indicate which boss will spawn by commenting that he is \"close to the edge of madness.\" The boss that spawns is chosen according to a spawn calendar, going by the day the instance ID was created.",
+				description = [[~L.THERE_ARE_TABLETS_ON_THE_WALLS_DESCRIBING_EACH_DESCRIPTION]],
 				cost = { { "i", 19931, 1 } },	-- Gurubashi Mojo Madness
 				groups = {
 					filter(TRINKET_F, {
-						description = "The following trinkets can be crafted by using a class-specific Punctured Voodoo Doll and one of each of the named reagents that drop from the madness bosses.",
+						description = [[~L.THE_FOLLOWING_TRINKETS_CAN_BE_CRAFTED_BY_USING_DESCRIPTION]],
 						groups = {
 							i(19951, {	-- Gri'lek's Charm of Might [Warrior]
 								cost = {
@@ -1594,7 +1594,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, applyclassicphase(PHASE_FOUR,
 			}),
 			n(15114, {	-- Gahz'ranka
 				sourceQuest = 8227,	-- Nat's Measuring Tape
-				description = "You can fish up Zulian Mudskunk from the Muddy Churning Waters in the instance and the lures can be purchased from Nat Pagle once you have turned in Nat's Measuring Tape.",
+				description = [[~L.YOU_CAN_FISH_UP_ZULIAN_MUDSKUNK_FROM_THE_DESCRIPTION]],
 				cost = {
 					{ "i", 19974, 1 },	-- Mudskunk Lure
 					{ "i", 19975, 5 },	-- Zulian Mudskunk

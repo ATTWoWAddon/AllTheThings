@@ -2,6 +2,62 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local COLLECT_AND_HAVE_ACTIVE_WITCHS_BOONS_EXCELLENCE_EXTRA_DESCRIPTION = createLocalizationString({
+	readable = "Collect and have active Witch's Boons: Excellence, Extra Pep, Rage, and Fortitude which...",
+	constant = "COLLECT_AND_HAVE_ACTIVE_WITCHS_BOONS_EXCELLENCE_EXTRA_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Collect and have active Witch's Boons: Excellence, Extra Pep, Rage, and Fortitude which are on a 5 minute timer and the debuff Witch's Curse: Newt. Debuffs can remove one of your buffs. Coords are possible brew spawn points.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "收集并保持以下女巫的恩赐处于激活状态：卓越、精力充沛、狂怒和坚韧，它们持续5分钟；同时还要有减益效果“女巫的诅咒：蝾螈”。减益效果可能会移除你的一个增益效果。坐标是药水可能刷新的位置。",
+		-- TODO: tw = "",
+	},
+});
+local TURN_IN_ALL_ITEMS_AT_DESCRIPTION = createLocalizationString({
+	readable = "Turn in all items at 44.90, 27.41.",
+	constant = "TURN_IN_ALL_ITEMS_AT_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Turn in all items at 44.90, 27.41.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在44.90, 27.41处上交所有物品。",
+		-- TODO: tw = "",
+	},
+});
+local CAN_BE_COMPLETED_AS_HORDE_BY_PURCHASING_ITEMS_DESCRIPTION = createLocalizationString({
+	readable = "Can be completed as Horde by purchasing items on the AH.",
+	constant = "CAN_BE_COMPLETED_AS_HORDE_BY_PURCHASING_ITEMS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Can be completed as Horde by purchasing items on the AH.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "部落玩家可以通过在拍卖行购买物品来完成。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(KUL_TIRAS, DRUSTVAR, {
 	timeline = { ADDED_8_0_1 },
 	groups = {
@@ -10,7 +66,7 @@ maproot(KUL_TIRAS, DRUSTVAR, {
 				sym = {{ "achievement_criteria" }},
 			}),
 			ach(13083, {	-- Better, Faster, Stronger
-				description = "Collect and have active Witch's Boons: Excellence, Extra Pep, Rage, and Fortitude which are on a 5 minute timer and the debuff Witch's Curse: Newt. Debuffs can remove one of your buffs. Coords are possible brew spawn points.",
+				description = COLLECT_AND_HAVE_ACTIVE_WITCHS_BOONS_EXCELLENCE_EXTRA_DESCRIPTION,
 				coords = {
 					{ 25.00, 53.35, DRUSTVAR },
 					{ 22.64, 54.18, DRUSTVAR },
@@ -223,7 +279,7 @@ maproot(KUL_TIRAS, DRUSTVAR, {
 			ach(12557),	-- Explore Drustvar
 			ach(13082, {	-- Everything Old Is New Again
 				races = ALLIANCE_ONLY,
-				description = "Turn in all items at 44.90, 27.41.",
+				description = TURN_IN_ALL_ITEMS_AT_DESCRIPTION,
 				coord = { 44.90, 27.41, DRUSTVAR },
 				sym = {{ "achievement_criteria" }},
 			}),
@@ -231,7 +287,7 @@ maproot(KUL_TIRAS, DRUSTVAR, {
 				races = ALLIANCE_ONLY,
 			}),
 			ach(13087, {	-- Sausage Sampler
-				description = "Can be completed as Horde by purchasing items on the AH.",
+				description = CAN_BE_COMPLETED_AS_HORDE_BY_PURCHASING_ITEMS_DESCRIPTION,
 			}),
 			pvp(ach(12579)),	-- Tour of Duty: Drustvar
 			ach(12995),	-- Treasures of Drustvar

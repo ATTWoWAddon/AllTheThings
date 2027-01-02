@@ -1,6 +1,27 @@
 -------------------------------------------
 --    C H A R A C T E R   M O D U L E    --
 -------------------------------------------
+
+-- Descriptions used by this file.
+local THESE_ARE_GAINED_BY_CREATING_A_LEVEL_TRIAL_DESCRIPTION = createLocalizationString({
+	readable = "These are gained by creating a Level 48 Trial of that particular class. Each class has...",
+	constant = "THESE_ARE_GAINED_BY_CREATING_A_LEVEL_TRIAL_DESCRIPTION",
+	export = true,
+	text = {
+		en = "These are gained by creating a Level 48 Trial of that particular class. Each class has one default spec except Shamans, Druids and Hunters.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "这些是通过创建该职业的48级职业试玩角色获得的。除萨满祭司、德鲁伊和猎人外，每个职业只有一个默认专精。",
+		-- TODO: tw = "",
+	},
+});
+
 root(ROOTS.Character, n(CLASS_TRIAL, {
 	expansion(EXPANSION.SL, {
 		n(LEVEL_FOURTY_EIGHT, {
@@ -8,7 +29,7 @@ root(ROOTS.Character, n(CLASS_TRIAL, {
 			-- Note: [As of August 18th, 2018 110 trials have been implemented and use same itemID's as boosting]
 			-- Note: [As of October 13th, 2020 Level 110 trials became Level 48 trials]
 			-- Note: [As of November 11th, 2021 48 Trials became 50 Trials with a mix of ids from 48 Trials and 50 (SL Char Boost)]
-			description = "These are gained by creating a Level 48 Trial of that particular class. Each class has one default spec except Shamans, Druids and Hunters.",
+			description = THESE_ARE_GAINED_BY_CREATING_A_LEVEL_TRIAL_DESCRIPTION,
 			timeline = { ADDED_8_0_1, REMOVED_9_0_1 },
 			lvl = 48,
 			groups = {

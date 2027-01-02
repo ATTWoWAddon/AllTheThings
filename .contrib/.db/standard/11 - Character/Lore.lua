@@ -1,11 +1,50 @@
 -------------------------------------------
 --    C H A R A C T E R   M O D U L E    --
 -------------------------------------------
+
+-- Descriptions used by this file.
+local TO_UNLOCK_THIS_QUESTLINE_YOU_NEED_TO_BE_5790C_DESCRIPTION = createLocalizationString({
+	readable = "To unlock this questline you need to be logged in on a level 60 Blood Elf.",
+	constant = "TO_UNLOCK_THIS_QUESTLINE_YOU_NEED_TO_BE_5790C_DESCRIPTION",
+	export = true,
+	text = {
+		en = "To unlock this questline you need to be logged in on a |cFFa335eelevel 60 Blood Elf|r.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "要解锁此任务线，你需要登录一名|cFFa335ee60级血精灵|r。",
+		-- TODO: tw = "",
+	},
+});
+local TO_UNLOCK_THIS_QUESTLINE_YOU_NEED_TO_BE_2A0C5_DESCRIPTION = createLocalizationString({
+	readable = "To unlock this questline you need to be logged in on a level 50 Dark Iron Dwarf and com...",
+	constant = "TO_UNLOCK_THIS_QUESTLINE_YOU_NEED_TO_BE_2A0C5_DESCRIPTION",
+	export = true,
+	text = {
+		en = "To unlock this questline you need to be logged in on a |cFFa335eelevel 50 Dark Iron Dwarf|r and completed |cFFFFD700 Heritage o' the Dark Iron|r, The Dark Iron Dwarf Heritage Quest.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "要解锁此任务线，你需要登录一名|cFFa335ee50级黑铁矮人|r，并已完成|cFFFFD700黑铁传承|r，即黑铁矮人传承任务。",
+		-- TODO: tw = "",
+	},
+});
+
 root(ROOTS.Character, n(LORE, {
 	timeline = { ADDED_9_2_5 },
 	groups = {
 		race(BLOODELF, bubbleDown({ races = { BLOODELF } }, {
-			description = "To unlock this questline you need to be logged in on a |cFFa335eelevel 60 Blood Elf|r.",
+			description = TO_UNLOCK_THIS_QUESTLINE_YOU_NEED_TO_BE_5790C_DESCRIPTION,
 			groups = bubbleDown({
 				minReputation = { FACTION_SILVERMOON_CITY, EXALTED }
 			}, {
@@ -131,7 +170,7 @@ root(ROOTS.Character, n(LORE, {
 			}),
 		})),
 		race(DARKIRON, bubbleDown({ races = { DARKIRON } }, {
-			description = "To unlock this questline you need to be logged in on a |cFFa335eelevel 50 Dark Iron Dwarf|r and completed |cFFFFD700 Heritage o' the Dark Iron|r, The Dark Iron Dwarf Heritage Quest.",
+			description = TO_UNLOCK_THIS_QUESTLINE_YOU_NEED_TO_BE_2A0C5_DESCRIPTION,
 			groups = {
 				q(63494, {	-- The Anvil-Thane's Designs
 					sourceQuests = { 51483 },	-- Heritage o' the Dark Iron

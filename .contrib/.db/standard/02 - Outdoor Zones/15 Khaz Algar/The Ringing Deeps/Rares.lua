@@ -2,6 +2,98 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local FLYING_AROUND_ENTIRE_EARTHENWORKS_LOCATION_DESCRIPTION = createLocalizationString({
+	readable = "Flying around entire Earthenworks location.",
+	constant = "FLYING_AROUND_ENTIRE_EARTHENWORKS_LOCATION_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Flying around entire Earthenworks location.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在整个土灵工坊区域上空盘旋飞行。",
+		-- TODO: tw = "",
+	},
+});
+local INTERACT_WITH_LEVERS_LOCATED_ACROSS_THE_ZONE_WITHIN_DESCRIPTION = createLocalizationString({
+	readable = "Interact with 5 levers located across the zone within 10 seconds to summon this rare.",
+	constant = "INTERACT_WITH_LEVERS_LOCATED_ACROSS_THE_ZONE_WITHIN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Interact with 5 levers located across the zone within 10 seconds to summon this rare.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "与散布于该区域的 5 个拉杆互动，并在 10 秒内完成，以召唤此稀有生物。",
+		-- TODO: tw = "",
+	},
+});
+local FLYING_AROUND_DESCRIPTION = createLocalizationString({
+	readable = "Flying around",
+	constant = "FLYING_AROUND_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Flying around",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "四处盘旋飞行",
+		-- TODO: tw = "",
+	},
+});
+local KILL_ROOTS_OF_TRUNGAL_ON_WAY_TO_HIM_DESCRIPTION = createLocalizationString({
+	readable = "Kill roots of Trungal on way to him to make him jump out of terrain.",
+	constant = "KILL_ROOTS_OF_TRUNGAL_ON_WAY_TO_HIM_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Kill roots of Trungal on way to him to make him jump out of terrain.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在前往特伦加尔途中击杀他的根须，迫使其从地形中跳出。",
+		-- TODO: tw = "",
+	},
+});
+local FLYING_AROUND_PRETTY_HIGH_DESCRIPTION = createLocalizationString({
+	readable = "Flying around pretty high.",
+	constant = "FLYING_AROUND_PRETTY_HIGH_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Flying around pretty high.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在相当高的高空盘旋飞行。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(KHAZ_ALGAR, THE_RINGING_DEEPS, {
 	n(RARES, sharedData({
 		isDaily = true,
@@ -43,7 +135,7 @@ maproot(KHAZ_ALGAR, THE_RINGING_DEEPS, {
 			},
 		}),
 		n(220286, {	-- Deepflayer Broodmother
-			description = "Flying around entire Earthenworks location.",
+			description = FLYING_AROUND_ENTIRE_EARTHENWORKS_LOCATION_DESCRIPTION,
 			coords = {
 				{ 53.1, 21.7, THE_RINGING_DEEPS },
 				{ 55.6, 12.6, THE_RINGING_DEEPS },
@@ -90,7 +182,7 @@ maproot(KHAZ_ALGAR, THE_RINGING_DEEPS, {
 			},
 		}),
 		n(220285, {	-- Lurker of the Deeps <Displaced Sea Horror>
-			description = "Interact with 5 levers located across the zone within 10 seconds to summon this rare.",
+			description = INTERACT_WITH_LEVERS_LOCATED_ACROSS_THE_ZONE_WITHIN_DESCRIPTION,
 			coords = {
 				{ 60.8, 76.6, THE_RINGING_DEEPS },	-- Lurker of the Deeps
 				{ 49.5, 8.8, THE_RINGING_DEEPS },	-- Lever 1
@@ -110,7 +202,7 @@ maproot(KHAZ_ALGAR, THE_RINGING_DEEPS, {
 			},
 		}),
 		n(221217, {	-- Spore-Infused Shalewing
-			description = "Flying around",
+			description = FLYING_AROUND_DESCRIPTION,
 			coords = {
 				{ 67.5, 45.9, THE_RINGING_DEEPS },
 				{ 65.7, 46.6, THE_RINGING_DEEPS },
@@ -135,7 +227,7 @@ maproot(KHAZ_ALGAR, THE_RINGING_DEEPS, {
 			},
 		}),
 		n(220268, {	-- Trungal
-			description = "Kill roots of Trungal on way to him to make him jump out of terrain.",
+			description = KILL_ROOTS_OF_TRUNGAL_ON_WAY_TO_HIM_DESCRIPTION,
 			coord = { 71.8, 46.3, THE_RINGING_DEEPS },
 			questID = 80574,
 			groups = {
@@ -168,7 +260,7 @@ maproot(KHAZ_ALGAR, THE_RINGING_DEEPS, {
 			},
 		}),
 		n(220276, {	-- Candleflyer Captain
-			description = "Flying around pretty high.",
+			description = FLYING_AROUND_PRETTY_HIGH_DESCRIPTION,
 			coord = { 66.5, 29.9, THE_RINGING_DEEPS },
 			questID = 80505,
 			groups = {

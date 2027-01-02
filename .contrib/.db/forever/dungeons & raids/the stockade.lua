@@ -127,7 +127,7 @@ instanceroot(238, {	-- The Stockade
 			}),
 		}),
 		n(1720, {	-- Bruegal Ironknuckle
-			description = "This is a rare that was not always present.",
+			description = [[~L.THIS_IS_A_RARE_THAT_WAS_NOT_ALWAYS_DESCRIPTION]],
 			groups = {
 				i(2942),	-- Iron Knuckles
 				i(3228),	-- Jimmied Handcuffs

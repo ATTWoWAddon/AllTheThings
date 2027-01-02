@@ -1,9 +1,479 @@
+-- #if AFTER 3.3.0.10805
+-- Descriptions used by this file.
+local REWARDED_FOR_COMPLETING_A_RANDOM_CLASSIC_DUNGEON_DESCRIPTION = createLocalizationString({
+	readable = "Rewarded for completing a random 'Classic' dungeon.",
+	constant = "REWARDED_FOR_COMPLETING_A_RANDOM_CLASSIC_DUNGEON_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Rewarded for completing a random 'Classic' dungeon.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "完成随机“经典”地下城后奖励。",
+		-- TODO: tw = "",
+	},
+});
+local REWARDED_FOR_COMPLETING_A_RANDOM_DUNGEON_IN_THE_DESCRIPTION = createLocalizationString({
+	readable = "Rewarded for completing a random dungeon in the level 15-25 range.",
+	constant = "REWARDED_FOR_COMPLETING_A_RANDOM_DUNGEON_IN_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Rewarded for completing a random dungeon in the level 15-25 range.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "完成等级 15-25 范围内的随机地下城后奖励。",
+		-- TODO: tw = "",
+	},
+});
+local REWARDED_FOR_COMPLETING_A_RANDOM_DUNGEON_IN_THE_0101A_DESCRIPTION = createLocalizationString({
+	readable = "Rewarded for completing a random dungeon in the level 26-35 range.",
+	constant = "REWARDED_FOR_COMPLETING_A_RANDOM_DUNGEON_IN_THE_0101A_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Rewarded for completing a random dungeon in the level 26-35 range.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "完成等级 26-35 范围内的随机地下城后奖励。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_IS_ONLY_REWARDED_FOR_COMPLETING_MARAUDON_EARTH_DESCRIPTION = createLocalizationString({
+	readable = "This is only rewarded for completing Maraudon - Earth Song Falls (level 36-39 range).",
+	constant = "THIS_IS_ONLY_REWARDED_FOR_COMPLETING_MARAUDON_EARTH_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This is only rewarded for completing Maraudon - Earth Song Falls (level 36-39 range).",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "仅完成玛拉顿 - 大地之歌瀑布（等级 36-39 范围）后奖励。",
+		-- TODO: tw = "",
+	},
+});
+local THESE_MAY_ONLY_BE_AVAILABLE_AT_LEVEL_DESCRIPTION = createLocalizationString({
+	readable = "These may only be available at level 40+.",
+	constant = "THESE_MAY_ONLY_BE_AVAILABLE_AT_LEVEL_DESCRIPTION",
+	export = true,
+	text = {
+		en = "These may only be available at level 40+.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "这些可能仅在 40 级及以上可用。",
+		-- TODO: tw = "",
+	},
+});
+local THESE_MAY_ONLY_BE_AVAILABLE_BELOW_LEVEL_DESCRIPTION = createLocalizationString({
+	readable = "These may only be available below level 40.",
+	constant = "THESE_MAY_ONLY_BE_AVAILABLE_BELOW_LEVEL_DESCRIPTION",
+	export = true,
+	text = {
+		en = "These may only be available below level 40.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "这些可能仅在 40 级以下可用。",
+		-- TODO: tw = "",
+	},
+});
+local REWARDED_FOR_COMPLETING_A_RANDOM_DUNGEON_IN_THE_5CBD7_DESCRIPTION = createLocalizationString({
+	readable = "Rewarded for completing a random dungeon in the level 40-45 range.",
+	constant = "REWARDED_FOR_COMPLETING_A_RANDOM_DUNGEON_IN_THE_5CBD7_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Rewarded for completing a random dungeon in the level 40-45 range.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "完成等级 40-45 范围内的随机地下城后奖励。",
+		-- TODO: tw = "",
+	},
+});
+local REWARDED_FOR_COMPLETING_A_RANDOM_DUNGEON_IN_THE_5A7D0_DESCRIPTION = createLocalizationString({
+	readable = "Rewarded for completing a random dungeon in the level 36-45 range.",
+	constant = "REWARDED_FOR_COMPLETING_A_RANDOM_DUNGEON_IN_THE_5A7D0_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Rewarded for completing a random dungeon in the level 36-45 range.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "完成等级 36-45 范围内的随机地下城后奖励。",
+		-- TODO: tw = "",
+	},
+});
+local REWARDED_FOR_COMPLETING_A_RANDOM_DUNGEON_IN_THE_23BAF_DESCRIPTION = createLocalizationString({
+	readable = "Rewarded for completing a random dungeon in the level 46-55 range.",
+	constant = "REWARDED_FOR_COMPLETING_A_RANDOM_DUNGEON_IN_THE_23BAF_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Rewarded for completing a random dungeon in the level 46-55 range.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "完成等级 46-55 范围内的随机地下城后奖励。",
+		-- TODO: tw = "",
+	},
+});
+local REWARDED_FOR_COMPLETING_A_RANDOM_DUNGEON_IN_THE_186E8_DESCRIPTION = createLocalizationString({
+	readable = "Rewarded for completing a random dungeon in the level 56-60 range.",
+	constant = "REWARDED_FOR_COMPLETING_A_RANDOM_DUNGEON_IN_THE_186E8_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Rewarded for completing a random dungeon in the level 56-60 range.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "完成等级 56-60 范围内的随机地下城后奖励。",
+		-- TODO: tw = "",
+	},
+});
+local REWARDED_FOR_COMPLETING_A_RANDOM_THE_BURNING_CRUSADE_DESCRIPTION = createLocalizationString({
+	readable = "Rewarded for completing a random 'The Burning Crusade' dungeon during leveling or respe...",
+	constant = "REWARDED_FOR_COMPLETING_A_RANDOM_THE_BURNING_CRUSADE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Rewarded for completing a random 'The Burning Crusade' dungeon during leveling or respective Timewalking event.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在升级过程中或对应的时光漫游活动期间，完成随机“燃烧的远征”地下城后奖励。",
+		-- TODO: tw = "",
+	},
+});
+local REWARDED_FOR_COMPLETING_A_RANDOM_THE_BURNING_CRUSADE_A5699_DESCRIPTION = createLocalizationString({
+	readable = "Rewarded for completing a random 'The Burning Crusade' dungeon during leveling.",
+	constant = "REWARDED_FOR_COMPLETING_A_RANDOM_THE_BURNING_CRUSADE_A5699_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Rewarded for completing a random 'The Burning Crusade' dungeon during leveling.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在升级过程中完成随机“燃烧的远征”地下城后奖励。",
+		-- TODO: tw = "",
+	},
+});
+local REWARDED_FOR_COMPLETING_A_RANDOM_DUNGEON_IN_THE_A5A1F_DESCRIPTION = createLocalizationString({
+	readable = "Rewarded for completing a random dungeon in the level 60-64 range.",
+	constant = "REWARDED_FOR_COMPLETING_A_RANDOM_DUNGEON_IN_THE_A5A1F_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Rewarded for completing a random dungeon in the level 60-64 range.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "完成等级 60-64 范围内的随机地下城后奖励。",
+		-- TODO: tw = "",
+	},
+});
+local REWARDED_FOR_COMPLETING_A_RANDOM_DUNGEON_IN_THE_FA15A_DESCRIPTION = createLocalizationString({
+	readable = "Rewarded for completing a random dungeon in the level 65-70 range.",
+	constant = "REWARDED_FOR_COMPLETING_A_RANDOM_DUNGEON_IN_THE_FA15A_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Rewarded for completing a random dungeon in the level 65-70 range.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "完成等级 65-70 范围内的随机地下城后奖励。",
+		-- TODO: tw = "",
+	},
+});
+local REWARDED_FOR_COMPLETING_A_RANDOM_WRATH_OF_THE_DESCRIPTION = createLocalizationString({
+	readable = "Rewarded for completing a random 'Wrath of the Lich King' dungeon during leveling or re...",
+	constant = "REWARDED_FOR_COMPLETING_A_RANDOM_WRATH_OF_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Rewarded for completing a random 'Wrath of the Lich King' dungeon during leveling or respective Timewalking event.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在升级过程中或对应的时光漫游活动期间，完成随机“巫妖王之怒”地下城后奖励。",
+		-- TODO: tw = "",
+	},
+});
+local REWARDED_FOR_COMPLETING_A_RANDOM_WRATH_OF_THE_AAE66_DESCRIPTION = createLocalizationString({
+	readable = "Rewarded for completing a random 'Wrath of the Lich King' dungeon during leveling.",
+	constant = "REWARDED_FOR_COMPLETING_A_RANDOM_WRATH_OF_THE_AAE66_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Rewarded for completing a random 'Wrath of the Lich King' dungeon during leveling.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在升级过程中完成随机“巫妖王之怒”地下城后奖励。",
+		-- TODO: tw = "",
+	},
+});
+local REWARDED_FOR_COMPLETING_A_RANDOM_WRATH_OF_THE_95164_DESCRIPTION = createLocalizationString({
+	readable = "Rewarded for completing a random 'Wrath of the Lich King' dungeon in the level 70-74 ra...",
+	constant = "REWARDED_FOR_COMPLETING_A_RANDOM_WRATH_OF_THE_95164_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Rewarded for completing a random 'Wrath of the Lich King' dungeon in the level 70-74 range.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "完成等级 70-74 范围内的随机“巫妖王之怒”地下城后奖励。",
+		-- TODO: tw = "",
+	},
+});
+local REWARDED_FOR_COMPLETING_A_RANDOM_WRATH_OF_THE_A01FE_DESCRIPTION = createLocalizationString({
+	readable = "Rewarded for completing a random 'Wrath of the Lich King' dungeon in the level 75-80 ra...",
+	constant = "REWARDED_FOR_COMPLETING_A_RANDOM_WRATH_OF_THE_A01FE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Rewarded for completing a random 'Wrath of the Lich King' dungeon in the level 75-80 range.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "完成等级 75-80 范围内的随机“巫妖王之怒”地下城后奖励。",
+		-- TODO: tw = "",
+	},
+});
+local REWARDED_FOR_COMPLETING_A_RANDOM_CATACLYSM_DUNGEON_DURING_DESCRIPTION = createLocalizationString({
+	readable = "Rewarded for completing a random 'Cataclysm' dungeon during leveling or respective Time...",
+	constant = "REWARDED_FOR_COMPLETING_A_RANDOM_CATACLYSM_DUNGEON_DURING_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Rewarded for completing a random 'Cataclysm' dungeon during leveling or respective Timewalking event.\nBag contents might be slightly off due to 7.3.5 adjustments and still running for confirmation.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在升级过程中或对应的时光漫游活动期间，完成随机“大灾变”地下城后奖励。\n由于 7.3.5 的调整，背包内容可能略有出入，目前仍在确认中。",
+		-- TODO: tw = "",
+	},
+});
+local REWARDED_FOR_COMPLETING_A_RANDOM_CATACLYSM_DUNGEON_DURING_C2BF4_DESCRIPTION = createLocalizationString({
+	readable = "Rewarded for completing a random 'Cataclysm' dungeon during leveling. Bag contents migh...",
+	constant = "REWARDED_FOR_COMPLETING_A_RANDOM_CATACLYSM_DUNGEON_DURING_C2BF4_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Rewarded for completing a random 'Cataclysm' dungeon during leveling.\nBag contents might be slightly off due to 7.3.5 adjustments and still running for confirmation.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在升级过程中完成随机“大灾变”地下城后奖励。\n由于 7.3.5 的调整，背包内容可能略有出入，目前仍在确认中。",
+		-- TODO: tw = "",
+	},
+});
+local REWARDED_FOR_COMPLETING_A_RANDOM_CATACLYSM_DUNGEON_IN_DESCRIPTION = createLocalizationString({
+	readable = "Rewarded for completing a random 'Cataclysm' dungeon in the level 80-84 range.",
+	constant = "REWARDED_FOR_COMPLETING_A_RANDOM_CATACLYSM_DUNGEON_IN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Rewarded for completing a random 'Cataclysm' dungeon in the level 80-84 range.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "完成等级 80-84 范围内的随机“大灾变”地下城后奖励。",
+		-- TODO: tw = "",
+	},
+});
+local REWARDED_FOR_COMPLETING_A_RANDOM_CATACLYSM_DUNGEON_IN_B37D3_DESCRIPTION = createLocalizationString({
+	readable = "Rewarded for completing a random 'Cataclysm' dungeon in the level 84-85 range.",
+	constant = "REWARDED_FOR_COMPLETING_A_RANDOM_CATACLYSM_DUNGEON_IN_B37D3_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Rewarded for completing a random 'Cataclysm' dungeon in the level 84-85 range.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "完成等级 84-85 范围内的随机“大灾变”地下城后奖励。",
+		-- TODO: tw = "",
+	},
+});
+local REWARDED_FOR_COMPLETING_A_RANDOM_MISTS_OF_PANDARIA_DESCRIPTION = createLocalizationString({
+	readable = "Rewarded for completing a random 'Mists of Pandaria' dungeon during leveling or respect...",
+	constant = "REWARDED_FOR_COMPLETING_A_RANDOM_MISTS_OF_PANDARIA_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Rewarded for completing a random 'Mists of Pandaria' dungeon during leveling or respective Timewalking event.\nBag contents might be slightly off due to 7.3.5 adjustments and still running for confirmation.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在升级过程中或对应的时光漫游活动期间，完成随机“熊猫人之谜”地下城后奖励。\n由于 7.3.5 的调整，背包内容可能略有出入，目前仍在确认中。",
+		-- TODO: tw = "",
+	},
+});
+local REWARDED_FOR_COMPLETING_A_RANDOM_MISTS_OF_PANDARIA_D5FE1_DESCRIPTION = createLocalizationString({
+	readable = "Rewarded for completing a random 'Mists of Pandaria' dungeon during leveling. Bag conte...",
+	constant = "REWARDED_FOR_COMPLETING_A_RANDOM_MISTS_OF_PANDARIA_D5FE1_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Rewarded for completing a random 'Mists of Pandaria' dungeon during leveling.\nBag contents might be slightly off due to 7.3.5 adjustments and still running for confirmation.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在升级过程中完成随机“熊猫人之谜”地下城后奖励。\n由于 7.3.5 的调整，背包内容可能略有出入，目前仍在确认中。",
+		-- TODO: tw = "",
+	},
+});
+local REWARDED_FOR_COMPLETING_A_RANDOM_MISTS_OF_PANDARIA_7F409_DESCRIPTION = createLocalizationString({
+	readable = "Rewarded for completing a random 'Mists of Pandaria' dungeon in the level 85-89 range.",
+	constant = "REWARDED_FOR_COMPLETING_A_RANDOM_MISTS_OF_PANDARIA_7F409_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Rewarded for completing a random 'Mists of Pandaria' dungeon in the level 85-89 range.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "完成等级 85-89 范围内的随机“熊猫人之谜”地下城后奖励。",
+		-- TODO: tw = "",
+	},
+});
+local REWARDED_FOR_COMPLETING_A_RANDOM_MISTS_OF_PANDARIA_7853E_DESCRIPTION = createLocalizationString({
+	readable = "Rewarded for completing a random 'Mists of Pandaria' dungeon in the level 88-89 range.",
+	constant = "REWARDED_FOR_COMPLETING_A_RANDOM_MISTS_OF_PANDARIA_7853E_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Rewarded for completing a random 'Mists of Pandaria' dungeon in the level 88-89 range.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "完成等级 88-89 范围内的随机“熊猫人之谜”地下城后奖励。",
+		-- TODO: tw = "",
+	},
+});
+
 --------------------------------------------------
 --    G R O U P   F I N D E R   M O D U L E     --
 --------------------------------------------------
 -- CRIEVE NOTE: Once MOP Classic omes around, double check the MOP section.
 -- And someone will need to look at everything starting from 6.0.1.18500 down during WOD.
--- #if AFTER 3.3.0.10805
 applyclassicphase(WRATH_PHASE_FOUR, root(ROOTS.GroupFinder, {
 	n(ACHIEVEMENTS, {
 		ach(4476, {	-- Looking For More
@@ -24,7 +494,7 @@ applyclassicphase(WRATH_PHASE_FOUR, root(ROOTS.GroupFinder, {
 	}),
 	expansion(EXPANSION.CLASSIC, {
 		i(156683, {	-- Satchel of Helpful Goods [Level 7-50]
-			description = "Rewarded for completing a random 'Classic' dungeon.",
+			description = REWARDED_FOR_COMPLETING_A_RANDOM_CLASSIC_DUNGEON_DESCRIPTION,
 			timeline = { ADDED_7_3_5 },
 			groups = {
 				i(51982),			-- Earthbound Boots				— 01/14/22
@@ -71,7 +541,7 @@ applyclassicphase(WRATH_PHASE_FOUR, root(ROOTS.GroupFinder, {
 			},
 		}),
 		i(51999, {	-- Satchel of Helpful Goods 15-25
-			description = "Rewarded for completing a random dungeon in the level 15-25 range.",
+			description = REWARDED_FOR_COMPLETING_A_RANDOM_DUNGEON_IN_THE_DESCRIPTION,
 			timeline = { ADDED_3_3_0, REMOVED_7_3_5 },
 			groups = {
 				i(51994),	-- Tumultuous Cloak [INT]
@@ -87,7 +557,7 @@ applyclassicphase(WRATH_PHASE_FOUR, root(ROOTS.GroupFinder, {
 			},
 		}),
 		i(52000, {	-- Satchel of Helpful Goods 26-35
-			description = "Rewarded for completing a random dungeon in the level 26-35 range.",
+			description = REWARDED_FOR_COMPLETING_A_RANDOM_DUNGEON_IN_THE_0101A_DESCRIPTION,
 			timeline = { ADDED_3_3_0, REMOVED_7_3_5 },
 			groups = {
 				i(51996),	-- Tumultuous Necklace
@@ -102,34 +572,34 @@ applyclassicphase(WRATH_PHASE_FOUR, root(ROOTS.GroupFinder, {
 			},
 		}),
 		i(67248, {	-- Satchel of Helpful Goods 35-39 [CATA+]
-			description = "This is only rewarded for completing Maraudon - Earth Song Falls (level 36-39 range).",
+			description = THIS_IS_ONLY_REWARDED_FOR_COMPLETING_MARAUDON_EARTH_DESCRIPTION,
 			timeline = { ADDED_4_0_1, REMOVED_7_3_5 },
 			groups = {
 				i(51976),	-- Earthbound Shoulderguards
 				i(51974),	-- Enumerated Shoulderpads
 				i(51984, {	-- Stalwart Shoulderpads
 					-- #if BEFORE 7.3.5
-					description = "These may only be available at level 40+.",
+					description = THESE_MAY_ONLY_BE_AVAILABLE_AT_LEVEL_DESCRIPTION,
 					-- #endif
 				}),
 				i(51997, {	-- Stalwart Spaulders
 					-- #if BEFORE 7.3.5
-					description = "These may only be available below level 40.",
+					description = THESE_MAY_ONLY_BE_AVAILABLE_BELOW_LEVEL_DESCRIPTION,
 					-- #endif
 				}),
 				i(51966, {	-- Vigorous Spaulders
 					-- #if BEFORE 7.3.5
-					description = "These may only be available at level 40+.",
+					description = THESE_MAY_ONLY_BE_AVAILABLE_AT_LEVEL_DESCRIPTION,
 					-- #endif
 				}),
 				i(51998, {	-- Vigorous Spaulders
 					-- #if BEFORE 7.3.5
-					description = "These may only be available below level 40.",
+					description = THESE_MAY_ONLY_BE_AVAILABLE_BELOW_LEVEL_DESCRIPTION,
 					-- #endif
 				}),
 				i(143583, {	-- Stalwart Grips
 					-- #if BEFORE 7.3.5
-					description = "These may only be available at level 40+.",
+					description = THESE_MAY_ONLY_BE_AVAILABLE_AT_LEVEL_DESCRIPTION,
 					-- #endif
 					timeline = { ADDED_7_1_0, REMOVED_7_3_5 },
 				}),
@@ -137,11 +607,10 @@ applyclassicphase(WRATH_PHASE_FOUR, root(ROOTS.GroupFinder, {
 			},
 		}),
 		i(52001, {	-- Satchel of Helpful Goods 40-45 [36-45 in wrath]
-			description =
 				-- #if AFTER CATA
-				"Rewarded for completing a random dungeon in the level 40-45 range.",
+				description = REWARDED_FOR_COMPLETING_A_RANDOM_DUNGEON_IN_THE_5CBD7_DESCRIPTION,
 				-- #else
-				"Rewarded for completing a random dungeon in the level 36-45 range.",
+				description = REWARDED_FOR_COMPLETING_A_RANDOM_DUNGEON_IN_THE_5A7D0_DESCRIPTION,
 				-- #endif
 			timeline = { ADDED_3_3_0, REMOVED_7_3_5 },
 			groups = {
@@ -153,7 +622,7 @@ applyclassicphase(WRATH_PHASE_FOUR, root(ROOTS.GroupFinder, {
 			},
 		}),
 		i(52002, {	-- Satchel of Helpful Goods 46-55
-			description = "Rewarded for completing a random dungeon in the level 46-55 range.",
+			description = REWARDED_FOR_COMPLETING_A_RANDOM_DUNGEON_IN_THE_23BAF_DESCRIPTION,
 			timeline = { ADDED_3_3_0, REMOVED_7_3_5 },
 			groups = {
 				i(51982),	-- Earthbound Boots
@@ -167,7 +636,7 @@ applyclassicphase(WRATH_PHASE_FOUR, root(ROOTS.GroupFinder, {
 			},
 		}),
 		i(52003, {	-- Satchel of Helpful Goods 56-60
-			description = "Rewarded for completing a random dungeon in the level 56-60 range.",
+			description = REWARDED_FOR_COMPLETING_A_RANDOM_DUNGEON_IN_THE_186E8_DESCRIPTION,
 			timeline = { ADDED_3_3_0, REMOVED_7_3_5 },
 			groups = {
 				i(51993),	-- Turbulent Cloak
@@ -180,11 +649,10 @@ applyclassicphase(WRATH_PHASE_FOUR, root(ROOTS.GroupFinder, {
 	}),
 	expansion(EXPANSION.TBC, {
 		i(156682, {	-- Otherworldy Satchel of Helpful Goods
-			description =
 				-- #if AFTER 10.1.5
-				"Rewarded for completing a random 'The Burning Crusade' dungeon during leveling or respective Timewalking event.",
+				description = REWARDED_FOR_COMPLETING_A_RANDOM_THE_BURNING_CRUSADE_DESCRIPTION,
 				-- #else
-				"Rewarded for completing a random 'The Burning Crusade' dungeon during leveling.",
+				description = REWARDED_FOR_COMPLETING_A_RANDOM_THE_BURNING_CRUSADE_A5699_DESCRIPTION,
 				-- #endif
 			timeline = { ADDED_7_3_5 },
 			groups = {
@@ -232,7 +700,7 @@ applyclassicphase(WRATH_PHASE_FOUR, root(ROOTS.GroupFinder, {
 			},
 		}),
 		i(52004, {	-- Satchel of Helpful Goods 60-64
-			description = "Rewarded for completing a random dungeon in the level 60-64 range.",
+			description = REWARDED_FOR_COMPLETING_A_RANDOM_DUNGEON_IN_THE_A5A1F_DESCRIPTION,
 			timeline = { ADDED_3_3_0, REMOVED_7_3_5 },
 			groups = {
 				i(51995),	-- Turbulent Necklace
@@ -243,7 +711,7 @@ applyclassicphase(WRATH_PHASE_FOUR, root(ROOTS.GroupFinder, {
 			},
 		}),
 		i(52005, {	-- Satchel of Helpful Goods 65-70
-			description = "Rewarded for completing a random dungeon in the level 65-70 range.",
+			description = REWARDED_FOR_COMPLETING_A_RANDOM_DUNGEON_IN_THE_FA15A_DESCRIPTION,
 			timeline = { ADDED_3_3_0, REMOVED_7_3_5 },
 			groups = {
 				i(51991),	-- Turbulent Signet
@@ -257,11 +725,10 @@ applyclassicphase(WRATH_PHASE_FOUR, root(ROOTS.GroupFinder, {
 	-- #if AFTER 6.0.1.18500
 	expansion(EXPANSION.WRATH, {
 		i(156688, {	-- Icy Satchel of Helpful Goods
-			description =
 				-- #if AFTER 10.1.5
-				"Rewarded for completing a random 'Wrath of the Lich King' dungeon during leveling or respective Timewalking event.",
+				description = REWARDED_FOR_COMPLETING_A_RANDOM_WRATH_OF_THE_DESCRIPTION,
 				-- #else
-				"Rewarded for completing a random 'Wrath of the Lich King' dungeon during leveling.",
+				description = REWARDED_FOR_COMPLETING_A_RANDOM_WRATH_OF_THE_AAE66_DESCRIPTION,
 				-- #endif
 			timeline = { ADDED_7_3_5 },
 			groups = {
@@ -290,7 +757,7 @@ applyclassicphase(WRATH_PHASE_FOUR, root(ROOTS.GroupFinder, {
 			},
 		}),
 		i(114634, {	-- Icy Satchel of Helpful Goods 70-74
-			description = "Rewarded for completing a random 'Wrath of the Lich King' dungeon in the level 70-74 range.",
+			description = REWARDED_FOR_COMPLETING_A_RANDOM_WRATH_OF_THE_95164_DESCRIPTION,
 			timeline = { ADDED_6_0_2, REMOVED_7_3_5 },
 			groups = {
 				i(112361),	-- Ice-Encrusted Plate Belt
@@ -317,7 +784,7 @@ applyclassicphase(WRATH_PHASE_FOUR, root(ROOTS.GroupFinder, {
 			},
 		}),
 		i(114641, {	-- Icy Satchel of Helpful Goods 75-80
-			description = "Rewarded for completing a random 'Wrath of the Lich King' dungeon in the level 75-80 range.",
+			description = REWARDED_FOR_COMPLETING_A_RANDOM_WRATH_OF_THE_A01FE_DESCRIPTION,
 			timeline = { ADDED_6_0_2, REMOVED_7_3_5 },
 			groups = {
 				i(113687),	-- Dark Rune Lavalliere
@@ -338,11 +805,10 @@ applyclassicphase(WRATH_PHASE_FOUR, root(ROOTS.GroupFinder, {
 	}),
 	expansion(EXPANSION.CATA, {
 		i(156689, {	-- Scorched Satchel of Helpful Goods (30 - 50)
-			description =
 				-- #if AFTER 10.1.5
-				"Rewarded for completing a random 'Cataclysm' dungeon during leveling or respective Timewalking event.\nBag contents might be slightly off due to 7.3.5 adjustments and still running for confirmation.",
+				description = REWARDED_FOR_COMPLETING_A_RANDOM_CATACLYSM_DUNGEON_DURING_DESCRIPTION,
 				-- #else
-				"Rewarded for completing a random 'Cataclysm' dungeon during leveling.\nBag contents might be slightly off due to 7.3.5 adjustments and still running for confirmation.",
+				description = REWARDED_FOR_COMPLETING_A_RANDOM_CATACLYSM_DUNGEON_DURING_C2BF4_DESCRIPTION,
 				-- #endif
 			timeline = { ADDED_7_3_5 },
 			groups = {
@@ -428,7 +894,7 @@ applyclassicphase(WRATH_PHASE_FOUR, root(ROOTS.GroupFinder, {
 		}),
 		i(114648, {	-- Scorched Satchel of Helpful Goods 80-83
 			u = REMOVED_FROM_GAME,
-			description = "Rewarded for completing a random 'Cataclysm' dungeon in the level 80-84 range.",
+			description = REWARDED_FOR_COMPLETING_A_RANDOM_CATACLYSM_DUNGEON_IN_DESCRIPTION,
 			groups = {
 				i(113760),	-- Smoldercloth Bracers
 				i(113759),	-- Smoldercloth Cap
@@ -455,7 +921,7 @@ applyclassicphase(WRATH_PHASE_FOUR, root(ROOTS.GroupFinder, {
 		}),
 		i(114655, {	-- Scorched Satchel of Helpful Goods 84-85
 			u = REMOVED_FROM_GAME,
-			description = "Rewarded for completing a random 'Cataclysm' dungeon in the level 84-85 range.",
+			description = REWARDED_FOR_COMPLETING_A_RANDOM_CATACLYSM_DUNGEON_IN_B37D3_DESCRIPTION,
 			groups = {
 				i(113763),	-- Smoldercloth Gloves
 				i(113761),	-- Smoldercloth Leggings
@@ -478,11 +944,10 @@ applyclassicphase(WRATH_PHASE_FOUR, root(ROOTS.GroupFinder, {
 	-- #endif
 	expansion(EXPANSION.MOP, {
 		i(156698, {	-- Tranquil Satchel of Helpful Goods
-			description =
 				-- #if AFTER 10.1.5
-				"Rewarded for completing a random 'Mists of Pandaria' dungeon during leveling or respective Timewalking event.\nBag contents might be slightly off due to 7.3.5 adjustments and still running for confirmation.",
+				description = REWARDED_FOR_COMPLETING_A_RANDOM_MISTS_OF_PANDARIA_DESCRIPTION,
 				-- #else
-				"Rewarded for completing a random 'Mists of Pandaria' dungeon during leveling.\nBag contents might be slightly off due to 7.3.5 adjustments and still running for confirmation.",
+				description = REWARDED_FOR_COMPLETING_A_RANDOM_MISTS_OF_PANDARIA_D5FE1_DESCRIPTION,
 				-- #endif
 			timeline = { ADDED_7_3_5 },
 			groups = {
@@ -527,7 +992,7 @@ applyclassicphase(WRATH_PHASE_FOUR, root(ROOTS.GroupFinder, {
 			},
 		}),
 		i(114662, {	-- Tranquil Satchel of Helpful Goods 85-87, 88-90
-			description = "Rewarded for completing a random 'Mists of Pandaria' dungeon in the level 85-89 range.",	-- Saying 89, because at level 90 you can no longer queue for this.
+			description = REWARDED_FOR_COMPLETING_A_RANDOM_MISTS_OF_PANDARIA_7F409_DESCRIPTION,	-- Saying 89, because at level 90 you can no longer queue for this.
 			timeline = { ADDED_6_0_2, REMOVED_7_3_5 },
 			groups = {
 				i(113788),	-- Blossoming Belt
@@ -555,7 +1020,7 @@ applyclassicphase(WRATH_PHASE_FOUR, root(ROOTS.GroupFinder, {
 			},
 		}),
 		i(114669, {	-- Tranquil Satchel of Helpful Goods 88-90
-			description = "Rewarded for completing a random 'Mists of Pandaria' dungeon in the level 88-89 range.",	-- Again, saying 89 because at level 90 you can no longer queue for this.
+			description = REWARDED_FOR_COMPLETING_A_RANDOM_MISTS_OF_PANDARIA_7853E_DESCRIPTION,	-- Again, saying 89 because at level 90 you can no longer queue for this.
 			timeline = { ADDED_6_0_2, REMOVED_7_3_5 },
 			groups = {
 				i(113757),	-- Band of Directed Fury

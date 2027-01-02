@@ -2,6 +2,26 @@
 --   D U N G E O N S  &  R A I D S  M O D U L E    --
 -----------------------------------------------------
 
+-- Descriptions used by this file.
+local THIS_ITEM_IN_LOCATED_ON_A_CHAIR_IN_DESCRIPTION = createLocalizationString({
+	readable = "This item in located on a chair in Lord Walden's room.",
+	constant = "THIS_ITEM_IN_LOCATED_ON_A_CHAIR_IN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This item in located on a chair in Lord Walden's room.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "该物品位于瓦尔登领主房间的一把椅子上。",
+		-- TODO: tw = "",
+	},
+});
+
 root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 	inst(64, {	-- Shadowfang Keep
 		-- #if BEFORE MOP
@@ -1461,7 +1481,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 								{ "i", 6283 },	-- The Book of Ur
 								{ "o", 36738 },	-- The Book of Ur
 							},
-							description = "Can be found on a bookshelf in the circular room with Fenrus.",
+							description = [[~L.CAN_BE_FOUND_ON_A_BOOKSHELF_IN_THE_DESCRIPTION]],
 						}),
 						i(4534),	-- Steel-Clasped Bracers
 						i(6335),	-- Grizzled Boots
@@ -1997,7 +2017,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				}),
 				n(RARES, {
 					n(3872, {	-- Deathsworn Captain
-						description = "Can be found in place of a Tormented Officer patrolling the outdoor wall section just after the boss Commander Springvale.",
+						description = [[~L.CAN_BE_FOUND_IN_PLACE_OF_A_TORMENTED_DESCRIPTION]],
 						groups = {
 							i(6641),	-- Haunting Blade
 							i(6642),	-- Phantom Armor
@@ -2027,7 +2047,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					},
 				}),
 				i(60873, {	-- Book of Lost Souls
-					description = "This item in located on a chair in Lord Walden's room.",
+					description = THIS_ITEM_IN_LOCATED_ON_A_CHAIR_IN_DESCRIPTION,
 					provider = { "o", 205476 },	-- Book of Lost Souls
 					timeline = { ADDED_4_0_3 },
 				}),

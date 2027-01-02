@@ -2,6 +2,80 @@
 --   D U N G E O N S  &  R A I D S  M O D U L E    --
 -----------------------------------------------------
 
+-- Descriptions used by this file.
+local QUEST_TRACKING_MUST_BE_ENABLED_TO_SEE_THE_DESCRIPTION = createLocalizationString({
+	readable = "Quest tracking must be enabled to see the location of each shard in the list. Shards ar...",
+	constant = "QUEST_TRACKING_MUST_BE_ENABLED_TO_SEE_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Quest tracking must be enabled to see the location of each shard in the list.\n\nShards are collected account-wide. There are shards to collect in Bastion, Necrotic Wake, and Spires of Ascension.\n\nBeing part of the |cFFfe040fVenthyr Covenant|r is not required, but the |cFFfe040fDoor of Shadows|r ability does trivialize a few of the more annoying shards!",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "必须启用任务追踪，才能看到列表中每个碎片的位置。\n\n碎片是账号共享收集的。在晋升堡垒、通灵战潮和晋升高塔都有碎片可收集。\n\n不需要加入|cFFfe040f温西尔盟约|r，但|cFFfe040f暗影之门|r技能确实能让少数比较烦人的碎片变得轻而易举！",
+		-- TODO: tw = "",
+	},
+});
+local AFTER_KIN_TARA_BEHIND_A_LOUNGE_CHAIR_ON_DESCRIPTION = createLocalizationString({
+	readable = "After Kin-Tara, behind a lounge chair on the left side of the fountain.",
+	constant = "AFTER_KIN_TARA_BEHIND_A_LOUNGE_CHAIR_ON_DESCRIPTION",
+	export = true,
+	text = {
+		en = "After Kin-Tara, behind a lounge chair on the left side of the fountain.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "击败金塔拉后，在喷泉左侧一张躺椅的后面。",
+		-- TODO: tw = "",
+	},
+});
+local AFTER_VENTUNAX_BEHIND_THE_LEFT_HAND_TORCH_NEXT_DESCRIPTION = createLocalizationString({
+	readable = "After Ventunax, behind the left-hand torch next to the Winged Guardian that will take y...",
+	constant = "AFTER_VENTUNAX_BEHIND_THE_LEFT_HAND_TORCH_NEXT_DESCRIPTION",
+	export = true,
+	text = {
+		en = "After Ventunax, behind the left-hand torch next to the Winged Guardian that will take you to the Font of Fealty.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "击败文图纳克斯后，在通往效忠之泉的带翼守护者旁边的左侧火把后面。",
+		-- TODO: tw = "",
+	},
+});
+local CAN_BE_COLLECTED_BEFORE_OR_AFTER_ORYPHRION_THERE_DESCRIPTION = createLocalizationString({
+	readable = "Can be collected before or after Oryphrion. There is a heart-shaped whirlpool in the mi...",
+	constant = "CAN_BE_COLLECTED_BEFORE_OR_AFTER_ORYPHRION_THERE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Can be collected before or after Oryphrion. There is a heart-shaped whirlpool in the middle of the room. The shard is at the top of the heart in the middle. After the boss, there will be two Winged Guardians on either side of it.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "可在奥里弗里昂之前或之后收集。房间中央有一个心形漩涡。碎片位于心形中间的上方。击败首领后，漩涡两侧会出现两个带翼守护者。",
+		-- TODO: tw = "",
+	},
+});
+
 root(ROOTS.Instances, expansion(EXPANSION.SL, {
 	inst(1186, {	-- Spires of Ascension
 		coord = { 58.5, 28.5, BASTION },
@@ -14,16 +88,16 @@ root(ROOTS.Instances, expansion(EXPANSION.SL, {
 		groups = {
 			n(ACHIEVEMENTS, {
 				header(HEADERS.Achievement, 14339, {	-- Shard Labor
-					description = "Quest tracking must be enabled to see the location of each shard in the list.\n\nShards are collected account-wide. There are shards to collect in Bastion, Necrotic Wake, and Spires of Ascension.\n\nBeing part of the |cFFfe040fVenthyr Covenant|r is not required, but the |cFFfe040fDoor of Shadows|r ability does trivialize a few of the more annoying shards!",
+					description = QUEST_TRACKING_MUST_BE_ENABLED_TO_SEE_THE_DESCRIPTION,
 					groups = sharedData({ name = "Anima Crystal Shard", icon = 3528288 }, {
 						q(61298, {	-- Anima Crystal Shard
-							description = "After Kin-Tara, behind a lounge chair on the left side of the fountain.",
+							description = AFTER_KIN_TARA_BEHIND_A_LOUNGE_CHAIR_ON_DESCRIPTION,
 						}),
 						q(61299, {	-- Anima Crystal Shard
-							description = "After Ventunax, behind the left-hand torch next to the Winged Guardian that will take you to the Font of Fealty.",
+							description = AFTER_VENTUNAX_BEHIND_THE_LEFT_HAND_TORCH_NEXT_DESCRIPTION,
 						}),
 						q(61300, {	-- Anima Crystal Shard
-							description = "Can be collected before or after Oryphrion. There is a heart-shaped whirlpool in the middle of the room. The shard is at the top of the heart in the middle. After the boss, there will be two Winged Guardians on either side of it.",
+							description = CAN_BE_COLLECTED_BEFORE_OR_AFTER_ORYPHRION_THERE_DESCRIPTION,
 						}),
 					}),
 				}),

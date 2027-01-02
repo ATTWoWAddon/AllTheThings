@@ -2,13 +2,375 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local RANDOMLY_CAN_REPLACE_THE_ONE_OF_THE_REWARDS_DESCRIPTION = createLocalizationString({
+	readable = "Randomly can replace the one of the rewards of between 3-4 of the island's daily quests...",
+	constant = "RANDOMLY_CAN_REPLACE_THE_ONE_OF_THE_REWARDS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Randomly can replace the one of the rewards of between 3-4 of the island's daily quests, with some exceptions.\nUse /attwq to quickly check all daily quests visible on the map.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "除少数例外，岛上有 3～4 个日常任务可能会随机将其中一项奖励替换成这件物品。\n使用/attwq可以快速查看地图上可见的所有日常任务。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_QUEST_IS_ONLY_AVAILABLE_IF_YOU_PICK_DESCRIPTION = createLocalizationString({
+	readable = "This quest is only available if you pick up the clue from the Dirt Pile while on Clues...",
+	constant = "THIS_QUEST_IS_ONLY_AVAILABLE_IF_YOU_PICK_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This quest is only available if you pick up the clue from the |cFFFfffffDirt Pile|r while on |cFFefc400Clues Abound|r.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "只有在|cFFFfffff土堆|r中拾取线索并正在进行|cFFefc400蛛丝马迹|r时，此任务才可接取。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_QUEST_IS_ONLY_AVAILABLE_IF_YOU_PICK_D93A9_DESCRIPTION = createLocalizationString({
+	readable = "This quest is only available if you pick up the clue from the Waterlogged Scroll Case w...",
+	constant = "THIS_QUEST_IS_ONLY_AVAILABLE_IF_YOU_PICK_D93A9_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This quest is only available if you pick up the clue from the |cFFffffffWaterlogged Scroll Case|r while on |cFFefc400Clues Abound|r.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "只有在|cFFffffff浸水的卷轴筒|r中拾取线索并处于|cFFefc400蛛丝马迹|r状态时，此任务才可接取。",
+		-- TODO: tw = "",
+	},
+});
+local ONLY_AVAILABLE_IN_THE_ALTERNATE_TIMELINE_SPEAK_TO_DESCRIPTION = createLocalizationString({
+	readable = "Only available in the alternate timeline. Speak to Chromie when she is in town.",
+	constant = "ONLY_AVAILABLE_IN_THE_ALTERNATE_TIMELINE_SPEAK_TO_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Only available in the alternate timeline. Speak to |cFFFFD700Chromie|r when she is in town.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "仅在另一条时间线中可用。当|cFFFFD700克罗米|r在镇上时与她交谈。",
+		-- TODO: tw = "",
+	},
+});
+local DEPENDING_ON_WHICH_CLUE_YOU_PICK_UP_THE_DESCRIPTION = createLocalizationString({
+	readable = "Depending on which clue you pick up, the follow-ups to this quest fulfill different ach...",
+	constant = "DEPENDING_ON_WHICH_CLUE_YOU_PICK_UP_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Depending on which clue you pick up, the follow-ups to this quest fulfill different achievement criteria for |cFFf0ef00Outside Influences|r.\n\n|cFFffffffDirt Pile|r > |cFFefc400A Growing Mystery|r\n|cFFffffffHearthstone Card|r > |cFFefc400Time for Heroics|r > |cFFefc400Deck 'Em|r\n|cFFffffffWaterlogged Scroll Case|r > |cFFefc400A Historical Mess|r\n\nWhile on any of the follow-up quests, |cFFcc4d38Congealed Oil|r has a chance to drop an item that will start |cFFefc400Pirates? I Hate Those Guys!|r and |cFFcc4d38Toxic Lurkers|r have a chance to drop an item that will start |cFFefc400Strange Discovery|r.\n",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "取决于你拾取的是哪条线索，此任务的后续任务会为|cFFf0ef00外界影响|r成就计入不同的成就条件。\n\n|cFFffffff土堆|r > |cFFefc400愈发神秘|r\n|cFFffffff炉石卡牌|r > |cFFefc400英雄时刻|r > |cFFefc400珍贵的卡组|r\n|cFFffffff浸水的卷轴筒|r > |cFFefc400历史性混乱|r\n\n在进行任何后续任务时，|cFFcc4d38凝结的原油|r有几率掉落一个可开启|cFFefc400海盗？我讨厌那些家伙！|r任务的物品，|cFFcc4d38剧毒潜伏者|r也有几率掉落一个可开启|cFFefc400奇怪的发现|r任务的物品。\n",
+		-- TODO: tw = "",
+	},
+});
+local YOU_NEED_TO_BE_ON_EITHER_A_GROWING_DESCRIPTION = createLocalizationString({
+	readable = "You need to be on either A Growing Mytery, Time for Heroics, Deck 'Em or A Historical M...",
+	constant = "YOU_NEED_TO_BE_ON_EITHER_A_GROWING_DESCRIPTION",
+	export = true,
+	text = {
+		en = "You need to be on either |cFFFFD700A Growing Mytery|r, |cFFFFD700Time for Heroics|r, |cFFFFD700Deck 'Em|r or |cFFFFD700A Historical Mess|r to get this item.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "你需要正在执行|cFFFFD700愈发神秘|r、|cFFFFD700英雄时刻|r、|cFFFFD700珍贵的卡组|r或|cFFFFD700历史性混乱|r之一，才能获得此物品。",
+		-- TODO: tw = "",
+	},
+});
+local THE_CORRUPTED_DATA_DISC_IS_THE_QUEST_ITEM_DESCRIPTION = createLocalizationString({
+	readable = "The Corrupted Data Disc is the quest item for Discs of Norgannon, but on the day the qu...",
+	constant = "THE_CORRUPTED_DATA_DISC_IS_THE_QUEST_ITEM_DESCRIPTION",
+	export = true,
+	text = {
+		en = "The |cFF0070ddCorrupted Data Disc|r is the quest item for Discs of Norgannon, but on the day the quest is up you can loot the other four items. They each have a daily cooldown, so you can use them to summon 4 Data Anomalies, abandon the quests, and use the items again the next day.\n\nIf the disc can summon more than one Data Anomaly, they share a daily lockout and you can only loot one of the two each day.\n",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "|cFF0070dd腐化的数据圆盘|r是“诺甘农圆盘”的任务物品，但在该任务开放的当天，你可以拾取另外四件物品。它们各自都有每日冷却时间，因此你可以用它们召唤4个数据异常体，然后放弃任务，并在第二天再次使用这些物品。\n\n如果圆盘能够召唤不止一个数据异常体，它们共享每日锁定，而你每天只能拾取两者中的一个。\n",
+		-- TODO: tw = "",
+	},
+});
+local DROPPED_BY_TROGG_MOBS_ONCE_DISCS_OF_NORGANNON_DESCRIPTION = createLocalizationString({
+	readable = "Dropped by trogg mobs once 'Discs of Norgannon' has been completed the same day.",
+	constant = "DROPPED_BY_TROGG_MOBS_ONCE_DISCS_OF_NORGANNON_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Dropped by trogg mobs once '|cffffffffDiscs of Norgannon|r' has been completed the same day.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "当天完成“|cffffffff诺甘农圆盘|r”后，由穴居人怪物掉落。",
+		-- TODO: tw = "",
+	},
+});
+local DROPPED_BY_MOBS_IN_JUNKWATT_DEPOT_ONCE_DISCS_DESCRIPTION = createLocalizationString({
+	readable = "Dropped by mobs in Junkwatt Depot once 'Discs of Norgannon' has been completed the same...",
+	constant = "DROPPED_BY_MOBS_IN_JUNKWATT_DEPOT_ONCE_DISCS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Dropped by mobs in Junkwatt Depot once '|cffffffffDiscs of Norgannon|r' has been completed the same day.\n\nThis appears to have a lower droprate than the other three discs.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "当天完成“|cffffffff诺甘农圆盘|r”后，由废料场仓库的怪物掉落。\n\n此物品的掉率似乎低于另外三个圆盘。",
+		-- TODO: tw = "",
+	},
+});
+local CONTAINED_IN_RECYCLING_REQUISITIONS_USUALLY_DURING_RAINY_WEATHER_DESCRIPTION = createLocalizationString({
+	readable = "Contained in Recycling Requisitions (usually during 'Rainy' weather) once 'Discs of Nor...",
+	constant = "CONTAINED_IN_RECYCLING_REQUISITIONS_USUALLY_DURING_RAINY_WEATHER_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Contained in Recycling Requisitions (usually during 'Rainy' weather) once '|cffffffffDiscs of Norgannon|r' has been completed the same day.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "当天完成“|cffffffff诺甘农圆盘|r”后，此物品包含在回收物资箱中（通常在“雨天”天气期间）。",
+		-- TODO: tw = "",
+	},
+});
+local CONTAINED_IN_RECYCLING_REQUISITIONS_USUALLY_DURING_SUNNY_WEATHER_DESCRIPTION = createLocalizationString({
+	readable = "Contained in Recycling Requisitions (usually during 'Sunny' weather) once 'Discs of Nor...",
+	constant = "CONTAINED_IN_RECYCLING_REQUISITIONS_USUALLY_DURING_SUNNY_WEATHER_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Contained in Recycling Requisitions (usually during 'Sunny' weather) once '|cffffffffDiscs of Norgannon|r' has been completed the same day.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "当天完成“|cffffffff诺甘农圆盘|r”后，此物品包含在回收物资箱中（通常在“晴天”天气期间）。",
+		-- TODO: tw = "",
+	},
+});
+local WHEN_THE_QUEST_MY_CHICKENS_ARE_NOT_FOR_DESCRIPTION = createLocalizationString({
+	readable = "When the quest My Chickens are Not for Eating! is active, there are Dismantled OOX-35s...",
+	constant = "WHEN_THE_QUEST_MY_CHICKENS_ARE_NOT_FOR_DESCRIPTION",
+	export = true,
+	text = {
+		en = "When the quest |cFFFFD700My Chickens are Not for Eating!|r is active, there are Dismantled OOX-35s in the zone that can be repaired for 25 spare parts, rewarding the pet.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "当任务|cFFFFD700我的鸡不是用来吃的！|r处于激活状态时，该区域会出现被拆解的OOX-35，可以用25个备用零件将其修复，奖励该宠物。",
+		-- TODO: tw = "",
+	},
+});
+local ONCE_YOU_ARE_EXALTED_WITH_RUSTBOLT_RESISTANCE_THIS_DESCRIPTION = createLocalizationString({
+	readable = "Once you are exalted with Rustbolt Resistance, this quest is awarded after completing t...",
+	constant = "ONCE_YOU_ARE_EXALTED_WITH_RUSTBOLT_RESISTANCE_THIS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Once you are exalted with Rustbolt Resistance, this quest is awarded after completing the Toys Like Us daily.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在锈栓抵抗军达到崇拜后，完成日常任务“玩具同好”即可获得此任务。",
+		-- TODO: tw = "",
+	},
+});
+local SMALL_METAL_BOXES_CAN_BE_COLLECTED_WHEN_USING_DESCRIPTION = createLocalizationString({
+	readable = "Small Metal Boxes can be collected when using the Rare Metal Collector.",
+	constant = "SMALL_METAL_BOXES_CAN_BE_COLLECTED_WHEN_USING_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Small Metal Boxes can be collected when using the Rare Metal Collector.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "使用稀有金属收集器时可以收集到小金属盒。",
+		-- TODO: tw = "",
+	},
+});
+local QUEST_IS_OFFERED_ONCE_YOU_HAVE_COMPLETED_OTHER_DESCRIPTION = createLocalizationString({
+	readable = "Quest is offered once you have completed Other Interests dailies three times.",
+	constant = "QUEST_IS_OFFERED_ONCE_YOU_HAVE_COMPLETED_OTHER_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Quest is offered once you have completed |cFFFFD700Other Interests|r dailies three times.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "完成三次|cFFFFD700其他兴趣|r日常任务后即可接到此任务。",
+		-- TODO: tw = "",
+	},
+});
+local ONE_TIME_COMPLETION_PER_CHARACTER_DESCRIPTION = createLocalizationString({
+	readable = "One-time completion per character.",
+	constant = "ONE_TIME_COMPLETION_PER_CHARACTER_DESCRIPTION",
+	export = true,
+	text = {
+		en = "One-time completion per character.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "每个角色只能完成一次。",
+		-- TODO: tw = "",
+	},
+});
+local QUEST_IS_AVAILABLE_IF_YOU_HAVE_SPARE_PARTS_DESCRIPTION = createLocalizationString({
+	readable = "Quest is available if you have 250 Spare Parts in your bag",
+	constant = "QUEST_IS_AVAILABLE_IF_YOU_HAVE_SPARE_PARTS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Quest is available if you have 250 Spare Parts in your bag",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "背包中拥有 250 个备用零件时即可接取此任务。",
+		-- TODO: tw = "",
+	},
+});
+local ONLY_AVAILABLE_DURING_UNPROFITABLE_VENTURES_DESCRIPTION = createLocalizationString({
+	readable = "Only available during Unprofitable Ventures.",
+	constant = "ONLY_AVAILABLE_DURING_UNPROFITABLE_VENTURES_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Only available during Unprofitable Ventures.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "仅在“无利可图的风险投资”期间可用。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_QUEST_IS_ONLY_AVAILABLE_IF_YOU_PICK_54D15_DESCRIPTION = createLocalizationString({
+	readable = "This quest is only available if you pick up the clue from the Hearthstone Card while on...",
+	constant = "THIS_QUEST_IS_ONLY_AVAILABLE_IF_YOU_PICK_54D15_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This quest is only available if you pick up the clue from the |cFFffffffHearthstone Card|r while on |cFFefc400Clues Abound|r.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "只有从|cFFffffff炉石卡牌|r上拾取线索，并且正在进行|cFFefc400蛛丝马迹|r时，才能接到此任务。",
+		-- TODO: tw = "",
+	},
+});
+local YOU_DO_NOT_LOSE_YOUR_UB3R_SPANNER_WHILE_DESCRIPTION = createLocalizationString({
+	readable = "You do not lose your Ub3r-Spanner while completing this quest, you simply need to have...",
+	constant = "YOU_DO_NOT_LOSE_YOUR_UB3R_SPANNER_WHILE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "You do not lose your Ub3r-Spanner while completing this quest, you simply need to have it in your inventory.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "完成此任务并不会消耗你的超级扳手，你只需将其放在物品栏中即可。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(KUL_TIRAS, MECHAGON, {
 	timeline = { ADDED_8_2_0 },
 	groups = {
 		n(QUESTS, {
 			n(REWARDS, {
 				i(246697, {	-- Self-Assembling Homeware Kit
-					description = "Randomly can replace the one of the rewards of between 3-4 of the island's daily quests, with some exceptions.\nUse /attwq to quickly check all daily quests visible on the map.",
+					description = RANDOMLY_CAN_REPLACE_THE_ONE_OF_THE_REWARDS_DESCRIPTION,
 					timeline = { ADDED_11_2_7 },
 					groups = {
 						i(246481),	-- Retired Industrial Gnomegrabber (DECOR!)
@@ -44,7 +406,7 @@ maproot(KUL_TIRAS, MECHAGON, {
 				},
 			}),
 			q(55688, {	-- A Growing Mystery
-				description = "This quest is only available if you pick up the clue from the |cFFFfffffDirt Pile|r while on |cFFefc400Clues Abound|r.",
+				description = THIS_QUEST_IS_ONLY_AVAILABLE_IF_YOU_PICK_DESCRIPTION,
 				isDaily = true,
 				groups = {
 					objective(1, {	-- 0/10 Runestone Fragments
@@ -72,7 +434,7 @@ maproot(KUL_TIRAS, MECHAGON, {
 				},
 			}),
 			q(55672, {	-- A Historical Mess
-				description = "This quest is only available if you pick up the clue from the |cFFffffffWaterlogged Scroll Case|r while on |cFFefc400Clues Abound|r.",
+				description = THIS_QUEST_IS_ONLY_AVAILABLE_IF_YOU_PICK_D93A9_DESCRIPTION,
 				provider = { "n", 152633 },	-- Sir Finley Mrrgglton
 				isDaily = true,
 				groups = {
@@ -157,7 +519,7 @@ maproot(KUL_TIRAS, MECHAGON, {
 				},
 			}),
 			q(56142, {	-- Adapt, Improve, Overcome!
-				description = "Only available in the alternate timeline. Speak to |cFFFFD700Chromie|r when she is in town.",
+				description = ONLY_AVAILABLE_IN_THE_ALTERNATE_TIMELINE_SPEAK_TO_DESCRIPTION,
 				provider = { "n", 154214 },	-- Christy Punchcog
 				coord = { 71.8, 35.8, MECHAGON },
 				isDaily = true,
@@ -397,7 +759,7 @@ maproot(KUL_TIRAS, MECHAGON, {
 				isDaily = true,
 			}),
 			q(55658, {	-- Clues Abound
-				description = "Depending on which clue you pick up, the follow-ups to this quest fulfill different achievement criteria for |cFFf0ef00Outside Influences|r.\n\n|cFFffffffDirt Pile|r > |cFFefc400A Growing Mystery|r\n|cFFffffffHearthstone Card|r > |cFFefc400Time for Heroics|r > |cFFefc400Deck 'Em|r\n|cFFffffffWaterlogged Scroll Case|r > |cFFefc400A Historical Mess|r\n\nWhile on any of the follow-up quests, |cFFcc4d38Congealed Oil|r has a chance to drop an item that will start |cFFefc400Pirates? I Hate Those Guys!|r and |cFFcc4d38Toxic Lurkers|r have a chance to drop an item that will start |cFFefc400Strange Discovery|r.\n",
+				description = DEPENDING_ON_WHICH_CLUE_YOU_PICK_UP_THE_DESCRIPTION,
 				provider = { "n", 152501 },	-- Elise Starseeker
 				coord = { 70.4, 31.0, MECHAGON },
 				isDaily = true,
@@ -443,11 +805,11 @@ maproot(KUL_TIRAS, MECHAGON, {
 						},
 					}),
 					i(168256, {	-- Night Elf Ring
-						description = "You need to be on either |cFFFFD700A Growing Mytery|r, |cFFFFD700Time for Heroics|r, |cFFFFD700Deck 'Em|r or |cFFFFD700A Historical Mess|r to get this item.",
+						description = YOU_NEED_TO_BE_ON_EITHER_A_GROWING_DESCRIPTION,
 						crs = { 152653 },	-- Toxic Lurker
 					}),
 					i(169864, {	-- Old Pirate Hat
-						description = "You need to be on either |cFFFFD700A Growing Mytery|r, |cFFFFD700Time for Heroics|r, |cFFFFD700Deck 'Em|r or |cFFFFD700A Historical Mess|r to get this item.",
+						description = YOU_NEED_TO_BE_ON_EITHER_A_GROWING_DESCRIPTION,
 						crs = { 150698 },	-- Congealed Oil
 					}),
 				},
@@ -499,7 +861,7 @@ maproot(KUL_TIRAS, MECHAGON, {
 				},
 			}),
 			q(56410, {	-- Discs of Norgannon
-				description = "The |cFF0070ddCorrupted Data Disc|r is the quest item for Discs of Norgannon, but on the day the quest is up you can loot the other four items. They each have a daily cooldown, so you can use them to summon 4 Data Anomalies, abandon the quests, and use the items again the next day.\n\nIf the disc can summon more than one Data Anomaly, they share a daily lockout and you can only loot one of the two each day.\n",
+				description = THE_CORRUPTED_DATA_DISC_IS_THE_QUEST_ITEM_DESCRIPTION,
 				provider = { "n", 154982 },	-- Archivist Bitbyte
 				coord = { 72.0, 36.5, MECHAGON },
 				isDaily = true,
@@ -611,10 +973,10 @@ maproot(KUL_TIRAS, MECHAGON, {
 						sym = {{"select","itemID",151451}},	-- Strip-Thorn Gauntlets
 					}),
 					i(169591, {	-- Cracked Numeric Cylinder
-						description = "Dropped by trogg mobs once '|cffffffffDiscs of Norgannon|r' has been completed the same day.",
+						description = DROPPED_BY_TROGG_MOBS_ONCE_DISCS_OF_NORGANNON_DESCRIPTION,
 					}),
 					i(169593, {	-- Large Storage Fragment
-						description = "Dropped by mobs in Junkwatt Depot once '|cffffffffDiscs of Norgannon|r' has been completed the same day.\n\nThis appears to have a lower droprate than the other three discs.",
+						description = DROPPED_BY_MOBS_IN_JUNKWATT_DEPOT_ONCE_DISCS_DESCRIPTION,
 					}),
 				},
 			}),
@@ -926,11 +1288,11 @@ maproot(KUL_TIRAS, MECHAGON, {
 							i(167795),	-- Paint Vial: Copper Trim
 							i(169848),	-- Azeroth Mini Pack: Bondo's Yard
 							i(169594, {	-- Rust Covered Disc
-								description = "Contained in Recycling Requisitions (usually during 'Rainy' weather) once '|cffffffffDiscs of Norgannon|r' has been completed the same day.",
+								description = CONTAINED_IN_RECYCLING_REQUISITIONS_USUALLY_DURING_RAINY_WEATHER_DESCRIPTION,
 								sourceQuest = 56410,	-- Discs of Norgannon
 							}),
 							i(169595, {	-- Scorched Data Disc
-								description = "Contained in Recycling Requisitions (usually during 'Sunny' weather) once '|cffffffffDiscs of Norgannon|r' has been completed the same day.",
+								description = CONTAINED_IN_RECYCLING_REQUISITIONS_USUALLY_DURING_SUNNY_WEATHER_DESCRIPTION,
 								sourceQuest = 56410,	-- Discs of Norgannon
 							}),
 						},
@@ -948,11 +1310,11 @@ maproot(KUL_TIRAS, MECHAGON, {
 							}),
 							i(167795),	-- Paint Vial: Copper Trim
 							i(169594, {	-- Rust Covered Disc
-								description = "Contained in Recycling Requisitions (usually during 'Rainy' weather) once '|cffffffffDiscs of Norgannon|r' has been completed the same day.",
+								description = CONTAINED_IN_RECYCLING_REQUISITIONS_USUALLY_DURING_RAINY_WEATHER_DESCRIPTION,
 								sourceQuest = 56410,	-- Discs of Norgannon
 							}),
 							i(169595, {	-- Scorched Data Disc
-								description = "Contained in Recycling Requisitions (usually during 'Sunny' weather) once '|cffffffffDiscs of Norgannon|r' has been completed the same day.",
+								description = CONTAINED_IN_RECYCLING_REQUISITIONS_USUALLY_DURING_SUNNY_WEATHER_DESCRIPTION,
 								sourceQuest = 56410,	-- Discs of Norgannon
 							}),
 							i(169689),	-- Vinyl: Mimiron's Brainstorm
@@ -982,7 +1344,7 @@ maproot(KUL_TIRAS, MECHAGON, {
 						},
 					}),
 					i(169381, {	-- OOX-35/MG (PET!)
-						description = "When the quest |cFFFFD700My Chickens are Not for Eating!|r is active, there are Dismantled OOX-35s in the zone that can be repaired for 25 spare parts, rewarding the pet.",
+						description = WHEN_THE_QUEST_MY_CHICKENS_ARE_NOT_FOR_DESCRIPTION,
 					}),
 				},
 			}),
@@ -1008,7 +1370,7 @@ maproot(KUL_TIRAS, MECHAGON, {
 				},
 			}),
 			q(56756, {	-- My Punkin, the Action Figure
-				description = "Once you are exalted with Rustbolt Resistance, this quest is awarded after completing the Toys Like Us daily.",
+				description = ONCE_YOU_ARE_EXALTED_WITH_RUSTBOLT_RESISTANCE_THIS_DESCRIPTION,
 				provider = { "n", 149815 },	-- Grizzek Fizzwrench
 				coord = { 72.0, 34.2, MECHAGON },
 				minReputation = { FACTION_RUSTBOLT_RESISTANCE, EXALTED },
@@ -1094,7 +1456,7 @@ maproot(KUL_TIRAS, MECHAGON, {
 					i(168184),	-- Rare Metal (QI!)
 					i(168183),	-- Rare Metal Collector (QI!)
 					i(168204, {	-- Small Metal Box
-						description = "Small Metal Boxes can be collected when using the Rare Metal Collector.",
+						description = SMALL_METAL_BOXES_CAN_BE_COLLECTED_WHEN_USING_DESCRIPTION,
 						groups = {
 							i(170148),	-- Paint Bottle: Electric Blue (QS!)
 						},
@@ -1177,7 +1539,7 @@ maproot(KUL_TIRAS, MECHAGON, {
 				},
 			}),
 			q(56746, {	-- Our Direct Line
-				description = "Quest is offered once you have completed |cFFFFD700Other Interests|r dailies three times.",
+				description = QUEST_IS_OFFERED_ONCE_YOU_HAVE_COMPLETED_OTHER_DESCRIPTION,
 				provider = { "n", 152575 },	-- Steelsage Gao
 				coord = { 73.6, 34.3, MECHAGON },
 				isDaily = true,	-- collection status for the quest resets over time
@@ -1747,7 +2109,7 @@ maproot(KUL_TIRAS, MECHAGON, {
 				},
 			}),
 			q(56131, {	-- Security First
-				description = "One-time completion per character.",
+				description = ONE_TIME_COMPLETION_PER_CHARACTER_DESCRIPTION,
 				sourceQuest = 55736,	-- Welcome to the Resistance
 				lvl = { 50 },
 				groups = {
@@ -1800,7 +2162,7 @@ maproot(KUL_TIRAS, MECHAGON, {
 				},
 			}),
 			q(56740, {	-- S.P.A.R.E. Crates
-				description = "Quest is available if you have 250 Spare Parts in your bag",
+				description = QUEST_IS_AVAILABLE_IF_YOU_HAVE_SPARE_PARTS_DESCRIPTION,
 				sourceQuest = 55101,	-- Junkyard Tinkering and You
 				provider = { "n", 152295 },	-- Pascal
 				coord = { 71.2, 32.3, MECHAGON },
@@ -1810,7 +2172,7 @@ maproot(KUL_TIRAS, MECHAGON, {
 				isDaily = true,
 			}),
 			q(56501, {	-- Taking the Air Out
-				description = "Only available during Unprofitable Ventures.",
+				description = ONLY_AVAILABLE_DURING_UNPROFITABLE_VENTURES_DESCRIPTION,
 				qs = 169682,	-- Venture Co. Rocket Box (QS!)
 				coords = {
 					{ 47.6, 36.8, MECHAGON },	-- Alliance
@@ -1960,7 +2322,7 @@ maproot(KUL_TIRAS, MECHAGON, {
 				requireSkill = FISHING,
 			}),
 			q(55717, {	-- Time for Heroics
-				description = "This quest is only available if you pick up the clue from the |cFFffffffHearthstone Card|r while on |cFFefc400Clues Abound|r.",
+				description = THIS_QUEST_IS_ONLY_AVAILABLE_IF_YOU_PICK_54D15_DESCRIPTION,
 				provider = { "n", 152633 },	-- Sir Finley Mrrgglton
 				isDaily = true,
 				groups = {
@@ -2171,7 +2533,7 @@ maproot(KUL_TIRAS, MECHAGON, {
 				},
 			}),
 			q(55979, {	-- Iteration is Key
-				description = "You do not lose your Ub3r-Spanner while completing this quest, you simply need to have it in your inventory.",
+				description = YOU_DO_NOT_LOSE_YOUR_UB3R_SPANNER_WHILE_DESCRIPTION,
 				provider = { "n", 152747 },	-- Christy Punchcog
 				coord = { 69.7, 32.3, MECHAGON },
 				minReputation = { FACTION_RUSTBOLT_RESISTANCE, HONORED },

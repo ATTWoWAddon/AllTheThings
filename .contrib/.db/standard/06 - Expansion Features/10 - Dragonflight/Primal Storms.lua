@@ -2,6 +2,26 @@
 --      E X P A N S I O N   F E A T U R E S    M O D U L E       --
 -------------------------------------------------------------------
 
+-- Descriptions used by this file.
+local THESE_DROPS_APPEAR_TO_BE_AVAILABLE_FROM_ANY_DESCRIPTION = createLocalizationString({
+	readable = "These drops appear to be available from any Rare (Primal or not) which spawns within an...",
+	constant = "THESE_DROPS_APPEAR_TO_BE_AVAILABLE_FROM_ANY_DESCRIPTION",
+	export = true,
+	text = {
+		en = "These drops appear to be available from any Rare (Primal or not) which spawns within an area affected by a Primal Storm.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "这些掉落似乎来自原始风暴影响区域内刷新的任何稀有怪物（无论是否为原始生物）。",
+		-- TODO: tw = "",
+	},
+});
+
 local SymRaidVault = function(ClassID, DiffID)
 	return {{"sub","instance_tier",1200,DiffID,ClassID}};
 end
@@ -206,7 +226,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 				ach(16502),	-- Storming the Runway
 			}),
 			n(COMMON_BOSS_DROPS, {
-				description = "These drops appear to be available from any Rare (Primal or not) which spawns within an area affected by a Primal Storm.",
+				description = THESE_DROPS_APPEAR_TO_BE_AVAILABLE_FROM_ANY_DESCRIPTION,
 				crs = {
 					193644,	-- Bouldron
 					193645,	-- Crystalus

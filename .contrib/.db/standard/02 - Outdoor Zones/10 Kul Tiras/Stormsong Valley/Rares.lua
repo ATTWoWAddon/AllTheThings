@@ -2,6 +2,80 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local THIS_RARE_STARTS_THE_HONEYBACK_HARVESTER_EVENT_YOU_DESCRIPTION = createLocalizationString({
+	readable = "This Rare starts the Honeyback Harvester Event. You can participate in Honeyback Harves...",
+	constant = "THIS_RARE_STARTS_THE_HONEYBACK_HARVESTER_EVENT_YOU_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This Rare starts the Honeyback Harvester Event.\n\nYou can participate in Honeyback Harvester events as many times a day as you want, but you can only loot the final jelly once per hour (loot eligibility resets on the hour, not based upon your last kill). If you can see the vignette star for the Harvester or a treasure icon surrounded by a spiky star, you are eligible for hourly loot.\n\nThe quests that drop from rares are weekly, but the rares may drop jelly even during the cooldown period and even if you have already completed the specific rare's weekly quest.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "这只稀有怪物会开启蜜背收割者事件。\n\n蜜背收割者事件每天可以参加任意多次，但每小时只能拾取一次最终的蜂蜜（拾取资格在整点重置，而不是根据你上一次击杀的时间计算）。如果你能看到收割者的星形标记，或是看到被尖刺星环包围的宝箱图标，就拥有每小时拾取一次的资格。\n\n稀有怪物掉落的任务是每周任务，但在冷却期间，稀有怪物仍然可能掉落蜂蜜，即使你已经完成了该稀有怪物的每周任务也是如此。",
+		-- TODO: tw = "",
+	},
+});
+local DUE_TO_PHASING_ISSUES_IN_ORDER_TO_SEE_DESCRIPTION = createLocalizationString({
+	readable = "Due to phasing issues, in order to see this rare you need to enter Brennadam from the s...",
+	constant = "DUE_TO_PHASING_ISSUES_IN_ORDER_TO_SEE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Due to phasing issues, in order to see this rare you need to enter Brennadam from the southern bridge at 57.6, 66.5. This will trigger a cutscene and place you in the phase with the rare.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "由于相位问题，要看到这只稀有怪物，你需要从坐标 57.6, 66.5 的南侧桥梁进入布伦纳丹。这会触发一段过场动画，并将你置入该稀有怪物所在的相位。",
+		-- TODO: tw = "",
+	},
+});
+local THE_PATH_TO_THIS_RARE_STARTS_AT_DESCRIPTION = createLocalizationString({
+	readable = "The path to this rare starts at 41.2, 44.1.",
+	constant = "THE_PATH_TO_THIS_RARE_STARTS_AT_DESCRIPTION",
+	export = true,
+	text = {
+		en = "The path to this rare starts at 41.2, 44.1.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "通往这只稀有怪物的道路起点位于 41.2, 44.1。",
+		-- TODO: tw = "",
+	},
+});
+local RED_IS_THE_DEFAULT_COLOR_WHEN_A_WQ_DESCRIPTION = createLocalizationString({
+	readable = "Red is the default color when a WQ isn't active. To get credit for killing all the diff...",
+	constant = "RED_IS_THE_DEFAULT_COLOR_WHEN_A_WQ_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Red is the default color when a WQ isn't active. To get credit for killing all the different colors, wait for the 'Sabertron' world quests to pop up!",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "红色是世界任务未激活时的默认颜色。要获得击杀所有不同颜色的进度，请等待“剑齿机甲”世界任务刷新！",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(KUL_TIRAS, STORMSONG_VALLEY, {
 	timeline = { ADDED_8_0_1 },
 	groups = {
@@ -160,7 +234,7 @@ maproot(KUL_TIRAS, STORMSONG_VALLEY, {
 					{ 66.3, 69.9, STORMSONG_VALLEY },
 					{ 72.3, 52.2, STORMSONG_VALLEY },
 				},
-				description = "This Rare starts the Honeyback Harvester Event.\n\nYou can participate in Honeyback Harvester events as many times a day as you want, but you can only loot the final jelly once per hour (loot eligibility resets on the hour, not based upon your last kill). If you can see the vignette star for the Harvester or a treasure icon surrounded by a spiky star, you are eligible for hourly loot.\n\nThe quests that drop from rares are weekly, but the rares may drop jelly even during the cooldown period and even if you have already completed the specific rare's weekly quest.",
+				description = THIS_RARE_STARTS_THE_HONEYBACK_HARVESTER_EVENT_YOU_DESCRIPTION,
 				timeline = { ADDED_8_2_5 },
 				groups = {
 					n(EVENT_COMPLETION, {
@@ -196,7 +270,7 @@ maproot(KUL_TIRAS, STORMSONG_VALLEY, {
 				},
 			}),
 			n(141043, {	-- Jakala the Cruel
-				description = "Due to phasing issues, in order to see this rare you need to enter Brennadam from the southern bridge at 57.6, 66.5. This will trigger a cutscene and place you in the phase with the rare.",
+				description = DUE_TO_PHASING_ISSUES_IN_ORDER_TO_SEE_DESCRIPTION,
 				-- doc marrtens and jakala both complete one another's quests. it's unclear which quest specifically belongs to which rare.
 				-- on wowhead both quests are attached to the criteria as "doc marrtens or jakala the cruel," so it probably doesn't matter.
 				questID = 52324,	-- also completes 52323
@@ -222,7 +296,7 @@ maproot(KUL_TIRAS, STORMSONG_VALLEY, {
 				},
 			}),
 			n(138963, {	-- Nestmother Acada
-				description = "The path to this rare starts at 41.2, 44.1.",
+				description = THE_PATH_TO_THIS_RARE_STARTS_AT_DESCRIPTION,
 				questID = 51762,
 				coords = {
 					{ 43.4, 44.9, STORMSONG_VALLEY },	-- Nestmother
@@ -290,7 +364,7 @@ maproot(KUL_TIRAS, STORMSONG_VALLEY, {
 				questID = 51956,
 				coord = { 34.6, 32.4, STORMSONG_VALLEY },
 				crs = { 144420 },	-- Vignette
-				description = "Red is the default color when a WQ isn't active. To get credit for killing all the different colors, wait for the 'Sabertron' world quests to pop up!",
+				description = RED_IS_THE_DEFAULT_COLOR_WHEN_A_WQ_DESCRIPTION,
 				groups = {
 					i(154664),	-- Lionsight Omensword
 				},

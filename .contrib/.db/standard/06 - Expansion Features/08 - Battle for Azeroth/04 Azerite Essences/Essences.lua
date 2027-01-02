@@ -2,9 +2,29 @@
 --    E S S E N C E S      M O D U L E     --
 ---------------------------------------------
 
+-- Descriptions used by this file.
+local THE_HEART_OF_AZEROTH_REWARDED_BY_MAGNI_IN_DESCRIPTION = createLocalizationString({
+	readable = "The Heart of Azeroth, rewarded by Magni in the Heart of Chamber (Silithus), is required...",
+	constant = "THE_HEART_OF_AZEROTH_REWARDED_BY_MAGNI_IN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "The Heart of Azeroth, rewarded by Magni in the Heart of Chamber (Silithus), is required to learn Essences and maybe even to have them drop. Essences have two effects on them, one major and one minor power.\n\nPlayers may place an Essence in every unlocked Major or Minor slot in the Heart of Azeroth.\n\nThe major power will only be activated if the Essence is placed in the central Major slot.\n\nThe minor power will be activated if the Essence is placed in any Minor slot or the central Major slot.\n\nThe same Essence cannot be placed in multiple slots.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "艾泽拉斯之心由麦格尼在希利苏斯的心之密室授予，它是学习精华所必需的，甚至可能也是精华掉落的前提。每枚精华都有两种效果：一种主能力和一种副能力。\n\n玩家可以在艾泽拉斯之心的每个已解锁的主槽或副槽中放置一枚精华。\n\n只有当精华放置在中央主槽中时，主能力才会激活。\n\n当精华放置在任意副槽或中央主槽中时，副能力都会激活。\n\n同一枚精华不能同时放置在多个槽位中。",
+		-- TODO: tw = "",
+	},
+});
+
 root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 	n(AZERITE_ESSENCES, {
-		description = "The Heart of Azeroth, rewarded by Magni in the Heart of Chamber (Silithus), is required to learn Essences and maybe even to have them drop. Essences have two effects on them, one major and one minor power.\n\nPlayers may place an Essence in every unlocked Major or Minor slot in the Heart of Azeroth.\n\nThe major power will only be activated if the Essence is placed in the central Major slot.\n\nThe minor power will be activated if the Essence is placed in any Minor slot or the central Major slot.\n\nThe same Essence cannot be placed in multiple slots.",
+		description = THE_HEART_OF_AZEROTH_REWARDED_BY_MAGNI_IN_DESCRIPTION,
 		timeline = { ADDED_8_2_0 },
 		groups = {
 			n(ACHIEVEMENTS, {

@@ -2,6 +2,26 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local THIS_ACHIEVEMENT_IS_CURRENTLY_DISABLED_BY_BLIZZARD_AND_DESCRIPTION = createLocalizationString({
+	readable = "This achievement is currently disabled by Blizzard and will be readded in a future patch.",
+	constant = "THIS_ACHIEVEMENT_IS_CURRENTLY_DISABLED_BY_BLIZZARD_AND_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This achievement is currently disabled by Blizzard and will be readded in a future patch.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "该成就目前已被暴雪禁用，将在未来的补丁中重新加入。",
+		-- TODO: tw = "",
+	},
+});
+
 local COLLECTOR_DYNA = {
 	crs = { 223446 },
 	coord = { 38.2, 78.8, ISLE_OF_DORN },
@@ -330,7 +350,7 @@ maproot(KHAZ_ALGAR, {
 		ach(40762, {	-- Khaz Algar Lore Hunter (automated)
 			-- #if AFTER 11.0.2.56313
 			-- #if BEFORE 11.0.7
-			description = "This achievement is currently disabled by Blizzard and will be readded in a future patch.",
+			description = THIS_ACHIEVEMENT_IS_CURRENTLY_DISABLED_BY_BLIZZARD_AND_DESCRIPTION,
 			-- #endif
 			-- #endif
 			timeline = { ADDED_11_0_2, "removed 11.0.2.56313", ADDED_11_0_7 },

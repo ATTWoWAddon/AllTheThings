@@ -3,6 +3,45 @@
 -----------------------------------------------------
 
 ------ Encounter Constants ------
+
+-- Descriptions used by this file.
+local YOU_MUST_HAVE_OBTAINED_THE_QUEST_THE_BLACK_DESCRIPTION = createLocalizationString({
+	readable = "You must have obtained the quest \"The Black Morass\" in order to enter.",
+	constant = "YOU_MUST_HAVE_OBTAINED_THE_QUEST_THE_BLACK_DESCRIPTION",
+	export = true,
+	text = {
+		en = "You must have obtained the quest \"The Black Morass\" in order to enter.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "你必须获得“黑色沼泽”任务才能进入。",
+		-- TODO: tw = "",
+	},
+});
+local YOU_NEED_TO_HAVE_A_KEY_TO_THE_EF616_DESCRIPTION = createLocalizationString({
+	readable = "You need to have a key to the instance and the quest \"The Black Morass\" in order to acc...",
+	constant = "YOU_NEED_TO_HAVE_A_KEY_TO_THE_EF616_DESCRIPTION",
+	export = true,
+	text = {
+		en = "You need to have a key to the instance and the quest \"The Black Morass\" in order to access this mode.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "你需要拥有该副本的钥匙以及“黑色沼泽”任务，才能进入此模式。",
+		-- TODO: tw = "",
+	},
+});
+
 local DEJA = 552;
 local TEMPORUS = 553;
 local AEONUS = 554;
@@ -28,7 +67,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, 
 		mapID = CAVERNS_OF_TIME_BLACK_MORASS,
 		coord = { 37.2, 83.3, CAVERNS_OF_TIME },
 		-- #if BEFORE 4.2.0
-		description = "You must have obtained the quest \"The Black Morass\" in order to enter.",
+		description = YOU_MUST_HAVE_OBTAINED_THE_QUEST_THE_BLACK_DESCRIPTION,
 		attunement = { { "q", 10296 } },	-- The Black Morass
 		-- #endif
 		timeline = { ADDED_2_0_3 },
@@ -221,7 +260,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, 
 			}),
 			Difficulty(DIFFICULTY.DUNGEON.HEROIC, {
 				-- #if BEFORE 4.2.0
-				description = "You need to have a key to the instance and the quest \"The Black Morass\" in order to access this mode.",
+				description = YOU_NEED_TO_HAVE_A_KEY_TO_THE_EF616_DESCRIPTION,
 				attunement = {
 					-- #if CLASSIC_ANNIVERSARY
 					{ "i", 265849 },	-- Communal Key of Time

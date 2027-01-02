@@ -2,6 +2,62 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local THIS_QUEST_IS_AVAILABLE_TO_TAUREN_UPON_REACHING_DESCRIPTION = createLocalizationString({
+	readable = "This quest is available to Tauren upon reaching level 10.",
+	constant = "THIS_QUEST_IS_AVAILABLE_TO_TAUREN_UPON_REACHING_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This quest is available to Tauren upon reaching level 10.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "牛头人玩家达到10级后可以接取此任务。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_QUEST_IS_AVAILABLE_TO_TAUREN_UPON_REACHING_05987_DESCRIPTION = createLocalizationString({
+	readable = "This quest is available to Tauren upon reaching level 20.",
+	constant = "THIS_QUEST_IS_AVAILABLE_TO_TAUREN_UPON_REACHING_05987_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This quest is available to Tauren upon reaching level 20.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "牛头人玩家达到20级后可以接取此任务。",
+		-- TODO: tw = "",
+	},
+});
+local THE_PAMPHLET_THAT_STARTS_THIS_QUEST_IS_SENT_F8D92_DESCRIPTION = createLocalizationString({
+	readable = "The pamphlet that starts this quest is sent to Tauren in their Mailbox upon reaching th...",
+	constant = "THE_PAMPHLET_THAT_STARTS_THIS_QUEST_IS_SENT_F8D92_DESCRIPTION",
+	export = true,
+	text = {
+		en = "The pamphlet that starts this quest is sent to Tauren in their Mailbox upon reaching the specified level.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "牛头人玩家达到指定等级后，起始此任务的小册子会发送到其邮箱。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(KALIMDOR, MULGORE, {
 	lore = "A land of windswept mesas and grassy plains, Mulgore is the tauren's ancestral homeland. Centaur often send raiding parties into Mulgore, and the tauren, now with the help of their Horde allies, beat them back. Tauren are naturally a nomadic people, and their tent cities are scattered across the landscape and change with the seasons and the weather.\n\nNow that they are members of the Horde, the tauren have constructed several permanent settlements, including fortified Dalsh-Beran and their capital of Thunder Bluff.",
 	icon =
@@ -143,7 +199,7 @@ maproot(KALIMDOR, MULGORE, {
 						groups = {
 							recipe(8071),	-- Stoneskin Totem
 							i(5175, {	-- Earth Totem
-								description = "You must keep this in your bags forever.",
+								description = [[~L.YOU_MUST_KEEP_THIS_IN_YOUR_BAGS_FOREVER_DESCRIPTION]],
 							}),
 						},
 						-- #endif
@@ -945,11 +1001,10 @@ maproot(KALIMDOR, MULGORE, {
 			}),
 			q(32670, {	-- Learn to Ride
 				-- #if BEFORE 10.1.5
-				description =
 					-- #if AFTER SL
-					"This quest is available to Tauren upon reaching level 10.",
+					description = THIS_QUEST_IS_AVAILABLE_TO_TAUREN_UPON_REACHING_DESCRIPTION,
 					-- #else
-					"This quest is available to Tauren upon reaching level 20.",
+					description = THIS_QUEST_IS_AVAILABLE_TO_TAUREN_UPON_REACHING_05987_DESCRIPTION,
 					-- #endif
 				-- #endif
 				timeline = { ADDED_5_2_0, REMOVED_10_1_5 },
@@ -966,7 +1021,7 @@ maproot(KALIMDOR, MULGORE, {
 				lvl = 10,
 			}),
 			q(14087, {	-- Learn to Ride in Mulgore
-				description = "The pamphlet that starts this quest is sent to Tauren in their Mailbox upon reaching the specified level.",
+				description = THE_PAMPHLET_THAT_STARTS_THIS_QUEST_IS_SENT_F8D92_DESCRIPTION,
 				qs = 46884,	-- Riding Training Pamphlet (QS!)
 				timeline = { ADDED_3_3_0, REMOVED_4_0_1 },
 				races = { TAUREN },
@@ -1044,7 +1099,7 @@ maproot(KALIMDOR, MULGORE, {
 				isBreadcrumb = true,
 			}),
 			q(7663, {	-- New Kodo - Green
-				description = "If you are one of the poor unfortunate souls that turned in your unique mount for one of the generic mounts I'm so sorry.",
+				description = [[~L.IF_YOU_ARE_ONE_OF_THE_POOR_UNFORTUNATE_DESCRIPTION]],
 				qg = 3685,	-- Harb Clawhoof
 				coords = {
 					-- #if AFTER CATA
@@ -1065,7 +1120,7 @@ maproot(KALIMDOR, MULGORE, {
 				},
 			}),
 			q(7662, {	-- New Kodo - Teal
-				description = "If you are one of the poor unfortunate souls that turned in your unique mount for one of the generic mounts I'm so sorry.",
+				description = [[~L.IF_YOU_ARE_ONE_OF_THE_POOR_UNFORTUNATE_DESCRIPTION]],
 				qg = 3685,	-- Harb Clawhoof
 				coords = {
 					-- #if AFTER CATA
@@ -1813,7 +1868,7 @@ maproot(KALIMDOR, MULGORE, {
 			}),
 			n(3056, {	-- Ghost Howl
 				-- #if BEFORE CATA
-				description = "For this rare mob to appear at one of its random spawn points, you must first speak to Skorn Whitecloud in Bloodhoof Village. It will then appear within 5 to 30 minutes.",
+				description = [[~L.FOR_THIS_RARE_MOB_TO_APPEAR_AT_ONE_DESCRIPTION]],
 				-- #endif
 				coords = {
 					-- #if AFTER CATA

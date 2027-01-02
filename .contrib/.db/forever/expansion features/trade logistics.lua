@@ -3,6 +3,27 @@
 -------------------------------------------------------------------
 -- The Craftsman's Writ quests by rank (see craftsman's writs.lua), with the reputation each one gives (Dec 8, 2026 hotfixes).
 -- Writs are one-time quests: the tooltip shows what's done and left per rank and per one-time quest, and the fewest writs to Exalted.
+
+-- Descriptions used by this file.
+local SOLD_TO_YOU_ONCE_YOUVE_COMPLETED_A_QUICK_DESCRIPTION = createLocalizationString({
+	readable = "Sold to you once you've completed A Quick Craft.",
+	constant = "SOLD_TO_YOU_ONCE_YOUVE_COMPLETED_A_QUICK_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Sold to you once you've completed A Quick Craft.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "完成“快速制作”后，商人会将它出售给你。",
+		-- TODO: tw = "",
+	},
+});
+
 local JOURNEYMAN_WRITS = {
 	94004, 94212, 94213, 94214, 94215, 94216, 94217, 94218, 94219, 94220, 94221, 94222, 94223, 94224, 94225,
 	94226, 94227, 94228, 94229, 94230, 94231, 94232, 94233, 94234, 94235, 94236, 94237, 94238, 94239, 94240,
@@ -1041,15 +1062,15 @@ root(ROOTS.ExpansionFeatures, {
 							cost = { { "c", 3402, 1200 } },	-- x1200 Merchant's Favor
 						}),
 						i(270877, {	-- Alchemy Sign
-							description = "Sold to you once you've completed A Quick Craft.",
+							description = SOLD_TO_YOU_ONCE_YOUVE_COMPLETED_A_QUICK_DESCRIPTION,
 							cost = { { "c", 3402, 400 } },	-- x400 Merchant's Favor
 						}),
 						i(270878, {	-- Blacksmithing Sign
-							description = "Sold to you once you've completed A Quick Craft.",
+							description = SOLD_TO_YOU_ONCE_YOUVE_COMPLETED_A_QUICK_DESCRIPTION,
 							cost = { { "c", 3402, 400 } },	-- x400 Merchant's Favor
 						}),
 						i(270879, {	-- Cooking Sign
-							description = "Sold to you once you've completed A Quick Craft.",
+							description = SOLD_TO_YOU_ONCE_YOUVE_COMPLETED_A_QUICK_DESCRIPTION,
 							cost = { { "c", 3402, 400 } },	-- x400 Merchant's Favor
 						}),
 						i(262764, {	-- Durotar Supply and Logistics Tabard
@@ -1058,15 +1079,15 @@ root(ROOTS.ExpansionFeatures, {
 						}),
 						i(270880, {	-- Enchanting Sign
 							-- TODO: Confirm that Gishah sells this one too: only seen at Tamelyn Aldridge so far.
-							description = "Sold to you once you've completed A Quick Craft.",
+							description = SOLD_TO_YOU_ONCE_YOUVE_COMPLETED_A_QUICK_DESCRIPTION,
 							cost = { { "c", 3402, 400 } },	-- x400 Merchant's Favor
 						}),
 						i(270881, {	-- Engineering Sign
-							description = "Sold to you once you've completed A Quick Craft.",
+							description = SOLD_TO_YOU_ONCE_YOUVE_COMPLETED_A_QUICK_DESCRIPTION,
 							cost = { { "c", 3402, 400 } },	-- x400 Merchant's Favor
 						}),
 						i(270882, {	-- Leatherworking Sign
-							description = "Sold to you once you've completed A Quick Craft.",
+							description = SOLD_TO_YOU_ONCE_YOUVE_COMPLETED_A_QUICK_DESCRIPTION,
 							cost = { { "c", 3402, 400 } },	-- x400 Merchant's Favor
 						}),
 						i(284664, {	-- Packmule Treat
@@ -1074,7 +1095,7 @@ root(ROOTS.ExpansionFeatures, {
 							cost = { { "c", 3402, 1500 } },	-- x1500 Merchant's Favor
 						}),
 						i(270883, {	-- Tailoring Sign
-							description = "Sold to you once you've completed A Quick Craft.",
+							description = SOLD_TO_YOU_ONCE_YOUVE_COMPLETED_A_QUICK_DESCRIPTION,
 							cost = { { "c", 3402, 400 } },	-- x400 Merchant's Favor
 						}),
 					},
@@ -2382,7 +2403,7 @@ root(ROOTS.ExpansionFeatures, {
 							cost = { { "c", 3402, 1200 } },	-- x1200 Merchant's Favor
 						}),
 						i(270877, {	-- Alchemy Sign
-							description = "Sold to you once you've completed A Quick Craft.",
+							description = SOLD_TO_YOU_ONCE_YOUVE_COMPLETED_A_QUICK_DESCRIPTION,
 							cost = { { "c", 3402, 400 } },	-- x400 Merchant's Favor
 						}),
 						i(262765, {	-- Azeroth Commerce Authority Tabard
@@ -2390,23 +2411,23 @@ root(ROOTS.ExpansionFeatures, {
 							cost = { { "c", 3402, 200 } },	-- x200 Merchant's Favor
 						}),
 						i(270878, {	-- Blacksmithing Sign
-							description = "Sold to you once you've completed A Quick Craft.",
+							description = SOLD_TO_YOU_ONCE_YOUVE_COMPLETED_A_QUICK_DESCRIPTION,
 							cost = { { "c", 3402, 400 } },	-- x400 Merchant's Favor
 						}),
 						i(270879, {	-- Cooking Sign
-							description = "Sold to you once you've completed A Quick Craft.",
+							description = SOLD_TO_YOU_ONCE_YOUVE_COMPLETED_A_QUICK_DESCRIPTION,
 							cost = { { "c", 3402, 400 } },	-- x400 Merchant's Favor
 						}),
 						i(270880, {	-- Enchanting Sign
-							description = "Sold to you once you've completed A Quick Craft.",
+							description = SOLD_TO_YOU_ONCE_YOUVE_COMPLETED_A_QUICK_DESCRIPTION,
 							cost = { { "c", 3402, 400 } },	-- x400 Merchant's Favor
 						}),
 						i(270881, {	-- Engineering Sign
-							description = "Sold to you once you've completed A Quick Craft.",
+							description = SOLD_TO_YOU_ONCE_YOUVE_COMPLETED_A_QUICK_DESCRIPTION,
 							cost = { { "c", 3402, 400 } },	-- x400 Merchant's Favor
 						}),
 						i(270882, {	-- Leatherworking Sign
-							description = "Sold to you once you've completed A Quick Craft.",
+							description = SOLD_TO_YOU_ONCE_YOUVE_COMPLETED_A_QUICK_DESCRIPTION,
 							cost = { { "c", 3402, 400 } },	-- x400 Merchant's Favor
 						}),
 						i(284664, {	-- Packmule Treat
@@ -2414,7 +2435,7 @@ root(ROOTS.ExpansionFeatures, {
 							cost = { { "c", 3402, 1500 } },	-- x1500 Merchant's Favor
 						}),
 						i(270883, {	-- Tailoring Sign
-							description = "Sold to you once you've completed A Quick Craft.",
+							description = SOLD_TO_YOU_ONCE_YOUVE_COMPLETED_A_QUICK_DESCRIPTION,
 							cost = { { "c", 3402, 400 } },	-- x400 Merchant's Favor
 						}),
 					},

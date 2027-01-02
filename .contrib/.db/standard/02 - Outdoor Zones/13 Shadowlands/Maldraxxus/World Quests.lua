@@ -2,16 +2,54 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local A_RARE_REWARD_FROM_PET_BATTLE_WQS_IN_DESCRIPTION = createLocalizationString({
+	readable = "A rare reward from pet battle WQs in Maldraxxus.",
+	constant = "A_RARE_REWARD_FROM_PET_BATTLE_WQS_IN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "A rare reward from pet battle WQs in Maldraxxus.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "玛卓克萨斯宠物对战世界任务的稀有奖励。",
+		-- TODO: tw = "",
+	},
+});
+local ONLY_SPAWNS_WHEN_THE_DEADLY_REMINDER_WORLD_QUEST_DESCRIPTION = createLocalizationString({
+	readable = "Only spawns when the Deadly Reminder world quest is active.",
+	constant = "ONLY_SPAWNS_WHEN_THE_DEADLY_REMINDER_WORLD_QUEST_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Only spawns when the |cFFFFD700Deadly Reminder|r world quest is active.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "只有在世界任务|cFFFFD700致命提醒|r激活时才会生成。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(SHADOWLANDS, MALDRAXXUS, {
 	timeline = { ADDED_9_0_2_LAUNCH },
 	groups = {
 		n(WORLD_QUESTS, {
 			n(REWARDS, {
 				i(183111, {	-- Animated Ulna
-					description = "A rare reward from pet battle WQs in Maldraxxus.",
+					description = A_RARE_REWARD_FROM_PET_BATTLE_WQS_IN_DESCRIPTION,
 				}),
 				i(187858, {	-- Bunny Soul
-					description = "Has a chance to be listed as a reward for players of the 'Night Fae' Covenant from Pet Battle World Quests.\n\nSwitch to Night Fae Covenant, and use '/attwq' to see if it's up!",
+					description = [[~L.HAS_A_CHANCE_TO_BE_LISTED_AS_A_DESCRIPTION]],
 					timeline = { ADDED_9_1_5 },
 				}),
 			}),
@@ -146,7 +184,7 @@ maproot(SHADOWLANDS, MALDRAXXUS, {
 				}),
 				n(161857, {	-- Nirvaska the Summoner
 					questID = 58629,
-					description = "Only spawns when the |cFFFFD700Deadly Reminder|r world quest is active.",
+					description = ONLY_SPAWNS_WHEN_THE_DEADLY_REMINDER_WORLD_QUEST_DESCRIPTION,
 					coord = { 50.6, 63.2, MALDRAXXUS },
 					isDaily = true,
 					groups = {

@@ -2,6 +2,296 @@
 --      E X P A N S I O N   F E A T U R E S    M O D U L E       --
 -------------------------------------------------------------------
 
+-- Descriptions used by this file.
+local YOU_NEED_TO_OBTAIN_EITHER_GRUNGY_CONTAINMENT_PACK_DESCRIPTION = createLocalizationString({
+	readable = "You need to obtain either Grungy Containment Pack or Pristine Containment Pack to be ab...",
+	constant = "YOU_NEED_TO_OBTAIN_EITHER_GRUNGY_CONTAINMENT_PACK_DESCRIPTION",
+	export = true,
+	text = {
+		en = "You need to obtain either Grungy Containment Pack or Pristine Containment Pack to be able to see this at the crafting table.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "你需要获得肮脏的收容包或纯净的收容包，才能在制作台看到这个。",
+		-- TODO: tw = "",
+	},
+});
+local BECOMES_AVAILABLE_AT_MAX_SHADOWLANDS_FISHING_SKILL_DESCRIPTION = createLocalizationString({
+	readable = "Becomes available at max Shadowlands Fishing skill.",
+	constant = "BECOMES_AVAILABLE_AT_MAX_SHADOWLANDS_FISHING_SKILL_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Becomes available at max Shadowlands Fishing skill.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "暗影界钓鱼技能满级后可用。",
+		-- TODO: tw = "",
+	},
+});
+local YOUR_CHARACTER_MUST_HAVE_UNLOCKED_MECHAGON_AND_LEARNED_DESCRIPTION = createLocalizationString({
+	readable = "Your character must have unlocked Mechagon and learned the blueprint for Anti-Gravity P...",
+	constant = "YOUR_CHARACTER_MUST_HAVE_UNLOCKED_MECHAGON_AND_LEARNED_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Your character must have unlocked Mechagon and learned the blueprint for Anti-Gravity Pack, and constructed rank 4 of the Abomination table, for this recipe to become available.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "你的角色必须已解锁麦卡贡并学会反重力背包的图纸，且已建造4级憎恶工厂，此配方才会可用。",
+		-- TODO: tw = "",
+	},
+});
+local POSSIBLE_TO_FIND_THE_GREAT_LUCKYDO_WHEN_CHORDY_DESCRIPTION = createLocalizationString({
+	readable = "Possible to find the Great Luckydo when Chordy finds treasure.",
+	constant = "POSSIBLE_TO_FIND_THE_GREAT_LUCKYDO_WHEN_CHORDY_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Possible to find the Great Luckydo when Chordy finds treasure.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "当乔迪找到宝藏时，有可能发现大幸运符。",
+		-- TODO: tw = "",
+	},
+});
+local REWARDED_BY_THE_WEEKLY_QUESTS_FROM_YOUR_CONSTRUCTS_DESCRIPTION = createLocalizationString({
+	readable = "Rewarded by the Weekly Quests from your Constructs and Chordy's Treasure Finding.",
+	constant = "REWARDED_BY_THE_WEEKLY_QUESTS_FROM_YOUR_CONSTRUCTS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Rewarded by the Weekly Quests from your Constructs and Chordy's Treasure Finding.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "由你的造物的每周任务和乔迪的寻宝奖励。",
+		-- TODO: tw = "",
+	},
+});
+local REWARDED_BY_ANY_SHADOWLANDS_ACTIVITY_DESCRIPTION = createLocalizationString({
+	readable = "Rewarded by any Shadowlands Activity.",
+	constant = "REWARDED_BY_ANY_SHADOWLANDS_ACTIVITY_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Rewarded by any Shadowlands Activity.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "由任意暗影界活动奖励。",
+		-- TODO: tw = "",
+	},
+});
+local REWARDED_BY_THE_WEEKLY_QUESTS_FROM_YOUR_CONSTRUCTS_490C6_DESCRIPTION = createLocalizationString({
+	readable = "Rewarded by the Weekly Quests from your Constructs.",
+	constant = "REWARDED_BY_THE_WEEKLY_QUESTS_FROM_YOUR_CONSTRUCTS_490C6_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Rewarded by the Weekly Quests from your Constructs.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "由你的造物的每周任务奖励。",
+		-- TODO: tw = "",
+	},
+});
+local REWARDED_BY_THE_WEEKLY_QUESTS_FROM_YOUR_CONSTRUCTS_F03DF_DESCRIPTION = createLocalizationString({
+	readable = "Rewarded by the Weekly Quests from your Constructs and Command Table.",
+	constant = "REWARDED_BY_THE_WEEKLY_QUESTS_FROM_YOUR_CONSTRUCTS_F03DF_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Rewarded by the Weekly Quests from your Constructs and Command Table.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "由你的造物的每周任务和指挥台奖励。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_CLOAK_IS_ONLY_AWARDED_TO_PLATE_CHARACTERS_DESCRIPTION = createLocalizationString({
+	readable = "This cloak is only awarded to plate characters.",
+	constant = "THIS_CLOAK_IS_ONLY_AWARDED_TO_PLATE_CHARACTERS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This cloak is only awarded to plate characters.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "这件披风只奖励给板甲角色。",
+		-- TODO: tw = "",
+	},
+});
+local PULL_THE_CHAIN_ON_THE_RIGHT_SIDE_OF_DESCRIPTION = createLocalizationString({
+	readable = "Pull the chain on the right side of the vault as you enter.",
+	constant = "PULL_THE_CHAIN_ON_THE_RIGHT_SIDE_OF_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Pull the chain on the right side of the vault as you enter.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "进入宝库时，拉动右侧的链条。",
+		-- TODO: tw = "",
+	},
+});
+local THESE_ABOMINATION_CRAFTING_REAGENTS_CAN_RANDOMLY_BE_FOUND_DESCRIPTION = createLocalizationString({
+	readable = "These abomination crafting reagents can randomly be found using Chordy's ability in any...",
+	constant = "THESE_ABOMINATION_CRAFTING_REAGENTS_CAN_RANDOMLY_BE_FOUND_DESCRIPTION",
+	export = true,
+	text = {
+		en = "These abomination crafting reagents can randomly be found using Chordy's ability in any Shadowlands zone",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在暗影国度任意区域使用乔迪的技能，都有几率随机找到这些憎恶制造材料。",
+		-- TODO: tw = "",
+	},
+});
+local KILL_SOUL_HARVESTER_ANKA_AT_TO_OBTAIN_THE_DESCRIPTION = createLocalizationString({
+	readable = "Kill Soul Harvester Anka at 70.1, 40.8 to obtain the Soul Harvester Key, which opens th...",
+	constant = "KILL_SOUL_HARVESTER_ANKA_AT_TO_OBTAIN_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Kill Soul Harvester Anka at 70.1, 40.8 to obtain the Soul Harvester Key, which opens the cage and makes the quest available. The key will only drop if you have tier 2 or higher Abomination Table.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在坐标70.1, 40.8处击杀灵魂收割者安卡，以获得灵魂收割者钥匙。它能打开牢笼并解锁该任务。只有拥有2级或更高等级的憎恶台时，钥匙才会掉落。",
+		-- TODO: tw = "",
+	},
+});
+local THE_COSMETIC_ITEMS_UNDER_THIS_HEADER_ARE_OCCASIONALLY_DESCRIPTION = createLocalizationString({
+	readable = "The cosmetic items under this header are occasionally random rewards from doing Maldrax...",
+	constant = "THE_COSMETIC_ITEMS_UNDER_THIS_HEADER_ARE_OCCASIONALLY_DESCRIPTION",
+	export = true,
+	text = {
+		en = "The cosmetic items under this header are occasionally random rewards from doing Maldraxxus world quests with Unity as your active abomination.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "当你将团结设为当前激活的憎恶并完成玛卓克萨斯世界任务时，此标题下的外观物品偶尔会作为随机奖励获得。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_BECOMES_AVAILABLE_WITHIN_CHILLS_REACH_DURING_A_DESCRIPTION = createLocalizationString({
+	readable = "This becomes available within Chill's Reach during 'A Brokered Deal'.",
+	constant = "THIS_BECOMES_AVAILABLE_WITHIN_CHILLS_REACH_DURING_A_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This becomes available within Chill's Reach during 'A Brokered Deal'.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在任务“掮灵交易”期间，此内容会在寒风之触内开放。",
+		-- TODO: tw = "",
+	},
+});
+local THESE_BECOME_AVAILABLE_AFTER_YOU_BUILD_RANK_ABOMINATION_DESCRIPTION = createLocalizationString({
+	readable = "These become available after you build rank 5 Abomination table.",
+	constant = "THESE_BECOME_AVAILABLE_AFTER_YOU_BUILD_RANK_ABOMINATION_DESCRIPTION",
+	export = true,
+	text = {
+		en = "These become available after you build rank 5 Abomination table.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "建造5级憎恶台后，这些内容将会开放。",
+		-- TODO: tw = "",
+	},
+});
+local CONTAINS_ONE_RANDOM_WEAPON_DESCRIPTION = createLocalizationString({
+	readable = "Contains one random weapon.",
+	constant = "CONTAINS_ONE_RANDOM_WEAPON_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Contains one random weapon.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "内含一件随机武器。",
+		-- TODO: tw = "",
+	},
+});
+
 local ATTICUS_GROUP = {
 	i(175757),	-- Construct Supply Key
 	i(180276),	-- Locked Toolbox Key
@@ -339,7 +629,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 									},
 								}),
 								crit(49921, {	-- Plague Pack
-									description = "You need to obtain either Grungy Containment Pack or Pristine Containment Pack to be able to see this at the crafting table.",
+									description = YOU_NEED_TO_OBTAIN_EITHER_GRUNGY_CONTAINMENT_PACK_DESCRIPTION,
 									cost = {
 										{ "i", 183744, 5 },	-- 5x Superior Parts
 										{ "i", 184156, 1 },	-- 1x Pristine Containment Pack
@@ -366,7 +656,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 									},
 								}),
 								crit(49925, {	-- Barrel O' Fish
-									description = "Becomes available at max Shadowlands Fishing skill.",
+									description = BECOMES_AVAILABLE_AT_MAX_SHADOWLANDS_FISHING_SKILL_DESCRIPTION,
 									requireSkill = FISHING,
 									cost = {
 										{ "i", 173032, 5 },	-- 5x Lost Sole
@@ -377,7 +667,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 									},
 								}),
 								crit(50559, {	-- Underpowered Gravity Pack
-									description = "Your character must have unlocked Mechagon and learned the blueprint for Anti-Gravity Pack, and constructed rank 4 of the Abomination table, for this recipe to become available.",
+									description = YOUR_CHARACTER_MUST_HAVE_UNLOCKED_MECHAGON_AND_LEARNED_DESCRIPTION,
 									cost = {
 										{ "i", 169610,  3 },	-- 3x S.P.A.R.E. Crate
 										{ "i", 166970, 10 },	-- 10x Energy Cell
@@ -421,7 +711,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 								},
 							}),
 							ach(14764, {	-- The Great Luckydo
-								description = "Possible to find the Great Luckydo when Chordy finds treasure.",
+								description = POSSIBLE_TO_FIND_THE_GREAT_LUCKYDO_WHEN_CHORDY_DESCRIPTION,
 								provider = { "i", 178554 },	-- Call Chordy
 								crs = {
 									-- 158259,	-- Chordy (as pet) - All summonable pets from Abomination Factory use same ID, don't use this.
@@ -443,16 +733,16 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 						}),
 						n(REWARDS, {
 							i(184304, {	-- Anima-Touched Weapon Fragments
-								description = "Rewarded by the Weekly Quests from your Constructs and Chordy's Treasure Finding.",
+								description = REWARDED_BY_THE_WEEKLY_QUESTS_FROM_YOUR_CONSTRUCTS_DESCRIPTION,
 							}),
 							i(178061, {	-- Malleable Flesh
-								description = "Rewarded by any Shadowlands Activity.",
+								description = REWARDED_BY_ANY_SHADOWLANDS_ACTIVITY_DESCRIPTION,
 							}),
 							i(184843, {	-- Salvaged Supplies
-								description = "Rewarded by the Weekly Quests from your Constructs.",
+								description = REWARDED_BY_THE_WEEKLY_QUESTS_FROM_YOUR_CONSTRUCTS_490C6_DESCRIPTION,
 							}),
 							i(183744, {	-- Superior Parts
-								description = "Rewarded by the Weekly Quests from your Constructs and Command Table.",
+								description = REWARDED_BY_THE_WEEKLY_QUESTS_FROM_YOUR_CONSTRUCTS_F03DF_DESCRIPTION,
 							}),
 						}),
 						n(TIER_ONE, {
@@ -498,16 +788,16 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 									coord = { 55.1, 68.6, MALDRAXXUS },
 									groups = {
 										i(182489, {	-- Stitched Harbinger's Greatcloak
-											description = "This cloak is only awarded to plate characters.",
+											description = THIS_CLOAK_IS_ONLY_AWARDED_TO_PLATE_CHARACTERS_DESCRIPTION,
 										}),
 										i(182498, {	-- Stitched Wraith's Cloak
-											description = "This cloak is only awarded to leather characters.",
+											description = [[~L.THIS_CLOAK_IS_ONLY_AWARDED_TO_LEATHER_CHARACTERS_DESCRIPTION]],
 										}),
 										i(182507, {	-- Stitched Conjurer's Cape
-											description = "This cloak is only awarded to cloth characters.",
+											description = [[~L.THIS_CLOAK_IS_ONLY_AWARDED_TO_CLOTH_CHARACTERS_DESCRIPTION]],
 										}),
 										i(182516, {	-- Stitched Tactician's Drape
-											description = "This cloak is only awarded to mail characters.",
+											description = [[~L.THIS_CLOAK_IS_ONLY_AWARDED_TO_MAIL_CHARACTERS_DESCRIPTION]],
 										}),
 									},
 								}),
@@ -589,7 +879,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 										coord = { 24.2, 38.6, MALDRAXXUS },
 									}),
 									q(59747, {	-- A Lost Soul
-										description = "Pull the chain on the right side of the vault as you enter.",
+										description = PULL_THE_CHAIN_ON_THE_RIGHT_SIDE_OF_DESCRIPTION,
 										providers = {
 											{ "n", 166096 },	-- Miru Soulblossom
 											{ "o", 350972 },	-- Cell Portcullis Chain
@@ -1075,7 +1365,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 									}),
 								}),
 								n(161270, {	-- Chordy
-									description = "These abomination crafting reagents can randomly be found using Chordy's ability in any Shadowlands zone",
+									description = THESE_ABOMINATION_CRAFTING_REAGENTS_CAN_RANDOMLY_BE_FOUND_DESCRIPTION,
 									crs = {
 										-- 158259,	-- Chordy (as pet) - All summonable pets from Abomination Factory use same ID, don't use this.
 										161270,	-- Chordy (in world)
@@ -1217,7 +1507,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 										},
 									}),
 									q(59615, {	-- Every Dog Has Its Day
-										description = "Kill Soul Harvester Anka at 70.1, 40.8 to obtain the Soul Harvester Key, which opens the cage and makes the quest available. The key will only drop if you have tier 2 or higher Abomination Table.",
+										description = KILL_SOUL_HARVESTER_ANKA_AT_TO_OBTAIN_THE_DESCRIPTION,
 										provider = { "n", 162151 },	-- Neena
 										coord = { 69.3, 40.6, MALDRAXXUS },
 										cost = { { "i", 184354, 1 } },	-- 1x Soul Harvester Key (for opening Neena's Cage)
@@ -1907,11 +2197,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 									}),
 								}),
 								n(REWARDS, {
-									description = "The cosmetic items under this header are occasionally random rewards from doing Maldraxxus world quests with Unity as your active abomination.",
+									description = THE_COSMETIC_ITEMS_UNDER_THIS_HEADER_ARE_OCCASIONALLY_DESCRIPTION,
 									groups = {
 										filter(CLOTH, {
 											i(182543, {	-- Duty-Bound Conjurer's Cape
-												description = "This cloak is only awarded to cloth characters.",
+												description = [[~L.THIS_CLOAK_IS_ONLY_AWARDED_TO_CLOTH_CHARACTERS_DESCRIPTION]],
 											}),
 											i(182541),	-- Duty-Bound Conjurer's Cinch
 											i(182535),	-- Duty-Bound Conjurer's Cowl
@@ -1928,7 +2218,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 											i(182528),	-- Duty-Bound Wraith's Boots
 											i(182530),	-- Duty-Bound Wraith's Breeches
 											i(182534, {	-- Duty-Bound Wraith's Cloak
-												description = "This cloak is only awarded to leather characters.",
+												description = [[~L.THIS_CLOAK_IS_ONLY_AWARDED_TO_LEATHER_CHARACTERS_DESCRIPTION]],
 											}),
 											i(182527),	-- Duty-Bound Wraith's Jerkin
 											i(182531),	-- Duty-Bound Wraith's Shoulders
@@ -1939,7 +2229,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 											i(182551),	-- Duty-Bound Tactician's Bracers
 											i(182548),	-- Duty-Bound Tactician's Chausses
 											i(182552, {	-- Duty-Bound Tactician's Drape
-												description = "This cloak is only awarded to mail characters.",
+												description = [[~L.THIS_CLOAK_IS_ONLY_AWARDED_TO_MAIL_CHARACTERS_DESCRIPTION]],
 											}),
 											i(182544),	-- Duty-Bound Tactician's Faceguard
 											i(182547),	-- Duty-Bound Tactician's Gauntlets
@@ -1952,7 +2242,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 											i(182518),	-- Duty-Bound Harbinger's Chestguard
 											i(182520),	-- Duty-Bound Harbinger's Crushers
 											i(182525, {	-- Duty-Bound Harbinger's Greatcloak
-												description = "This cloak is only awarded to plate characters.",
+												description = THIS_CLOAK_IS_ONLY_AWARDED_TO_PLATE_CHARACTERS_DESCRIPTION,
 											}),
 											i(182517),	-- Duty-Bound Harbinger's Greathelm
 											i(182521),	-- Duty-Bound Harbinger's Greaves
@@ -1971,12 +2261,12 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 								crs = { 167161 },	-- Atticus (Ghost)
 								groups = appendGroups(ATTICUS_GROUP, {
 									i(184589, {	-- Bag of Potions
-										description = "This becomes available within Chill's Reach during 'A Brokered Deal'.",
+										description = THIS_BECOMES_AVAILABLE_WITHIN_CHILLS_REACH_DURING_A_DESCRIPTION,
 									}),
 									i(180442),	-- Bag of Sin Stones
 									i(180277),	-- Battlefront Ration Key
 									i(184037, {	-- Maldraxxus Candles
-										description = "These become available after you build rank 5 Abomination table.",
+										description = THESE_BECOME_AVAILABLE_AFTER_YOU_BUILD_RANK_ABOMINATION_DESCRIPTION,
 									}),
 									i(183166),	-- Nidore Ocularis
 									i(178547),	-- Questionable Fried Poultry
@@ -1995,22 +2285,22 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 										},
 									}),
 									i(184047, {	-- Ascended Chest of Arms
-										description = "Contains one random weapon.",
+										description = CONTAINS_ONE_RANDOM_WEAPON_DESCRIPTION,
 										cost = { { "c", ANIMA, 1000 } },
 										groups = ASCENDED_CHEST_OF_ARMS,
 									}),
 									i(184045, {	-- Martial Tithe of the Court of Harvesters
-										description = "Contains one random weapon.",
+										description = CONTAINS_ONE_RANDOM_WEAPON_DESCRIPTION,
 										cost = { { "c", ANIMA, 1000 } },
 										groups = MARTIAL_TITHE_OF_THE_COURT_OF_HARVESTERS,
 									}),
 									i(184046, {	-- Undying Army Weapon Cache
-										description = "Contains one random weapon.",
+										description = CONTAINS_ONE_RANDOM_WEAPON_DESCRIPTION,
 										cost = { { "c", ANIMA, 1000 } },
 										groups = UNDYING_ARMOY_WEAPON_CACHE,
 									}),
 									i(184048, {	-- Weapon Satchel of the Wild Hunt
-										description = "Contains one random weapon.",
+										description = CONTAINS_ONE_RANDOM_WEAPON_DESCRIPTION,
 										cost = { { "c", ANIMA, 1000 } },
 										groups = WEAPON_SATCHEL_OF_THE_WILD_HUNT,
 									}),

@@ -2,6 +2,26 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local YOU_MUST_COMPLETE_THE_SURAMAR_QUEST_CHAIN_STARTING_DESCRIPTION = createLocalizationString({
+	readable = "You must complete the Suramar quest chain starting with Magic Message up to completing...",
+	constant = "YOU_MUST_COMPLETE_THE_SURAMAR_QUEST_CHAIN_STARTING_DESCRIPTION",
+	export = true,
+	text = {
+		en = "You must complete the Suramar quest chain starting with |cffffff00Magic Message|r up to completing |cffffff00Masquerade|r in order to interact with this merchant.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "你必须完成从|cffffff00魔法讯息|r开始、直到完成|cffffff00假面舞会|r的苏拉玛任务链，才能与此商人互动。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(BROKEN_ISLES, SURAMAR, {
 	n(VENDORS, {
 		n(115710, {	-- Chief Telemancer Oculeth
@@ -470,7 +490,7 @@ maproot(BROKEN_ISLES, SURAMAR, {
 		}),
 		n(109562, {	-- Sundries Merchant
 			coord = { 50.0, 77.3, SURAMAR },
-			description = "You must complete the Suramar quest chain starting with |cffffff00Magic Message|r up to completing |cffffff00Masquerade|r in order to interact with this merchant.",
+			description = YOU_MUST_COMPLETE_THE_SURAMAR_QUEST_CHAIN_STARTING_DESCRIPTION,
 			groups = {
 				i(147768, {	-- Suramarian Sapphire (QI!)
 					b = 1,	-- Force BoP since this is only available as a quest item

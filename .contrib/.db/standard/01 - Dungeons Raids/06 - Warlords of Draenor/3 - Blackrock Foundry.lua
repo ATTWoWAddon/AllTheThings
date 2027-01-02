@@ -3,6 +3,63 @@
 -----------------------------------------------------
 
 ------ Encounter Constants ------
+
+-- Descriptions used by this file.
+local THE_QUESTGIVER_IS_HIDDEN_BEHIND_A_LOAD_OF_DESCRIPTION = createLocalizationString({
+	readable = "The questgiver is hidden behind a load of boxes and crates to the right of the Iron Mai...",
+	constant = "THE_QUESTGIVER_IS_HIDDEN_BEHIND_A_LOAD_OF_DESCRIPTION",
+	export = true,
+	text = {
+		en = "The questgiver is hidden behind a load of boxes and crates to the right of the Iron Maidens.\n\nFinishing this quest will grant you immediate access to Blackhand on Normal difficulty each week.\n\n|cfffd1818This quest becomes unobtainable if you complete the Heroic or Mythic version first.|r",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "任务给予者藏在钢铁女武神右侧的一堆箱子和板条箱后面。\n\n完成此任务后，每周可以直接挑战普通难度的黑手。\n\n|cfffd1818如果你先完成了英雄或史诗版本，此任务将无法获得。|r",
+		-- TODO: tw = "",
+	},
+});
+local THE_QUESTGIVER_IS_HIDDEN_BEHIND_A_LOAD_OF_162C9_DESCRIPTION = createLocalizationString({
+	readable = "The questgiver is hidden behind a load of boxes and crates to the right of the Iron Mai...",
+	constant = "THE_QUESTGIVER_IS_HIDDEN_BEHIND_A_LOAD_OF_162C9_DESCRIPTION",
+	export = true,
+	text = {
+		en = "The questgiver is hidden behind a load of boxes and crates to the right of the Iron Maidens.\n\nFinishing this quest will grant you immediate access to Blackhand on Heroic difficulty each week.\n\n|cfffd1818This quest becomes unobtainable if you complete the Mythic version first.|r\n",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "任务给予者藏在钢铁女武神右侧的一堆箱子和板条箱后面。\n\n完成此任务后，每周可以直接挑战英雄难度的黑手。\n\n|cfffd1818如果你先完成了史诗版本，此任务将无法获得。|r\n",
+		-- TODO: tw = "",
+	},
+});
+local THE_QUESTGIVER_IS_HIDDEN_BEHIND_A_LOAD_OF_C17F3_DESCRIPTION = createLocalizationString({
+	readable = "The questgiver is hidden behind a load of boxes and crates to the right of the Iron Mai...",
+	constant = "THE_QUESTGIVER_IS_HIDDEN_BEHIND_A_LOAD_OF_C17F3_DESCRIPTION",
+	export = true,
+	text = {
+		en = "The questgiver is hidden behind a load of boxes and crates to the right of the Iron Maidens.\n\nFinishing this quest will grant you immediate access to Blackhand on Mythic difficulty each week.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "任务给予者藏在钢铁女武神右侧的一堆箱子和板条箱后面。\n\n完成此任务后，每周可以直接挑战史诗难度的黑手。",
+		-- TODO: tw = "",
+	},
+});
+
 local OREGORGER = 1202;
 local GRUUL = 1161;
 local BLAST_FURNACE = 1154;
@@ -721,7 +778,7 @@ root(ROOTS.Instances, expansion(EXPANSION.WOD, {
 			Difficulty(DIFFICULTY.RAID.NORMAL).AddGroups({
 				n(QUESTS, {
 					q(37029, {	-- Sigil of the Black Hand
-						description = "The questgiver is hidden behind a load of boxes and crates to the right of the Iron Maidens.\n\nFinishing this quest will grant you immediate access to Blackhand on Normal difficulty each week.\n\n|cfffd1818This quest becomes unobtainable if you complete the Heroic or Mythic version first.|r",
+						description = THE_QUESTGIVER_IS_HIDDEN_BEHIND_A_LOAD_OF_DESCRIPTION,
 						altQuests = {
 							37030,	-- Sigil of the Black Hand (Heroic)
 							37031,	-- Sigil of the Black Hand (Mythic)
@@ -927,7 +984,7 @@ root(ROOTS.Instances, expansion(EXPANSION.WOD, {
 			Difficulty(DIFFICULTY.RAID.HEROIC).AddGroups({
 				n(QUESTS, {
 					q(37030, {	-- Sigil of the Black Hand (Heroic)
-						description = "The questgiver is hidden behind a load of boxes and crates to the right of the Iron Maidens.\n\nFinishing this quest will grant you immediate access to Blackhand on Heroic difficulty each week.\n\n|cfffd1818This quest becomes unobtainable if you complete the Mythic version first.|r\n",
+						description = THE_QUESTGIVER_IS_HIDDEN_BEHIND_A_LOAD_OF_162C9_DESCRIPTION,
 						altQuests = { 37031 },	-- Sigil of the Black Hand (Mythic)
 						qg = 87225,	-- Goraluk Anvilcrack
 						groups = {
@@ -1135,7 +1192,7 @@ root(ROOTS.Instances, expansion(EXPANSION.WOD, {
 			Difficulty(DIFFICULTY.RAID.MYTHIC).AddGroups({
 				n(QUESTS, {
 					q(37031, {	-- Sigil of the Black Hand (Mythic)
-						description = "The questgiver is hidden behind a load of boxes and crates to the right of the Iron Maidens.\n\nFinishing this quest will grant you immediate access to Blackhand on Mythic difficulty each week.",
+						description = THE_QUESTGIVER_IS_HIDDEN_BEHIND_A_LOAD_OF_C17F3_DESCRIPTION,
 						qg = 87225,	-- Goraluk Anvilcrack
 						groups = {
 							objective(1, {	-- 0/4 Ember of the Mountain

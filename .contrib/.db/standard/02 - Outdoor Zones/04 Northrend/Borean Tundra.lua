@@ -2,6 +2,242 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local FOUND_ALL_OVER_THE_YELLOW_BROWN_TUNDRA_BETWEEN_DESCRIPTION = createLocalizationString({
+	readable = "Found all over the yellow/brown tundra between Warsong Hold and Sholazar Basin.",
+	constant = "FOUND_ALL_OVER_THE_YELLOW_BROWN_TUNDRA_BETWEEN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Found all over the yellow/brown tundra between Warsong Hold and Sholazar Basin.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "分布在战歌要塞与索拉查盆地之间黄褐色的苔原各处。",
+		-- TODO: tw = "",
+	},
+});
+local FOUND_IN_COLDARRA_DESCRIPTION = createLocalizationString({
+	readable = "Found in Coldarra.",
+	constant = "FOUND_IN_COLDARRA_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Found in Coldarra.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "可在考达拉找到。",
+		-- TODO: tw = "",
+	},
+});
+local FOUND_IN_THE_OIL_POOLS_FROM_FIZZCRANK_AIRSTRIP_DESCRIPTION = createLocalizationString({
+	readable = "Found in the oil pools from Fizzcrank Airstrip to the Geyser Fields.",
+	constant = "FOUND_IN_THE_OIL_POOLS_FROM_FIZZCRANK_AIRSTRIP_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Found in the oil pools from Fizzcrank Airstrip to the Geyser Fields.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "可在菲兹兰克机场至间歇泉平原一带的油池中找到。",
+		-- TODO: tw = "",
+	},
+});
+local THERE_IS_ONLY_A_FEW_SPAWNS_OF_THIS_DESCRIPTION = createLocalizationString({
+	readable = "There is only a few spawns of this pet, which can be found by the shore in the westernm...",
+	constant = "THERE_IS_ONLY_A_FEW_SPAWNS_OF_THIS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "There is only a few spawns of this pet, which can be found by the shore in the westernmost part of Dragonblight. However, it is a common secondary pet in both Borean Tundra and Dragonblight!",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "这种宠物的刷新点很少，可在龙骨荒野最西端的海岸边找到。不过，它在北风苔原和龙骨荒野都是常见的副宠物！",
+		-- TODO: tw = "",
+	},
+});
+local OFFERED_ONCE_YOU_KILL_THE_RIPLASH_MYRMIDON_ATTACKING_DESCRIPTION = createLocalizationString({
+	readable = "Offered once you kill the Riplash Myrmidon attacking the prisoner.",
+	constant = "OFFERED_ONCE_YOU_KILL_THE_RIPLASH_MYRMIDON_ATTACKING_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Offered once you kill the |cFFFFD700Riplash Myrmidon|r attacking the prisoner.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "击杀正在攻击囚犯的|cFFFFD700裂鞭卫士|r后即可接取。",
+		-- TODO: tw = "",
+	},
+});
+local MUST_HAVE_OR_COMPLETE_A_SOLDIER_IN_NEED_DESCRIPTION = createLocalizationString({
+	readable = "Must have or complete A Soldier in Need to see this quest.",
+	constant = "MUST_HAVE_OR_COMPLETE_A_SOLDIER_IN_NEED_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Must have or complete |cFFFFD700A Soldier in Need|r to see this quest.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "必须已接取或完成|cFFFFD700急需帮助的士兵|r才能看到此任务。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_VERSION_OF_THE_QUEST_IS_ONLY_AVAILABLE_80BBE_DESCRIPTION = createLocalizationString({
+	readable = "This version of the quest is only available if you have NOT completed the quest 'There...",
+	constant = "THIS_VERSION_OF_THE_QUEST_IS_ONLY_AVAILABLE_80BBE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This version of the quest is only available if you have NOT completed the quest 'There Is No Hope' from Greatmother Geyah in Nagrand (Outland). However, it seems that everyone is receiving this version currently.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "此版本的任务仅在未完成外域纳格兰的盖亚安祖母处《没有希望》任务时可用。不过，目前看来所有人都能接到这个版本。",
+		-- TODO: tw = "",
+	},
+});
+local USE_THE_AUGMENTED_ARCANE_PRISON_IN_YOUR_BAGS_DESCRIPTION = createLocalizationString({
+	readable = "Use the Augmented Arcane Prison in your bags to summon Keristrasza. If you do not have...",
+	constant = "USE_THE_AUGMENTED_ARCANE_PRISON_IN_YOUR_BAGS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Use the |cFFFFFFFFAugmented Arcane Prison|r in your bags to summon |cFFFFD700Keristrasza|r. If you do not have the item in your bags, talk to |cFFFFD700Raelorasz|r to get one.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "使用背包中的|cFFFFFFFF强化奥术囚笼|r召唤|cFFFFD700克莉斯塔萨|r。如果背包里没有这件物品，请与|cFFFFD700莱洛拉斯|r交谈以获得一个。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_VERSION_OF_THE_QUEST_IS_ONLY_AVAILABLE_7382A_DESCRIPTION = createLocalizationString({
+	readable = "This version of the quest is only available if you have completed the quest 'The Lord o...",
+	constant = "THIS_VERSION_OF_THE_QUEST_IS_ONLY_AVAILABLE_7382A_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This version of the quest is only available if you have completed the quest 'The Lord of Blackrock' from the Head of Nefarian and do NOT have the Scarab Lord title.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "此版本的任务仅在已完成来自奈法利安头颅的《黑石之王》任务、且没有甲虫之王头衔时可用。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_VERSION_OF_THE_QUEST_IS_ONLY_AVAILABLE_A9D3D_DESCRIPTION = createLocalizationString({
+	readable = "This version of the quest is only available if you have NOT completed the quest 'The Lo...",
+	constant = "THIS_VERSION_OF_THE_QUEST_IS_ONLY_AVAILABLE_A9D3D_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This version of the quest is only available if you have NOT completed the quest 'The Lord of Blackrock' from the Head of Nefarian and do NOT have the Scarab Lord title.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "此版本的任务仅在未完成来自奈法利安头颅的《黑石之王》任务、且没有甲虫之王头衔时可用。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_VERSION_OF_THE_QUEST_IS_ONLY_AVAILABLE_3E811_DESCRIPTION = createLocalizationString({
+	readable = "This version of the quest is only available if you have the Scarab Lord title.",
+	constant = "THIS_VERSION_OF_THE_QUEST_IS_ONLY_AVAILABLE_3E811_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This version of the quest is only available if you have the Scarab Lord title.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "此版本的任务仅在拥有甲虫之王头衔时可用。",
+		-- TODO: tw = "",
+	},
+});
+local MUST_KILL_ITHRIX_THE_HARVESTER_DURING_THE_WARSONG_DESCRIPTION = createLocalizationString({
+	readable = "Must kill Ith'rix the Harvester during the Warsong Hold attack, then loot the carapace.",
+	constant = "MUST_KILL_ITHRIX_THE_HARVESTER_DURING_THE_WARSONG_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Must kill |cFFFFD700Ith'rix the Harvester|r during the Warsong Hold attack, then loot the carapace.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "必须在战歌要塞遇袭期间击杀|cFFFFD700收割者伊瑟里克斯|r，然后拾取甲壳。",
+		-- TODO: tw = "",
+	},
+});
+local FOUND_BENEATH_RIPLASH_RUINS_THERE_IS_AN_OBSCURED_DESCRIPTION = createLocalizationString({
+	readable = "Found beneath Riplash Ruins. There is an obscured underwater cave outside the northeast...",
+	constant = "FOUND_BENEATH_RIPLASH_RUINS_THERE_IS_AN_OBSCURED_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Found beneath Riplash Ruins. There is an obscured underwater cave outside the northeastern end of the ruins. Two white murloc eggs can be found in the end of the cave, but only the one on the ground can be looted.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "位于裂鞭废墟下方。废墟东北端外侧有一个隐蔽的水下洞穴。洞穴尽头能找到两枚白色的鱼人蛋，但只有地上的那枚可以拾取。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 	m(BOREAN_TUNDRA, {
 		lore = "Borean Tundra is one of the two initial zones players are expected to quest in when first reaching Northrend. It is located in western Northrend with the frigid island of Coldarra off the coast. Borean Tundra is mostly ice, punctuated by grasslands. It is occupied by many factions: the Alliance (based in Valiance Keep), the Horde (based in Warsong Hold), D.E.H.T.A protesting the slaughter of animals, the peaceful Tuskarr driven away from their coastal lands, nerubians and Prince Valanar to the North, the Kirin Tor assisting the dragonflights in Coldarra, and the mysterious taunka, an ancient branch of the Tauren.",
@@ -88,20 +324,20 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 				groups = {
 					pet(641),	-- Arctic Hare (PET!)
 					pet(639, {	-- Borean Marmot (PET!)
-						description = "Found all over the yellow/brown tundra between Warsong Hold and Sholazar Basin.",
+						description = FOUND_ALL_OVER_THE_YELLOW_BROWN_TUNDRA_BETWEEN_DESCRIPTION,
 						coord = { 57.0, 35.0, BOREAN_TUNDRA },
 					}),
 					pet(1165, {	-- Nexus Whelpling (PET!)
-						description = "Found in Coldarra.",
+						description = FOUND_IN_COLDARRA_DESCRIPTION,
 						coord = { 30.0, 30.0, BOREAN_TUNDRA },
 						timeline = { ADDED_5_1_0 },
 					}),
 					pet(530, {	-- Oily Slimeling (PET!)
-						description = "Found in the oil pools from Fizzcrank Airstrip to the Geyser Fields.",
+						description = FOUND_IN_THE_OIL_POOLS_FROM_FIZZCRANK_AIRSTRIP_DESCRIPTION,
 						coord = { 61.0, 31.0, BOREAN_TUNDRA },
 					}),
 					pet(536, {	-- Tundra Penguin (PET!)
-						description = "There is only a few spawns of this pet, which can be found by the shore in the westernmost part of Dragonblight. However, it is a common secondary pet in both Borean Tundra and Dragonblight!",
+						description = THERE_IS_ONLY_A_FEW_SPAWNS_OF_THIS_DESCRIPTION,
 						coords = {
 							{ 9.0, 60.0, DRAGONBLIGHT },	-- Coldwind Pass
 							{ 18.7, 63.3, DRAGONBLIGHT },	-- Moonrest Gardens
@@ -693,12 +929,12 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					},
 				}),
 				q(12471, {	-- Cruelty of the Kvaldir
-					description = "Offered once you kill the |cFFFFD700Riplash Myrmidon|r attacking the prisoner.",
+					description = OFFERED_ONCE_YOU_KILL_THE_RIPLASH_MYRMIDON_ATTACKING_DESCRIPTION,
 					qg = 25636,	-- Captured Tuskarr Prisoner
 					coord = { 44.0, 77.8, BOREAN_TUNDRA },
 				}),
 				q(11920, {	-- Cultists Among Us
-					description = "Must have or complete |cFFFFD700A Soldier in Need|r to see this quest.",
+					description = MUST_HAVE_OR_COMPLETE_A_SOLDIER_IN_NEED_DESCRIPTION,
 					sourceQuest = 11789,	-- A Soldier In Need
 					provider = { "o", 187851 },	-- Cultist Shrine
 					coord = { 57.5, 69.1, BOREAN_TUNDRA },
@@ -1083,7 +1319,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 							cost = {{ "i", 36926, 2 }},	-- 2x Shadow Crystal
 						}),
 						i(41888, {	-- Small Velvet Bag
-							description = "Contains a 'perfect' gem.",
+							description = [[~L.CONTAINS_A_PERFECT_GEM_DESCRIPTION]],
 						}),
 						r(55534, {	-- Gem Perfection
 							requireSkill = JEWELCRAFTING,
@@ -1107,7 +1343,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 							cost = {{ "i", 36926, 2 }},	-- 2x Shadow Crystal
 						}),
 						i(41888, {	-- Small Velvet Bag
-							description = "Contains a 'perfect' gem.",
+							description = [[~L.CONTAINS_A_PERFECT_GEM_DESCRIPTION]],
 						}),
 						r(55534, {	-- Gem Perfection
 							requireSkill = JEWELCRAFTING,
@@ -1246,7 +1482,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					races = HORDE_ONLY,
 				}),
 				q(11586, {	-- Hellscream's Vigil
-					description = "This version of the quest is only available if you have NOT completed the quest 'There Is No Hope' from Greatmother Geyah in Nagrand (Outland). However, it seems that everyone is receiving this version currently.",
+					description = THIS_VERSION_OF_THE_QUEST_IS_ONLY_AVAILABLE_80BBE_DESCRIPTION,
 					-- #if AFTER CATA
 					sourceQuest = 28711,	-- Warchief's Command: Borean Tundra! [7.3.5+] / Warchief's Command: Northrend!
 					-- #endif
@@ -1485,7 +1721,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					},
 				}),
 				q(11946, {	-- Keristrasza
-					description = "Use the |cFFFFFFFFAugmented Arcane Prison|r in your bags to summon |cFFFFD700Keristrasza|r. If you do not have the item in your bags, talk to |cFFFFD700Raelorasz|r to get one.",
+					description = USE_THE_AUGMENTED_ARCANE_PRISON_IN_YOUR_BAGS_DESCRIPTION,
 					sourceQuest = 11943,	-- The Cell
 					qg = 26206,	-- Keristrasza
 					coord = { 33.3, 34.1, BOREAN_TUNDRA },
@@ -2725,7 +2961,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					},
 				}),
 				q(11595, {	-- The Defense of Warsong Hold
-					description = "This version of the quest is only available if you have completed the quest 'The Lord of Blackrock' from the Head of Nefarian and do NOT have the Scarab Lord title.",
+					description = THIS_VERSION_OF_THE_QUEST_IS_ONLY_AVAILABLE_7382A_DESCRIPTION,
 					sourceQuests = {
 						11585,	-- Hellscream's Vigil
 						11586,	-- Hellscream's Vigil
@@ -2735,7 +2971,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					races = HORDE_ONLY,
 				}),
 				q(11596, {	-- The Defense of Warsong Hold
-					description = "This version of the quest is only available if you have NOT completed the quest 'The Lord of Blackrock' from the Head of Nefarian and do NOT have the Scarab Lord title.",
+					description = THIS_VERSION_OF_THE_QUEST_IS_ONLY_AVAILABLE_A9D3D_DESCRIPTION,
 					sourceQuests = {
 						11585,	-- Hellscream's Vigil
 						11586,	-- Hellscream's Vigil
@@ -2745,7 +2981,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					races = HORDE_ONLY,
 				}),
 				q(11597, {	-- The Defense of Warsong Hold
-					description = "This version of the quest is only available if you have the Scarab Lord title.",
+					description = THIS_VERSION_OF_THE_QUEST_IS_ONLY_AVAILABLE_3E811_DESCRIPTION,
 					sourceQuests = {
 						11585,	-- Hellscream's Vigil
 						11586,	-- Hellscream's Vigil
@@ -3310,7 +3546,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					races = HORDE_ONLY,
 				}),
 				q(11632, {	-- What the Cold Wind Brings...
-					description = "Must kill |cFFFFD700Ith'rix the Harvester|r during the Warsong Hold attack, then loot the carapace.",
+					description = MUST_KILL_ITHRIX_THE_HARVESTER_DURING_THE_WARSONG_DESCRIPTION,
 					qs = 34777,	-- Ith'rix's Hardened Carapace (QS!)
 					coord = { 43.1, 56.7, BOREAN_TUNDRA },
 					races = HORDE_ONLY,
@@ -3451,7 +3687,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 			-- #if AFTER 6.2.2.20444
 			n(TREASURES, {
 				o(244447, {	-- White Murloc Egg
-					description = "Found beneath Riplash Ruins. There is an obscured underwater cave outside the northeastern end of the ruins. Two white murloc eggs can be found in the end of the cave, but only the one on the ground can be looted.",
+					description = FOUND_BENEATH_RIPLASH_RUINS_THERE_IS_AN_OBSCURED_DESCRIPTION,
 					coords = {
 						{ 55.8, 88.1, BOREAN_TUNDRA },	-- Cave Entrance
 						{ 54.6, 89.4, BOREAN_TUNDRA },	-- White Murloc Egg

@@ -2,6 +2,44 @@
 --   D U N G E O N S  &  R A I D S  M O D U L E    --
 -----------------------------------------------------
 
+-- Descriptions used by this file.
+local THIS_CAN_BE_A_FAIRLY_BUGGY_ENCOUNTER_IF_AC31E_DESCRIPTION = createLocalizationString({
+	readable = "This can be a fairly -buggy- encounter if you don't do it right. Kill 1 boss at a time...",
+	constant = "THIS_CAN_BE_A_FAIRLY_BUGGY_ENCOUNTER_IF_AC31E_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This can be a fairly -buggy- encounter if you don't do it right. Kill 1 boss at a time and allow it to get consumed. Then kill the next one and allow it to also get consumed. The last boss you leave alive determines the loot that can drop.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "如果不按正确方式处理，这场战斗可能会相当容易出错。一次只击杀 1 个首领，并让它被吞噬。然后击杀下一个，也让它被吞噬。最后留下的那个首领决定可能掉落的战利品。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_BOSS_REQUIRES_FROST_HITS_TO_FREEZE_ONCE_B59BE_DESCRIPTION = createLocalizationString({
+	readable = "This boss requires 20 frost hits to freeze. Once frozen, you need 30 melee hits to shat...",
+	constant = "THIS_BOSS_REQUIRES_FROST_HITS_TO_FREEZE_ONCE_B59BE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This boss requires 20 frost hits to freeze. Once frozen, you need 30 melee hits to shatter him. Equipping the Crate of Kidnapped Puppies or Barov Peasant Caller and using it after the boss freezes will help.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "这个首领需要 20 次冰霜攻击才能被冻结。冻结后，需要 30 次近战攻击才能将其击碎。装备被绑架的小狗箱或巴罗夫农民召唤器，并在首领被冻结后使用，会有所帮助。",
+		-- TODO: tw = "",
+	},
+});
+
 local ANACHRONOS_COORD;
 -- #if AFTER TBC
 ANACHRONOS_COORD = { 41.6, 49.8, CAVERNS_OF_TIME };
@@ -1566,7 +1604,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, applyclassicphase(PHASE_FIVE,
 					},
 				})),
 				i(21229, {	-- Qiraji Lord's Insignia
-					description = "Drops from all bosses, can be turned in to the NPC named Kandrostrasz for reputation with the Brood of Nozdormu and Cenarion Circle. Kandrostrasz can be found with Andorgos and Vethsera inside the temple after killing The Prophet Skeram, in a chamber on the left side.",
+					description = [[~L.DROPS_FROM_ALL_BOSSES_CAN_BE_TURNED_IN_DESCRIPTION]],
 					crs = {
 						15516,	-- Battleguard Sartura
 						15276,	-- Emperor Vek'lor
@@ -1600,7 +1638,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, applyclassicphase(PHASE_FIVE,
 					i(20874),	-- Idol of the Sun
 					i(20882),	-- Idol of War
 					i(21156, {	-- Scarab Bag
-						description = "Contains a couple of random scarabs.",
+						description = [[~L.CONTAINS_A_COUPLE_OF_RANDOM_SCARABS_DESCRIPTION]],
 					}),
 				},
 			}),
@@ -1628,15 +1666,14 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, applyclassicphase(PHASE_FIVE,
 			}),
 			-- #if AFTER LEGION
 			e(1547, {	-- Silithid Royalty
-				description = "This can be a fairly -buggy- encounter if you don't do it right. Kill 1 boss at a time and allow it to get consumed. Then kill the next one and allow it to also get consumed. The last boss you leave alive determines the loot that can drop.",
+				description = THIS_CAN_BE_A_FAIRLY_BUGGY_ENCOUNTER_IF_AC31E_DESCRIPTION,
 				groups = {
 			-- #endif
 					n(SILITHID_ROYALTY_SHARED_DROPS, {
-						description =
 							-- #if ANYCLASSIC
-							"This can be a fairly -buggy- encounter if you don't do it right. Kill 1 boss at a time and allow it to get consumed. Then kill the next one and allow it to also get consumed. The last boss you leave alive determines the loot that can drop. These items can drop from killing the Silithid Royalty bosses regardless of order. For the other items, refer to their individual listings.",
+							description = [[~L.THIS_CAN_BE_A_FAIRLY_BUGGY_ENCOUNTER_IF_DESCRIPTION]],
 							-- #else
-							"These items can drop from killing the Silithid Royalty bosses regardless of order. For the other items, refer to their individual listings.",
+							description = [[~L.THESE_ITEMS_CAN_DROP_FROM_KILLING_THE_SILITHID_DESCRIPTION]],
 							-- #endif
 						-- #if ANYCLASSIC
 						providers = {
@@ -1661,7 +1698,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, applyclassicphase(PHASE_FIVE,
 						},
 					}),
 					n(15511, {	-- Lord Kri
-						description = "Killing this boss last can drop the following items.",
+						description = [[~L.KILLING_THIS_BOSS_LAST_CAN_DROP_THE_FOLLOWING_DESCRIPTION]],
 						groups = {
 							i(21603),	-- Wand of Qiraji Nobility
 							i(21680),	-- Vest of Swift Execution
@@ -1670,7 +1707,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, applyclassicphase(PHASE_FIVE,
 						},
 					}),
 					n(15543, {	-- Princess Yauj
-						description = "Killing this boss last can drop the following items.",
+						description = [[~L.KILLING_THIS_BOSS_LAST_CAN_DROP_THE_FOLLOWING_DESCRIPTION]],
 						groups = {
 							i(21683),	-- Mantle of the Desert Crusade
 							i(21684),	-- Mantle of the Desert's Fury
@@ -1680,7 +1717,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, applyclassicphase(PHASE_FIVE,
 						},
 					}),
 					n(15544, {	-- Vem
-						description = "Killing this boss last can drop the following items.",
+						description = [[~L.KILLING_THIS_BOSS_LAST_CAN_DROP_THE_FOLLOWING_DESCRIPTION]],
 						groups = {
 							i(21690),	-- Angelista's Charm
 							i(21689),	-- Gloves of Ebru
@@ -1733,11 +1770,10 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, applyclassicphase(PHASE_FIVE,
 				},
 			}),
 			e(1548, {	-- Viscidus
-				description =
 					-- #if BEFORE CATA
-					"This boss requires 200 frost hits to freeze. Once frozen, you need 75 melee hits to shatter him. Equipping barov peasant caller trinket and using it after boss freezes will help to do this.",
+					description = [[~L.THIS_BOSS_REQUIRES_FROST_HITS_TO_FREEZE_ONCE_DESCRIPTION]],
 					-- #else
-					"This boss requires 20 frost hits to freeze. Once frozen, you need 30 melee hits to shatter him. Equipping the Crate of Kidnapped Puppies or Barov Peasant Caller and using it after the boss freezes will help.",
+					description = THIS_BOSS_REQUIRES_FROST_HITS_TO_FREEZE_ONCE_B59BE_DESCRIPTION,
 					-- #endif
 				creatureID = 15299,
 				groups = {

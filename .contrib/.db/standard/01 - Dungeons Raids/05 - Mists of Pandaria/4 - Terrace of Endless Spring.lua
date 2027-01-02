@@ -2,6 +2,44 @@
 --   D U N G E O N S  &  R A I D S  M O D U L E    --
 -----------------------------------------------------
 
+-- Descriptions used by this file.
+local YOU_GET_AFFLICTED_BY_A_CREATURE_FOUND_IN_DESCRIPTION = createLocalizationString({
+	readable = "You get afflicted by a creature found in the water around the circular platform. Be awa...",
+	constant = "YOU_GET_AFFLICTED_BY_A_CREATURE_FOUND_IN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "You get afflicted by a creature found in the water around the circular platform. Be aware that the affliction only lasts a short time, so be prepared to kill Lei Shi.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "你会被圆形平台周围水中发现的一种生物感染。请注意，这种感染只会持续很短时间，所以要做好击杀蕾希的准备。",
+		-- TODO: tw = "",
+	},
+});
+local YOU_MUST_KILL_PROTECTOR_KAOLAN_LAST_DESCRIPTION = createLocalizationString({
+	readable = "You must kill Protector Kaolan last!",
+	constant = "YOU_MUST_KILL_PROTECTOR_KAOLAN_LAST_DESCRIPTION",
+	export = true,
+	text = {
+		en = "You must kill Protector Kaolan last!",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "你必须最后击杀守护者考兰！",
+		-- TODO: tw = "",
+	},
+});
+
 local TOKENS = {
 	RAIDFINDER = {
 		CONQUEROR = {	-- Paladin, Priest, Warlock
@@ -474,15 +512,15 @@ root(ROOTS.Instances, expansion(EXPANSION.MOP, {
 				ignoreBonus = true,
 				groups = {
 					i(89808, {	-- Dividends of the Everlasting Spring (Original)
-						description = "Contains 28g 50s.\n\nThis item and other consolation items like it created many riots on the WoW Forums and continued to do so until they added the updated bags in 5.2.0.",
+						description = [[~L.CONTAINS_28G_50S_THIS_ITEM_AND_OTHER_CONSOLATION_DESCRIPTION]],
 						timeline = { ADDED_5_0_4, REMOVED_5_2_0 },
 					}),
 					i(89857, {	-- Dividends of the Everlasting Spring (Original)
-						description = "Contains 28g 50s.\n\nThis item and other consolation items like it created many riots on the WoW Forums and continued to do so until they added the updated bags in 5.2.0.",
+						description = [[~L.CONTAINS_28G_50S_THIS_ITEM_AND_OTHER_CONSOLATION_DESCRIPTION]],
 						timeline = { ADDED_5_0_4, REMOVED_5_2_0 },
 					}),
 					i(95617, {	-- Dividends of the Everlasting Spring
-						description = "This item is awarded as a consolation prize to players who do not win loot after defeating a boss encounter in the Raid Finder mode of Heart of Fear.",
+						description = [[~L.THIS_ITEM_IS_AWARDED_AS_A_CONSOLATION_PRIZE_0466E_DESCRIPTION]],
 						timeline = { ADDED_5_2_0, REMOVED_8_0_1 },
 						sym = {{ "select", "itemID", 95618 }},	-- Cache of Mogu Riches
 					}),
@@ -544,7 +582,7 @@ root(ROOTS.Instances, expansion(EXPANSION.MOP, {
 							groups = {
 								i(89277, {	-- Shoulders of the Shadowy Conqueror
 									-- #if AFTER 7.2.0
-									description = "Paladin completionists will want to turn this into the vendor since one piece can be awarded in any spec.",
+									description = [[~L.PALADIN_COMPLETIONISTS_WILL_WANT_TO_TURN_THIS_INTO_DESCRIPTION]],
 									-- #endif
 								}),
 								i(89278),	-- Shoulders of the Shadowy Protector
@@ -573,7 +611,7 @@ root(ROOTS.Instances, expansion(EXPANSION.MOP, {
 							groups = {
 								i(89274, {	-- Helm of the Shadowy Conqueror
 									-- #if AFTER 7.2.0
-									description = "Paladin completionists will want to turn this into the vendor since one piece can be awarded in any spec.",
+									description = [[~L.PALADIN_COMPLETIONISTS_WILL_WANT_TO_TURN_THIS_INTO_DESCRIPTION]],
 									-- #endif
 								}),
 								i(89275),	-- Helm of the Shadowy Protector
@@ -622,7 +660,7 @@ root(ROOTS.Instances, expansion(EXPANSION.MOP, {
 					crs = { 62983 },	-- Lei Shi
 					groups = {
 						ach(6824, {	-- Face Clutchers
-							description = "You get afflicted by a creature found in the water around the circular platform. Be aware that the affliction only lasts a short time, so be prepared to kill Lei Shi.",
+							description = YOU_GET_AFFLICTED_BY_A_CREATURE_FOUND_IN_DESCRIPTION,
 						}),
 					},
 				}),
@@ -650,7 +688,7 @@ root(ROOTS.Instances, expansion(EXPANSION.MOP, {
 						},
 						groups = {
 							n(QUALITY_ELITE, {
-								description = "You must kill Protector Kaolan last!",
+								description = YOU_MUST_KILL_PROTECTOR_KAOLAN_LAST_DESCRIPTION,
 								groups = {
 									i(90528),	-- Asani's Uncleansed Sandals (Elite)
 									i(90520),	-- Bracers of Defiled Earth (Elite)
@@ -718,7 +756,7 @@ root(ROOTS.Instances, expansion(EXPANSION.MOP, {
 						groups = {
 							i(89246, {	-- Shoulders of the Shadowy Conqueror
 								-- #if AFTER 7.2.0
-								description = "Paladin completionists will want to turn this into the vendor since one piece can be awarded in any spec.",
+								description = [[~L.PALADIN_COMPLETIONISTS_WILL_WANT_TO_TURN_THIS_INTO_DESCRIPTION]],
 								-- #endif
 							}),
 							i(89247),	-- Shoulders of the Shadowy Protector
@@ -747,7 +785,7 @@ root(ROOTS.Instances, expansion(EXPANSION.MOP, {
 						groups = {
 							i(89235, {	-- Helm of the Shadowy Conqueror
 								-- #if AFTER 7.2.0
-								description = "Paladin completionists will want to turn this into the vendor since one piece can be awarded in any spec.",
+								description = [[~L.PALADIN_COMPLETIONISTS_WILL_WANT_TO_TURN_THIS_INTO_DESCRIPTION]],
 								-- #endif
 							}),
 							i(89236),	-- Helm of the Shadowy Protector
@@ -775,7 +813,7 @@ root(ROOTS.Instances, expansion(EXPANSION.MOP, {
 						groups = {
 							ach(6731),	-- Heroic: Protectors of the Endless
 							n(QUALITY_ELITE, {
-								description = "You must kill Protector Kaolan last!",
+								description = YOU_MUST_KILL_PROTECTOR_KAOLAN_LAST_DESCRIPTION,
 								groups = {
 									i(90514),	-- Asani's Uncleansed Sandals (Elite)
 									i(90506),	-- Bracers of Defiled Earth (Elite)
@@ -845,7 +883,7 @@ root(ROOTS.Instances, expansion(EXPANSION.MOP, {
 							ach(6733),	-- Heroic: Lei Shi
 							i(89262, {	-- Shoulders of the Shadowy Conqueror
 								-- #if AFTER 7.2.0
-								description = "Paladin completionists will want to turn this into the vendor since one piece can be awarded in any spec.",
+								description = [[~L.PALADIN_COMPLETIONISTS_WILL_WANT_TO_TURN_THIS_INTO_DESCRIPTION]],
 								-- #endif
 							}),
 							i(89263),	-- Shoulders of the Shadowy Protector
@@ -890,7 +928,7 @@ root(ROOTS.Instances, expansion(EXPANSION.MOP, {
 							}),
 							i(89259, {	-- Helm of the Shadowy Conqueror
 								-- #if AFTER 7.2.0
-								description = "Paladin completionists will want to turn this into the vendor since one piece can be awarded in any spec.",
+								description = [[~L.PALADIN_COMPLETIONISTS_WILL_WANT_TO_TURN_THIS_INTO_DESCRIPTION]],
 								-- #endif
 							}),
 							i(89260),	-- Helm of the Shadowy Protector

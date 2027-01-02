@@ -2,6 +2,26 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local KILL_ORCS_AROUND_BLACKROCK_STRONGHOLD_UNTIL_YOU_GAIN_DESCRIPTION = createLocalizationString({
+	readable = "Kill orcs around Blackrock Stronghold until you gain Rhythm of War, then /salute at the...",
+	constant = "KILL_ORCS_AROUND_BLACKROCK_STRONGHOLD_UNTIL_YOU_GAIN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Kill orcs around Blackrock Stronghold until you gain Rhythm of War, then /salute at the Altar of Reverence to summon the Revered Champion. Defeating him offers this quest.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "击杀黑石要塞周围的兽人，直到你获得战争节律，然后在崇敬祭坛前使用 /salute 即可召唤崇敬勇士。击败他后即可接到此任务。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(MAP.EASTERN_KINGDOMS, MAP.BURNING_STEPPES, {
 	lore = "The Burning Steppes hold the only accessible land passage from the Kingdom of Stormwind to Khaz Modan and Lordaeron. The highway is thus well traveled, but still very dangerous. Now virtually abandoned by the Kingdom of Stormwind, the Burning Steppes is controlled by minions of the black dragonflight and agents of the firelord Ragnaros.\n\nThis rugged region is full of craggy foothills, scattered boulders and warring factions. Rivers of lava dot the landscape, as well as charred earth and burning ruins. The sky is a red hue here, due to sporadic eruptions from Blackrock Mountain. Blackrock Spire, an orc stronghold in the Second War, stands proud and defiant among the mountains. Dark Iron dwarves control the fortress's deeps, though rumor has it that Ragnaros the Fire Lord still broods in the shadows. Black dragons under Nefarion hold the spire's upper levels, and the two groups battle constantly for supremacy. The surrounding countryside is home to Blackrock orcs and Fire-Gut ogres, all brutal castoffs from the Second War. The Molten Span, a massive stone edifice in the north, bridges a river of fire and leads to Khaz Modan.",
 	icon = 236734,
@@ -181,7 +201,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.BURNING_STEPPES, {
 				},
 			}),
 			q(84124, {	-- Legacy of Valor
-				description = "Kill orcs around Blackrock Stronghold until you gain Rhythm of War, then /salute at the Altar of Reverence to summon the Revered Champion. Defeating him offers this quest.",
+				description = KILL_ORCS_AROUND_BLACKROCK_STRONGHOLD_UNTIL_YOU_GAIN_DESCRIPTION,
 				qg = 208841,	-- Revered Champion
 				coord = { 39.6, 28.0, MAP.BURNING_STEPPES },
 				timeline = { TIMELINE.ADDED_1_60_1 },
@@ -316,7 +336,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.BURNING_STEPPES, {
 				},
 			}),
 			q(7623, {	-- Lord Banehollow
-				description = "Do not leave Burning Steppes without purchasing a Shadowy Potion or two.",
+				description = [[~L.DO_NOT_LEAVE_BURNING_STEPPES_WITHOUT_PURCHASING_A_DESCRIPTION]],
 				sourceQuest = 7564,	-- Wildeyes
 				qg = 14437,	-- Gorzeeki Wildeyes
 				coord = { 12.4, 31.6, MAP.BURNING_STEPPES },
@@ -662,7 +682,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.BURNING_STEPPES, {
 				timeline = { TIMELINE.ADDED_1_60_1 },
 			}),
 			i(15732, {	-- Pattern: Volcanic Leggings (RECIPE!)
-				description = "Drops from Firegut Brutes, which are found around Dreadmaul Rock and inside the Firegut Furnace cavern. The entrance to Firegut Furnace is at the southwestern side of Dreadmaulk Rock. Firegut Ogre Mages very often spawn in place of Firegut Brutes.",
+				description = [[~L.DROPS_FROM_FIREGUT_BRUTES_WHICH_ARE_FOUND_AROUND_DESCRIPTION]],
 				coords = {
 					{ 83.6, 40.0, MAP.BURNING_STEPPES },
 					{ 80.4, 45.8, MAP.BURNING_STEPPES },

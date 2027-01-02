@@ -2,6 +2,80 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local NOTE_YOU_CURRENTLY_ALSO_GET_CREDIT_FOR_YOUR_DESCRIPTION = createLocalizationString({
+	readable = "NOTE: You currently also get credit for YOUR character's Race when sharing a drink!",
+	constant = "NOTE_YOU_CURRENTLY_ALSO_GET_CREDIT_FOR_YOUR_DESCRIPTION",
+	export = true,
+	text = {
+		en = "NOTE: You currently also get credit for YOUR character's Race when sharing a drink!",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "注意：目前分享饮品时，进度也会计入你角色所属的种族！",
+		-- TODO: tw = "",
+	},
+});
+local ON_THE_LEFT_SIDE_OF_LADY_DEATHWHISPERS_ROOM_DESCRIPTION = createLocalizationString({
+	readable = "On the left side of Lady Deathwhisper's room.",
+	constant = "ON_THE_LEFT_SIDE_OF_LADY_DEATHWHISPERS_ROOM_DESCRIPTION",
+	export = true,
+	text = {
+		en = "On the left side of Lady Deathwhisper's room.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在亡语者女士房间的左侧。",
+		-- TODO: tw = "",
+	},
+});
+local ON_THE_LEFT_SIDE_OF_TENDRIS_WARPWOODS_ROOM_DESCRIPTION = createLocalizationString({
+	readable = "On the left side of Tendris Warpwood's room.",
+	constant = "ON_THE_LEFT_SIDE_OF_TENDRIS_WARPWOODS_ROOM_DESCRIPTION",
+	export = true,
+	text = {
+		en = "On the left side of Tendris Warpwood's room.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在特迪斯·扭木房间的左侧。",
+		-- TODO: tw = "",
+	},
+});
+local LOCATED_TO_THE_LEFT_OF_THE_PATH_TOWARDS_DESCRIPTION = createLocalizationString({
+	readable = "Located to the left of the path towards Omar the Unscarred.",
+	constant = "LOCATED_TO_THE_LEFT_OF_THE_PATH_TOWARDS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Located to the left of the path towards Omar the Unscarred.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "位于通往无疤者奥摩尔的道路左侧。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(ARCANTINA, {
 	icon = [[~_.asset("Arcantina")]],
 	timeline = { ADDED_12_0_1_LAUNCH },
@@ -14,7 +88,7 @@ maproot(ARCANTINA, {
 			ach(63619, { timeline = { ADDED_12_1_0 } }),	-- New Friends
 			ach(61082),	-- Old Soldiers
 			ach(61081, {	-- Share a Drink
-				description = "NOTE: You currently also get credit for YOUR character's Race when sharing a drink!",
+				description = NOTE_YOU_CURRENTLY_ALSO_GET_CREDIT_FOR_YOUR_DESCRIPTION,
 				cost = { { "i", 251039, 26 } },	-- 26x Toasting Brew
 			}),
 			ach(63620, { timeline = { ADDED_12_1_0 } }),	-- Well Decorated
@@ -195,7 +269,7 @@ maproot(ARCANTINA, {
 			}),
 			o(572030, {	-- Ebon Banner
 				sourceQuest = 92321,	-- A Frostbitten Tally
-				description = "On the left side of Lady Deathwhisper's room.",
+				description = ON_THE_LEFT_SIDE_OF_LADY_DEATHWHISPERS_ROOM_DESCRIPTION,
 				maps = { 186 },	-- Icecrown Citadel
 				groups = { i(250873) },	-- Ebon Banner
 			}),
@@ -211,7 +285,7 @@ maproot(ARCANTINA, {
 			}),
 			o(572034, {	-- Pylon Fragment
 				sourceQuest = 92324,	-- Uncrowned's Cold Case
-				description = "On the left side of Tendris Warpwood's room.",
+				description = ON_THE_LEFT_SIDE_OF_TENDRIS_WARPWOODS_ROOM_DESCRIPTION,
 				maps = { DIRE_MAUL_CAPITAL_GARDENS },
 				groups = { i(250877) },	-- Pylon Fragment
 			}),
@@ -222,7 +296,7 @@ maproot(ARCANTINA, {
 			}),
 			o(572029, {	-- Scarred Spear
 				sourceQuest = 92319,	-- A Favor to Axe
-				description = "Located to the left of the path towards Omar the Unscarred.",
+				description = LOCATED_TO_THE_LEFT_OF_THE_PATH_TOWARDS_DESCRIPTION,
 				maps = { HELLFIRE_CITADEL_RAMPARTS },
 				groups = { i(250872) },	-- Scarred Spear
 			}),

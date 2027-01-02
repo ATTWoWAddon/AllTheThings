@@ -2,6 +2,44 @@
 --      E X P A N S I O N   F E A T U R E S    M O D U L E       --
 -------------------------------------------------------------------
 
+-- Descriptions used by this file.
+local BUYING_THE_RENOWNED_CLOAKS_WILL_REMOVE_THIS_QUEST_DESCRIPTION = createLocalizationString({
+	readable = "Buying the Renowned cloaks will remove this quest from being available!",
+	constant = "BUYING_THE_RENOWNED_CLOAKS_WILL_REMOVE_THIS_QUEST_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Buying the Renowned cloaks will remove this quest from being available!",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "购买名望披风后，此任务将不再可用！",
+		-- TODO: tw = "",
+	},
+});
+local THIS_QUEST_WILL_BECOME_AVAILABLE_ON_THE_NEXT_DESCRIPTION = createLocalizationString({
+	readable = "This quest will become available on the next weekly reset after completing It Belongs i...",
+	constant = "THIS_QUEST_WILL_BECOME_AVAILABLE_ON_THE_NEXT_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This quest will become available on the next weekly reset after completing |cffffff00It Belongs in a Museum... Eventually|r.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "完成|cffffff00它（早晚）属于博物馆|r后的下一次每周重置时，此任务将会开放。",
+		-- TODO: tw = "",
+	},
+});
+
 root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 	header(HEADERS.Faction, FACTION_DRAGONSCALE_EXPEDITION, {
 		n(RENOWN, {
@@ -267,7 +305,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 					}),
 				}, {	-- RENOWN 4 --
 					q(70812, {	-- Expedition Cloaks
-						description = "Buying the Renowned cloaks will remove this quest from being available!",
+						description = BUYING_THE_RENOWNED_CLOAKS_WILL_REMOVE_THIS_QUEST_DESCRIPTION,
 						provider = { "n", 187700 },	-- Pathfinder Jeb
 						coord = { 47.3, 83.4, THE_WAKING_SHORES },
 						lockCriteria = { 4,	-- locked once all four cloak appearances are learned (bought from the vendor)
@@ -422,7 +460,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 				}, {	-- RENOWN 13 --
 					q(69093, {	-- A New Mystery
 						-- #if BEFORE 10.2.6
-						description = "Spawns Anywhere on Dragon Isles.",
+						description = [[~L.SPAWNS_ANYWHERE_ON_DRAGON_ISLES_DESCRIPTION]],
 						-- #endif
 						provider = { "n", 196643 },	-- Doc Nanners
 						-- #if AFTER 10.2.6
@@ -926,7 +964,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 				}, {	-- RENOWN 24 --
 					q(69097, {	-- A Vault Unsealed
 						-- #if BEFORE 10.2.6
-						description = "Spawns Anywhere on Dragon Isles.",
+						description = [[~L.SPAWNS_ANYWHERE_ON_DRAGON_ISLES_DESCRIPTION]],
 						-- #endif
 						provider = { "n", 196643 },	-- Doc Nanners
 						-- #if AFTER 10.2.6
@@ -1025,7 +1063,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 						coord = { 54.4, 55.5, THALDRASZUS },
 					}),
 					q(69888, {	-- Unusual Suspects
-						description = "This quest will become available on the next weekly reset after completing |cffffff00It Belongs in a Museum... Eventually|r.",
+						description = THIS_QUEST_WILL_BECOME_AVAILABLE_ON_THE_NEXT_DESCRIPTION,
 						sourceQuests = { 66547 },	-- It Belongs in a Museum... Eventually
 						provider = { "n", 187276 },	-- Toddy Whiskers
 						coord = { 47.2, 82.7, THE_WAKING_SHORES },

@@ -2,6 +2,62 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local OBTAIN_MYSTERIOUS_FLUIDS_FROM_OTHER_OBJECTS_IN_SAME_DESCRIPTION = createLocalizationString({
+	readable = "Obtain mysterious fluids from other objects in same cave, then mix red and purple for F...",
+	constant = "OBTAIN_MYSTERIOUS_FLUIDS_FROM_OTHER_OBJECTS_IN_SAME_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Obtain mysterious fluids from other objects in same cave, then mix red and purple for Fizzing Fluid.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在同一洞穴的其他物体上获取神秘液体，然后将红色和紫色混合成起泡液体。",
+		-- TODO: tw = "",
+	},
+});
+local INTERACT_WITH_FUNGAL_MALLET_IN_FUNGARA_VILLAGE_THEN_DESCRIPTION = createLocalizationString({
+	readable = "Interact with Fungal Mallet in Fungara Village then hit the gong",
+	constant = "INTERACT_WITH_FUNGAL_MALLET_IN_FUNGARA_VILLAGE_THEN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Interact with Fungal Mallet in Fungara Village then hit the gong",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在芬加拉村与真菌木槌互动，然后敲锣。",
+		-- TODO: tw = "",
+	},
+});
+local SCATTERED_UNDERWATER_ACROSS_THE_RIVER_UP_FROM_THE_DESCRIPTION = createLocalizationString({
+	readable = "Scattered underwater across the river, up from the charred roots of Teldrassil, down to...",
+	constant = "SCATTERED_UNDERWATER_ACROSS_THE_RIVER_UP_FROM_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Scattered underwater across the river, up from the charred roots of Teldrassil, down to The Den.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "散落在河流各处的水下，上起泰达希尔的焦黑树根，下至兽穴。",
+		-- TODO: tw = "",
+	},
+});
+
 local MOTH_RENOWN2 = createHeader({
 	readable = "Renown 2: Moth Watching I",
 	icon = 5015301,
@@ -651,7 +707,7 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.HARANDAR, {
 					},
 				}),
 				o(613392, {	-- Impenetrably Sealed Gourd
-					description = "Obtain mysterious fluids from other objects in same cave, then mix red and purple for Fizzing Fluid.",
+					description = OBTAIN_MYSTERIOUS_FLUIDS_FROM_OTHER_OBJECTS_IN_SAME_DESCRIPTION,
 					coord = { 26.7, 67.6, MAP.MIDNIGHT.HARANDAR },
 					questID = 93508,
 					cost = { { "i", 260266, 1 } },	-- 1x Fizzing Fluid
@@ -683,7 +739,7 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.HARANDAR, {
 				groups = { i(263289) },	-- Sporelord's Authority (COSMETIC!)
 			}),
 			o(615963, {	-- Sporespawned Cache
-				description = "Interact with Fungal Mallet in Fungara Village then hit the gong",
+				description = INTERACT_WITH_FUNGAL_MALLET_IN_FUNGARA_VILLAGE_THEN_DESCRIPTION,
 				coords = {
 					{ 41.3, 67.9, MAP.MIDNIGHT.HARANDAR },
 					{ 46.7, 67.8, MAP.MIDNIGHT.HARANDAR },
@@ -692,7 +748,7 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.HARANDAR, {
 			}),
 		}),
 		o(616052, {	-- Flame-Hardened Sap of Teldrassil
-			description = "Scattered underwater across the river, up from the charred roots of Teldrassil, down to The Den.",
+			description = SCATTERED_UNDERWATER_ACROSS_THE_RIVER_UP_FROM_THE_DESCRIPTION,
 			coords = {
 				{ 40.1, 23.8, MAP.MIDNIGHT.HARANDAR },
 				{ 40.6, 28.0, MAP.MIDNIGHT.HARANDAR },
@@ -708,13 +764,13 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.HARANDAR, {
 		}),
 		-- Random Repeatables, Unlock at Renown 3
 		o(573991, {	-- Budding Barrel
-			description = "Spawns randomly throughout the zone.",
+			description = [[~L.SPAWNS_RANDOMLY_THROUGHOUT_THE_ZONE_DESCRIPTION]],
 		}),
 		o(573841, {	-- Fungalcap Crock
-			description = "Spawns randomly throughout the zone.",
+			description = [[~L.SPAWNS_RANDOMLY_THROUGHOUT_THE_ZONE_DESCRIPTION]],
 		}),
 		o(574126, {	-- Leaf-wrapped Package
-			description = "Spawns randomly throughout the zone.",
+			description = [[~L.SPAWNS_RANDOMLY_THROUGHOUT_THE_ZONE_DESCRIPTION]],
 		}),
 	}),
 });

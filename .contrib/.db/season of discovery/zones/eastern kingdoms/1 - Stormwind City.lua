@@ -3,6 +3,26 @@
 ---------------------------------------------------
 
 
+-- Descriptions used by this file.
+local COMPLETING_THIS_QUEST_WILL_ALLOW_YOU_TO_MEDITATE_DESCRIPTION = createLocalizationString({
+	readable = "Completing this quest will allow you to meditate in the same manner as the night elves.",
+	constant = "COMPLETING_THIS_QUEST_WILL_ALLOW_YOU_TO_MEDITATE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Completing this quest will allow you to meditate in the same manner as the night elves.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "完成此任务后，你就能像暗夜精灵一样冥想。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(EASTERN_KINGDOMS, STORMWIND_CITY, {
 	lore = "Stormwind City is the capital city of the Alliance. It is located in the northwestern part of Elwynn Forest.\n\nDuring the First War, the Kingdom of Azeroth, including its capital, Stormwind Keep, was utterly destroyed by the Horde and its survivors fled to Lordaeron. After the orcs were defeated at the Dark Portal at the end of the Second War, it was decided that the city would be rebuilt. The nobles of Stormwind assembled a team of the most skilled and ingenious stonemasons and architects they could find--which later turned sour and led to the rise of the Defias.\n\nWith the fall of the northern kingdoms, Stormwind is by far the most populated city in the world. It serves in many ways as the cultural and trade center of the Alliance, even with remote access to the sea. It is home to the Academy of Arcane Sciences, the only wizarding school in Eastern Kingdoms, as well as SI:7, a rogue intelligence organization.",
 	zoneTextAreaIDs = {
@@ -1332,7 +1352,7 @@ maproot(EASTERN_KINGDOMS, STORMWIND_CITY, {
 				},
 			})),
 			applyclassicphase(SOD_PHASE_ONE, q(78195, {	-- Secrets of Elune (2/2)
-				description = "Completing this quest will allow you to meditate in the same manner as the night elves.",
+				description = COMPLETING_THIS_QUEST_WILL_ALLOW_YOU_TO_MEDITATE_DESCRIPTION,
 				sourceQuest = 78194,	-- Secrets of Elune (1/2)
 				qg = 11397,	-- Nara Meideros <Priest Trainer>
 				coord = { 20.8, 50.2, STORMWIND_CITY },
@@ -1366,7 +1386,7 @@ maproot(EASTERN_KINGDOMS, STORMWIND_CITY, {
 				groups = {
 					objective(1, {	-- Pray over the Supplicant
 						provider = { "n", 215062 },	-- Supplicant
-						description = "You must first have your Meditation buff and then use /pray on the kneeling Supplicant.",
+						description = [[~L.YOU_MUST_FIRST_HAVE_YOUR_MEDITATION_BUFF_AND_DESCRIPTION]],
 					}),
 				},
 			})),
@@ -1673,7 +1693,7 @@ maproot(EASTERN_KINGDOMS, STORMWIND_CITY, {
 				lvl = 28,
 			}),
 			q(1447, {	-- The Missing Diplomat (8/17)
-				description = "Dashel Stonefist will spawn 2 level 26 adds to fight alongside him.",
+				description = [[~L.DASHEL_STONEFIST_WILL_SPAWN_LEVEL_ADDS_TO_FIGHT_DESCRIPTION]],
 				sourceQuest = 1246,	-- The Missing Diplomat (7/17)
 				qg = 4961,	-- Dashel Stonefist
 				coords = {
@@ -1729,7 +1749,7 @@ maproot(EASTERN_KINGDOMS, STORMWIND_CITY, {
 						cost = {{ "i", 6040, 6 }},	-- 6x Golden Scale Bracers
 					}),
 					i(9367, {	-- Plans: Golden Scale Gauntlets (RECIPE!)
-						description = "This item can be sold on the Neutral Auction House to Horde Blacksmiths for a... nominal fee.\n\nOnly naturally accessible to Alliance Blacksmiths.",
+						description = [[~L.THIS_ITEM_CAN_BE_SOLD_ON_THE_NEUTRAL_DESCRIPTION]],
 					}),
 				},
 			}),
@@ -1744,7 +1764,7 @@ maproot(EASTERN_KINGDOMS, STORMWIND_CITY, {
 				lvl = 40,
 				groups = {
 					i(217274, {	-- Plans: Golden Scale Gauntlets (RECIPE!)
-						description = "This item can be sold on the Neutral Auction House to Horde Blacksmiths for a... nominal fee.\n\nOnly naturally accessible to Alliance Blacksmiths.",
+						description = [[~L.THIS_ITEM_CAN_BE_SOLD_ON_THE_NEUTRAL_DESCRIPTION]],
 					}),
 				},
 			})),
@@ -2034,7 +2054,7 @@ maproot(EASTERN_KINGDOMS, STORMWIND_CITY, {
 				lvl = 20,
 				groups = {
 					objective(1, {	-- Diagnosis Complete
-						description = "Type /lay to lie down to be examined.",
+						description = [[~L.TYPE_LAY_TO_LIE_DOWN_TO_BE_EXAMINED_DESCRIPTION]],
 					}),
 				},
 			}),
@@ -2127,7 +2147,7 @@ maproot(EASTERN_KINGDOMS, STORMWIND_CITY, {
 							{ "o", 103628 },	-- Ur's Treatise on Shadow Magic
 						},
 						coord = { 79.0, 37.6, REDRIDGE_MOUNTAINS },
-						description = "Located in one of the bookshelves at the top of the tower.",
+						description = [[~L.LOCATED_IN_ONE_OF_THE_BOOKSHELVES_AT_THE_DESCRIPTION]],
 					}),
 				},
 			}),
@@ -2166,7 +2186,7 @@ maproot(EASTERN_KINGDOMS, STORMWIND_CITY, {
 						coord = { 26.0, 22.0, ASHENVALE },
 					}),
 					i(190308, {	-- 0/1 Burning Torch
-						description = "You can light the torch using a campfire. If you don't have the cooking skill (or mats), you can go to the campfire near Talen at 15,31. Once lit, toss the torch on to the Archaeologist's Cart.",
+						description = [[~L.YOU_CAN_LIGHT_THE_TORCH_USING_A_CAMPFIRE_DESCRIPTION]],
 						providers = {
 							{ "i", 190307 },	-- Unlit Torch
 							{ "o", createCustomObject({	-- Unlit Torch [Couldn't find the proper objectID, so I faked it.]
@@ -2299,7 +2319,7 @@ maproot(EASTERN_KINGDOMS, STORMWIND_CITY, {
 				},
 			})),
 			applyclassicphase(SOD_PHASE_ONE, i(204174, {	-- Rune of Precision
-				description = "Looting the chest will spawn 2 muggers. Beware!",
+				description = [[~L.LOOTING_THE_CHEST_WILL_SPAWN_MUGGERS_BEWARE_DESCRIPTION]],
 				provider = { "o", 386777 },	-- Dusty Chest
 				coord = { 61.9, 29.3, STORMWIND_CITY },
 				classes = { ROGUE },
@@ -2422,7 +2442,7 @@ maproot(EASTERN_KINGDOMS, STORMWIND_CITY, {
 				},
 			}),
 			n(12777, {	-- Captain Dirgehammer <Armor Quartermaster>
-				description = "Found within the Champion's Hall.",
+				description = [[~L.FOUND_WITHIN_THE_CHAMPIONS_HALL_DESCRIPTION]],
 				sym = {	-- Grand Marshal Armor
 					{"sub", "pvp_gear_base", EXPANSION.CLASSIC, FACTION_HEADER_ALLIANCE },
 					{ "merge" },
@@ -2436,7 +2456,7 @@ maproot(EASTERN_KINGDOMS, STORMWIND_CITY, {
 			-- 34080: Captain O'Neal <Jewelcrafting Quartermaster> (Wrath season 3?)
 			-- 34079: Captain O'Neal <Jewelcrafting Quartermaster> (Wrath season 2?)
 			n(12782, {	-- Captain O'Neal <Weapons Quartermaster>
-				description = "Found within the Champion's Hall.",
+				description = [[~L.FOUND_WITHIN_THE_CHAMPIONS_HALL_DESCRIPTION]],
 				sym = {
 					SymSelector.select("CLASSIC_PVP_ALLIANCE"),
 					{ "find", "headerID", WEAPONS },	-- Grand Marshal Weapons
@@ -2574,7 +2594,7 @@ maproot(EASTERN_KINGDOMS, STORMWIND_CITY, {
 				coords = {
 					{ 73.0, 37.0, STORMWIND_CITY },	-- Pig and Whistle Tavern
 				},
-				description = "Elly is walking around in the Tavern.",
+				description = [[~L.ELLY_IS_WALKING_AROUND_IN_THE_TAVERN_DESCRIPTION]],
 				races = ALLIANCE_ONLY,
 				sym = {{ "select", "itemID",
 					1179,	-- Ice Cold Milk
@@ -2818,7 +2838,7 @@ maproot(EASTERN_KINGDOMS, STORMWIND_CITY, {
 				},
 			}),
 			n(12783, {	-- Lieutenant Karter <War Mount Quartermaster> [WRATH+] / Lieutenant Karter <Mount Vendor>
-				description = "Found within the Champion's Hall.",
+				description = [[~L.FOUND_WITHIN_THE_CHAMPIONS_HALL_DESCRIPTION]],
 				races = ALLIANCE_ONLY,
 				groups = pvp({
 					i(18243, {	-- Black Battlestrider (MOUNT!)
@@ -2843,8 +2863,7 @@ maproot(EASTERN_KINGDOMS, STORMWIND_CITY, {
 				coords = {
 					{ 55.6, 58.8, STORMWIND_CITY },
 				},
-				description =
-					"This NPC is only available on July 4th (US) or September 30th (EU).",
+				description = [[~L.THIS_NPC_IS_ONLY_AVAILABLE_ON_JULY_4TH_136FA_DESCRIPTION]],
 				races = ALLIANCE_ONLY,
 				groups = {
 					i(8626),	-- Blue Sparkler
@@ -2929,7 +2948,7 @@ maproot(EASTERN_KINGDOMS, STORMWIND_CITY, {
 				},
 			}),
 			n(12781, {	-- Master Sergeant Biggins <Accessories Quartermaster> [WRATH+] / Master Sergeant Biggins <Officer Accessories Quartermaster>
-				description = "Found within the Champion's Hall.",
+				description = [[~L.FOUND_WITHIN_THE_CHAMPIONS_HALL_DESCRIPTION]],
 				races = ALLIANCE_ONLY,
 				groups = pvp({
 					i(18606),	-- Alliance Battle Standard

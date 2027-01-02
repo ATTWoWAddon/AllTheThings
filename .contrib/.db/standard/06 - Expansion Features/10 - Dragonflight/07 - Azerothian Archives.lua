@@ -2,6 +2,80 @@
 --      E X P A N S I O N   F E A T U R E S    M O D U L E       --
 -------------------------------------------------------------------
 
+-- Descriptions used by this file.
+local LOOK_FOR_GLOWING_OBJECTS_ON_THE_FLOOR_DURING_DESCRIPTION = createLocalizationString({
+	readable = "Look for glowing objects on the floor during Research World Quests, or find them at The...",
+	constant = "LOOK_FOR_GLOWING_OBJECTS_ON_THE_FLOOR_DURING_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Look for glowing objects on the floor during Research World Quests, or find them at The Big Dig when someone has the relevant task.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在研究世界任务期间留意地面上的发光物体，或者在有人接到相关任务时前往大挖掘处寻找。",
+		-- TODO: tw = "",
+	},
+});
+local EACH_RELATED_RESEARCH_WORLD_QUEST_NEEDS_TO_BE_DESCRIPTION = createLocalizationString({
+	readable = "Each related Research World Quest needs to be completed 3 times to get credit for one c...",
+	constant = "EACH_RELATED_RESEARCH_WORLD_QUEST_NEEDS_TO_BE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Each related Research World Quest needs to be completed 3 times to get credit for one criteria.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "每个相关的研究世界任务都需要完成3次，才能计入其中一项条件。",
+		-- TODO: tw = "",
+	},
+});
+local CAN_BE_FOUND_DURING_EXCAVATION_WORLD_QUESTS_LOOK_DESCRIPTION = createLocalizationString({
+	readable = "Can be found during Excavation World Quests, look for a rock near dirt piles or geysers.",
+	constant = "CAN_BE_FOUND_DURING_EXCAVATION_WORLD_QUESTS_LOOK_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Can be found during Excavation World Quests, look for a rock near dirt piles or geysers.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "可在挖掘世界任务期间找到，留意土堆或间歇泉附近的一块石头。",
+		-- TODO: tw = "",
+	},
+});
+local WITH_KAIANA_FOLLOWING_YOU_USE_THE_EXTRA_ACTION_DESCRIPTION = createLocalizationString({
+	readable = "With Kaiana following you, use the extra action button near the Clue Seekers. You can...",
+	constant = "WITH_KAIANA_FOLLOWING_YOU_USE_THE_EXTRA_ACTION_DESCRIPTION",
+	export = true,
+	text = {
+		en = "With Kaiana following you, use the extra action button near the Clue Seekers. You can also click a Juicy Clue. Clicking one of the objects summons an Information-Stuffed Clue to kill.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在凯亚娜跟随你时，在线索探寻者附近使用额外动作按钮。你也可以点击多汁的线索。点击其中一个物体将召唤出一个塞满信息的线索，将其击杀。",
+		-- TODO: tw = "",
+	},
+});
+
 root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 	header(HEADERS.Faction, FACTION_AZEROTHIAN_ARCHIVES, {
 		timeline = { ADDED_10_2_5 },
@@ -29,7 +103,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 					groups = { title(536) },	-- Isles Archivist
 				}),
 				ach(19787, {	-- Clued In
-					description = "Look for glowing objects on the floor during Research World Quests, or find them at The Big Dig when someone has the relevant task.",
+					description = LOOK_FOR_GLOWING_OBJECTS_ON_THE_FLOOR_DURING_DESCRIPTION,
 					providers = {
 						{ "n", 210079 },	-- Information-Stuffed Clue
 						{ "n", 206816 },	-- Information-Stuffed Clue
@@ -65,7 +139,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 					}),
 				}),
 				ach(19792, {	-- Just One More Thing
-					description = "Each related Research World Quest needs to be completed 3 times to get credit for one criteria.",
+					description = EACH_RELATED_RESEARCH_WORLD_QUEST_NEEDS_TO_BE_DESCRIPTION,
 					groups = {
 						i(213133),	-- Reese (PET!)
 						crit(65408, {	-- Lost Atheneum
@@ -94,7 +168,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 				}),
 				ach(19788),	-- Tome Comber
 				ach(19786, {	-- When a Rock is Just a Rock
-					description = "Can be found during Excavation World Quests, look for a rock near dirt piles or geysers."
+					description = CAN_BE_FOUND_DURING_EXCAVATION_WORLD_QUESTS_LOOK_DESCRIPTION
 				}),
 			}),
 			n(DROPS, {
@@ -636,7 +710,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 								coord = { 66.8, 43.0, OHNAHRAN_PLAINS },
 							}),
 							objective(2, {	-- 0/100% Information Collected
-								description = "With Kaiana following you, use the extra action button near the Clue Seekers. You can also click a Juicy Clue. Clicking one of the objects summons an Information-Stuffed Clue to kill.",
+								description = WITH_KAIANA_FOLLOWING_YOU_USE_THE_EXTRA_ACTION_DESCRIPTION,
 								providers = {
 									{ "n", 208088 },	-- Juicy Clue
 									{ "n", 207979 },	-- Clue Seeker

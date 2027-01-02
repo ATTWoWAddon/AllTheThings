@@ -3,6 +3,27 @@
 -----------------------------------------------------
 
 ------ Encounter Constants ------
+
+-- Descriptions used by this file.
+local STASIS_CHAMBER_IS_IN_THE_ROOM_TO_THE_DESCRIPTION = createLocalizationString({
+	readable = "Stasis Chamber is in the room to the left after the first boss. This can only be comple...",
+	constant = "STASIS_CHAMBER_IS_IN_THE_ROOM_TO_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Stasis Chamber is in the room to the left after the first boss.\n\nThis can only be completed on Heroic difficulty.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "静滞舱室位于第一个首领之后左侧的房间内。\n\n此内容只能在英雄难度下完成。",
+		-- TODO: tw = "",
+	},
+});
+
 local PANDEMONIUS = 534;
 local TAVAROK = 535;
 local YOR = 536;
@@ -146,7 +167,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, 
 								{ "i",  32069 },	-- Mana-Tombs Stasis Chamber Key
 								{ "o", 185519 },	-- Mana-Tombs Stasis Chamber
 							},
-							description = "Stasis Chamber is in the room to the left after the first boss.\n\nThis can only be completed on Heroic difficulty.",
+							description = STASIS_CHAMBER_IS_IN_THE_ROOM_TO_THE_DESCRIPTION,
 						}),
 					},
 				}),
@@ -188,16 +209,16 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, 
 			Difficulty(DIFFICULTY.DUNGEON.MULTI.NORMAL_HEROIC).AddGroups({
 				CommonBossDrops({
 					i(28558, {	-- Spirit Shard
-						description = "Spirit Shards are currency tokens dropped by bosses in the Auchindoun instances. For shards to drop the player's faction must control the five Spirit Towers in the Bone Wastes. Bosses in the Mana-Tombs and Auchenai Crypts drop one shard each; bosses in the Sethekk Halls and Shadow Labyrinth drop two each. These can be used to buy gear from Spirit Sage at Allerian Stronghold (Alliance) / Stonebreaker Hold (Horde).",
+						description = [[~L.SPIRIT_SHARDS_ARE_CURRENCY_TOKENS_DROPPED_BY_BOSSES_DESCRIPTION]],
 						timeline = { REMOVED_8_0_1 },
 					}),
 					currency(1704, {	-- Spirit Shard
 						timeline = { ADDED_8_0_1 },
-						description =	-- From 9.1.5 (specific patch unconfirmed) this currency can be obtained regardless of whom controls the Spirit Towers in the Bone Wastes. This could have been true already from 8.0.1, but no reports seems to confirm it.
+						-- From 9.1.5 (specific patch unconfirmed) this currency can be obtained regardless of whom controls the Spirit Towers in the Bone Wastes. This could have been true already from 8.0.1, but no reports seems to confirm it.
 							-- #if AFTER 9.1.5
-							"Spirit Shards are currency tokens dropped by bosses in the Auchindoun instances. Bosses drop one shard each. These can be used to buy gear from Spirit Sage at Allerian Stronghold (Alliance) / Stonebreaker Hold (Horde).",
+							description = [[~L.SPIRIT_SHARDS_ARE_CURRENCY_TOKENS_DROPPED_BY_BOSSES_9833D_DESCRIPTION]],
 							-- #else
-							"Spirit Shards are currency tokens dropped by bosses in the Auchindoun instances. For shards to drop the player's faction must control the five Spirit Towers in the Bone Wastes. Bosses drop one shard each. These can be used to buy gear from Spirit Sage at Allerian Stronghold (Alliance) / Stonebreaker Hold (Horde).",
+							description = [[~L.SPIRIT_SHARDS_ARE_CURRENCY_TOKENS_DROPPED_BY_BOSSES_1A78D_DESCRIPTION]],
 							-- #endif
 					}),
 				}),
@@ -289,7 +310,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, 
 						{ "o", 185522 },	-- Shaffar's Stasis Chamber
 						{ "i", 32092 },	-- The Eye of Haramad
 					},
-					description = "Requires one of two keys unlocked via a quest chain in Blades Edge to open.\n\nOnly one member of your group needs the key.",
+					description = [[~L.REQUIRES_ONE_OF_TWO_KEYS_UNLOCKED_VIA_A_DESCRIPTION]],
 					cost = { { "i", 32079, 1 } },	-- Shaffar's Stasis Chamber Key
 					creatureID = 22927,
 					groups = {
@@ -316,7 +337,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, 
 			Difficulty(DIFFICULTY.DUNGEON.MULTI.NORMAL_HEROIC).AddGroups({
 				CommonBossDrops({
 					i(28558, {	-- Spirit Shard
-						description = "Spirit Shards are currency tokens dropped by bosses in the Auchindoun instances. For shards to drop the player's faction must control the five Spirit Towers in the Bone Wastes. Bosses in the Mana-Tombs and Auchenai Crypts drop one shard each; bosses in the Sethekk Halls and Shadow Labyrinth drop two each. These can be used to buy gear from Spirit Sage at Allerian Stronghold (Alliance) / Stonebreaker Hold (Horde).",
+						description = [[~L.SPIRIT_SHARDS_ARE_CURRENCY_TOKENS_DROPPED_BY_BOSSES_DESCRIPTION]],
 						timeline = { REMOVED_8_0_1 },
 					}),
 				}),
@@ -370,7 +391,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, 
 			}),
 			Difficulty(DIFFICULTY.DUNGEON.HEROIC, {
 				-- #if BEFORE 4.2.0
-				description = "You need to have a key to the instance in order to access this mode.",
+				description = [[~L.YOU_NEED_TO_HAVE_A_KEY_TO_THE_DESCRIPTION]],
 				attunement = {
 					{ "i", 30633 },	-- Auchenai Key
 					-- #if ANYCLASSIC
@@ -412,7 +433,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, 
 						{ "o", 185522 },	-- Shaffar's Stasis Chamber
 						{ "i", 32092 },	-- The Eye of Haramad
 					},
-					description = "Requires one of two keys unlocked via a quest chain in Blades Edge to open.\n\nOnly one member of your group needs the key.",
+					description = [[~L.REQUIRES_ONE_OF_TWO_KEYS_UNLOCKED_VIA_A_DESCRIPTION]],
 					cost = { { "i", 32079, 1 } },	-- Shaffar's Stasis Chamber Key
 					creatureID = 22927,
 					groups = {

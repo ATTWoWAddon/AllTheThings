@@ -4,6 +4,27 @@
 -- CRIEVE NOTE: This data was exported from the following sheet:
 -- https://docs.google.com/spreadsheets/d/1N3XWDPJxax7xTcucTZN-UrhU_ri4WMvnOIuZpTjziOc/edit?gid=839182979#gid=839182979
 -- Please keep the descriptions commented in place should they ever change or add more, we'll need to reconfirm.
+
+-- Descriptions used by this file.
+local STARTER_GEAR_FOR_HUMAN_WARRIOR_NIGHT_ELF_WARRIOR_DESCRIPTION = createLocalizationString({
+	readable = "Starter Gear for Human Warrior, Night Elf Warrior, Gnome Warrior, Undead Warrior, Troll...",
+	constant = "STARTER_GEAR_FOR_HUMAN_WARRIOR_NIGHT_ELF_WARRIOR_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Starter Gear for Human Warrior, Night Elf Warrior, Gnome Warrior, Undead Warrior, Troll Warrior",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "人类战士、暗夜精灵战士、侏儒战士、亡灵战士、巨魔战士的初始装备",
+		-- TODO: tw = "",
+	},
+});
+
 root(ROOTS.Character, {
 	cl(DRUID, {
 		n(STARTER_GEAR, {
@@ -442,7 +463,7 @@ root(ROOTS.Character, {
 				races_disp = { SKYBORNE_ALLIANCE, SKYBORNE_HORDE },
 			}),
 			i(2362, {	-- Worn Wooden Shield
-				description = "Starter Gear for Human Warrior, Night Elf Warrior, Gnome Warrior, Undead Warrior, Troll Warrior",
+				description = STARTER_GEAR_FOR_HUMAN_WARRIOR_NIGHT_ELF_WARRIOR_DESCRIPTION,
 				races_disp = { HUMAN, NIGHTELF, GNOME, UNDEAD, TROLL },
 			}),
 		}),

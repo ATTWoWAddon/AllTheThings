@@ -446,7 +446,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.DARKMOON_FAIRE, n(DARKMOON_FAIRE_HEADER, 
 				},
 			}),
 			q(7946, {	-- Spawn of Jubjub
-				description = "You need to throw down a Dark Iron Ale mug near Morja in Darkmoon Faire, and wait for the jubling to come hopping to it. This might take a while. Then she'll offer the quest 'Spawn of Jubjub', which requires another mug of Dark Iron Ale. This can only be done once per character.",
+				description = [[~L.YOU_NEED_TO_THROW_DOWN_A_DARK_IRON_DESCRIPTION]],
 				qg = 14871,	-- Morja
 				coords = {
 					{ 43.3, 70.3, MAP.ELWYNN_FOREST },
@@ -604,7 +604,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.DARKMOON_FAIRE, n(DARKMOON_FAIRE_HEADER, 
 		}),
 		n(REWARDS, {
 			i(19422, {	-- Darkmoon Faire Fortune
-				description = "This is a reward from completing the Sayge's Fortune. The answers you select to get your buff do not affect the contents of this container.\n\nSayge offers a buff if you answer his questions correctly.\n\n1:1 +10% Damage\n1:2  +25 Magical Resistance\n1:3 +10% Armor\n2:1 +10% Spirit\n2:2 +10% Int\n2:3  +25 Magical Resistance\n3:1 +10% Stamina\n3:2 +10% Strength\n3:3 +10% Agility\n4:1 +10% Int\n4:2 +10% Spirit\n4:3 +10% Armor",
+				description = [[~L.THIS_IS_A_REWARD_FROM_COMPLETING_THE_SAYGES_DESCRIPTION]],
 				cr = 14822,	-- Sayge
 				coords = {
 					{ 36.8, 38.2, MAP.MULGORE },
@@ -678,7 +678,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.DARKMOON_FAIRE, n(DARKMOON_FAIRE_HEADER, 
 						cost = { { "c", 515, 50 } },	-- 50x Darkmoon Prize Ticket
 					}),
 					i(19296, {	-- Greater Darkmoon Prize
-						description = "Contains a level 40-55 (usually uncommon quality) item.",
+						description = [[~L.CONTAINS_A_LEVEL_USUALLY_UNCOMMON_QUALITY_ITEM_DESCRIPTION]],
 						cost = { { "c", 515, 40 } },	-- 40x Darkmoon Prize Ticket
 					}),
 					i(19292, {	-- Last Month's Mutton
@@ -688,11 +688,11 @@ root(ROOTS.Holidays, applyevent(EVENTS.DARKMOON_FAIRE, n(DARKMOON_FAIRE_HEADER, 
 						cost = { { "c", 515, 50 } },	-- 50x Darkmoon Prize Ticket
 					}),
 					i(19297, {	-- Lesser Darkmoon Prize
-						description = "Contains a level 25-40 (usually uncommon quality) item.",
+						description = [[~L.CONTAINS_A_LEVEL_USUALLY_UNCOMMON_QUALITY_ITEM_751D9_DESCRIPTION]],
 						cost = { { "c", 515, 12 } },	-- 12x Darkmoon Prize Ticket
 					}),
 					i(19298, {	-- Minor Darkmoon Prize
-						description = "Contains a level 15-25 (usually uncommon quality) item.",
+						description = [[~L.CONTAINS_A_LEVEL_USUALLY_UNCOMMON_QUALITY_ITEM_C573F_DESCRIPTION]],
 						cost = { { "c", 515, 5 } },	-- 5x Darkmoon Prize Ticket
 					}),
 					i(19426, {	-- Orb of the Darkmoon

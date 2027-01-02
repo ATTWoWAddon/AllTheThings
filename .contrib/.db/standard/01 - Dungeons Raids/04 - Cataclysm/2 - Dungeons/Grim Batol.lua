@@ -3,6 +3,27 @@
 -----------------------------------------------------
 
 ------ Encounter Constants ------
+
+-- Descriptions used by this file.
+local BLIZZARD_WILL_OCCASIONALLY_MESS_WITH_THE_WAY_CREATURES_DESCRIPTION = createLocalizationString({
+	readable = "Blizzard will occasionally mess with the way creatures scales with level, which can mak...",
+	constant = "BLIZZARD_WILL_OCCASIONALLY_MESS_WITH_THE_WAY_CREATURES_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Blizzard will occasionally mess with the way creatures scales with level, which can make this quest impossible to complete.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "暴雪偶尔会改动生物随等级缩放的方式，这可能会使这项任务无法完成。",
+		-- TODO: tw = "",
+	},
+});
+
 local UMBRISS = 131;
 local THRONGUS = 132;
 local DRAHGA = 133;
@@ -53,7 +74,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CATA, {
 					},
 				}),
 				q(28852, {	-- Soften them Up
-					description = "Blizzard will occasionally mess with the way creatures scales with level, which can make this quest impossible to complete.",
+					description = BLIZZARD_WILL_OCCASIONALLY_MESS_WITH_THE_WAY_CREATURES_DESCRIPTION,
 					qg = 50390,	-- Velastrasza
 				}),
 				q(28803, {	-- Vengeance of the Wildhammer

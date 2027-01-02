@@ -4,13 +4,13 @@
 
 root(ROOTS.Promotions, n(COLLECTORS_EDITION, bubbleDownSelf({ u = REAL_MONEY }, {
 	expansion(EXPANSION.CLASSIC, {
-		description = "These rewards were made available to anyone who purchased an original Collector's Edition of World of Warcraft.\n\nThere may still be copies online, but expect to lose a sizable chunk of real world currency for it.",
+		description = [[~L.THESE_REWARDS_WERE_MADE_AVAILABLE_TO_ANYONE_WHO_DESCRIPTION]],
 		groups = {
 			n(QUESTS, {
 				groups = {
 					q(91888, {	-- A Special Delivery
 						timeline = { ADDED_1_15_5 },
-						description = "These rewards were made available to anyone who purchased a 2024 employee 30th anniversary collector's edition.\n\nThere may still be copies online, but expect to a sizable chunk of real world currency for it.",
+						description = [[~L.THESE_REWARDS_WERE_MADE_AVAILABLE_TO_ANYONE_WHO_E67C7_DESCRIPTION]],
 						qg = 17249,	-- Landro Longshot <The Black Flame>
 						coords = { 28.2, 75.8, STRANGLETHORN_VALE },
 						maps = {

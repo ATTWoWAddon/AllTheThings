@@ -2,6 +2,170 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local RARE_CAN_BE_SUMMONED_AND_KILLED_ONLY_WHEN_DESCRIPTION = createLocalizationString({
+	readable = "Rare can be summoned and killed only when someone is doing a Warrant quest.",
+	constant = "RARE_CAN_BE_SUMMONED_AND_KILLED_ONLY_WHEN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Rare can be summoned and killed only when someone is doing a Warrant quest.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "只有在有人执行悬赏任务时，才能召唤并击杀该稀有怪。",
+		-- TODO: tw = "",
+	},
+});
+local YOU_NEED_TO_INTERACT_WITH_SPECTRAL_LANTERN_DEWMINDER_DESCRIPTION = createLocalizationString({
+	readable = "You need to interact with Spectral Lantern, Dewminder, Earthy Succulent, and Windcatche...",
+	constant = "YOU_NEED_TO_INTERACT_WITH_SPECTRAL_LANTERN_DEWMINDER_DESCRIPTION",
+	export = true,
+	text = {
+		en = "You need to interact with Spectral Lantern, Dewminder, Earthy Succulent, and Windcatcher inside The Oasis. Their positions are marked on the minimap.\nOnce you have obtained the buffs, you can summon Heka'tamos at the Brazier of Elemental Union near his spawn point.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "你需要与绿洲内的幽灵灯笼、凝露者、大地多肉植物和捕风者交互。它们的位置已标记在小地图上。\n获得这些增益后，你可以在其刷新点附近的元素融合火盆处召唤赫卡塔莫斯。",
+		-- TODO: tw = "",
+	},
+});
+local RARE_CAN_BE_SUMMONED_AND_KILLED_ONLY_DURING_DESCRIPTION = createLocalizationString({
+	readable = "Rare can be summoned and killed only during the 'Devourer Attack: The Oasis'.",
+	constant = "RARE_CAN_BE_SUMMONED_AND_KILLED_ONLY_DURING_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Rare can be summoned and killed only during the 'Devourer Attack: The Oasis'.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "只有在“吞噬者攻击：绿洲”期间，才能召唤并击杀该稀有怪。",
+		-- TODO: tw = "",
+	},
+});
+local SUGGESTION_DO_NOT_TURN_IN_QUEST_OBTAINED_FROM_DESCRIPTION = createLocalizationString({
+	readable = "SUGGESTION: Do not turn in quest obtained from this item unless you have 'Ecological Su...",
+	constant = "SUGGESTION_DO_NOT_TURN_IN_QUEST_OBTAINED_FROM_DESCRIPTION",
+	export = true,
+	text = {
+		en = "|cFFE50D12SUGGESTION:|r Do not turn in quest obtained from this item unless you have 'Ecological Succession' world quest active. Contributes 20% towards World Quest completion.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "|cFFE50D12建议：|r除非你已激活“生态演替”世界任务，否则不要上交从该物品获得的任务。它对世界任务完成度的贡献为20%。",
+		-- TODO: tw = "",
+	},
+});
+local MALEKTA_IS_BURROWED_UNDER_THE_GROUND_JUMP_AROUND_DESCRIPTION = createLocalizationString({
+	readable = "Malek'ta is burrowed under the ground. Jump around to lure it out.",
+	constant = "MALEKTA_IS_BURROWED_UNDER_THE_GROUND_JUMP_AROUND_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Malek'ta is burrowed under the ground. Jump around to lure it out.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "马莱克塔藏在地下。四处跳跃把它引出来。",
+		-- TODO: tw = "",
+	},
+});
+local RARE_CAN_BE_SUMMONED_AND_KILLED_ONLY_DURING_C271A_DESCRIPTION = createLocalizationString({
+	readable = "Rare can be summoned and killed only during the 'Devourer Attack: Eco-dome: Primus'.",
+	constant = "RARE_CAN_BE_SUMMONED_AND_KILLED_ONLY_DURING_C271A_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Rare can be summoned and killed only during the 'Devourer Attack: Eco-dome: Primus'.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "只有在“吞噬者攻击：尊主生态圆顶”期间，才能召唤并击杀该稀有怪。",
+		-- TODO: tw = "",
+	},
+});
+local RARE_CAN_BE_SUMMONED_AND_KILLED_ONLY_DURING_C78AA_DESCRIPTION = createLocalizationString({
+	readable = "Rare can be summoned and killed only during the 'Devourer Attack: The Atrium'.",
+	constant = "RARE_CAN_BE_SUMMONED_AND_KILLED_ONLY_DURING_C78AA_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Rare can be summoned and killed only during the 'Devourer Attack: The Atrium'.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "只有在“吞噬者攻击：中庭”期间，才能召唤并击杀该稀有怪。",
+		-- TODO: tw = "",
+	},
+});
+local RARE_CAN_BE_SUMMONED_AND_KILLED_ONLY_DURING_0B30B_DESCRIPTION = createLocalizationString({
+	readable = "Rare can be summoned and killed only during the 'Devourer Attack: Tazavesh'.",
+	constant = "RARE_CAN_BE_SUMMONED_AND_KILLED_ONLY_DURING_0B30B_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Rare can be summoned and killed only during the 'Devourer Attack: Tazavesh'.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "只有在“吞噬者攻击：塔扎维什”期间，才能召唤并击杀该稀有怪。",
+		-- TODO: tw = "",
+	},
+});
+local DEVOURED_ENERGY_PODS_CAN_BE_OBTAINED_BY_KILLING_DESCRIPTION = createLocalizationString({
+	readable = "Devoured Energy-Pods can be obtained by killing Rare Elite Bosses of the 'Devourer Atta...",
+	constant = "DEVOURED_ENERGY_PODS_CAN_BE_OBTAINED_BY_KILLING_DESCRIPTION",
+	export = true,
+	text = {
+		en = "|cff1eff00Devoured Energy-Pods|r can be obtained by killing Rare Elite Bosses of the 'Devourer Attacks'\n1 Energy-Pod can be obtained per Rare, Warband, and Week.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "|cff1eff00被吞噬的能量荚|r可通过击杀“吞噬者攻击”中的稀有精英首领获得。\n每个战团每周每个稀有精英可获得1个能量荚。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(KHAZ_ALGAR, KARESH, {
 	n(RARES, sharedData({
 		isDaily = true,
@@ -22,7 +186,7 @@ maproot(KHAZ_ALGAR, KARESH, {
 			},
 		}),
 		n(241956, {	-- Arcana-Monger So'zer
-			description = "Rare can be summoned and killed only when someone is doing a Warrant quest.",
+			description = RARE_CAN_BE_SUMMONED_AND_KILLED_ONLY_WHEN_DESCRIPTION,
 			coord = { 33.6, 36.9, KARESH_TAZAVESH },
 			questID = 90696,
 			groups = {
@@ -33,7 +197,7 @@ maproot(KHAZ_ALGAR, KARESH, {
 			},
 		}),
 		n(238540, {	-- Grubber
-			description = "Rare can be summoned and killed only when someone is doing a Warrant quest.",
+			description = RARE_CAN_BE_SUMMONED_AND_KILLED_ONLY_WHEN_DESCRIPTION,
 			coord = { 71.2, 57.2, KARESH_TAZAVESH },
 			isDaily = IGNORED_VALUE,
 			isWeekly = true,
@@ -50,7 +214,7 @@ maproot(KHAZ_ALGAR, KARESH, {
 			},
 		}),
 		n(245998, {	-- Heka'tamos <the Elemental Disjunction>
-			description = "You need to interact with Spectral Lantern, Dewminder, Earthy Succulent, and Windcatcher inside The Oasis. Their positions are marked on the minimap.\nOnce you have obtained the buffs, you can summon Heka'tamos at the Brazier of Elemental Union near his spawn point.",
+			description = YOU_NEED_TO_INTERACT_WITH_SPECTRAL_LANTERN_DEWMINDER_DESCRIPTION,
 			coords = {
 				{ 75.2, 31.0, KARESH },
 			},
@@ -66,7 +230,7 @@ maproot(KHAZ_ALGAR, KARESH, {
 			},
 		}),
 		n(238536, {	-- Hollowbane
-			description = "Rare can be summoned and killed only when someone is doing a Warrant quest.",
+			description = RARE_CAN_BE_SUMMONED_AND_KILLED_ONLY_WHEN_DESCRIPTION,
 			coord = { 48.4, 16.9, KARESH },
 			questID = 90689,
 			groups = {
@@ -78,7 +242,7 @@ maproot(KHAZ_ALGAR, KARESH, {
 			},
 		}),
 		n(231229, {	-- Korgoth the Hungerer
-			description = "Rare can be summoned and killed only during the 'Devourer Attack: The Oasis'.",
+			description = RARE_CAN_BE_SUMMONED_AND_KILLED_ONLY_DURING_DESCRIPTION,
 			coord = { 71.5, 27.4, KARESH },
 			crs = { 231232 },	-- Devourer Attack (Vignette)
 			questID = 91286,
@@ -86,7 +250,7 @@ maproot(KHAZ_ALGAR, KARESH, {
 			isWeekly = true,
 			groups = {
 				i(232467, {	-- Crystallized Anima (QS!)
-					description = "|cFFE50D12SUGGESTION:|r Do not turn in quest obtained from this item unless you have 'Ecological Succession' world quest active. Contributes 20% towards World Quest completion.",
+					description = SUGGESTION_DO_NOT_TURN_IN_QUEST_OBTAINED_FROM_DESCRIPTION,
 				}),
 				q(91309, {	-- Devoured Energy-Pod (QS!) loot lockout after the completion of 'Devourer Attack: The Oasis' (84993)
 					name = "Devoured Energy-Pod Devourer Attack: The Oasis",
@@ -107,7 +271,7 @@ maproot(KHAZ_ALGAR, KARESH, {
 			},
 		}),
 		n(245997, {	-- Malek'ta <The Jaws of Oblivion>
-			description = "Malek'ta is burrowed under the ground. Jump around to lure it out.",
+			description = MALEKTA_IS_BURROWED_UNDER_THE_GROUND_JUMP_AROUND_DESCRIPTION,
 			coord = { 54.1, 58.8, KARESH },
 			questID = 91275,
 			groups = {
@@ -118,7 +282,7 @@ maproot(KHAZ_ALGAR, KARESH, {
 			},
 		}),
 		n(234970, {	-- Miasmawrath
-			description = "Rare can be summoned and killed only during the 'Devourer Attack: Eco-dome: Primus'.",
+			description = RARE_CAN_BE_SUMMONED_AND_KILLED_ONLY_DURING_C271A_DESCRIPTION,
 			coord = { 50.6, 54.1, KARESH },
 			crs = { 234967 },	-- Soroth Miasmawrath (Vignette)
 			questID = 91287,
@@ -126,7 +290,7 @@ maproot(KHAZ_ALGAR, KARESH, {
 			isWeekly = true,
 			groups = {
 				i(238663, {	-- Crystallized Anima (QS!)
-					description = "|cFFE50D12SUGGESTION:|r Do not turn in quest obtained from this item unless you have 'Ecological Succession' world quest active. Contributes 20% towards World Quest completion.",
+					description = SUGGESTION_DO_NOT_TURN_IN_QUEST_OBTAINED_FROM_DESCRIPTION,
 				}),
 				q(91310, {	-- Devoured Energy-Pod (QS!) loot lockout after the completion of 'Devourer Attack: Eco-dome: Primus' (86447)
 					name = "Devoured Energy-Pod Devourer Attack: Eco-dome Primus",
@@ -152,7 +316,7 @@ maproot(KHAZ_ALGAR, KARESH, {
 			-- questID = ,
 		}),
 		n(241920, {	-- Purple Peat
-			description = "Rare can be summoned and killed only when someone is doing a Warrant quest.",
+			description = RARE_CAN_BE_SUMMONED_AND_KILLED_ONLY_WHEN_DESCRIPTION,
 			coord = { 42.5, 57.5, KARESH },
 			questID = 90692,
 			isDaily = IGNORED_VALUE,
@@ -168,7 +332,7 @@ maproot(KHAZ_ALGAR, KARESH, {
 			},
 		}),
 		n(238135, {	-- Shatterpulse
-			description = "Rare can be summoned and killed only when someone is doing a Warrant quest.",
+			description = RARE_CAN_BE_SUMMONED_AND_KILLED_ONLY_WHEN_DESCRIPTION,
 			coord = { 49.2, 28.2, KARESH },
 			questID = 90687,
 			groups = {
@@ -177,7 +341,7 @@ maproot(KHAZ_ALGAR, KARESH, {
 			},
 		}),
 		n(235087, {	-- The Harvester
-			description = "Rare can be summoned and killed only during the 'Devourer Attack: The Atrium'.",
+			description = RARE_CAN_BE_SUMMONED_AND_KILLED_ONLY_DURING_C78AA_DESCRIPTION,
 			coord = { 49.5, 64.2, KARESH },
 			crs = { 235085 },	-- Devourer Attack 3 [DNT] (Vignette)
 			questID = 91289,
@@ -185,7 +349,7 @@ maproot(KHAZ_ALGAR, KARESH, {
 			isWeekly = true,
 			groups = {
 				i(238664, {	-- Crystallized Anima (QS!)
-					description = "|cFFE50D12SUGGESTION:|r Do not turn in quest obtained from this item unless you have 'Ecological Succession' world quest active. Contributes 20% towards World Quest completion.",
+					description = SUGGESTION_DO_NOT_TURN_IN_QUEST_OBTAINED_FROM_DESCRIPTION,
 				}),
 				q(91311, {	-- Devoured Energy-Pod (QS!) loot lockout after the completion of 'Devourer Attack: The Atrium' (86464)
 					name = "Devoured Energy-Pod Devourer Attack: The Atrium",
@@ -208,7 +372,7 @@ maproot(KHAZ_ALGAR, KARESH, {
 			},
 		}),
 		n(235104, {	-- The Wallbreaker
-			description = "Rare can be summoned and killed only during the 'Devourer Attack: Tazavesh'.",
+			description = RARE_CAN_BE_SUMMONED_AND_KILLED_ONLY_DURING_0B30B_DESCRIPTION,
 			coord = { 27.5, 72.3, KARESH_TAZAVESH },
 			crs = { 235102 },	-- Devourer Attack 4 (Vignette)
 			questID = 91290,
@@ -216,7 +380,7 @@ maproot(KHAZ_ALGAR, KARESH, {
 			isWeekly = true,
 			groups = {
 				i(238665, {	-- Crystallized Anima (QS!)
-					description = "|cFFE50D12SUGGESTION:|r Do not turn in quest obtained from this item unless you have 'Ecological Succession' world quest active. Contributes 20% towards World Quest completion.",
+					description = SUGGESTION_DO_NOT_TURN_IN_QUEST_OBTAINED_FROM_DESCRIPTION,
 				}),
 				q(91312, {	-- Devoured Energy-Pod (QS!) loot lockout after the completion of 'Devourer Attack: Tazavesh' (86465)
 					name = "Devoured Energy-Pod Devourer Attack: Tazavesh",
@@ -239,7 +403,7 @@ maproot(KHAZ_ALGAR, KARESH, {
 			},
 		}),
 		n(238384, {	-- Xy'vox the Twisted
-			description = "Rare can be summoned and killed only when someone is doing a Warrant quest.",
+			description = RARE_CAN_BE_SUMMONED_AND_KILLED_ONLY_WHEN_DESCRIPTION,
 			coord = { 31.2, 57.8, KARESH },
 			questID = 90694,
 			isWeekly = true,
@@ -255,7 +419,7 @@ maproot(KHAZ_ALGAR, KARESH, {
 	})),
 	n(REWARDS, {
 		i(246159, {	-- Translocated Gorger (MOUNT!)
-			description = "|cff1eff00Devoured Energy-Pods|r can be obtained by killing Rare Elite Bosses of the 'Devourer Attacks'\n1 Energy-Pod can be obtained per Rare, Warband, and Week.",
+			description = DEVOURED_ENERGY_PODS_CAN_BE_OBTAINED_BY_KILLING_DESCRIPTION,
 			cost = { { "i", 246240, 20 } },	-- Devoured Energy-Pod
 		}),
 	}),

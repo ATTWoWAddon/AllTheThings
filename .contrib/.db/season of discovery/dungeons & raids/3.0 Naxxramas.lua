@@ -2,6 +2,26 @@
 --   D U N G E O N S  &  R A I D S  M O D U L E    --
 -----------------------------------------------------
 
+-- Descriptions used by this file.
+local TBC_NAXX_IS_THE_RAID_THAT_OPENED_IN_DESCRIPTION = createLocalizationString({
+	readable = "[TBC] NAXX is the raid that opened in SoD Phase 7. The Loot and Quest information is st...",
+	constant = "TBC_NAXX_IS_THE_RAID_THAT_OPENED_IN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "[TBC] \nNAXX is the raid that opened in SoD Phase 7. \nThe Loot and Quest information is still unclear. It will be added after the wowhead guide is updated.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "[TBC]\n纳克萨玛斯是在探索赛季第7阶段开放的团队副本。\n战利品和任务信息仍不明确。将在Wowhead指南更新后补充。",
+		-- TODO: tw = "",
+	},
+});
+
 THE_FOUR_HORSEMEN = createHeader({
 	readable = "The Four Horsemen",
 	icon = 132264,
@@ -38,7 +58,7 @@ end]];
 
 instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 	lore = "An ancient Nerubian ziggurat, Naxxramas was torn free from the ground by agents of the Lich King to serve as Kel'Thuzad's base of operations as he spreads the plague throughout Lordaeron.\n\nDue to Kel'Thuzad fighting a war against the Scarlet Crusade, the Argent Dawn, the Forsaken and the humans of the Alliance, as well as constant incursions of adventurers from every race and nation into the Scourge-controlled Plaguelands on a daily basis, his forces have been severely taxed to maintain the security of his necropolis. But now that the gates of Naxxramas are open, Kel'Thuzad's new forces are rapidly sweeping away all opposition to the Scourge.",
-	description = "[TBC] \nNAXX is the raid that opened in SoD Phase 7. \nThe Loot and Quest information is still unclear. It will be added after the wowhead guide is updated.",
+	description = TBC_NAXX_IS_THE_RAID_THAT_OPENED_IN_DESCRIPTION,
 	zoneTextAreaID = 3456,	-- Naxxramas
 	sourceQuest = 9121,	-- The Dread Citadel - Naxxramas [Honored]
 	mapID = NAXXRAMAS,
@@ -118,7 +138,7 @@ instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 					},
 				}),
 				q(9250, {	-- Frame of Atiesh
-					description = "Collect 40 of the Splinters to craft the Frame of Atiesh. This starts the quest chain for Atiesh. You will need to coordinate with your guild to get priority on Splinters.",
+					description = [[~L.COLLECT_OF_THE_SPLINTERS_TO_CRAFT_THE_FRAME_DESCRIPTION]],
 					qs = 22727,	-- Frame of Atiesh (QS!)
 					cost = { { "i", 22726, 40 } },	-- Splinter of Atiesh
 					classes = { PRIEST, MAGE, WARLOCK, DRUID },
@@ -134,7 +154,7 @@ instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 					timeline = { ADDED_1_14_3, REMOVED_1_15_0 },	-- Was only available in Season of Mastery
 				})),
 				applyclassicphase(SOM_PHASE_ONE, i(191481, {	-- Tabard of Mastery
-					description = "This was obtained from killing Kel'Thuzad in Naxxramas40 on 'Season of Mastery' realms, while entire raid having the buff Undying Vanquisher that meant no one died before killing Kel'Thuzad in that raid lockout, (you could obtain Rune of Teleportation: Frostwyrm's Lair to bypass most of the raid making it so you only had to kill Sapphiron and Kel'Thuzad to obtain this as well)\n\nSince 'Season of Mastery' servers are no longer available, this tabard is now unobtainable in classic, maybe it comes back in 'Season of Discovery?' who knows.",
+					description = [[~L.THIS_WAS_OBTAINED_FROM_KILLING_KELTHUZAD_IN_NAXXRAMAS40_DESCRIPTION]],
 					timeline = { ADDED_1_14_3, REMOVED_1_15_0 },	-- Not be available in SOD.
 				})),
 			}),
@@ -1929,7 +1949,7 @@ instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 					},
 				}),
 				q(9233, {	-- Omarion's Handbook
-					description = "You must not have a profession above 270 skill for you to get this item from Omarion.",
+					description = [[~L.YOU_MUST_NOT_HAVE_A_PROFESSION_ABOVE_SKILL_DESCRIPTION]],
 					qs = 22719,	-- Omarion's Handbook (QS!)
 					minReputation = { FACTION_ARGENT_DAWN, REVERED },
 					lvl = 60,
@@ -2136,7 +2156,7 @@ instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 			}),
 			n(ZONE_DROPS, {
 				i(23055, {	-- Word of Thawing
-					description = "These can be used to loot the Frozen Runes scattered around the inside of Naxxramas.",
+					description = [[~L.THESE_CAN_BE_USED_TO_LOOT_THE_FROZEN_DESCRIPTION]],
 				}),
 				i(23221),	-- Misplaced Servo Arm
 				i(23044),	-- Harbinger of Doom
@@ -2346,7 +2366,7 @@ instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 						timeline = { ADDED_1_11_1 },
 						groups = {
 							i(22719, {	-- Omarion's Handbook
-								description = "Non-crafters can take his handbook to Craftsman Wilhelm at Light's Hope Chapel who can make all the items as well, as long as the players provide the materials and pay a hefty fee.",
+								description = [[~L.NON_CRAFTERS_CAN_TAKE_HIS_HANDBOOK_TO_CRAFTSMAN_DESCRIPTION]],
 								minReputation = { FACTION_ARGENT_DAWN, REVERED },
 							}),
 							r(28208, {	-- Glacial Cloak (RECIPE!)
@@ -4597,7 +4617,7 @@ instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 						},
 					}),
 					q(9233, {	-- Omarion's Handbook
-						description = "You must not have a profession above 270 skill for you to get this item from Omarion.",
+						description = [[~L.YOU_MUST_NOT_HAVE_A_PROFESSION_ABOVE_SKILL_DESCRIPTION]],
 						qs = 22719,	-- Omarion's Handbook (QS!)
 						minReputation = { FACTION_ARGENT_DAWN, REVERED },
 						lvl = 60,
@@ -5012,12 +5032,12 @@ instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 					i(22373),	-- Wartorn Leather Scrap
 					i(22375),	-- Wartorn Plate Scrap
 					i(237773, {	-- Word of Thawing
-						description = "These can be used to loot the Frozen Runes scattered around the inside of Naxxramas.",
+						description = [[~L.THESE_CAN_BE_USED_TO_LOOT_THE_FROZEN_DESCRIPTION]],
 					}),
 				}),
 				n(TREASURES, {
 					o(181287, {	-- Frozen Rune
-						description = "Use a Word of Thawing on this to collect 3-6 Frozen Runes.",
+						description = [[~L.USE_A_WORD_OF_THAWING_ON_THIS_TO_DESCRIPTION]],
 						cost = { { "i", 237773, 1 } },	-- Word of Thawing
 						groups = {
 							i(236656),	-- Frozen Rune
@@ -5238,7 +5258,7 @@ instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 							timeline = { ADDED_1_11_1 },
 							groups = {
 								i(22719, {	-- Omarion's Handbook
-									description = "Non-crafters can take his handbook to Craftsman Wilhelm at Light's Hope Chapel who can make all the items as well, as long as the players provide the materials and pay a hefty fee.",
+									description = [[~L.NON_CRAFTERS_CAN_TAKE_HIS_HANDBOOK_TO_CRAFTSMAN_DESCRIPTION]],
 									minReputation = { FACTION_ARGENT_DAWN, REVERED },
 								}),
 								r(28208, {	-- Glacial Cloak (RECIPE!)

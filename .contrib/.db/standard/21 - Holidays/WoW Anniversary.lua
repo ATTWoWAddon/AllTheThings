@@ -1,8 +1,1812 @@
+-- #if AFTER 3.0.2
+-- Descriptions used by this file.
+local QUESTGIVER_IS_WEST_OF_KORRAK_OVER_THE_BRIDGE_DESCRIPTION = createLocalizationString({
+	readable = "Questgiver is west of Korrak (over the bridge) and you have to escort him to your base....",
+	constant = "QUESTGIVER_IS_WEST_OF_KORRAK_OVER_THE_BRIDGE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Questgiver is west of Korrak (over the bridge) and you have to escort him to your base. After bringing him to safety he offers the quest.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "任务发布者在科尔拉克西侧（桥对面），你必须护送他到你的基地。将他带到安全处后，他会提供该任务。",
+		-- TODO: tw = "",
+	},
+});
+-- #if BEFORE 11.2.5
+local DIALOGUE_BECOMES_AVAILABLE_AFTER_COMPLETING_DISTURBANCE_DETECTED_DESCRIPTION = createLocalizationString({
+	readable = "Dialogue becomes available after completing 'Disturbance Detected: Blackrock Depths' (8...",
+	constant = "DIALOGUE_BECOMES_AVAILABLE_AFTER_COMPLETING_DISTURBANCE_DETECTED_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Dialogue becomes available after completing 'Disturbance Detected: Blackrock Depths' (82817).",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "完成“干扰检测：黑石深渊”（82817）后解锁对话。",
+		-- TODO: tw = "",
+	},
+});
+-- #endif
+local YOU_CAN_ONLY_LOOT_KEYS_PER_DIFFICULTY_PER_DESCRIPTION = createLocalizationString({
+	readable = "You can only loot 120 keys per difficulty per character for the entire event.",
+	constant = "YOU_CAN_ONLY_LOOT_KEYS_PER_DIFFICULTY_PER_DESCRIPTION",
+	export = true,
+	text = {
+		en = "You can only loot 120 keys per difficulty per character for the entire event.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在整个活动期间，每个角色在每个难度下最多只能拾取 120 把钥匙。",
+		-- TODO: tw = "",
+	},
+});
+local ACTIVATE_TORCH_OF_PYRRETH_AT_EACH_OF_THE_DESCRIPTION = createLocalizationString({
+	readable = "Activate Torch of Pyrreth at each of the Dig Sites.",
+	constant = "ACTIVATE_TORCH_OF_PYRRETH_AT_EACH_OF_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Activate Torch of Pyrreth at each of the Dig Sites.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在每个挖掘场激活派利斯火炬。",
+		-- TODO: tw = "",
+	},
+});
+local GO_TO_ISAANDRAE_SKYWAY_BALLOONIST_MARU_WILL_FIND_DESCRIPTION = createLocalizationString({
+	readable = "Go to Isaandrae <Skyway Balloonist>. Maru will find and give you [Benatauk's Crystal Oc...",
+	constant = "GO_TO_ISAANDRAE_SKYWAY_BALLOONIST_MARU_WILL_FIND_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Go to Isaandrae <Skyway Balloonist>. Maru will find and give you [Benatauk's Crystal Ocular Lenses].",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "前往伊珊德雷<天路气球师>处。玛露会找到并交给你[贝纳陶克的水晶目镜]。",
+		-- TODO: tw = "",
+	},
+});
+local GO_BEHIND_THE_FASHION_SHOW_PLATFORM_MARU_WILL_DESCRIPTION = createLocalizationString({
+	readable = "Go behind the Fashion Show platform. Maru will find and give you [Benatauk's Thought Ca...",
+	constant = "GO_BEHIND_THE_FASHION_SHOW_PLATFORM_MARU_WILL_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Go behind the Fashion Show platform. Maru will find and give you [Benatauk's Thought Calculating Apparatus].",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "前往时装秀平台后方。玛露会找到并交给你[贝纳陶克的思绪计算仪]。",
+		-- TODO: tw = "",
+	},
+});
+local GO_NEAR_TAIVAN_MARU_WILL_FIND_AND_GIVE_DESCRIPTION = createLocalizationString({
+	readable = "Go near Taivan. Maru will find and give you [Benatauk's Downy Helmet Liner].",
+	constant = "GO_NEAR_TAIVAN_MARU_WILL_FIND_AND_GIVE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Go near Taivan. Maru will find and give you [Benatauk's Downy Helmet Liner].",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "前往泰瓦恩附近。玛露会找到并交给你[贝纳陶克的绒毛头盔内衬]。",
+		-- TODO: tw = "",
+	},
+});
+local YOU_NEED_TO_GET_UP_TO_THE_QUEST_DESCRIPTION = createLocalizationString({
+	readable = "You need to get up to the quest 'A Whiff of Help' in the chain and accept it in order t...",
+	constant = "YOU_NEED_TO_GET_UP_TO_THE_QUEST_DESCRIPTION",
+	export = true,
+	text = {
+		en = "You need to get up to the quest 'A Whiff of Help' in the chain and accept it in order to buy the items.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "你需要将任务线推进到“一线帮助”任务，并接受它，才能购买这些物品。",
+		-- TODO: tw = "",
+	},
+});
+local INSIDE_THE_BOOTY_BAY_GOBLIN_STATUE_BEHIND_CHESTS_DESCRIPTION = createLocalizationString({
+	readable = "Inside the Booty Bay goblin statue behind chests in the back.",
+	constant = "INSIDE_THE_BOOTY_BAY_GOBLIN_STATUE_BEHIND_CHESTS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Inside the Booty Bay goblin statue behind chests in the back.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在藏宝海湾的地精雕像内部，后方箱子后面。",
+		-- TODO: tw = "",
+	},
+});
+local CAN_BE_FOUND_PATHING_UP_AND_DOWN_THE_DESCRIPTION = createLocalizationString({
+	readable = "Can be found pathing up and down the road between Felblaze Ingress and The Ruined Sanct...",
+	constant = "CAN_BE_FOUND_PATHING_UP_AND_DOWN_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Can be found pathing up and down the road between Felblaze Ingress and The Ruined Sanctum in Azsuna, Broken Isles.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "可在阿苏纳（破碎群岛）邪焰入口与被毁的圣所之间的道路上往返巡逻时找到。",
+		-- TODO: tw = "",
+	},
+});
+local TALK_TO_THE_MEMBERS_OF_TEAM_SOLID_IN_DESCRIPTION = createLocalizationString({
+	readable = "1. Talk to the members of Team Solid in following order until the quest shows 48% progr...",
+	constant = "TALK_TO_THE_MEMBERS_OF_TEAM_SOLID_IN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "1. Talk to the members of Team Solid in following order until the quest shows 48% progress.\n- Ellanoir\n- Duryllin\n- Juddson Rakes\n- Ellanoir\n2. Use your Torch of Pyrreth at Wavestrider Beach to reveal Herrkrop's body.\n3. Talk to all nearby NPCs.\n4. Talk to Athelton Jones to complete the quest requirements.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "1. 按以下顺序与固体队的成员交谈，直到任务进度达到 48%。\n- 艾拉诺尔\n- 杜瑞林\n- 贾德森·雷克斯\n- 艾拉诺尔\n2. 在踏浪海滩使用派利斯火炬揭示赫尔克罗普的尸体。\n3. 与附近的所有非玩家角色交谈。\n4. 与阿赛尔顿·琼斯交谈以完成任务要求。",
+		-- TODO: tw = "",
+	},
+});
+local USE_THE_GOBLIN_TRANSPORT_AT_TO_TRAVEL_TO_DESCRIPTION = createLocalizationString({
+	readable = "Use the Goblin Transport at 68.0, 40.8 to travel to Borean Tundra, then find Rexxar.",
+	constant = "USE_THE_GOBLIN_TRANSPORT_AT_TO_TRAVEL_TO_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Use the Goblin Transport at 68.0, 40.8 to travel to Borean Tundra, then find Rexxar.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "使用位于 68.0, 40.8 的地精运输器前往北风苔原，然后找到雷克萨。",
+		-- TODO: tw = "",
+	},
+});
+local LOCATE_DIARY_PAGES_AROUND_THE_MARKED_SHED_AND_DESCRIPTION = createLocalizationString({
+	readable = "1. Locate 3 diary pages around the marked shed and then go to Sholazar Basin. 2. Intera...",
+	constant = "LOCATE_DIARY_PAGES_AROUND_THE_MARKED_SHED_AND_DESCRIPTION",
+	export = true,
+	text = {
+		en = "1. Locate 3 diary pages around the marked shed and then go to Sholazar Basin.\n2. Interact with the Mounted Spyglass atop the Glimmering Pillar and then head to Icecrown.\n3. Summon Rexxar with your Spirit's Whistle and tell him about a shapeshifter.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "1. 在标记的棚屋周围找到 3 页日记，然后前往索拉查盆地。\n2. 与光芒之柱顶部的“架设的望远镜”互动，然后前往冰冠冰川。\n3. 用斯比雷的哨子召唤雷克萨，告诉他关于变形者的事。",
+		-- TODO: tw = "",
+	},
+});
+local USE_TORCH_OF_PYRRETH_TO_REVEAL_THE_PAGE_DESCRIPTION = createLocalizationString({
+	readable = "Use Torch of Pyrreth to reveal the page.",
+	constant = "USE_TORCH_OF_PYRRETH_TO_REVEAL_THE_PAGE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Use Torch of Pyrreth to reveal the page.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "使用派利斯火炬揭示书页。",
+		-- TODO: tw = "",
+	},
+});
+local SPEAK_TO_HEMET_LEEROY_AND_ADDIE_TO_SUSS_DESCRIPTION = createLocalizationString({
+	readable = "Speak to Hemet, Leeroy, and Addie to suss out the detectives' stories, then accuse one....",
+	constant = "SPEAK_TO_HEMET_LEEROY_AND_ADDIE_TO_SUSS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Speak to Hemet, Leeroy, and Addie to suss out the detectives' stories, then accuse one. Chase the intruder east of Bootlegger Outpost and kill him.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "与赫米特、火车王里诺艾和艾迪交谈，查明侦探们的说辞，然后指认其中一人。在私酒贩哨站以东追赶闯入者并将其击杀。",
+		-- TODO: tw = "",
+	},
+});
+local TALK_TO_YENNU_IN_ISKAARA_FIND_A_NOTE_DESCRIPTION = createLocalizationString({
+	readable = "Talk to Yennu in Iskaara, find a note in Dragonscale Basecamp, and find their ball near...",
+	constant = "TALK_TO_YENNU_IN_ISKAARA_FIND_A_NOTE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Talk to Yennu in Iskaara, find a note in Dragonscale Basecamp, and find their ball near Maruukai then return. Pet Kenshi in Boralus, find the Ball of Yarn in the park, and talk to Kenshi again.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在伊斯卡拉与耶努交谈，在龙鳞营地找到一张字条，并在马鲁凯附近找到他们的球，然后返回。在伯拉勒斯抚摸肯希，在公园里找到毛线球，然后再次与肯希交谈。",
+		-- TODO: tw = "",
+	},
+});
+local NEAR_A_FENCE_AND_TREE_IN_BORALUS_PARK_DESCRIPTION = createLocalizationString({
+	readable = "Near a fence and tree in Boralus Park.",
+	constant = "NEAR_A_FENCE_AND_TREE_IN_BORALUS_PARK_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Near a fence and tree in Boralus Park.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在伯拉勒斯公园的栅栏和树旁。",
+		-- TODO: tw = "",
+	},
+});
+local TALK_TO_YENNU_IN_ISKAARA_FIND_A_NOTE_D6D27_DESCRIPTION = createLocalizationString({
+	readable = "Talk to Yennu in Iskaara, find a note in Dragonscale Basecamp, and find their ball near...",
+	constant = "TALK_TO_YENNU_IN_ISKAARA_FIND_A_NOTE_D6D27_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Talk to Yennu in Iskaara, find a note in Dragonscale Basecamp, and find their ball near Maruukai then return. Pet Nuts in Dazar'Alor, follow the fur sheddings to a Plush Toy, and give it to him.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在伊斯卡拉与耶努交谈，在龙鳞营地找到一张字条，并在马鲁凯附近找到他们的球，然后返回。在达萨罗抚摸疯狂松鼠，沿着掉落的毛发找到一个毛绒玩具，并把它交给他。",
+		-- TODO: tw = "",
+	},
+});
+local INSIDE_A_CART_IN_DRAGONSCALE_BASECAMP_DESCRIPTION = createLocalizationString({
+	readable = "Inside a cart in Dragonscale Basecamp.",
+	constant = "INSIDE_A_CART_IN_DRAGONSCALE_BASECAMP_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Inside a cart in Dragonscale Basecamp.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在龙鳞营地的一辆货车里。",
+		-- TODO: tw = "",
+	},
+});
+local BY_A_RIVER_BY_THE_EASTERN_SIDE_OF_DESCRIPTION = createLocalizationString({
+	readable = "By a river by the eastern side of Maruukai.",
+	constant = "BY_A_RIVER_BY_THE_EASTERN_SIDE_OF_DESCRIPTION",
+	export = true,
+	text = {
+		en = "By a river by the eastern side of Maruukai.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在马鲁凯东侧的一条河边。",
+		-- TODO: tw = "",
+	},
+});
+local TALK_TO_MARU_SUSPECT_A_DOG_THEN_VISIT_DESCRIPTION = createLocalizationString({
+	readable = "Talk to Maru, suspect a dog, then visit Urban Planner Volrath in Boralus. Collect a che...",
+	constant = "TALK_TO_MARU_SUSPECT_A_DOG_THEN_VISIT_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Talk to Maru, suspect a dog, then visit Urban Planner Volrath in Boralus.\nCollect a chew toy from the mountaintop behind Maruukai in the Ohn'ahran plains.\nPlace the Chew Toy in a Toy Box  in Teerakai and follow the Bakar Pup to collect Maru's toy from a nearby cave.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "与玛露交谈，怀疑是一只狗，然后前往伯拉勒斯拜访市政规划官沃尔拉斯。\n在欧恩哈拉平原马鲁凯后方的山顶收集一个玩具骨头。\n将玩具骨头放入提拉凯的一个玩具箱中  然后跟随巴克幼犬从附近的洞穴收集玛露的玩具。",
+		-- TODO: tw = "",
+	},
+});
+local TALK_TO_MARU_SUSPECT_A_DOG_THEN_VISIT_7C8A4_DESCRIPTION = createLocalizationString({
+	readable = "Talk to Maru, suspect a dog, then visit Matan in Dazar'alor. Collect a chew toy from th...",
+	constant = "TALK_TO_MARU_SUSPECT_A_DOG_THEN_VISIT_7C8A4_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Talk to Maru, suspect a dog, then visit Matan in Dazar'alor.\nCollect a chew toy from the mountaintop behind Maruukai in the Ohn'ahran plains.\nPlace the Chew Toy in a Toy Box  in Teerakai and follow the Bakar Pup to collect Maru's toy from a nearby cave.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "与玛露交谈，怀疑是一只狗，然后前往达萨罗拜访玛坦。\n在欧恩哈拉平原马鲁凯后方的山顶收集一个玩具骨头。\n将玩具骨头放入提拉凯的一个玩具箱中  然后跟随巴克幼犬从附近的洞穴收集玛露的玩具。",
+		-- TODO: tw = "",
+	},
+});
+local ATOP_THE_HIGH_MOUNTAIN_PEAK_BEHIND_MARUUKAI_DESCRIPTION = createLocalizationString({
+	readable = "Atop the high mountain peak behind Maruukai.",
+	constant = "ATOP_THE_HIGH_MOUNTAIN_PEAK_BEHIND_MARUUKAI_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Atop the high mountain peak behind Maruukai.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在马鲁凯后方的高山峰顶。",
+		-- TODO: tw = "",
+	},
+});
+local PLACE_THE_CHEW_TOY_INSIDE_THE_TOY_BOX_DESCRIPTION = createLocalizationString({
+	readable = "Place the Chew Toy inside the Toy Box and then hide in the nearby bush. After Bakar Pup...",
+	constant = "PLACE_THE_CHEW_TOY_INSIDE_THE_TOY_BOX_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Place the Chew Toy inside the Toy Box and then hide in the nearby bush.\nAfter Bakar Pup takes the toy, follow him to the cave.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "将玩具骨头放入玩具箱，然后躲进附近的灌木丛。\n巴克幼犬叼走玩具后，跟着它前往洞穴。",
+		-- TODO: tw = "",
+	},
+});
+local INSIDE_A_CAVE_NEAR_TEERAKAI_DESCRIPTION = createLocalizationString({
+	readable = "Inside a cave near Teerakai",
+	constant = "INSIDE_A_CAVE_NEAR_TEERAKAI_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Inside a cave near Teerakai",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在提拉凯附近的一个洞穴内。",
+		-- TODO: tw = "",
+	},
+});
+local TALK_TO_KELSEY_YANCE_IN_THE_OLD_PORT_DESCRIPTION = createLocalizationString({
+	readable = "Talk to Kelsey Yance in the Old Port Authority building or Mrs. Gant in a room on the l...",
+	constant = "TALK_TO_KELSEY_YANCE_IN_THE_OLD_PORT_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Talk to Kelsey Yance in the Old Port Authority building or Mrs. Gant in a room on the lowest level of Booty Bay. Collect the Boonful Banquet from a barrel in the same room as Mrs. Gant then show it to Scowling Rosa who paths around the wharf.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在旧港务局大楼与凯尔希·杨斯交谈，或在藏宝海湾最低层的一个房间里与甘特夫人交谈。从甘特夫人所在房间的一个木桶中收集恩惠大餐，然后将其展示给在码头附近巡逻的忧郁的罗莎。",
+		-- TODO: tw = "",
+	},
+});
+local ON_THE_BOTTOM_FLOOR_OF_A_BUILDING_IN_DESCRIPTION = createLocalizationString({
+	readable = "On the bottom floor of a building in Booty Bay by some bunks.",
+	constant = "ON_THE_BOTTOM_FLOOR_OF_A_BUILDING_IN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "On the bottom floor of a building in Booty Bay by some bunks.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在藏宝海湾一栋建筑的底层，几张床铺旁边。",
+		-- TODO: tw = "",
+	},
+});
+local ACQUIRE_THE_REQUIRED_INGREDIENTS_THEN_TALK_TO_BOTTLENOSE_DESCRIPTION = createLocalizationString({
+	readable = "Acquire the required ingredients then talk to Bottlenose in Tanaris. Visit Hrothgar's L...",
+	constant = "ACQUIRE_THE_REQUIRED_INGREDIENTS_THEN_TALK_TO_BOTTLENOSE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Acquire the required ingredients then talk to Bottlenose in Tanaris. Visit Hrothgar's Landing to grab the last ingredient.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "收集所需食材，然后与塔纳利斯的瓶鼻交谈。前往洛斯加尔登陆点获取最后一种食材。",
+		-- TODO: tw = "",
+	},
+});
+local IN_THE_MOUNTAINS_OF_HROTHGARS_LANDING_IN_ICECROWN_DESCRIPTION = createLocalizationString({
+	readable = "In the mountains of Hrothgar's Landing in Icecrown, contains the secret ingredient fish...",
+	constant = "IN_THE_MOUNTAINS_OF_HROTHGARS_LANDING_IN_ICECROWN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "In the mountains of Hrothgar's Landing in Icecrown, contains the secret ingredient fish and must be visited for quest completion, even if you grab the fish elsewhere.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "位于冰冠冰川洛斯加尔登陆点的群山中，这里有秘密食材鱼，即使你从别处拿到了鱼，也必须来这里才能完成任务。",
+		-- TODO: tw = "",
+	},
+});
+local FIND_CLUES_IN_THE_RUINS_OF_ULDUM_BY_DESCRIPTION = createLocalizationString({
+	readable = "Find clues in the Ruins of Uldum, by a rock to the east of Dunemaul Compound, to the le...",
+	constant = "FIND_CLUES_IN_THE_RUINS_OF_ULDUM_BY_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Find clues in the Ruins of Uldum, by a rock to the east of Dunemaul Compound, to the left of Zul'Farakk's entrance, then talk to Yennu in the Gadgetzan inn.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在奥丹姆废墟、沙锤氏族营地以东的一块岩石旁、祖尔法拉克入口左侧寻找线索，然后在加基森的旅馆与耶努交谈。",
+		-- TODO: tw = "",
+	},
+});
+local IN_THE_BACK_RIGHT_OF_THE_RUINS_OF_DESCRIPTION = createLocalizationString({
+	readable = "In the back right of the Ruins of Uldum in the Valley of the Watchers.",
+	constant = "IN_THE_BACK_RIGHT_OF_THE_RUINS_OF_DESCRIPTION",
+	export = true,
+	text = {
+		en = "In the back right of the Ruins of Uldum in the Valley of the Watchers.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在守望者之谷的奥丹姆废墟右后方。",
+		-- TODO: tw = "",
+	},
+});
+local BY_A_ROCK_TO_THE_SOUTH_EAST_OF_DESCRIPTION = createLocalizationString({
+	readable = "By a rock to the south-east of Dunemaul Compound's adjacent mountain.",
+	constant = "BY_A_ROCK_TO_THE_SOUTH_EAST_OF_DESCRIPTION",
+	export = true,
+	text = {
+		en = "By a rock to the south-east of Dunemaul Compound's adjacent mountain.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在沙锤氏族营地相邻山峰的东南侧的一块岩石旁。",
+		-- TODO: tw = "",
+	},
+});
+local AROUND_THE_WALL_TO_THE_LEFT_OF_ZULFARAKKS_DESCRIPTION = createLocalizationString({
+	readable = "Around the wall to the left of Zul'Farakk's entrance. Use your Torch of Pyrreth.",
+	constant = "AROUND_THE_WALL_TO_THE_LEFT_OF_ZULFARAKKS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Around the wall to the left of Zul'Farakk's entrance. Use your Torch of Pyrreth.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在祖尔法拉克入口左侧绕过墙。使用你的派利斯火炬。",
+		-- TODO: tw = "",
+	},
+});
+local INSIDE_GADGETZANS_INN_DESCRIPTION = createLocalizationString({
+	readable = "Inside Gadgetzan's Inn.",
+	constant = "INSIDE_GADGETZANS_INN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Inside Gadgetzan's Inn.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在加基森的旅馆内。",
+		-- TODO: tw = "",
+	},
+});
+local SPEAK_TO_THE_TIME_DISPLACED_VISITORS_TOSS_LETTERS_DESCRIPTION = createLocalizationString({
+	readable = "Speak to the time-displaced visitors, toss letters to eventgoers, speak to Bonenose at...",
+	constant = "SPEAK_TO_THE_TIME_DISPLACED_VISITORS_TOSS_LETTERS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Speak to the time-displaced visitors, toss letters to eventgoers, speak to Bonenose at the north camp again, then head a bit northeast up the beach to celebrate with Alyx.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "与来自不同时间的访客交谈，向活动参与者抛撒信件，再次与北边营地的骨鼻交谈，然后沿着海滩向东北走一小段，与阿莉克斯一起庆祝。",
+		-- TODO: tw = "",
+	},
+});
+local BY_THE_MOLE_MACHINE_DESCRIPTION = createLocalizationString({
+	readable = "By the mole machine.",
+	constant = "BY_THE_MOLE_MACHINE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "By the mole machine.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在鼹鼠机旁。",
+		-- TODO: tw = "",
+	},
+});
+local BY_THE_STORY_TIME_SEATING_DESCRIPTION = createLocalizationString({
+	readable = "By the Story Time seating.",
+	constant = "BY_THE_STORY_TIME_SEATING_DESCRIPTION",
+	export = true,
+	text = {
+		en = "By the Story Time seating.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在故事时间观众席旁。",
+		-- TODO: tw = "",
+	},
+});
+local BY_THE_ICE_RINK_DESCRIPTION = createLocalizationString({
+	readable = "By the ice rink.",
+	constant = "BY_THE_ICE_RINK_DESCRIPTION",
+	export = true,
+	text = {
+		en = "By the ice rink.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在溜冰场旁。",
+		-- TODO: tw = "",
+	},
+});
+local BY_THE_PET_KENNELS_DESCRIPTION = createLocalizationString({
+	readable = "By the pet kennels.",
+	constant = "BY_THE_PET_KENNELS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "By the pet kennels.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在宠物围栏旁。",
+		-- TODO: tw = "",
+	},
+});
+local ON_THE_FASHION_FRENZY_STAGE_DESCRIPTION = createLocalizationString({
+	readable = "On the fashion frenzy stage.",
+	constant = "ON_THE_FASHION_FRENZY_STAGE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "On the fashion frenzy stage.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在时尚狂欢舞台上。",
+		-- TODO: tw = "",
+	},
+});
+local BEHIND_THE_CRATE_NEXT_TO_ALYX_AFTER_LOOTING_DESCRIPTION = createLocalizationString({
+	readable = "Behind the crate next to Alyx. After looting this, talk with her, she will tell you to...",
+	constant = "BEHIND_THE_CRATE_NEXT_TO_ALYX_AFTER_LOOTING_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Behind the crate next to Alyx. After looting this, talk with her, she will tell you to Speak to Alphonse.\n\nYou need to obtain 1 card, it does not matter which one, in order to see gossip options and start the quest.\nThis one is just an example as it is located near Alyx, the main quest giver of the event.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在阿莉克斯旁边的箱子后面。拾取后与她交谈，她会告诉你去和阿方斯交谈。\n\n你需要获得 1 张卡牌，哪一张都无所谓，才能看到对话选项并开始任务。\n这张只是一个例子，因为它就在活动的主要任务发布者阿莉克斯附近。",
+		-- TODO: tw = "",
+	},
+});
+local SPEAK_TO_ALPHONSE_AFTER_HAVING_LOOTED_THE_SIX_DESCRIPTION = createLocalizationString({
+	readable = "Speak to Alphonse after having looted the Six of Frost to unlock this quest. Use the Id...",
+	constant = "SPEAK_TO_ALPHONSE_AFTER_HAVING_LOOTED_THE_SIX_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Speak to Alphonse after having looted the Six of Frost to unlock this quest. Use the Idol of Ohn'ahra to find more cards scattered around the grounds.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "拾取冰霜六后与阿方斯交谈以解锁此任务。使用欧恩哈拉的神像在场地各处寻找更多散落的卡牌。",
+		-- TODO: tw = "",
+	},
+});
+local UNDER_A_BENCH_NEAR_THE_STORY_TIME_STAGE_DESCRIPTION = createLocalizationString({
+	readable = "Under a bench near the Story Time stage.",
+	constant = "UNDER_A_BENCH_NEAR_THE_STORY_TIME_STAGE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Under a bench near the Story Time stage.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在故事时间舞台附近的一张长椅下。",
+		-- TODO: tw = "",
+	},
+});
+local BY_TWO_BARRELS_NEAR_THE_STORY_TIME_SEATING_DESCRIPTION = createLocalizationString({
+	readable = "By two barrels near the Story Time seating.",
+	constant = "BY_TWO_BARRELS_NEAR_THE_STORY_TIME_SEATING_DESCRIPTION",
+	export = true,
+	text = {
+		en = "By two barrels near the Story Time seating.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在故事时间观众席附近的两个木桶旁。",
+		-- TODO: tw = "",
+	},
+});
+local TO_THE_RIGHT_OF_LEEROYS_FOOD_STALL_DESCRIPTION = createLocalizationString({
+	readable = "To the right of Leeroy's food stall.",
+	constant = "TO_THE_RIGHT_OF_LEEROYS_FOOD_STALL_DESCRIPTION",
+	export = true,
+	text = {
+		en = "To the right of Leeroy's food stall.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在火车王里诺艾食品摊的右侧。",
+		-- TODO: tw = "",
+	},
+});
+local BEHIND_BRIVELTHWERP_NEAR_THE_ICE_RINK_DESCRIPTION = createLocalizationString({
+	readable = "Behind Brivelthwerp near the ice rink.",
+	constant = "BEHIND_BRIVELTHWERP_NEAR_THE_ICE_RINK_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Behind Brivelthwerp near the ice rink.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在溜冰场附近的布里维普身后。",
+		-- TODO: tw = "",
+	},
+});
+local BETWEEN_TWO_CARAVAN_CARTS_BY_THE_FRONT_OF_DESCRIPTION = createLocalizationString({
+	readable = "Between two caravan carts by the front of the grounds.",
+	constant = "BETWEEN_TWO_CARAVAN_CARTS_BY_THE_FRONT_OF_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Between two caravan carts by the front of the grounds.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在场地前部两辆商队货车之间。",
+		-- TODO: tw = "",
+	},
+});
+local BY_THE_OUTHOSE_NEAR_THE_PHOTO_OP_PORTALS_DESCRIPTION = createLocalizationString({
+	readable = "By the outhose near the photo-op portals.",
+	constant = "BY_THE_OUTHOSE_NEAR_THE_PHOTO_OP_PORTALS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "By the outhose near the photo-op portals.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在拍照传送门附近的厕所旁。",
+		-- TODO: tw = "",
+	},
+});
+local NEAR_THE_BLACK_MARKET_WALLS_UNDER_THE_FASHION_DESCRIPTION = createLocalizationString({
+	readable = "Near the black market walls under the Fashion Frenzy stage.",
+	constant = "NEAR_THE_BLACK_MARKET_WALLS_UNDER_THE_FASHION_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Near the black market walls under the Fashion Frenzy stage.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在时尚狂欢舞台下方的黑市墙边。",
+		-- TODO: tw = "",
+	},
+});
+local ON_ONE_OF_THE_STEPS_LEADING_DOWN_TO_DESCRIPTION = createLocalizationString({
+	readable = "On one of the steps leading down to the Story Time area.",
+	constant = "ON_ONE_OF_THE_STEPS_LEADING_DOWN_TO_DESCRIPTION",
+	export = true,
+	text = {
+		en = "On one of the steps leading down to the Story Time area.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在通往故事时间区域的其中一级台阶上。",
+		-- TODO: tw = "",
+	},
+});
+local ON_THE_FASHION_FRENZY_STAGE_TO_THE_LEFT_DESCRIPTION = createLocalizationString({
+	readable = "On the Fashion Frenzy stage to the left.",
+	constant = "ON_THE_FASHION_FRENZY_STAGE_TO_THE_LEFT_DESCRIPTION",
+	export = true,
+	text = {
+		en = "On the Fashion Frenzy stage to the left.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在时尚狂欢舞台左侧。",
+		-- TODO: tw = "",
+	},
+});
+local NEXT_TO_THE_BOXES_BEHIND_LEEROYS_TENT_DESCRIPTION = createLocalizationString({
+	readable = "Next to the boxes behind Leeroy's tent.",
+	constant = "NEXT_TO_THE_BOXES_BEHIND_LEEROYS_TENT_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Next to the boxes behind Leeroy's tent.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在火车王里诺艾帐篷后面的箱子旁。",
+		-- TODO: tw = "",
+	},
+});
+local RIGHT_BY_FARMER_YOON_NEAR_THE_MOUNT_MANIA_DESCRIPTION = createLocalizationString({
+	readable = "Right by Farmer Yoon, near the Mount Mania.",
+	constant = "RIGHT_BY_FARMER_YOON_NEAR_THE_MOUNT_MANIA_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Right by Farmer Yoon, near the Mount Mania.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "就在农夫老愚身旁，靠近坐骑狂欢活动处。",
+		-- TODO: tw = "",
+	},
+});
+local NEXT_TO_THE_OUTHOUSE_BEHIND_THE_FASHION_SHOW_DESCRIPTION = createLocalizationString({
+	readable = "Next to the outhouse behind the Fashion Show platform.",
+	constant = "NEXT_TO_THE_OUTHOUSE_BEHIND_THE_FASHION_SHOW_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Next to the outhouse behind the Fashion Show platform.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在时装秀平台后面的厕所旁。",
+		-- TODO: tw = "",
+	},
+});
+local DROPS_FROM_ANY_OF_THE_ANNIVERSARY_WORLD_BOSSES_DESCRIPTION = createLocalizationString({
+	readable = "Drops from any of the Anniversary World Bosses.",
+	constant = "DROPS_FROM_ANY_OF_THE_ANNIVERSARY_WORLD_BOSSES_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Drops from any of the Anniversary World Bosses.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "由任意周年庆世界首领掉落。",
+		-- TODO: tw = "",
+	},
+});
+local IN_A_DOG_BOWL_IN_FRONT_OF_THE_DESCRIPTION = createLocalizationString({
+	readable = "In a Dog Bowl, in front of the Doghouse.",
+	constant = "IN_A_DOG_BOWL_IN_FRONT_OF_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "In a Dog Bowl, in front of the Doghouse.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在狗屋前的狗碗里。",
+		-- TODO: tw = "",
+	},
+});
+local DROPS_FROM_SAND_DEVILS_IN_THE_TIMELESS_TUNNEL_DESCRIPTION = createLocalizationString({
+	readable = "Drops from Sand Devils In the Timeless Tunnel.",
+	constant = "DROPS_FROM_SAND_DEVILS_IN_THE_TIMELESS_TUNNEL_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Drops from Sand Devils In the Timeless Tunnel.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "由永恒隧道中的沙魔掉落。",
+		-- TODO: tw = "",
+	},
+});
+local BEHIND_THE_STORY_TIME_STAGE_NEXT_TO_THE_DESCRIPTION = createLocalizationString({
+	readable = "Behind the Story Time Stage, next to the Hearthstone Table.",
+	constant = "BEHIND_THE_STORY_TIME_STAGE_NEXT_TO_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Behind the Story Time Stage, next to the Hearthstone Table.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在故事时间舞台后面，炉石桌旁。",
+		-- TODO: tw = "",
+	},
+});
+local BELOW_THE_FASHION_FRENZY_PLATFORM_DESCRIPTION = createLocalizationString({
+	readable = "Below the Fashion Frenzy platform.",
+	constant = "BELOW_THE_FASHION_FRENZY_PLATFORM_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Below the Fashion Frenzy platform.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在时尚狂欢平台下方。",
+		-- TODO: tw = "",
+	},
+});
+local ULTIMATELY_IF_YOU_COULD_NOT_BE_BOTHERED_TO_DESCRIPTION = createLocalizationString({
+	readable = "Ultimately, if you could not be bothered to search for the scattered pages, you can buy...",
+	constant = "ULTIMATELY_IF_YOU_COULD_NOT_BE_BOTHERED_TO_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Ultimately, if you could not be bothered to search for the scattered pages,\nyou can buy this item from a vendor... |CFFFF0000Cheater...|r",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "说到底，如果你懒得去寻找散落的书页，\n你可以从商人处购买这件物品…… |CFFFF0000作弊者……|r",
+		-- TODO: tw = "",
+	},
+});
+local TALK_TO_RIKO_SHADEMASTER_KIRYN_THEN_SULLY_VISIT_DESCRIPTION = createLocalizationString({
+	readable = "Talk to Riko, Shademaster Kiryn, then Sully. Visit Gizmo's grave in the Jade Forest, th...",
+	constant = "TALK_TO_RIKO_SHADEMASTER_KIRYN_THEN_SULLY_VISIT_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Talk to Riko, Shademaster Kiryn, then Sully. Visit Gizmo's grave in the Jade Forest, then chase him down to return to Riko. Wait 5 minutes for Riko to send you mail.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "与里克、匿踪大师琪麟交谈，然后与苏利交谈。前往翡翠林拜访吉兹莫的坟墓，然后追上他并回到里克那里。等待 5 分钟，让里克给你寄邮件。",
+		-- TODO: tw = "",
+	},
+});
+local SPEAK_TO_LASHK_BY_THE_STORY_TIME_STAGE_DESCRIPTION = createLocalizationString({
+	readable = "Speak to Lashk by the story time stage, locate Nola's Last Wish south of Tortaka Refuge...",
+	constant = "SPEAK_TO_LASHK_BY_THE_STORY_TIME_STAGE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Speak to Lashk by the story time stage, locate Nola's Last Wish south of Tortaka Refuge in Vol'Dun, then used it to summon and speak to Scrollsage Nola's spirit at the underwater Tortollan wedding west of Atal'Dazar.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在故事时间舞台旁与拉什克交谈，在沃顿托尔塔卡避难所以南找到“诺拉的遗愿”，然后用它在阿塔达萨以西的水下始祖龟婚礼上召唤书卷贤者诺拉的灵魂并与她交谈。",
+		-- TODO: tw = "",
+	},
+});
+local NEAR_THE_STORY_TIME_STAGE_DESCRIPTION = createLocalizationString({
+	readable = "Near the story time stage.",
+	constant = "NEAR_THE_STORY_TIME_STAGE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Near the story time stage.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在故事时间舞台附近。",
+		-- TODO: tw = "",
+	},
+});
+local IN_A_PILE_OF_SCROLLS_SOUTH_OF_TORTAKA_DESCRIPTION = createLocalizationString({
+	readable = "In a pile of scrolls south of Tortaka Refuge in Vol'Dun.",
+	constant = "IN_A_PILE_OF_SCROLLS_SOUTH_OF_TORTAKA_DESCRIPTION",
+	export = true,
+	text = {
+		en = "In a pile of scrolls south of Tortaka Refuge in Vol'Dun.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在沃顿托尔塔卡避难所以南的一堆卷轴中。",
+		-- TODO: tw = "",
+	},
+});
+local USE_NOLAS_LAST_WISH_TO_SUMMON_AND_SPEAK_DESCRIPTION = createLocalizationString({
+	readable = "Use Nola's Last Wish to summon and speak to at the underwater Tortollan wedding west of...",
+	constant = "USE_NOLAS_LAST_WISH_TO_SUMMON_AND_SPEAK_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Use Nola's Last Wish to summon and speak to at the underwater Tortollan wedding west of Atal'Dazar.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在阿塔达萨以西的水下始祖龟婚礼上使用“诺拉的遗愿”进行召唤并与她交谈。",
+		-- TODO: tw = "",
+	},
+});
+local SUMMON_VOIDFIRE_WITH_THE_PROVIDED_WHISTLE_THEN_TALK_DESCRIPTION = createLocalizationString({
+	readable = "Summon Voidfire with the provided whistle then talk to him in the following locations:...",
+	constant = "SUMMON_VOIDFIRE_WITH_THE_PROVIDED_WHISTLE_THEN_TALK_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Summon Voidfire with the provided whistle then talk to him in the following locations:\nNear the Ruins of Thaurissan in the Burning Steppes (61.4, 28.7)\nNear the Scar of the Worldbreaker in the Badlands (33.1, 53.0)\nNear the Twilight Breach north of Victor's Point in the Twilight Highlands (38.3, 49.1)\nIn the Quel'Dormir Gardens by the Ruins of Vash'jir in the Shimmering Expanse (38.8, 66.9)",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "用提供的哨子召唤虚空之火，然后在以下位置与他交谈：\n在燃烧平原的索瑞森废墟附近 (61.4, 28.7)\n在荒芜之地的世界击碎者伤痕附近 (33.1, 53.0)\n在暮光高地维克托之角以北的暮光裂隙附近 (38.3, 49.1)\n在烁光海床瓦丝琪尔废墟旁的奎尔多米尔花园 (38.8, 66.9)",
+		-- TODO: tw = "",
+	},
+});
+local INTERACT_WITH_FOUR_FEATHERS_HIDDEN_AROUND_SPIRES_OF_DESCRIPTION = createLocalizationString({
+	readable = "Interact with four feathers hidden around Spires of Arak, Shattrath, Nagrand and Frostf...",
+	constant = "INTERACT_WITH_FOUR_FEATHERS_HIDDEN_AROUND_SPIRES_OF_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Interact with four feathers hidden around Spires of Arak, Shattrath, Nagrand and Frostfire Ridge in Draenor.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "与隐藏在德拉诺阿兰卡峰林、沙塔斯、纳格兰和霜火岭的四根羽毛互动。",
+		-- TODO: tw = "",
+	},
+});
+local ON_THE_ALIGNMENT_CONTROLS_DEVICE_ATOP_THE_WINDSWEPT_DESCRIPTION = createLocalizationString({
+	readable = "On the alignment controls device atop the Windswept Terrace spire in Spires of Arak dir...",
+	constant = "ON_THE_ALIGNMENT_CONTROLS_DEVICE_ATOP_THE_WINDSWEPT_DESCRIPTION",
+	export = true,
+	text = {
+		en = "On the alignment controls device atop the Windswept Terrace spire in Spires of Arak directly south of Veil Terokk.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在阿兰卡峰林迎风台地尖塔顶部的校准控制装置上，位于泰罗克之幕正南方。",
+		-- TODO: tw = "",
+	},
+});
+local ON_A_ROCK_IN_SHATTRATH_OVERLOOK_ON_THE_DESCRIPTION = createLocalizationString({
+	readable = "On a rock in Shattrath Overlook on the north-west side of Shattrath (Talador).",
+	constant = "ON_A_ROCK_IN_SHATTRATH_OVERLOOK_ON_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "On a rock in Shattrath Overlook on the north-west side of Shattrath (Talador).",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在塔拉多沙塔斯西北侧的沙塔斯眺望台的一块岩石上。",
+		-- TODO: tw = "",
+	},
+});
+local ATOP_A_SEASIDE_MOUNTAIN_IN_THE_ELEMENTAL_PLATEAU_DESCRIPTION = createLocalizationString({
+	readable = "Atop a seaside mountain in the Elemental Plateau in Nagrand (Draenor).",
+	constant = "ATOP_A_SEASIDE_MOUNTAIN_IN_THE_ELEMENTAL_PLATEAU_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Atop a seaside mountain in the Elemental Plateau in Nagrand (Draenor).",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在纳格兰（德拉诺）元素高地的一座临海山顶上。",
+		-- TODO: tw = "",
+	},
+});
+local ON_A_RIDGE_SLIGHTLY_NORTH_OF_THE_HORDE_DESCRIPTION = createLocalizationString({
+	readable = "On a ridge slightly north of the Horde shipyard in Frostfire Ridge.",
+	constant = "ON_A_RIDGE_SLIGHTLY_NORTH_OF_THE_HORDE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "On a ridge slightly north of the Horde shipyard in Frostfire Ridge.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在霜火岭部落船坞略偏北的一道山脊上。",
+		-- TODO: tw = "",
+	},
+});
+local INTERACT_WITH_THE_JUMPING_SPIDER_IN_THE_BAMBOO_DESCRIPTION = createLocalizationString({
+	readable = "Interact with the Jumping Spider in the Bamboo Wilds in Jade Forest and the Summit Kid...",
+	constant = "INTERACT_WITH_THE_JUMPING_SPIDER_IN_THE_BAMBOO_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Interact with the Jumping Spider in the Bamboo Wilds in Jade Forest and the Summit Kid atop Neverest Pinnacl in Kun'Lai Summit.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "与翡翠林竹林野地的跳蛛以及昆莱山不息峰顶的高山小羊互动。",
+		-- TODO: tw = "",
+	},
+});
+local IN_THE_BAMBOO_WILDS_NORTHEAST_OF_PEARLFIN_VILLAGE_DESCRIPTION = createLocalizationString({
+	readable = "In the Bamboo Wilds, northeast of Pearlfin Village in the Jade Forest.",
+	constant = "IN_THE_BAMBOO_WILDS_NORTHEAST_OF_PEARLFIN_VILLAGE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "In the Bamboo Wilds, northeast of Pearlfin Village in the Jade Forest.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在翡翠林珠鳍村东北侧的竹林野地。",
+		-- TODO: tw = "",
+	},
+});
+local ATOP_NEVEREST_PINNACLE_IN_KUNLAI_SUMMIT_DESCRIPTION = createLocalizationString({
+	readable = "Atop Neverest Pinnacle in Kun'Lai Summit.",
+	constant = "ATOP_NEVEREST_PINNACLE_IN_KUNLAI_SUMMIT_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Atop Neverest Pinnacle in Kun'Lai Summit.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在昆莱山不息峰顶。",
+		-- TODO: tw = "",
+	},
+});
+local OPEN_THE_LOST_FOUND_BOX_NEST_TO_ALYX_DESCRIPTION = createLocalizationString({
+	readable = "Open the Lost & Found box nest to Alyx then return the items to visitors around the ann...",
+	constant = "OPEN_THE_LOST_FOUND_BOX_NEST_TO_ALYX_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Open the Lost & Found box nest to Alyx then return the items to visitors around the anniversary grounds.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "打开阿莉克斯旁边的失物招领箱，然后把物品归还给周年庆场地周围的访客。",
+		-- TODO: tw = "",
+	},
+});
+local RETURN_THIS_TO_OGLETHORPE_OBNOTICUS_WHO_PATHS_AROUND_DESCRIPTION = createLocalizationString({
+	readable = "Return this to Oglethorpe Obnoticus who paths around the grounds but frequently stops b...",
+	constant = "RETURN_THIS_TO_OGLETHORPE_OBNOTICUS_WHO_PATHS_AROUND_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Return this to Oglethorpe Obnoticus who paths around the grounds but frequently stops by Moira Thaurissan and the Dark Iron mole machine.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "将此物品还给奥格索普·奥布诺提斯，他在场地周围巡逻，但经常停在莫伊拉·索瑞森和黑铁鼹鼠机旁。",
+		-- TODO: tw = "",
+	},
+});
+local COLLECT_THE_MASK_OF_THE_TRICKSTER_AND_THE_DESCRIPTION = createLocalizationString({
+	readable = "Collect the Mask of the Trickster and the Play Script from on and behind the stage, and...",
+	constant = "COLLECT_THE_MASK_OF_THE_TRICKSTER_AND_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Collect the Mask of the Trickster and the Play Script from on and behind the stage, and the Prop Sword and Conductor's Baton from near the venue entrance.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "从舞台上和舞台后方收集欺诈者面具和剧本，并从会场入口附近收集道具剑和指挥棒。",
+		-- TODO: tw = "",
+	},
+});
+local BEHIND_A_WOODEN_WALL_ONSTAGE_NEAR_THE_BACK_DESCRIPTION = createLocalizationString({
+	readable = "Behind a wooden wall onstage near the back.",
+	constant = "BEHIND_A_WOODEN_WALL_ONSTAGE_NEAR_THE_BACK_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Behind a wooden wall onstage near the back.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在舞台后部附近的木墙后面。",
+		-- TODO: tw = "",
+	},
+});
+local ON_A_TABLE_TO_THE_RIGHT_IN_THE_DESCRIPTION = createLocalizationString({
+	readable = "On a table to the right in the back of the stage's balcony area.",
+	constant = "ON_A_TABLE_TO_THE_RIGHT_IN_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "On a table to the right in the back of the stage's balcony area.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在舞台阳台区域后部右侧的一张桌子上。",
+		-- TODO: tw = "",
+	},
+});
+local UNDER_THE_WINTER_QUEENS_THRONE_PLATFORM_DESCRIPTION = createLocalizationString({
+	readable = "Under the Winter Queen's throne platform.",
+	constant = "UNDER_THE_WINTER_QUEENS_THRONE_PLATFORM_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Under the Winter Queen's throne platform.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在寒冬女王的王座平台下方。",
+		-- TODO: tw = "",
+	},
+});
+local NEXT_TO_SOME_DRUMS_TO_THE_RIGHT_OF_DESCRIPTION = createLocalizationString({
+	readable = "Next to some drums to the right of the south venue entrance.",
+	constant = "NEXT_TO_SOME_DRUMS_TO_THE_RIGHT_OF_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Next to some drums to the right of the south venue entrance.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在会场南入口右侧的一些鼓旁边。",
+		-- TODO: tw = "",
+	},
+});
+local GO_TO_ZULDAZAR_IN_ZANDALAR_AT_YOU_WILL_DESCRIPTION = createLocalizationString({
+	readable = "Go to Zuldazar in Zandalar. At 54.3, 54.5 you will find Nikto. Buy Clam Digger and head...",
+	constant = "GO_TO_ZULDAZAR_IN_ZANDALAR_AT_YOU_WILL_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Go to Zuldazar in Zandalar. At 54.3, 54.5 you will find Nikto. Buy Clam Digger and head upwards to 54.2, 54.2. Interact with Gerald and give him the drink.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "前往赞达拉的祖达萨。在 54.3, 54.5 处你会找到尼克托。购买赶海人，然后往上走到 54.2, 54.2。与吉拉德互动并把饮料交给他。",
+		-- TODO: tw = "",
+	},
+});
+local INTERACT_WITH_WHILE_DEAD_TO_BOUNCE_UP_THE_DESCRIPTION = createLocalizationString({
+	readable = "Interact with while dead to bounce up the mountain towards the crate and make it appear.",
+	constant = "INTERACT_WITH_WHILE_DEAD_TO_BOUNCE_UP_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Interact with while dead to bounce up the mountain towards the crate and make it appear.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在死亡状态下与其互动，一路弹跳上山靠近箱子，使其显现。",
+		-- TODO: tw = "",
+	},
+});
+local ONLY_VISIBLE_WHILE_DEAD_DESCRIPTION = createLocalizationString({
+	readable = "Only visible while dead.",
+	constant = "ONLY_VISIBLE_WHILE_DEAD_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Only visible while dead.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "仅在死亡状态下可见。",
+		-- TODO: tw = "",
+	},
+});
+local ENTER_THE_UNDERWATER_TUNNEL_AT_IN_THE_THOUSAND_DESCRIPTION = createLocalizationString({
+	readable = "Enter the underwater tunnel at 66.3, 86.2 in the Thousand Needles, find the receipt beh...",
+	constant = "ENTER_THE_UNDERWATER_TUNNEL_AT_IN_THE_THOUSAND_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Enter the underwater tunnel at 66.3, 86.2 in the Thousand Needles, find the receipt behind some pipes inside.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在千针石林的 66.3, 86.2 处进入水下隧道，在里面的几根管道后面找到收据。",
+		-- TODO: tw = "",
+	},
+});
+local ENTER_THE_KARAZHAN_CRYPT_AT_IN_DEADWIND_PASS_DESCRIPTION = createLocalizationString({
+	readable = "Enter the Karazhan Crypt at 39.83, 73.11 in Deadwind Pass. Follow the spiraling corrido...",
+	constant = "ENTER_THE_KARAZHAN_CRYPT_AT_IN_DEADWIND_PASS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Enter the Karazhan Crypt at 39.83, 73.11 in Deadwind Pass. Follow the spiraling corridor down until you find the pool of Upside Down Sinners. Cross the pool and the crate will be in the back left of the next room.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在逆风小径的 39.83, 73.11 处进入卡拉赞墓穴。沿着螺旋走廊向下走，直到找到颠倒罪人之池。穿过水池，箱子就在下一个房间的左后方。",
+		-- TODO: tw = "",
+	},
+});
+local OUTSIDE_A_WORG_DEN_NEAR_GJALERBRON_IN_HOWLING_DESCRIPTION = createLocalizationString({
+	readable = "Outside a worg den near Gjalerbron in Howling Fjord.",
+	constant = "OUTSIDE_A_WORG_DEN_NEAR_GJALERBRON_IN_HOWLING_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Outside a worg den near Gjalerbron in Howling Fjord.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在嚎风峡湾吉亚勒布隆附近的一个座狼巢穴外。",
+		-- TODO: tw = "",
+	},
+});
+local BEHIND_A_BED_ON_THE_SECOND_FLOOR_OF_DESCRIPTION = createLocalizationString({
+	readable = "Behind a bed on the second floor of an underwater gnomish building off the south-easter...",
+	constant = "BEHIND_A_BED_ON_THE_SECOND_FLOOR_OF_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Behind a bed on the second floor of an underwater gnomish building off the south-eastern coast of Tanaris.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在塔纳利斯东南海岸外一座水下侏儒建筑的二楼，床的后面。",
+		-- TODO: tw = "",
+	},
+});
+local ON_THE_GROUND_BY_THE_BEAR_TRAMPOLINE_IN_DESCRIPTION = createLocalizationString({
+	readable = "On the ground by the bear trampoline in the north-western corner of Mount Hyjal.",
+	constant = "ON_THE_GROUND_BY_THE_BEAR_TRAMPOLINE_IN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "On the ground by the bear trampoline in the north-western corner of Mount Hyjal.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在海加尔山西北角的熊蹦床旁的地面上。",
+		-- TODO: tw = "",
+	},
+});
+local FOUND_AT_THE_TOP_OF_THUNDER_PEAK_BEHIND_DESCRIPTION = createLocalizationString({
+	readable = "Found at the top of Thunder Peak behind Lord Magmathar in Ashenvale. The buff will be l...",
+	constant = "FOUND_AT_THE_TOP_OF_THUNDER_PEAK_BEHIND_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Found at the top of Thunder Peak behind Lord Magmathar in Ashenvale. The buff will be lost if you encounter any load screens or try to leave Kalimdor.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在灰谷马格玛萨领主身后的雷霆峰顶找到。如果你遇到任何加载画面或试图离开卡利姆多，增益效果将会消失。",
+		-- TODO: tw = "",
+	},
+});
+local IN_A_CORNER_WITHIN_ELDRETH_ROW_BY_THE_DESCRIPTION = createLocalizationString({
+	readable = "In a corner within Eldreth Row by the exterior of Dire Maul. Visible only with a buff,...",
+	constant = "IN_A_CORNER_WITHIN_ELDRETH_ROW_BY_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "In a corner within Eldreth Row by the exterior of Dire Maul.\nVisible only with a buff, obtained from the Potion of Truth.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在厄运之槌外墙旁的埃德雷斯街的一个角落里。\n仅在拥有从真相药水中获得的增益效果时可见。",
+		-- TODO: tw = "",
+	},
+});
+local INSIDE_OSHUGUNS_CENTRAL_CHAMBER_IN_NAGRAND_OUTLAND_DESCRIPTION = createLocalizationString({
+	readable = "Inside Oshu'gun's central chamber in Nagrand (Outland).",
+	constant = "INSIDE_OSHUGUNS_CENTRAL_CHAMBER_IN_NAGRAND_OUTLAND_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Inside Oshu'gun's central chamber in Nagrand (Outland).",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在纳格兰（外域）沃舒古的中央大厅内。",
+		-- TODO: tw = "",
+	},
+});
+local BEHIND_ANDRESTRASZS_CAVE_IN_HIS_CAVE_IN_SILITHUS_DESCRIPTION = createLocalizationString({
+	readable = "Behind Andrestrasz's cave in his cave in Silithus, use Perky Pug or other dog battle pe...",
+	constant = "BEHIND_ANDRESTRASZS_CAVE_IN_HIS_CAVE_IN_SILITHUS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Behind Andrestrasz's cave in his cave in Silithus, use Perky Pug or other dog battle pets at the coordinates to dig up the bones.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在希利苏斯的安德雷斯特拉兹洞穴内后方，在坐标处使用溜溜或其他犬类战斗宠物挖出骨头。",
+		-- TODO: tw = "",
+	},
+});
+local USE_THE_BONES_AT_THE_UNMARKED_GRAVE_TO_DESCRIPTION = createLocalizationString({
+	readable = "Use the bones at the Unmarked Grave to receive the crate.",
+	constant = "USE_THE_BONES_AT_THE_UNMARKED_GRAVE_TO_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Use the bones at the Unmarked Grave to receive the crate.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在无名坟墓处使用骨头以获得箱子。",
+		-- TODO: tw = "",
+	},
+});
+local ATOP_THE_SEAT_OF_THE_PRIMUS_IN_MALDRAXXUS_DESCRIPTION = createLocalizationString({
+	readable = "Atop the Seat of the Primus in Maldraxxus, in the back to the right of the portal.",
+	constant = "ATOP_THE_SEAT_OF_THE_PRIMUS_IN_MALDRAXXUS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Atop the Seat of the Primus in Maldraxxus, in the back to the right of the portal.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在玛卓克萨斯兵主之座顶部，传送门右侧的后方。",
+		-- TODO: tw = "",
+	},
+});
+local TO_ENGAGE_ARCHAVON_SIMPLY_HAVE_FIVE_PLAYERS_STEPPING_DESCRIPTION = createLocalizationString({
+	readable = "To engage Archavon, simply have five players stepping on the five runes around his dome...",
+	constant = "TO_ENGAGE_ARCHAVON_SIMPLY_HAVE_FIVE_PLAYERS_STEPPING_DESCRIPTION",
+	export = true,
+	text = {
+		en = "To engage Archavon, simply have five players stepping on the five runes around his dome.\n\nIgnore the valkyrs above the runes, they will despawn immediately when all runes are stepped on!",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "要与阿卡冯交战，只需让五名玩家踩住他圆顶周围的五个符文。\n\n无视符文上方的瓦格里，一旦所有符文都被踩住，它们会立即消失！",
+		-- TODO: tw = "",
+	},
+});
+local RETURN_TO_MANKRIK_DESCRIPTION = createLocalizationString({
+	readable = "Return this to Mankrik, found by Bartender Bob's stall to the right of the Story Time s...",
+	constant = "RETURN_TO_MANKRIK_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Return this to Mankrik, found by Bartender Bob's stall to the right of the Story Time stage.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "将此物品交还给曼科里克，他位于故事时间舞台右侧的调酒师鲍勃摊位旁。",
+		-- TODO: tw = "",
+	},
+});
+local RETURN_TO_JOHN_J_KEESHAN_DESCRIPTION = createLocalizationString({
+	readable = "Return this to John J. Keeshan, found south-east of the Mount Mania stage next to Ariok.",
+	constant = "RETURN_TO_JOHN_J_KEESHAN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Return this to John J. Keeshan, found south-east of the Mount Mania stage next to Ariok.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "将此物品交还给约翰·J·基沙恩，他位于坐骑狂欢舞台东南侧、阿里奥克旁边。",
+		-- TODO: tw = "",
+	},
+});
+local RETURN_TO_MARIN_NOGGENFOGGER_DESCRIPTION = createLocalizationString({
+	readable = "Return this to Marin Noggenfogger, who paths around the grounds.",
+	constant = "RETURN_TO_MARIN_NOGGENFOGGER_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Return this to Marin Noggenfogger, who paths around the grounds.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "将此物品交还给马林·诺格弗格，他会在场地周围巡逻。",
+		-- TODO: tw = "",
+	},
+});
+local RETURN_TO_FARMER_YOON_DESCRIPTION = createLocalizationString({
+	readable = "Return this to Farmer Yoon, found south of the Mount Mania stage.",
+	constant = "RETURN_TO_FARMER_YOON_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Return this to Farmer Yoon, found south of the Mount Mania stage.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "将此物品交还给农夫老愚，他位于坐骑狂欢舞台南侧。",
+		-- TODO: tw = "",
+	},
+});
+
 -----------------------------------------------------
 --     W O R L D   E V E N T S   M O D U L E       --
 -----------------------------------------------------
 
--- #if AFTER 3.0.2
 local WOW_ANNIVERSARY_ROOT = createHeader({
 	readable = "WoW's Anniversary",
 	icon = 133783,
@@ -1588,7 +3392,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.WOW_ANNIVERSARY, n(WOW_ANNIVERSARY_ROOT, 
 							lvl = 10,
 						}),
 						q(57730, {	-- Zinfizzlex's Portable Shredder Unit (A)
-							description = "Questgiver is west of Korrak (over the bridge) and you have to escort him to your base. After bringing him to safety he offers the quest.",
+							description = QUESTGIVER_IS_WEST_OF_KORRAK_OVER_THE_BRIDGE_DESCRIPTION,
 							qg = 13377,	-- Master Engineer Zinfizzlex
 							races = ALLIANCE_ONLY,
 							repeatable = true,
@@ -1596,7 +3400,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.WOW_ANNIVERSARY, n(WOW_ANNIVERSARY_ROOT, 
 							groups = { i(17410) },	-- Zinfizzlex's Portable Shredder Unit
 						}),
 						q(57731, {	-- Zinfizzlex's Portable Shredder Unit (H)
-							description = "Questgiver is west of Korrak (over the bridge) and you have to escort him to your base. After bringing him to safety he offers the quest.",
+							description = QUESTGIVER_IS_WEST_OF_KORRAK_OVER_THE_BRIDGE_DESCRIPTION,
 							qg = 13377,	-- Master Engineer Zinfizzlex
 							races = HORDE_ONLY,
 							repeatable = true,
@@ -2454,7 +4258,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.WOW_ANNIVERSARY, n(WOW_ANNIVERSARY_ROOT, 
 						hqt(84743, {	-- Stay awhile and listen: Moira Thaurissan <Queen of the Dark Iron>
 							name = "Stay awhile and listen: Moira Thaurissan",
 							-- #IF BEFORE 11.2.5
-							description = "Dialogue becomes available after completing 'Disturbance Detected: Blackrock Depths' (82817).",
+							description = DIALOGUE_BECOMES_AVAILABLE_AFTER_COMPLETING_DISTURBANCE_DETECTED_DESCRIPTION,
 							sourceQuests = { 82817 },	-- Disturbance Detected: Blackrock Depths (Completed)
 							-- #ENDIF
 							provider = { "n", 229494 },	-- Moira Thaurissan <Queen of the Dark Iron>
@@ -2632,21 +4436,21 @@ root(ROOTS.Holidays, applyevent(EVENTS.WOW_ANNIVERSARY, n(WOW_ANNIVERSARY_ROOT, 
 					Difficulty(DIFFICULTY.RAID.LFR).AddGroups({
 						CommonBossDrops({
 							i(231510, {	-- Timewarped Relic Coffer Key
-								description = "You can only loot 120 keys per difficulty per character for the entire event.",
+								description = YOU_CAN_ONLY_LOOT_KEYS_PER_DIFFICULTY_PER_DESCRIPTION,
 							}),
 						}),
 					}),
 					Difficulty(DIFFICULTY.RAID.NORMAL, {timeline = {REMOVED_11_0_7}}).AddGroups({
 						CommonBossDrops({
 							i(232365, {	-- Timewarped Relic Coffer Key
-								description = "You can only loot 120 keys per difficulty per character for the entire event.",
+								description = YOU_CAN_ONLY_LOOT_KEYS_PER_DIFFICULTY_PER_DESCRIPTION,
 							}),
 						}),
 					}),
 					Difficulty(DIFFICULTY.RAID.HEROIC, {timeline = {REMOVED_11_0_7}}).AddGroups({
 						CommonBossDrops({
 							i(232366, {	-- Timewarped Relic Coffer Key
-								description = "You can only loot 120 keys per difficulty per character for the entire event.",
+								description = YOU_CAN_ONLY_LOOT_KEYS_PER_DIFFICULTY_PER_DESCRIPTION,
 							}),
 						}),
 					}),
@@ -2667,7 +4471,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.WOW_ANNIVERSARY, n(WOW_ANNIVERSARY_ROOT, 
 				}),
 			})),
 			n(GUEST_RELATIONS, {
-				description = "***Using Debug Mode is recommended.***\n",
+				description = [[~L.USING_DEBUG_MODE_IS_RECOMMENDED_DESCRIPTION]],
 				groups = {
 					n(ACHIEVEMENTS, {
 						ach(40870, {	-- Azeroth's Greatest Detective
@@ -2726,7 +4530,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.WOW_ANNIVERSARY, n(WOW_ANNIVERSARY_ROOT, 
 							groups = { i(208092) },	-- Torch of Pyrreth
 						}),
 						q(84363, {	-- Tweasure Hunt
-							description = "Activate Torch of Pyrreth at each of the Dig Sites.",
+							description = ACTIVATE_TORCH_OF_PYRRETH_AT_EACH_OF_THE_DESCRIPTION,
 							sourceQuest = 84393,	-- Da Stick of Revealing
 							qg = 229062,	-- Maru <Junior Secret Sleuf>
 							coord = { 37.2, 78.9, TANARIS },
@@ -2761,15 +4565,15 @@ root(ROOTS.Holidays, applyevent(EVENTS.WOW_ANNIVERSARY, n(WOW_ANNIVERSARY_ROOT, 
 								i(228617),	-- Benatauk's Clue Book (QI!)
 								i(228618, {	-- Benatauk's Crystal Ocular Lenses (QI!)
 									coord = { 64.2, 50.0, TANARIS },
-									description = "Go to Isaandrae <Skyway Balloonist>. Maru will find and give you [Benatauk's Crystal Ocular Lenses].",
+									description = GO_TO_ISAANDRAE_SKYWAY_BALLOONIST_MARU_WILL_FIND_DESCRIPTION,
 								}),
 								i(228619, {	-- Benatauk's Thought Calculating Apparatus (QI!)
 									coord = { 63.6, 48.5, TANARIS },
-									description = "Go behind the Fashion Show platform. Maru will find and give you [Benatauk's Thought Calculating Apparatus].",
+									description = GO_BEHIND_THE_FASHION_SHOW_PLATFORM_MARU_WILL_DESCRIPTION,
 								}),
 								i(228620, {	-- Benatauk's Downy Helmet Liner (QI!)
 									coord = { 61.4, 49.9, TANARIS },
-									description = "Go near Taivan. Maru will find and give you [Benatauk's Downy Helmet Liner].",
+									description = GO_NEAR_TAIVAN_MARU_WILL_FIND_AND_GIVE_DESCRIPTION,
 								}),
 								i(206696),	-- Tricked-Out Thinking Cap
 							},
@@ -2784,7 +4588,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.WOW_ANNIVERSARY, n(WOW_ANNIVERSARY_ROOT, 
 					n(VENDORS, {
 						-- TODO: Review if these vendors are available outside anniversary
 						n(226766, {	-- Benatauk <Unco Benny>
-							description = "You need to get up to the quest 'A Whiff of Help' in the chain and accept it in order to buy the items.",
+							description = YOU_NEED_TO_GET_UP_TO_THE_QUEST_DESCRIPTION,
 							sourceQuest = 84868,	-- A Whiff of Help (Quest Accepted)
 							coord = { 63.3, 52.4, TANARIS },
 							timeline = { "removed 11.0.7.58238" },
@@ -2798,7 +4602,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.WOW_ANNIVERSARY, n(WOW_ANNIVERSARY_ROOT, 
 							},
 						}),
 						n(230310, {	-- Pointless Treasure Salesman
-							description = "Inside the Booty Bay goblin statue behind chests in the back.",
+							description = INSIDE_THE_BOOTY_BAY_GOBLIN_STATUE_BEHIND_CHESTS_DESCRIPTION,
 							coord = { 33.6, 63.5, THE_CAPE_OF_STRANGLETHORN },
 							groups = {
 								i(228996, {	-- Relic of Crystal Connections
@@ -2810,7 +4614,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.WOW_ANNIVERSARY, n(WOW_ANNIVERSARY_ROOT, 
 							},
 						}),
 						n(91079, {	-- Vashti the Wandering Merchant <General Goods>
-							description = "Can be found pathing up and down the road between Felblaze Ingress and The Ruined Sanctum in Azsuna, Broken Isles.",
+							description = CAN_BE_FOUND_PATHING_UP_AND_DOWN_THE_DESCRIPTION,
 							coords = {
 								-- North stop
 								{ 66.0, 22.2, AZSUNA },
@@ -2855,7 +4659,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.WOW_ANNIVERSARY, n(WOW_ANNIVERSARY_ROOT, 
 							coord = { 63.0, 50.2, TANARIS },
 						}),
 						q(84237, {	-- The "Great" Detective
-							description = "1. Talk to the members of Team Solid in following order until the quest shows 48% progress.\n- Ellanoir\n- Duryllin\n- Juddson Rakes\n- Ellanoir\n2. Use your Torch of Pyrreth at Wavestrider Beach to reveal Herrkrop's body.\n3. Talk to all nearby NPCs.\n4. Talk to Athelton Jones to complete the quest requirements.",
+							description = TALK_TO_THE_MEMBERS_OF_TEAM_SOLID_IN_DESCRIPTION,
 							sourceQuest = 84236,	-- The Great Detective
 							provider = { "n", 226796 },	-- Athelton Jones
 							coord = { 63.9, 51.7, TANARIS },
@@ -2874,7 +4678,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.WOW_ANNIVERSARY, n(WOW_ANNIVERSARY_ROOT, 
 							},
 						}),
 						q(84278, {	-- Tracking Quest
-							description = "Use the Goblin Transport at 68.0, 40.8 to travel to Borean Tundra, then find Rexxar.",
+							description = USE_THE_GOBLIN_TRANSPORT_AT_TO_TRAVEL_TO_DESCRIPTION,
 							sourceQuest = 84237,	-- The 'Great' Detective
 							qgs = {
 								226683,	-- Alyx <Volunteer Assistant Guest Relations Manager>
@@ -2889,7 +4693,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.WOW_ANNIVERSARY, n(WOW_ANNIVERSARY_ROOT, 
 							},
 						}),
 						q(84296, {	-- The Trail's Gone Cold
-							description = "1. Locate 3 diary pages around the marked shed and then go to Sholazar Basin.\n2. Interact with the Mounted Spyglass atop the Glimmering Pillar and then head to Icecrown.\n3. Summon Rexxar with your Spirit's Whistle and tell him about a shapeshifter.",
+							description = LOCATE_DIARY_PAGES_AROUND_THE_MARKED_SHED_AND_DESCRIPTION,
 							sourceQuest = 84278,	-- Tracking Quest
 							qg = 226952,	-- Rexxar
 							coord = { 77.3, 46.2, BOREAN_TUNDRA },
@@ -2901,7 +4705,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.WOW_ANNIVERSARY, n(WOW_ANNIVERSARY_ROOT, 
 									groups = { i(227665) },	-- Torn Diary, Page 4 (QI!)
 								}),
 								o(457161, {	-- Torn Note
-									description = "Use Torch of Pyrreth to reveal the page.",
+									description = USE_TORCH_OF_PYRRETH_TO_REVEAL_THE_PAGE_DESCRIPTION,
 									provider = { "i", 208092 },	-- Torch of Pyrreth
 									coord = { 85.9, 33.9, BOREAN_TUNDRA },
 									groups = { i(227672) },	-- Torn Diary, Page 7 (QI!)
@@ -2923,7 +4727,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.WOW_ANNIVERSARY, n(WOW_ANNIVERSARY_ROOT, 
 							coord = { 63.0, 50.2, TANARIS },
 						}),
 						q(84336, {	-- Spot The Difference
-							description = "Speak to Hemet, Leeroy, and Addie to suss out the detectives' stories, then accuse one. Chase the intruder east of Bootlegger Outpost and kill him.",
+							description = SPEAK_TO_HEMET_LEEROY_AND_ADDIE_TO_SUSS_DESCRIPTION,
 							sourceQuest = 84334,	-- Warn the Detective
 							qgs = {
 								226796,	-- Athelton Jones
@@ -2951,7 +4755,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.WOW_ANNIVERSARY, n(WOW_ANNIVERSARY_ROOT, 
 						},
 						{	-- Operation Toy Rescue
 								allianceQuestData = q(84588, {	-- Operation Toy Rescue [A]
-								description = "Talk to Yennu in Iskaara, find a note in Dragonscale Basecamp, and find their ball near Maruukai then return. Pet Kenshi in Boralus, find the Ball of Yarn in the park, and talk to Kenshi again.",
+								description = TALK_TO_YENNU_IN_ISKAARA_FIND_A_NOTE_DESCRIPTION,
 								sourceQuest = 84563,	-- Toy Trouble [A]
 								groups = {
 									i(229990),	-- My Journal: Operation Toy Rescue (QI!)
@@ -2964,14 +4768,14 @@ root(ROOTS.Holidays, applyevent(EVENTS.WOW_ANNIVERSARY, n(WOW_ANNIVERSARY_ROOT, 
 										},
 									}),
 									o(467060, {	-- Ball of Yarn
-										description = "Near a fence and tree in Boralus Park.",
+										description = NEAR_A_FENCE_AND_TREE_IN_BORALUS_PARK_DESCRIPTION,
 										coord = { 42.1, 75.1, BORALUS },
 										groups = { i(229164)	},	-- Ball of Yarn (QI!)
 									}),
 								},
 							}),
 								hordeQuestData = q(85025, {	-- Operation Toy Rescue [H]
-								description = "Talk to Yennu in Iskaara, find a note in Dragonscale Basecamp, and find their ball near Maruukai then return. Pet Nuts in Dazar'Alor, follow the fur sheddings to a Plush Toy, and give it to him.",
+								description = TALK_TO_YENNU_IN_ISKAARA_FIND_A_NOTE_D6D27_DESCRIPTION,
 								sourceQuest = 85024,	-- Toy Trouble [H]
 								qi = 229991,	-- My Journal: Operation Toy Rescue (QI!)
 								groups = {
@@ -2987,12 +4791,12 @@ root(ROOTS.Holidays, applyevent(EVENTS.WOW_ANNIVERSARY, n(WOW_ANNIVERSARY_ROOT, 
 							groups = {
 								n(229847, { coord = { 13.4, 48.9, THE_AZURE_SPAN } }),	-- Yennu
 								o(465234, {	-- Missing Page from Yennu's Snackbook
-									description = "Inside a cart in Dragonscale Basecamp.",
+									description = INSIDE_A_CART_IN_DRAGONSCALE_BASECAMP_DESCRIPTION,
 									coord = { 47.0, 83.5, THE_WAKING_SHORES },
 									groups = { i(228791) },	-- Missing Page from Yennu's Snackbook (QI!)
 								}),
 								o(465277, {	-- Mound of Dirt
-									description = "By a river by the eastern side of Maruukai.",
+									description = BY_A_RIVER_BY_THE_EASTERN_SIDE_OF_DESCRIPTION,
 									coord = { 62.0, 37.5, OHNAHRAN_PLAINS },
 									groups = { i(228795) },	-- Yennu's Toy Ball (QI!)
 								}),
@@ -3014,7 +4818,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.WOW_ANNIVERSARY, n(WOW_ANNIVERSARY_ROOT, 
 						},
 						{	-- The Toy Thief
 							allianceQuestData = q(84756, {	-- The Toy Thief [A]
-								description = "Talk to Maru, suspect a dog, then visit Urban Planner Volrath in Boralus.\nCollect a chew toy from the mountaintop behind Maruukai in the Ohn'ahran plains.\nPlace the Chew Toy in a Toy Box  in Teerakai and follow the Bakar Pup to collect Maru's toy from a nearby cave.",
+								description = TALK_TO_MARU_SUSPECT_A_DOG_THEN_VISIT_DESCRIPTION,
 								sourceQuest = 84755,	-- The Final Toy [A]
 									qi = 229992,	-- My Journal: Operation Toy Rescue (QI!)
 									groups = {
@@ -3025,7 +4829,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.WOW_ANNIVERSARY, n(WOW_ANNIVERSARY_ROOT, 
 									},
 							}),
 							hordeQuestData = q(85043, {	-- The Toy Thief [H]
-								description = "Talk to Maru, suspect a dog, then visit Matan in Dazar'alor.\nCollect a chew toy from the mountaintop behind Maruukai in the Ohn'ahran plains.\nPlace the Chew Toy in a Toy Box  in Teerakai and follow the Bakar Pup to collect Maru's toy from a nearby cave.",
+								description = TALK_TO_MARU_SUSPECT_A_DOG_THEN_VISIT_7C8A4_DESCRIPTION,
 								sourceQuest = 85042,	-- The Final Toy [H]
 									qi = 229997,	-- My Journal: Operation Toy Rescue (QI!)
 									groups = {
@@ -3039,16 +4843,16 @@ root(ROOTS.Holidays, applyevent(EVENTS.WOW_ANNIVERSARY, n(WOW_ANNIVERSARY_ROOT, 
 							coord = { 63.2, 52.4, TANARIS },
 							groups = {
 								o(467293, {	-- Chew Toy
-									description = "Atop the high mountain peak behind Maruukai.",
+									description = ATOP_THE_HIGH_MOUNTAIN_PEAK_BEHIND_MARUUKAI_DESCRIPTION,
 									coord = { 57.9, 31.7, OHNAHRAN_PLAINS },
 									groups = { i(229350) },	-- Chew Toy (QI!)
 								}),
 								o(467305, {	-- Toy Box
-									description = "Place the Chew Toy inside the Toy Box and then hide in the nearby bush.\nAfter Bakar Pup takes the toy, follow him to the cave.",
+									description = PLACE_THE_CHEW_TOY_INSIDE_THE_TOY_BOX_DESCRIPTION,
 									coord = { 39.6, 58.3, OHNAHRAN_PLAINS },
 								}),
 								o(467329, {	-- Maru's Toy
-									description = "Inside a cave near Teerakai",
+									description = INSIDE_A_CAVE_NEAR_TEERAKAI_DESCRIPTION,
 									coord = { 38.8, 56.0, OHNAHRAN_PLAINS },
 									groups = { i(229358)	},	-- Miniature Tuskarr Boat (QI!)
 								}),
@@ -3068,7 +4872,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.WOW_ANNIVERSARY, n(WOW_ANNIVERSARY_ROOT, 
 							coord = { 63.0, 50.2, TANARIS },
 						}),
 						q(85060, {	-- Pirate Foods and Superstitions
-							description = "Talk to Kelsey Yance in the Old Port Authority building or Mrs. Gant in a room on the lowest level of Booty Bay. Collect the Boonful Banquet from a barrel in the same room as Mrs. Gant then show it to Scowling Rosa who paths around the wharf.",
+							description = TALK_TO_KELSEY_YANCE_IN_THE_OLD_PORT_DESCRIPTION,
 							sourceQuest = 85047,	-- A Pirate Predicament
 							qg = 231413,	-- Bonenose
 							coord = { 60.9, 44.7, TANARIS },
@@ -3077,7 +4881,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.WOW_ANNIVERSARY, n(WOW_ANNIVERSARY_ROOT, 
 								n(2664, { coord = { 42.8, 69.0, THE_CAPE_OF_STRANGLETHORN } }),	-- Kelsey Yance <Cook>
 								n(54232, { coord = { 42.7, 72.7, THE_CAPE_OF_STRANGLETHORN } }),	-- Mrs. Gant <Cooking Trainer & Supplies>
 								o(473934, {	-- Property of Cooktholomew
-									description = "On the bottom floor of a building in Booty Bay by some bunks.",
+									description = ON_THE_BOTTOM_FLOOR_OF_A_BUILDING_IN_DESCRIPTION,
 									coord = { 42.9, 72.9, THE_CAPE_OF_STRANGLETHORN },
 									groups = { i(229968) },	-- Boonful Banquet (QI!)
 								}),
@@ -3093,7 +4897,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.WOW_ANNIVERSARY, n(WOW_ANNIVERSARY_ROOT, 
 							isBreadcrumb = true,
 						}),
 						q(85195, {	-- Pirate Gastronomy
-							description = "Acquire the required ingredients then talk to Bottlenose in Tanaris. Visit Hrothgar's Landing to grab the last ingredient.",
+							description = ACQUIRE_THE_REQUIRED_INGREDIENTS_THEN_TALK_TO_BOTTLENOSE_DESCRIPTION,
 							sourceQuest = 85208,	-- A Pirate Missive
 							qg = 105637,	-- Scowling Rosa <Texts and Specialty Goods>
 							qis = {
@@ -3131,7 +4935,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.WOW_ANNIVERSARY, n(WOW_ANNIVERSARY_ROOT, 
 								}),
 								n(231413, { coord = { 60.9, 44.7, TANARIS } }),	-- Bottlenose
 								o(469985, {	-- Ice Block
-									description = "In the mountains of Hrothgar's Landing in Icecrown, contains the secret ingredient fish and must be visited for quest completion, even if you grab the fish elsewhere.",
+									description = IN_THE_MOUNTAINS_OF_HROTHGARS_LANDING_IN_ICECROWN_DESCRIPTION,
 									coord = { 55.4, 10.7, 170 },	-- Hrothgar's Landing
 								}),
 							},
@@ -3148,7 +4952,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.WOW_ANNIVERSARY, n(WOW_ANNIVERSARY_ROOT, 
 							coord = { 63.0, 50.2, TANARIS },
 						}),
 						q(85476, {	-- Buried Tweasure
-							description = "Find clues in the Ruins of Uldum, by a rock to the east of Dunemaul Compound, to the left of Zul'Farakk's entrance, then talk to Yennu in the Gadgetzan inn.",
+							description = FIND_CLUES_IN_THE_RUINS_OF_ULDUM_BY_DESCRIPTION,
 							sourceQuest = 85475,	-- Secret in the Sands
 							qg = 226684,	-- Maru <Junior Secret Sleuf>
 							coord = { 63.2, 52.4, TANARIS },
@@ -3159,20 +4963,20 @@ root(ROOTS.Holidays, applyevent(EVENTS.WOW_ANNIVERSARY, n(WOW_ANNIVERSARY_ROOT, 
 							},
 							groups = {
 								o(476815, {	-- Ancient Treasure Note
-									description = "In the back right of the Ruins of Uldum in the Valley of the Watchers.",
+									description = IN_THE_BACK_RIGHT_OF_THE_RUINS_OF_DESCRIPTION,
 									coord = { 37.6, 84.1, TANARIS },
 								}),
 								o(477605, {	-- Ancient Treasure Note
-									description = "By a rock to the south-east of Dunemaul Compound's adjacent mountain.",
+									description = BY_A_ROCK_TO_THE_SOUTH_EAST_OF_DESCRIPTION,
 									coord = { 47.5, 56.5, TANARIS },
 								}),
 								o(477609, {	-- Ancient Treasure Note
-									description = "Around the wall to the left of Zul'Farakk's entrance. Use your Torch of Pyrreth.",
+									description = AROUND_THE_WALL_TO_THE_LEFT_OF_ZULFARAKKS_DESCRIPTION,
 									provider = { "i", 208092 },	-- Torch of Pyrreth
 									coord = { 38.8, 22.1, TANARIS },
 								}),
 								n(232863, {	-- Yennu
-									description = "Inside Gadgetzan's Inn.",
+									description = INSIDE_GADGETZANS_INN_DESCRIPTION,
 									coord = { 52.7, 26.9, TANARIS },
 								}),
 							},
@@ -3186,30 +4990,30 @@ root(ROOTS.Holidays, applyevent(EVENTS.WOW_ANNIVERSARY, n(WOW_ANNIVERSARY_ROOT, 
 							coord = { 63.0, 50.2, TANARIS },
 						}),
 						q(85503, {	-- A Surprising Investigation
-							description = "Speak to the time-displaced visitors, toss letters to eventgoers, speak to Bonenose at the north camp again, then head a bit northeast up the beach to celebrate with Alyx.",
+							description = SPEAK_TO_THE_TIME_DISPLACED_VISITORS_TOSS_LETTERS_DESCRIPTION,
 							sourceQuest = 85502,	-- Festive Reflections
 							qg = 226796,	-- Athelton Jones
 							coord = { 61.0, 50.7, TANARIS },
 							qi = 231905,	-- Letters (QI!)
 							groups = {
 								n(233000, {	-- Big Kinook
-									description = "By the mole machine.",
+									description = BY_THE_MOLE_MACHINE_DESCRIPTION,
 									coord = { 63.0, 49.9, TANARIS },
 								}),
 								n(233008, {	-- Jepetto Joybuzz
-									description = "By the Story Time seating.",
+									description = BY_THE_STORY_TIME_SEATING_DESCRIPTION,
 									coord = { 63.8, 51.8, TANARIS },
 								}),
 								n(233002, {	-- Lorewalker Cho
-									description = "By the ice rink.",
+									description = BY_THE_ICE_RINK_DESCRIPTION,
 									coord = { 61.6, 51.0, TANARIS },
 								}),
 								n(233006, {	-- Maru <Junior Secret Sleuf>
-									description = "By the pet kennels.",
+									description = BY_THE_PET_KENNELS_DESCRIPTION,
 									coord = { 61.9, 49.9, TANARIS },
 								}),
 								n(233007, {	-- Reshad
-									description = "On the fashion frenzy stage.",
+									description = ON_THE_FASHION_FRENZY_STAGE_DESCRIPTION,
 									coord = { 63.0, 49.2, TANARIS },
 								}),
 								n(231413, { coord = { 60.9, 44.7, TANARIS } }),	-- Bottlenose
@@ -3222,7 +5026,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.WOW_ANNIVERSARY, n(WOW_ANNIVERSARY_ROOT, 
 						}),
 						-- The Case of Misfortune
 						o(467403, {	-- Darkmoon Fortune Card
-							description = "Behind the crate next to Alyx. After looting this, talk with her, she will tell you to Speak to Alphonse.\n\nYou need to obtain 1 card, it does not matter which one, in order to see gossip options and start the quest.\nThis one is just an example as it is located near Alyx, the main quest giver of the event.",
+							description = BEHIND_THE_CRATE_NEXT_TO_ALYX_AFTER_LOOTING_DESCRIPTION,
 							sourceQuest = 83831,	-- Guest Relations Intro HQT
 							coords = {
 								{ 63.0, 50.2, TANARIS },
@@ -3235,7 +5039,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.WOW_ANNIVERSARY, n(WOW_ANNIVERSARY_ROOT, 
 							groups = { i(229219) },	-- Six of Frost
 						}),
 						q(84882, {	-- Deck Dismay
-							description = "Speak to Alphonse after having looted the Six of Frost to unlock this quest. Use the Idol of Ohn'ahra to find more cards scattered around the grounds.",
+							description = SPEAK_TO_ALPHONSE_AFTER_HAVING_LOOTED_THE_SIX_DESCRIPTION,
 							providers = {
 								{ "n", 230838 },	-- Alphonse Constant <Apprentice Cartomancer>
 								-- Need this here so you can link the source item / object to this quest without using debug mode
@@ -3244,47 +5048,47 @@ root(ROOTS.Holidays, applyevent(EVENTS.WOW_ANNIVERSARY, n(WOW_ANNIVERSARY_ROOT, 
 							coord = { 63.9, 52.4, TANARIS },
 							groups = {
 								o(467083, {	-- Darkmoon Fortune Card
-									description = "Under a bench near the Story Time stage.",
+									description = UNDER_A_BENCH_NEAR_THE_STORY_TIME_STAGE_DESCRIPTION,
 									coord = { 63.97, 51.51, TANARIS },
 									groups = { i(229207) },	-- Two of Fire (QI!)
 								}),
 								o(467336, {	-- Darkmoon Fortune Card
-									description = "By two barrels near the Story Time seating.",
+									description = BY_TWO_BARRELS_NEAR_THE_STORY_TIME_SEATING_DESCRIPTION,
 									coord = { 63.77, 51.91, TANARIS },
 									groups = { i(229210) },	-- Five of Fire (QI!)
 								}),
 								o(467337, {	-- Darkmoon Fortune Card
-									description = "To the right of Leeroy's food stall.",
+									description = TO_THE_RIGHT_OF_LEEROYS_FOOD_STALL_DESCRIPTION,
 									coord = { 63.27, 52.26, TANARIS },
 									groups = { i(229211) },	-- Six of Fire (QI!)
 								}),
 								o(467339, {	-- Darkmoon Fortune Card
-									description = "Behind Brivelthwerp near the ice rink.",
+									description = BEHIND_BRIVELTHWERP_NEAR_THE_ICE_RINK_DESCRIPTION,
 									coord = { 61.91, 51.61, TANARIS },
 									groups = { i(229213) },	-- Eight of Fire (QI!)
 								}),
 								o(467351, {	-- Darkmoon Fortune Card
-									description = "Between two caravan carts by the front of the grounds.",
+									description = BETWEEN_TWO_CARAVAN_CARTS_BY_THE_FRONT_OF_DESCRIPTION,
 									coord = { 61.19, 50.88, TANARIS },
 									groups = { i(229225) },	-- Four of Earth (QI!)
 								}),
 								o(467334, {	-- Darkmoon Fortune Card
-									description = "By the outhose near the photo-op portals.",
+									description = BY_THE_OUTHOSE_NEAR_THE_PHOTO_OP_PORTALS_DESCRIPTION,
 									coord = { 62.14, 49.34, TANARIS },
 									groups = { i(229208) },	-- Three of Fire (QI!)
 								}),
 								o(467338, {	-- Darkmoon Fortune Card
-									description = "Near the black market walls under the Fashion Frenzy stage.",
+									description = NEAR_THE_BLACK_MARKET_WALLS_UNDER_THE_FASHION_DESCRIPTION,
 									coord = { 63.41, 48.98, TANARIS },
 									groups = { i(229212) },	-- Seven of Fire (QI!)
 								}),
 								o(467342, {	-- Darkmoon Fortune Card
-									description = "On one of the steps leading down to the Story Time area.",
+									description = ON_ONE_OF_THE_STEPS_LEADING_DOWN_TO_DESCRIPTION,
 									coord = { 63.58, 51.00, TANARIS },
 									groups = { i(229216) },	-- Three of Frost (QI!)
 								}),
 								o(467075, {	-- Darkmoon Fortune Card
-									description = "On the Fashion Frenzy stage to the left.",
+									description = ON_THE_FASHION_FRENZY_STAGE_TO_THE_LEFT_DESCRIPTION,
 									coord = { 63.18, 49.35, TANARIS },
 									groups = { i(229199) },	-- Two of Air (QI!)
 								}),
@@ -3310,48 +5114,48 @@ root(ROOTS.Holidays, applyevent(EVENTS.WOW_ANNIVERSARY, n(WOW_ANNIVERSARY_ROOT, 
 								i(226362),	-- Torn Note (Black Market)
 								i(226364),	-- Torn Note (Fiona Caravan)
 								o(456039, {	-- Crumpled Letter
-									description = "Next to the boxes behind Leeroy's tent.",
+									description = NEXT_TO_THE_BOXES_BEHIND_LEEROYS_TENT_DESCRIPTION,
 									coord = { 63.4, 52.4, TANARIS },
 									questID = 83837,
 									groups = { i(226365) },	-- Crumpled Letter
 								}),
 								o(456032, {	-- Ruffled Paper
-									description = "Right by Farmer Yoon, near the Mount Mania.",
+									description = RIGHT_BY_FARMER_YOON_NEAR_THE_MOUNT_MANIA_DESCRIPTION,
 									coord = { 63.2, 52.0, TANARIS },
 									questID = 83833,
 									groups = { i(226361) },	-- Next Week's Mount Competition Listing
 								}),
 								o(456041, {	-- Folded Paper
-									description = "Next to the outhouse behind the Fashion Show platform.",
+									description = NEXT_TO_THE_OUTHOUSE_BEHIND_THE_FASHION_SHOW_DESCRIPTION,
 									coord = { 63.6, 47.8, TANARIS },
 									qi = 226236,	-- Green Hills of Stranglethorn - Page 21 (QI!)
 								}),
 								i(226232, {	-- Green Hills of Stranglethorn - Page 6 (QI!)
-									description = "Drops from any of the Anniversary World Bosses.",
+									description = DROPS_FROM_ANY_OF_THE_ANNIVERSARY_WORLD_BOSSES_DESCRIPTION,
 								}),
 								i(226233, {	-- Green Hills of Stranglethorn - Page 11 (QI!)
-									description = "Drops from any of the Anniversary World Bosses.",
+									description = DROPS_FROM_ANY_OF_THE_ANNIVERSARY_WORLD_BOSSES_DESCRIPTION,
 								}),
 								o(456036, {	-- Loose Paper
-									description = "In a Dog Bowl, in front of the Doghouse.",
+									description = IN_A_DOG_BOWL_IN_FRONT_OF_THE_DESCRIPTION,
 									coord = { 61.9, 49.8, TANARIS },
 									groups = { i(226234) },	-- Green Hills of Stranglethorn - Page 16 (QI!)
 								}),
 								i(226237, {	-- Green Hills of Stranglethorn - Page 25 (QI!)
-									description = "Drops from Sand Devils In the Timeless Tunnel.",
+									description = DROPS_FROM_SAND_DEVILS_IN_THE_TIMELESS_TUNNEL_DESCRIPTION,
 									crs = { 227795 },	-- Sand Devil
 								}),
 								i(226238, {	-- Green Hills of Stranglethorn - Page 27 (QI!)
-									description = "Drops from Sand Devils In the Timeless Tunnel.",
+									description = DROPS_FROM_SAND_DEVILS_IN_THE_TIMELESS_TUNNEL_DESCRIPTION,
 									crs = { 227795 },	-- Sand Devil
 								}),
 								o(456038, {	-- Wet Paper
-									description = "Behind the Story Time Stage, next to the Hearthstone Table.",
+									description = BEHIND_THE_STORY_TIME_STAGE_NEXT_TO_THE_DESCRIPTION,
 									coord = { 64.5, 51.8, TANARIS },
 									groups = { i(226235) },	-- Green Hills of Stranglethorn - Page 18 (QI!)
 								}),
 								n(227816, {	-- Cravitz Lorent <Shady Book Dealer>
-									description = "Below the Fashion Frenzy platform.",
+									description = BELOW_THE_FASHION_FRENZY_PLATFORM_DESCRIPTION,
 									coord = { 63.6, 48.8, TANARIS },
 									groups = {
 										i(226242, {	-- Green Hills of Stranglethorn (QI!)
@@ -3365,7 +5169,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.WOW_ANNIVERSARY, n(WOW_ANNIVERSARY_ROOT, 
 												{ "i", 226238, 1 },	-- 1x Green Hills of Stranglethorn - Page 27
 												{ "i", 226241, 1 },	-- 1x Shredded Green Hills of Stranglethorn
 											},
-											description = "Ultimately, if you could not be bothered to search for the scattered pages,\nyou can buy this item from a vendor... |CFFFF0000Cheater...|r",
+											description = ULTIMATELY_IF_YOU_COULD_NOT_BE_BOTHERED_TO_DESCRIPTION,
 										}),
 									},
 								}),
@@ -3384,7 +5188,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.WOW_ANNIVERSARY, n(WOW_ANNIVERSARY_ROOT, 
 							coord = { 63.0, 50.2, TANARIS },
 						}),
 						q(84595, {	-- The Case of the Fur-Getting Wikket
-							description = "Talk to Riko, Shademaster Kiryn, then Sully. Visit Gizmo's grave in the Jade Forest, then chase him down to return to Riko. Wait 5 minutes for Riko to send you mail.",
+							description = TALK_TO_RIKO_SHADEMASTER_KIRYN_THEN_SULLY_VISIT_DESCRIPTION,
 							sourceQuest = 84583,	-- A Hozen On My Back
 							provider = { "n", 229749 },	-- Riko
 							coord = { 61.9, 50.5, TANARIS },
@@ -3401,7 +5205,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.WOW_ANNIVERSARY, n(WOW_ANNIVERSARY_ROOT, 
 						}),
 						-- The Case of an Old Soul
 						q(84435, {	-- Nola's Last Wish
-							description = "Speak to Lashk by the story time stage, locate Nola's Last Wish south of Tortaka Refuge in Vol'Dun, then used it to summon and speak to Scrollsage Nola's spirit at the underwater Tortollan wedding west of Atal'Dazar.",
+							description = SPEAK_TO_LASHK_BY_THE_STORY_TIME_STAGE_DESCRIPTION,
 							sourceQuest = 83831,	-- Guest Relations Intro HQT
 							qgs = {
 								226683,	-- Alyx <Volunteer Assistant Guest Relations Manager>
@@ -3413,16 +5217,16 @@ root(ROOTS.Holidays, applyevent(EVENTS.WOW_ANNIVERSARY, n(WOW_ANNIVERSARY_ROOT, 
 							qi = 228302,	-- My Journal: Nola's Last Wish (QI!)
 							groups = {
 								n(229102, {	-- Lashk
-									description = "Near the story time stage.",
+									description = NEAR_THE_STORY_TIME_STAGE_DESCRIPTION,
 									coord = { 63.9, 53.5, TANARIS },
 								}),
 								o(463104, {	-- Nola's Last Wish
-									description = "In a pile of scrolls south of Tortaka Refuge in Vol'Dun.",
+									description = IN_A_PILE_OF_SCROLLS_SOUTH_OF_TORTAKA_DESCRIPTION,
 									coord = { 64.0, 26.0, VOLDUN },
 									groups = { i(228223)	},	-- Nola's Last Wish (QI!)
 								}),
 								n(229103, {	-- Scrollsage Nola
-									description = "Use Nola's Last Wish to summon and speak to at the underwater Tortollan wedding west of Atal'Dazar.",
+									description = USE_NOLAS_LAST_WISH_TO_SUMMON_AND_SPEAK_DESCRIPTION,
 									coord = { 24.4, 44.4, ZULDAZAR },
 								}),
 							},
@@ -3439,7 +5243,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.WOW_ANNIVERSARY, n(WOW_ANNIVERSARY_ROOT, 
 							coord = { 63.0, 50.2, TANARIS },
 						}),
 						q(84933, {	-- From Ashes to Wisdom
-							description = "Summon Voidfire with the provided whistle then talk to him in the following locations:\nNear the Ruins of Thaurissan in the Burning Steppes (61.4, 28.7)\nNear the Scar of the Worldbreaker in the Badlands (33.1, 53.0)\nNear the Twilight Breach north of Victor's Point in the Twilight Highlands (38.3, 49.1)\nIn the Quel'Dormir Gardens by the Ruins of Vash'jir in the Shimmering Expanse (38.8, 66.9)",
+							description = SUMMON_VOIDFIRE_WITH_THE_PROVIDED_WHISTLE_THEN_TALK_DESCRIPTION,
 							sourceQuest = 84932,	-- A Legacy of Destruction
 							qg = 231029,	-- Voidfire
 							coords = {
@@ -3463,29 +5267,29 @@ root(ROOTS.Holidays, applyevent(EVENTS.WOW_ANNIVERSARY, n(WOW_ANNIVERSARY_ROOT, 
 							coord = { 63.0, 50.2, TANARIS },
 						}),
 						q(84924, {	-- A Bird's Tail
-							description = "Interact with four feathers hidden around Spires of Arak, Shattrath, Nagrand and Frostfire Ridge in Draenor.",
+							description = INTERACT_WITH_FOUR_FEATHERS_HIDDEN_AROUND_SPIRES_OF_DESCRIPTION,
 							sourceQuest = 84923,	-- A Bird's Tale
 							qg = 228273,	-- Reshad
 							coord = { 64.2, 51.3, TANARIS },
 							qi = 229958,	-- Decorated Feather (QI!)
 							groups = {
 								o(469568, {	-- Burnt Feather
-									description = "On the alignment controls device atop the Windswept Terrace spire in Spires of Arak directly south of Veil Terokk.",
+									description = ON_THE_ALIGNMENT_CONTROLS_DEVICE_ATOP_THE_WINDSWEPT_DESCRIPTION,
 									coord = { 45.8, 53.6, SPIRES_OF_ARAK },
 									groups = { i(229408) },	-- Burnt Feather (QI!)
 								}),
 								o(469569, {	-- Plucked Feather
-									description = "On a rock in Shattrath Overlook on the north-west side of Shattrath (Talador).",
+									description = ON_A_ROCK_IN_SHATTRATH_OVERLOOK_ON_THE_DESCRIPTION,
 									coord = { 29.6, 29.6, TALADOR },
 									groups = { i(229409) },	-- Plucked Feather (QI!)
 								}),
 								o(469573, {	-- Frozen Feather
-									description = "Atop a seaside mountain in the Elemental Plateau in Nagrand (Draenor).",
+									description = ATOP_A_SEASIDE_MOUNTAIN_IN_THE_ELEMENTAL_PLATEAU_DESCRIPTION,
 									coord = { 83.8, 19.4, DRAENOR_NAGRAND },
 									groups = { i(229410) },	-- Frozen Feather (QI!)
 								}),
 								o(469574, {	-- Normal Feather
-									description = "On a ridge slightly north of the Horde shipyard in Frostfire Ridge.",
+									description = ON_A_RIDGE_SLIGHTLY_NORTH_OF_THE_HORDE_DESCRIPTION,
 									coord = { 42.1, 67.5, FROSTFIRE_RIDGE },
 									groups = { i(229411) },	-- Normal Feather (QI!)
 								}),
@@ -3503,25 +5307,25 @@ root(ROOTS.Holidays, applyevent(EVENTS.WOW_ANNIVERSARY, n(WOW_ANNIVERSARY_ROOT, 
 							coord = { 63.0, 50.2, TANARIS },
 						}),
 						q(84469, {	-- Battle Pet Bingo
-							description = "Interact with the Jumping Spider in the Bamboo Wilds in Jade Forest and the Summit Kid atop Neverest Pinnacl in Kun'Lai Summit.",
+							description = INTERACT_WITH_THE_JUMPING_SPIDER_IN_THE_BAMBOO_DESCRIPTION,
 							sourceQuest = 84506,	-- Pet Pursuit
 							qg = 228276,	-- Jepetto Joybuzz
 							coord = { 62.2, 49.7, TANARIS },
 							qi = 228328,	-- Bingo Card (QI!)
 							groups = {
 								o(464213, {	-- Jumping Spider
-									description = "In the Bamboo Wilds, northeast of Pearlfin Village in the Jade Forest.",
+									description = IN_THE_BAMBOO_WILDS_NORTHEAST_OF_PEARLFIN_VILLAGE_DESCRIPTION,
 									coord = { 64.0, 80.8, THE_JADE_FOREST },
 								}),
 								o(464218, {	-- Summit Kid
-									description = "Atop Neverest Pinnacle in Kun'Lai Summit.",
+									description = ATOP_NEVEREST_PINNACLE_IN_KUNLAI_SUMMIT_DESCRIPTION,
 									coord = { 44.4, 52.5, KUN_LAI_SUMMIT },
 								}),
 							},
 						}),
 						-- The Case of Missing Mementos
 						q(85477, {	-- Lost and... Found?
-							description = "Open the Lost & Found box nest to Alyx then return the items to visitors around the anniversary grounds.",
+							description = OPEN_THE_LOST_FOUND_BOX_NEST_TO_ALYX_DESCRIPTION,
 							sourceQuest = 83831,	-- Guest Relations Intro HQT
 							qgs = {
 								226683,	-- Alyx <Volunteer Assistant Guest Relations Manager>
@@ -3534,13 +5338,13 @@ root(ROOTS.Holidays, applyevent(EVENTS.WOW_ANNIVERSARY, n(WOW_ANNIVERSARY_ROOT, 
 								o(477139, {	-- Lost & Found
 									coord = { 63.0, 50.2, TANARIS },
 									groups = {
-										i(231761, { description = "Return this to Mankrik, found by Bartender Bob's stall to the right of the Story Time stage." }),	-- Crude Ivory Locket (QI!)
-										i(231764, { description = "Return this to John J. Keeshan, found south-east of the Mount Mania stage next to Ariok." }),	-- Jade Amulet (QI!)
-										i(231763, { description = "Return this to Marin Noggenfogger, who paths around the grounds." }),	-- Potion Bottle (QI!)
+										i(231761, { description = RETURN_TO_MANKRIK_DESCRIPTION }),	-- Crude Ivory Locket (QI!)
+										i(231764, { description = RETURN_TO_JOHN_J_KEESHAN_DESCRIPTION }),	-- Jade Amulet (QI!)
+										i(231763, { description = RETURN_TO_MARIN_NOGGENFOGGER_DESCRIPTION }),	-- Potion Bottle (QI!)
 										i(231762, {	-- Tiny Mechanical Mouse (QI!)
-											description = "Return this to Oglethorpe Obnoticus who paths around the grounds but frequently stops by Moira Thaurissan and the Dark Iron mole machine.",
+											description = RETURN_THIS_TO_OGLETHORPE_OBNOTICUS_WHO_PATHS_AROUND_DESCRIPTION,
 										}),
-										i(231765, { description = "Return this to Farmer Yoon, found south of the Mount Mania stage." }),	-- Well-Worn Almanac (QI!)
+										i(231765, { description = RETURN_TO_FARMER_YOON_DESCRIPTION }),	-- Well-Worn Almanac (QI!)
 									},
 								}),
 								n(228249, {	-- Mankrik
@@ -3577,29 +5381,29 @@ root(ROOTS.Holidays, applyevent(EVENTS.WOW_ANNIVERSARY, n(WOW_ANNIVERSARY_ROOT, 
 							coord = { 63.0, 50.2, TANARIS },
 						}),
 						q(84912, {	-- The Show Must Go On
-							description = "Collect the Mask of the Trickster and the Play Script from on and behind the stage, and the Prop Sword and Conductor's Baton from near the venue entrance.",
+							description = COLLECT_THE_MASK_OF_THE_TRICKSTER_AND_THE_DESCRIPTION,
 							sourceQuest = 84985,	-- Not Ready on Set
 							qg = 171743,	-- Dapperdew
 							coord = { 41.5, 44.8, ARDENWEALD },
 							groups = {
 								i(229387),	-- Trickster's Riddles (QI!)
 								o(469334, {	-- Mask of the Trickster
-									description = "Behind a wooden wall onstage near the back.",
+									description = BEHIND_A_WOODEN_WALL_ONSTAGE_NEAR_THE_BACK_DESCRIPTION,
 									coord = { 41.3, 43.8, ARDENWEALD },
 									groups = { i(229385) },	-- Mask of the Trickster (QI!)
 								}),
 								o(469327, {	-- Play Script
-									description = "On a table to the right in the back of the stage's balcony area.",
+									description = ON_A_TABLE_TO_THE_RIGHT_IN_THE_DESCRIPTION,
 									coord = { 41.3, 42.8, ARDENWEALD },
 									groups = { i(229383) },	-- Play Script (QI!)
 								}),
 								o(469332, {	-- Prop Sword
-									description = "Under the Winter Queen's throne platform.",
+									description = UNDER_THE_WINTER_QUEENS_THRONE_PLATFORM_DESCRIPTION,
 									coord = { 42.3, 46.8, ARDENWEALD },
 									groups = { i(229384) },	-- Prop Sword (QI!)
 								}),
 								o(469335, {	-- Conductor's Baton
-									description = "Next to some drums to the right of the south venue entrance.",
+									description = NEXT_TO_SOME_DRUMS_TO_THE_RIGHT_OF_DESCRIPTION,
 									coord = { 43.3, 46.4, ARDENWEALD },
 									groups = { i(229386) },	-- Conductor's Baton (QI!)
 								}),
@@ -3630,7 +5434,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.WOW_ANNIVERSARY, n(WOW_ANNIVERSARY_ROOT, 
 								groups = { i(225996) },	-- Clam Digger
 							}),
 							o(455761, {	-- Gerald
-								description = "Go to Zuldazar in Zandalar. At 54.3, 54.5 you will find Nikto. Buy Clam Digger and head upwards to 54.2, 54.2. Interact with Gerald and give him the drink.",
+								description = GO_TO_ZULDAZAR_IN_ZANDALAR_AT_YOU_WILL_DESCRIPTION,
 								provider = { "i", 225996 },	-- Clam Digger
 								coord = { 54.2, 54.2, ZULDAZAR },
 								groups = {
@@ -3647,11 +5451,11 @@ root(ROOTS.Holidays, applyevent(EVENTS.WOW_ANNIVERSARY, n(WOW_ANNIVERSARY_ROOT, 
 						}),
 						header(HEADERS.Quest, 85574, {
 							n(233545, {	-- Curious Haze
-								description = "Interact with while dead to bounce up the mountain towards the crate and make it appear.",
+								description = INTERACT_WITH_WHILE_DEAD_TO_BOUNCE_UP_THE_DESCRIPTION,
 								coord = { 21.1, 57.2, NAGRAND },
 							}),
 							n(233090, {	-- Hazy Celebration Crate
-								description = "Only visible while dead.",
+								description = ONLY_VISIBLE_WHILE_DEAD_DESCRIPTION,
 								coords = {
 									{ 54.0, 58.1, DESOLACE },
 									{ 21.0, 60.0, NAGRAND },
@@ -3665,7 +5469,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.WOW_ANNIVERSARY, n(WOW_ANNIVERSARY_ROOT, 
 						header(HEADERS.Quest, 84624, {
 							i(228766),	-- Sandy Ransom Note
 							o(465161, {	-- Water-Resistant Receipt of Sale
-								description = "Enter the underwater tunnel at 66.3, 86.2 in the Thousand Needles, find the receipt behind some pipes inside.",
+								description = ENTER_THE_UNDERWATER_TUNNEL_AT_IN_THE_THOUSAND_DESCRIPTION,
 								coord = { 64.9, 84.4, THOUSAND_NEEDLES },
 								groups = { i(228768) },	-- Water-Resistant Receipt
 							}),
@@ -3676,7 +5480,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.WOW_ANNIVERSARY, n(WOW_ANNIVERSARY_ROOT, 
 						header(HEADERS.Quest, 84470, {
 							i(228321),	-- Dirt-Caked Ransom Note
 							o(463653, {	-- Dirt-Caked Celebration Crate
-								description = "Enter the Karazhan Crypt at 39.83, 73.11 in Deadwind Pass. Follow the spiraling corridor down until you find the pool of Upside Down Sinners. Cross the pool and the crate will be in the back left of the next room.",
+								description = ENTER_THE_KARAZHAN_CRYPT_AT_IN_DEADWIND_PASS_DESCRIPTION,
 								coord = { 22.4, 83.7, DEADWIND_PASS },
 								groups = { i(228322) },	-- Dirt-Caked Celebration Crate (QS!)
 							}),
@@ -3686,7 +5490,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.WOW_ANNIVERSARY, n(WOW_ANNIVERSARY_ROOT, 
 						}),
 						header(HEADERS.Quest, 83931, {
 							o(456061, {	-- Battered Celebration Crate
-								description = "Outside a worg den near Gjalerbron in Howling Fjord.",
+								description = OUTSIDE_A_WORG_DEN_NEAR_GJALERBRON_IN_HOWLING_DESCRIPTION,
 								coord = { 29.4, 6.4, HOWLING_FJORD },
 								groups = { i(226375) },	-- Battered Celebration Crate (QS!)
 							}),
@@ -3697,7 +5501,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.WOW_ANNIVERSARY, n(WOW_ANNIVERSARY_ROOT, 
 						header(HEADERS.Quest, 84426, {
 							i(228300),	-- Sun-Baked Ransom Note
 							o(462417, {	-- Waterlogged Celebration Crate
-								description = "Behind a bed on the second floor of an underwater gnomish building off the south-eastern coast of Tanaris.",
+								description = BEHIND_A_BED_ON_THE_SECOND_FLOOR_OF_DESCRIPTION,
 								coord = { 69.2, 68.6, TANARIS },
 								groups = { i(228212) },	-- Waterlogged Celebration Crate (QS!)
 							}),
@@ -3708,7 +5512,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.WOW_ANNIVERSARY, n(WOW_ANNIVERSARY_ROOT, 
 						header(HEADERS.Quest, 84767, {
 							i(228977),	-- Burnt Ransom Note
 							o(466438, {	-- Charred Celebration Crate
-								description = "On the ground by the bear trampoline in the north-western corner of Mount Hyjal.",
+								description = ON_THE_GROUND_BY_THE_BEAR_TRAMPOLINE_IN_DESCRIPTION,
 								coord = { 13.6, 33.5, MOUNT_HYJAL },
 								groups = { i(228976) },	-- Charred Celebration Crate (QS!)
 							}),
@@ -3719,11 +5523,11 @@ root(ROOTS.Holidays, applyevent(EVENTS.WOW_ANNIVERSARY, n(WOW_ANNIVERSARY_ROOT, 
 						header(HEADERS.Quest, 85523, {
 							i(231888),	-- Mildewed Ransom Note
 							o(505260, {	-- Potion of Truth
-								description = "Found at the top of Thunder Peak behind Lord Magmathar in Ashenvale. The buff will be lost if you encounter any load screens or try to leave Kalimdor.",
+								description = FOUND_AT_THE_TOP_OF_THUNDER_PEAK_BEHIND_DESCRIPTION,
 								coord = { 47.9, 38.3, ASHENVALE },
 							}),
 							o(478090, {	-- Mildewed Celebration Crate
-								description = "In a corner within Eldreth Row by the exterior of Dire Maul.\nVisible only with a buff, obtained from the Potion of Truth.",
+								description = IN_A_CORNER_WITHIN_ELDRETH_ROW_BY_THE_DESCRIPTION,
 								provider = { "o", 505260 },	-- Potion of Truth
 								coord = { 60.4, 35.4, FERALAS },
 								groups = { i(231886) },	-- Mildewed Celebration Crate (QS!)
@@ -3735,7 +5539,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.WOW_ANNIVERSARY, n(WOW_ANNIVERSARY_ROOT, 
 						header(HEADERS.Quest, 84773, {
 							i(228985),	-- Shiny Ransom Note
 							o(466512, {	-- Crystallized Celebration Crate
-								description = "Inside Oshu'gun's central chamber in Nagrand (Outland).",
+								description = INSIDE_OSHUGUNS_CENTRAL_CHAMBER_IN_NAGRAND_OUTLAND_DESCRIPTION,
 								coord = { 35.3, 74.7, NAGRAND },
 								groups = { i(228983) },	-- Crystallized Celebration Crate (QS!)
 							}),
@@ -3746,7 +5550,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.WOW_ANNIVERSARY, n(WOW_ANNIVERSARY_ROOT, 
 						header(HEADERS.Quest, 84625, {
 							i(228769),	-- Surprisingly Pristine Ransom Note
 							o(465183, {	-- Mysterious Bones
-								description = "Behind Andrestrasz's cave in his cave in Silithus, use Perky Pug or other dog battle pets at the coordinates to dig up the bones.",
+								description = BEHIND_ANDRESTRASZS_CAVE_IN_HIS_CAVE_IN_SILITHUS_DESCRIPTION,
 								provider = { "n", 37865 },	-- Perky Pug
 								coords = {
 									{ 42.1, 93.4, AHNQIRAJ_THE_FALLEN_KINGDOM },	-- Cave Entrance
@@ -3755,7 +5559,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.WOW_ANNIVERSARY, n(WOW_ANNIVERSARY_ROOT, 
 								groups = { i(228772) },	-- Mysterious Bones
 							}),
 							o(465186, {	-- Unmarked Grave
-								description = "Use the bones at the Unmarked Grave to receive the crate.",
+								description = USE_THE_BONES_AT_THE_UNMARKED_GRAVE_TO_DESCRIPTION,
 								coord = { 37.3, 47.7, STORMHEIM },
 								cost = { { "i", 228772, 1 } },	-- Mysterious Bones
 								groups = { i(228770) },	-- Surprisingly Pristine Celebration Crate (QS!)
@@ -3767,7 +5571,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.WOW_ANNIVERSARY, n(WOW_ANNIVERSARY_ROOT, 
 						header(HEADERS.Quest, 84909, {
 							i(229369),	-- Ghostly Ransom Note
 							o(467489, {	-- Ghostly Celebration Crate
-								description = "Atop the Seat of the Primus in Maldraxxus, in the back to the right of the portal.",
+								description = ATOP_THE_SEAT_OF_THE_PRIMUS_IN_MALDRAXXUS_DESCRIPTION,
 								coord = { 50.0, 73.8, MALDRAXXUS },
 								groups = { i(229367) },	-- Ghostly Celebration Crate (QS!)
 							}),
@@ -4155,7 +5959,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.WOW_ANNIVERSARY, n(WOW_ANNIVERSARY_ROOT, 
 					},
 				}),
 				n(227257, {	-- Archavon the Stone Watcher
-					description = "To engage Archavon, simply have five players stepping on the five runes around his dome.\n\nIgnore the valkyrs above the runes, they will despawn immediately when all runes are stepped on!",
+					description = TO_ENGAGE_ARCHAVON_SIMPLY_HAVE_FIVE_PLAYERS_STEPPING_DESCRIPTION,
 					isRaid = true,
 					questID = 84256,
 					isDaily = true,

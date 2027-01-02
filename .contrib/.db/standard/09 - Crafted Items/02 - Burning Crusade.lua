@@ -1,6 +1,513 @@
 ---------------------------------------------
 --    C R A F T A B L E S   M O D U L E    --
 ---------------------------------------------
+
+-- Descriptions used by this file.
+local OBTAINED_FROM_DISENCHANTING_UNCOMMON_GREEN_QUALITY_TBC_GARMENTS_DESCRIPTION = createLocalizationString({
+	readable = "Obtained from disenchanting uncommon (green) quality TBC garments, amulets, rings, shie...",
+	constant = "OBTAINED_FROM_DISENCHANTING_UNCOMMON_GREEN_QUALITY_TBC_GARMENTS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Obtained from disenchanting uncommon (green) quality TBC garments, amulets, rings, shields and off-hand frills.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "通过对燃烧的远征的绿色（优秀）品质防具、项链、戒指、盾牌和副手物品进行分解获得。",
+		-- TODO: tw = "",
+	},
+});
+local OBTAINED_FROM_DISENCHANTING_UNCOMMON_GREEN_QUALITY_TBC_GAR_013CD_DESCRIPTION = createLocalizationString({
+	readable = "Obtained from disenchanting uncommon (green) quality TBC garments, amulets, rings, shie...",
+	constant = "OBTAINED_FROM_DISENCHANTING_UNCOMMON_GREEN_QUALITY_TBC_GAR_013CD_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Obtained from disenchanting uncommon (green) quality TBC garments, amulets, rings, shields and off-hand frills within the ilvl bracket 87-120.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "通过对物品等级区间87-120内的燃烧的远征绿色（优秀）品质防具、项链、戒指、盾牌和副手物品进行分解获得。",
+		-- TODO: tw = "",
+	},
+});
+local OBTAINED_FROM_DISENCHANTING_UNCOMMON_GREEN_QUALITY_TBC_WEAPONS_DESCRIPTION = createLocalizationString({
+	readable = "Obtained from disenchanting uncommon (green) quality TBC weapons, except shields and of...",
+	constant = "OBTAINED_FROM_DISENCHANTING_UNCOMMON_GREEN_QUALITY_TBC_WEAPONS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Obtained from disenchanting uncommon (green) quality TBC weapons, except shields and off-hand frills.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "通过对燃烧的远征的绿色（优秀）品质武器进行分解获得，盾牌和副手物品除外。",
+		-- TODO: tw = "",
+	},
+});
+local OBTAINED_FROM_DISENCHANTING_UNCOMMON_GREEN_QUALITY_TBC_WEA_9610F_DESCRIPTION = createLocalizationString({
+	readable = "Obtained from disenchanting uncommon (green) quality TBC weapons within the ilvl bracke...",
+	constant = "OBTAINED_FROM_DISENCHANTING_UNCOMMON_GREEN_QUALITY_TBC_WEA_9610F_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Obtained from disenchanting uncommon (green) quality TBC weapons within the ilvl bracket 102-120, except shields and off-hand frills.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "通过对物品等级区间102-120内的燃烧的远征绿色（优秀）品质武器进行分解获得，盾牌和副手物品除外。",
+		-- TODO: tw = "",
+	},
+});
+local OBTAINED_FROM_DISENCHANTING_UNCOMMON_GREEN_QUALITY_TBC_WEA_629B6_DESCRIPTION = createLocalizationString({
+	readable = "Obtained from disenchanting uncommon (green) quality TBC weapons, except shields and of...",
+	constant = "OBTAINED_FROM_DISENCHANTING_UNCOMMON_GREEN_QUALITY_TBC_WEA_629B6_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Obtained from disenchanting uncommon (green) quality TBC weapons, except shields and off-hand frills. This gives you Greater Planar Essence which you then have to split into Lesser Planar Essence.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "通过对燃烧的远征的绿色（优秀）品质武器进行分解获得，盾牌和副手物品除外。这样得到的是强效位面精华，之后你必须将其拆分为次级位面精华。",
+		-- TODO: tw = "",
+	},
+});
+local OBTAINED_FROM_DISENCHANTING_UNCOMMON_GREEN_QUALITY_TBC_WEA_EDC87_DESCRIPTION = createLocalizationString({
+	readable = "Obtained from disenchanting uncommon (green) quality TBC weapons within the ilvl bracke...",
+	constant = "OBTAINED_FROM_DISENCHANTING_UNCOMMON_GREEN_QUALITY_TBC_WEA_EDC87_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Obtained from disenchanting uncommon (green) quality TBC weapons within the ilvl bracket 80-98, except shields and off-hand frills.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "通过对物品等级区间80-98内的燃烧的远征绿色（优秀）品质武器进行分解获得，盾牌和副手物品除外。",
+		-- TODO: tw = "",
+	},
+});
+local OBTAINED_FROM_DISENCHANTING_ALL_RARE_BLUE_QUALITY_TBC_DESCRIPTION = createLocalizationString({
+	readable = "Obtained from disenchanting all rare (blue) quality TBC gear.",
+	constant = "OBTAINED_FROM_DISENCHANTING_ALL_RARE_BLUE_QUALITY_TBC_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Obtained from disenchanting all rare (blue) quality TBC gear.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "通过分解所有燃烧的远征的蓝色（精良）品质装备获得。",
+		-- TODO: tw = "",
+	},
+});
+local OBTAINED_FROM_DISENCHANTING_ALL_RARE_BLUE_QUALITY_TBC_E7F48_DESCRIPTION = createLocalizationString({
+	readable = "Obtained from disenchanting all rare (blue) quality TBC gear within the ilvl bracket 10...",
+	constant = "OBTAINED_FROM_DISENCHANTING_ALL_RARE_BLUE_QUALITY_TBC_E7F48_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Obtained from disenchanting all rare (blue) quality TBC gear within the ilvl bracket 100-115.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "通过分解所有物品等级区间100-115内的燃烧的远征蓝色（精良）品质装备获得。",
+		-- TODO: tw = "",
+	},
+});
+local OBTAINED_FROM_DISENCHANTING_ALL_RARE_BLUE_QUALITY_TBC_418AA_DESCRIPTION = createLocalizationString({
+	readable = "Obtained from disenchanting all rare (blue) quality TBC gear. This gives you Large Pris...",
+	constant = "OBTAINED_FROM_DISENCHANTING_ALL_RARE_BLUE_QUALITY_TBC_418AA_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Obtained from disenchanting all rare (blue) quality TBC gear. This gives you Large Prismatic Shard which you then have to split into Small Prismatic Shard by crafting. Requires skill level 35 to learn from trainer.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "通过分解所有燃烧的远征的蓝色（精良）品质装备获得。这样得到的是大块棱光碎片，之后你需要通过制作将其拆分为小块棱光碎片。需要技能等级35才能向训练师学习。",
+		-- TODO: tw = "",
+	},
+});
+local OBTAINED_FROM_DISENCHANTING_ALL_RARE_BLUE_QUALITY_TBC_08D35_DESCRIPTION = createLocalizationString({
+	readable = "Obtained from disenchanting all rare (blue) quality TBC gear within the ilvl bracket 68...",
+	constant = "OBTAINED_FROM_DISENCHANTING_ALL_RARE_BLUE_QUALITY_TBC_08D35_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Obtained from disenchanting all rare (blue) quality TBC gear within the ilvl bracket 68-97.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "通过分解所有物品等级区间68-97内的燃烧的远征蓝色（精良）品质装备获得。",
+		-- TODO: tw = "",
+	},
+});
+local OBTAINED_FROM_DISENCHANTING_ALL_EPIC_PURPLE_QUALITY_TBC_DESCRIPTION = createLocalizationString({
+	readable = "Obtained from disenchanting all epic (purple) quality TBC gear.",
+	constant = "OBTAINED_FROM_DISENCHANTING_ALL_EPIC_PURPLE_QUALITY_TBC_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Obtained from disenchanting all epic (purple) quality TBC gear.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "通过分解所有燃烧的远征的紫色（史诗）品质装备获得。",
+		-- TODO: tw = "",
+	},
+});
+local OBTAINED_FROM_DISENCHANTING_ALL_EPIC_PURPLE_QUALITY_TBC_AF48F_DESCRIPTION = createLocalizationString({
+	readable = "Obtained from disenchanting all epic (purple) quality TBC gear within the ilvl bracket...",
+	constant = "OBTAINED_FROM_DISENCHANTING_ALL_EPIC_PURPLE_QUALITY_TBC_AF48F_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Obtained from disenchanting all epic (purple) quality TBC gear within the ilvl bracket 100-141.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "通过分解所有物品等级区间100-141内的燃烧的远征紫色（史诗）品质装备获得。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_CRAFT_HAVE_A_HOURS_COOLDOWN_DESCRIPTION = createLocalizationString({
+	readable = "This craft have a 48 hours cooldown.",
+	constant = "THIS_CRAFT_HAVE_A_HOURS_COOLDOWN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This craft have a 48 hours cooldown.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "此制作有48小时的冷却时间。",
+		-- TODO: tw = "",
+	},
+});
+local FISHED_UP_FROM_HIGHLAND_MIXED_SCHOOLS_YOU_HAVE_DESCRIPTION = createLocalizationString({
+	readable = "Fished up from Highland Mixed Schools. You have 3 wishes per Mr. Pinchy, each wish gran...",
+	constant = "FISHED_UP_FROM_HIGHLAND_MIXED_SCHOOLS_YOU_HAVE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Fished up from Highland Mixed Schools. You have 3 wishes per Mr. Pinchy, each wish granting one of the following effects:\n\n1) Mr. Pinchy's Blessing (Flask)\n2) Summon Furious Mr. Pinchy (Enemy)\n3) Magical Crawdad Box (Rare Pet)\n4) Mr. Pinchy's Gift (Potions)\n5) Benevolent Mr. Pinchy (Guardian)",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "从高地杂鱼群中钓得。每只钳子先生有3个愿望，每个愿望会实现以下一种效果：\n\n1) 钳子先生的祝福（合剂）\n2) 召唤愤怒的钳子先生（敌人）\n3) 魔法龙虾盒（稀有宠物）\n4) 钳子先生的礼物（药水）\n5) 仁慈的钳子先生（守护者）",
+		-- TODO: tw = "",
+	},
+});
+local CONTAINS_AN_ASSORTMENT_OF_POTIONS_DESCRIPTION = createLocalizationString({
+	readable = "Contains an assortment of potions.",
+	constant = "CONTAINS_AN_ASSORTMENT_OF_POTIONS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Contains an assortment of potions.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "包含各种药水。",
+		-- TODO: tw = "",
+	},
+});
+local CAN_UNCOMMONLY_BE_LOOTED_WHEN_GATHERING_TBC_HERBS_DESCRIPTION = createLocalizationString({
+	readable = "Can uncommonly be looted when gathering TBC herbs.",
+	constant = "CAN_UNCOMMONLY_BE_LOOTED_WHEN_GATHERING_TBC_HERBS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Can uncommonly be looted when gathering TBC herbs.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "采集燃烧的远征草药时偶尔可以拾取获得。",
+		-- TODO: tw = "",
+	},
+});
+local ALTHOUGH_IT_CAN_BE_FOUND_ALL_OVER_SHADOWMOON_DESCRIPTION = createLocalizationString({
+	readable = "Although it can be found all over Shadowmoon Valley, the more efficient farm is the lis...",
+	constant = "ALTHOUGH_IT_CAN_BE_FOUND_ALL_OVER_SHADOWMOON_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Although it can be found all over Shadowmoon Valley, the more efficient farm is the listed coordinates.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "虽然它可以在影月谷各处找到，但更有效率的刷取地点是列出的坐标。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_GEM_IS_MOST_RELIABLY_OBTAINED_FROM_PROSPECTING_6E996_DESCRIPTION = createLocalizationString({
+	readable = "This gem is most reliably obtained from prospecting ore with Jewelcrafting, Adamatite O...",
+	constant = "THIS_GEM_IS_MOST_RELIABLY_OBTAINED_FROM_PROSPECTING_6E996_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This gem is most reliably obtained from prospecting ore with Jewelcrafting, Adamatite Ores offering the better drop rate. Mining Ancient Gem Veins in the raid Battle for Mount Hyjal is also a reliable source.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "这种宝石最可靠的获取方式是通过珠宝加工勘探矿石，其中精金矿石的掉落率更高。在海加尔山之战团队副本中开采古代宝石矿脉也是一个可靠的来源。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_GEM_IS_MOST_RELIABLY_OBTAINED_FROM_PROSPECTING_5876F_DESCRIPTION = createLocalizationString({
+	readable = "This gem is most reliably obtained from prospecting ore with Jewelcrafting, Adamatite O...",
+	constant = "THIS_GEM_IS_MOST_RELIABLY_OBTAINED_FROM_PROSPECTING_5876F_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This gem is most reliably obtained from prospecting ore with Jewelcrafting, Adamatite Ores offering the better drop rate.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "这种宝石最可靠的获取方式是通过珠宝加工勘探矿石，其中精金矿石的掉落率更高。",
+		-- TODO: tw = "",
+	},
+});
+local THE_FOLLOWING_ITEMS_CAN_BE_GATHERED_BY_SKINNING_119E0_DESCRIPTION = createLocalizationString({
+	readable = "The following items can be gathered by skinning creatures on Outland. Note that Knothid...",
+	constant = "THE_FOLLOWING_ITEMS_CAN_BE_GATHERED_BY_SKINNING_119E0_DESCRIPTION",
+	export = true,
+	text = {
+		en = "The following items can be gathered by skinning creatures on Outland. Note that Knothide Leather is the most common reagent to get from skinning. All other skinned reagents have a lower than 100% drop chance from skinning the respective mobs, thus you must expect having to skin multiple creatures to obtain the reagent.\n\nThis header will often not show everything uncollected it contains, even when enabling 'Debug Mode'. The best way to track specific reagents is to do /att item:[itemID] or pop out this header.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "以下物品可以通过在外域对生物剥皮来采集。请注意，结缔皮是剥皮最常见的材料。其余所有剥皮材料从对应生物身上剥取的掉落率都低于100%，因此你必须做好剥多只生物才能获得该材料的准备。\n\n即使启用“调试模式”，此标题也常常不会显示其包含的所有未收集内容。追踪特定材料的最佳方式是输入 /att item:[itemID] 或将此标题弹出。",
+		-- TODO: tw = "",
+	},
+});
+local CAN_BE_EFFICIENTLY_FARMED_IN_BLADES_EDGE_MOUNTAINS_DESCRIPTION = createLocalizationString({
+	readable = "Can be efficiently farmed in Blade's Edge Mountains and Zangarmarsh using a route from...",
+	constant = "CAN_BE_EFFICIENTLY_FARMED_IN_BLADES_EDGE_MOUNTAINS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Can be efficiently farmed in Blade's Edge Mountains and Zangarmarsh using a route from the southwestern end of Zangarmarsh following the western edge northwards and later eastwards to Blade's Edge Mountains. Then fly up to and follow the Vortex Summit, down again to Grishnath, and east up again following the Crystal Spine, over to Skald, and down to Veil Ruuan.\n\nCan also be found on basilisks all over Terokkar Forest, most of them dropping Dampscale Basilisk Eye.\n\nSkinning most mobs can also give Fel Scales",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "可在刀锋山和赞加沼泽高效刷取，路线为：从赞加沼泽西南端出发，沿西侧边缘向北，随后向东前往刀锋山。然后向上飞行，沿漩涡峰顶前进，再向下到格里施纳，接着向东沿水晶之脊上升，前往斯卡尔德，再向下到鲁安帷幕。\n\n也可在泰罗卡森林各处的湿鳞蜥蜴身上找到，其中大多数会掉落湿鳞蜥蜴的眼睛。\n\n剥皮大多数怪物时也有几率获得魔鳞",
+		-- TODO: tw = "",
+	},
+});
+local CAN_BE_EFFICIENTLY_FARMED_IN_BLADES_EDGE_MOUNTAINS_AF351_DESCRIPTION = createLocalizationString({
+	readable = "Can be efficiently farmed in Blade's Edge Mountains and Zangarmarsh using a route from...",
+	constant = "CAN_BE_EFFICIENTLY_FARMED_IN_BLADES_EDGE_MOUNTAINS_AF351_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Can be efficiently farmed in Blade's Edge Mountains and Zangarmarsh using a route from the southwestern end of Zangarmarsh following the western edge northwards and later eastwards to Blade's Edge Mountains. Then fly up to and follow the Vortex Summit, down again to Grishnath, and east up again following the Crystal Spine, over to Skald, and down to Veil Ruuan.\n\nCan also be found on basilisks all over Terokkar Forest, most of them dropping Dampscale Basilisk Eye.\n\nSkinning all mobs can also give Crystal-Infused Leather.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "可在刀锋山和赞加沼泽高效刷取，路线为：从赞加沼泽西南端出发，沿西侧边缘向北，随后向东前往刀锋山。然后向上飞行，沿漩涡峰顶前进，再向下到格里施纳，接着向东沿水晶之脊上升，前往斯卡尔德，再向下到鲁安帷幕。\n\n也可在泰罗卡森林各处的湿鳞蜥蜴身上找到，其中大多数会掉落湿鳞蜥蜴的眼睛。\n\n对上述所有怪物剥皮时，也都有几率获得水晶能量皮革。",
+		-- TODO: tw = "",
+	},
+});
+local CAN_BE_SKINNED_FROM_ANY_SKINNABLE_TBC_MOBS_DESCRIPTION = createLocalizationString({
+	readable = "Can be skinned from any skinnable TBC mobs.",
+	constant = "CAN_BE_SKINNED_FROM_ANY_SKINNABLE_TBC_MOBS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Can be skinned from any skinnable TBC mobs.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "可从任意可剥皮的燃烧的远征怪物身上剥取。",
+		-- TODO: tw = "",
+	},
+});
+local IS_SKINNED_FROM_NETHERWING_DRAKES_IN_OUTLAND_CHARACTERS_DESCRIPTION = createLocalizationString({
+	readable = "Is skinned from Netherwing drakes in Outland. Characters who have started the Netherwin...",
+	constant = "IS_SKINNED_FROM_NETHERWING_DRAKES_IN_OUTLAND_CHARACTERS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Is skinned from Netherwing drakes in Outland. Characters who have started the Netherwing questline can only kill Netherwing drakes in Blade's Edge Nountains and Netherstorm, and then it requires the player to toggle 'At War' with the Netherwing in the reputation panel. Killing Netherwing drakes does not lower the reputation with the faction.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "从外域的灵翼幼龙身上剥取。已开始灵翼龙族任务线的角色只能在刀锋山和虚空风暴击杀灵翼幼龙，且需要在声望面板中切换为与灵翼龙族“交战”状态。击杀灵翼幼龙不会降低该阵营的声望。",
+		-- TODO: tw = "",
+	},
+});
+local THESE_ITEMS_CAN_ONLY_BE_CRAFTED_BY_TAILORINGS_DESCRIPTION = createLocalizationString({
+	readable = "These items can only be crafted by Tailorings that have completed the Becoming a Mooncl...",
+	constant = "THESE_ITEMS_CAN_ONLY_BE_CRAFTED_BY_TAILORINGS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "These items can only be crafted by Tailorings that have completed the Becoming a Mooncloth Tailor quest in Shattrath.\n\nNOTE: You may only have one of these specializations active per character.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "这些物品只能由已完成沙塔斯“成为一名月布裁缝”任务的裁缝制作。\n\n注意：每个角色只能激活一种此类专精。",
+		-- TODO: tw = "",
+	},
+});
+local THESE_ITEMS_CAN_ONLY_BE_CRAFTED_BY_TAILORINGS_BF39D_DESCRIPTION = createLocalizationString({
+	readable = "These items can only be crafted by Tailorings that have completed the Becoming a Shadow...",
+	constant = "THESE_ITEMS_CAN_ONLY_BE_CRAFTED_BY_TAILORINGS_BF39D_DESCRIPTION",
+	export = true,
+	text = {
+		en = "These items can only be crafted by Tailorings that have completed the Becoming a Shadoweave Tailor quest in Shattrath.\n\nNOTE: You may only have one of these specializations active per character.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "这些物品只能由已完成沙塔斯“成为一名暗纹裁缝”任务的裁缝制作。\n\n注意：每个角色只能激活一种此类专精。",
+		-- TODO: tw = "",
+	},
+});
+local THESE_ITEMS_CAN_ONLY_BE_CRAFTED_BY_TAILORINGS_684FF_DESCRIPTION = createLocalizationString({
+	readable = "These items can only be crafted by Tailorings that have completed the Becoming a Spellf...",
+	constant = "THESE_ITEMS_CAN_ONLY_BE_CRAFTED_BY_TAILORINGS_684FF_DESCRIPTION",
+	export = true,
+	text = {
+		en = "These items can only be crafted by Tailorings that have completed the Becoming a Spellfire Tailor quest in Shattrath.\n\nNOTE: You may only have one of these specializations active per character.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "这些物品只能由已完成沙塔斯“成为一名魔焰裁缝”任务的裁缝制作。\n\n注意：每个角色只能激活一种此类专精。",
+		-- TODO: tw = "",
+	},
+});
+local COORDINATES_ARE_FOR_SELECT_MOONWELLS_AROUND_THE_WORLD_DESCRIPTION = createLocalizationString({
+	readable = "Coordinates are for select Moonwells around the world.",
+	constant = "COORDINATES_ARE_FOR_SELECT_MOONWELLS_AROUND_THE_WORLD_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Coordinates are for select Moonwells around the world.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "坐标为世界各地选定月亮井的位置。",
+		-- TODO: tw = "",
+	},
+});
+
 root(ROOTS.Craftables, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, {
 	i(180055, {timeline = {ADDED_9_0_1}}),	-- Relic of the Past I
 	i(180057, {timeline = {ADDED_9_0_1}}),	-- Relic of the Past II
@@ -200,7 +707,7 @@ root(ROOTS.Craftables, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE,
 		groups = {
 			-- #if BEFORE CATA
 			prof(9788, {	-- Armorsmith
-				description = "These items can only be crafted by Blacksmiths who have completed the Art of the Armorsmith quest chain.",
+				description = [[~L.THESE_ITEMS_CAN_ONLY_BE_CRAFTED_BY_BLACKSMITHS_DESCRIPTION]],
 				groups = {
 					i(28483, {timeline = {ADDED_2_1_0, REMOVED_4_0_3}}),	-- Breastplate of Kings
 					i(28484, {timeline = {REMOVED_4_0_3}}),	-- Bulwark of Kings
@@ -215,10 +722,10 @@ root(ROOTS.Craftables, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE,
 				},
 			}),
 			prof(9787, {	-- Weaponsmith
-				description = "These items can only be crafted by Blacksmiths who have completed the Way of the Weaponsmith quest chain.",
+				description = [[~L.THESE_ITEMS_CAN_ONLY_BE_CRAFTED_BY_BLACKSMITHS_43C47_DESCRIPTION]],
 				groups = {
 					prof(17041, {	-- Master Axesmith
-						description = "These items can only be crafted by Master Axesmith specialized Weaponsmiths.",
+						description = [[~L.THESE_ITEMS_CAN_ONLY_BE_CRAFTED_BY_MASTER_DESCRIPTION]],
 						groups = {
 							i(28432, {timeline = {REMOVED_4_0_3}}),	-- Black Planar Edge
 							i(28436, {timeline = {REMOVED_4_0_3}}),	-- Bloodmoon
@@ -231,7 +738,7 @@ root(ROOTS.Craftables, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE,
 						},
 					}),
 					prof(17040, {	-- Master Hammersmith
-						description = "These items can only be crafted by Master Hammersmith specialized Weaponsmiths.",
+						description = [[~L.THESE_ITEMS_CAN_ONLY_BE_CRAFTED_BY_MASTER_ECF70_DESCRIPTION]],
 						groups = {
 							i(28441, {timeline = {REMOVED_4_0_3}}),	-- Deep Thunder
 							i(28438, {timeline = {REMOVED_4_0_3}}),	-- Dragonmaw
@@ -244,7 +751,7 @@ root(ROOTS.Craftables, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE,
 						},
 					}),
 					prof(17039, {	-- Master Swordsmith
-						description = "These items can only be crafted by Master Swordsmith specialized Weaponsmiths.",
+						description = [[~L.THESE_ITEMS_CAN_ONLY_BE_CRAFTED_BY_MASTER_10BB4_DESCRIPTION]],
 						groups = {
 							i(28427, {timeline = {REMOVED_4_0_3}}),	-- Blazefury
 							i(28426, {timeline = {REMOVED_4_0_3}}),	-- Blazeguard
@@ -257,7 +764,7 @@ root(ROOTS.Craftables, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE,
 						},
 					}),
 					n(WEAPONS, {
-						description = "These can be crafted by any Weaponsmith.",
+						description = [[~L.THESE_CAN_BE_CRAFTED_BY_ANY_WEAPONSMITH_DESCRIPTION]],
 						groups = {
 							i(30071,  {timeline = {ADDED_2_0_5, REMOVED_4_0_3, ADDED_7_1_5}}),	-- Light Earthforged Blade
 							i(30073, {timeline = {REMOVED_4_0_3}}),	-- Light Emberforged Hammer
@@ -452,47 +959,47 @@ root(ROOTS.Craftables, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE,
 				-- Dust:
 				i(22445, {	-- Arcane Dust
 					-- #if AFTER 9.0.1
-					description = "Obtained from disenchanting uncommon (green) quality TBC garments, amulets, rings, shields and off-hand frills.",
+					description = OBTAINED_FROM_DISENCHANTING_UNCOMMON_GREEN_QUALITY_TBC_GARMENTS_DESCRIPTION,
 					-- #elseif BEFORE WOD
-					description = "Obtained from disenchanting uncommon (green) quality TBC garments, amulets, rings, shields and off-hand frills within the ilvl bracket 87-120.",
+					description = OBTAINED_FROM_DISENCHANTING_UNCOMMON_GREEN_QUALITY_TBC_GAR_013CD_DESCRIPTION,
 					-- #endif
 				}),
 				-- Essences:
 				i(22446, {	-- Greater Planar Essence
 					cost = { { "i", 22447, 3 } },	-- 3x Lesser Planar Essence
 					-- #if AFTER 9.0.1
-					description = "Obtained from disenchanting uncommon (green) quality TBC weapons, except shields and off-hand frills.",
+					description = OBTAINED_FROM_DISENCHANTING_UNCOMMON_GREEN_QUALITY_TBC_WEAPONS_DESCRIPTION,
 					-- #elseif BEFORE WOD
-					description = "Obtained from disenchanting uncommon (green) quality TBC weapons within the ilvl bracket 102-120, except shields and off-hand frills.",
+					description = OBTAINED_FROM_DISENCHANTING_UNCOMMON_GREEN_QUALITY_TBC_WEA_9610F_DESCRIPTION,
 					-- #endif
 				}),
 				i(22447, {	-- Lesser Planar Essence
 					-- #if AFTER 9.0.1
-					description = "Obtained from disenchanting uncommon (green) quality TBC weapons, except shields and off-hand frills. This gives you Greater Planar Essence which you then have to split into Lesser Planar Essence.",
+					description = OBTAINED_FROM_DISENCHANTING_UNCOMMON_GREEN_QUALITY_TBC_WEA_629B6_DESCRIPTION,
 					-- #elseif BEFORE WOD
-					description = "Obtained from disenchanting uncommon (green) quality TBC weapons within the ilvl bracket 80-98, except shields and off-hand frills.",
+					description = OBTAINED_FROM_DISENCHANTING_UNCOMMON_GREEN_QUALITY_TBC_WEA_EDC87_DESCRIPTION,
 					-- #endif
 				}),
 				-- Shards and crystals:
 				i(22449, {	-- Large Prismatic Shard
 					-- #if AFTER 9.0.1
-					description = "Obtained from disenchanting all rare (blue) quality TBC gear.",
+					description = OBTAINED_FROM_DISENCHANTING_ALL_RARE_BLUE_QUALITY_TBC_DESCRIPTION,
 					-- #elseif BEFORE WOD
-					description = "Obtained from disenchanting all rare (blue) quality TBC gear within the ilvl bracket 100-115.",
+					description = OBTAINED_FROM_DISENCHANTING_ALL_RARE_BLUE_QUALITY_TBC_E7F48_DESCRIPTION,
 					-- #endif
 				}),
 				i(22448, {	-- Small Prismatic Shard
 					-- #if AFTER 9.0.1
-					description = "Obtained from disenchanting all rare (blue) quality TBC gear. This gives you Large Prismatic Shard which you then have to split into Small Prismatic Shard by crafting. Requires skill level 35 to learn from trainer.",
+					description = OBTAINED_FROM_DISENCHANTING_ALL_RARE_BLUE_QUALITY_TBC_418AA_DESCRIPTION,
 					-- #elseif BEFORE WOD
-					description = "Obtained from disenchanting all rare (blue) quality TBC gear within the ilvl bracket 68-97.",
+					description = OBTAINED_FROM_DISENCHANTING_ALL_RARE_BLUE_QUALITY_TBC_08D35_DESCRIPTION,
 					-- #endif
 				}),
 				i(22450, {	-- Void Crystal
 					-- #if AFTER 9.0.1
-					description = "Obtained from disenchanting all epic (purple) quality TBC gear.",
+					description = OBTAINED_FROM_DISENCHANTING_ALL_EPIC_PURPLE_QUALITY_TBC_DESCRIPTION,
 					-- #elseif BEFORE WOD
-					description = "Obtained from disenchanting all epic (purple) quality TBC gear within the ilvl bracket 100-141.",
+					description = OBTAINED_FROM_DISENCHANTING_ALL_EPIC_PURPLE_QUALITY_TBC_AF48F_DESCRIPTION,
 					-- #endif
 				}),
 			}),
@@ -562,7 +1069,7 @@ root(ROOTS.Craftables, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE,
 				i(22521),	-- Superior Mana Oil
 				i(22522),	-- Superior Wizard Oil
 				i(22459, {	-- Void Sphere
-					description = "This craft have a 48 hours cooldown.",
+					description = THIS_CRAFT_HAVE_A_HOURS_COOLDOWN_DESCRIPTION,
 				}),
 			}),
 			filter(PROFESSION_EQUIPMENT, sharedDataSelf({ timeline = { REMOVED_5_0_4 }}, {
@@ -599,7 +1106,7 @@ root(ROOTS.Craftables, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE,
 		timeline = { ADDED_2_0_5 },
 		groups = {
 			prof(GNOMISH_ENGINEERING, {
-				description = "These items can only be crafted by Engineers who have completed the Gnomish Engineering quest chain.",
+				description = [[~L.THESE_ITEMS_CAN_ONLY_BE_CRAFTED_BY_ENGINEERS_DESCRIPTION]],
 				groups = {
 					n(ARMOR, {
 						i(23829),	-- Gnomish Battle Goggles
@@ -618,7 +1125,7 @@ root(ROOTS.Craftables, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE,
 				},
 			}),
 			prof(GOBLIN_ENGINEERING, {
-				description = "These items can only be crafted by Engineers who have completed the Goblin Engineering quest chain.",
+				description = [[~L.THESE_ITEMS_CAN_ONLY_BE_CRAFTED_BY_ENGINEERS_196A1_DESCRIPTION]],
 				groups = {
 					n(ARMOR, {
 						i(23838),	-- Foreman's Enchanted Helmet
@@ -912,11 +1419,11 @@ root(ROOTS.Craftables, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE,
 			}),
 			i(27388, {	-- Mr. Pinchy
 				maps_disp = { TEROKKAR_FOREST },
-				description = "Fished up from Highland Mixed Schools. You have 3 wishes per Mr. Pinchy, each wish granting one of the following effects:\n\n1) Mr. Pinchy's Blessing (Flask)\n2) Summon Furious Mr. Pinchy (Enemy)\n3) Magical Crawdad Box (Rare Pet)\n4) Mr. Pinchy's Gift (Potions)\n5) Benevolent Mr. Pinchy (Guardian)",
+				description = FISHED_UP_FROM_HIGHLAND_MIXED_SCHOOLS_YOU_HAVE_DESCRIPTION,
 				groups = {
 					i(27445),	-- Magical Crawdad (PET!)
 					i(27446, {	-- Mr. Pinchy's Gift
-						description = "Contains an assortment of potions.",
+						description = CONTAINS_AN_ASSORTMENT_OF_POTIONS_DESCRIPTION,
 						groups = {
 							i(8350),	-- The 1 Ring
 						},
@@ -939,7 +1446,7 @@ root(ROOTS.Craftables, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE,
 			-- Recipe
 			filter(RECIPES, {
 				i(34109, {	-- Weather-Beaten Journal (RECIPE!)
-					description = "Can be fished from schools.",
+					description = [[~L.CAN_BE_FISHED_FROM_SCHOOLS_DESCRIPTION]],
 					timeline = { ADDED_2_3_0 },
 				}),
 			}),
@@ -959,12 +1466,12 @@ root(ROOTS.Craftables, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE,
 					-- #if AFTER WOD
 					cost = { { "i", 108345, 10 } },	-- 10x Dreaming Glory Petal
 					-- #endif
-					description = "Found near edges and highly uneven terrain.",
+					description = [[~L.FOUND_NEAR_EDGES_AND_HIGHLY_UNEVEN_TERRAIN_DESCRIPTION]],
 				}),
 				i(108345, { timeline = { ADDED_6_0_2 } }),	-- Dreaming Glory Petal
 				i(22795),	-- Fel Blossom
 				i(22794, {	-- Fel Lotus
-					description = "Can uncommonly be looted when gathering TBC herbs.",
+					description = CAN_UNCOMMONLY_BE_LOOTED_WHEN_GATHERING_TBC_HERBS_DESCRIPTION,
 				}),
 				i(22785, {	-- Felweed
 					-- #if AFTER WOD
@@ -1001,7 +1508,7 @@ root(ROOTS.Craftables, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE,
 						{ 29.2, 81.3, BLADES_EDGE_MOUNTAINS },	-- Forge Camp: Terror
 						{ 62.7, 19.5, HELLFIRE_PENINSULA },	-- Throne of Kil'jaeden
 					},
-					description = "Although it can be found all over Shadowmoon Valley, the more efficient farm is the listed coordinates.",
+					description = ALTHOUGH_IT_CAN_BE_FOUND_ALL_OVER_SHADOWMOON_DESCRIPTION,
 				}),
 				i(108350, { timeline = { ADDED_6_0_2 } }),	-- Nightmare Vine Stem
 				i(22787, {	-- Ragveil
@@ -1020,7 +1527,7 @@ root(ROOTS.Craftables, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE,
 						{ 29.2, 81.3, BLADES_EDGE_MOUNTAINS },	-- Forge Camp: Terror
 						{ 62.7, 19.5, HELLFIRE_PENINSULA },	-- Throne of Kil'jaeden
 					},
-					description = "Found near the base of trees.",
+					description = [[~L.FOUND_NEAR_THE_BASE_OF_TREES_DESCRIPTION]],
 				}),
 				i(108347, { timeline = { ADDED_6_0_2 } }),	-- Terocone Leaf
 				i(24401),	-- Unidentified Plant Parts (Quest Item for Zangarmarsh q(9802) and q(9784))
@@ -1149,7 +1656,7 @@ root(ROOTS.Craftables, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE,
 				-- Note: Epic quality (purple) gems CANNOT be obtained from prospecting, see Mining.
 				groups = appendAllGroups(
 					sharedData({	-- Uncommon quality (green) gems:
-						description = "This gem is most reliably obtained from prospecting ore with Jewelcrafting.",
+						description = [[~L.THIS_GEM_IS_MOST_RELIABLY_OBTAINED_FROM_PROSPECTING_6F8A5_DESCRIPTION]],
 						providers = {
 							{ "i", 23425 },	-- Adamantite Ore
 							{ "i", 23424 },	-- Fel Iron Ore
@@ -1164,9 +1671,9 @@ root(ROOTS.Craftables, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE,
 					}),
 					sharedData({	-- Rare quality (blue) gems:
 						-- #if AFTER CATA
-						description = "This gem is most reliably obtained from prospecting ore with Jewelcrafting, Adamatite Ores offering the better drop rate. Mining Ancient Gem Veins in the raid Battle for Mount Hyjal is also a reliable source.",
+						description = THIS_GEM_IS_MOST_RELIABLY_OBTAINED_FROM_PROSPECTING_6E996_DESCRIPTION,
 						-- #else
-						description = "This gem is most reliably obtained from prospecting ore with Jewelcrafting, Adamatite Ores offering the better drop rate.",
+						description = THIS_GEM_IS_MOST_RELIABLY_OBTAINED_FROM_PROSPECTING_5876F_DESCRIPTION,
 						-- #endif
 						providers = {
 							{ "i", 23425 },	-- Adamantite Ore
@@ -1550,7 +2057,7 @@ root(ROOTS.Craftables, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE,
 		groups = {
 			-- #if BEFORE CATA
 			prof(10656, {	-- Dragonscale Leatherworking
-				description = "These items can only be crafted by Leatherworkers who have completed the associated quest.",
+				description = [[~L.THESE_ITEMS_CAN_ONLY_BE_CRAFTED_BY_LEATHERWORKERS_DESCRIPTION]],
 				groups = {
 					i(29971),	-- Dragonstrike Leggings
 					i(29516, {timeline = {REMOVED_4_0_3}}),	-- Ebon Netherscale Belt
@@ -1563,7 +2070,7 @@ root(ROOTS.Craftables, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE,
 				},
 			}),
 			prof(10658, {	-- Elemental Leatherworking
-				description = "These items can only be crafted by Leatherworkers who have completed the associated quest.",
+				description = [[~L.THESE_ITEMS_CAN_ONLY_BE_CRAFTED_BY_LEATHERWORKERS_DESCRIPTION]],
 				groups = {
 					i(29964),	-- Blackstorm Leggings
 					i(29973),	-- Primalstorm Breastplate
@@ -1573,7 +2080,7 @@ root(ROOTS.Craftables, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE,
 				},
 			}),
 			prof(10660, {	-- Tribal Leatherworking
-				description = "These items can only be crafted by Leatherworkers who have completed the associated quest.",
+				description = [[~L.THESE_ITEMS_CAN_ONLY_BE_CRAFTED_BY_LEATHERWORKERS_DESCRIPTION]],
 				groups = {
 					i(29974),	-- Living Crystal Breastplate
 					i(29970),	-- Wildfeather Leggings
@@ -1806,7 +2313,7 @@ root(ROOTS.Craftables, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE,
 		},
 	})),
 	prof(SKINNING, {
-		description = "The following items can be gathered by skinning creatures on Outland. Note that Knothide Leather is the most common reagent to get from skinning. All other skinned reagents have a lower than 100% drop chance from skinning the respective mobs, thus you must expect having to skin multiple creatures to obtain the reagent.\n\nThis header will often not show everything uncollected it contains, even when enabling 'Debug Mode'. The best way to track specific reagents is to do /att item:[itemID] or pop out this header.",
+		description = THE_FOLLOWING_ITEMS_CAN_BE_GATHERED_BY_SKINNING_119E0_DESCRIPTION,
 		timeline = { ADDED_2_0_5 },
 		groups = {
 			i(29539, {	-- Cobra Scales
@@ -1881,7 +2388,7 @@ root(ROOTS.Craftables, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE,
 					{ 73.0, 85.4, SHADOWMOON_VALLEY },	-- Netherwing Ledge flayer hill
 					-- #endif
 				},
-				description = "Can be efficiently farmed in Blade's Edge Mountains and Zangarmarsh using a route from the southwestern end of Zangarmarsh following the western edge northwards and later eastwards to Blade's Edge Mountains. Then fly up to and follow the Vortex Summit, down again to Grishnath, and east up again following the Crystal Spine, over to Skald, and down to Veil Ruuan.\n\nCan also be found on basilisks all over Terokkar Forest, most of them dropping Dampscale Basilisk Eye.\n\nSkinning most mobs can also give Fel Scales",
+				description = CAN_BE_EFFICIENTLY_FARMED_IN_BLADES_EDGE_MOUNTAINS_DESCRIPTION,
 			}),
 			i(25707, {	-- Fel Hide
 				crs = {
@@ -1963,15 +2470,15 @@ root(ROOTS.Craftables, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE,
 					{ 14.9, 28.9, ZANGARMARSH },	-- Ango'rosh, west of
 					{ 8.3, 52.7, ZANGARMARSH },	-- Sporewind Lake, west of
 				},
-				description = "Can be efficiently farmed in Blade's Edge Mountains and Zangarmarsh using a route from the southwestern end of Zangarmarsh following the western edge northwards and later eastwards to Blade's Edge Mountains. Then fly up to and follow the Vortex Summit, down again to Grishnath, and east up again following the Crystal Spine, over to Skald, and down to Veil Ruuan.\n\nCan also be found on basilisks all over Terokkar Forest, most of them dropping Dampscale Basilisk Eye.\n\nSkinning all mobs can also give Crystal-Infused Leather.",
+				description = CAN_BE_EFFICIENTLY_FARMED_IN_BLADES_EDGE_MOUNTAINS_AF351_DESCRIPTION,
 			}),
 			i(21887, {	-- Knothide Leather
 				cost = { { "i", 25649, 5 } },	-- 5x Knothide Leather Scraps
-				description = "Can be skinned from any skinnable TBC mobs.",
+				description = CAN_BE_SKINNED_FROM_ANY_SKINNABLE_TBC_MOBS_DESCRIPTION,
 			}),
 			i(25649),	-- Knothide Leather Scraps
 			i(29548, {	-- Nether Dragonscales
-				description = "Is skinned from Netherwing drakes in Outland. Characters who have started the Netherwing questline can only kill Netherwing drakes in Blade's Edge Nountains and Netherstorm, and then it requires the player to toggle 'At War' with the Netherwing in the reputation panel. Killing Netherwing drakes does not lower the reputation with the faction.",
+				description = IS_SKINNED_FROM_NETHERWING_DRAKES_IN_OUTLAND_CHARACTERS_DESCRIPTION,
 				crs = {
 					21722,	-- Enslaved Netherwing Drake
 					21004,	-- Lesser Nether Drake
@@ -1986,7 +2493,7 @@ root(ROOTS.Craftables, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE,
 			}),
 			i(35229),	-- Nether Residue (Quest Item for Shattrath q(11875) Gaining the Advantage)
 			i(25708, {	-- Thick Clefthoof Leather
-				description = "Clefthoofs can be found all over Nagrand.",
+				description = [[~L.CLEFTHOOFS_CAN_BE_FOUND_ALL_OVER_NAGRAND_DESCRIPTION]],
 				crs = {
 					17133,	-- Aged Clefthoof
 					17132,	-- Clefthoof Bull
@@ -2018,7 +2525,7 @@ root(ROOTS.Craftables, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE,
 		groups = {
 			-- #if BEFORE CATA
 			prof(MOONCLOTH_TAILORING, {
-				description = "These items can only be crafted by Tailorings that have completed the Becoming a Mooncloth Tailor quest in Shattrath.\n\nNOTE: You may only have one of these specializations active per character.",
+				description = THESE_ITEMS_CAN_ONLY_BE_CRAFTED_BY_TAILORINGS_DESCRIPTION,
 				groups = {
 					i(21873),	-- Primal Mooncloth Belt
 					i(21875),	-- Primal Mooncloth Robe
@@ -2026,7 +2533,7 @@ root(ROOTS.Craftables, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE,
 				},
 			}),
 			prof(SHADOWEAVE_TAILORING, {
-				description = "These items can only be crafted by Tailorings that have completed the Becoming a Shadoweave Tailor quest in Shattrath.\n\nNOTE: You may only have one of these specializations active per character.",
+				description = THESE_ITEMS_CAN_ONLY_BE_CRAFTED_BY_TAILORINGS_BF39D_DESCRIPTION,
 				groups = {
 					i(21869),	-- Frozen Shadoweave Shoulders
 					i(21871),	-- Frozen Shadoweave Robe
@@ -2034,7 +2541,7 @@ root(ROOTS.Craftables, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE,
 				},
 			}),
 			prof(SPELLFIRE_TAILORING, {
-				description = "These items can only be crafted by Tailorings that have completed the Becoming a Spellfire Tailor quest in Shattrath.\n\nNOTE: You may only have one of these specializations active per character.",
+				description = THESE_ITEMS_CAN_ONLY_BE_CRAFTED_BY_TAILORINGS_684FF_DESCRIPTION,
 				groups = {
 					i(21846),	-- Spellfire Belt
 					i(21847),	-- Spellfire Gloves
@@ -2146,7 +2653,7 @@ root(ROOTS.Craftables, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE,
 				i(21840),	-- Bolt of Netherweave
 				i(21844),	-- Bolt of Soulcloth
 				i(21845, {	-- Primal Mooncloth
-					description = "Coordinates are for select Moonwells around the world.",
+					description = COORDINATES_ARE_FOR_SELECT_MOONWELLS_AROUND_THE_WORLD_DESCRIPTION,
 					coords = {
 						{ 43.10, 80.27, DARNASSUS },	-- Temple of the Moon
 						-- #if BEFORE 4.0.3

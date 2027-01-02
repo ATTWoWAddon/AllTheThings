@@ -2,6 +2,134 @@
 --   D U N G E O N S  &  R A I D S  M O D U L E    --
 -----------------------------------------------------
 
+-- Descriptions used by this file.
+local COLLECT_X_FRAGMENT_OF_VALANYR_FROM_THE_BOSSES_DESCRIPTION = createLocalizationString({
+	readable = "Collect 30 x Fragment of Val'anyr from the bosses of Ulduar. Hard modes have higher dro...",
+	constant = "COLLECT_X_FRAGMENT_OF_VALANYR_FROM_THE_BOSSES_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Collect 30 x |cFFFF8000Fragment of Val'anyr|r from the bosses of Ulduar. Hard modes have higher drop chances.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "从奥杜尔的首领处收集30个|cFFFF8000瓦兰奈尔的碎片|r。困难模式的掉落几率更高。",
+		-- TODO: tw = "",
+	},
+});
+local MUST_BE_KILLED_BEFORE_KILLING_FREYA_OR_THEY_DESCRIPTION = createLocalizationString({
+	readable = "Must be killed before killing Freya or they will despawn.",
+	constant = "MUST_BE_KILLED_BEFORE_KILLING_FREYA_OR_THEY_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Must be killed before killing Freya or they will despawn.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "必须在击杀弗蕾亚之前击杀它们，否则它们会消失。",
+		-- TODO: tw = "",
+	},
+});
+local WHILE_YOUR_CURRENT_CHARACTER_MAY_NOW_BE_TOO_DESCRIPTION = createLocalizationString({
+	readable = "While your current character may now be too high level to earn it, it's good for player...",
+	constant = "WHILE_YOUR_CURRENT_CHARACTER_MAY_NOW_BE_TOO_DESCRIPTION",
+	export = true,
+	text = {
+		en = "While your current character may now be too high level to earn it, it's good for players to know it exist.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "虽然你当前的角色现在可能等级太高，已经无法获得它，但让玩家知道它的存在也是件好事。",
+		-- TODO: tw = "",
+	},
+});
+local USE_THE_IRON_BOOT_FLASK_TOY_BEFORE_ENGAGING_DESCRIPTION = createLocalizationString({
+	readable = "Use the \"Iron Boot Flask\" toy before engaging the boss.",
+	constant = "USE_THE_IRON_BOOT_FLASK_TOY_BEFORE_ENGAGING_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Use the \"Iron Boot Flask\" toy before engaging the boss.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在与首领交战前使用“铁靴酒壶”玩具。",
+		-- TODO: tw = "",
+	},
+});
+local DURING_PHASE_WHEN_SARA_IS_FLYING_ABOVE_YOGG_DESCRIPTION = createLocalizationString({
+	readable = "During phase 2, when Sara is flying above Yogg-Saron, /kiss her while she's angry.",
+	constant = "DURING_PHASE_WHEN_SARA_IS_FLYING_ABOVE_YOGG_DESCRIPTION",
+	export = true,
+	text = {
+		en = "During phase 2, when Sara is flying above Yogg-Saron, /kiss her while she's angry.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在第2阶段，当萨拉飞在尤格-萨隆上方时，趁她发怒时对她使用 /kiss。",
+		-- TODO: tw = "",
+	},
+});
+local COLLECT_X_FRAGMENT_OF_VALANYR_FROM_THE_BOSSES_886A7_DESCRIPTION = createLocalizationString({
+	readable = "Collect 30 x Fragment of Val'anyr from the bosses in 25-Man Ulduar. Hard modes have hig...",
+	constant = "COLLECT_X_FRAGMENT_OF_VALANYR_FROM_THE_BOSSES_886A7_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Collect 30 x |cFFFF8000Fragment of Val'anyr|r from the bosses in 25-Man Ulduar. Hard modes have higher drop chances.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "从奥杜尔的首领处收集30个|cFFFF8000瓦兰奈尔的碎片|r（25人模式）。困难模式的掉落几率更高。",
+		-- TODO: tw = "",
+	},
+});
+local CAN_ALSO_DROP_FROM_DEFEATING_MAN_HARD_MODE_DESCRIPTION = createLocalizationString({
+	readable = "Can also drop from defeating 10-Man Hard Mode bosses.",
+	constant = "CAN_ALSO_DROP_FROM_DEFEATING_MAN_HARD_MODE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Can also drop from defeating 10-Man Hard Mode bosses.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "也可以通过击败10人困难模式的首领掉落。",
+		-- TODO: tw = "",
+	},
+});
+
 local revampAch = function(id, t)
 	-- Crieve NOTE: Didn't feel like indenting and stuff. :)
 	t = ach(id, t);
@@ -24,7 +152,7 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_T
 		groups = {
 			applyclassicphase(WRATH_PHASE_TWO_HAMMERPRIO,
 			header(HEADERS.Item, 46017, {	-- Val'anyr, Hammer of Ancient Kings
-				description = "Collect 30 x |cFFFF8000Fragment of Val'anyr|r from the bosses of Ulduar. Hard modes have higher drop chances.",
+				description = COLLECT_X_FRAGMENT_OF_VALANYR_FROM_THE_BOSSES_DESCRIPTION,
 				classes = { PALADIN, PRIEST, SHAMAN, MONK, DRUID, EVOKER },
 				isRaid = true,
 				groups = {
@@ -154,7 +282,7 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_T
 					},
 				}),
 				ach(12360, {	-- Lumberjacked
-					description = "Must be killed before killing Freya or they will despawn.",
+					description = MUST_BE_KILLED_BEFORE_KILLING_FREYA_OR_THEY_DESCRIPTION,
 					timeline = { ADDED_7_3_5 },
 					providers = {
 						{ "n", 32915 },	-- Elder Brightleaf
@@ -416,7 +544,7 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_T
 								{ "n", 32913 },	-- Elder Ironbranch
 								{ "n", 32914 },	-- Elder Stonebark
 							},
-							description = "Must be killed before killing Freya or they will despawn.",
+							description = MUST_BE_KILLED_BEFORE_KILLING_FREYA_OR_THEY_DESCRIPTION,
 							timeline = { ADDED_3_1_0, REMOVED_7_3_5 },
 						}),
 					}),
@@ -643,7 +771,7 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_T
 								crit(10781),	-- Defeat Algalon the Observer
 							}),
 							ach(3316, {	-- Herald of the Titans
-								description = "While your current character may now be too high level to earn it, it's good for players to know it exist.",
+								description = WHILE_YOUR_CURRENT_CHARACTER_MAY_NOW_BE_TOO_DESCRIPTION,
 								-- If Classic actually goes to WoD, feel free to add variations of lock criteria for the multiple level squishes
 								lockCriteria =
 									-- #if AFTER SL
@@ -680,7 +808,7 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_T
 						groups = {
 							revampAch(2945, {	-- But I'm On Your Side (10 player)
 								provider = { "i", 43499 },	-- Iron Boot Flask
-								description = "Use the \"Iron Boot Flask\" toy before engaging the boss.",
+								description = USE_THE_IRON_BOOT_FLASK_TOY_BEFORE_ENGAGING_DESCRIPTION,
 							}),
 							revampAch(2947),	-- Can't Do That While Stunned (10 player)
 							revampAch(2939),	-- I Choose You, Runemaster Molgeim (10 player)
@@ -945,7 +1073,7 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_T
 								crit(10326),	-- The Tortured Champion
 							}),
 							revampAch(3009, {	-- Kiss and Make Up (10 player)
-								description = "During phase 2, when Sara is flying above Yogg-Saron, /kiss her while she's angry.",
+								description = DURING_PHASE_WHEN_SARA_IS_FLYING_ABOVE_YOGG_DESCRIPTION,
 								crs = { 33134 },	-- Sara
 							}),
 							revampAch(3014),	-- They're Coming Out of the Walls (10 player)
@@ -1208,7 +1336,7 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_T
 								{ "n", 32913 },	-- Elder Ironbranch
 								{ "n", 32914 },	-- Elder Stonebark
 							},
-							description = "Must be killed before killing Freya or they will despawn.",
+							description = MUST_BE_KILLED_BEFORE_KILLING_FREYA_OR_THEY_DESCRIPTION,
 							timeline = { ADDED_3_1_0, REMOVED_7_3_5 },
 						}),
 						ach(3259, {	-- Realm First! Celestial Defender
@@ -1225,7 +1353,7 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_T
 						}),
 					}),
 					applyclassicphase(WRATH_PHASE_TWO_HAMMERPRIO, n(QUALITY_LEGENDARY, {
-						description = "Collect 30 x |cFFFF8000Fragment of Val'anyr|r from the bosses in 25-Man Ulduar. Hard modes have higher drop chances.",
+						description = COLLECT_X_FRAGMENT_OF_VALANYR_FROM_THE_BOSSES_886A7_DESCRIPTION,
 						classes = { PALADIN, PRIEST, SHAMAN, MONK, DRUID, EVOKER },
 						title = "Val'anyr, Hammer of Ancient Kings",
 						icon = 253399,
@@ -1375,7 +1503,7 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_T
 						groups = {
 							applyclassicphase(WRATH_PHASE_TWO_HAMMERPRIO, i(45038)),	-- Fragment of Val'anyr
 							i(45087, {	-- Runed Orb
-								description = "Can also drop from defeating 10-Man Hard Mode bosses.",
+								description = CAN_ALSO_DROP_FROM_DEFEATING_MAN_HARD_MODE_DESCRIPTION,
 							}),
 							i(46027),	-- Formula: Enchant Weapon - Blade Ward (RECIPE!)
 							i(46348),	-- Formula: Enchant Weapon - Blood Draining (RECIPE!)
@@ -1590,7 +1718,7 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_T
 						groups = {
 							revampAch(2946, {	-- But I'm On Your Side (25 player)
 								provider = { "i", 43499 },	-- Iron Boot Flask
-								description = "Use the \"Iron Boot Flask\" toy before engaging the boss.",
+								description = USE_THE_IRON_BOOT_FLASK_TOY_BEFORE_ENGAGING_DESCRIPTION,
 							}),
 							revampAch(2948),	-- Can't Do That While Stunned (25 player)
 							revampAch(2942),	-- I Choose You, Runemaster Molgeim (25 player)
@@ -1891,7 +2019,7 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_T
 								crit(10323),	-- The Tortured Champion
 							}),
 							revampAch(3011, {	-- Kiss and Make Up (25 player)
-								description = "During phase 2, when Sara is flying above Yogg-Saron, /kiss her while she's angry.",
+								description = DURING_PHASE_WHEN_SARA_IS_FLYING_ABOVE_YOGG_DESCRIPTION,
 								cr = 33134,	-- Sara
 							}),
 							revampAch(3017),	-- They're Coming Out of the Walls (25 player)
@@ -2418,7 +2546,7 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_T
 					},
 					groups = {
 						ach(12335, {	-- But I'm On Your Side
-							description = "Use the \"Iron Boot Flask\" toy before engaging the boss.",
+							description = USE_THE_IRON_BOOT_FLASK_TOY_BEFORE_ENGAGING_DESCRIPTION,
 							provider = { "i", 43499 },	-- Iron Boot Flask
 						}),
 						ach(12336),	-- Can't Do That While Stunned
@@ -2828,7 +2956,7 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_T
 							crit(39514),	-- The Tortured Champion
 						}),
 						ach(12384, {	-- Kiss and Make Up
-							description = "During phase 2, when Sara is flying above Yogg-Saron, /kiss her while she's angry.",
+							description = DURING_PHASE_WHEN_SARA_IS_FLYING_ABOVE_YOGG_DESCRIPTION,
 							crs = { 33134 },	-- Sara
 						}),
 						ach(12397),	-- They're Coming Out of the Walls

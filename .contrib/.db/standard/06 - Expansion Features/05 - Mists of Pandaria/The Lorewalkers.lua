@@ -2,9 +2,47 @@
 --      E X P A N S I O N   F E A T U R E S    M O D U L E       --
 -------------------------------------------------------------------
 
+-- Descriptions used by this file.
+local THE_LOREWALKERS_ARE_A_PANDAREN_FACTION_BENT_ON_DESCRIPTION = createLocalizationString({
+	readable = "The Lorewalkers are a pandaren faction bent on exploring the world, finding stories, ar...",
+	constant = "THE_LOREWALKERS_ARE_A_PANDAREN_FACTION_BENT_ON_DESCRIPTION",
+	export = true,
+	text = {
+		en = "The Lorewalkers are a pandaren faction bent on exploring the world, finding stories, artifacts, and relics to fill out their libraries.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "游学者是一个致力于探索世界的熊猫人阵营，他们寻找故事、神器与遗物来充实自己的图书馆。",
+		-- TODO: tw = "",
+	},
+});
+local THE_FOLLOWING_WILL_BE_MAILED_TO_YOU_UPON_DESCRIPTION = createLocalizationString({
+	readable = "The following will be mailed to you upon completion of respective achievements.",
+	constant = "THE_FOLLOWING_WILL_BE_MAILED_TO_YOU_UPON_DESCRIPTION",
+	export = true,
+	text = {
+		en = "The following will be mailed to you upon completion of respective achievements.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "完成相应成就后，以下物品将通过邮件寄送给你。",
+		-- TODO: tw = "",
+	},
+});
+
 root(ROOTS.ExpansionFeatures, applyclassicphase(MOP_PHASE_ONE, expansion(EXPANSION.MOP, {
 	header(HEADERS.Faction, FACTION_THE_LOREWALKERS, {
-		description = "The Lorewalkers are a pandaren faction bent on exploring the world, finding stories, artifacts, and relics to fill out their libraries.",
+		description = THE_LOREWALKERS_ARE_A_PANDAREN_FACTION_BENT_ON_DESCRIPTION,
 		maps = { VALE_OF_ETERNAL_BLOSSOMS },
 		icon = 645218,
 		lvl = lvlsquish(85, 85, 10),
@@ -42,7 +80,7 @@ root(ROOTS.ExpansionFeatures, applyclassicphase(MOP_PHASE_ONE, expansion(EXPANSI
 				}),
 			}),
 			n(MAILBOX, {
-				description = "The following will be mailed to you upon completion of respective achievements.",
+				description = THE_FOLLOWING_WILL_BE_MAILED_TO_YOU_UPON_DESCRIPTION,
 				groups = {
 					i(83076, {	-- Between a Saurok and a Hard Place (A)
 						sourceAchievement = 6716,	-- Between a Saurok and a Hard Place

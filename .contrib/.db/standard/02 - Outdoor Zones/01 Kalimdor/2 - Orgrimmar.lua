@@ -2,6 +2,368 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local PROVIDES_THE_HORDE_BATTLE_PET_QUESTLINE_THE_QUESTS_DESCRIPTION = createLocalizationString({
+	readable = "Provides the Horde Battle Pet questline, the quests are given in the following order: 1...",
+	constant = "PROVIDES_THE_HORDE_BATTLE_PET_QUESTLINE_THE_QUESTS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Provides the Horde Battle Pet questline, the quests are given in the following order:\n\n1. The initial quests touring middle Kalimdor\n2. 'Battle Pet Tamers: Eastern Kingdoms' + 'Battle Pet Tamers: Kalimdor'\n3. 'Grand Master Lydia Accoste' + 'Grand Master Trixxy'\n4. 'Battle Pet Tamers: Outland'\n5. 'Grand Master Antari'\n6. 'Battle Pet Tamers: Northrend'\n7. 'Grand Master Payne'\n8. 'Battle Pet Tamers: Cataclysm'\n9. 'Grand Master Obalis'\n10. 'Battle Pet Tamers: Pandaria'\n11. 'Grand Master Aki'\n\nNew quest might not be given until daily reset.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "提供部落的战斗宠物任务线，任务按以下顺序给予：\n\n1. 游览卡利姆多中部的初始任务\n2. “战斗宠物训练师：东部王国”+“战斗宠物训练师：卡利姆多”\n3. “宗师莉迪亚·阿科斯特”+“宗师崔克茜”\n4. “战斗宠物训练师：外域”\n5. “宗师安塔里”\n6. “战斗宠物训练师：诺森德”\n7. “宗师佩恩”\n8. “战斗宠物训练师：大地的裂变”\n9. “宗师奥巴里斯”\n10. “战斗宠物训练师：潘达利亚”\n11. “宗师阿基”\n\n新任务可能要等到每日重置后才会提供。",
+		-- TODO: tw = "",
+	},
+});
+local PROVIDES_THE_HORDE_BATTLE_PET_QUESTLINE_THE_QUESTS_AD6CC_DESCRIPTION = createLocalizationString({
+	readable = "Provides the Horde Battle Pet questline, the quests are given in the following order: 1...",
+	constant = "PROVIDES_THE_HORDE_BATTLE_PET_QUESTLINE_THE_QUESTS_AD6CC_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Provides the Horde Battle Pet questline, the quests are given in the following order:\n\n1. The initial quests touring middle Kalimdor\n2. 'Battle Pet Tamers: Eastern Kingdoms' + 'Battle Pet Tamers: Kalimdor'\n3. 'Grand Master Lydia Accoste' + 'Grand Master Trixxy'\n4. 'Battle Pet Tamers: Outland'\n5. 'Grand Master Antari'\n6. 'Battle Pet Tamers: Northrend'\n7. 'Grand Master Payne'\n8. 'Battle Pet Tamers: Cataclysm'\n9. 'Grand Master Obalis'\n10. 'Battle Pet Tamers: Pandaria'\n11. 'Grand Master Aki'\n\nYou might have to tinker with Chromie time on low-level character to obtain these account-wide quests, and new quest might not be given until daily reset.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "提供部落的战斗宠物任务线，任务按以下顺序给予：\n\n1. 游览卡利姆多中部的初始任务\n2. “战斗宠物训练师：东部王国”+“战斗宠物训练师：卡利姆多”\n3. “宗师莉迪亚·阿科斯特”+“宗师崔克茜”\n4. “战斗宠物训练师：外域”\n5. “宗师安塔里”\n6. “战斗宠物训练师：诺森德”\n7. “宗师佩恩”\n8. “战斗宠物训练师：大地的裂变”\n9. “宗师奥巴里斯”\n10. “战斗宠物训练师：潘达利亚”\n11. “宗师阿基”\n\n你可能需要在低等级角色上调整克罗米时间，才能获得这些账号共享的任务，而且新任务可能要等到每日重置后才会提供。",
+		-- TODO: tw = "",
+	},
+});
+local BECOMES_AVAILABLE_AT_CLASSIC_BLACKSMITHING_SKILL_LEVEL_WHEN_DESCRIPTION = createLocalizationString({
+	readable = "Becomes available at Classic Blacksmithing skill level 140 when character level require...",
+	constant = "BECOMES_AVAILABLE_AT_CLASSIC_BLACKSMITHING_SKILL_LEVEL_WHEN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Becomes available at Classic Blacksmithing skill level 140 when character level requirement is met.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "满足角色等级要求后，经典锻造技能达到140级时即可接取。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_RECIPE_CAN_BE_SOLD_ON_THE_AUCTION_DESCRIPTION = createLocalizationString({
+	readable = "This recipe can be sold on the Auction House to Alliance Blacksmiths for a... nominal f...",
+	constant = "THIS_RECIPE_CAN_BE_SOLD_ON_THE_AUCTION_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This recipe can be sold on the Auction House to Alliance Blacksmiths for a... nominal fee.\n\nOnly naturally accessible to Horde Blacksmiths, this recipe is not soulbound and can be mailed to both Alliance and Horde alts.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "这张配方可以在拍卖行卖给联盟铁匠，换取一笔……象征性的费用。\n\n只有部落铁匠才能自然获得该配方，它不绑定，可以邮寄给联盟和部落的小号。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_RECIPE_CAN_BE_SOLD_ON_THE_AUCTION_8A0C7_DESCRIPTION = createLocalizationString({
+	readable = "This recipe can be sold on the Auction House to Alliance Blacksmiths for a... nominal f...",
+	constant = "THIS_RECIPE_CAN_BE_SOLD_ON_THE_AUCTION_8A0C7_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This recipe can be sold on the Auction House to Alliance Blacksmiths for a... nominal fee.\n\nOnly naturally accessible to Horde Blacksmiths, this recipe is not soulbound and can be mailed to Horde alts.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "这张配方可以在拍卖行卖给联盟铁匠，换取一笔……象征性的费用。\n\n只有部落铁匠才能自然获得该配方，它不绑定，可以邮寄给部落的小号。",
+		-- TODO: tw = "",
+	},
+});
+local COMPLETE_THE_PREREQUISITE_QUEST_SWITCH_TO_ANOTHER_TIMELINE_DESCRIPTION = createLocalizationString({
+	readable = "Complete the prerequisite quest, switch to another timeline, then switch back to Burnin...",
+	constant = "COMPLETE_THE_PREREQUISITE_QUEST_SWITCH_TO_ANOTHER_TIMELINE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Complete the prerequisite quest, switch to another timeline, then switch back to Burning Crusade and you will get this quest.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "完成前置任务后，切换到另一条时间线，再切回“燃烧的远征”，你就会获得此任务。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_QUEST_IS_AUTOMATICALLY_OFFERED_TO_HORDE_PLAYERS_DESCRIPTION = createLocalizationString({
+	readable = "This quest is automatically offered to Horde players upon reaching level 30.",
+	constant = "THIS_QUEST_IS_AUTOMATICALLY_OFFERED_TO_HORDE_PLAYERS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This quest is automatically offered to Horde players upon reaching level 30.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "部落玩家达到30级时会自动获得此任务。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_QUESTLINE_BEGINS_WITH_THE_QUEST_BARBARIC_BATTLEMENTS_34321_DESCRIPTION = createLocalizationString({
+	readable = "This questline begins with the quest 'Barbaric Battlements', which requires Classic Bla...",
+	constant = "THIS_QUESTLINE_BEGINS_WITH_THE_QUEST_BARBARIC_BATTLEMENTS_34321_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This questline begins with the quest 'Barbaric Battlements', which requires Classic Blacksmithing skill level 140.\n\nPlans: Solid Iron Maul is a 1-in-stock recipe that can either be bought from Muuran at Ghost Walker Post in Desolace, or the Alliance-only vendor Jannos Ironwill at Refuge Pointe in Arathi Highlands.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "此任务线始于任务“野人装甲”，需要经典锻造技能达到140级。\n\n设计图：结实的铁锤是一种每次库存只有1份的配方，可以从凄凉之地鬼行者岗哨的穆兰处购买，也可以从阿拉希高地避难谷地只向联盟出售商品的商人詹诺斯·铁意处购买。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_QUESTLINE_BEGINS_WITH_THE_QUEST_BARBARIC_BATTLEMENTS_58F3E_DESCRIPTION = createLocalizationString({
+	readable = "This questline begins with the quest 'Barbaric Battlements', which requires Classic Bla...",
+	constant = "THIS_QUESTLINE_BEGINS_WITH_THE_QUEST_BARBARIC_BATTLEMENTS_58F3E_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This questline begins with the quest 'Barbaric Battlements', which requires Classic Blacksmithing skill level 140.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "此任务线始于任务“野人装甲”，需要经典锻造技能达到140级。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_QUEST_IS_AVAILABLE_TO_GOBLINS_UPON_REACHING_DESCRIPTION = createLocalizationString({
+	readable = "This quest is available to Goblins upon reaching level 10.",
+	constant = "THIS_QUEST_IS_AVAILABLE_TO_GOBLINS_UPON_REACHING_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This quest is available to Goblins upon reaching level 10.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "地精达到10级后可接取此任务。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_QUEST_IS_AVAILABLE_TO_GOBLINS_UPON_REACHING_300BF_DESCRIPTION = createLocalizationString({
+	readable = "This quest is available to Goblins upon reaching level 20.",
+	constant = "THIS_QUEST_IS_AVAILABLE_TO_GOBLINS_UPON_REACHING_300BF_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This quest is available to Goblins upon reaching level 20.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "地精达到20级后可接取此任务。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_QUEST_IS_AVAILABLE_TO_ORCS_UPON_REACHING_DESCRIPTION = createLocalizationString({
+	readable = "This quest is available to Orcs upon reaching level 10.",
+	constant = "THIS_QUEST_IS_AVAILABLE_TO_ORCS_UPON_REACHING_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This quest is available to Orcs upon reaching level 10.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "兽人达到10级后可接取此任务。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_QUEST_IS_AVAILABLE_TO_ORCS_UPON_REACHING_14835_DESCRIPTION = createLocalizationString({
+	readable = "This quest is available to Orcs upon reaching level 20.",
+	constant = "THIS_QUEST_IS_AVAILABLE_TO_ORCS_UPON_REACHING_14835_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This quest is available to Orcs upon reaching level 20.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "兽人达到20级后可接取此任务。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_QUEST_IS_AVAILABLE_TO_PANDAREN_UPON_REACHING_DESCRIPTION = createLocalizationString({
+	readable = "This quest is available to Pandaren upon reaching level 10.",
+	constant = "THIS_QUEST_IS_AVAILABLE_TO_PANDAREN_UPON_REACHING_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This quest is available to Pandaren upon reaching level 10.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "熊猫人达到10级后可接取此任务。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_QUEST_IS_AVAILABLE_TO_PANDAREN_UPON_REACHING_99290_DESCRIPTION = createLocalizationString({
+	readable = "This quest is available to Pandaren upon reaching level 20.",
+	constant = "THIS_QUEST_IS_AVAILABLE_TO_PANDAREN_UPON_REACHING_99290_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This quest is available to Pandaren upon reaching level 20.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "熊猫人达到20级后可接取此任务。",
+		-- TODO: tw = "",
+	},
+});
+local THE_PAMPHLET_THAT_STARTS_THIS_QUEST_IS_SENT_7CFA0_DESCRIPTION = createLocalizationString({
+	readable = "The pamphlet that starts this quest is sent to Orcs in their Mailbox upon reaching the...",
+	constant = "THE_PAMPHLET_THAT_STARTS_THIS_QUEST_IS_SENT_7CFA0_DESCRIPTION",
+	export = true,
+	text = {
+		en = "The pamphlet that starts this quest is sent to Orcs in their Mailbox upon reaching the specified level.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "兽人达到指定等级后，用于开启此任务的小册子会发送到他们的邮箱。",
+		-- TODO: tw = "",
+	},
+});
+local PROBABLY_UNDEAD_NEED_TO_COMPLETE_THE_HIDDEN_NEED_DESCRIPTION = createLocalizationString({
+	readable = "Probably, Undead need to complete The Hidden Need and I Am Forsaken, while non-Undead o...",
+	constant = "PROBABLY_UNDEAD_NEED_TO_COMPLETE_THE_HIDDEN_NEED_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Probably, Undead need to complete The Hidden Need and I Am Forsaken, while non-Undead only need to complete Most Loyal. Undead are offered this quest in Undercity, while non-Undead are offered this quest in Orgrimmar.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "被遗忘者大概需要完成任务“隐藏的需求”和“我是被遗忘者”，而非被遗忘者只需完成任务“无比忠诚”。被遗忘者会在幽暗城接到此任务，而非被遗忘者会在奥格瑞玛接到此任务。",
+		-- TODO: tw = "",
+	},
+});
+local SAURFANG_WILL_NOT_GIVE_YOU_ANY_QUESTS_AFTER_DESCRIPTION = createLocalizationString({
+	readable = "Saurfang will not give you any quests after turning in 'Warchief's Command: Twilight Hi...",
+	constant = "SAURFANG_WILL_NOT_GIVE_YOU_ANY_QUESTS_AFTER_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Saurfang will not give you any quests after turning in 'Warchief's Command: Twilight Highlands!'. You can get the proper beginning of the Twilight Highland intro questline from Eitrigg in the same room, with the quest 'Machines of War'.\n\nThe same applies for the quest 'Saurfang Will be Pleased', where the continuation yet again is obtained from Eitrigg with the quest 'Traitor's Bait'.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在交还任务“大酋长的命令：暮光高地！”后，萨鲁法尔不会再给你任何任务。你可以在同一个房间里从伊崔格处接到任务“战争机器”，从而正确开启暮光高地序章任务线。\n\n任务“萨鲁法尔会很满意”也是如此，其后续同样需要从伊崔格处接取任务“叛徒的诱饵”。",
+		-- TODO: tw = "",
+	},
+});
+local COMPLETE_THE_PREREQUISITE_QUEST_SWITCH_TO_ANOTHER_TIMELINE_F5965_DESCRIPTION = createLocalizationString({
+	readable = "Complete the prerequisite quest, switch to another timeline, then switch back to Wrath...",
+	constant = "COMPLETE_THE_PREREQUISITE_QUEST_SWITCH_TO_ANOTHER_TIMELINE_F5965_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Complete the prerequisite quest, switch to another timeline, then switch back to Wrath of the Lich King and you will get this quest.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "完成前置任务后，切换到另一条时间线，再切回“巫妖王之怒”，你就会获得此任务。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_NPC_IS_ONLY_VISIBLE_IF_YOU_HAVE_DESCRIPTION = createLocalizationString({
+	readable = "This NPC is only visible if you have not yet unlocked the allied race Highmountain Tauren.",
+	constant = "THIS_NPC_IS_ONLY_VISIBLE_IF_YOU_HAVE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This NPC is only visible if you have not yet unlocked the allied race Highmountain Tauren.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "仅当尚未解锁同盟种族至高岭牛头人时，此非玩家角色才可见。",
+		-- TODO: tw = "",
+	},
+});
+
 local JEWELCRAFTING_AWARD_GROUPS = {
 	currency(361),	-- Illustrious Jewelcrafter's Token
 };
@@ -118,11 +480,10 @@ maproot(KALIMDOR, ORGRIMMAR, {
 			n(63626, {	-- Varzok <Battle Pet Tamer>
 				coord = { 52.6, 59.3, ORGRIMMAR },
 				timeline = { ADDED_5_0_4 },
-				description =
 					-- #if BEFORE 9.0.3
-					"Provides the Horde Battle Pet questline, the quests are given in the following order:\n\n1. The initial quests touring middle Kalimdor\n2. 'Battle Pet Tamers: Eastern Kingdoms' + 'Battle Pet Tamers: Kalimdor'\n3. 'Grand Master Lydia Accoste' + 'Grand Master Trixxy'\n4. 'Battle Pet Tamers: Outland'\n5. 'Grand Master Antari'\n6. 'Battle Pet Tamers: Northrend'\n7. 'Grand Master Payne'\n8. 'Battle Pet Tamers: Cataclysm'\n9. 'Grand Master Obalis'\n10. 'Battle Pet Tamers: Pandaria'\n11. 'Grand Master Aki'\n\nNew quest might not be given until daily reset.",
+					description = PROVIDES_THE_HORDE_BATTLE_PET_QUESTLINE_THE_QUESTS_DESCRIPTION,
 					-- #else
-					"Provides the Horde Battle Pet questline, the quests are given in the following order:\n\n1. The initial quests touring middle Kalimdor\n2. 'Battle Pet Tamers: Eastern Kingdoms' + 'Battle Pet Tamers: Kalimdor'\n3. 'Grand Master Lydia Accoste' + 'Grand Master Trixxy'\n4. 'Battle Pet Tamers: Outland'\n5. 'Grand Master Antari'\n6. 'Battle Pet Tamers: Northrend'\n7. 'Grand Master Payne'\n8. 'Battle Pet Tamers: Cataclysm'\n9. 'Grand Master Obalis'\n10. 'Battle Pet Tamers: Pandaria'\n11. 'Grand Master Aki'\n\nYou might have to tinker with Chromie time on low-level character to obtain these account-wide quests, and new quest might not be given until daily reset.",
+					description = PROVIDES_THE_HORDE_BATTLE_PET_QUESTLINE_THE_QUESTS_AD6CC_DESCRIPTION,
 					-- #endif
 				races = HORDE_ONLY,
 				groups = {
@@ -383,7 +744,7 @@ maproot(KALIMDOR, ORGRIMMAR, {
 			}),
 			-- Infamous Breadcrumbs, these are offered at the end of the training quests in each of the starter zones. Can't find any info on which one is appropriate to which map, so this is going to need to be something figured out on an entirely new account that has done none of the pet battle quests
 			q(32009, {	-- Varzok
-				description = "|CFFFF0000Do not under any circumstances abandon this quest, you cannot reobtain it.|r",
+				description = [[~L.CFFFF0000DO_NOT_UNDER_ANY_CIRCUMSTANCES_ABANDON_THIS_QUEST_DESCRIPTION]],
 				qg = 63626,	-- Varzok
 				coord = { 52.6, 59.3, ORGRIMMAR },
 				timeline = { ADDED_5_0_4 },
@@ -535,15 +896,14 @@ maproot(KALIMDOR, ORGRIMMAR, {
 					timeline = { ADDED_2_4_0 },
 				}),
 				i(34486, {	-- Old Crafty
-					description =
 						-- #if BEFORE WRATH
-						"Keep this in your bank until Achievements are added, otherwise you'll need to obtain it again. Fair warning!",
+						description = [[~L.KEEP_THIS_IN_YOUR_BANK_UNTIL_ACHIEVEMENTS_ARE_DESCRIPTION]],
 						-- #elseif BEFORE LEGION
-						"Keep this in your bank until Transmog is added, otherwise you'll need to obtain it again. Fair warning!",
+						description = [[~L.KEEP_THIS_IN_YOUR_BANK_UNTIL_TRANSMOG_IS_DESCRIPTION]],
 						-- #elseif AFTER TWW
-						"Keep this in your bank until the appearance can be learned again, otherwise you'll need to obtain it again. Fair warning!",
+						description = [[~L.KEEP_THIS_IN_YOUR_BANK_UNTIL_THE_APPEARANCE_DESCRIPTION]],
 						-- #else
-						nil,
+						description = nil,
 						-- #endif
 					timeline = { ADDED_2_3_0 },
 					-- #if AFTER TWW
@@ -850,7 +1210,7 @@ maproot(KALIMDOR, ORGRIMMAR, {
 				},
 			}),
 			q(62265, {	-- A New Adventure Awaits
-				description = "This quest is automatically offered upon reaching the specified level while in Chromie Time.",
+				description = [[~L.THIS_QUEST_IS_AUTOMATICALLY_OFFERED_UPON_REACHING_THE_DESCRIPTION]],
 				timeline = { CREATED_9_0_2, ADDED_10_0_2 },
 				races = HORDE_ONLY,
 				lockCriteria = { 1, "lvl", 61 },	-- either level or some HQT probably locks this... good luck
@@ -980,11 +1340,10 @@ maproot(KALIMDOR, ORGRIMMAR, {
 				races = { BLOODELF },
 			}),
 			q(2751, {	-- Barbaric Battlements
-				description =
 					-- #if AFTER CATA
-					"Becomes available at Classic Blacksmithing skill level 140 when character level requirement is met.",
+					description = BECOMES_AVAILABLE_AT_CLASSIC_BLACKSMITHING_SKILL_LEVEL_WHEN_DESCRIPTION,
 					-- #else
-					"Becomes available at Blacksmithing skill level 140 when character level requirement is met.",
+					description = [[~L.BECOMES_AVAILABLE_AT_BLACKSMITHING_SKILL_LEVEL_WHEN_CHARACTER_DESCRIPTION]],
 					-- #endif
 				qg = 7790,	-- Orokk Omosh
 				coords = {
@@ -1009,13 +1368,12 @@ maproot(KALIMDOR, ORGRIMMAR, {
 						cost = {{ "i", 5635, 2 }},	-- 2x Sharp Claw
 					}),
 					i(7979, {	-- Plans: Barbaric Iron Breastplate (RECIPE!)
-						description =
 							-- #if AFTER 9.2.5
-							"This recipe can be sold on the Auction House to Alliance Blacksmiths for a... nominal fee.\n\nOnly naturally accessible to Horde Blacksmiths, this recipe is not soulbound and can be mailed to both Alliance and Horde alts.",
+							description = THIS_RECIPE_CAN_BE_SOLD_ON_THE_AUCTION_DESCRIPTION,
 							-- #elseif BEFORE 6.0.2
-							"This recipe can be sold on the Neutral Auction House to Alliance Blacksmiths for a... nominal fee.\n\nOnly naturally accessible to Horde Blacksmiths, this recipe is not soulbound and can be mailed to Horde alts.",
+							description = [[~L.THIS_RECIPE_CAN_BE_SOLD_ON_THE_NEUTRAL_DESCRIPTION]],
 							-- #else
-							"This recipe can be sold on the Auction House to Alliance Blacksmiths for a... nominal fee.\n\nOnly naturally accessible to Horde Blacksmiths, this recipe is not soulbound and can be mailed to Horde alts.",
+							description = THIS_RECIPE_CAN_BE_SOLD_ON_THE_AUCTION_8A0C7_DESCRIPTION,
 							-- #endif
 					}),
 				},
@@ -1107,7 +1465,7 @@ maproot(KALIMDOR, ORGRIMMAR, {
 				lvl = 40,
 			}),
 			q(60961, {	-- Burning Crusade: Onward to Adventure in Outland
-				description = "Complete the prerequisite quest, switch to another timeline, then switch back to Burning Crusade and you will get this quest.",
+				description = COMPLETE_THE_PREREQUISITE_QUEST_SWITCH_TO_ANOTHER_TIMELINE_DESCRIPTION,
 				sourceQuest = 60123,	-- Burning Crusade: To Outland!
 				qg = 167032,	-- Chromie <Emissary of the Bronze Dragonflight>
 				coord = { 40.8, 79.9, ORGRIMMAR },
@@ -1329,7 +1687,7 @@ maproot(KALIMDOR, ORGRIMMAR, {
 				races = { GOBLIN },
 			}),
 			q(27686, {	-- Forged Documents
-				description = "After creating Forged Documents with Inscription, search the city for an NPC to accept them - the quest can end in a variety of different places.",
+				description = [[~L.AFTER_CREATING_FORGED_DOCUMENTS_WITH_INSCRIPTION_SEARCH_THE_DESCRIPTION]],
 				qs = 63276,	-- Forged Documents (QS!)
 				timeline = { ADDED_4_0_3 },
 				requireSkill = INSCRIPTION,
@@ -1471,7 +1829,7 @@ maproot(KALIMDOR, ORGRIMMAR, {
 				},
 			}),
 			q(32674, {	-- I Believe You Can Fly
-				description = "This quest is automatically offered to Horde players upon reaching level 30.",
+				description = THIS_QUEST_IS_AUTOMATICALLY_OFFERED_TO_HORDE_PLAYERS_DESCRIPTION,
 				timeline = { ADDED_5_2_0, REMOVED_10_1_5 },
 				races = HORDE_ONLY,
 				lockCriteria = { 1,
@@ -1491,11 +1849,10 @@ maproot(KALIMDOR, ORGRIMMAR, {
 				qi = 191682,	-- Explosive Pie (QI!)
 			}),
 			q(2754, {	-- Horns of Frenzy
-				description =
 					-- #if AFTER CATA
-					"This questline begins with the quest 'Barbaric Battlements', which requires Classic Blacksmithing skill level 140.\n\nPlans: Solid Iron Maul is a 1-in-stock recipe that can either be bought from Muuran at Ghost Walker Post in Desolace, or the Alliance-only vendor Jannos Ironwill at Refuge Pointe in Arathi Highlands.",
+					description = THIS_QUESTLINE_BEGINS_WITH_THE_QUEST_BARBARIC_BATTLEMENTS_34321_DESCRIPTION,
 					-- #else
-					"This questline begins with the quest 'Barbaric Battlements', which requires Blacksmithing skill level 140.\n\nPlans: Solid Iron Maul is a 1-in-stock recipe that can either be bought from Muuran at Ghost Walker Post in Desolace, or the Alliance-only vendor Jannos Ironwill at Refuge Pointe in Arathi Highlands.",
+					description = [[~L.THIS_QUESTLINE_BEGINS_WITH_THE_QUEST_BARBARIC_BATTLEMENTS_DESCRIPTION]],
 					-- #endif
 				sourceQuest = 2753,	-- Trampled Under Foot
 				qg = 7790,	-- Orokk Omosh
@@ -1521,23 +1878,21 @@ maproot(KALIMDOR, ORGRIMMAR, {
 						cost = {{ "i", 3483, 2 }},	-- 2x Silvered Bronze Gauntlets
 					}),
 					i(7980, {	-- Plans: Barbaric Iron Helm (RECIPE!)
-						description =
 							-- #if AFTER 9.2.5
-							"This recipe can be sold on the Auction House to Alliance Blacksmiths for a... nominal fee.\n\nOnly naturally accessible to Horde Blacksmiths, this recipe is not soulbound and can be mailed to both Alliance and Horde alts.",
+							description = THIS_RECIPE_CAN_BE_SOLD_ON_THE_AUCTION_DESCRIPTION,
 							-- #elseif BEFORE 6.0.2
-							"This recipe can be sold on the Neutral Auction House to Alliance Blacksmiths for a... nominal fee.\n\nOnly naturally accessible to Horde Blacksmiths, this recipe is not soulbound and can be mailed to Horde alts.",
+							description = [[~L.THIS_RECIPE_CAN_BE_SOLD_ON_THE_NEUTRAL_DESCRIPTION]],
 							-- #else
-							"This recipe can be sold on the Auction House to Alliance Blacksmiths for a... nominal fee.\n\nOnly naturally accessible to Horde Blacksmiths, this recipe is not soulbound and can be mailed to Horde alts.",
+							description = THIS_RECIPE_CAN_BE_SOLD_ON_THE_AUCTION_8A0C7_DESCRIPTION,
 							-- #endif
 					}),
 				},
 			}),
 			q(2755, {	-- Joys of Omosh
-				description =
 					-- #if AFTER CATA
-					"This questline begins with the quest 'Barbaric Battlements', which requires Classic Blacksmithing skill level 140.",
+					description = THIS_QUESTLINE_BEGINS_WITH_THE_QUEST_BARBARIC_BATTLEMENTS_58F3E_DESCRIPTION,
 					-- #else
-					"This questline begins with the quest 'Barbaric Battlements', which requires Blacksmithing skill level 140.",
+					description = [[~L.THIS_QUESTLINE_BEGINS_WITH_THE_QUEST_BARBARIC_BATTLEMENTS_73DC2_DESCRIPTION]],
 					-- #endif
 				sourceQuest = 2754,	-- Horns of Frenzy
 				qg = 7790,	-- Orokk Omosh
@@ -1554,13 +1909,12 @@ maproot(KALIMDOR, ORGRIMMAR, {
 				lvl = lvlsquish(32, 32, 15),
 				groups = {
 					i(7982, {	-- Plans: Barbaric Iron Gloves (RECIPE!)
-						description =
 							-- #if AFTER 9.2.5
-							"This recipe can be sold on the Auction House to Alliance Blacksmiths for a... nominal fee.\n\nOnly naturally accessible to Horde Blacksmiths, this recipe is not soulbound and can be mailed to both Alliance and Horde alts.",
+							description = THIS_RECIPE_CAN_BE_SOLD_ON_THE_AUCTION_DESCRIPTION,
 							-- #elseif BEFORE 6.0.2
-							"This recipe can be sold on the Neutral Auction House to Alliance Blacksmiths for a... nominal fee.\n\nOnly naturally accessible to Horde Blacksmiths, this recipe is not soulbound and can be mailed to Horde alts.",
+							description = [[~L.THIS_RECIPE_CAN_BE_SOLD_ON_THE_NEUTRAL_DESCRIPTION]],
 							-- #else
-							"This recipe can be sold on the Auction House to Alliance Blacksmiths for a... nominal fee.\n\nOnly naturally accessible to Horde Blacksmiths, this recipe is not soulbound and can be mailed to Horde alts.",
+							description = THIS_RECIPE_CAN_BE_SOLD_ON_THE_AUCTION_8A0C7_DESCRIPTION,
 							-- #endif
 					}),
 				},
@@ -1583,11 +1937,10 @@ maproot(KALIMDOR, ORGRIMMAR, {
 			}),
 			q(32673, {	-- Learn To Ride (Goblin)
 				-- #if BEFORE 10.1.5
-				description =
 					-- #if AFTER SL
-					"This quest is available to Goblins upon reaching level 10.",
+					description = THIS_QUEST_IS_AVAILABLE_TO_GOBLINS_UPON_REACHING_DESCRIPTION,
 					-- #else
-					"This quest is available to Goblins upon reaching level 20.",
+					description = THIS_QUEST_IS_AVAILABLE_TO_GOBLINS_UPON_REACHING_300BF_DESCRIPTION,
 					-- #endif
 				-- #endif
 				timeline = { ADDED_5_2_0, REMOVED_10_1_5 },
@@ -1604,11 +1957,10 @@ maproot(KALIMDOR, ORGRIMMAR, {
 			}),
 			q(32669, {	-- Learn To Ride (Orc)
 				-- #if BEFORE 10.1.5
-				description =
 					-- #if AFTER SL
-					"This quest is available to Orcs upon reaching level 10.",
+					description = THIS_QUEST_IS_AVAILABLE_TO_ORCS_UPON_REACHING_DESCRIPTION,
 					-- #else
-					"This quest is available to Orcs upon reaching level 20.",
+					description = THIS_QUEST_IS_AVAILABLE_TO_ORCS_UPON_REACHING_14835_DESCRIPTION,
 					-- #endif
 				-- #endif
 				timeline = { ADDED_5_2_0, REMOVED_10_1_5 },
@@ -1625,11 +1977,10 @@ maproot(KALIMDOR, ORGRIMMAR, {
 			}),
 			q(32667, {	-- Learn To Ride (Pandaren)
 				-- #if BEFORE 10.1.5
-				description =
 					-- #if AFTER SL
-					"This quest is available to Pandaren upon reaching level 10.",
+					description = THIS_QUEST_IS_AVAILABLE_TO_PANDAREN_UPON_REACHING_DESCRIPTION,
 					-- #else
-					"This quest is available to Pandaren upon reaching level 20.",
+					description = THIS_QUEST_IS_AVAILABLE_TO_PANDAREN_UPON_REACHING_99290_DESCRIPTION,
 					-- #endif
 				-- #endif
 				timeline = { ADDED_5_2_0, REMOVED_10_1_5 },
@@ -1645,7 +1996,7 @@ maproot(KALIMDOR, ORGRIMMAR, {
 				DisablePartySync = true,
 			}),
 			q(14086, {	-- Learn to Ride in Orgrimmar
-				description = "The pamphlet that starts this quest is sent to Orcs in their Mailbox upon reaching the specified level.",
+				description = THE_PAMPHLET_THAT_STARTS_THIS_QUEST_IS_SENT_7CFA0_DESCRIPTION,
 				qs = 46880,	-- Riding Training Pamphlet (QS!)
 				timeline = { ADDED_3_3_0, REMOVED_4_0_3 },
 				races = { ORC },
@@ -1791,11 +2142,10 @@ maproot(KALIMDOR, ORGRIMMAR, {
 				}),
 			}),
 			q(2752, {	-- On Iron Pauldrons
-				description =
 					-- #if AFTER CATA
-					"This questline begins with the quest 'Barbaric Battlements', which requires Classic Blacksmithing skill level 140.",
+					description = THIS_QUESTLINE_BEGINS_WITH_THE_QUEST_BARBARIC_BATTLEMENTS_58F3E_DESCRIPTION,
 					-- #else
-					"This questline begins with the quest 'Barbaric Battlements', which requires Blacksmithing skill level 140.",
+					description = [[~L.THIS_QUESTLINE_BEGINS_WITH_THE_QUEST_BARBARIC_BATTLEMENTS_73DC2_DESCRIPTION]],
 					-- #endif
 				sourceQuest = 2751,	-- Barbaric Battlements
 				qg = 7790,	-- Orokk Omosh
@@ -1818,13 +2168,12 @@ maproot(KALIMDOR, ORGRIMMAR, {
 						cost = {{ "i", 7956, 4 }},	-- 4x Bronze Warhammer
 					}),
 					i(7978, {	-- Plans: Barbaric Iron Shoulders (RECIPE!)
-					description =
 						-- #if AFTER 9.2.5
-						"This recipe can be sold on the Auction House to Alliance Blacksmiths for a... nominal fee.\n\nOnly naturally accessible to Horde Blacksmiths, this recipe is not soulbound and can be mailed to both Alliance and Horde alts.",
+						description = THIS_RECIPE_CAN_BE_SOLD_ON_THE_AUCTION_DESCRIPTION,
 						-- #elseif BEFORE 6.0.2
-						"This recipe can be sold on the Neutral Auction House to Alliance Blacksmiths for a... nominal fee.\n\nOnly naturally accessible to Horde Blacksmiths, this recipe is not soulbound and can be mailed to Horde alts.",
+						description = [[~L.THIS_RECIPE_CAN_BE_SOLD_ON_THE_NEUTRAL_DESCRIPTION]],
 						-- #else
-						"This recipe can be sold on the Auction House to Alliance Blacksmiths for a... nominal fee.\n\nOnly naturally accessible to Horde Blacksmiths, this recipe is not soulbound and can be mailed to Horde alts.",
+						description = THIS_RECIPE_CAN_BE_SOLD_ON_THE_AUCTION_8A0C7_DESCRIPTION,
 						-- #endif
 					}),
 				},
@@ -2079,7 +2428,7 @@ maproot(KALIMDOR, ORGRIMMAR, {
 				lvl = lvlsquish(120, 120, 50),
 			}),
 			q(75519, {	-- The Long Hunt
-				description = "Probably, Undead need to complete The Hidden Need and I Am Forsaken, while non-Undead only need to complete Most Loyal. Undead are offered this quest in Undercity, while non-Undead are offered this quest in Orgrimmar.",
+				description = PROBABLY_UNDEAD_NEED_TO_COMPLETE_THE_HIDDEN_NEED_DESCRIPTION,
 				sourceQuests = {
 					57376,	-- The Hidden Need
 					72867,	-- I Am Forsaken
@@ -2262,11 +2611,10 @@ maproot(KALIMDOR, ORGRIMMAR, {
 				},
 			}),
 			q(2753, {	-- Trampled Under Foot
-				description =
 					-- #if AFTER CATA
-					"This questline begins with the quest 'Barbaric Battlements', which requires Classic Blacksmithing skill level 140.",
+					description = THIS_QUESTLINE_BEGINS_WITH_THE_QUEST_BARBARIC_BATTLEMENTS_58F3E_DESCRIPTION,
 					-- #else
-					"This questline begins with the quest 'Barbaric Battlements', which requires Blacksmithing skill level 140.",
+					description = [[~L.THIS_QUESTLINE_BEGINS_WITH_THE_QUEST_BARBARIC_BATTLEMENTS_73DC2_DESCRIPTION]],
 					-- #endif
 				sourceQuest = 2752,	-- On Iron Pauldrons
 				qg = 7790,	-- Orokk Omosh
@@ -2292,13 +2640,12 @@ maproot(KALIMDOR, ORGRIMMAR, {
 						cost = {{ "i", 3842, 2 }},	-- 2x Green Iron Leggings
 					}),
 					i(7981, {	-- Plans: Barbaric Iron Boots (RECIPE!)
-					description =
 						-- #if AFTER 9.2.5
-						"This recipe can be sold on the Auction House to Alliance Blacksmiths for a... nominal fee.\n\nOnly naturally accessible to Horde Blacksmiths, this recipe is not soulbound and can be mailed to both Alliance and Horde alts.",
+						description = THIS_RECIPE_CAN_BE_SOLD_ON_THE_AUCTION_DESCRIPTION,
 						-- #elseif BEFORE 6.0.2
-						"This recipe can be sold on the Neutral Auction House to Alliance Blacksmiths for a... nominal fee.\n\nOnly naturally accessible to Horde Blacksmiths, this recipe is not soulbound and can be mailed to Horde alts.",
+						description = [[~L.THIS_RECIPE_CAN_BE_SOLD_ON_THE_NEUTRAL_DESCRIPTION]],
 						-- #else
-						"This recipe can be sold on the Auction House to Alliance Blacksmiths for a... nominal fee.\n\nOnly naturally accessible to Horde Blacksmiths, this recipe is not soulbound and can be mailed to Horde alts.",
+						description = THIS_RECIPE_CAN_BE_SOLD_ON_THE_AUCTION_8A0C7_DESCRIPTION,
 						-- #endif
 					}),
 				},
@@ -2341,7 +2688,7 @@ maproot(KALIMDOR, ORGRIMMAR, {
 				-- #elseif AFTER 9.0.3
 				groups = {
 					n(14720, {	-- High Overlord Saurfang
-						description = "Saurfang will not give you any quests after turning in 'Warchief's Command: Twilight Highlands!'. You can get the proper beginning of the Twilight Highland intro questline from Eitrigg in the same room, with the quest 'Machines of War'.\n\nThe same applies for the quest 'Saurfang Will be Pleased', where the continuation yet again is obtained from Eitrigg with the quest 'Traitor's Bait'.",
+						description = SAURFANG_WILL_NOT_GIVE_YOU_ANY_QUESTS_AFTER_DESCRIPTION,
 					}),
 				},
 				-- #endif
@@ -2416,7 +2763,7 @@ maproot(KALIMDOR, ORGRIMMAR, {
 			}),
 			-- #endif
 			q(7660, {	-- Wolf Swapping - Arctic Wolf
-				description = "If you are one of the poor unfortunate souls that turned in your unique mount for one of the generic mounts I'm so sorry.",
+				description = [[~L.IF_YOU_ARE_ONE_OF_THE_POOR_UNFORTUNATE_DESCRIPTION]],
 				qg = 3362,	-- Ogunaro Wolfrunner
 				coords = {
 					-- #if AFTER CATA
@@ -2437,7 +2784,7 @@ maproot(KALIMDOR, ORGRIMMAR, {
 				},
 			}),
 			q(7661, {	-- Wolf Swapping - Red Wolf
-				description = "If you are one of the poor unfortunate souls that turned in your unique mount for one of the generic mounts I'm so sorry.",
+				description = [[~L.IF_YOU_ARE_ONE_OF_THE_POOR_UNFORTUNATE_DESCRIPTION]],
 				qg = 3362,	-- Ogunaro Wolfrunner
 				coords = {
 					-- #if AFTER CATA
@@ -2458,7 +2805,7 @@ maproot(KALIMDOR, ORGRIMMAR, {
 				},
 			}),
 			q(60963, {	-- Wrath of the Lich King: Onward to Adventure in Northrend
-				description = "Complete the prerequisite quest, switch to another timeline, then switch back to Wrath of the Lich King and you will get this quest.",
+				description = COMPLETE_THE_PREREQUISITE_QUEST_SWITCH_TO_ANOTHER_TIMELINE_F5965_DESCRIPTION,
 				sourceQuest = 60097,	-- Wrath of the Lich King: To Northrend!
 				qg = 167032,	-- Chromie <Emissary of the Bronze Dragonflight>
 				coord = { 40.8, 79.9, ORGRIMMAR },
@@ -2720,7 +3067,7 @@ maproot(KALIMDOR, ORGRIMMAR, {
 			-- #else
 			n(12793, {	-- Brave Stonehide <Officer Accessories Quartermaster>
 				-- #if BEFORE TBC
-				description = "Found within the Hall of Legends.",
+				description = [[~L.FOUND_WITHIN_THE_HALL_OF_LEGENDS_DESCRIPTION]],
 				maps = { ORGRIMMAR },
 				-- #endif
 				coords = {
@@ -2830,7 +3177,7 @@ maproot(KALIMDOR, ORGRIMMAR, {
 				},
 			}),
 			n(3367, {	-- Felika <Trade Supplies>
-				description = "This NPC walks between the Valley of Wisdom and Valley of Strength on the right path.",
+				description = [[~L.THIS_NPC_WALKS_BETWEEN_THE_VALLEY_OF_WISDOM_DESCRIPTION]],
 				coords = {
 					-- #if AFTER CATA
 					{ 48.4, 47.8, ORGRIMMAR },
@@ -2884,7 +3231,7 @@ maproot(KALIMDOR, ORGRIMMAR, {
 				},
 			}),
 			n(261262, {	-- Gabbi <Promotional Decor Resupply>
-				description = "This Vendor sells additional copies of the Promotional Decor only to players that have obtained it when the Promotion was active.",
+				description = [[~L.THIS_VENDOR_SELLS_ADDITIONAL_COPIES_OF_THE_PROMOTIONAL_DESCRIPTION]],
 				coord = { 48.4, 81.0, ORGRIMMAR },
 				races = HORDE_ONLY,
 				timeline = { ADDED_12_0_0 },
@@ -3149,7 +3496,7 @@ maproot(KALIMDOR, ORGRIMMAR, {
 				races = HORDE_ONLY,
 				groups = TIER_TWELVE_GROUPS,
 				-- #if AFTER 4.2.0
-				description = "Sells gear related to Cataclysm raid tier 12 (Firelands) as well as Baradin Hold.",
+				description = [[~L.SELLS_GEAR_RELATED_TO_CATACLYSM_RAID_TIER_FIRELANDS_DESCRIPTION]],
 				-- #endif
 			}),
 			n(3335, {	-- Hagrus <Reagents>
@@ -3220,7 +3567,7 @@ maproot(KALIMDOR, ORGRIMMAR, {
 				races = HORDE_ONLY,
 				groups = TIER_THIRTEEN_GROUPS,
 				-- #if AFTER 4.3.0
-				description = "Sells gear related to Cataclysm raid tier 13 (Dragon Soul).",
+				description = [[~L.SELLS_GEAR_RELATED_TO_CATACLYSM_RAID_TIER_DRAGON_DESCRIPTION]],
 				-- #endif
 			}),
 			n(3410, {	-- Jin'sora <Bow Merchant>
@@ -3444,11 +3791,10 @@ maproot(KALIMDOR, ORGRIMMAR, {
 					-- #endif
 				},
 				races = HORDE_ONLY,
-				description =
 					-- #if AFTER 10.1
-					"This NPC is only available on July 4th.",
+					description = [[~L.THIS_NPC_IS_ONLY_AVAILABLE_ON_JULY_4TH_DESCRIPTION]],
 					-- #else
-					"This NPC is only available on July 4th (US) or September 30th (EU).",
+					description = [[~L.THIS_NPC_IS_ONLY_AVAILABLE_ON_JULY_4TH_136FA_DESCRIPTION]],
 					-- #endif
 				groups = {
 					i(8626),	-- Blue Sparkler
@@ -3610,7 +3956,7 @@ maproot(KALIMDOR, ORGRIMMAR, {
 			}),
 			-- #else
 			n(12792, {	-- Lady Palanseer <Armor Quartermaster>
-				description = "Found within the Hall of Legends.",
+				description = [[~L.FOUND_WITHIN_THE_HALL_OF_LEGENDS_DESCRIPTION]],
 				timeline = { REMOVED_3_0_2 },
 				races = HORDE_ONLY,
 				groups = {
@@ -4111,7 +4457,7 @@ maproot(KALIMDOR, ORGRIMMAR, {
 				coord = { 41.0, 79.8, ORGRIMMAR },
 				timeline = { ADDED_4_0_1 },
 				-- #if AFTER 7.3.5.25961
-				description = "This NPC is only visible if you have not yet unlocked the allied race Highmountain Tauren.",
+				description = THIS_NPC_IS_ONLY_VISIBLE_IF_YOU_HAVE_DESCRIPTION,
 				OnUpdate = [[function(t,parent,defaultUpdate)
 					if _.MODE_DEBUG or (defaultUpdate(t,parent) and not ATTAccountWideData.Achievements[12452]) then
 						t.visible = true;
@@ -4156,7 +4502,7 @@ maproot(KALIMDOR, ORGRIMMAR, {
 			}),
 			-- #endif
 			n(256119, {	-- Lonalo <Traveling Book Shop>
-				description = "Not all items are sold each day.",
+				description = [[~L.NOT_ALL_ITEMS_ARE_SOLD_EACH_DAY_DESCRIPTION]],
 				coord = { 58.6, 50.3, ORGRIMMAR },
 				timeline = { ADDED_11_2_7 },
 				races = HORDE_ONLY,
@@ -4481,7 +4827,7 @@ maproot(KALIMDOR, ORGRIMMAR, {
 				},
 			}),
 			n(169166, {	-- Provisioner Jin'hake
-				description = "Only sells items once the achievement |cffebae34Exile's Reach|r [14222] is completed.",
+				description = [[~L.ONLY_SELLS_ITEMS_ONCE_THE_ACHIEVEMENT_EXILES_REACH_DESCRIPTION]],
 				coord = { 72.6, 44.6, ORGRIMMAR },
 				timeline = { ADDED_9_0_1 },
 				races = HORDE_ONLY,
@@ -4507,7 +4853,7 @@ maproot(KALIMDOR, ORGRIMMAR, {
 			}),
 			n(12796, {	-- Raider Bork <War Mount Quartermaster> [WRATH+] / Raider Bork <Mount Quartermaster>
 					-- #if BEFORE WRATH
-					description = "Found within the Hall of Legends.",
+					description = [[~L.FOUND_WITHIN_THE_HALL_OF_LEGENDS_DESCRIPTION]],
 					-- #else
 					coord = { 41.8, 72.6, ORGRIMMAR },
 					-- #endif
@@ -4666,7 +5012,7 @@ maproot(KALIMDOR, ORGRIMMAR, {
 				timeline = { ADDED_4_3_0 },
 				races = HORDE_ONLY,
 				groups = TIER_ELEVEN_GROUPS,
-				description = "Sells gear related to Cataclysm raid tier 11 (Throne of the Four Winds, Blackwing Descent, and Bastion of Twilight) as well as Baradin Hold.",
+				description = [[~L.SELLS_GEAR_RELATED_TO_CATACLYSM_RAID_TIER_THRONE_DESCRIPTION]],
 			}),
 			-- #if AFTER CATA
 			n(3319, {	-- Sana <Mail Armor Merchant>
@@ -4778,7 +5124,7 @@ maproot(KALIMDOR, ORGRIMMAR, {
 			}),
 			-- #if BEFORE CATA
 			n(14581, {	-- Sergeant Thunderhorn <Weapons Quartermaster>
-				description = "Found within the Hall of Legends.",
+				description = [[~L.FOUND_WITHIN_THE_HALL_OF_LEGENDS_DESCRIPTION]],
 				races = HORDE_ONLY,
 				groups = {
 					i(18831),	-- High Warlord's Battle Axe
@@ -5243,7 +5589,7 @@ maproot(KALIMDOR, ORGRIMMAR, {
 				},
 			}),
 			n(8404, {	-- Xan'tish <Snake Vendor>
-				description = "This NPC walks around in a circle in the Valley of Spirits.",
+				description = [[~L.THIS_NPC_WALKS_AROUND_IN_A_CIRCLE_IN_DESCRIPTION]],
 				coords = {
 					-- #if AFTER CATA
 					{ 34.0, 67.6, ORGRIMMAR },

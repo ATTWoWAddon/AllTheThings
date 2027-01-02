@@ -2,6 +2,26 @@
 --   D U N G E O N S  &  R A I D S  M O D U L E    --
 -----------------------------------------------------
 
+-- Descriptions used by this file.
+local FOUND_BY_THE_RIGHT_STAIRS_NEAR_THE_SECOND_DESCRIPTION = createLocalizationString({
+	readable = "Found by the right stairs near the second boss. You may need another player to be caugh...",
+	constant = "FOUND_BY_THE_RIGHT_STAIRS_NEAR_THE_SECOND_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Found by the right stairs near the second boss. You may need another player to be caught by the nearby guard to be able to buy from the vendor yourself.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "位于第二个首领附近的右侧楼梯旁。你可能需要让另一名玩家被附近的守卫抓住，才能亲自向该商人购买物品。",
+		-- TODO: tw = "",
+	},
+});
+
 root(ROOTS.Instances, expansion(EXPANSION.TWW, {
 	inst(1274, {	-- City of Threads
 		coord = { 46.7, 63.4, AZJ_KAHET },
@@ -23,7 +43,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TWW, {
 			}),
 			n(VENDORS, {
 				n(227607, {	-- Fliq'ri <Mistress of Minions>
-					description = "Found by the right stairs near the second boss. You may need another player to be caught by the nearby guard to be able to buy from the vendor yourself.",
+					description = FOUND_BY_THE_RIGHT_STAIRS_NEAR_THE_SECOND_DESCRIPTION,
 					coord = { 74.7, 48.8, 2343 },
 					groups = {
 						i(226191),	-- Web Pet Leash (TOY!)

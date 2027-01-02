@@ -2,6 +2,26 @@
 --     H O L I D A Y S  M O D U L E       --
 --------------------------------------------
 
+-- Descriptions used by this file.
+local GRANTED_BY_THE_MASTER_ANGLER_AURA_FOR_THE_DESCRIPTION = createLocalizationString({
+	readable = "Granted by the Master Angler! aura for the week after winning the contest.",
+	constant = "GRANTED_BY_THE_MASTER_ANGLER_AURA_FOR_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Granted by the Master Angler! aura for the week after winning the contest.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "赢得比赛后的那一周内，由“钓鱼大师！”光环效果赋予。",
+		-- TODO: tw = "",
+	},
+});
+
 root(ROOTS.Holidays, applyevent(EVENTS.STRANGLETHORN_FISHING_EXTRAVAGANZA, n(createHeader({
 	readable = "Stranglethorn Fishing Extravaganza",
 	icon = [[_.asset("Holiday_STV_Fishing")]],
@@ -20,7 +40,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.STRANGLETHORN_FISHING_EXTRAVAGANZA, n(cre
 		tw = "荊棘谷釣魚大賽",
 	},
 }), {
-	description = "The Stranglethorn Fishing Extravaganza is a weekly fishing event held every Sunday in Stranglethorn Vale. There is a highly competitive fishing contest and a more casual rare fish turn-in for this event.",
+	description = [[~L.THE_STRANGLETHORN_FISHING_EXTRAVAGANZA_IS_A_WEEKLY_FISHING_DESCRIPTION]],
 	maps = { MAP.STRANGLETHORN_VALE },
 	groups = {
 		n(QUESTS, {
@@ -72,7 +92,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.STRANGLETHORN_FISHING_EXTRAVAGANZA, n(cre
 						timeline = { TIMELINE.ADDED_1_60_1 },
 					}),
 					title(37, {	-- Master Angler <Name>
-						description = "Granted by the Master Angler! aura for the week after winning the contest.",
+						description = GRANTED_BY_THE_MASTER_ANGLER_AURA_FOR_THE_DESCRIPTION,
 						timeline = { TIMELINE.ADDED_1_60_1 },
 						collectible = false,
 					}),

@@ -1,6 +1,27 @@
 -------------------------------------------
 --    C H A R A C T E R   M O D U L E    --
 -------------------------------------------
+
+-- Descriptions used by this file.
+local THESE_ARE_GAINED_BY_CREATING_A_LEVEL_TRIAL_059C8_DESCRIPTION = createLocalizationString({
+	readable = "These are gained by creating a Level 60 Trial of that particular class. Each class has...",
+	constant = "THESE_ARE_GAINED_BY_CREATING_A_LEVEL_TRIAL_059C8_DESCRIPTION",
+	export = true,
+	text = {
+		en = "These are gained by creating a Level 60 Trial of that particular class. Each class has one default spec except Shamans, Druids and Hunters.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "这些是通过创建该职业的60级职业试玩角色获得的。除萨满祭司、德鲁伊和猎人外，每个职业只有一个默认专精。",
+		-- TODO: tw = "",
+	},
+});
+
 root(ROOTS.Character, n(CLASS_TRIAL, {
 	expansion(EXPANSION.DF, {
 		header(HEADERS.Achievement, 14783, {
@@ -9,7 +30,7 @@ root(ROOTS.Character, n(CLASS_TRIAL, {
 			-- Note: [As of October 13th, 2020 Level 110 trials became Level 48 trials]
 			-- Note: [As of November 11th, 2021 48 Trials became 50 Trials with a mix of ids from 48 Trials and 50 (SL Char Boost)]
 			-- Note: BETA 10.0.2 50 Trials became 60 Trials
-			description = "These are gained by creating a Level 60 Trial of that particular class. Each class has one default spec except Shamans, Druids and Hunters.",
+			description = THESE_ARE_GAINED_BY_CREATING_A_LEVEL_TRIAL_059C8_DESCRIPTION,
 			lvl = 60,
 			timeline = {ADDED_10_0_0},
 			groups = {

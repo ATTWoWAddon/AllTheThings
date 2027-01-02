@@ -2,6 +2,152 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local FOUND_IN_RAZORTHORN_RISE_ON_THE_MOUNTAIN_RANGE_DESCRIPTION = createLocalizationString({
+	readable = "Found in Razorthorn Rise, on the mountain range between Hellfire Peninsula and Terokkar...",
+	constant = "FOUND_IN_RAZORTHORN_RISE_ON_THE_MOUNTAIN_RANGE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Found in Razorthorn Rise, on the mountain range between Hellfire Peninsula and Terokkar Forest. Flying is required.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "分布在刺棘高地，即地狱火半岛与泰罗卡森林之间的山脉上。需要骑乘飞行坐骑才能到达。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_IS_A_TAMEABLE_HUNTER_PET_THAT_HAS_DESCRIPTION = createLocalizationString({
+	readable = "This is a tameable hunter pet that has no notable drops.",
+	constant = "THIS_IS_A_TAMEABLE_HUNTER_PET_THAT_HAS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This is a tameable hunter pet that has no notable drops.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "这是一种可驯服的猎人宠物，没有值得注意的掉落。",
+		-- TODO: tw = "",
+	},
+});
+local SUMMONS_ONE_OF_RARES_USING_TIME_LOST_SCROLLS_DESCRIPTION = createLocalizationString({
+	readable = "Summons one of 4 Rares using 10 Time-Lost Scrolls. See Terokk's description for more info.",
+	constant = "SUMMONS_ONE_OF_RARES_USING_TIME_LOST_SCROLLS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Summons one of 4 Rares using 10 Time-Lost Scrolls. See Terokk's description for more info.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "可以召唤4个稀有生物之一，需要使用10张时光迷失卷轴。更多信息请参阅泰罗克的描述。",
+		-- TODO: tw = "",
+	},
+});
+local THE_PROCESS_TO_SUMMON_THIS_BOSS_IS_AS_DESCRIPTION = createLocalizationString({
+	readable = "The process to summon this boss is as follows. 1. Collect Shadow Dust from mobs in Sket...",
+	constant = "THE_PROCESS_TO_SUMMON_THIS_BOSS_IS_AS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "The process to summon this boss is as follows.\n\n1. Collect Shadow Dust from mobs in Skettis.\n2. Turn in 6 Shadow Dust to Severin for the quest More Shadow Dust to obtain Elixir of Shadows.\n3. Drink the elixir to gain a 20-minute buff that allows you to see Time-Lost mobs around Skettis.\n4. Kill these mobs to obtain Time-Lost Scrolls (40 required per summon).\n5. Make sure you are on the Adversarial Blood quest if this is your first time; it begins with the quest Ishaal's Almanac.\n6. Go to a skull pile and use 10 Time-Lost Scrolls to summon boss. (Darkscreecher Akkarai [Akkarai's Talons], Karrog [Karrog's Spine], Gezzarak the Huntress [Gezzarak's Claws], Vakkiz the Windrager [Vakkiz's Scale]).\n7. Take these 4 items to Hazzik to complete Adversarial Blood which rewards a Time-Lost Offering.\n8. Use the Time-Lost Offering at the Ancient Skull Pile on middle island to summon Terokk. (It has about a 15-minute spawn timer)",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "召唤这个首领的流程如下。\n\n1. 在斯克提斯击杀怪物，收集暗影之尘。\n2. 向塞弗林上交6份暗影之尘，完成任务‘更多的暗影之尘’，获得暗影药剂。\n3. 喝下药剂，获得持续20分钟的增益效果，使你能够看见斯克提斯周边的时光迷失怪物。\n4. 击杀这些怪物，获得时光迷失卷轴（每次召唤需要40张）。\n5. 如果你是第一次做，请确保你已经接取了‘血仇’任务；它从任务‘伊沙尔的历书’开始。\n6. 前往头骨堆，使用10张时光迷失卷轴召唤首领。（黑暗尖啸者阿卡拉伊［阿卡拉伊的利爪］、卡洛格［卡洛格的脊骨］、女猎手盖扎拉克［盖扎拉克的爪子］、风怒者瓦基兹［瓦基兹的鳞片］）。\n7. 把这4件物品交给哈吉克，完成任务‘血仇’，奖励时光迷失供品。\n8. 在中间岛屿的远古头骨堆使用时光迷失供品，召唤泰罗克。（它大约有15分钟的刷新时间）",
+		-- TODO: tw = "",
+	},
+});
+local THIS_BAG_IS_EXCLUSIVE_TO_THE_DAILY_QUEST_DESCRIPTION = createLocalizationString({
+	readable = "This bag is exclusive to the daily quest 'Crocolisk in the City'.",
+	constant = "THIS_BAG_IS_EXCLUSIVE_TO_THE_DAILY_QUEST_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This bag is exclusive to the daily quest 'Crocolisk in the City'.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "这个袋子是日常任务‘城里的鳄鱼’专属奖励。",
+		-- TODO: tw = "",
+	},
+});
+local SHARED_REWARD_BAG_FOR_ALL_THE_NON_CROC_DESCRIPTION = createLocalizationString({
+	readable = "Shared reward bag for all the non-Croc dailies.",
+	constant = "SHARED_REWARD_BAG_FOR_ALL_THE_NON_CROC_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Shared reward bag for all the non-Croc dailies.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "所有非鳄鱼类日常任务共用的奖励袋。",
+		-- TODO: tw = "",
+	},
+});
+local CAN_BE_TURNED_IN_TO_THE_NPC_NAMED_DESCRIPTION = createLocalizationString({
+	readable = "Can be turned in to the NPC named Vekax for Outcast's Cache and reputation with the Low...",
+	constant = "CAN_BE_TURNED_IN_TO_THE_NPC_NAMED_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Can be turned in to the NPC named Vekax for Outcast's Cache and reputation with the Lower City up to Honored, and again when at Exalted. Each turn in requires 30 Arakkoa Feathers. Vekax can be found in the northwestern section of the Lower City in Shattrath.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "可以交给名为维卡克斯的非玩家角色，换取流亡者的储物箱以及贫民窟声望，声望可提升至尊敬；达到崇拜后还能再次上交。每次上交需要30根鸦人羽毛。维卡克斯位于沙塔斯城的贫民窟西北部。",
+		-- TODO: tw = "",
+	},
+});
+local CAN_BE_TURNED_IN_TO_THE_NPC_NAMED_5B715_DESCRIPTION = createLocalizationString({
+	readable = "Can be turned in to the NPC named Vekax for Outcast's Cache and reputation with the Low...",
+	constant = "CAN_BE_TURNED_IN_TO_THE_NPC_NAMED_5B715_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Can be turned in to the NPC named Vekax for Outcast's Cache and reputation with the Lower City up to Honored. Each turn in requires 30 Arakkoa Feathers. Vekax can be found in the northwestern section of the Lower City in Shattrath.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "可以交给名为维卡克斯的非玩家角色，换取流亡者的储物箱以及贫民窟声望，声望可提升至尊敬。每次上交需要30根鸦人羽毛。维卡克斯位于沙塔斯城的贫民窟西北部。",
+		-- TODO: tw = "",
+	},
+});
+
 ExportDB.OnTooltipDB.ForSkyguard = [[~function(t, tooltipInfo)
 	local reputation = t.reputation;
 	if reputation < 42000 then
@@ -131,7 +277,7 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 				}},
 				groups = {
 					pet(514, {	-- Flayer Youngling (PET!)
-						description = "Found in Razorthorn Rise, on the mountain range between Hellfire Peninsula and Terokkar Forest. Flying is required.",
+						description = FOUND_IN_RAZORTHORN_RISE_ON_THE_MOUNTAIN_RANGE_DESCRIPTION,
 					}),
 					pet(517),	-- Warpstalker Hatchling (PET!)
 				},
@@ -1714,7 +1860,7 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					},
 				}),
 				n(21724, {	-- Hawkbane
-					description = "This is a tameable hunter pet that has no notable drops.",
+					description = THIS_IS_A_TAMEABLE_HUNTER_PET_THAT_HAS_DESCRIPTION,
 					coord = { 76.2, 81.2, TEROKKAR_FOREST },
 				}),
 				n(18685, {	-- Okrek
@@ -1740,7 +1886,7 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					},
 				}),
 				o(185913, {	-- Skull Pile
-					description = "Summons one of 4 Rares using 10 Time-Lost Scrolls. See Terokk's description for more info.",
+					description = SUMMONS_ONE_OF_RARES_USING_TIME_LOST_SCROLLS_DESCRIPTION,
 					coords = {
 						{ 69.7, 74.7, TEROKKAR_FOREST },
 						{ 70.1, 79.4, TEROKKAR_FOREST },
@@ -1792,7 +1938,7 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					},
 				}),
 				n(21838, {	-- Terokk
-					description = "The process to summon this boss is as follows.\n\n1. Collect Shadow Dust from mobs in Skettis.\n2. Turn in 6 Shadow Dust to Severin for the quest More Shadow Dust to obtain Elixir of Shadows.\n3. Drink the elixir to gain a 20-minute buff that allows you to see Time-Lost mobs around Skettis.\n4. Kill these mobs to obtain Time-Lost Scrolls (40 required per summon).\n5. Make sure you are on the Adversarial Blood quest if this is your first time; it begins with the quest Ishaal's Almanac.\n6. Go to a skull pile and use 10 Time-Lost Scrolls to summon boss. (Darkscreecher Akkarai [Akkarai's Talons], Karrog [Karrog's Spine], Gezzarak the Huntress [Gezzarak's Claws], Vakkiz the Windrager [Vakkiz's Scale]).\n7. Take these 4 items to Hazzik to complete Adversarial Blood which rewards a Time-Lost Offering.\n8. Use the Time-Lost Offering at the Ancient Skull Pile on middle island to summon Terokk. (It has about a 15-minute spawn timer)",
+					description = THE_PROCESS_TO_SUMMON_THIS_BOSS_IS_AS_DESCRIPTION,
 					provider = { "o", 185928 },	-- Ancient Skull Pile
 					coord = { 66.2, 77.5, TEROKKAR_FOREST },
 					cost = { { "i", 32720, 1 } },	-- Time-Lost Offering
@@ -1813,7 +1959,7 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 			}),
 			n(REWARDS, {
 				container(35348, {	-- Bag of Fishing Treasures
-					description = "This bag is exclusive to the daily quest 'Crocolisk in the City'.",
+					description = THIS_BAG_IS_EXCLUSIVE_TO_THE_DAILY_QUEST_DESCRIPTION,
 					timeline = { ADDED_2_4_0 },
 					groups = {
 						i(34834),	-- Recipe: Captain Rumsey's Lager (RECIPE!)
@@ -1832,7 +1978,7 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					},
 				}),
 				container(34863, {	-- Bag of Fishing Treasures
-					description = "Shared reward bag for all the non-Croc dailies.",
+					description = SHARED_REWARD_BAG_FOR_ALL_THE_NON_CROC_DESCRIPTION,
 					timeline = { ADDED_2_4_0 },
 					groups = {
 						i(34834),	-- Recipe: Captain Rumsey's Lager (RECIPE!)
@@ -1999,11 +2145,10 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 			}),
 			n(ZONE_DROPS, {
 				i(25719, {	-- Arakkoa Feather
-					description =
 						-- #if AFTER 8.2.5
-						"Can be turned in to the NPC named Vekax for Outcast's Cache and reputation with the Lower City up to Honored, and again when at Exalted. Each turn in requires 30 Arakkoa Feathers. Vekax can be found in the northwestern section of the Lower City in Shattrath.",
+						description = CAN_BE_TURNED_IN_TO_THE_NPC_NAMED_DESCRIPTION,
 						-- #else
-						"Can be turned in to the NPC named Vekax for Outcast's Cache and reputation with the Lower City up to Honored. Each turn in requires 30 Arakkoa Feathers. Vekax can be found in the northwestern section of the Lower City in Shattrath.",
+						description = CAN_BE_TURNED_IN_TO_THE_NPC_NAMED_5B715_DESCRIPTION,
 						-- #endif
 					coords = {
 						{ 24.7, 72.6, TEROKKAR_FOREST },	-- Veil Lithic

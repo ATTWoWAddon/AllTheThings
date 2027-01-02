@@ -2,6 +2,44 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local YOU_NEED_TO_BE_CREATIVE_AND_STACK_SURROUNDING_DESCRIPTION = createLocalizationString({
+	readable = "You need to be creative and stack surrounding Sturdy Crystals on top of one another. If...",
+	constant = "YOU_NEED_TO_BE_CREATIVE_AND_STACK_SURROUNDING_DESCRIPTION",
+	export = true,
+	text = {
+		en = "You need to be creative and stack surrounding Sturdy Crystals on top of one another.\nIf you make a mistake, you can reset the whole construction through nearby Recalibration Node.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "你需要发挥创意，将周围的坚固水晶一块叠一块地堆起来。\n如果弄错了，可以通过附近的重校准节点重置整个堆叠结构。",
+		-- TODO: tw = "",
+	},
+});
+local YOUR_CHARACTER_NEEDS_TO_COMMIT_SUDOKU_BY_FLYING_DESCRIPTION = createLocalizationString({
+	readable = "Your character needs to commit sudoku by flying beyond the map's boundaries.",
+	constant = "YOUR_CHARACTER_NEEDS_TO_COMMIT_SUDOKU_BY_FLYING_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Your character needs to commit sudoku by flying beyond the map's boundaries.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "你的角色需要飞出地图边界，来一场“切腹自尽”。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.THE_MANTLE_VAULT, {
 	n(ACHIEVEMENTS, {
 		ach(64758, {	-- Boulderdash!
@@ -11,11 +49,11 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.THE_MANTLE_VAULT, {
 		ach(62397),	-- Eclipsed
 		ach(63387),	-- Explore the Mantle Vault
 		ach(64721, {	-- Generating Right Angles
-			description = "You need to be creative and stack surrounding Sturdy Crystals on top of one another.\nIf you make a mistake, you can reset the whole construction through nearby Recalibration Node.",
+			description = YOU_NEED_TO_BE_CREATIVE_AND_STACK_SURROUNDING_DESCRIPTION,
 			provider = { "o", 660773 },	-- Crystal-Encased Bounty
 		}),
 		ach(64717, {	-- I Just Wanted to Look
-			description = "Your character needs to commit sudoku by flying beyond the map's boundaries.",
+			description = YOUR_CHARACTER_NEEDS_TO_COMMIT_SUDOKU_BY_FLYING_DESCRIPTION,
 			coords = {
 				{ 0.7, 54.2, MAP.MIDNIGHT.THE_MANTLE_VAULT },
 				{ 0.9, 42.6, MAP.MIDNIGHT.THE_MANTLE_VAULT },

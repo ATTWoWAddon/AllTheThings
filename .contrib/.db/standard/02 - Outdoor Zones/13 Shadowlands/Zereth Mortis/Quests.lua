@@ -2,13 +2,105 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local CHANCE_FROM_FIRIM_DAILIES_DESCRIPTION = createLocalizationString({
+	readable = "Chance from Firim Dailies.",
+	constant = "CHANCE_FROM_FIRIM_DAILIES_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Chance from Firim Dailies.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "有几率从菲利姆的每日任务中获得。",
+		-- TODO: tw = "",
+	},
+});
+local TO_UNLOCK_COSMIC_TRANSPORT_DESCRIPTION = createLocalizationString({
+	readable = "to unlock cosmic transport",
+	constant = "TO_UNLOCK_COSMIC_TRANSPORT_DESCRIPTION",
+	export = true,
+	text = {
+		en = "to unlock cosmic transport",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "以解锁宇宙传送。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_DAILY_IS_AVAILABLE_AFTER_RESEARCHING_ALTONIAN_UNDERSTANDING_DESCRIPTION = createLocalizationString({
+	readable = "This Daily is available after researching Altonian Understanding",
+	constant = "THIS_DAILY_IS_AVAILABLE_AFTER_RESEARCHING_ALTONIAN_UNDERSTANDING_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This Daily is available after researching Altonian Understanding",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "研究“低音语理解”后即可接取此日常任务。",
+		-- TODO: tw = "",
+	},
+});
+local HAS_FORGE_TAP_FOR_THE_ACHIEVEMENT_DESCRIPTION = createLocalizationString({
+	readable = "Has Forge-tap for the achievement",
+	constant = "HAS_FORGE_TAP_FOR_THE_ACHIEVEMENT_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Has Forge-tap for the achievement",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "拥有成就所需的熔炉交互点。",
+		-- TODO: tw = "",
+	},
+});
+local HAS_CONTAINMENT_TRAP_FOR_THE_ACHIEVEMENT_DESCRIPTION = createLocalizationString({
+	readable = "Has Containment Trap for the achievement",
+	constant = "HAS_CONTAINMENT_TRAP_FOR_THE_ACHIEVEMENT_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Has Containment Trap for the achievement",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "拥有成就所需的禁锢陷阱。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(SHADOWLANDS, ZERETH_MORTIS, {
 	timeline = { ADDED_9_2_0 },
 	groups = {
 		n(QUESTS, {
 			n(REWARDS, {
 				i(190754, {	-- Firim's Specimen Container (TOY!)
-					description = "Chance from Firim Dailies.",
+					description = CHANCE_FROM_FIRIM_DAILIES_DESCRIPTION,
 				}),
 			}),
 			header(HEADERS.Achievement, 15259, {	-- Secrets of the First Ones
@@ -1076,7 +1168,7 @@ maproot(SHADOWLANDS, ZERETH_MORTIS, {
 					coord = { 47.2, 29.4, ZERETH_MORTIS },
 				}),
 				q(64889, {	-- Match Made in Zereth Mortis
-					description = "to unlock cosmic transport",
+					description = TO_UNLOCK_COSMIC_TRANSPORT_DESCRIPTION,
 					sourceQuests = {
 						65245,	-- Pop Goes the Devourer!
 						64888,	-- Borrowed Power
@@ -1904,7 +1996,7 @@ maproot(SHADOWLANDS, ZERETH_MORTIS, {
 				},
 			}),
 			q(65326, {	-- Circle of Strife
-				description = "This Daily is available after researching Altonian Understanding",
+				description = THIS_DAILY_IS_AVAILABLE_AFTER_RESEARCHING_ALTONIAN_UNDERSTANDING_DESCRIPTION,
 				sourceQuests = { 65432 },	-- Further Research: Dealic
 				provider = { "n", 180289 },	-- Mai Soh
 				coord = { 58.3, 50.0, ZERETH_MORTIS },
@@ -1923,7 +2015,7 @@ maproot(SHADOWLANDS, ZERETH_MORTIS, {
 				},
 			}),
 			q(65363, {	-- Dangerous State
-				description = "This Daily is available after researching Altonian Understanding",
+				description = THIS_DAILY_IS_AVAILABLE_AFTER_RESEARCHING_ALTONIAN_UNDERSTANDING_DESCRIPTION,
 				sourceQuests = { 65432 },	-- Further Research: Dealic
 				provider = { "n", 184434 },	-- Mai Ber
 				coord = { 58.4, 49.7, ZERETH_MORTIS },
@@ -2021,7 +2113,7 @@ maproot(SHADOWLANDS, ZERETH_MORTIS, {
 				},
 			}),
 			q(64579, {	-- Hollow Efforts
-				description = "Has Forge-tap for the achievement",
+				description = HAS_FORGE_TAP_FOR_THE_ACHIEVEMENT_DESCRIPTION,
 				sourceQuests = { 64230 },	-- Cyphers of the First Ones
 				provider = { "n", 177958 },	-- Firim
 				coord = { 34.2, 48.7, ZERETH_MORTIS },
@@ -2033,13 +2125,13 @@ maproot(SHADOWLANDS, ZERETH_MORTIS, {
 				},
 			}),
 			q(64592, {	-- Historic Protection
-				description = "This Daily is available after researching Altonian Understanding",
+				description = THIS_DAILY_IS_AVAILABLE_AFTER_RESEARCHING_ALTONIAN_UNDERSTANDING_DESCRIPTION,
 				sourceQuests = { 65432 },	-- Further Research: Dealic
 				provider = { "n", 180289 },	-- Mai Soh
 				coord = { 58.3, 50.0, ZERETH_MORTIS },
 			}),
 			q(64717, {	-- Materials of Creation
-				description = "Has Forge-tap for the achievement",
+				description = HAS_FORGE_TAP_FOR_THE_ACHIEVEMENT_DESCRIPTION,
 				sourceQuests = { 64230 },	-- Cyphers of the First Ones
 				provider = { "n", 177958 },	-- Firim
 				coord = { 34.2, 48.7, ZERETH_MORTIS },
@@ -2055,7 +2147,7 @@ maproot(SHADOWLANDS, ZERETH_MORTIS, {
 				},
 			}),
 			q(65325, {	-- Motes of Knowledge
-				description = "This Daily is available after researching Altonian Understanding",
+				description = THIS_DAILY_IS_AVAILABLE_AFTER_RESEARCHING_ALTONIAN_UNDERSTANDING_DESCRIPTION,
 				sourceQuests = { 65431 },	-- Further Research: Aealic
 				provider = { "n", 180289 },	-- Mai Soh
 				coord = { 58.3, 50.0, ZERETH_MORTIS },
@@ -2074,7 +2166,7 @@ maproot(SHADOWLANDS, ZERETH_MORTIS, {
 				},
 			}),
 			q(65445, {	-- Necessary Resourcing
-				description = "This Daily is available after researching Altonian Understanding",
+				description = THIS_DAILY_IS_AVAILABLE_AFTER_RESEARCHING_ALTONIAN_UNDERSTANDING_DESCRIPTION,
 				sourceQuests = { 65432 },	-- Further Research: Dealic
 				provider = { "n", 184434 },	-- Mai Ber
 				coord = { 58.4, 49.7, ZERETH_MORTIS },
@@ -2094,7 +2186,7 @@ maproot(SHADOWLANDS, ZERETH_MORTIS, {
 				},
 			}),
 			q(65362, {	-- Not of the Body
-				description = "This Daily is available after researching Altonian Understanding",
+				description = THIS_DAILY_IS_AVAILABLE_AFTER_RESEARCHING_ALTONIAN_UNDERSTANDING_DESCRIPTION,
 				sourceQuests = { 65432 },	-- Further Research: Dealic
 				provider = { "n", 180289 },	-- Mai Soh
 				coord = { 58.3, 50.0, ZERETH_MORTIS },
@@ -2137,7 +2229,7 @@ maproot(SHADOWLANDS, ZERETH_MORTIS, {
 				},
 			}),
 			q(64785, {	-- Overgrown Story
-				description = "Has Containment Trap for the achievement",
+				description = HAS_CONTAINMENT_TRAP_FOR_THE_ACHIEVEMENT_DESCRIPTION,
 				sourceQuests = { 64230 },	-- Cyphers of the First Ones
 				provider = { "n", 177958 },	-- Firim
 				coord = { 34.2, 48.7, ZERETH_MORTIS },
@@ -2173,7 +2265,7 @@ maproot(SHADOWLANDS, ZERETH_MORTIS, {
 				},
 			}),
 			q(65364, {	-- Super Jiro
-				description = "This Daily is available after researching Altonian Understanding",
+				description = THIS_DAILY_IS_AVAILABLE_AFTER_RESEARCHING_ALTONIAN_UNDERSTANDING_DESCRIPTION,
 				sourceQuests = { 65432 },	-- Further Research: Dealic
 				provider = { "n", 184434 },	-- Mai Ber
 				coord = { 58.4, 49.7, ZERETH_MORTIS },
@@ -2207,7 +2299,7 @@ maproot(SHADOWLANDS, ZERETH_MORTIS, {
 				},
 			}),
 			q(64854, {	-- Trappings of Success
-				description = "Has Containment Trap for the achievement",
+				description = HAS_CONTAINMENT_TRAP_FOR_THE_ACHIEVEMENT_DESCRIPTION,
 				sourceQuests = { 64230 },	-- Cyphers of the First Ones
 				provider = { "n", 177958 },	-- Firim
 				coord = { 34.2, 48.7, ZERETH_MORTIS },

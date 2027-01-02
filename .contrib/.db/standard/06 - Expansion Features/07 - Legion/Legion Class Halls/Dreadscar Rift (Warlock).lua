@@ -2,6 +2,152 @@
 --      E X P A N S I O N   F E A T U R E S    M O D U L E       --
 -------------------------------------------------------------------
 
+-- Descriptions used by this file.
+local CAN_BE_LOOTED_FROM_ANY_KILLED_DEMON_DESCRIPTION = createLocalizationString({
+	readable = "Can be looted from any killed demon.",
+	constant = "CAN_BE_LOOTED_FROM_ANY_KILLED_DEMON_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Can be looted from any killed demon.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "可从任意被击杀的恶魔身上拾取。",
+		-- TODO: tw = "",
+	},
+});
+local ONLY_AVAILABLE_FROM_RARE_ELITE_DANGER_WORLD_QUESTS_DESCRIPTION = createLocalizationString({
+	readable = "Only available from Rare Elite (DANGER) World Quests.",
+	constant = "ONLY_AVAILABLE_FROM_RARE_ELITE_DANGER_WORLD_QUESTS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Only available from Rare Elite (DANGER) World Quests.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "仅可从稀有精英（危险）世界任务中获得。",
+		-- TODO: tw = "",
+	},
+});
+local THE_HEADS_CAN_DROP_FROM_ANY_EREDAR_KEEP_DESCRIPTION = createLocalizationString({
+	readable = "The heads can drop from any Eredar. Keep killing them until you unlock the hidden appea...",
+	constant = "THE_HEADS_CAN_DROP_FROM_ANY_EREDAR_KEEP_DESCRIPTION",
+	export = true,
+	text = {
+		en = "The heads can drop from any Eredar. Keep killing them until you unlock the hidden appearance.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "这些头颅可由任意艾瑞达掉落。持续击杀它们，直到解锁隐藏外观。",
+		-- TODO: tw = "",
+	},
+});
+local YOU_MUST_COMPLETE_THE_AFFLICTION_QUEST_LINE_BEFORE_DESCRIPTION = createLocalizationString({
+	readable = "You must complete the Affliction quest line BEFORE completing the Demonology quest line...",
+	constant = "YOU_MUST_COMPLETE_THE_AFFLICTION_QUEST_LINE_BEFORE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "You must complete the Affliction quest line BEFORE completing the Demonology quest line to obtain certain breadcrumb quests.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "你必须先完成痛苦专精任务线，再完成恶魔学识专精任务线，才能接到某些引路任务。",
+		-- TODO: tw = "",
+	},
+});
+local OBTAINABLE_IF_YOU_ARE_GOOD_TO_REVIL_KOST_7FCA7_DESCRIPTION = createLocalizationString({
+	readable = "Obtainable if you are good to Revil Kost. This quest cross completes with 41156, and is...",
+	constant = "OBTAINABLE_IF_YOU_ARE_GOOD_TO_REVIL_KOST_7FCA7_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Obtainable if you are good to Revil Kost. This quest cross completes with 41156, and is unobtainable if you complete the Demonology artifact weapon before Affliction.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "如果善待雷维尔·科斯特即可获得。此任务与 41156 共享完成状态；如果你先于痛苦专精完成了恶魔学识神器武器，则无法获得。",
+		-- TODO: tw = "",
+	},
+});
+local OBTAINABLE_IF_YOU_ATTACK_REVIL_KOST_THIS_QUEST_DESCRIPTION = createLocalizationString({
+	readable = "Obtainable if you attack Revil Kost. This quest cross completes with 40712, and is unob...",
+	constant = "OBTAINABLE_IF_YOU_ATTACK_REVIL_KOST_THIS_QUEST_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Obtainable if you attack Revil Kost. This quest cross completes with 40712, and is unobtainable if you complete the Demonology artifact weapon before Affliction.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "如果攻击雷维尔·科斯特即可获得。此任务与 40712 共享完成状态；如果你先于痛苦专精完成了恶魔学识神器武器，则无法获得。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_QUEST_IS_ONLY_AVAILABLE_IF_YOU_COMPLETED_DESCRIPTION = createLocalizationString({
+	readable = "This quest is only available if you completed the Green Fire Questline.",
+	constant = "THIS_QUEST_IS_ONLY_AVAILABLE_IF_YOU_COMPLETED_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This quest is only available if you completed the Green Fire Questline.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "此任务仅在你完成绿火任务线后才可获得。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_CLASS_HALL_ABILITY_ALLOWS_YOU_AND_TWO_DESCRIPTION = createLocalizationString({
+	readable = "This class hall ability allows you and two other members to summon a demon that you mus...",
+	constant = "THIS_CLASS_HALL_ABILITY_ALLOWS_YOU_AND_TWO_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This class hall ability allows you and two other members to summon a demon that you must kill. As part of the ritual, one of your party members (or you) will be sacrificed, so make sure to Soulstone yourself prior to summoning. Upon killing them they have a chance of dropping these items.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "此职业大厅技能允许你和另外两名成员召唤一个必须击杀的恶魔。作为仪式的一部分，你队伍中的一名成员（或你自己）将被献祭，所以召唤前务必给自己绑好灵魂石。击杀该恶魔后，它有几率掉落这些物品。",
+		-- TODO: tw = "",
+	},
+});
+
 root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 	n(CLASS_HALL, {
 		timeline = { ADDED_7_0_3 },
@@ -29,10 +175,10 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 					n(ARTIFACTS, {
 						cl(WARLOCK, AFFLICTION, {
 							i(140764, {	-- Grimoire of the First Necrolyte (QS!)
-								description = "Can be looted from any killed demon.",
+								description = CAN_BE_LOOTED_FROM_ANY_KILLED_DEMON_DESCRIPTION,
 							}),
 							q(44083, {	-- The Grimoire of the First Necrolyte
-								description = "Only available from Rare Elite (DANGER) World Quests.",
+								description = ONLY_AVAILABLE_FROM_RARE_ELITE_DANGER_WORLD_QUESTS_DESCRIPTION,
 								qs = 140764,	-- Grimoire of the First Necrolyte (QS!)
 								groups = {
 									objective(1, {	-- 0/13 Skull of the Executed
@@ -51,7 +197,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							}),
 						}),
 						cl(WARLOCK, DEMONOLOGY, {
-							description = "The heads can drop from any Eredar. Keep killing them until you unlock the hidden appearance.",
+							description = THE_HEADS_CAN_DROP_FROM_ANY_EREDAR_KEEP_DESCRIPTION,
 							groups = {
 								i(140661),	-- Damaged Eredar Head
 								i(140662),	-- Deformed Eredar Head
@@ -128,7 +274,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 						}),
 						-- Artifact
 						q(40684, {	-- The Tome of Blighted Implements
-							description = "You must complete the Affliction quest line BEFORE completing the Demonology quest line to obtain certain breadcrumb quests.",
+							description = YOU_MUST_COMPLETE_THE_AFFLICTION_QUEST_LINE_BEFORE_DESCRIPTION,
 							sourceQuests = {
 								40729,	-- The New Blood
 							},
@@ -201,7 +347,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 								coord = { 52.3, 34.4, DEADWIND_PASS },
 							}),
 							q(40623, {	-- The Dark Riders (Good)
-								description = "Obtainable if you are good to Revil Kost",
+								description = [[~L.OBTAINABLE_IF_YOU_ARE_GOOD_TO_REVIL_KOST_DESCRIPTION]],
 								sourceQuests = { 40611 },	-- The Fate of Deadwind
 								provider = { "n", 100812 },	-- Revil Kost
 								coord = { 49.4, 74.8, DEADWIND_PASS },
@@ -218,7 +364,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 								},
 							}),
 							q(41155, {	-- The Dark Riders (Bad)
-								description = "Obtainable if you attack Revil Kost",
+								description = [[~L.OBTAINABLE_IF_YOU_ATTACK_REVIL_KOST_DESCRIPTION]],
 								sourceQuests = { 40611 },	-- The Fate of Deadwind
 								provider = { "n", 100812 },	-- Revil Kost
 								coord = { 49.4, 74.8, DEADWIND_PASS },
@@ -235,14 +381,14 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 								},
 							}),
 							q(40712, {	-- The Power Possessed (Good)
-								description = "Obtainable if you are good to Revil Kost. This quest cross completes with 41156, and is unobtainable if you complete the Demonology artifact weapon before Affliction.",
+								description = OBTAINABLE_IF_YOU_ARE_GOOD_TO_REVIL_KOST_7FCA7_DESCRIPTION,
 								sourceQuests = { 40623 },	-- The Dark Riders (Good)
 								provider = { "n", 101282 },	-- Revil Kost
 								coord = { 68.5, 28.7, 46 },	-- Karazhan Catacombs
 								isBreadcrumb = true,
 							}),
 							q(41156, {	-- The Power Possessed (Bad)
-								description = "Obtainable if you attack Revil Kost. This quest cross completes with 40712, and is unobtainable if you complete the Demonology artifact weapon before Affliction.",
+								description = OBTAINABLE_IF_YOU_ATTACK_REVIL_KOST_THIS_QUEST_DESCRIPTION,
 								sourceQuests = { 41155 },	-- The Dark Riders (Bad)
 								provider = { "n", 101282 },	-- Revil Kost
 								coord = { 68.5, 28.7, 46 },	-- Karazhan Catacombs
@@ -916,7 +1062,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							groups = { follower(997) },	-- Kanrethad Ebonlocke
 						}),
 						q(46316, {	-- Champion: Kanrethad Ebonlocke (If completed Green Fire)
-							description = "This quest is only available if you completed the Green Fire Questline.",
+							description = THIS_QUEST_IS_ONLY_AVAILABLE_IF_YOU_COMPLETED_DESCRIPTION,
 							sourceQuests = {
 								46020,	-- Crystal Containment
 								32340,	-- Plunder the Black Temple
@@ -1057,7 +1203,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 					}),
 					n(SPECIAL, {
 						gt(366, {	-- Demonic Offering
-							description = "This class hall ability allows you and two other members to summon a demon that you must kill. As part of the ritual, one of your party members (or you) will be sacrificed, so make sure to Soulstone yourself prior to summoning. Upon killing them they have a chance of dropping these items.",
+							description = THIS_CLASS_HALL_ABILITY_ALLOWS_YOU_AND_TWO_DESCRIPTION,
 							questID = 42481,	-- Daily Quest
 							isDaily = true,
 							crs = {

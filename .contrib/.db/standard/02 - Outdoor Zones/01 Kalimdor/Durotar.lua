@@ -2,6 +2,116 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local THIS_QUEST_IS_AVAILABLE_TO_TROLLS_UPON_REACHING_DESCRIPTION = createLocalizationString({
+	readable = "This quest is available to Trolls upon reaching level 10.",
+	constant = "THIS_QUEST_IS_AVAILABLE_TO_TROLLS_UPON_REACHING_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This quest is available to Trolls upon reaching level 10.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "巨魔玩家达到10级后可以接取此任务。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_QUEST_IS_AVAILABLE_TO_TROLLS_UPON_REACHING_F146A_DESCRIPTION = createLocalizationString({
+	readable = "This quest is available to Trolls upon reaching level 20.",
+	constant = "THIS_QUEST_IS_AVAILABLE_TO_TROLLS_UPON_REACHING_F146A_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This quest is available to Trolls upon reaching level 20.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "巨魔玩家达到20级后可以接取此任务。",
+		-- TODO: tw = "",
+	},
+});
+local THE_PAMPHLET_THAT_STARTS_THIS_QUEST_IS_SENT_7BE3D_DESCRIPTION = createLocalizationString({
+	readable = "The pamphlet that starts this quest is sent to Trolls in their Mailbox upon reaching th...",
+	constant = "THE_PAMPHLET_THAT_STARTS_THIS_QUEST_IS_SENT_7BE3D_DESCRIPTION",
+	export = true,
+	text = {
+		en = "The pamphlet that starts this quest is sent to Trolls in their Mailbox upon reaching the specified level.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "巨魔玩家达到指定等级后，起始此任务的小册子会发送到其邮箱。",
+		-- TODO: tw = "",
+	},
+});
+local TALK_TO_AN_INJURED_RAZOR_HILL_GRUNT_ON_DESCRIPTION = createLocalizationString({
+	readable = "Talk to an Injured Razor Hill Grunt on the beach.",
+	constant = "TALK_TO_AN_INJURED_RAZOR_HILL_GRUNT_ON_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Talk to an Injured Razor Hill Grunt on the beach.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "与海滩上的一名受伤的剃刀岭步兵交谈。",
+		-- TODO: tw = "",
+	},
+});
+local LEGION_EXPANSION_INTRODUCTION_QUEST_DESCRIPTION = createLocalizationString({
+	readable = "Legion expansion introduction quest.",
+	constant = "LEGION_EXPANSION_INTRODUCTION_QUEST_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Legion expansion introduction quest.|r",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "《军团再临》资料片引导任务。|r",
+		-- TODO: tw = "",
+	},
+});
+local ONLY_AVAILABLE_WITH_THE_QUESTS_THE_LEGION_RETURNS_DESCRIPTION = createLocalizationString({
+	readable = "Only available with the quests The Legion Returns or To Be Prepared. Permanently availa...",
+	constant = "ONLY_AVAILABLE_WITH_THE_QUESTS_THE_LEGION_RETURNS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Only available with the quests |cFFFFD700The Legion Returns|r or |cFFFFD700To Be Prepared|r. Permanently available on the Echo Isles.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在杜隆塔尔，仅在进行任务|cFFFFD700军团归来|r或|cFFFFD700做好准备|r时能见到这名商人。回音群岛上的商人常驻。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(KALIMDOR, DUROTAR, {
 	lore =
 		-- #if AFTER CATA
@@ -1390,7 +1500,7 @@ maproot(KALIMDOR, DUROTAR, {
 						groups = {
 							recipe(8071),	-- Stoneskin Totem
 							i(5175, {	-- Earth Totem
-								description = "You must keep this in your bags forever.",
+								description = [[~L.YOU_MUST_KEEP_THIS_IN_YOUR_BAGS_FOREVER_DESCRIPTION]],
 							}),
 						},
 						-- #endif
@@ -2673,7 +2783,7 @@ maproot(KALIMDOR, DUROTAR, {
 				lvl = lvlsquish(80, 80, 10),
 			}),
 			q(7664, {	-- Ivory Raptor Replacement
-				description = "If you are one of the poor unfortunate souls that turned in your unique mount for one of the generic mounts I'm so sorry.",
+				description = [[~L.IF_YOU_ARE_ONE_OF_THE_POOR_UNFORTUNATE_DESCRIPTION]],
 				qg = 7952,	-- Zjolnir
 				coord = { 55.2, 75.6, DUROTAR },
 				timeline = { REMOVED_1_4_0 },
@@ -2718,11 +2828,10 @@ maproot(KALIMDOR, DUROTAR, {
 			}),
 			q(32671, {	-- Learn To Ride
 				-- #if BEFORE 10.1.5
-				description =
 					-- #if AFTER SL
-					"This quest is available to Trolls upon reaching level 10.",
+					description = THIS_QUEST_IS_AVAILABLE_TO_TROLLS_UPON_REACHING_DESCRIPTION,
 					-- #else
-					"This quest is available to Trolls upon reaching level 20.",
+					description = THIS_QUEST_IS_AVAILABLE_TO_TROLLS_UPON_REACHING_F146A_DESCRIPTION,
 					-- #endif
 				-- #endif
 				timeline = { ADDED_5_2_0, REMOVED_10_1_5 },
@@ -2739,7 +2848,7 @@ maproot(KALIMDOR, DUROTAR, {
 				lvl = lvlsquish(20, 20, 10),
 			}),
 			q(14088, {	-- Learn to Ride in Durotar
-				description = "The pamphlet that starts this quest is sent to Trolls in their Mailbox upon reaching the specified level.",
+				description = THE_PAMPHLET_THAT_STARTS_THIS_QUEST_IS_SENT_7BE3D_DESCRIPTION,
 				qs = 46883,	-- Riding Training Pamphlet (QS!)
 				timeline = { ADDED_3_3_0, REMOVED_4_0_1 },
 				races = { TROLL },
@@ -2753,7 +2862,7 @@ maproot(KALIMDOR, DUROTAR, {
 				lvl = lvlsquish(20, 20, 10),
 			}),
 			q(25179, {	-- Loss Reduction
-				description = "Talk to an Injured Razor Hill Grunt on the beach.",
+				description = TALK_TO_AN_INJURED_RAZOR_HILL_GRUNT_ON_DESCRIPTION,
 				sourceQuest = 25173,	-- From Bad to Worse
 				qg = 39270,	-- Injured Razor Hill Grunt
 				timeline = { ADDED_4_0_3 },
@@ -3036,7 +3145,7 @@ maproot(KALIMDOR, DUROTAR, {
 				},
 			}),
 			q(7665, {	-- Red Raptor Replacement
-				description = "If you are one of the poor unfortunate souls that turned in your unique mount for one of the generic mounts I'm so sorry.",
+				description = [[~L.IF_YOU_ARE_ONE_OF_THE_POOR_UNFORTUNATE_DESCRIPTION]],
 				qg = 7952,	-- Zjolnir
 				coord = { 55.2, 75.6, DUROTAR },
 				timeline = { REMOVED_1_4_0 },
@@ -3365,7 +3474,7 @@ maproot(KALIMDOR, DUROTAR, {
 				races = HORDE_ONLY,
 			}),
 			q(40518, {	-- The Battle for Broken Shore
-				description = "Legion expansion introduction quest.|r",
+				description = LEGION_EXPANSION_INTRODUCTION_QUEST_DESCRIPTION,
 				sourceQuest = 44281,	-- To Be Prepared
 				-- altQuest = 44543,	-- Scenario Skip (H)
 				qg = 113547,	-- Stone Guard Mukar
@@ -3870,7 +3979,7 @@ maproot(KALIMDOR, DUROTAR, {
 				}},
 			}),
 			n(113615, {	-- Ravika <Darkspear Quartermaster> Legion Version
-				description = "Only available with the quests |cFFFFD700The Legion Returns|r or |cFFFFD700To Be Prepared|r. Permanently available on the Echo Isles.",
+				description = ONLY_AVAILABLE_WITH_THE_QUESTS_THE_LEGION_RETURNS_DESCRIPTION,
 				coords = {
 					{ 55.4, 11.2, DUROTAR },
 					{ 57.4, 62.2, ECHO_ISLES },
@@ -3985,7 +4094,7 @@ maproot(KALIMDOR, DUROTAR, {
 					5823,	-- Death Flayer
 					3127,	-- Venomtail Scorpid
 				},
-				description = "Only drops from scorpids in Durotar, excluding Echo Isles and Valley of Trials."
+				description = [[~L.ONLY_DROPS_FROM_SCORPIDS_IN_DUROTAR_EXCLUDING_ECHO_DESCRIPTION]]
 			}),
 		}),
 	},

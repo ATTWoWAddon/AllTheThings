@@ -1,9 +1,480 @@
 -------------------------------------------
 --    C H A R A C T E R   M O D U L E    --
 -------------------------------------------
+
+-- Descriptions used by this file.
+local TO_UNLOCK_THIS_QUESTLINE_YOU_NEED_TO_BE_72E9A_DESCRIPTION = createLocalizationString({
+	readable = "To unlock this questline you need to be logged in on a level 50 Blood Elf.",
+	constant = "TO_UNLOCK_THIS_QUESTLINE_YOU_NEED_TO_BE_72E9A_DESCRIPTION",
+	export = true,
+	text = {
+		en = "To unlock this questline you need to be logged in on a |cFFa335eelevel 50 Blood Elf|r.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "要解锁此任务线，你需要登录一名|cFFa335ee50级血精灵|r。",
+		-- TODO: tw = "",
+	},
+});
+local TO_UNLOCK_THIS_QUESTLINE_YOU_NEED_TO_BE_6B2E4_DESCRIPTION = createLocalizationString({
+	readable = "To unlock this questline you need to be logged in on a level 50 Draenei.",
+	constant = "TO_UNLOCK_THIS_QUESTLINE_YOU_NEED_TO_BE_6B2E4_DESCRIPTION",
+	export = true,
+	text = {
+		en = "To unlock this questline you need to be logged in on a |cFFa335eelevel 50 Draenei|r.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "要解锁此任务线，你需要登录一名|cFFa335ee50级德莱尼|r。",
+		-- TODO: tw = "",
+	},
+});
+local DIALOGUE_BECOMES_AVAILABLE_AFTER_YOU_COLLECT_A_MEMORY_DESCRIPTION = createLocalizationString({
+	readable = "Dialogue becomes available after you collect a Memory Stone from Prophet Velen during '...",
+	constant = "DIALOGUE_BECOMES_AVAILABLE_AFTER_YOU_COLLECT_A_MEMORY_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Dialogue becomes available after you collect a Memory Stone from Prophet Velen during 'A Burden Shared' (78082).",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在任务“分担重负”（78082）期间从先知维伦处收集一块记忆之石后，即可获得此对话。",
+		-- TODO: tw = "",
+	},
+});
+local TO_UNLOCK_THIS_QUESTLINE_YOU_NEED_TO_BE_A5B6E_DESCRIPTION = createLocalizationString({
+	readable = "To unlock this questline you need to be logged in on a level 50 Dwarf.",
+	constant = "TO_UNLOCK_THIS_QUESTLINE_YOU_NEED_TO_BE_A5B6E_DESCRIPTION",
+	export = true,
+	text = {
+		en = "To unlock this questline you need to be logged in on a |cFFa335eelevel 50 Dwarf|r.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "要解锁此任务线，你需要登录一名|cFFa335ee50级矮人|r。",
+		-- TODO: tw = "",
+	},
+});
+local THE_COORDS_LEADS_TO_THE_STAIR_DOWN_DESCRIPTION = createLocalizationString({
+	readable = "The coords leads to the stair down",
+	constant = "THE_COORDS_LEADS_TO_THE_STAIR_DOWN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "The coords leads to the stair down",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "这个坐标指向下楼的楼梯。",
+		-- TODO: tw = "",
+	},
+});
+local TO_UNLOCK_THIS_QUESTLINE_YOU_NEED_TO_BE_B87AF_DESCRIPTION = createLocalizationString({
+	readable = "To unlock this questline you need to be logged in on a level 50 Earthen.",
+	constant = "TO_UNLOCK_THIS_QUESTLINE_YOU_NEED_TO_BE_B87AF_DESCRIPTION",
+	export = true,
+	text = {
+		en = "To unlock this questline you need to be logged in on a |cFFa335eelevel 50 Earthen|r.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "要解锁此任务线，你需要登录一名|cFFa335ee50级土灵|r。",
+		-- TODO: tw = "",
+	},
+});
+local TO_UNLOCK_THIS_QUESTLINE_YOU_NEED_TO_BE_F4D36_DESCRIPTION = createLocalizationString({
+	readable = "To unlock this questline you need to be logged in on a level 50 Gnome that has complete...",
+	constant = "TO_UNLOCK_THIS_QUESTLINE_YOU_NEED_TO_BE_F4D36_DESCRIPTION",
+	export = true,
+	text = {
+		en = "To unlock this questline you need to be logged in on a |cFFa335eelevel 50 Gnome|r that has completed |cFFFFD700Stay of Execution|r, the 8.2 War Campaign.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "要解锁此任务线，你需要登录一名|cFFa335ee50级侏儒|r，且该角色已完成|cFFFFD700刀下留人|r，即8.2战争战役。",
+		-- TODO: tw = "",
+	},
+});
+local TO_UNLOCK_THIS_QUESTLINE_YOU_NEED_TO_BE_B85AD_DESCRIPTION = createLocalizationString({
+	readable = "To unlock this questline you need to be logged in on a level 50 Goblin.",
+	constant = "TO_UNLOCK_THIS_QUESTLINE_YOU_NEED_TO_BE_B85AD_DESCRIPTION",
+	export = true,
+	text = {
+		en = "To unlock this questline you need to be logged in on a |cFFa335eelevel 50 Goblin|r.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "要解锁此任务线，你需要登录一名|cFFa335ee50级地精|r。",
+		-- TODO: tw = "",
+	},
+});
+local TO_UNLOCK_THIS_QUESTLINE_YOU_NEED_TO_BE_8720E_DESCRIPTION = createLocalizationString({
+	readable = "To unlock this questline you need to be logged in on a level 50 Haranir.",
+	constant = "TO_UNLOCK_THIS_QUESTLINE_YOU_NEED_TO_BE_8720E_DESCRIPTION",
+	export = true,
+	text = {
+		en = "To unlock this questline you need to be logged in on a |cFFa335eelevel 50 Haranir|r.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "要解锁此任务线，你需要登录一名|cFFa335ee50级哈籁尼尔|r。",
+		-- TODO: tw = "",
+	},
+});
+local POPS_UP_WHEN_YOU_HIT_LEVEL_DESCRIPTION = createLocalizationString({
+	readable = "Pops up when you hit level 50.",
+	constant = "POPS_UP_WHEN_YOU_HIT_LEVEL_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Pops up when you hit level 50.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "达到50级时会弹出。",
+		-- TODO: tw = "",
+	},
+});
+local TO_UNLOCK_THIS_QUESTLINE_YOU_NEED_TO_BE_101B4_DESCRIPTION = createLocalizationString({
+	readable = "To unlock this questline you need to be logged in on a level 50 Human.",
+	constant = "TO_UNLOCK_THIS_QUESTLINE_YOU_NEED_TO_BE_101B4_DESCRIPTION",
+	export = true,
+	text = {
+		en = "To unlock this questline you need to be logged in on a |cFFa335eelevel 50 Human|r.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "要解锁此任务线，你需要登录一名|cFFa335ee50级人类|r。",
+		-- TODO: tw = "",
+	},
+});
+local TO_UNLOCK_THIS_QUESTLINE_YOU_NEED_TO_BE_24DA4_DESCRIPTION = createLocalizationString({
+	readable = "To unlock this questline you need to be logged in on a level 50 Night Elf.",
+	constant = "TO_UNLOCK_THIS_QUESTLINE_YOU_NEED_TO_BE_24DA4_DESCRIPTION",
+	export = true,
+	text = {
+		en = "To unlock this questline you need to be logged in on a |cFFa335eelevel 50 Night Elf|r.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "要解锁此任务线，你需要登录一名|cFFa335ee50级暗夜精灵|r。",
+		-- TODO: tw = "",
+	},
+});
+local TO_UNLOCK_THIS_QUESTLINE_YOU_NEED_TO_BE_E27DA_DESCRIPTION = createLocalizationString({
+	readable = "To unlock this questline you need to be logged in on a level 50 Orc.",
+	constant = "TO_UNLOCK_THIS_QUESTLINE_YOU_NEED_TO_BE_E27DA_DESCRIPTION",
+	export = true,
+	text = {
+		en = "To unlock this questline you need to be logged in on a |cFFa335eelevel 50 Orc|r.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "要解锁此任务线，你需要登录一名|cFFa335ee50级兽人|r。",
+		-- TODO: tw = "",
+	},
+});
+local AUTO_ACCEPTED_IN_ORGRIMMAR_ONCE_CRITERIA_IS_MET_DESCRIPTION = createLocalizationString({
+	readable = "Auto-accepted in Orgrimmar once criteria is met.",
+	constant = "AUTO_ACCEPTED_IN_ORGRIMMAR_ONCE_CRITERIA_IS_MET_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Auto-accepted in Orgrimmar once criteria is met.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "满足条件后会在奥格瑞玛自动接取。",
+		-- TODO: tw = "",
+	},
+});
+local TO_UNLOCK_THIS_QUESTLINE_YOU_NEED_TO_BE_0CE06_DESCRIPTION = createLocalizationString({
+	readable = "To unlock this questline you need to be logged in on a level 50 Pandaren.",
+	constant = "TO_UNLOCK_THIS_QUESTLINE_YOU_NEED_TO_BE_0CE06_DESCRIPTION",
+	export = true,
+	text = {
+		en = "To unlock this questline you need to be logged in on a |cFFa335eelevel 50 Pandaren|r.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "要解锁此任务线，你需要登录一名|cFFa335ee50级熊猫人|r。",
+		-- TODO: tw = "",
+	},
+});
+local AUTO_ACCEPTED_ONCE_CRITERIA_IS_MET_DESCRIPTION = createLocalizationString({
+	readable = "Auto-accepted once criteria is met.",
+	constant = "AUTO_ACCEPTED_ONCE_CRITERIA_IS_MET_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Auto-accepted once criteria is met.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "满足条件后自动接取。",
+		-- TODO: tw = "",
+	},
+});
+local SHE_IS_UNDERGROUND_IN_THE_VIRMEN_TUNNELS_DESCRIPTION = createLocalizationString({
+	readable = "She is underground in the Virmen tunnels.",
+	constant = "SHE_IS_UNDERGROUND_IN_THE_VIRMEN_TUNNELS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "She is underground in the Virmen tunnels.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "她在地下的兔妖隧道中。",
+		-- TODO: tw = "",
+	},
+});
+local DIALOGUE_BECOMES_AVAILABLE_AFTER_ACCEPTING_THOUSANDS_OF_YEARS_DESCRIPTION = createLocalizationString({
+	readable = "Dialogue becomes available after accepting 'Thousands of Years Ago...' (84466).",
+	constant = "DIALOGUE_BECOMES_AVAILABLE_AFTER_ACCEPTING_THOUSANDS_OF_YEARS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Dialogue becomes available after accepting 'Thousands of Years Ago...' (84466).",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "接受“千百年前……”（84466）后，即可获得此对话。",
+		-- TODO: tw = "",
+	},
+});
+local DIALOGUE_BECOMES_AVAILABLE_AFTER_ACCEPTING_THIS_WAS_HOME_DESCRIPTION = createLocalizationString({
+	readable = "Dialogue becomes available after accepting 'This Was Home' (84467).",
+	constant = "DIALOGUE_BECOMES_AVAILABLE_AFTER_ACCEPTING_THIS_WAS_HOME_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Dialogue becomes available after accepting 'This Was Home' (84467).",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "接受“永远的家”（84467）后，即可获得此对话。",
+		-- TODO: tw = "",
+	},
+});
+local AWARDED_TO_PLAYERS_COMPLETING_THE_HERITAGE_QUESTLINE_MORE_DESCRIPTION = createLocalizationString({
+	readable = "Awarded to players completing the Heritage Questline more than once.",
+	constant = "AWARDED_TO_PLAYERS_COMPLETING_THE_HERITAGE_QUESTLINE_MORE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Awarded to players completing the Heritage Questline more than once.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "奖励给不止一次完成种族传承任务线的玩家。",
+		-- TODO: tw = "",
+	},
+});
+local YOU_CAN_RETURN_TO_THE_CAPITAL_CITY_OF_DESCRIPTION = createLocalizationString({
+	readable = "You can return to the Capital City of your Faction by riding the Hot Air Balloon after...",
+	constant = "YOU_CAN_RETURN_TO_THE_CAPITAL_CITY_OF_DESCRIPTION",
+	export = true,
+	text = {
+		en = "You can return to the Capital City of your Faction by riding the Hot Air Balloon after you've had enough celebrating.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "庆祝尽兴后，你可以乘坐热气球返回你阵营的主城。",
+		-- TODO: tw = "",
+	},
+});
+local TO_UNLOCK_THIS_QUESTLINE_YOU_NEED_TO_BE_9CEC1_DESCRIPTION = createLocalizationString({
+	readable = "To unlock this questline you need to be logged in on a level 50 Tauren that has complet...",
+	constant = "TO_UNLOCK_THIS_QUESTLINE_YOU_NEED_TO_BE_9CEC1_DESCRIPTION",
+	export = true,
+	text = {
+		en = "To unlock this questline you need to be logged in on a |cFFa335eelevel 50 Tauren|r that has completed |cFFFFD700Stay of Execution|r, the 8.2 War Campaign.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "要解锁此任务线，你需要登录一名|cFFa335ee50级牛头人|r，且该角色已完成|cFFFFD700刀下留人|r，即8.2战争战役。",
+		-- TODO: tw = "",
+	},
+});
+local TO_UNLOCK_THIS_QUESTLINE_YOU_NEED_TO_BE_63F8E_DESCRIPTION = createLocalizationString({
+	readable = "To unlock this questline you need to be logged in on a level 50 Troll.",
+	constant = "TO_UNLOCK_THIS_QUESTLINE_YOU_NEED_TO_BE_63F8E_DESCRIPTION",
+	export = true,
+	text = {
+		en = "To unlock this questline you need to be logged in on a |cFFa335eelevel 50 Troll|r.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "要解锁此任务线，你需要登录一名|cFFa335ee50级巨魔|r。",
+		-- TODO: tw = "",
+	},
+});
+local TO_UNLOCK_THIS_QUESTLINE_YOU_NEED_TO_BE_38A9A_DESCRIPTION = createLocalizationString({
+	readable = "To unlock this questline you need to be logged in on a level 50 Undead who has personal...",
+	constant = "TO_UNLOCK_THIS_QUESTLINE_YOU_NEED_TO_BE_38A9A_DESCRIPTION",
+	export = true,
+	text = {
+		en = "To unlock this questline you need to be logged in on a |cFFa335eelevel 50 Undead|r who has personally done the |cFFFFD700Return to Lordaeron|r questline.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "要解锁此任务线，你需要登录一名|cFFa335ee50级被遗忘者|r，且该角色本人已完成|cFFFFD700重返洛丹伦|r任务线。",
+		-- TODO: tw = "",
+	},
+});
+local TO_UNLOCK_THIS_QUESTLINE_YOU_NEED_TO_BE_B71A9_DESCRIPTION = createLocalizationString({
+	readable = "To unlock this questline you need to be logged in on a level 50 Worgen.",
+	constant = "TO_UNLOCK_THIS_QUESTLINE_YOU_NEED_TO_BE_B71A9_DESCRIPTION",
+	export = true,
+	text = {
+		en = "To unlock this questline you need to be logged in on a |cFFa335eelevel 50 Worgen|r.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "要解锁此任务线，你需要登录一名|cFFa335ee50级狼人|r。",
+		-- TODO: tw = "",
+	},
+});
+local IF_YOU_CANT_SEE_GOLDRINN_TRY_RELOG_DESCRIPTION = createLocalizationString({
+	readable = "If you can't see Goldrinn, try relog",
+	constant = "IF_YOU_CANT_SEE_GOLDRINN_TRY_RELOG_DESCRIPTION",
+	export = true,
+	text = {
+		en = "If you can't see Goldrinn, try relog",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "如果你看不到戈德林，请尝试重新登录。",
+		-- TODO: tw = "",
+	},
+});
+
 root(ROOTS.Character, n(HERITAGE, {
 	race(BLOODELF, bubbleDown({ races = { BLOODELF } }, {
-		description = "To unlock this questline you need to be logged in on a |cFFa335eelevel 50 Blood Elf|r.",
+		description = TO_UNLOCK_THIS_QUESTLINE_YOU_NEED_TO_BE_72E9A_DESCRIPTION,
 		timeline = { ADDED_8_1_0 },
 		groups = bubbleDown({
 			-- #if BEFORE 10.1.0
@@ -75,7 +546,7 @@ root(ROOTS.Character, n(HERITAGE, {
 		}),
 	})),
 	race(DARKIRON, bubbleDown({ races = { DARKIRON } }, {
-		description = "To unlock this questline you need to be logged in on a |cFFa335eelevel 50 Character|r and completed |cFFFFD700Ready for War|r, The 8.0 War Campaign.",
+		description = [[~L.TO_UNLOCK_THIS_QUESTLINE_YOU_NEED_TO_BE_DESCRIPTION]],
 		timeline = { ADDED_8_0_1 },
 		groups = {
 			q(51483, {	-- Heritage o' the Dark Iron
@@ -99,7 +570,7 @@ root(ROOTS.Character, n(HERITAGE, {
 		},
 	})),
 	race(DRAENEI, bubbleDown({ races = { DRAENEI } }, {
-		description = "To unlock this questline you need to be logged in on a |cFFa335eelevel 50 Draenei|r.",
+		description = TO_UNLOCK_THIS_QUESTLINE_YOU_NEED_TO_BE_6B2E4_DESCRIPTION,
 		timeline = { ADDED_10_2_7 },
 		groups = {
 			q(78068, {	-- An Artificer's Appeal
@@ -237,7 +708,7 @@ root(ROOTS.Character, n(HERITAGE, {
 			------ Stay awhile and listen ------
 			hqt(82162, {	-- Stay awhile and Listen: Prophet Velen
 				name = "Stay awhile and listen: Prophet Velen",
-				description = "Dialogue becomes available after you collect a Memory Stone from Prophet Velen during 'A Burden Shared' (78082).",
+				description = DIALOGUE_BECOMES_AVAILABLE_AFTER_YOU_COLLECT_A_MEMORY_DESCRIPTION,
 				sourceQuests = { 78082 },	-- A Burden Shared (Accepted)
 				provider = { "n", 210670 },	-- Prophet Velen
 				coord = { 53.8, 83.8, THE_EXODAR },
@@ -262,7 +733,7 @@ root(ROOTS.Character, n(HERITAGE, {
 		},
 	}));
 	race(DWARF, bubbleDown({ races = { DWARF } }, {
-		description = "To unlock this questline you need to be logged in on a |cFFa335eelevel 50 Dwarf|r.",
+		description = TO_UNLOCK_THIS_QUESTLINE_YOU_NEED_TO_BE_A5B6E_DESCRIPTION,
 		timeline = { ADDED_8_1_0 },
 		groups = bubbleDown({
 			-- #if BEFORE 10.1.0
@@ -289,7 +760,7 @@ root(ROOTS.Character, n(HERITAGE, {
 				coord = { 56.9, 47.9, 1361 },	-- OldIronforge
 			}),
 			q(53839, {	-- Aegrim's Study
-				description = "The coords leads to the stair down",
+				description = THE_COORDS_LEADS_TO_THE_STAIR_DOWN_DESCRIPTION,
 				sourceQuest = 53837,	-- Watch Yer Back
 				provider = { "n", 145707 },	-- Advisor Belgrum
 				coord = { 44.5, 49.4, IRONFORGE },
@@ -356,7 +827,7 @@ root(ROOTS.Character, n(HERITAGE, {
 		}),
 	})),
 	header(HEADERS.Race, EARTHEN_ALLIANCE, bubbleDownSelf({ races = { EARTHEN_ALLIANCE, EARTHEN_HORDE } }, {
-		description = "To unlock this questline you need to be logged in on a |cFFa335eelevel 50 Earthen|r.",
+		description = TO_UNLOCK_THIS_QUESTLINE_YOU_NEED_TO_BE_B87AF_DESCRIPTION,
 		timeline = { ADDED_11_0_2 },
 		groups = {
 			q(82771, {	-- Heritage of the Earthen
@@ -401,7 +872,7 @@ root(ROOTS.Character, n(HERITAGE, {
 		},
 	})),
 	race(GNOME, bubbleDown({ races = { GNOME } }, {
-		description = "To unlock this questline you need to be logged in on a |cFFa335eelevel 50 Gnome|r that has completed |cFFFFD700Stay of Execution|r, the 8.2 War Campaign.",
+		description = TO_UNLOCK_THIS_QUESTLINE_YOU_NEED_TO_BE_F4D36_DESCRIPTION,
 		timeline = { ADDED_8_2_0 },
 		groups = bubbleDown({
 			-- #if BEFORE 10.1.0
@@ -487,7 +958,7 @@ root(ROOTS.Character, n(HERITAGE, {
 		}),
 	})),
 	race(GOBLIN, bubbleDown({ races = { GOBLIN } }, {
-		description = "To unlock this questline you need to be logged in on a |cFFa335eelevel 50 Goblin|r.",
+		description = TO_UNLOCK_THIS_QUESTLINE_YOU_NEED_TO_BE_B85AD_DESCRIPTION,
 		timeline = { ADDED_8_3_0 },
 		groups = bubbleDown({
 			-- #if BEFORE 10.1.0
@@ -588,11 +1059,11 @@ root(ROOTS.Character, n(HERITAGE, {
 		}),
 	})),
 	header(HEADERS.Race, HARANIR_ALLIANCE, bubbleDownSelf({ races = { HARANIR_ALLIANCE, HARANIR_HORDE } }, {
-		description = "To unlock this questline you need to be logged in on a |cFFa335eelevel 50 Haranir|r.",
+		description = TO_UNLOCK_THIS_QUESTLINE_YOU_NEED_TO_BE_8720E_DESCRIPTION,
 		timeline = { ADDED_12_0_1_LAUNCH },
 		groups = {
 			q(94464, {	-- Heritage of the Haranir
-				description = "Pops up when you hit level 50.",
+				description = POPS_UP_WHEN_YOU_HIT_LEVEL_DESCRIPTION,
 				lockCriteria = { 1, "achID", 61942 },	-- Heritage of the Haranir
 				groups = {
 					ach(61942),	-- Heritage of the Haranir
@@ -621,7 +1092,7 @@ root(ROOTS.Character, n(HERITAGE, {
 		},
 	})),
 	race(HIGHMOUNTAIN_TAUREN, bubbleDown({ races = { HIGHMOUNTAIN_TAUREN } }, {
-		description = "To unlock this questline you need to be logged in on a |cFFa335eelevel 45 Character|r and completed |cFFFFD700Ain't No Mountain High Enough|r, The Highmountain Storyline.",
+		description = [[~L.TO_UNLOCK_THIS_QUESTLINE_YOU_NEED_TO_BE_EDB5C_DESCRIPTION]],
 		timeline = { ADDED_7_3_5 },
 		groups = {
 			q(49783, {	-- Heritage of Highmountain
@@ -645,7 +1116,7 @@ root(ROOTS.Character, n(HERITAGE, {
 		},
 	})),
 	race(HUMAN, bubbleDown({ races = { HUMAN } }, {
-		description = "To unlock this questline you need to be logged in on a |cFFa335eelevel 50 Human|r.",
+		description = TO_UNLOCK_THIS_QUESTLINE_YOU_NEED_TO_BE_101B4_DESCRIPTION,
 		timeline = { ADDED_10_0_7 },
 		groups = bubbleDown({
 			-- #if BEFORE 10.1.0
@@ -787,7 +1258,7 @@ root(ROOTS.Character, n(HERITAGE, {
 		}),
 	})),
 	race(KULTIRAN, bubbleDown({ races = { KULTIRAN } }, {
-		description = "To unlock this questline you need to be logged in on a |cFFa335eelevel 50 Character|r and completed both |cFFFFD700A Nation United|r, The Kul Tiran Campaign and |cFFFFD700Tides of Vengeance|r, The 8.1.5 War Campaign.",
+		description = [[~L.TO_UNLOCK_THIS_QUESTLINE_YOU_NEED_TO_BE_AFD24_DESCRIPTION]],
 		timeline = { ADDED_8_1_5 },
 		groups = {
 			q(53722, {	-- Heritage of the Kul Tiran
@@ -815,7 +1286,7 @@ root(ROOTS.Character, n(HERITAGE, {
 		},
 	})),
 	race(LIGHTFORGED, bubbleDown({ races = { LIGHTFORGED } }, {
-		description = "To unlock this questline you need to be logged in on a |cFFa335eelevel 45 Character|r and completed |cFFFFD700You Are Now Prepared!|r, The Argus Campaign.",
+		description = [[~L.TO_UNLOCK_THIS_QUESTLINE_YOU_NEED_TO_BE_B6A61_DESCRIPTION]],
 		timeline = { ADDED_7_3_5 },
 		groups = {
 			q(49782, {	-- Heritage of the Lightforged
@@ -839,7 +1310,7 @@ root(ROOTS.Character, n(HERITAGE, {
 		},
 	})),
 	race(MAGHAR, bubbleDown({ races = { MAGHAR } }, {
-		description = "To unlock this questline you need to be logged in on a |cFFa335eelevel 50 Character|r and completed |cFFFFD700Ready for War|r, The 8.0 War Campaign.",
+		description = [[~L.TO_UNLOCK_THIS_QUESTLINE_YOU_NEED_TO_BE_DESCRIPTION]],
 		timeline = { ADDED_8_0_1 },
 		groups = {
 			q(51484, {	-- Heritage of the Mag'har
@@ -879,7 +1350,7 @@ root(ROOTS.Character, n(HERITAGE, {
 		},
 	})),
 	race(MECHAGNOME, bubbleDown({ races = { MECHAGNOME } }, {
-		description = "To unlock this questline you need to be logged in on a |cFFa335eelevel 50 Character|r and completed |cFFFFD700The Mechagonian Threat|r, The Mechagon Storyline.",
+		description = [[~L.TO_UNLOCK_THIS_QUESTLINE_YOU_NEED_TO_BE_EC9CE_DESCRIPTION]],
 		timeline = { ADDED_8_3_0 },
 		groups = {
 			q(58436, {	-- Heritage of the Mechagnome
@@ -902,7 +1373,7 @@ root(ROOTS.Character, n(HERITAGE, {
 		},
 	})),
 	race(NIGHTELF, bubbleDown({ races = { NIGHTELF } }, {
-		description = "To unlock this questline you need to be logged in on a |cFFa335eelevel 50 Night Elf|r.",
+		description = TO_UNLOCK_THIS_QUESTLINE_YOU_NEED_TO_BE_24DA4_DESCRIPTION,
 		timeline = { ADDED_10_1_7 },
 		groups = {
 			q(75890, {	-- The Clarion Call
@@ -987,7 +1458,7 @@ root(ROOTS.Character, n(HERITAGE, {
 		},
 	}));
 	race(NIGHTBORNE, bubbleDown({ races = { NIGHTBORNE } }, {
-		description = "To unlock this questline you need to be logged in on a |cFFa335eelevel 45 Character|r and completed |cFFFFD700Insurrection|r, The 7.2 Suramar Campaign.",
+		description = [[~L.TO_UNLOCK_THIS_QUESTLINE_YOU_NEED_TO_BE_30EE4_DESCRIPTION]],
 		timeline = { ADDED_7_3_5 },
 		groups = {
 			q(49784, {	-- Heritage of the Nightborne
@@ -1011,7 +1482,7 @@ root(ROOTS.Character, n(HERITAGE, {
 		},
 	})),
 	race(ORC, bubbleDown({ races = { ORC } }, {
-		description = "To unlock this questline you need to be logged in on a |cFFa335eelevel 50 Orc|r.",
+		description = TO_UNLOCK_THIS_QUESTLINE_YOU_NEED_TO_BE_E27DA_DESCRIPTION,
 		timeline = { ADDED_10_0_7 },
 		groups = bubbleDown({
 			-- #if BEFORE 10.1.0
@@ -1019,7 +1490,7 @@ root(ROOTS.Character, n(HERITAGE, {
 			-- #endif
 		}, {
 			q(73703, {	-- A Summon to Orgrimmar
-				description = "Auto-accepted in Orgrimmar once criteria is met.",
+				description = AUTO_ACCEPTED_IN_ORGRIMMAR_ONCE_CRITERIA_IS_MET_DESCRIPTION,
 				maps = { ORGRIMMAR },
 				isBreadcrumb = true,
 			}),
@@ -1174,18 +1645,18 @@ root(ROOTS.Character, n(HERITAGE, {
 		}),
 	})),
 	race(PANDAREN_NEUTRAL, bubbleDown({ races = { PANDAREN_ALLIANCE, PANDAREN_HORDE } }, {
-		description = "To unlock this questline you need to be logged in on a |cFFa335eelevel 50 Pandaren|r.",
+		description = TO_UNLOCK_THIS_QUESTLINE_YOU_NEED_TO_BE_0CE06_DESCRIPTION,
 		timeline = { ADDED_11_2_7 },
 		groups = {
 			n(QUESTS, {
 				q(84442, {	-- Invitation to the Spirit Festival [A]
-					description = "Auto-accepted once criteria is met.",
+					description = AUTO_ACCEPTED_ONCE_CRITERIA_IS_MET_DESCRIPTION,
 					qg = { 126332 },	-- Aysa Cloudsinger
 					coord = { 52.2, 13.7, STORMWIND_CITY },
 					races = { PANDAREN_ALLIANCE },
 				}),
 				q(84444, {	-- Invitation to the Spirit Festival [H]
-					description = "Auto-accepted once criteria is met.",
+					description = AUTO_ACCEPTED_ONCE_CRITERIA_IS_MET_DESCRIPTION,
 					races = { PANDAREN_HORDE },
 				}),
 				q(84451, {	-- The Wanderers [A]
@@ -1231,7 +1702,7 @@ root(ROOTS.Character, n(HERITAGE, {
 					},
 				}),
 				q(84455, {	-- Big Bertha
-					description = "She is underground in the Virmen tunnels.",
+					description = SHE_IS_UNDERGROUND_IN_THE_VIRMEN_TUNNELS_DESCRIPTION,
 					sourceQuest = 84453,	-- To Dai-Lo Farmstead
 					qg = 229358,	-- Chon Po Stormstout
 					coord = { 69.8, 67.5, THE_WANDERING_ISLE_HERITAGE },
@@ -1334,7 +1805,7 @@ root(ROOTS.Character, n(HERITAGE, {
 				------ Stay awhile and listen ------
 				hqt(89227, {	-- Stay awhile and listen: Li Li Stormstout
 					name = "Stay awhile and listen: Li Li Stormstout",
-					description = "Dialogue becomes available after accepting 'Thousands of Years Ago...' (84466).",
+					description = DIALOGUE_BECOMES_AVAILABLE_AFTER_ACCEPTING_THOUSANDS_OF_YEARS_DESCRIPTION,
 					sourceQuest = 84465,	-- Of Water and Blood
 					qg = 229465,	-- Li Li Stormstout
 					coord = { 21.9, 56.4, THE_WANDERING_ISLE_HERITAGE },
@@ -1357,7 +1828,7 @@ root(ROOTS.Character, n(HERITAGE, {
 				------ Stay awhile and listen ------
 				hqt(89270, {	-- Stay awhile and listen: Aysa and Ji
 					name = "Stay awhile and listen: Aysa and Ji",
-					description = "Dialogue becomes available after accepting 'This Was Home' (84467).",
+					description = DIALOGUE_BECOMES_AVAILABLE_AFTER_ACCEPTING_THIS_WAS_HOME_DESCRIPTION,
 					sourceQuest = 84466,	-- Thousands of Years Ago...
 					qg = 231915,	-- Aysa Cloudsinger
 					coord = { 48.4, 20.6, THE_WANDERING_ISLE_HERITAGE },
@@ -1384,21 +1855,21 @@ root(ROOTS.Character, n(HERITAGE, {
 							},
 						}),
 						i(258636, {	-- Honored Guest's Party Favor
-							description = "Awarded to players completing the Heritage Questline more than once.",
+							description = AWARDED_TO_PLAYERS_COMPLETING_THE_HERITAGE_QUESTLINE_MORE_DESCRIPTION,
 						}),
 					},
 				}),
 			}),
 			n(SPECIAL, {
 				n(230150, {	-- Hot Air Balloon
-					description = "You can return to the Capital City of your Faction by riding the Hot Air Balloon after you've had enough celebrating.",
+					description = YOU_CAN_RETURN_TO_THE_CAPITAL_CITY_OF_DESCRIPTION,
 				}),
 			}),
 		},
 
 	})),
 	race(TAUREN, bubbleDown({ races = { TAUREN } }, {
-		description = "To unlock this questline you need to be logged in on a |cFFa335eelevel 50 Tauren|r that has completed |cFFFFD700Stay of Execution|r, the 8.2 War Campaign.",
+		description = TO_UNLOCK_THIS_QUESTLINE_YOU_NEED_TO_BE_9CEC1_DESCRIPTION,
 		timeline = { ADDED_8_2_0 },
 		groups = bubbleDown({
 			-- #if BEFORE 10.1.0
@@ -1467,7 +1938,7 @@ root(ROOTS.Character, n(HERITAGE, {
 		}),
 	})),
 	race(TROLL, bubbleDown({ races = { TROLL } }, {
-		description = "To unlock this questline you need to be logged in on a |cFFa335eelevel 50 Troll|r.",
+		description = TO_UNLOCK_THIS_QUESTLINE_YOU_NEED_TO_BE_63F8E_DESCRIPTION,
 		timeline = { ADDED_10_2_7 },
 		groups = {
 			q(77869),	-- Return to the Echo Isles
@@ -1586,7 +2057,7 @@ root(ROOTS.Character, n(HERITAGE, {
 		},
 	}));
 	race(UNDEAD, bubbleDown({ races = { UNDEAD } }, {
-		description = "To unlock this questline you need to be logged in on a |cFFa335eelevel 50 Undead|r who has personally done the |cFFFFD700Return to Lordaeron|r questline.",
+		description = TO_UNLOCK_THIS_QUESTLINE_YOU_NEED_TO_BE_38A9A_DESCRIPTION,
 		timeline = { ADDED_10_1_7 },
 		groups = {
 			q(76530, {	-- Unliving Summons (automatically pops up when you meet the requirements)
@@ -1715,7 +2186,7 @@ root(ROOTS.Character, n(HERITAGE, {
 		},
 	}));
 	race(VOIDELF, bubbleDown({ races = { VOIDELF } }, {
-		description = "To unlock this questline you need to be logged in on a |cFFa335eelevel 45 Character|r and completed |cFFFFD700You Are Now Prepared!|r, The Argus Campaign.",
+		description = [[~L.TO_UNLOCK_THIS_QUESTLINE_YOU_NEED_TO_BE_B6A61_DESCRIPTION]],
 		maps = { TELOGRUS_RIFT },
 		timeline = { ADDED_7_3_5 },
 		groups = {
@@ -1741,7 +2212,7 @@ root(ROOTS.Character, n(HERITAGE, {
 		},
 	})),
 	race(VULPERA, bubbleDown({ races = { VULPERA } }, {
-		description = "To unlock this questline you need to be logged in on a |cFFa335eelevel 50 Character|r and completed |cFFFFD700Secrets in the Sands|r, The Vol'dun Storyline.",
+		description = [[~L.TO_UNLOCK_THIS_QUESTLINE_YOU_NEED_TO_BE_0CB16_DESCRIPTION]],
 		timeline = { ADDED_8_3_0 },
 		groups = {
 			q(58435, {	-- Heritage of the Vulpera
@@ -1766,7 +2237,7 @@ root(ROOTS.Character, n(HERITAGE, {
 		},
 	})),
 	race(WORGEN, bubbleDown({ races = { WORGEN } }, {
-		description = "To unlock this questline you need to be logged in on a |cFFa335eelevel 50 Worgen|r.",
+		description = TO_UNLOCK_THIS_QUESTLINE_YOU_NEED_TO_BE_B71A9_DESCRIPTION,
 		timeline = { ADDED_8_3_0 },
 		groups = bubbleDown({
 			-- #if BEFORE 10.1.0
@@ -1818,7 +2289,7 @@ root(ROOTS.Character, n(HERITAGE, {
 				coord = { 46.4, 36.9, DUSKWOOD },
 			}),
 			q(54984, {	-- Let Sleeping Wolves Lie
-				description = "If you can't see Goldrinn, try relog",
+				description = IF_YOU_CANT_SEE_GOLDRINN_TRY_RELOG_DESCRIPTION,
 				sourceQuest = 54983,	-- Waking a Dreamer
 				provider = { "n", 150106 },	-- Goldrinn
 				coord = { 46.6, 36.6, DUSKWOOD },
@@ -1843,7 +2314,7 @@ root(ROOTS.Character, n(HERITAGE, {
 		}),
 	})),
 	race(ZANDALARI, bubbleDown({ races = { ZANDALARI } }, {
-		description = "To unlock this questline you need to be logged in on a |cFFa335eelevel 50 Character|r and completed both |cFFFFD700Zandalar Forever!|r, The Zandalari Campaign and |cFFFFD700Tides of Vengeance|r, The 8.1.5 War Campaign.",
+		description = [[~L.TO_UNLOCK_THIS_QUESTLINE_YOU_NEED_TO_BE_970A1_DESCRIPTION]],
 		timeline = { ADDED_8_1_5 },
 		groups = {
 			q(53721, {	-- Heritage of the Zandalari

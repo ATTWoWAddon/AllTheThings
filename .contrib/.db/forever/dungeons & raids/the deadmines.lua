@@ -1,6 +1,27 @@
 -----------------------------------------------------
 --   D U N G E O N S  &  R A I D S  M O D U L E    --
 -----------------------------------------------------
+
+-- Descriptions used by this file.
+local CAN_DROP_IN_WESTFALL_AND_THE_DEADMINES_DESCRIPTION = createLocalizationString({
+	readable = "Can drop in Westfall and The Deadmines.",
+	constant = "CAN_DROP_IN_WESTFALL_AND_THE_DEADMINES_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Can drop in Westfall and The Deadmines.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "可以在西部荒野和死亡矿井掉落。",
+		-- TODO: tw = "",
+	},
+});
+
 instanceroot(63, {	-- Deadmines
 	lore = "Once the greatest gold production center in the human lands, the Dead Mines were abandoned when the Horde razed Stormwind city during the First War. Now the Defias Brotherhood has taken up residence and turned the dark tunnels into their private sanctum. It is rumored that the thieves have conscripted the clever goblins to help them build something terrible at the bottom of the mines - but what that may be is still uncertain. Rumor has it that the way into the Deadmines lies through the quiet, unassuming village of Moonbrook.",
 	zoneTextAreaID = 1581,	-- "The Deadmines" now points to the Deadmines.
@@ -73,7 +94,7 @@ instanceroot(63, {	-- Deadmines
 				groups = {
 					objective(1, {	-- 0/10 Red Silk Bandana
 						provider = { "i", 915 },	-- Red Silk Bandana
-						description = "Can also drop from any Defias mob in the Deadmines.",
+						description = [[~L.CAN_ALSO_DROP_FROM_ANY_DEFIAS_MOB_IN_DESCRIPTION]],
 						crs = {
 							619,	-- Defias Conjurer
 							824,	-- Defias Digger
@@ -104,7 +125,7 @@ instanceroot(63, {	-- Deadmines
 				},
 			}),
 			q(373, {	-- The Unsent Letter
-				description = "Drops from VanCleef. Deliver it to Baros Alexston in Stormwind City.",
+				description = [[~L.DROPS_FROM_VANCLEEF_DELIVER_IT_TO_BAROS_ALEXSTON_DESCRIPTION]],
 				qs = 2874,	-- An Unsent Letter (QS!)
 				cr = 1646,	-- Baros Alexston <City Architect>
 				coord = { 57.7, 47.9, MAP.STORMWIND_CITY },
@@ -134,7 +155,7 @@ instanceroot(63, {	-- Deadmines
 		}),
 		n(RARES, {
 			n(596, {	-- Brainwashed Noble
-				description = "Located in the cavern before the instance.",
+				description = [[~L.LOCATED_IN_THE_CAVERN_BEFORE_THE_INSTANCE_DESCRIPTION]],
 				coord = { 44.0, 78.3, MAP.WESTFALL },
 				groups = {
 					i(3902),	-- Staff of Nobles
@@ -142,7 +163,7 @@ instanceroot(63, {	-- Deadmines
 				},
 			}),
 			n(626, {	-- Foreman Thistlenettle
-				description = "Located in the cavern before the instance.",
+				description = [[~L.LOCATED_IN_THE_CAVERN_BEFORE_THE_INSTANCE_DESCRIPTION]],
 				coord = { 42.2, 82.6, MAP.WESTFALL },
 				groups = {
 					i(1875),	-- Thistlenettle's Badge
@@ -152,7 +173,7 @@ instanceroot(63, {	-- Deadmines
 				},
 			}),
 			n(599, {	-- Marisa du'Paige
-				description = "Located in the cavern before the instance.",
+				description = [[~L.LOCATED_IN_THE_CAVERN_BEFORE_THE_INSTANCE_DESCRIPTION]],
 				coord = { 42.2, 79.9, MAP.WESTFALL },
 				groups = {
 					i(3019),	-- Noble's Robe
@@ -224,7 +245,7 @@ instanceroot(63, {	-- Deadmines
 				cr = 625,	-- Undead Dynamiter
 			}),
 			i(7997, {	-- Red Defias Mask
-				description = "Can drop in Westfall and The Deadmines.",
+				description = CAN_DROP_IN_WESTFALL_AND_THE_DEADMINES_DESCRIPTION,
 			}),
 			i(915),	-- Red Silk Bandana
 			i(1929, {	-- Silk-threaded Trousers

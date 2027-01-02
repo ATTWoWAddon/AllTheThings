@@ -2,6 +2,27 @@
 --       W O R L D   D R O P S   M O D U L E       --
 -----------------------------------------------------
 -- Dungeon bosses that drop the shared armor recipe sets (union of what Wowhead has recorded)
+
+-- Descriptions used by this file.
+local RARELY_FISHED_UP_IN_HIGH_LEVEL_ZONES_DESCRIPTION = createLocalizationString({
+	readable = "Rarely fished up in high-level zones.",
+	constant = "RARELY_FISHED_UP_IN_HIGH_LEVEL_ZONES_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Rarely fished up in high-level zones.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在高级区域钓鱼时稀有钓获。",
+		-- TODO: tw = "",
+	},
+});
+
 local CHEST_RECIPE_BOSSES = {	-- Chain Shirt plans and Leather Armor patterns
 	643,	-- Sneed
 	644,	-- Rhahk'Zor
@@ -141,18 +162,18 @@ local HANDS_RECIPE_BOSSES = {	-- Gloves plans and Gauntlets/Gloves patterns
 };
 root(ROOTS.WorldDrops, {
 	pickpocketing(true, {
-		description = "A Rogue can use their Pick Pocket skill to steal the following items from mobs of a specific area.",
+		description = [[~L.A_ROGUE_CAN_USE_THEIR_PICK_POCKET_SKILL_DESCRIPTION]],
 		groups = {
 			i(6150, {	-- A Frayed Knot
-				description = "Can be pickpocketed from Classic humanoids.",
+				description = [[~L.CAN_BE_PICKPOCKETED_FROM_CLASSIC_HUMANOIDS_DESCRIPTION]],
 			}),
 			i(5373, {	-- Lucky Charm
-				description = "While there's no evidence to suggest that having this item will make the thing you want drop for you, Crieve totally got his second binding after only 97 weeks of Baron Geddon with this bad boy in his bags. Without it, it'd probably have been more than that!",
+				description = [[~L.WHILE_THERES_NO_EVIDENCE_TO_SUGGEST_THAT_HAVING_DESCRIPTION]],
 			}),
 		},
 	}),
 	header(HEADERS.Spell, 1810, {	-- Lockpicking
-		description = "These containers can be opened by a Rogue with Pick Lock or by using a key of the appropriate level. Items exclusive to the boxes will be listed below.",
+		description = [[~L.THESE_CONTAINERS_CAN_BE_OPENED_BY_A_ROGUE_DESCRIPTION]],
 		groups = {
 			i(16882, {	-- Battered Junkbox
 				groups = {
@@ -3574,7 +3595,7 @@ root(ROOTS.WorldDrops, {
 			i(13518),	-- Flask of Petrification (RECIPE!)
 			i(3832),	-- Recipe: Draught of Detect Lesser Invisibility (RECIPE!)
 			i(288206, {	-- Recipe: Draught of Water Walking (RECIPE!)
-				description = "Rarely fished up in high-level zones.",
+				description = RARELY_FISHED_UP_IN_HIGH_LEVEL_ZONES_DESCRIPTION,
 				maps = {
 					MAP.AZSHARA,
 					MAP.DEADWIND_PASS,
@@ -4311,7 +4332,7 @@ root(ROOTS.WorldDrops, {
 			},
 		}),
 		i(3182, {	-- Spider's Silk
-			description = "Drops from spiders in the level bracket 16-36, and are most abundant in Ashenvale. Spiders often share a spawn with other beasts, so kill the bear or whatever if you cannot find spiders.",
+			description = [[~L.DROPS_FROM_SPIDERS_IN_THE_LEVEL_BRACKET_AND_DESCRIPTION]],
 			maps = { MAP.ASHENVALE, },
 			crs = {
 				3821,	-- Wildthorn Lurker
@@ -4715,7 +4736,7 @@ root(ROOTS.WorldDrops, {
 				MAP.TANARIS,
 				MAP.THE_HINTERLANDS,
 			},
-			description = "Drops commonly from humanoid- and beast sea creatures like naga, giants and turtles in the level bracket 40-60.",
+			description = [[~L.DROPS_COMMONLY_FROM_HUMANOID_AND_BEAST_SEA_CREATURES_DESCRIPTION]],
 			groups = {
 				i(7974),	-- Zesty Clam Meat
 				i(7971),	-- Black Pearl
@@ -4734,7 +4755,7 @@ root(ROOTS.WorldDrops, {
 				MAP.SILVERPINE_FOREST,
 				MAP.WESTFALL,
 			},
-			description = "Drops commonly from humanoid- and beast sea creatures like naga, giants and turtles in the level bracket 10-20.",
+			description = [[~L.DROPS_COMMONLY_FROM_HUMANOID_AND_BEAST_SEA_CREATURES_8AA21_DESCRIPTION]],
 			groups = {
 				i(5503),	-- Clam Meat
 				i(5498),	-- Small Lustrous Pearl
@@ -4746,7 +4767,7 @@ root(ROOTS.WorldDrops, {
 				MAP.HILLSBRAD_FOOTHILLS,
 				MAP.WETLANDS,
 			},
-			description = "Drops commonly from humanoid- and beast sea creatures like naga, giants and turtles in the level bracket 20-30.",
+			description = [[~L.DROPS_COMMONLY_FROM_HUMANOID_AND_BEAST_SEA_CREATURES_5BAAB_DESCRIPTION]],
 			groups = {
 				i(5500),	-- Iridescent Pearl
 				i(5504),	-- Tangy Clam Meat
@@ -4936,7 +4957,7 @@ root(ROOTS.WorldDrops, {
 				5428,	-- Roc
 				5430,	-- Searing Roc
 			},
-			description = "Drops from birds and owlbeasts in the level bracket 40-60 like Rocs in Tanaris. The rocs can be found around the big skeleton rib cages.",
+			description = [[~L.DROPS_FROM_BIRDS_AND_OWLBEASTS_IN_THE_LEVEL_DESCRIPTION]],
 		}),
 		i(2251, {	-- Gooey Spider Leg
 			coords = {
@@ -5378,7 +5399,7 @@ root(ROOTS.WorldDrops, {
 		}),
 		i(7191),	-- Fused Wiring
 		i(19441, {	-- Huge Venom Sac
-			description = "Can drop from scorpids and spiders in the level bracket 50-60, and are most abundant in Burning Steppes and Silithus. Spiders and scorpids often share a spawn with other beasts, so kill the hound or whatever if you cannot find scorpids and spiders.",
+			description = [[~L.CAN_DROP_FROM_SCORPIDS_AND_SPIDERS_IN_THE_DESCRIPTION]],
 			maps = {
 				MAP.BURNING_STEPPES,
 				MAP.SILITHUS,
@@ -5416,7 +5437,7 @@ root(ROOTS.WorldDrops, {
 			},
 		}),
 		i(1288, {	-- Large Venom Sac
-			description = "Can drop from spiders in the level bracket 20-35, and are most abundant in Ashenvale and Duskwood. Spiders often share a spawn with other beasts, so kill the bear or whatever if you cannot find spiders.",
+			description = [[~L.CAN_DROP_FROM_SPIDERS_IN_THE_LEVEL_BRACKET_DESCRIPTION]],
 			maps = {
 				MAP.ASHENVALE,
 				MAP.DUSKWOOD,
@@ -5448,7 +5469,7 @@ root(ROOTS.WorldDrops, {
 				2658,	-- Razorbeak Gryphon
 				2651,	-- Witherbark Hideskinner
 			},
-			description = "Alliance players can disregard The Hinterlands due to most mob sources being friendly.",
+			description = [[~L.ALLIANCE_PLAYERS_CAN_DISREGARD_THE_HINTERLANDS_DUE_TO_DESCRIPTION]],
 			maps = { MAP.THE_HINTERLANDS },
 		}),
 		i(5116, {	-- Long Tail Feather
@@ -5477,7 +5498,7 @@ root(ROOTS.WorldDrops, {
 			},
 		}),
 		i(18335, {	-- Pristine Black Diamond
-			description = "Can drop from ANY content intended for level-capped vanilla players, whether it be Dire Maul, Stratholme, Scholomance, or the raids. This is a rare item, farming it requires luck.",
+			description = [[~L.CAN_DROP_FROM_ANY_CONTENT_INTENDED_FOR_LEVEL_DESCRIPTION]],
 		}),
 		i(4461, {	-- Raptor Hide
 			maps = {
@@ -5557,7 +5578,7 @@ root(ROOTS.WorldDrops, {
 			},
 		}),
 		i(1475, {	-- Small Venom Sac
-			description = "Can drop from spiders in the level bracket 5-20, and are most abundant in Loch Modan and Stonetalon Mountains. Spiders often share a spawn with other beasts, so kill the bear or whatever if you cannot find spiders.",
+			description = [[~L.CAN_DROP_FROM_SPIDERS_IN_THE_LEVEL_BRACKET_D7CAE_DESCRIPTION]],
 			maps = {
 				MAP.LOCH_MODAN,
 				MAP.STONETALON_MOUNTAINS,

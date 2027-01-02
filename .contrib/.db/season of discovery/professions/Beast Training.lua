@@ -1,6 +1,6 @@
 -- See Reference: https://www.wow-petopia.com/classic_bc/abilities.php
 profession(261, {	-- Beast Training
-	description = "Lets the Hunter train their pet with various abilities that they have learned.\n\nGets replaced by the Pet Talent Trees in Wrath.",
+	description = [[~L.LETS_THE_HUNTER_TRAIN_THEIR_PET_WITH_VARIOUS_95F86_DESCRIPTION]],
 	classes = { HUNTER },
 	lvl = 10,
 	groups = bubbleDown({ _drop = { "requireSkill" } }, {

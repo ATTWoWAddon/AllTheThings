@@ -2,6 +2,44 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local WARNING_SELLS_JUNK_ITEMS_PURCHASES_ARE_NOT_REFUNDABLE_DESCRIPTION = createLocalizationString({
+	readable = "WARNING: Sells junk items. Purchases are not refundable. Selling the items back will ge...",
+	constant = "WARNING_SELLS_JUNK_ITEMS_PURCHASES_ARE_NOT_REFUNDABLE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "|cFFE50D12WARNING:|r Sells junk items. Purchases are not refundable. Selling the items back will get you back only 1/4 of the gold spent.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "|cFFE50D12警告：|r出售垃圾物品。购买后不可退款。将物品卖回只能收回所花金币的1/4。",
+		-- TODO: tw = "",
+	},
+});
+local WARNING_SELLS_MOSTLY_JUNK_ITEMS_PURCHASES_ARE_NOT_DESCRIPTION = createLocalizationString({
+	readable = "WARNING: Sells mostly junk items. Purchases are not refundable. Selling the items back...",
+	constant = "WARNING_SELLS_MOSTLY_JUNK_ITEMS_PURCHASES_ARE_NOT_DESCRIPTION",
+	export = true,
+	text = {
+		en = "|cFFE50D12WARNING:|r Sells mostly junk items. Purchases are not refundable. Selling the items back will get you back only 1/4 of the gold spent.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "|cFFE50D12警告：|r主要出售垃圾物品。购买后不可退款。将物品卖回只能收回所花金币的1/4。",
+		-- TODO: tw = "",
+	},
+});
+
 local UNTETHERED_COIN = 3303;
 
 maproot(KHAZ_ALGAR, KARESH, {
@@ -100,7 +138,7 @@ maproot(KHAZ_ALGAR, KARESH, {
 			},
 		}),
 		n(236409, {	-- Ta'rex <Rare Materials>
-			description = "|cFFE50D12WARNING:|r Sells junk items. Purchases are not refundable. Selling the items back will get you back only 1/4 of the gold spent.",
+			description = WARNING_SELLS_JUNK_ITEMS_PURCHASES_ARE_NOT_REFUNDABLE_DESCRIPTION,
 			coord = { 49.5, 39.2, KARESH_TAZAVESH },
 			groups = {
 				i(247689),	-- K'areshi Copper Ingot (JUNK!)
@@ -109,7 +147,7 @@ maproot(KHAZ_ALGAR, KARESH, {
 			},
 		}),
 		n(235314, {	-- Ta'sam <Fine Goods & Lost Treasures>
-			description = "|cFFE50D12WARNING:|r Sells mostly junk items. Purchases are not refundable. Selling the items back will get you back only 1/4 of the gold spent.",
+			description = WARNING_SELLS_MOSTLY_JUNK_ITEMS_PURCHASES_ARE_NOT_DESCRIPTION,
 			coord = { 43.3, 35.5, KARESH_TAZAVESH },
 			groups = {
 				i(260582, {	-- Cartel Collector's Cage (DECOR!)

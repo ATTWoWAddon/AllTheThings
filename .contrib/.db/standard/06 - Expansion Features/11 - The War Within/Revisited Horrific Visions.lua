@@ -2,6 +2,530 @@
 --      E X P A N S I O N   F E A T U R E S    M O D U L E       --
 -------------------------------------------------------------------
 
+-- Descriptions used by this file.
+local MAY_NEED_TO_BE_ACQUIRED_FROM_THE_ADVENTURE_DESCRIPTION = createLocalizationString({
+	readable = "May need to be acquired from the Adventure Journal if not automatically given on login",
+	constant = "MAY_NEED_TO_BE_ACQUIRED_FROM_THE_ADVENTURE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "May need to be acquired from the Adventure Journal if not automatically given on login",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "如果登录时没有自动给予，可能需要从冒险指南中获取。",
+		-- TODO: tw = "",
+	},
+});
+local HAS_A_CHANCE_TO_SPAWN_FROM_PILES_OF_DESCRIPTION = createLocalizationString({
+	readable = "Has a chance to spawn from piles of Trash in either vision.",
+	constant = "HAS_A_CHANCE_TO_SPAWN_FROM_PILES_OF_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Has a chance to spawn from piles of Trash in either vision.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "两个幻象中任意一个的垃圾堆都有几率刷新出它。",
+		-- TODO: tw = "",
+	},
+});
+local CHANCE_TO_DROP_FROM_ANY_HORRIFIC_VISION_REWARD_DESCRIPTION = createLocalizationString({
+	readable = "Chance to drop from any Horrific Vision reward chest with an active Mask.",
+	constant = "CHANCE_TO_DROP_FROM_ANY_HORRIFIC_VISION_REWARD_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Chance to drop from any Horrific Vision reward chest with an active Mask.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在激活面具的情况下，任一恐怖幻象奖励宝箱都有几率掉落。",
+		-- TODO: tw = "",
+	},
+});
+local DEFAULT_CHEST_IF_YOU_DONT_CLEAR_THE_CENTRAL_DESCRIPTION = createLocalizationString({
+	readable = "Default Chest if you don't clear the central district.",
+	constant = "DEFAULT_CHEST_IF_YOU_DONT_CLEAR_THE_CENTRAL_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Default Chest if you don't clear the central district.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "如果没有清理中央城区，则为默认宝箱。",
+		-- TODO: tw = "",
+	},
+});
+local CAN_BE_LOOTED_ONCE_PER_RUN_DESCRIPTION = createLocalizationString({
+	readable = "Can be looted once per run",
+	constant = "CAN_BE_LOOTED_ONCE_PER_RUN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Can be looted once per run",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "每次流程只能拾取一次。",
+		-- TODO: tw = "",
+	},
+});
+local COLLECT_EACH_REAGENT_AND_CRAFT_THEM_TOGETHER_INTO_DESCRIPTION = createLocalizationString({
+	readable = "Collect each reagent and craft them together into cycle parts, return the parts to the...",
+	constant = "COLLECT_EACH_REAGENT_AND_CRAFT_THEM_TOGETHER_INTO_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Collect each reagent and craft them together into cycle parts, return the parts to the bike in Dornogal to earn your own.\n\nEach special reagent is available from Visions with an active Mask.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "收集每种材料并将它们合成为摩托车零件，把零件交还给多恩诺嘉尔的摩托车，即可获得属于你自己的摩托车。\n\n每种特殊材料都可在激活面具的幻象中获得。",
+		-- TODO: tw = "",
+	},
+});
+local BONUS_CHEST_FOR_COMPLETING_THE_DRAG_OBJECTIVE_GARONA_DESCRIPTION = createLocalizationString({
+	readable = "Bonus Chest for completing The Drag Objective/Garona.",
+	constant = "BONUS_CHEST_FOR_COMPLETING_THE_DRAG_OBJECTIVE_GARONA_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Bonus Chest for completing The Drag Objective/Garona.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "完成暗巷区目标/迦罗娜后获得的额外宝箱。",
+		-- TODO: tw = "",
+	},
+});
+local BONUS_CHEST_FOR_COMPLETING_THE_VALLEY_OF_WISDOM_DESCRIPTION = createLocalizationString({
+	readable = "Bonus Chest for completing the Valley of Wisdom/Geya'rah.",
+	constant = "BONUS_CHEST_FOR_COMPLETING_THE_VALLEY_OF_WISDOM_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Bonus Chest for completing the Valley of Wisdom/Geya'rah.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "完成智慧谷目标/盖亚拉后获得的额外宝箱。",
+		-- TODO: tw = "",
+	},
+});
+local BONUS_CHEST_FOR_COMPLETING_THE_VALLEY_OF_HONOR_DESCRIPTION = createLocalizationString({
+	readable = "Bonus Chest for completing the Valley of Honor Objective/Rexxar.",
+	constant = "BONUS_CHEST_FOR_COMPLETING_THE_VALLEY_OF_HONOR_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Bonus Chest for completing the Valley of Honor Objective/Rexxar.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "完成荣誉谷目标/雷克萨后获得的额外宝箱。",
+		-- TODO: tw = "",
+	},
+});
+local BONUS_CHEST_FOR_COMPLETING_THE_VALE_OF_SPIRITS_DESCRIPTION = createLocalizationString({
+	readable = "Bonus Chest for completing the Vale of Spirits Objective/Zekhan.",
+	constant = "BONUS_CHEST_FOR_COMPLETING_THE_VALE_OF_SPIRITS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Bonus Chest for completing the Vale of Spirits Objective/Zekhan.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "完成精神谷目标/泽坎后获得的额外宝箱。",
+		-- TODO: tw = "",
+	},
+});
+local CHEST_FOR_COMPLETING_VALLEY_OF_STRENGTH_OBJECTIVE_THRALL_DESCRIPTION = createLocalizationString({
+	readable = "Chest for completing Valley of Strength Objective/Thrall.",
+	constant = "CHEST_FOR_COMPLETING_VALLEY_OF_STRENGTH_OBJECTIVE_THRALL_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Chest for completing Valley of Strength Objective/Thrall.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "完成力量谷目标/萨尔后获得的宝箱。",
+		-- TODO: tw = "",
+	},
+});
+local INTERACT_WITH_HIS_AXE_ON_THE_TABLE_ON_DESCRIPTION = createLocalizationString({
+	readable = "Interact with his axe on the table on the right portion of the first floor of the Broke...",
+	constant = "INTERACT_WITH_HIS_AXE_ON_THE_TABLE_ON_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Interact with his axe on the table on the right portion of the first floor of the Broken Tusk inn at the Valley of Strength",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "与力量谷碎牙旅店一楼右侧桌上的他的斧头互动。",
+		-- TODO: tw = "",
+	},
+});
+local INTERACT_WITH_WOLF_RIDER_GEAR_IN_THE_VALLEYS_DESCRIPTION = createLocalizationString({
+	readable = "Interact with Wolf Rider gear in the Valleys of Honor and Wisdom to gain a stacking buf...",
+	constant = "INTERACT_WITH_WOLF_RIDER_GEAR_IN_THE_VALLEYS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Interact with Wolf Rider gear in the Valleys of Honor and Wisdom to gain a stacking buff, then interact with a wolf rug at the Drag's leatherworking shop to spawn the rare.\n\nWolf rider packs are only visible with an active Mask.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在荣誉谷和智慧谷与狼骑兵的装备互动以获得可叠加的增益，然后与暗巷区制皮店里的狼皮地毯互动，以刷新稀有怪物。\n\n只有在激活面具时，才能看到这两件狼骑兵装备。",
+		-- TODO: tw = "",
+	},
+});
+local CLEAR_THE_VALLEY_OF_WISDOM_TO_ACCESS_THE_DESCRIPTION = createLocalizationString({
+	readable = "Clear the Valley of Wisdom to access the elevator up to the Skyway. Defeat waves of Voi...",
+	constant = "CLEAR_THE_VALLEY_OF_WISDOM_TO_ACCESS_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Clear the Valley of Wisdom to access the elevator up to the Skyway. Defeat waves of Void-Scarred Wyverns until the matriarch spawns.\n\nThe path up to the Skyway will remain blocked without at least 3 masks active.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "清理智慧谷以使用通往天路的升降梯。击败一波波虚蚀双足飞龙，直到首领刷新。\n\n若未激活至少3个面具，通往天路的道路将一直封锁。",
+		-- TODO: tw = "",
+	},
+});
+local BONUS_CHEST_FOR_COMPLETING_THE_TRADE_DISTRICT_OBJECTIVE_DESCRIPTION = createLocalizationString({
+	readable = "Bonus Chest for completing the Trade District Objective/Wyrmbane.",
+	constant = "BONUS_CHEST_FOR_COMPLETING_THE_TRADE_DISTRICT_OBJECTIVE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Bonus Chest for completing the Trade District Objective/Wyrmbane.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "完成贸易区目标/屠龙者后获得的额外宝箱。",
+		-- TODO: tw = "",
+	},
+});
+local BONUS_CHEST_FOR_COMPLETING_THE_DWARVEN_DISTRICT_OBJECTIVE_DESCRIPTION = createLocalizationString({
+	readable = "Bonus Chest for completing the Dwarven District Objective/Kelsey.",
+	constant = "BONUS_CHEST_FOR_COMPLETING_THE_DWARVEN_DISTRICT_OBJECTIVE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Bonus Chest for completing the Dwarven District Objective/Kelsey.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "完成矮人区目标/凯尔西后获得的额外宝箱。",
+		-- TODO: tw = "",
+	},
+});
+local BONUS_CHEST_FOR_COMPLETING_THE_MAGE_QUARTER_OBJECTIVE_DESCRIPTION = createLocalizationString({
+	readable = "Bonus Chest for completing the Mage Quarter Objective/Umbric.",
+	constant = "BONUS_CHEST_FOR_COMPLETING_THE_MAGE_QUARTER_OBJECTIVE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Bonus Chest for completing the Mage Quarter Objective/Umbric.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "完成法师区目标/乌布里克后获得的额外宝箱。",
+		-- TODO: tw = "",
+	},
+});
+local GRANTED_BY_COMPLETING_MAGE_QUARTER_WITH_AN_ACTIVE_DESCRIPTION = createLocalizationString({
+	readable = "Granted by completing Mage Quarter, with an active Mask.",
+	constant = "GRANTED_BY_COMPLETING_MAGE_QUARTER_WITH_AN_ACTIVE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Granted by completing Mage Quarter, with an active Mask.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "激活面具时完成法师区后获得。",
+		-- TODO: tw = "",
+	},
+});
+local BONUS_CHEST_FOR_COMPLETING_THE_OLD_TOWN_OBJECTIVE_DESCRIPTION = createLocalizationString({
+	readable = "Bonus Chest for completing the Old Town Objective/Valeera.",
+	constant = "BONUS_CHEST_FOR_COMPLETING_THE_OLD_TOWN_OBJECTIVE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Bonus Chest for completing the Old Town Objective/Valeera.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "完成旧城区目标/瓦莉拉后获得的额外宝箱。",
+		-- TODO: tw = "",
+	},
+});
+local GRANTED_BY_COMPLETING_OLD_TOWN_WITH_AN_ACTIVE_DESCRIPTION = createLocalizationString({
+	readable = "Granted by completing Old Town, with an active Mask.",
+	constant = "GRANTED_BY_COMPLETING_OLD_TOWN_WITH_AN_ACTIVE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Granted by completing Old Town, with an active Mask.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "激活面具时完成旧城区后获得。",
+		-- TODO: tw = "",
+	},
+});
+local CAN_ONLY_DROP_IF_YOU_HAVE_AN_ACTIVE_DESCRIPTION = createLocalizationString({
+	readable = "Can only drop if you have an active Mask and Void-Bound Orb of Mystery in your inventory!",
+	constant = "CAN_ONLY_DROP_IF_YOU_HAVE_AN_ACTIVE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Can only drop if you have an active Mask and Void-Bound Orb of Mystery in your inventory!",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "只有在激活面具且背包中持有缚空奥秘宝珠时才会掉落！",
+		-- TODO: tw = "",
+	},
+});
+local CHEST_FOR_COMPLETING_THE_CATHEDRAL_OBJECTIVE_ALLERIA_DESCRIPTION = createLocalizationString({
+	readable = "Chest for completing the Cathedral Objective/Alleria.",
+	constant = "CHEST_FOR_COMPLETING_THE_CATHEDRAL_OBJECTIVE_ALLERIA_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Chest for completing the Cathedral Objective/Alleria.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "完成大教堂目标/奥蕾莉亚后获得的宝箱。",
+		-- TODO: tw = "",
+	},
+});
+local GRANTED_BY_COMPLETING_ALL_FIVE_DISTRICTS_WITHIN_A_DESCRIPTION = createLocalizationString({
+	readable = "Granted by completing all five districts within a single visit.",
+	constant = "GRANTED_BY_COMPLETING_ALL_FIVE_DISTRICTS_WITHIN_A_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Granted by completing all five districts within a single visit.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在单次探索中完成全部五个城区即可获得。",
+		-- TODO: tw = "",
+	},
+});
+local GRANTED_BY_COMPLETING_ALL_FIVE_DISTRICTS_AND_KILLING_DESCRIPTION = createLocalizationString({
+	readable = "Granted by completing all five districts and killing every last NPC, with an active Mask.",
+	constant = "GRANTED_BY_COMPLETING_ALL_FIVE_DISTRICTS_AND_KILLING_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Granted by completing all five districts and killing every last NPC, with an active Mask.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在激活面具的情况下完成全部五个城区，并杀光所有非玩家角色即可获得。",
+		-- TODO: tw = "",
+	},
+});
+local INTERACT_WITH_HIS_WANTED_POSTER_JUST_TO_THE_DESCRIPTION = createLocalizationString({
+	readable = "Interact with his WANTED poster just to the right of the entrance to the Mage Quarter a...",
+	constant = "INTERACT_WITH_HIS_WANTED_POSTER_JUST_TO_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Interact with his WANTED poster just to the right of the entrance to the Mage Quarter area\n\nRequires an active Mask",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "与法师区入口右侧他那张通缉海报交互\n\n需要激活面具",
+		-- TODO: tw = "",
+	},
+});
+local REQUIRES_AN_ACTIVE_MASK_DESCRIPTION = createLocalizationString({
+	readable = "Requires an active Mask",
+	constant = "REQUIRES_AN_ACTIVE_MASK_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Requires an active Mask",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "需要激活面具",
+		-- TODO: tw = "",
+	},
+});
+local MUST_BE_TAGGED_TO_START_PROGRESS_TOWARDS_UNLOCKING_DESCRIPTION = createLocalizationString({
+	readable = "Must be tagged to start progress towards unlocking the mount Requires an active Mask",
+	constant = "MUST_BE_TAGGED_TO_START_PROGRESS_TOWARDS_UNLOCKING_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Must be tagged to start progress towards unlocking the mount\n\nRequires an active Mask",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "必须由你先手攻击，才能开始解锁坐骑的进度\n\n需要激活面具",
+		-- TODO: tw = "",
+	},
+});
+local INTERACT_WITH_CURSED_HORSESHOES_AROUND_STORMWINDS_DISTRICTS_TO_DESCRIPTION = createLocalizationString({
+	readable = "Interact with Cursed Horseshoes around Stormwind's districts to gain a stacking buff, v...",
+	constant = "INTERACT_WITH_CURSED_HORSESHOES_AROUND_STORMWINDS_DISTRICTS_TO_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Interact with Cursed Horseshoes around Stormwind's districts to gain a stacking buff, visit the blacksmithing area in the Dwarven District to summon the rare when you have 4 stacks.\n\nRequires an active Mask",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "与暴风城各城区的诅咒马蹄铁交互以获得可叠加的增益效果，叠到 4 层后前往矮人区的锻造区以召唤稀有怪物。\n\n需要激活面具",
+		-- TODO: tw = "",
+	},
+});
+local INTERACT_WITH_THE_NEARBY_RIPPED_NOTES_TOP_OF_DESCRIPTION = createLocalizationString({
+	readable = "Interact with the nearby Ripped Notes (top of ramp, right of inquisitor) to read the cl...",
+	constant = "INTERACT_WITH_THE_NEARBY_RIPPED_NOTES_TOP_OF_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Interact with the nearby Ripped Notes (top of ramp, right of inquisitor) to read the clues then place the desired item into the bowl and rattle it to spawn the rare.\n...fish: Fresh Fillet (Raw) / Skewered Fillet (Cooked)\n...fungus: Chopped Mycobloom (Raw) / Roasted Mycobloom (Cooked)\n...meat that has been spiced: Spiced Meat Stock (Raw) / Simple Stew (Cooked)\n...steak: Portioned Steak (Raw) / Unseasoned Field Steak (Cooked)\n\nThe notes and bowl are only visible with at least two masks active.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "与附近撕碎的笔记交互（坡道顶端、审判官右侧）以阅读线索，然后将所需物品放入碗中并晃动碗，以召唤稀有怪物。\n...鱼：鲜鱼片（生）/ 串烧鱼片（熟）\n...真菌：被斩断的菌丝花（生）/ 炙烤菌丝花（熟）\n...经过调味的肉：香肉贮藏（生）/ 朴素炖煮（熟）\n...牛排：分切的肉排（生）/ 未风干的野地肉排（熟）\n\n笔记和碗只有在至少激活两个面具时才能看到。",
+		-- TODO: tw = "",
+	},
+});
+
 local HORRIFIC_VISIONS_REVISITED = createHeader({
 	readable = "Horrific Visions Revisited",
 	icon = [[~_.asset("Feature_Horrific Visions")]],
@@ -92,7 +616,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.TWW, {
 			n(QUESTS, {
 				-- Intro --
 				q(86706, {	-- Seeking Knowledge of the Past
-					description = "May need to be acquired from the Adventure Journal if not automatically given on login",
+					description = MAY_NEED_TO_BE_ACQUIRED_FROM_THE_ADVENTURE_DESCRIPTION,
 					provider = { "n", 238129 },	-- Researcher Onermu
 					coord = { 42.4, 28.3, DORNOGAL },
 					isBreadcrumb = true,
@@ -201,7 +725,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.TWW, {
 			}),
 			n(RARES, {
 				n(239581, {	-- Nesting Swarmite
-					description = "Has a chance to spawn from piles of Trash in either vision.",
+					description = HAS_A_CHANCE_TO_SPAWN_FROM_PILES_OF_DESCRIPTION,
 					coords = {
 						{ 47.6, 74.5, RE_HORRIFIC_ORGRIMMAR },
 						{ 57.4, 60.8, RE_HORRIFIC_ORGRIMMAR },
@@ -218,7 +742,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.TWW, {
 					groups = { i(223265) },	-- Nesting Swarmite (MOUNT!)
 				}),
 				n(160708, {	-- Mail Muncher
-					description = "Has a chance to spawn from Mailboxes in either vision.",
+					description = [[~L.HAS_A_CHANCE_TO_SPAWN_FROM_MAILBOXES_IN_DESCRIPTION]],
 					coords = {
 						{ 40.0, 78.4, RE_HORRIFIC_ORGRIMMAR },
 						{ 52.8, 76.2, RE_HORRIFIC_ORGRIMMAR },
@@ -240,7 +764,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.TWW, {
 				groups = {
 					currency(3149),	-- Displaced Corrupted Mementos
 					i(239106, {	-- Shadow-Infused Onyx
-						description = "Chance to drop from any Horrific Vision reward chest with an active Mask.",
+						description = CHANCE_TO_DROP_FROM_ANY_HORRIFIC_VISION_REWARD_DESCRIPTION,
 					}),
 					n(ARMOR, {
 						filter(BACK_F, {
@@ -346,14 +870,14 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.TWW, {
 			}),
 			n(TREASURES, {
 				o(495367, {	-- Corrupted Chest (Participation)
-					description = "Default Chest if you don't clear the central district.",
+					description = DEFAULT_CHEST_IF_YOU_DONT_CLEAR_THE_CENTRAL_DESCRIPTION,
 					coords = {
 						{ 41.6, 34.3, RE_HORRIFIC_STORMWIND },
 						{ 48.4, 58.6, RE_HORRIFIC_ORGRIMMAR },
 					},
 				}),
 				o(527842, {	-- Black Blood Infused Bar
-					description = "Can be looted once per run",
+					description = CAN_BE_LOOTED_ONCE_PER_RUN_DESCRIPTION,
 					coords = {
 						{ 45.0, 52.7, RE_HORRIFIC_ORGRIMMAR },	-- Alex: can confirm this coord, questID & object for it
 						{ 63.7, 37.1, RE_HORRIFIC_STORMWIND },
@@ -371,7 +895,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.TWW, {
 					},
 				}),
 				header(HEADERS.Item, 211089, {	-- Voidfire Deathcycle
-					description = "Collect each reagent and craft them together into cycle parts, return the parts to the bike in Dornogal to earn your own.\n\nEach special reagent is available from Visions with an active Mask.",
+					description = COLLECT_EACH_REAGENT_AND_CRAFT_THEM_TOGETHER_INTO_DESCRIPTION,
 					sourceQuest = 90129,	-- Voidfire Deathcycle Frame Tagged For Extraction
 					coord = { 34.0, 68.2, DORNOGAL },
 					groups = {
@@ -754,7 +1278,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.TWW, {
 					}),
 					n(SCENARIO_COMPLETION, {
 						o(499956, {	-- Corrupted Chest (The Drag/Garona)
-							description = "Bonus Chest for completing The Drag Objective/Garona.",
+							description = BONUS_CHEST_FOR_COMPLETING_THE_DRAG_OBJECTIVE_GARONA_DESCRIPTION,
 							coord = { 48.5, 58.3, RE_HORRIFIC_ORGRIMMAR },
 							groups = {
 								i(235795),	-- Void-Scarred Scorpid (PET!)
@@ -762,7 +1286,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.TWW, {
 							},
 						}),
 						o(499957, {	-- Corrupted Chest (Valley of Wisdom/Geya'rah)
-							description = "Bonus Chest for completing the Valley of Wisdom/Geya'rah.",
+							description = BONUS_CHEST_FOR_COMPLETING_THE_VALLEY_OF_WISDOM_DESCRIPTION,
 							coord = { 48.9, 58.1, RE_HORRIFIC_ORGRIMMAR },
 							groups = {
 								i(242648),	-- Black Blood Coagulate
@@ -773,7 +1297,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.TWW, {
 							},
 						}),
 						o(499958, {	-- Corrupted Chest (Valley of Honor/Rexxar)
-							description = "Bonus Chest for completing the Valley of Honor Objective/Rexxar.",
+							description = BONUS_CHEST_FOR_COMPLETING_THE_VALLEY_OF_HONOR_DESCRIPTION,
 							coord = { 48.1, 58.1, RE_HORRIFIC_ORGRIMMAR },
 							groups = {
 								i(242648),	-- Black Blood Coagulate
@@ -783,7 +1307,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.TWW, {
 							},
 						}),
 						o(499960, {	-- Corrupted Chest (Vale of Spirits/Zekhan)
-							description = "Bonus Chest for completing the Vale of Spirits Objective/Zekhan.",
+							description = BONUS_CHEST_FOR_COMPLETING_THE_VALE_OF_SPIRITS_DESCRIPTION,
 							coord = { 48.8, 58.3, RE_HORRIFIC_ORGRIMMAR },
 							groups = {
 								i(173726),	-- Void-Scarred Toad (PET!)
@@ -792,7 +1316,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.TWW, {
 							},
 						}),
 						o(499954, {	-- Corrupted Chest (Valley of Strength/Thrall chest)
-							description = "Chest for completing Valley of Strength Objective/Thrall.",
+							description = CHEST_FOR_COMPLETING_VALLEY_OF_STRENGTH_OBJECTIVE_THRALL_DESCRIPTION,
 							coord = { 48.5, 58.7, RE_HORRIFIC_ORGRIMMAR },
 							groups = {
 								i(174461),	-- Anomalus (PET!)
@@ -809,12 +1333,12 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.TWW, {
 							},
 						}),
 						n(241702, {	-- Gamon <Hero of Orgrimmar>
-							description = "Interact with his axe on the table on the right portion of the first floor of the Broken Tusk inn at the Valley of Strength",
+							description = INTERACT_WITH_HIS_AXE_ON_THE_TABLE_ON_DESCRIPTION,
 							coord = { 54.7, 79.0, RE_HORRIFIC_ORGRIMMAR },
 							groups = { i(239158) },	-- Nemesis Shard (GAMON)
 						}),
 						n(238836, {	-- Void-Scarred Wolf
-							description = "Interact with Wolf Rider gear in the Valleys of Honor and Wisdom to gain a stacking buff, then interact with a wolf rug at the Drag's leatherworking shop to spawn the rare.\n\nWolf rider packs are only visible with an active Mask.",
+							description = INTERACT_WITH_WOLF_RIDER_GEAR_IN_THE_VALLEYS_DESCRIPTION,
 							providers = {
 								{ "o", 519487 },	-- Wolf Saddle (Honor)
 								{ "o", 519559 },	-- Wolf Tack (Wisdom)
@@ -828,7 +1352,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.TWW, {
 							groups = { i(235706) },	-- Void-Scarred Pack Mother's Harness (MOUNT!)
 						}),
 						n(238145, {	-- Void-Scarred Wyvern Matriarch
-							description = "Clear the Valley of Wisdom to access the elevator up to the Skyway. Defeat waves of Void-Scarred Wyverns until the matriarch spawns.\n\nThe path up to the Skyway will remain blocked without at least 3 masks active.",
+							description = CLEAR_THE_VALLEY_OF_WISDOM_TO_ACCESS_THE_DESCRIPTION,
 							coords = {
 								{ 48.9, 51.6, RE_HORRIFIC_ORGRIMMAR },	-- Elevator
 								{ 49.8, 57.8, RE_HORRIFIC_ORGRIMMAR },	-- Rare
@@ -842,7 +1366,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.TWW, {
 					}),
 					n(TREASURES, {
 						o(342098, {	-- Coifcurl's Close Shave Kit
-							description = "Requires entering the Valley of Spirits. The chest is inside the barber shop on the right.",
+							description = [[~L.REQUIRES_ENTERING_THE_VALLEY_OF_SPIRITS_THE_CHEST_DESCRIPTION]],
 							coord = { 40.5, 60.3, RE_HORRIFIC_ORGRIMMAR },
 							groups = { i(174920) },	-- Coifcurl's Close Shave Kit (TOY!)
 						}),
@@ -865,7 +1389,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.TWW, {
 					}),
 					n(SCENARIO_COMPLETION, {
 						o(499031, {	-- Corrupted Chest (Trade District/Wyrmbane)
-							description = "Bonus Chest for completing the Trade District Objective/Wyrmbane.",
+							description = BONUS_CHEST_FOR_COMPLETING_THE_TRADE_DISTRICT_OBJECTIVE_DESCRIPTION,
 							coord = { 41.3, 34.1, RE_HORRIFIC_STORMWIND },
 							groups = {
 								i(240193),	-- Tentacle Spokes
@@ -873,7 +1397,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.TWW, {
 							},
 						}),
 						o(499026, {	-- Corrupted Chest (Dwarven District/Kelsey)
-							description = "Bonus Chest for completing the Dwarven District Objective/Kelsey.",
+							description = BONUS_CHEST_FOR_COMPLETING_THE_DWARVEN_DISTRICT_OBJECTIVE_DESCRIPTION,
 							coord = { 41.9, 34.2, RE_HORRIFIC_STORMWIND },
 							groups = {
 								i(240178),	-- Voidflame-Resistant Hide
@@ -881,43 +1405,43 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.TWW, {
 							},
 						}),
 						o(499028, {	-- Corrupted Chest (Mage Quarter/Umbric)
-							description = "Bonus Chest for completing the Mage Quarter Objective/Umbric.",
+							description = BONUS_CHEST_FOR_COMPLETING_THE_MAGE_QUARTER_OBJECTIVE_DESCRIPTION,
 							coord = { 41.0, 33.9, RE_HORRIFIC_STORMWIND },
 							groups = {
 								i(242648),	-- Black Blood Coagulate
 								i(240186),	-- Depleted Void Crystal
 								i(232919, {	-- Faceless Mask of Dark Imagination (QI!/QS!)
-									description = "Granted by completing Mage Quarter, with an active Mask.",
+									description = GRANTED_BY_COMPLETING_MAGE_QUARTER_WITH_AN_ACTIVE_DESCRIPTION,
 								}),
 								i(174458),	-- Void-Scarred Hare (PET!)
 							},
 						}),
 						o(499029, {	-- Corrupted Chest (Old Town/Valeera)
-							description = "Bonus Chest for completing the Old Town Objective/Valeera.",
+							description = BONUS_CHEST_FOR_COMPLETING_THE_OLD_TOWN_OBJECTIVE_DESCRIPTION,
 							coord = { 42.1, 33.9, RE_HORRIFIC_STORMWIND },
 							groups = {
 								i(242648),	-- Black Blood Coagulate
 								i(235794),	-- Eye of Chaos (PET!)
 								i(232920, {	-- Faceless Mask of the Pained (QI!/QS!)
-									description = "Granted by completing Old Town, with an active Mask.",
+									description = GRANTED_BY_COMPLETING_OLD_TOWN_WITH_AN_ACTIVE_DESCRIPTION,
 								}),
 								i(174932),	-- Illusion: Void Edge (ILLUSION!)
 								i(240183),	-- Twisted Skull-Scythe Handlebars
 								i(239105, {	-- Unusual Gems
-									description = "Can only drop if you have an active Mask and Void-Bound Orb of Mystery in your inventory!",
+									description = CAN_ONLY_DROP_IF_YOU_HAVE_AN_ACTIVE_DESCRIPTION,
 									provider = { "i", 238924 },	-- Void-Bound Orb of Mystery
 								}),
 							},
 						}),
 						o(499022, {	-- Corrupted Chest (Cathedral/Alleria)
-							description = "Chest for completing the Cathedral Objective/Alleria.",
+							description = CHEST_FOR_COMPLETING_THE_CATHEDRAL_OBJECTIVE_ALLERIA_DESCRIPTION,
 							coord = { 41.6, 34.4, RE_HORRIFIC_STORMWIND },
 							groups = {
 								i(232921, {	-- Faceless Mask of the Long Night (QI!/QS!)
-									description = "Granted by completing all five districts within a single visit.",
+									description = GRANTED_BY_COMPLETING_ALL_FIVE_DISTRICTS_WITHIN_A_DESCRIPTION,
 								}),
 								i(235414, {	-- Faceless Mask of Multitudes (QS!/QI!)
-									description = "Granted by completing all five districts and killing every last NPC, with an active Mask.",
+									description = GRANTED_BY_COMPLETING_ALL_FIVE_DISTRICTS_AND_KILLING_DESCRIPTION,
 								}),
 								i(174459),	-- Void-Scarred Cat (PET!)
 							},
@@ -925,7 +1449,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.TWW, {
 					}),
 					n(RARES, {
 						n(158284, {	-- Craggle Wobbletop <Toys and Novelties>
-							description = "Craggle pats around outside of the Trade District, so selecting a Corrupted or Lost Area is not required. You need to kill the shielding robot to damage him, which requires using player CC or dropping a Toy Train Set in Craggle's path and pulling the bot while he's distracted.",
+							description = [[~L.CRAGGLE_PATS_AROUND_OUTSIDE_OF_THE_TRADE_DISTRICT_DESCRIPTION]],
 							coords = {
 								{ 58.4, 77.2, RE_HORRIFIC_STORMWIND },
 								{ 56.6, 67.6, RE_HORRIFIC_STORMWIND },
@@ -935,7 +1459,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.TWW, {
 							groups = { i(174926) },	-- Overly Sensitive Void Spectacles (TOY!)
 						}),
 						n(241698, {	-- Hogger
-							description = "Interact with his WANTED poster just to the right of the entrance to the Mage Quarter area\n\nRequires an active Mask",
+							description = INTERACT_WITH_HIS_WANTED_POSTER_JUST_TO_THE_DESCRIPTION,
 							coord = { 55.8, 75.2, RE_HORRIFIC_STORMWIND },
 							groups = { i(239157) },	-- Nemesis Shard (HOGGER)
 						}),
@@ -943,18 +1467,18 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.TWW, {
 							coord = { 71.0, 70.0, RE_HORRIFIC_STORMWIND },
 							groups = {
 								i(238260, {	-- Faceless Mask of Vengeance (QI!/QS!)
-									description = "Requires an active Mask",
+									description = REQUIRES_AN_ACTIVE_MASK_DESCRIPTION,
 								}),
 							},
 						}),
 						n(242639, {	-- Voidfire Deathcycle Frame
-							description = "Must be tagged to start progress towards unlocking the mount\n\nRequires an active Mask",
+							description = MUST_BE_TAGGED_TO_START_PROGRESS_TOWARDS_UNLOCKING_DESCRIPTION,
 							coord = { 62.5, 32.0, RE_HORRIFIC_STORMWIND },
 							cr = 242570,	-- Haymar the Devout
 							questID = 90129,
 						}),
 						n(238079, {	-- Void-Forged Stallion
-							description = "Interact with Cursed Horseshoes around Stormwind's districts to gain a stacking buff, visit the blacksmithing area in the Dwarven District to summon the rare when you have 4 stacks.\n\nRequires an active Mask",
+							description = INTERACT_WITH_CURSED_HORSESHOES_AROUND_STORMWINDS_DISTRICTS_TO_DESCRIPTION,
 							providers = {
 								{ "o", 517344 },	-- Cursed Horseshoe (Cathedral)
 								{ "o", 517350 },	-- Cursed Horseshoe (Old Town)
@@ -973,7 +1497,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.TWW, {
 						}),
 						header(HEADERS.Item, 235700, {	-- Reins of the Void-Scarred Gryphon
 							n(237918, {	-- Claw Marked Bowl
-								description = "Interact with the nearby Ripped Notes (top of ramp, right of inquisitor) to read the clues then place the desired item into the bowl and rattle it to spawn the rare.\n...fish: Fresh Fillet (Raw) / Skewered Fillet (Cooked)\n...fungus: Chopped Mycobloom (Raw) / Roasted Mycobloom (Cooked)\n...meat that has been spiced: Spiced Meat Stock (Raw) / Simple Stew (Cooked)\n...steak: Portioned Steak (Raw) / Unseasoned Field Steak (Cooked)\n\nThe notes and bowl are only visible with at least two masks active.",
+								description = INTERACT_WITH_THE_NEARBY_RIPPED_NOTES_TOP_OF_DESCRIPTION,
 								coord = { 66.0, 70.8, RE_HORRIFIC_STORMWIND },
 								cost = {
 									{ "i",  222737, 1 },	-- 1x Chopped Mycobloom
@@ -1001,7 +1525,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.TWW, {
 							},
 						}),
 						i(174928, {	-- Rotten Apple (TOY!)
-							description = "Repeatedly click the bouncing apples at the coordinates provided. Supposedly, clicking them 100 times will guarantee that the toy is in your final chest, but any click should give you a chance if you're running short on time.",
+							description = [[~L.REPEATEDLY_CLICK_THE_BOUNCING_APPLES_AT_THE_COORDINATES_DESCRIPTION]],
 							coords = {
 								{ 57.0, 55.0, RE_HORRIFIC_STORMWIND },
 								{ 60.0, 58.0, RE_HORRIFIC_STORMWIND },
@@ -1011,7 +1535,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.TWW, {
 							},
 						}),
 						o(343698, {	-- Void-Touched Skull
-							description = "Behind the orphanage in Cathedral Square. It's on the ground next to some crates, is very small, and doesn't have the typical interactable sparkle.",
+							description = [[~L.BEHIND_THE_ORPHANAGE_IN_CATHEDRAL_SQUARE_ITS_ON_DESCRIPTION]],
 							coord = { 58.9, 52.9, RE_HORRIFIC_STORMWIND },
 							groups = {
 								i(174921, {	-- Void-Touched Skull (TOY!)

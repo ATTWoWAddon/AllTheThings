@@ -2,6 +2,26 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local AT_THE_BOTTOM_OF_THE_OCEAN_DESCRIPTION = createLocalizationString({
+	readable = "At the bottom of the ocean.",
+	constant = "AT_THE_BOTTOM_OF_THE_OCEAN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "At the bottom of the ocean.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在大洋底部。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(KUL_TIRAS, TIRAGARDE_SOUND, {
 	timeline = { ADDED_8_0_1 },
 	groups = {
@@ -20,7 +40,7 @@ maproot(KUL_TIRAS, TIRAGARDE_SOUND, {
 				questID = 52807,	-- Buried Treasure Chest
 				sourceQuest = 52853,	-- Soggy Treasure Map
 				coord = { 55.01, 46.01, TIRAGARDE_SOUND },
-				description = "At the bottom of the ocean.",
+				description = AT_THE_BOTTOM_OF_THE_OCEAN_DESCRIPTION,
 			}),
 			o(293881, {	-- Buried Treasure Chest
 				questID = 52836,	-- Yellowed Treasure Map

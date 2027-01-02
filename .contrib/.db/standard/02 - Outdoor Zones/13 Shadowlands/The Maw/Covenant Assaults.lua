@@ -9,6 +9,152 @@
 -- The choice is basically "show everything" or "show only that the assault is up and no other information." My preference is to show everything.
 -- Perhaps a compromise would be to add a description on each header explaining this but my brain is not functional enough atm to figure out what that description should say.
 
+-- Descriptions used by this file.
+local CAN_BE_REWARDED_FROM_ANY_MAW_ASSAULT_DESCRIPTION = createLocalizationString({
+	readable = "Can be rewarded from any Maw Assault.",
+	constant = "CAN_BE_REWARDED_FROM_ANY_MAW_ASSAULT_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Can be rewarded from any Maw Assault.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "任意噬渊突袭均可奖励此物品。",
+		-- TODO: tw = "",
+	},
+});
+local SPEAK_TO_ORATOR_KLOE_AND_TELL_HER_YOU_DESCRIPTION = createLocalizationString({
+	readable = "Speak to Orator Kloe and tell her you will help find the missing Vulpin. Follow the foo...",
+	constant = "SPEAK_TO_ORATOR_KLOE_AND_TELL_HER_YOU_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Speak to Orator Kloe and tell her you will help find the missing Vulpin. Follow the footprints and reassure Sly 3 times (over the course of 3 Kyrian Assaults) to earn the achievement and pet.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "与演说者克洛伊对话，告诉她你会帮忙寻找失踪的灵狐。沿着脚印前进，并安抚斯莱3次（需要经历3次格里恩突袭），即可获得成就和宠物。",
+		-- TODO: tw = "",
+	},
+});
+local THERE_ARE_A_FEW_MAWSWORN_CACHES_THAT_ARE_DESCRIPTION = createLocalizationString({
+	readable = "There are a few Mawsworn Caches that are accessible just via grappling, but this achiev...",
+	constant = "THERE_ARE_A_FEW_MAWSWORN_CACHES_THAT_ARE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "There are a few Mawsworn Caches that are accessible just via grappling, but this achievement is much easier to complete when using the Overcharged Centurion from the |cFF349cffPutting A Plan Together|r quest.\n\nUse the Centurion's |cFFFFFFFFPurestep Ascension|r ability to scale walls and get to the Mawsworn Caches.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "有一些渊誓宝箱单靠抓钩就能到达，但使用任务|cFF349cff《携手制定计划》|r中的过载百夫长会让这个成就容易得多。\n\n使用百夫长的|cFFFFFFFF净步飞升|r技能翻越墙壁，到达渊誓宝箱处。",
+		-- TODO: tw = "",
+	},
+});
+local MAD_MAW_CONSTRUCT_WILL_SPAWN_IN_OR_AROUND_DESCRIPTION = createLocalizationString({
+	readable = "Mad Maw Construct will spawn in or around Perdition Hold once you've looted another Qua...",
+	constant = "MAD_MAW_CONSTRUCT_WILL_SPAWN_IN_OR_AROUND_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Mad Maw Construct will spawn in or around Perdition Hold once you've looted another |cFF1eff00Quartered Ancient Ring|r. Once it spawns, you have a short amount of time to kill it before it despawns.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在拾取另一块|cFF1eff00四分之一枚远古戒指|r后，疯狂的噬渊构造体会在破灭堡内或周边刷新。它刷新后，你只有很短的时间在它消失前将其击杀。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_RING_CAN_BE_FOUND_IN_PERDITION_HOLD_DESCRIPTION = createLocalizationString({
+	readable = "This ring can be found in Perdition Hold once you've looted another Quartered Ancient R...",
+	constant = "THIS_RING_CAN_BE_FOUND_IN_PERDITION_HOLD_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This ring can be found in Perdition Hold once you've looted another |cFF1eff00Quartered Ancient Ring|r.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在拾取另一块|cFF1eff00四分之一枚远古戒指|r后，可以在破灭堡找到这枚指环。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_ITEM_WILL_START_DROPPING_DURING_OR_AFTER_DESCRIPTION = createLocalizationString({
+	readable = "This item will start dropping during or after the quest Putting A Plan Together.",
+	constant = "THIS_ITEM_WILL_START_DROPPING_DURING_OR_AFTER_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This item will start dropping during or after the quest |cFF349cffPutting A Plan Together|r.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "该物品会在任务|cFF349cff《携手制定计划》|r进行期间或完成后开始掉落。",
+		-- TODO: tw = "",
+	},
+});
+local THE_THINGS_IN_THIS_SECTION_ARE_ONLY_ACCESSIBLE_EEA1A_DESCRIPTION = createLocalizationString({
+	readable = "The things in this section are only accessible when you are in the Rift, a version of t...",
+	constant = "THE_THINGS_IN_THIS_SECTION_ARE_ONLY_ACCESSIBLE_EEA1A_DESCRIPTION",
+	export = true,
+	text = {
+		en = "The things in this section are only accessible when you are in the Rift, a version of the Maw populated by shades.\n\nIn Korthia, this phase can be accessed by using a |cFF1eff00Repaired Riftkey|r on a |cFFFFFFFFMaw Rift|r. To get there in the Maw, you can either walk to the Maw after entering a |cFFFFFFFFMaw Rift|r in Korthia, or use the |cFFFFFFFFUnbalanced Riftstone|r from the Night Fae covenant assault quest |cFF349cffA Shady Place|r.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "本节中的内容只有在裂隙中才能获取；裂隙是噬渊的一个位面，其中遍布幽影。\n\n在刻希亚，可以使用|cFF1eff00已修复的裂隙钥匙|r开启|cFFFFFFFF噬渊裂隙|r，从而进入该位面。若想从噬渊进入，你可以先进入刻希亚的|cFFFFFFFF噬渊裂隙|r，然后步行前往噬渊；也可以使用|cFFFFFFFF失衡的裂隙石|r，它来自法夜盟约突袭任务|cFF349cff《幽暗之地》|r。",
+		-- TODO: tw = "",
+	},
+});
+local REQUIRES_ENTERING_THE_RIFT_EITHER_VIA_THE_A_DESCRIPTION = createLocalizationString({
+	readable = "Requires entering the Rift, either via the A Shady Place quest or a Maw Rift in Korthia.",
+	constant = "REQUIRES_ENTERING_THE_RIFT_EITHER_VIA_THE_A_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Requires entering the Rift, either via the |cFF349cffA Shady Place|r quest or a Maw Rift in Korthia.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "需要进入裂隙，可通过任务|cFF349cff《幽暗之地》|r或刻希亚的噬渊裂隙进入。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(SHADOWLANDS, THE_MAW, {
 	n(COVENANT_ASSAULTS, {
 		n(ACHIEVEMENTS, {
@@ -176,7 +322,7 @@ maproot(SHADOWLANDS, THE_MAW, {
 			timeline = { ADDED_9_1_0 },
 			groups = {
 				i(187410, {	-- Death's Advance Battlefield Drape
-					description = "Can be rewarded from any Maw Assault.",
+					description = CAN_BE_REWARDED_FROM_ANY_MAW_ASSAULT_DESCRIPTION,
 				}),
 			},
 		}),
@@ -410,7 +556,7 @@ maproot(SHADOWLANDS, THE_MAW, {
 				})),
 				n(SPECIAL, {
 					n(179096, {	-- Sly
-						description = "Speak to Orator Kloe and tell her you will help find the missing Vulpin. Follow the footprints and reassure Sly 3 times (over the course of 3 Kyrian Assaults) to earn the achievement and pet.",
+						description = SPEAK_TO_ORATOR_KLOE_AND_TELL_HER_YOU_DESCRIPTION,
 						crs = { 179068 },	-- Orator Kloe
 						coord = { 42.1, 44.5, THE_MAW },	-- Orator Kloe
 						questID = 64019,
@@ -494,7 +640,7 @@ maproot(SHADOWLANDS, THE_MAW, {
 				}),
 				n(ACHIEVEMENTS, {
 					ach(15039, {	-- Up For Grabs
-						description = "There are a few Mawsworn Caches that are accessible just via grappling, but this achievement is much easier to complete when using the Overcharged Centurion from the |cFF349cffPutting A Plan Together|r quest.\n\nUse the Centurion's |cFFFFFFFFPurestep Ascension|r ability to scale walls and get to the Mawsworn Caches.",
+						description = THERE_ARE_A_FEW_MAWSWORN_CACHES_THAT_ARE_DESCRIPTION,
 						crs = { 177092 },	-- Overcharged Centurion
 					}),
 				}),
@@ -735,7 +881,7 @@ maproot(SHADOWLANDS, THE_MAW, {
 						},
 					}),
 					i(186602, {	-- Quartered Ancient Ring
-						description = "Mad Maw Construct will spawn in or around Perdition Hold once you've looted another |cFF1eff00Quartered Ancient Ring|r. Once it spawns, you have a short amount of time to kill it before it despawns.",
+						description = MAD_MAW_CONSTRUCT_WILL_SPAWN_IN_OR_AROUND_DESCRIPTION,
 						coords = {
 							{ 27.0, 57.0, THE_MAW },
 							{ 33.0, 57.0, THE_MAW },
@@ -744,7 +890,7 @@ maproot(SHADOWLANDS, THE_MAW, {
 						crs = { 179601 },	-- Maw Mad Construct
 					}),
 					o(369143, {	-- Quartered Ancient Ring
-						description = "This ring can be found in Perdition Hold once you've looted another |cFF1eff00Quartered Ancient Ring|r.",
+						description = THIS_RING_CAN_BE_FOUND_IN_PERDITION_HOLD_DESCRIPTION,
 						coords = {
 							{ 30.8, 58.3, THE_MAW },
 							{ 33.7, 66.2, THE_MAW },
@@ -765,7 +911,7 @@ maproot(SHADOWLANDS, THE_MAW, {
 						isDaily = true,
 						groups = {
 							i(186573, {	-- Defense Map
-								description = "This item will start dropping during or after the quest |cFF349cffPutting A Plan Together|r.",
+								description = THIS_ITEM_WILL_START_DROPPING_DURING_OR_AFTER_DESCRIPTION,
 							}),
 						},
 					}),
@@ -964,7 +1110,7 @@ maproot(SHADOWLANDS, THE_MAW, {
 									coord = { 23.7, 42.4, THE_MAW },
 								}),
 								crit(52082, {	-- Kivarr
-									description = "Inside the cave.",
+									description = [[~L.INSIDE_THE_CAVE_DESCRIPTION]],
 									crs = { 179557 },	-- Kivarr
 									coord = { 20.8, 39.3, THE_MAW },
 								}),
@@ -1056,7 +1202,7 @@ maproot(SHADOWLANDS, THE_MAW, {
 					}),
 				})),
 				header(HEADERS.Spell, 354778, {	-- The Rift
-					description = "The things in this section are only accessible when you are in the Rift, a version of the Maw populated by shades.\n\nIn Korthia, this phase can be accessed by using a |cFF1eff00Repaired Riftkey|r on a |cFFFFFFFFMaw Rift|r. To get there in the Maw, you can either walk to the Maw after entering a |cFFFFFFFFMaw Rift|r in Korthia, or use the |cFFFFFFFFUnbalanced Riftstone|r from the Night Fae covenant assault quest |cFF349cffA Shady Place|r.",
+					description = THE_THINGS_IN_THIS_SECTION_ARE_ONLY_ACCESSIBLE_EEA1A_DESCRIPTION,
 					cost = {
 						{ "i", 186969, 1 },	-- Collapsing Riftstone
 						{ "i", 186731, 1 },	-- Repaired Riftkey
@@ -1064,7 +1210,7 @@ maproot(SHADOWLANDS, THE_MAW, {
 					groups = {
 						n(ACHIEVEMENTS, {
 							ach(15001, {	-- Jailer's Personal Stash
-								description = "Requires entering the Rift, either via the |cFF349cffA Shady Place|r quest or a Maw Rift in Korthia.",
+								description = REQUIRES_ENTERING_THE_RIFT_EITHER_VIA_THE_A_DESCRIPTION,
 							}),
 						}),
 						n(TREASURES, {
@@ -1104,7 +1250,7 @@ maproot(SHADOWLANDS, THE_MAW, {
 								},
 							}),
 							o(368648, {	-- Rift Hidden Cache
-								description = "At the back of the cave.",
+								description = [[~L.AT_THE_BACK_OF_THE_CAVE_DESCRIPTION]],
 								coord = { 25.6, 32.6, THE_MAW },
 								questID = 63997,
 								isDaily = true,
@@ -1149,7 +1295,7 @@ maproot(SHADOWLANDS, THE_MAW, {
 				}),
 				n(TREASURES, {
 					o(368653, {	-- Etherwyrm Cage
-						description = "At the back of the cave.",
+						description = [[~L.AT_THE_BACK_OF_THE_CAVE_DESCRIPTION]],
 						coord = { 20.7, 39.7, THE_MAW },
 						questID = 64000,
 						isDaily = true,

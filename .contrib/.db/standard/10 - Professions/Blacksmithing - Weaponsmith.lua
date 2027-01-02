@@ -1,7 +1,7 @@
 -- #if ANYCLASSIC
 profession(BLACKSMITHING, {
 	prof(9787, {	-- Weaponsmith
-		description = "These items can only be crafted by Blacksmiths who have completed the Way of the Weaponsmith quest chain.\n\nNOTE: You may only have one of these specializations active per character. If you wish to finish your collection, you must level several Blacksmiths and complete the opposing specialization(s).",
+		description = [[~L.THESE_ITEMS_CAN_ONLY_BE_CRAFTED_BY_BLACKSMITHS_D4744_DESCRIPTION]],
 		sourceQuests = {
 			5284,	-- The Way of the Weaponsmith [Alliance]
 			5302,	-- The Way of the Weaponsmith [Horde]
@@ -10,7 +10,7 @@ profession(BLACKSMITHING, {
 		groups = {
 			prof(17041, {	-- Master Axesmith
 				sourceQuest = 5306,	-- Snakestone of the Shadow Huntress [Master Axesmith]
-				description = "These items can only be crafted by Master Axesmith specialized Weaponsmiths.",
+				description = [[~L.THESE_ITEMS_CAN_ONLY_BE_CRAFTED_BY_MASTER_DESCRIPTION]],
 				groups = {
 					-- #if BEFORE TBC
 					{
@@ -122,7 +122,7 @@ profession(BLACKSMITHING, {
 				sourceQuests = {
 					5305,	-- Sweet Serenity [Master Hammersmith]
 				},
-				description = "These items can only be crafted by Master Hammersmith specialized Weaponsmiths.",
+				description = [[~L.THESE_ITEMS_CAN_ONLY_BE_CRAFTED_BY_MASTER_ECF70_DESCRIPTION]],
 				groups = {
 					-- #if BEFORE TBC
 					applyclassicphase(PHASE_THREE_RECIPES, {
@@ -241,7 +241,7 @@ profession(BLACKSMITHING, {
 			}),
 			prof(17039, {	-- Master Swordsmith
 				sourceQuest = 5307,	-- Corruption [Master Swordsmith]
-				description = "These items can only be crafted by Master Swordsmith specialized Weaponsmiths.",
+				description = [[~L.THESE_ITEMS_CAN_ONLY_BE_CRAFTED_BY_MASTER_10BB4_DESCRIPTION]],
 				groups = {
 					-- #if BEFORE TBC
 					{
@@ -367,7 +367,7 @@ profession(BLACKSMITHING, {
 			}),
 			{
 				name = "Weapons",
-				description = "These can be crafted by any Weaponsmith.",
+				description = [[~L.THESE_CAN_BE_CRAFTED_BY_ANY_WEAPONSMITH_DESCRIPTION]],
 				categoryID = 227,
 				groups = {
 					-- #if BEFORE TBC

@@ -161,7 +161,7 @@ instanceroot(234, {	-- Razorfen Kraul
 			i(1978),	-- Wolfclaw Gloves
 		}),
 		n(6168, {	-- Roogug
-			description = "Warriors will need to kill this boss for their racial armor quest. If you are the leader of the group, don't be surprised if they ask to kill this boss first.",
+			description = [[~L.WARRIORS_WILL_NEED_TO_KILL_THIS_BOSS_FOR_DESCRIPTION]],
 			groups = {
 				i(6841),	-- Vial of Phlogiston
 			},
@@ -191,7 +191,7 @@ instanceroot(234, {	-- Razorfen Kraul
 		}),
 		n(RARES, {
 			n(4842, {	-- Earthcaller Halmgar
-				description = "After you kill Overlord Ramtusk, go west over a bridge to a plateau.",
+				description = [[~L.AFTER_YOU_KILL_OVERLORD_RAMTUSK_GO_WEST_OVER_DESCRIPTION]],
 				groups = {
 					i(6689),	-- Wind Spirit Staff
 					i(6688),	-- Whisperwind Headdress

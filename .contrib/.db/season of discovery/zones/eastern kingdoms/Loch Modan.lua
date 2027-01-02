@@ -2,6 +2,80 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local KNEEL_AT_THE_STATUE_FOR_THE_RUNE_DESCRIPTION = createLocalizationString({
+	readable = "/kneel at the statue for the rune.",
+	constant = "KNEEL_AT_THE_STATUE_FOR_THE_RUNE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "/kneel at the statue for the rune.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在雕像处使用 /kneel 获取符文。",
+		-- TODO: tw = "",
+	},
+});
+local USE_RAINBOW_FIN_ALBACORE_CHUM_ON_A_YOUNG_DESCRIPTION = createLocalizationString({
+	readable = "Use Rainbow Fin Albacore Chum on a young threshadon to receive this rune.",
+	constant = "USE_RAINBOW_FIN_ALBACORE_CHUM_ON_A_YOUNG_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Use Rainbow Fin Albacore Chum on a young threshadon to receive this rune.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "对一只幼年蛇颈龙使用彩鳍鱼诱饵，即可获得这枚符文。",
+		-- TODO: tw = "",
+	},
+});
+local YOU_CAN_CHALLENGE_HIM_TO_A_DUEL_AS_DESCRIPTION = createLocalizationString({
+	readable = "You can challenge him to a duel (as to not fight his adds) with a Battle Totem.",
+	constant = "YOU_CAN_CHALLENGE_HIM_TO_A_DUEL_AS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "You can challenge him to a duel (as to not fight his adds) with a Battle Totem.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "你可以用战斗图腾向他发起决斗（这样就不必对付他的小怪）。",
+		-- TODO: tw = "",
+	},
+});
+local USE_THE_SKULL_SHAPED_GEODE_ON_A_SKULLTHUMPER_DESCRIPTION = createLocalizationString({
+	readable = "Use the Skull-Shaped Geode on a Skullthumper to crack it and find this rune within.",
+	constant = "USE_THE_SKULL_SHAPED_GEODE_ON_A_SKULLTHUMPER_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Use the Skull-Shaped Geode on a Skullthumper to crack it and find this rune within.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "对敲颅者使用骷髅形晶洞，将其敲裂，就能在里面找到这枚符文。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(EASTERN_KINGDOMS, LOCH_MODAN, {
 	lore = "Loch Modan is a large area east of Dun Morogh, situated in eastern Khaz Modan. It is known for its temperate climate, abandoned archaeological dig site and, until the cataclysm, the huge lake from which the region takes its name. The gray and rugged Khaz Modan mountains rise up on all sides around the loch, and the hills are lightly wooded with pine and birch.\n\nLoch Modan is heavily populated by hostile troggs, unearthed from caves below ground by the dwarven digs. They have since settled in the surrounding mountainous area and built crude camps and caves from which to strike at passing travelers. Other dangers include dangerous wildlife, aggressive kobolds, and the powerful ogres of the Mo'grosh Stronghold.",
 	icon = 236808,
@@ -182,7 +256,7 @@ maproot(EASTERN_KINGDOMS, LOCH_MODAN, {
 							{ "i", 4610 },	-- Carved Stone Urn
 							{ "o", 2743 },	-- Carved Stone Urn
 						},
-						description = "Can be found in the outdoor section of Uldaman.",
+						description = [[~L.CAN_BE_FOUND_IN_THE_OUTDOOR_SECTION_OF_DESCRIPTION]],
 					}),
 					i(4980),	-- Prospector Gloves
 				},
@@ -781,7 +855,7 @@ maproot(EASTERN_KINGDOMS, LOCH_MODAN, {
 				groups = { i(208754, { classes = { MAGE } }) },	-- Spell Notes: TENGI RONEERA
 			})),
 			applyclassicphase(SOD_PHASE_ONE, i(205932, {	-- Prophecy of a King's Demise
-				description = "/kneel at the statue for the rune.",
+				description = KNEEL_AT_THE_STATUE_FOR_THE_RUNE_DESCRIPTION,
 				provider = { "n", 209908 },	-- Heretic Idol
 				coord = { 71.8, 27.6, LOCH_MODAN },
 				classes = { PRIEST },
@@ -798,7 +872,7 @@ maproot(EASTERN_KINGDOMS, LOCH_MODAN, {
 				groups = { recipe(410110) },	-- Engrave Gloves - Beast Mastery
 			})),
 			applyclassicphase(SOD_PHASE_ONE, i(208687, {	-- Rune of Lacerate
-				description = "Use Rainbow Fin Albacore Chum on a young threshadon to receive this rune.",
+				description = USE_RAINBOW_FIN_ALBACORE_CHUM_ON_A_YOUNG_DESCRIPTION,
 				provider = { "n", 1224 },	-- Young Threshadon
 				cost = { { "i", 208855, 1 } },	-- 1x Rainbow Fin Albacore Chum
 				coord = { 44.8, 39.2, LOCH_MODAN },
@@ -1107,7 +1181,7 @@ maproot(EASTERN_KINGDOMS, LOCH_MODAN, {
 				cr = 1177,	-- Tunnel Rat Surveyor
 			}),
 			i(2700, {	-- Recipe: Succulent Pork Ribs (RECIPE!)
-				description = "Has a chance to drop from any creature in the zone.",
+				description = [[~L.HAS_A_CHANCE_TO_DROP_FROM_ANY_CREATURE_DESCRIPTION]],
 			}),
 			i(2281, {	-- Rodentia Flint Axe
 				coords = {
@@ -1136,7 +1210,7 @@ maproot(EASTERN_KINGDOMS, LOCH_MODAN, {
 				},
 			}),
 			applyclassicphase(SOD_PHASE_ONE, i(208741, {	-- Rune of Endless Rage
-				description = "You can challenge him to a duel (as to not fight his adds) with a Battle Totem.",
+				description = YOU_CAN_CHALLENGE_HIM_TO_A_DUEL_AS_DESCRIPTION,
 				provider = { "i", 208843 },	-- Battle Totem
 				coords = {
 					{ 55.2, 68.2, LOCH_MODAN },
@@ -1164,7 +1238,7 @@ maproot(EASTERN_KINGDOMS, LOCH_MODAN, {
 				},
 				groups = {
 					i(208778, {	-- Rune of Quick Strike
-						description = "Use the Skull-Shaped Geode on a Skullthumper to crack it and find this rune within.",
+						description = USE_THE_SKULL_SHAPED_GEODE_ON_A_SKULLTHUMPER_DESCRIPTION,
 						provider = { "i", 208848 },	-- Cracked Skull-Shaped Geode
 						classes = { WARRIOR },
 						cr = 1163,	-- Stonesplinter Skullthumper

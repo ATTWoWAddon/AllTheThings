@@ -1,6 +1,99 @@
 -------------------------------------
 --     T R A D I N G   P O S T     --
 -------------------------------------
+
+-- Descriptions used by this file.
+local THIS_IS_ALSO_SOLD_AT_THE_DISCOUNT_VENDOR_DESCRIPTION = createLocalizationString({
+	readable = "This is also sold at the discount vendor, no reason to buy it from the main trading pos...",
+	constant = "THIS_IS_ALSO_SOLD_AT_THE_DISCOUNT_VENDOR_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This is also sold at the discount vendor, no reason to buy it from the main trading post offering.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "该物品也在折扣商人处出售，没必要从贸易站的主要商品中购买。",
+		-- TODO: tw = "",
+	},
+});
+local REWARDED_WHEN_REACHING_POINTS_IN_THE_TRAVELERS_LOG_DESCRIPTION = createLocalizationString({
+	readable = "Rewarded when reaching 600 points in the Travelers Log.",
+	constant = "REWARDED_WHEN_REACHING_POINTS_IN_THE_TRAVELERS_LOG_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Rewarded when reaching 600 points in the Travelers Log.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "旅行者日志达到 600 点时的奖励。",
+		-- TODO: tw = "",
+	},
+});
+local REWARDED_WHEN_REACHING_POINTS_IN_THE_TRAVELERS_LOG_AF3C7_DESCRIPTION = createLocalizationString({
+	readable = "Rewarded when reaching 1000 points in the Travelers Log.",
+	constant = "REWARDED_WHEN_REACHING_POINTS_IN_THE_TRAVELERS_LOG_AF3C7_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Rewarded when reaching 1000 points in the Travelers Log.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "旅行者日志达到 1000 点时的奖励。",
+		-- TODO: tw = "",
+	},
+});
+local REWARDED_WHEN_REACHING_POINTS_IN_THE_TRAVELERS_LOG_09A50_DESCRIPTION = createLocalizationString({
+	readable = "Rewarded when reaching 1400 points in the Travelers Log.",
+	constant = "REWARDED_WHEN_REACHING_POINTS_IN_THE_TRAVELERS_LOG_09A50_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Rewarded when reaching 1400 points in the Travelers Log.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "旅行者日志达到 1400 点时的奖励。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_ITEM_IS_NOT_A_RETURNING_ITEM_IT_DESCRIPTION = createLocalizationString({
+	readable = "This item is not a returning item, it has never actually been available before.",
+	constant = "THIS_ITEM_IS_NOT_A_RETURNING_ITEM_IT_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This item is not a returning item, it has never actually been available before.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "此物品并非返场物品，它此前实际上从未上架过。",
+		-- TODO: tw = "",
+	},
+});
+
 local TRADING_POST_CATEGORY = createHeader({
 	readable = "Trading Post",
 	icon = [[~_.asset("Category_TradingPost")]],
@@ -1188,7 +1281,7 @@ root(ROOTS.TradingPost, bubbleDown({ u = TRADING_POST }, {
 				traderstender(75, i(230044)),	-- Prowler's Pink Shoulder Cape
 				i(190855, {	-- Rosy Corsage
 					-- #if BEFORE 11.1.0
-					description = "This is also sold at the discount vendor, no reason to buy it from the main trading post offering."
+					description = THIS_IS_ALSO_SOLD_AT_THE_DISCOUNT_VENDOR_DESCRIPTION
 					-- #endif
 					-- cost = {{"c", TRADERS_TENDER, 100}},
 				}),
@@ -1526,17 +1619,17 @@ root(ROOTS.TradingPost, bubbleDown({ u = TRADING_POST }, {
 			n(FILLED_TRAVELERS_LOG, {
 				i(242522, {	-- Forsaken's Grotesque Cauldron
 					-- #if BEFORE 11.2.0
-					description = "Rewarded when reaching 600 points in the Travelers Log."
+					description = REWARDED_WHEN_REACHING_POINTS_IN_THE_TRAVELERS_LOG_DESCRIPTION
 					-- #endif
 				}),
 				iensemble(244225, {	-- Ensemble: Forsaken's Grotesque Collection
 					-- #if BEFORE 11.2.0
-					description = "Rewarded when reaching 1000 points in the Travelers Log."
+					description = REWARDED_WHEN_REACHING_POINTS_IN_THE_TRAVELERS_LOG_AF3C7_DESCRIPTION
 					-- #endif
 				}),
 				i(243594, {	-- Forsaken's Grotesque Charger (MOUNT!)
 					-- #if BEFORE 11.2.0
-					description = "Rewarded when reaching 1400 points in the Travelers Log."
+					description = REWARDED_WHEN_REACHING_POINTS_IN_THE_TRAVELERS_LOG_09A50_DESCRIPTION
 					-- #endif
 				}),
 			}),
@@ -2076,7 +2169,7 @@ root(ROOTS.TradingPost, bubbleDown({ u = TRADING_POST }, {
 							traderstender(275, i(213106)),	-- Gladiator's Battered Greatsword
 							traderstender(275, i(213107, {	-- Gladiator's Ragged Greatsword // Previously NYI
 								-- #if BEFORE 12.0.1
-								description = "This item is not a returning item, it has never actually been available before.",
+								description = THIS_ITEM_IS_NOT_A_RETURNING_ITEM_IT_DESCRIPTION,
 								-- #endif
 							})),
 							traderstender(250, i(226428)),	-- Harvester's Claw

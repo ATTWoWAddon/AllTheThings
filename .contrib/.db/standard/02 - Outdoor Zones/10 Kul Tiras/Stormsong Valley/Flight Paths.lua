@@ -2,6 +2,80 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local REQUIRES_COMPLETION_OF_MISSION_REPORT_HILLCREST_PASTURE_AND_DESCRIPTION = createLocalizationString({
+	readable = "Requires completion of Mission Report: Hillcrest Pasture and related quest line to unlock.",
+	constant = "REQUIRES_COMPLETION_OF_MISSION_REPORT_HILLCREST_PASTURE_AND_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Requires completion of Mission Report: Hillcrest Pasture and related quest line to unlock.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "需要完成任务报告：山脊牧场及相关任务线才能解锁。",
+		-- TODO: tw = "",
+	},
+});
+local REQUIRES_COMPLETION_OF_MISSION_REPORT_STONETUSK_WATCH_AND_DESCRIPTION = createLocalizationString({
+	readable = "Requires completion of Mission Report: Stonetusk Watch and related quest line to unlock.",
+	constant = "REQUIRES_COMPLETION_OF_MISSION_REPORT_STONETUSK_WATCH_AND_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Requires completion of Mission Report: Stonetusk Watch and related quest line to unlock.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "需要完成任务报告：石牙岗哨及相关任务线才能解锁。",
+		-- TODO: tw = "",
+	},
+});
+local TO_UNLOCK_THIS_FLIGHT_PATH_YOU_MUST_PROGRESS_DESCRIPTION = createLocalizationString({
+	readable = "To unlock this Flight Path you must progress in the War Campaign and set a foothold in...",
+	constant = "TO_UNLOCK_THIS_FLIGHT_PATH_YOU_MUST_PROGRESS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "To unlock this Flight Path you must progress in the War Campaign and set a foothold in Stormsong Valley.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "要解锁此飞行路线，你必须在战争战役中取得进展，并在斯托颂谷地建立落脚点。",
+		-- TODO: tw = "",
+	},
+});
+local REQUIRES_COMPLETION_OF_MISSION_REPORT_WINDFALL_CAVERN_AND_DESCRIPTION = createLocalizationString({
+	readable = "Requires completion of Mission Report: Windfall Cavern and related quest line to unlock.",
+	constant = "REQUIRES_COMPLETION_OF_MISSION_REPORT_WINDFALL_CAVERN_AND_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Requires completion of Mission Report: Windfall Cavern and related quest line to unlock.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "需要完成任务报告：风落洞穴及相关任务线才能解锁。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(KUL_TIRAS, STORMSONG_VALLEY, {
 	timeline = { ADDED_8_0_1 },
 	groups = {
@@ -23,7 +97,7 @@ maproot(KUL_TIRAS, STORMSONG_VALLEY, {
 				races = ALLIANCE_ONLY,
 			}),
 			fp(2090, {	-- Hillcrest Pasture, Stormsong Valley [Horde]
-				description = "Requires completion of Mission Report: Hillcrest Pasture and related quest line to unlock.",
+				description = REQUIRES_COMPLETION_OF_MISSION_REPORT_HILLCREST_PASTURE_AND_DESCRIPTION,
 				coord = { 52.8, 80.2, STORMSONG_VALLEY },
 				races = HORDE_ONLY,
 			}),
@@ -51,7 +125,7 @@ maproot(KUL_TIRAS, STORMSONG_VALLEY, {
 				races = ALLIANCE_ONLY,
 			}),
 			fp(2091, {	-- Stonetusk Watch, Stormsong Valley [Horde]
-				description = "Requires completion of Mission Report: Stonetusk Watch and related quest line to unlock.",
+				description = REQUIRES_COMPLETION_OF_MISSION_REPORT_STONETUSK_WATCH_AND_DESCRIPTION,
 				coord = { 38.8, 66.6, STORMSONG_VALLEY },
 				races = HORDE_ONLY,
 			}),
@@ -64,12 +138,12 @@ maproot(KUL_TIRAS, STORMSONG_VALLEY, {
 				races = ALLIANCE_ONLY,
 			}),
 			fp(2094, {	-- Warfang Hold, Stormsong Valley [Horde] [NOTE: Verification Required, this may be locked behind the War Campaign quests]
-				description = "To unlock this Flight Path you must progress in the War Campaign and set a foothold in Stormsong Valley.",
+				description = TO_UNLOCK_THIS_FLIGHT_PATH_YOU_MUST_PROGRESS_DESCRIPTION,
 				coord = { 51.4, 33.7, STORMSONG_VALLEY },
 				races = HORDE_ONLY,
 			}),
 			fp(2139, {	-- Windfall Cave, Stormsong Valley [Horde]
-				description = "Requires completion of Mission Report: Windfall Cavern and related quest line to unlock.",
+				description = REQUIRES_COMPLETION_OF_MISSION_REPORT_WINDFALL_CAVERN_AND_DESCRIPTION,
 				coord = { 60.8, 27.0, STORMSONG_VALLEY },
 				races = HORDE_ONLY,
 			}),

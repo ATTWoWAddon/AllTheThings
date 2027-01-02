@@ -379,7 +379,7 @@ maproot(EASTERN_KINGDOMS, STRANGLETHORN_VALE, {
 				},
 			})),
 			q(4621, {	-- Avast Ye, Admiral!
-				description = "This quest also requires you to be hated or lower with Booty Bay.",
+				description = [[~L.THIS_QUEST_ALSO_REQUIRES_YOU_TO_BE_HATED_DESCRIPTION]],
 				sourceQuest = 1036,	-- Avast Ye, Scallywag
 				qg = 2546,	-- Fleet Master Firallon
 				coords = {
@@ -865,7 +865,7 @@ maproot(EASTERN_KINGDOMS, STRANGLETHORN_VALE, {
 				lvl = 35,
 				groups = {
 					q(619, {	-- Enticing Negolash
-						description = "This quest is repeatable, but can only be completed while you have the quest \"Facing Negolash\" in your quest log.",
+						description = [[~L.THIS_QUEST_IS_REPEATABLE_BUT_CAN_ONLY_BE_57B17_DESCRIPTION]],
 						provider = { "o", 2289 },	-- Ruined Lifeboat
 						repeatable = true,
 						groups = {
@@ -1013,7 +1013,7 @@ maproot(EASTERN_KINGDOMS, STRANGLETHORN_VALE, {
 			}),
 			q(215, {	-- Jungle Secrets
 				-- #if BEFORE 4.0.3
-				description = "Every so often, Thorsen will go on patrol. If you follow him, he will be ambushed by two of Kurzen's lackeys - if he survives, he will offer you this quest.",
+				description = [[~L.EVERY_SO_OFTEN_THORSEN_WILL_GO_ON_PATROL_DESCRIPTION]],
 				-- #endif
 				qg = 738,	-- Private Thorsen
 				coord = { 40.0, 8.0, STRANGLETHORN_VALE },
@@ -2508,7 +2508,7 @@ maproot(EASTERN_KINGDOMS, STRANGLETHORN_VALE, {
 		}),
 		n(TREASURES, {
 			pvp(o(179697, {	-- Arena Treasure Chest
-				description = "Chest is dropped in arena every 3 hours.\n\nWARNING: FREE-FOR-ALL PVP EVENT\n12AM, 3PM, 6PM, 9PM, 12PM, 3AM, 6AM, 9AM",
+				description = [[~L.CHEST_IS_DROPPED_IN_ARENA_EVERY_HOURS_WARNING_DESCRIPTION]],
 				coords = {
 					-- #if AFTER CATA
 					{ 46.6, 26.1, THE_CAPE_OF_STRANGLETHORN },
@@ -2528,7 +2528,7 @@ maproot(EASTERN_KINGDOMS, STRANGLETHORN_VALE, {
 					i(18712),	-- Arena Vambraces
 					i(18709),	-- Arena Wristguards
 					i(126948, {	-- Defending Champion
-						description = "Once you have the Arena Grand Master achievement, the next time you open the chest on that character you can get the Defending Champion in addition to the other spoils.",
+						description = [[~L.ONCE_YOU_HAVE_THE_ARENA_GRAND_MASTER_ACHIEVEMENT_DESCRIPTION]],
 						timeline = { ADDED_6_2_0 },
 						cost = { { "i", 19024, 1 } },	-- Arena Grand Master
 					}),
@@ -2992,7 +2992,7 @@ maproot(EASTERN_KINGDOMS, STRANGLETHORN_VALE, {
 					1564,	-- Bloodsail Warlock
 				},
 				-- #else
-				description = "This item has a chance to drop from any killed creature in the zone.",
+				description = [[~L.THIS_ITEM_HAS_A_CHANCE_TO_DROP_FROM_76BCE_DESCRIPTION]],
 				-- #endif
 			}),
 			i(11203, {	-- Formula: Enchant Gloves - Advanced Mining (RECIPE!)
@@ -3100,7 +3100,7 @@ maproot(EASTERN_KINGDOMS, STRANGLETHORN_VALE, {
 					2546,	-- Fleet Master Firallon
 				},
 				-- #else
-				description = "This item has a chance to drop from any killed creature in the zone.",
+				description = [[~L.THIS_ITEM_HAS_A_CHANCE_TO_DROP_FROM_76BCE_DESCRIPTION]],
 				-- #endif
 				timeline = { ADDED_1_11_1 },
 			}),
@@ -3118,7 +3118,7 @@ maproot(EASTERN_KINGDOMS, STRANGLETHORN_VALE, {
 			}),
 			-- #if BEFORE 4.0.3
 			i(9294, {	-- Recipe: Wildvine Potion (RECIPE!)
-				description = "Can drop from any troll in The Hinterlands or Stranglethorn Vale.",
+				description = [[~L.CAN_DROP_FROM_ANY_TROLL_IN_THE_HINTERLANDS_DESCRIPTION]],
 			}),
 			-- #endif
 			i(1624, {	-- Skullsplitter Helm
@@ -3154,7 +3154,7 @@ maproot(EASTERN_KINGDOMS, STRANGLETHORN_VALE, {
 				cr = 660,	-- Bloodscalp Witch Doctor
 			}),
 			i(8153, {	-- Wildvine
-				description = "Can drop from any troll in The Hinterlands or Stranglethorn Vale.",
+				description = [[~L.CAN_DROP_FROM_ANY_TROLL_IN_THE_HINTERLANDS_DESCRIPTION]],
 			}),
 		}),
 	},

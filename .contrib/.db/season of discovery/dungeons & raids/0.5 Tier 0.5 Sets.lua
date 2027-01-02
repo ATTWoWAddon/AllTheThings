@@ -1627,7 +1627,7 @@ root(ROOTS.Instances, {
 						LBRS_HALYCONS_LAIR,
 						LBRS_CHAMBER_OF_BATTLE,
 					},
-					description = "Bodley is standing right outside the entrance to Blackrock Spire.",
+					description = [[~L.BODLEY_IS_STANDING_RIGHT_OUTSIDE_THE_ENTRANCE_TO_DESCRIPTION]],
 					cost = { { "i", 22115, 1 } },	-- Extra-Dimensional Ghost Revealer
 					lvl = 58,
 				},
@@ -2032,7 +2032,7 @@ root(ROOTS.Instances, {
 						}),
 						{
 							itemID = 21986,	-- Banner of Provocation
-							description = "Long after Classic is over, you can use this item to summon Unobtainable bosses and earn quite a bit of gold doing so for Transmog and other purposes. Save this item forever.",
+							description = [[~L.LONG_AFTER_CLASSIC_IS_OVER_YOU_CAN_USE_DESCRIPTION]],
 						},
 					},
 				}),

@@ -3,6 +3,45 @@
 -----------------------------------------------------
 
 -- These are for the outdoor section of Uldaman before the instance. (rather than listing them in Badlands...)
+
+-- Descriptions used by this file.
+local THIS_GUY_SPAWNS_OUTSIDE_OF_THE_INSTANCE_INSIDE_DESCRIPTION = createLocalizationString({
+	readable = "This guy spawns outside of the instance, inside the halls or cave ends surrounding Dig...",
+	constant = "THIS_GUY_SPAWNS_OUTSIDE_OF_THE_INSTANCE_INSIDE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This guy spawns outside of the instance, inside the halls or cave ends surrounding Dig One. All locations can be reached with '/tar Digmaster Shovelphlange' from the cave leading in to the North Common Hall.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "这家伙刷新在副本外，位于一号挖掘场周围的大厅或洞穴尽头。站在通往北大厅的洞穴中，用 /tar 加上当前客户端显示的目标名，就能尝试选中任一刷新点上的目标。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_DEAD_PALADIN_WAS_CENTRAL_IN_NOW_REMOVED_DESCRIPTION = createLocalizationString({
+	readable = "This dead Paladin was central in now removed dungeon quests, and remains abandoned on t...",
+	constant = "THIS_DEAD_PALADIN_WAS_CENTRAL_IN_NOW_REMOVED_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This dead Paladin was central in now removed dungeon quests, and remains abandoned on the ground without any purpose.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "这名死去的圣骑士曾是现已移除的地下城任务的关键人物，如今仍被遗弃在地上，没有任何用途。",
+		-- TODO: tw = "",
+	},
+});
+
 local OUTDOOR_ULDAMAN_CRS = {
 	4846,	-- Shadowforge Digger
 	4845,	-- Shadowforge Ruffian
@@ -33,7 +72,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 			n(PROFESSIONS, {
 				prof(ENCHANTING, {
 					n(11073, {	-- Annora <Master Enchanter>
-						description = "To get the Annora to spawn, you'll have to kill all scorpions first.",
+						description = [[~L.TO_GET_THE_ANNORA_TO_SPAWN_YOULL_HAVE_DESCRIPTION]],
 						-- #if BEFORE 2.1.0
 						groups = EXPERT_ARTISAN_ENCHANTING,
 						-- #endif
@@ -166,7 +205,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 								{ "i", 7669 },	-- Shattered Necklace Ruby
 								{ "o", 113757 },	-- Shadowforge Cache
 							},
-							description = "WARNING: Defeat the Galgann Firehammer first as looting this chest will spawn two dwarven Ambushers.\n\nNOTE: This trigger only occurs once per instance lockout.",
+							description = [[~L.WARNING_DEFEAT_THE_GALGANN_FIREHAMMER_FIRST_AS_LOOTING_DESCRIPTION]],
 						}),
 						objective(2, {	-- 0/1 Shattered Necklace Sapphire
 							provider = { "i", 7670 },	-- Shattered Necklace Sapphire
@@ -176,7 +215,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 								{ "i", 7671 },	-- Shattered Necklace Topaz
 								{ "o", 125477 },	-- Conspicuous Urn
 							},
-							description = "In the room with the Lost Dwarves next to the sealed door opposite to the dwarves on top of the stairs. You will need to kill some stealthed Troggs to get there.",
+							description = [[~L.IN_THE_ROOM_WITH_THE_LOST_DWARVES_NEXT_DESCRIPTION]],
 						}),
 					},
 				}),
@@ -194,7 +233,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 								{ "i", 7669 },	-- Shattered Necklace Ruby
 								{ "o", 113757 },	-- Shadowforge Cache
 							},
-							description = "WARNING: Defeat the Galgann Firehammer first as looting this chest will spawn two dwarven Ambushers.\n\nNOTE: This trigger only occurs once per instance lockout.",
+							description = [[~L.WARNING_DEFEAT_THE_GALGANN_FIREHAMMER_FIRST_AS_LOOTING_DESCRIPTION]],
 						}),
 						objective(2, {	-- 0/1 Shattered Necklace Sapphire
 							provider = { "i", 7670 },	-- Shattered Necklace Sapphire
@@ -204,7 +243,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 								{ "i", 7671 },	-- Shattered Necklace Topaz
 								{ "o", 125477 },	-- Conspicuous Urn
 							},
-							description = "In the room with the Lost Dwarves next to the sealed door opposite to the dwarves on top of the stairs. You will need to kill some stealthed Troggs to get there.",
+							description = [[~L.IN_THE_ROOM_WITH_THE_LOST_DWARVES_NEXT_DESCRIPTION]],
 						}),
 						objective(4, {	-- 0/1 Shattered Necklace Power Source
 							provider = { "i", 7672 },	-- Shattered Necklace Power Source
@@ -531,13 +570,13 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 								{ "i", 5824 },	-- Tablet of Will
 								{ "o", 142088 },	-- Tablet of Will
 							},
-							description = "Located in the same room as Galgann Firehammer.",
+							description = [[~L.LOCATED_IN_THE_SAME_ROOM_AS_GALGANN_FIREHAMMER_DESCRIPTION]],
 						}),
 						i(6723),	-- Medal of Courage
 					},
 				}),
 				q(2278, {	-- The Platinum Discs (1/3)
-					description = "Right click on The Discs of Norgannon after defeating Archaedas to start this quest.",
+					description = [[~L.RIGHT_CLICK_ON_THE_DISCS_OF_NORGANNON_AFTER_DESCRIPTION]],
 					provider = { "o", 131474 },	-- The Discs of Norgannon
 					lvl = lvlsquish(40, 40, 15),
 				}),
@@ -716,11 +755,10 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 			}),
 			n(RARES, {
 				n(7057, {	-- Digmaster Shovelphlange
-					description =
 						-- #if AFTER 10.1.7
-						"This guy spawns outside of the instance, inside the halls or cave ends surrounding Dig One. All locations can be reached with '/tar Digmaster Shovelphlange' from the cave leading in to the North Common Hall.",
+						description = THIS_GUY_SPAWNS_OUTSIDE_OF_THE_INSTANCE_INSIDE_DESCRIPTION,
 						-- #else
-						"This guy spawns outside of the instance in the cave leading to the instance.",
+						description = [[~L.THIS_GUY_SPAWNS_OUTSIDE_OF_THE_INSTANCE_IN_DESCRIPTION]],
 						-- #endif
 					-- #if AFTER 10.1.7
 					coords = {
@@ -741,7 +779,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 			}),
 			n(TREASURES, {
 				o(141979, {	-- Ancient Treasure
-					description = "Found in the Hall of the Crafters after you defeat Archaedas. Contains 2-3 items.",
+					description = [[~L.FOUND_IN_THE_HALL_OF_THE_CRAFTERS_AFTER_DESCRIPTION]],
 					modelScale = 3,
 					sym = {{"select","itemID",	-- Since this is basically a source for any classic world drops, we will only list drops where the Ancient Treasure appears to be the best chance
 						8029,	-- Plans: Wicked Mithril Blade
@@ -749,12 +787,12 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				}),
 				o(123329, {	-- Baelog's Chest
 					i(7740, {	-- Gni'kiv Medallion
-						description = "Use this item along with the Shaft of Tsol to create the Staff of Prehistoria required to open the door to Ironaya.\n\nYou should ask whoever loots the Shaft of Tsol from Revelosh to trade it to you.",
+						description = [[~L.USE_THIS_ITEM_ALONG_WITH_THE_SHAFT_OF_DESCRIPTION]],
 						timeline = { REMOVED_4_1_0 },
 					}),
 				}),
 				i(7733, {	-- Staff of Prehistoria
-					description = "Use this on the Keystone in the digsite that has the miniature city to open the door to Ironaya.\n\nThis is a reference to the Raiders of the Lost Ark.",
+					description = [[~L.USE_THIS_ON_THE_KEYSTONE_IN_THE_DIGSITE_DESCRIPTION]],
 					timeline = { REMOVED_4_1_0 },
 					cost = {
 						{ "i", 7740, 1 },	-- Gni'kiv Medallion
@@ -762,7 +800,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					},
 				}),
 				o(131474, {	-- The Discs of Norgannon
-					description = "Talk to the Lore Keeper until he has finished talking and then pick up the quest from The Discs of Norgannon again.",
+					description = [[~L.TALK_TO_THE_LORE_KEEPER_UNTIL_HE_HAS_DESCRIPTION]],
 					modelScale = 3,
 					groups = {
 						i(6064),	-- Miniature Platinum Discs
@@ -794,7 +832,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 			}),
 			-- #else
 			n(6906, {	-- Baelog
-				description = "This dwarf is named after the French Archiologist, René Belloq, from the Raiders of the Lost Ark.",
+				description = [[~L.THIS_DWARF_IS_NAMED_AFTER_THE_FRENCH_ARCHIOLOGIST_DESCRIPTION]],
 				races = HORDE_ONLY,
 				groups = {
 					i(9399),	-- Precision Arrow
@@ -827,7 +865,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 			-- #endif
 			n(6912, {	-- Remains of a Paladin
 				-- #if AFTER 4.0.3
-				description = "This dead Paladin was central in now removed dungeon quests, and remains abandoned on the ground without any purpose.",
+				description = THIS_DEAD_PALADIN_WAS_CENTRAL_IN_NOW_REMOVED_DESCRIPTION,
 				-- #endif
 				groups = {
 					i(7886),	-- Untranslated Journal
@@ -837,7 +875,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				creatureID = 6910,
 				groups = {
 					i(7741, {	-- The Shaft of Tsol
-						description = "Use this item along with the Gni'kiv Medallion to create the Staff of Prehistoria required to open the door to Ironaya.\n\nYou should trade this to the person that looted the Gni'kiv Medallion.",
+						description = [[~L.USE_THIS_ITEM_ALONG_WITH_THE_GNIKIV_MEDALLION_DESCRIPTION]],
 						timeline = { REMOVED_4_1_0 },
 					}),
 					i(132736, {	-- Revelosh's Pauldrons

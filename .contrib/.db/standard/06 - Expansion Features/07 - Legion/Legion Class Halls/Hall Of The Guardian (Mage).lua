@@ -2,6 +2,260 @@
 --      E X P A N S I O N   F E A T U R E S    M O D U L E       --
 -------------------------------------------------------------------
 
+-- Descriptions used by this file.
+local IF_THIS_QUEST_HAS_A_CHECKMARK_NEXT_TO_DESCRIPTION = createLocalizationString({
+	readable = "If this quest has a checkmark next to it, then that means that you have polymorphed thi...",
+	constant = "IF_THIS_QUEST_HAS_A_CHECKMARK_NEXT_TO_DESCRIPTION",
+	export = true,
+	text = {
+		en = "If this quest has a checkmark next to it, then that means that you have polymorphed this npc already and can move on to the next one!\n\nTake the Azsuna Teleportation Nexus.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "如果此任务旁有勾选标记，说明你已经变形过该角色，可以继续下一个了！\n\n前往阿苏纳传送枢纽。",
+		-- TODO: tw = "",
+	},
+});
+local IF_THIS_QUEST_HAS_A_CHECKMARK_NEXT_TO_42722_DESCRIPTION = createLocalizationString({
+	readable = "If this quest has a checkmark next to it, then that means that you have polymorphed thi...",
+	constant = "IF_THIS_QUEST_HAS_A_CHECKMARK_NEXT_TO_42722_DESCRIPTION",
+	export = true,
+	text = {
+		en = "If this quest has a checkmark next to it, then that means that you have polymorphed this npc already and can move on to the next one!\n\nTake the Suramar Teleportation Nexus.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "如果此任务旁有勾选标记，说明你已经变形过该角色，可以继续下一个了！\n\n前往苏拉玛传送枢纽。",
+		-- TODO: tw = "",
+	},
+});
+local IF_THIS_QUEST_HAS_A_CHECKMARK_NEXT_TO_97390_DESCRIPTION = createLocalizationString({
+	readable = "If this quest has a checkmark next to it, then that means that you have polymorphed thi...",
+	constant = "IF_THIS_QUEST_HAS_A_CHECKMARK_NEXT_TO_97390_DESCRIPTION",
+	export = true,
+	text = {
+		en = "If this quest has a checkmark next to it, then that means that you have polymorphed this npc already and can move on to the next one!\n\nTake the Highmountain Teleportation Nexus.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "如果此任务旁有勾选标记，说明你已经变形过该角色，可以继续下一个了！\n\n前往至高岭传送枢纽。",
+		-- TODO: tw = "",
+	},
+});
+local IF_THIS_QUEST_HAS_A_CHECKMARK_NEXT_TO_4411C_DESCRIPTION = createLocalizationString({
+	readable = "If this quest has a checkmark next to it, then that means that you have polymorphed thi...",
+	constant = "IF_THIS_QUEST_HAS_A_CHECKMARK_NEXT_TO_4411C_DESCRIPTION",
+	export = true,
+	text = {
+		en = "If this quest has a checkmark next to it, then that means that you have polymorphed this npc already and can move on to the next one!\n\nTake the Stormheim Teleportation Nexus.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "如果此任务旁有勾选标记，说明你已经变形过该角色，可以继续下一个了！\n\n前往风暴峡湾传送枢纽。",
+		-- TODO: tw = "",
+	},
+});
+local IF_THIS_QUEST_HAS_A_CHECKMARK_NEXT_TO_E1597_DESCRIPTION = createLocalizationString({
+	readable = "If this quest has a checkmark next to it, then that means that you have polymorphed thi...",
+	constant = "IF_THIS_QUEST_HAS_A_CHECKMARK_NEXT_TO_E1597_DESCRIPTION",
+	export = true,
+	text = {
+		en = "If this quest has a checkmark next to it, then that means that you have polymorphed this npc already and can move on to the next one!\n\nTake the Val'Sharah Teleportation Nexus.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "如果此任务旁有勾选标记，说明你已经变形过该角色，可以继续下一个了！\n\n前往瓦尔莎拉传送枢纽。",
+		-- TODO: tw = "",
+	},
+});
+local IF_THE_EVENT_ROLL_WAS_SUCCESSFUL_YOULL_SEE_DESCRIPTION = createLocalizationString({
+	readable = "If the event roll was successful, you'll see an emote from Cote \"Shepherd\" Metcalf sayi...",
+	constant = "IF_THE_EVENT_ROLL_WAS_SUCCESSFUL_YOULL_SEE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "If the event roll was successful, you'll see an emote from Cote \"Shepherd\" Metcalf saying \"Success!\".\n\nYou should find a Volatile Sheep on the stairs at the entrance to the class hall. Spam click it.\n\nIf this quest has a checkmark next to it and you didn't see Cote's dialogue emote, then that means that you should come back tomorrow.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "如果事件判定成功，你会看到科特·“牧羊人”梅特卡夫的“成功！”表情。\n\n你应该能在职业大厅入口的楼梯上找到一只易爆绵羊。疯狂点击它。\n\n如果此任务旁有勾选标记，但你没有看到科特的对白表情，则说明你应该明天再来。",
+		-- TODO: tw = "",
+	},
+});
+local THE_NEXT_STEP_IS_PURE_RNG_WHEN_YOU_DESCRIPTION = createLocalizationString({
+	readable = "The next step is pure RNG - when you teleport to your class order hall you have (once a...",
+	constant = "THE_NEXT_STEP_IS_PURE_RNG_WHEN_YOU_DESCRIPTION",
+	export = true,
+	text = {
+		en = "The next step is pure RNG - when you teleport to your class order hall you have (once a day) chance to trigger a spawn of Volatile Sheep. If it does spawn for you, you will see Cote's dialogue box saying 'Success!' - the sheep will be standing just next to Dalaran portal, all you have to do is to right-click it couple times to make it explode. After you do you'll get another speech box, this time Extremely Volatile Stormheim Sheep bleating '...' - for some reason you can see someone else's sheep dialogue box, so if you see that one in Hall of the guardian without doing previous mob sheeping, means someone just made their sheep explode in the class hall :) As I said this step is pure luck, so it may take some time until you get your sheep to spawn (for me it was around 3 weeks).",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "下一步纯粹靠随机——当你传送到职业大厅时，每天有一次机会触发易爆绵羊的刷新。如果它真的为你刷新，你会看到科特的对白框显示“成功！”——绵羊就站在达拉然传送门旁边，你只需右键点击它几次让它爆炸。之后会出现另一个对白框，这次是风暴峡湾超级自爆绵羊在“……”地叫——不知为何你能看到别人的绵羊对白框，所以如果你还没完成前面对怪物施放变形术的步骤，却在守护者圣殿看到了它，那说明有人刚在职业大厅把他们的绵羊弄爆炸了 :) 就像我说的，这一步纯看运气，所以可能要等一段时间才能刷出你的绵羊（我等了大约 3 周）。",
+		-- TODO: tw = "",
+	},
+});
+local AFTER_THAT_YOU_JUST_NEED_TO_GO_TO_DESCRIPTION = createLocalizationString({
+	readable = "After that you just need to go to Stormheim in search of Extremely Volatile Stormheim S...",
+	constant = "AFTER_THAT_YOU_JUST_NEED_TO_GO_TO_DESCRIPTION",
+	export = true,
+	text = {
+		en = "After that you just need to go to Stormheim in search of Extremely Volatile Stormheim Sheep. This is usually spawning somewhere around Runewood - the best way to find it would be to make /target macro, go to Valdisdall and just run around Runewood spamming macro - it didn't take me even 2 minutes until I got my sheep. Just as the previous one, click it couple times to make it explode, which should result in getting an angry bleat '...' from Enraged Volatile Elwynn Sheep.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "之后你只需前往风暴峡湾寻找风暴峡湾超级自爆绵羊。它通常刷在符文林地附近——最好的寻找方法是做一个“/target 风暴峡湾超级自爆绵羊”宏，前往瓦尔迪斯达，然后绕着符文林地一边跑一边狂按宏——我不到 2 分钟就找到了我的绵羊。和前一只一样，点击它几次让它爆炸，之后应该会听到暴怒的易爆艾尔文森林绵羊愤怒地“……”叫。",
+		-- TODO: tw = "",
+	},
+});
+local NOW_YOU_NEED_TO_GO_TO_THE_TOWER_DESCRIPTION = createLocalizationString({
+	readable = "Now you need to go to the Tower of Azora in Elwynn Forest. Once there you will see Cote...",
+	constant = "NOW_YOU_NEED_TO_GO_TO_THE_TOWER_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Now you need to go to the Tower of Azora in Elwynn Forest. Once there you will see Cote talking to Theocritus. After a short RP bit, he will become hostile and when you kill him, he drops the item.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "现在你需要前往艾尔文森林的阿祖拉之塔。到达后你会看到科特正在与塞奥克里图斯交谈。经过一小段剧情对话后，他会变为敌对，击杀他即可掉落该物品。",
+		-- TODO: tw = "",
+	},
+});
+local A_SET_OF_PORTALS_IS_GENERATED_IN_THE_DESCRIPTION = createLocalizationString({
+	readable = "A set of 5 portals is generated in the Class Hall; there is a small daily chance instea...",
+	constant = "A_SET_OF_PORTALS_IS_GENERATED_IN_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "A set of 5 portals is generated in the Class Hall; there is a small daily chance instead you will be phased to Frostfire Ridge where you can loot Everburning Crystal. You will be alerted to this chance by an emote when walking around on the stairs of your class hall.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "职业大厅中会生成一组 5 个传送门；每天还有很小几率改为将你位面转移到霜火岭，在那里你可以拾取永燃水晶。当你在职业大厅的楼梯上走动时，会有表情提示你触发了这一机会。",
+		-- TODO: tw = "",
+	},
+});
+local IF_THIS_QUEST_HAS_A_CHECKMARK_NEXT_TO_C2761_DESCRIPTION = createLocalizationString({
+	readable = "If this quest has a checkmark next to it, then that means the scenario portal is active...",
+	constant = "IF_THIS_QUEST_HAS_A_CHECKMARK_NEXT_TO_C2761_DESCRIPTION",
+	export = true,
+	text = {
+		en = "If this quest has a checkmark next to it, then that means the scenario portal is active. He only appears in a special phase in Frostfire Ridge upon taking the portal.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "如果此任务旁有勾选标记，说明场景战役传送门已激活。他只会在你进入传送门后，出现在霜火岭的一个特殊位面中。",
+		-- TODO: tw = "",
+	},
+});
+local YOU_NEED_TO_HAVE_EBONCHILL_EQUIPPED_DESCRIPTION = createLocalizationString({
+	readable = "You need to have Ebonchill equipped.",
+	constant = "YOU_NEED_TO_HAVE_EBONCHILL_EQUIPPED_DESCRIPTION",
+	export = true,
+	text = {
+		en = "You need to have Ebonchill equipped.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "你需要装备黑檀之寒。",
+		-- TODO: tw = "",
+	},
+});
+local GRANTED_IMMEDIATELY_UPON_RETURN_TO_THE_ORDER_HALL_DESCRIPTION = createLocalizationString({
+	readable = "Granted immediately upon return to the order hall.",
+	constant = "GRANTED_IMMEDIATELY_UPON_RETURN_TO_THE_ORDER_HALL_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Granted immediately upon return to the order hall.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "返回职业大厅后立即获得。",
+		-- TODO: tw = "",
+	},
+});
+local MUST_WAIT_FOR_A_WEEKLY_RESET_AFTER_COMPLETING_DESCRIPTION = createLocalizationString({
+	readable = "Must wait for a weekly reset after completing the class mount.",
+	constant = "MUST_WAIT_FOR_A_WEEKLY_RESET_AFTER_COMPLETING_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Must wait for a weekly reset after completing the class mount.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "完成职业坐骑后必须等待每周重置。",
+		-- TODO: tw = "",
+	},
+});
+
 local DAILY_EVENT_ROLL = createHeader({
 	readable = "Daily Event Roll",
 	icon = 1031536,
@@ -61,42 +315,42 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 						cl(MAGE, ARCANE, {
 							q(43787, {	-- Zone Targets Polymorphed: Azsuna
 								name = "Polymorph: Cliffwing Hippogryph",
-								description = "If this quest has a checkmark next to it, then that means that you have polymorphed this npc already and can move on to the next one!\n\nTake the Azsuna Teleportation Nexus.",
+								description = IF_THIS_QUEST_HAS_A_CHECKMARK_NEXT_TO_DESCRIPTION,
 								sourceQuest = 42011,	-- The Nexus Vault
 								maps = { AZSUNA },
 								crs = { 89386 },	-- Cliffwing Hippogryph [Azsuna]
 							}),
 							q(43791, {	-- Zone Targets Polymorphed: Suramar
 								name = "Polymorph: Heartwood Doe",
-								description = "If this quest has a checkmark next to it, then that means that you have polymorphed this npc already and can move on to the next one!\n\nTake the Suramar Teleportation Nexus.",
+								description = IF_THIS_QUEST_HAS_A_CHECKMARK_NEXT_TO_42722_DESCRIPTION,
 								sourceQuest = 42011,	-- The Nexus Vault
 								maps = { SURAMAR },
 								crs = { 110043 },	-- Heartwood Doe [Suramar]
 							}),
 							q(43788, {	-- Zone Targets Polymorphed: Highmountain
 								name = "Polymorph: Highpeak Goat",
-								description = "If this quest has a checkmark next to it, then that means that you have polymorphed this npc already and can move on to the next one!\n\nTake the Highmountain Teleportation Nexus.",
+								description = IF_THIS_QUEST_HAS_A_CHECKMARK_NEXT_TO_97390_DESCRIPTION,
 								sourceQuest = 42011,	-- The Nexus Vault
 								maps = { HIGHMOUNTAIN },
 								crs = { 99636 },	-- Highpeak Goat [Highmountain]
 							}),
 							q(43789, {	-- Zone Targets Polymorphed: Stormheim
 								name = "Polymorph: Plains Runehorn Calf",
-								description = "If this quest has a checkmark next to it, then that means that you have polymorphed this npc already and can move on to the next one!\n\nTake the Stormheim Teleportation Nexus.",
+								description = IF_THIS_QUEST_HAS_A_CHECKMARK_NEXT_TO_4411C_DESCRIPTION,
 								sourceQuest = 42011,	-- The Nexus Vault
 								maps = { STORMHEIM },
 								crs = { 107808 },	-- Plains Runehorn Calf [Stormheim]
 							}),
 							q(43790, {	-- Zone Targets Polymorphed: Val'sharah
 								name = "Polymorph: Wild Dreamrunner",
-								description = "If this quest has a checkmark next to it, then that means that you have polymorphed this npc already and can move on to the next one!\n\nTake the Val'Sharah Teleportation Nexus.",
+								description = IF_THIS_QUEST_HAS_A_CHECKMARK_NEXT_TO_E1597_DESCRIPTION,
 								sourceQuest = 42011,	-- The Nexus Vault
 								maps = { VALSHARAH },
 								crs = { 109819 },	-- Wild Dreamrunner [Val'Sharah]
 							}),
 							q(43828, {	-- Sheep Summon Daily Roll
 								name = "Sheep Summon Daily Roll",
-								description = "If the event roll was successful, you'll see an emote from Cote \"Shepherd\" Metcalf saying \"Success!\".\n\nYou should find a Volatile Sheep on the stairs at the entrance to the class hall. Spam click it.\n\nIf this quest has a checkmark next to it and you didn't see Cote's dialogue emote, then that means that you should come back tomorrow.",
+								description = IF_THE_EVENT_ROLL_WAS_SUCCESSFUL_YOULL_SEE_DESCRIPTION,
 								icon = 1384069,
 								sourceQuests = {
 									43787,	-- Cliffwing Hippogryph [Azsuna]
@@ -110,7 +364,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 								groups = {
 									q(43799, {	-- Summoned Sheep Exploded
 										name = "Summoned Sheep Exploded",
-										description = "The next step is pure RNG - when you teleport to your class order hall you have (once a day) chance to trigger a spawn of Volatile Sheep. If it does spawn for you, you will see Cote's dialogue box saying 'Success!' - the sheep will be standing just next to Dalaran portal, all you have to do is to right-click it couple times to make it explode. After you do you'll get another speech box, this time Extremely Volatile Stormheim Sheep bleating '...' - for some reason you can see someone else's sheep dialogue box, so if you see that one in Hall of the guardian without doing previous mob sheeping, means someone just made their sheep explode in the class hall :) As I said this step is pure luck, so it may take some time until you get your sheep to spawn (for me it was around 3 weeks).",
+										description = THE_NEXT_STEP_IS_PURE_RNG_WHEN_YOU_DESCRIPTION,
 										sourceQuests = { 43828 },	-- Sheep Summon Daily Roll
 										crs = { 111107 },	-- Volatile Sheep
 									}),
@@ -118,7 +372,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							}),
 							q(43800, {	-- Stormheim Sheep Exploded
 								name = "Stormheim Sheep Exploded",
-								description = "After that you just need to go to Stormheim in search of Extremely Volatile Stormheim Sheep. This is usually spawning somewhere around Runewood - the best way to find it would be to make /target macro, go to Valdisdall and just run around Runewood spamming macro - it didn't take me even 2 minutes until I got my sheep. Just as the previous one, click it couple times to make it explode, which should result in getting an angry bleat '...' from Enraged Volatile Elwynn Sheep.",
+								description = AFTER_THAT_YOU_JUST_NEED_TO_GO_TO_DESCRIPTION,
 								sourceQuests = { 43799 },	-- Volatile Sheep
 								coords = {
 									{ 60.0, 55.0, STORMHEIM },
@@ -134,7 +388,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							}),
 							q(43658, {	-- Hidden Appearance Unlocked
 								name = "Hidden Appearance Unlocked",
-								description = "Now you need to go to the Tower of Azora in Elwynn Forest. Once there you will see Cote talking to Theocritus. After a short RP bit, he will become hostile and when you kill him, he drops the item.",
+								description = NOW_YOU_NEED_TO_GO_TO_THE_TOWER_DESCRIPTION,
 								sourceQuests = { 43800 },	-- Extremely Volatile Stormheim Sheep
 								maps = { ELWYNN_FOREST },
 								crs = { 111704 },	-- Cote "Shepherd" Metcalf
@@ -153,14 +407,14 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 						}),
 						cl(MAGE, FROST, {
 							gt(386, {		-- Teleportation Nexus
-								description = "A set of 5 portals is generated in the Class Hall; there is a small daily chance instead you will be phased to Frostfire Ridge where you can loot Everburning Crystal. You will be alerted to this chance by an emote when walking around on the stairs of your class hall.",
+								description = A_SET_OF_PORTALS_IS_GENERATED_IN_THE_DESCRIPTION,
 								groups = {
 									n(DAILY_EVENT_ROLL, {
 										questID = 44384,	-- "Daily Portal Event Roll" on WoWHead
 										isDaily = true,
 									}),
 									n(113513, {	-- Asher <Fury of Frostfire>
-										description = "If this quest has a checkmark next to it, then that means the scenario portal is active. He only appears in a special phase in Frostfire Ridge upon taking the portal.",
+										description = IF_THIS_QUEST_HAS_A_CHECKMARK_NEXT_TO_C2761_DESCRIPTION,
 										sourceQuest = 44384,	-- Daily Portal Event Roll
 										groups = {
 											o(255953, {	-- Everburning Crystal
@@ -483,7 +737,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 								},
 							}),
 							q(42429, {	-- Memories of Ebonchill
-								description = "You need to have Ebonchill equipped.",
+								description = YOU_NEED_TO_HAVE_EBONCHILL_EQUIPPED_DESCRIPTION,
 								sourceQuest = 42479,	-- The Mage Hunter
 								provider = { "n", 107452 },	-- Old Fillmaff
 								coord = { 53.2, 41.5, HALL_OF_THE_GUARDIAN_2ND_FLOOR },
@@ -954,7 +1208,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 						}),
 						-- 7.2.0
 						q(45437, {	-- An Urgent Situation
-							description = "Granted immediately upon return to the order hall.",
+							description = GRANTED_IMMEDIATELY_UPON_RETURN_TO_THE_ORDER_HALL_DESCRIPTION,
 							sourceQuests = {
 								47137,	-- Champions of Legionfall
 								-- #IF AFTER 7.2.0
@@ -1292,7 +1546,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 						}),
 						-- Side Quest: The Great Akazamzarak
 						q(45615, {	-- Finders Keepers
-							description = "Must wait for a weekly reset after completing the class mount.",
+							description = MUST_WAIT_FOR_A_WEEKLY_RESET_AFTER_COMPLETING_DESCRIPTION,
 							sourceQuest = 45354,	-- Dispersion of the Discs
 							provider = { "n", 103092 },	-- The Great Akazamzarak
 							coord = { 81.5, 60.3, HALL_OF_THE_GUARDIAN },

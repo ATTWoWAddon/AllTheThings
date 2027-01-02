@@ -2,12 +2,230 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local THESE_PIECES_CAN_BE_REWARDED_FROM_COVENANT_DAILIES_DESCRIPTION = createLocalizationString({
+	readable = "These pieces can be rewarded from covenant dailies in Korthia.",
+	constant = "THESE_PIECES_CAN_BE_REWARDED_FROM_COVENANT_DAILIES_DESCRIPTION",
+	export = true,
+	text = {
+		en = "These pieces can be rewarded from covenant dailies in Korthia.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "这些部件可以从刻希亚的盟约日常任务奖励中获得。",
+		-- TODO: tw = "",
+	},
+});
+local ONLY_AVAILABLE_TO_CHARACTERS_WHO_CHOOSE_TO_SKIP_DESCRIPTION = createLocalizationString({
+	readable = "Only available to characters who choose to skip ahead to Korthia.",
+	constant = "ONLY_AVAILABLE_TO_CHARACTERS_WHO_CHOOSE_TO_SKIP_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Only available to characters who choose to skip ahead to Korthia.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "仅对选择跳过前置内容直接前往刻希亚的角色开放。",
+		-- TODO: tw = "",
+	},
+});
+local REQUIRES_RENOWN_AND_COMPLETION_OF_THE_ORIGINAL_CHAPTERS_DESCRIPTION = createLocalizationString({
+	readable = "Requires Renown 44 and completion of the original 9 chapters of your covenant's campaign.",
+	constant = "REQUIRES_RENOWN_AND_COMPLETION_OF_THE_ORIGINAL_CHAPTERS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Requires Renown 44 and completion of the original 9 chapters of your covenant's campaign.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "需要名望达到 44，并完成盟约战役最初的 9 个章节。",
+		-- TODO: tw = "",
+	},
+});
+local REQUIRES_RENOWN_DESCRIPTION = createLocalizationString({
+	readable = "Requires Renown 47.",
+	constant = "REQUIRES_RENOWN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Requires Renown 47.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "需要名望达到 47。",
+		-- TODO: tw = "",
+	},
+});
+local REQUIRES_RENOWN_CA5F3_DESCRIPTION = createLocalizationString({
+	readable = "Requires Renown 50.",
+	constant = "REQUIRES_RENOWN_CA5F3_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Requires Renown 50.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "需要名望达到 50。",
+		-- TODO: tw = "",
+	},
+});
+local REQUIRES_RENOWN_0F928_DESCRIPTION = createLocalizationString({
+	readable = "Requires Renown 52.",
+	constant = "REQUIRES_RENOWN_0F928_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Requires Renown 52.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "需要名望达到 52。",
+		-- TODO: tw = "",
+	},
+});
+local NON_NIGHT_FAE_VERSION_DESCRIPTION = createLocalizationString({
+	readable = "Non-Night Fae version.",
+	constant = "NON_NIGHT_FAE_VERSION_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Non-Night Fae version.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "非法夜版本。",
+		-- TODO: tw = "",
+	},
+});
+local THE_ITEM_THAT_STARTS_THIS_QUEST_CAN_BE_3700F_DESCRIPTION = createLocalizationString({
+	readable = "The item that starts this quest can be looted from any treasure chest or rare in Korthia.",
+	constant = "THE_ITEM_THAT_STARTS_THIS_QUEST_CAN_BE_3700F_DESCRIPTION",
+	export = true,
+	text = {
+		en = "The item that starts this quest can be looted from any treasure chest or rare in Korthia.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "开启此任务的任务物品可以从刻希亚的任意宝箱或稀有怪物身上拾取。",
+		-- TODO: tw = "",
+	},
+});
+local AT_THE_END_OF_THE_TOP_LEVEL_OF_DESCRIPTION = createLocalizationString({
+	readable = "At the end of the top level of the cave.",
+	constant = "AT_THE_END_OF_THE_TOP_LEVEL_OF_DESCRIPTION",
+	export = true,
+	text = {
+		en = "At the end of the top level of the cave.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在洞穴最上层的尽头。",
+		-- TODO: tw = "",
+	},
+});
+local THE_ITEM_THAT_STARTS_THIS_QUEST_AND_THE_DESCRIPTION = createLocalizationString({
+	readable = "The item that starts this quest and the Rune Chits themselves can drop from Korthian tr...",
+	constant = "THE_ITEM_THAT_STARTS_THIS_QUEST_AND_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "The item that starts this quest and the Rune Chits themselves can drop from Korthian treasures.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "开启此任务的任务物品以及符文签本身都可以从刻希亚的宝藏中掉落。",
+		-- TODO: tw = "",
+	},
+});
+local REQUIRES_TIER_RESEARCH_DESCRIPTION = createLocalizationString({
+	readable = "Requires Tier 2 Research.",
+	constant = "REQUIRES_TIER_RESEARCH_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Requires Tier 2 Research.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "需要第 2 级研究。",
+		-- TODO: tw = "",
+	},
+});
+local REQUIRES_HAVING_PURCHASED_RESEARCH_REPORT_ANCIENT_SHRINES_ALLOWI_DESCRIPTION = createLocalizationString({
+	readable = "Requires having purchased Research Report: Ancient Shrines, allowing you to interact wi...",
+	constant = "REQUIRES_HAVING_PURCHASED_RESEARCH_REPORT_ANCIENT_SHRINES_ALLOWI_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Requires having purchased |cFF0070ddResearch Report: Ancient Shrines|r, allowing you to interact with the phasing swords.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "需要已购买|cFF0070dd研究报告：远古神龛|r，从而能够与相位剑进行互动。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(SHADOWLANDS, KORTHIA, {
 	timeline = { ADDED_9_1_0 },
 	groups = {
 		n(QUESTS, {
 			n(REWARDS, {
-				description = "These pieces can be rewarded from covenant dailies in Korthia.",
+				description = THESE_PIECES_CAN_BE_REWARDED_FROM_COVENANT_DAILIES_DESCRIPTION,
 				groups = {
 					n(NIGHT_FAE, {
 						customCollect = "SL_COV_NFA",	-- Night Fae
@@ -86,7 +304,7 @@ maproot(SHADOWLANDS, KORTHIA, {
 			}),
 			header(HEADERS.Achievement, 14961, {	-- Chains of Domination
 				q(63944, {	-- Korthia Awaits
-					description = "Only available to characters who choose to skip ahead to Korthia.",
+					description = ONLY_AVAILABLE_TO_CHARACTERS_WHO_CHOOSE_TO_SKIP_DESCRIPTION,
 					provider = { "n", 164079 },	-- Highlord Bolvar Fordragon
 					coord = { 40.3, 67.9, ORIBOS },	-- Ring of Fates
 					isBreadcrumb = true,
@@ -433,7 +651,7 @@ maproot(SHADOWLANDS, KORTHIA, {
 				}),
 				------ Chapter 4 ------
 				q(63703, {	-- Vault of Secrets
-					description = "Requires Renown 44 and completion of the original 9 chapters of your covenant's campaign.",
+					description = REQUIRES_RENOWN_AND_COMPLETION_OF_THE_ORIGINAL_CHAPTERS_DESCRIPTION,
 					sourceQuests = { 63902 },	-- Good News, Everyone!
 					provider = { "n", 177927 },	-- Tal-Galan
 					coord = { 63.0, 24.8, KORTHIA },
@@ -644,7 +862,7 @@ maproot(SHADOWLANDS, KORTHIA, {
 				}),
 				------ Chapter 5 ------
 				q(63612, {	-- The Chains of Command
-					description = "Requires Renown 47.",
+					description = REQUIRES_RENOWN_DESCRIPTION,
 					sourceQuests = { 63727 },	-- The Primus Returns
 					provider = { "n", 177194 },	-- The Primus
 					coord = { 63.1, 25.3, KORTHIA },
@@ -781,7 +999,7 @@ maproot(SHADOWLANDS, KORTHIA, {
 				}),
 				------ Chapter 6 ------
 				q(63659, {	-- Dreadlords!
-					description = "Requires Renown 50.",
+					description = REQUIRES_RENOWN_CA5F3_DESCRIPTION,
 					sourceQuests = { 63622 },	-- Victory in Our Name
 					provider = { "n", 177167 },	-- Baroness Vashj
 					coord = { 60.6, 27.5, KORTHIA },
@@ -916,13 +1134,13 @@ maproot(SHADOWLANDS, KORTHIA, {
 				}),
 				------ Chapter 7 ------
 				q(63672, {	-- A Cry From the Heart
-					description = "Requires Renown 52.",
+					description = REQUIRES_RENOWN_0F928_DESCRIPTION,
 					sourceQuests = { 63656 },	-- The Meaning of Wrath
 					provider = { "n", 177919 },	-- Urgent Message from Ardenweald
 					coord = { 63.4, 24.6, KORTHIA },
 				}),
 				q(63728, {	-- Hunting Amid Houses [Kyrian, Necrolord, Venthyr]
-					description = "Non-Night Fae version.",
+					description = NON_NIGHT_FAE_VERSION_DESCRIPTION,
 					sourceQuests = { 63672 },	-- A Cry From the Heart
 					provider = { "n", 177434 },	-- Ysera
 					coord = { 47.8, 53.5, ARDENWEALD },
@@ -1217,7 +1435,7 @@ maproot(SHADOWLANDS, KORTHIA, {
 				}),
 				------ Chapter 8 ------
 				q(63579, {	-- A Paladin's Soul
-					description = "Requires Renown 56.",
+					description = [[~L.REQUIRES_RENOWN_28D25_DESCRIPTION]],
 					sourceQuests = { 64437 },	-- Inform the Primus
 					provider = { "n", 179356 },	-- Thenios
 					coord = { 62.9, 25.3, KORTHIA },
@@ -1522,7 +1740,7 @@ maproot(SHADOWLANDS, KORTHIA, {
 
 				-- Archivists of Korthia --
 			q(63731, {	-- Researching Korthian Relics
-				description = "The item that starts this quest can be looted from any treasure chest or rare in Korthia.",
+				description = THE_ITEM_THAT_STARTS_THIS_QUEST_CAN_BE_3700F_DESCRIPTION,
 				sourceQuests = { 63662 },	-- Mysteries of the Maw
 				altQuests = { 64567 },	-- The Missing Scholar
 				qs = 187177,	-- Researching Korthian Relics (QS!)
@@ -1796,7 +2014,7 @@ maproot(SHADOWLANDS, KORTHIA, {
 				},
 			}),
 			q(63899, {	-- Book of Binding: The Mad Witch
-				description = "At the end of the top level of the cave.",
+				description = AT_THE_END_OF_THE_TOP_LEVEL_OF_DESCRIPTION,
 				sourceQuests = { 64506 },	-- What Must Be Found
 				provider = { "o", 368432 },	-- Whispering Book Binding
 				coords = {
@@ -1837,7 +2055,7 @@ maproot(SHADOWLANDS, KORTHIA, {
 				},
 			}),
 			q(63892, {	-- Diviner's Rune Chits
-				description = "The item that starts this quest and the Rune Chits themselves can drop from Korthian treasures.",
+				description = THE_ITEM_THAT_STARTS_THIS_QUEST_AND_THE_DESCRIPTION,
 				sourceQuests = { 64506 },	-- What Must Be Found
 				qs = 187055,	-- Pouch of Rune Chits (QS!)
 				qi = 185962,	-- Rune Chit (PQI!)
@@ -1911,7 +2129,7 @@ maproot(SHADOWLANDS, KORTHIA, {
 				},
 			}),
 			q(64511, {	-- Missing Relics
-				description = "Requires Tier 2 Research.",
+				description = REQUIRES_TIER_RESEARCH_DESCRIPTION,
 				sourceQuests = { 64506 },	-- What Must Be Found
 				provider = { "n", 178257 },	-- Archivist Roh-Suir
 				coord = { 62.7, 22.5, KORTHIA },
@@ -2117,7 +2335,7 @@ maproot(SHADOWLANDS, KORTHIA, {
 				},
 			}),
 			q(63908, {	-- Bulwark of Divine Intent
-				description = "Requires having purchased |cFF0070ddResearch Report: Ancient Shrines|r, allowing you to interact with the phasing swords.",
+				description = REQUIRES_HAVING_PURCHASED_RESEARCH_REPORT_ANCIENT_SHRINES_ALLOWI_DESCRIPTION,
 				sourceQuests = { 64532 },	-- The Final Relics
 				provider = { "o", 368438 },	-- Glowing Shield
 				coord = { 18.5, 38.0, KORTHIA },
@@ -2126,7 +2344,7 @@ maproot(SHADOWLANDS, KORTHIA, {
 				},
 			}),
 			q(63923, {	-- Lang Family Wood-Carving
-				description = "Requires having purchased |cFF0070ddResearch Report: Ancient Shrines|r, allowing you to interact with the phasing swords.",
+				description = REQUIRES_HAVING_PURCHASED_RESEARCH_REPORT_ANCIENT_SHRINES_ALLOWI_DESCRIPTION,
 				sourceQuests = { 64532 },	-- The Final Relics
 				provider = { "o", 369342 },	-- Pandaren Wood Carving
 				coord = { 24.3, 56.6, KORTHIA },
@@ -2135,7 +2353,7 @@ maproot(SHADOWLANDS, KORTHIA, {
 				},
 			}),
 			q(63922, {	-- Shadow Slicing Shortsword
-				description = "Requires having purchased |cFF0070ddResearch Report: Ancient Shrines|r, allowing you to interact with the phasing swords.",
+				description = REQUIRES_HAVING_PURCHASED_RESEARCH_REPORT_ANCIENT_SHRINES_ALLOWI_DESCRIPTION,
 				sourceQuests = { 64532 },	-- The Final Relics
 				provider = { "o", 369319 },	-- Shadow Slicing Shortsword
 				coord = { 39.4, 42.6, KORTHIA },

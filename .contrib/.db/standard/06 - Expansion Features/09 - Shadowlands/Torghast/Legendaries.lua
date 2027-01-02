@@ -2,13 +2,51 @@
 --          Z O N E S       M O D U L E          --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local THESE_MEMORIES_ONLY_DROP_FROM_LAYER_OR_ABOVE_DESCRIPTION = createLocalizationString({
+	readable = "These memories only drop from Layer 3 or above, except for Phantasma Lure.",
+	constant = "THESE_MEMORIES_ONLY_DROP_FROM_LAYER_OR_ABOVE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "These memories only drop from Layer 3 or above, except for Phantasma Lure.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "除幻影诱饵外，这些回忆仅从第3层或更高层掉落。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_MEMORY_IS_THE_ONLY_EXCEPTION_AND_WILL_DESCRIPTION = createLocalizationString({
+	readable = "This memory is the only exception and will only drop from Layer 6 or above.",
+	constant = "THIS_MEMORY_IS_THE_ONLY_EXCEPTION_AND_WILL_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This memory is the only exception and will only drop from Layer 6 or above.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "此回忆是唯一的例外，仅从第6层或更高层掉落。",
+		-- TODO: tw = "",
+	},
+});
+
 root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, {
 	m(TORGHAST, {
 		SL_Legendaries({
-			description = "These memories only drop from Layer 3 or above, except for Phantasma Lure.",
+			description = THESE_MEMORIES_ONLY_DROP_FROM_LAYER_OR_ABOVE_DESCRIPTION,
 			groups = {
 				i(183247, {	-- Memory of a Stable Phantasma Lure
-					description = "This memory is the only exception and will only drop from Layer 6 or above.",
+					description = THIS_MEMORY_IS_THE_ONLY_EXCEPTION_AND_WILL_DESCRIPTION,
 				}),
 				header(HEADERS.Achievement, 14463, {	-- Skoldus Hall
 					icon = 2178518,

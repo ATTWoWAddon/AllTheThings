@@ -2,7 +2,7 @@
 --   D U N G E O N S  &  R A I D S  M O D U L E    --
 -----------------------------------------------------
 local MATRIX_PUNCHOGRAPH_A = o(142345, {	-- Matrix Punchograph 3005-A
-	description = "This is located outside of the instance just to the north of both the elevator or the transporter.",
+	description = [[~L.THIS_IS_LOCATED_OUTSIDE_OF_THE_INSTANCE_JUST_DESCRIPTION]],
 	timeline = { REMOVED_5_0_4 },	-- guessed from WH comments
 	cost = { { "i", 9279, 1 } },	-- White Punch Card
 	groups = {
@@ -10,29 +10,29 @@ local MATRIX_PUNCHOGRAPH_A = o(142345, {	-- Matrix Punchograph 3005-A
 	},
 });
 local MATRIX_PUNCHOGRAPH_B = o(142475, {	-- Matrix Punchograph 3005-B
-	description = "This is located in the bottom of the Dormitories.",
+	description = [[~L.THIS_IS_LOCATED_IN_THE_BOTTOM_OF_THE_DESCRIPTION]],
 	cost = { { "i", 9280, 1 } },	-- Yellow Punch Card
 	groups = {
 		i(9282),	-- Blue Punch Card
 		i(14639, {	-- Schematic: Minor Recombobulator (RECIPE!)
-			description = "If you are an Engineer, you will also get these plans by turning in the Yellow Punch Card.",
+			description = [[~L.IF_YOU_ARE_AN_ENGINEER_YOU_WILL_ALSO_DESCRIPTION]],
 		}),
 	},
 });
 local MATRIX_PUNCHOGRAPH_C = o(142476, {	-- Matrix Punchograph 3005-C
-	description = "This is located at the bottom of the platform in the Engineering Labs.",
+	description = [[~L.THIS_IS_LOCATED_AT_THE_BOTTOM_OF_THE_DESCRIPTION]],
 	cost = { { "i", 9282, 1 } },	-- Blue Punch Card
 	groups = {
 		i(9281),	-- Red Punch Card
 	},
 });
 local MATRIX_PUNCHOGRAPH_D = o(142696, {	-- Matrix Punchograph 3005-D
-	description = "This is located in the Workshop below Crowd Pummeler.",
+	description = [[~L.THIS_IS_LOCATED_IN_THE_WORKSHOP_BELOW_CROWD_DESCRIPTION]],
 	cost = { { "i", 9281, 1 } },	-- Red Punch Card
 	groups = {
 		i(9316),	-- Prismatic Punch Card
 		i(4413, {	-- Schematic: Discombobulator Ray (RECIPE!)
-			description = "If you are an Engineer and have a 'Security DELTA Access Card', you will also get these plans when you turn in your Red Punch Card.",
+			description = [[~L.IF_YOU_ARE_AN_ENGINEER_AND_HAVE_A_DESCRIPTION]],
 			provider = { "i", 9327 },	-- Security DELTA Data Access Card
 		}),
 	},
@@ -158,7 +158,7 @@ instanceroot(231, {	-- Gnomeregan
 				},
 			}),
 			i(9309, {	-- Robo-mechanical Guts
-				description = "These can drop from any mechanical unit in Gnomeregan.",
+				description = [[~L.THESE_CAN_DROP_FROM_ANY_MECHANICAL_UNIT_IN_DESCRIPTION]],
 				races = ALLIANCE_ONLY,
 			}),
 			i(9486, {	-- Supercharger Battle Axe
@@ -198,7 +198,7 @@ instanceroot(231, {	-- Gnomeregan
 				},
 			}),
 			i(9279, {	-- White Punch Card
-				description = "This can be looted from creatures outside of the instance.",
+				description = [[~L.THIS_CAN_BE_LOOTED_FROM_CREATURES_OUTSIDE_OF_DESCRIPTION]],
 				timeline = { REMOVED_5_0_4 },	-- guessed from WH comments
 			}),
 			i(140781, {	-- X-87 Battle Circuit
@@ -241,7 +241,7 @@ instanceroot(231, {	-- Gnomeregan
 				lvl = 25,
 			}),
 			q(2842, {	-- Chief Engineer Scooty
-				description = "Although this quest is available from level 20, if you take or complete it, it makes it impossible to obtain the 'Rig Wars' quest, which is available at level 25. However, if you take 'Rig Wars' first, you can have both quest without problems.",
+				description = [[~L.ALTHOUGH_THIS_QUEST_IS_AVAILABLE_FROM_LEVEL_IF_DESCRIPTION]],
 				qg = 3413,	-- Sovik <Engineering Supplies>
 				coord = { 75.6, 25.2, MAP.ORGRIMMAR },
 				maps = { MAP.STRANGLETHORN_VALE },
@@ -274,7 +274,7 @@ instanceroot(231, {	-- Gnomeregan
 							{ "i",   9278 },	-- Essential Artificial
 							{ "o", 142344 },	-- Artificial Extrapolator
 						},
-						description = "These are scattered throughout the instance. They are loud mechanical mailboxes.",
+						description = [[~L.THESE_ARE_SCATTERED_THROUGHOUT_THE_INSTANCE_THEY_ARE_DESCRIPTION]],
 					}),
 				},
 			}),
@@ -322,12 +322,12 @@ instanceroot(231, {	-- Gnomeregan
 				lvl = 20,
 				groups = {
 					i(9173, {	-- Goblin Transponder
-						description = "You do not need to keep this in your inventory. You can simply discard it after transporting. To get another one, simply speak to Scooty again and tell him that you lost the first one.",
+						description = [[~L.YOU_DO_NOT_NEED_TO_KEEP_THIS_IN_DESCRIPTION]],
 					}),
 				},
 			}),
 			q(2945, {	-- Grime-Encrusted Ring
-				description = "Take this to The Sparklematic 5200.",
+				description = [[~L.TAKE_THIS_TO_THE_SPARKLEMATIC_DESCRIPTION]],
 				qs = 9326,	-- Grime-Encrusted Ring (QS!)
 				lvl = 24,
 				groups = {
@@ -562,7 +562,7 @@ instanceroot(231, {	-- Gnomeregan
 		}),
 		n(REWARDS, {
 			container(9363, {	-- Sparklematic-Wrapped Box
-				description = "Kill hostile creatures for [Grime-Encrusted Object], clean them at the Sparklematic 5200 to receive this box.",
+				description = [[~L.KILL_HOSTILE_CREATURES_FOR_GRIME_ENCRUSTED_OBJECT_CLEAN_DESCRIPTION]],
 				groups = {
 					i(9280),	-- Yellow Punch Card
 					i(10299),	-- Gnomeregan Amulet
@@ -572,7 +572,7 @@ instanceroot(231, {	-- Gnomeregan
 		}),
 		MATRIX_PUNCHOGRAPH_A,
 		n(6231, {	-- Techbot
-			description = "Located outside the instance near the teleporter.",
+			description = [[~L.LOCATED_OUTSIDE_THE_INSTANCE_NEAR_THE_TELEPORTER_DESCRIPTION]],
 			groups = {
 				i(9277),	-- Techbot's Memory Core
 				i(9444),	-- Techbot CPU Shell
@@ -604,7 +604,7 @@ instanceroot(231, {	-- Gnomeregan
 			creatureID = 6235,
 			groups = {
 				i(6893, {	-- Workshop Key
-					description = "This key allows you to get into the back door of Gnomeregan.",
+					description = [[~L.THIS_KEY_ALLOWS_YOU_TO_GET_INTO_THE_DESCRIPTION]],
 				}),
 				i(9446),	-- Electrocutioner Leg
 				i(9448),	-- Spidertank Oilrag

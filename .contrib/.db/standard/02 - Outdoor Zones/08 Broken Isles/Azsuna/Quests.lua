@@ -2,6 +2,44 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local THIS_QUEST_IS_AVAILABLE_IF_YOU_CHOSE_TO_DESCRIPTION = createLocalizationString({
+	readable = "This quest is available if you chose to follow Altruis the Sufferer during the Demon Hu...",
+	constant = "THIS_QUEST_IS_AVAILABLE_IF_YOU_CHOSE_TO_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This quest is available if you chose to follow Altruis the Sufferer during the Demon Hunter introduction quests.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "如果你在恶魔猎手初始任务中选择追随受难者奥图里斯，则可以接取此任务。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_QUEST_IS_AVAILABLE_IF_YOU_CHOSE_TO_2F173_DESCRIPTION = createLocalizationString({
+	readable = "This quest is available if you chose to follow Kayn Sunfury during the Demon Hunter int...",
+	constant = "THIS_QUEST_IS_AVAILABLE_IF_YOU_CHOSE_TO_2F173_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This quest is available if you chose to follow Kayn Sunfury during the Demon Hunter introduction quests.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "如果你在恶魔猎手初始任务中选择追随凯恩·日怒，则可以接取此任务。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(BROKEN_ISLES, AZSUNA, {
 	n(QUESTS, {
 		q(38857, {	-- A Favor for Mr. Shackle
@@ -352,13 +390,13 @@ maproot(BROKEN_ISLES, AZSUNA, {
 			classes = exclude(DEMONHUNTER, ALL_CLASSES),
 		}),
 		q(40815, {	-- From Within (DH version, must choose Altruis)
-			description = "This quest is available if you chose to follow Altruis the Sufferer during the Demon Hunter introduction quests.",
+			description = THIS_QUEST_IS_AVAILABLE_IF_YOU_CHOSE_TO_DESCRIPTION,
 			sourceQuests = { 37660 },	-- The Scythe of Souls
 			provider = { "n", 101927 },	-- Altruis the Sufferer
 			classes = { DEMONHUNTER },
 		}),
 		q(44140, {	-- From Within (DH version, must choose Kayn)
-			description = "This quest is available if you chose to follow Kayn Sunfury during the Demon Hunter introduction quests.",
+			description = THIS_QUEST_IS_AVAILABLE_IF_YOU_CHOSE_TO_2F173_DESCRIPTION,
 			sourceQuests = { 37660 },	-- The Scythe of Souls
 			provider = { "n", 89362 },	-- Kayn Sunfury
 			coord = { 43.5, 43.4, AZSUNA },

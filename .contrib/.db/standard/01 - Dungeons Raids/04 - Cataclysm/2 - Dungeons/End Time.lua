@@ -3,6 +3,27 @@
 -----------------------------------------------------
 
 ------ Encounter Constants ------
+
+-- Descriptions used by this file.
+local CONSISTS_OF_THREE_BOSSES_THE_FIRST_BOSS_CAN_DESCRIPTION = createLocalizationString({
+	readable = "Consists of three bosses. The first boss can either be Echo of Baine in the Obsidian Dr...",
+	constant = "CONSISTS_OF_THREE_BOSSES_THE_FIRST_BOSS_CAN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Consists of three bosses. The first boss can either be Echo of Baine in the Obsidian Dragonshrine, or Echo of Sylvanas in the Ruby Dragonshrine. The second boss is either Echo of Jaina in the Azure Dragonshrine, or Echo of Tyrande in the Emerald Dragonshrine. Murozond is always the last boss.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "由三名首领组成。第一名首领可能是黑曜石巨龙圣地的贝恩的残影，也可能是红玉巨龙圣地的希尔瓦娜斯的残影。第二名首领可能是碧蓝巨龙圣地的吉安娜的残影，也可能是翡翠巨龙圣地的泰兰德的残影。姆诺兹多始终是最后一名首领。",
+		-- TODO: tw = "",
+	},
+});
+
 local TYRANDE = 283;
 local JAINA = 285;
 local MUROZOND = 289;
@@ -25,7 +46,7 @@ InstanceHelper.BossOnly, InstanceHelper.Difficulty
 
 root(ROOTS.Instances, expansion(EXPANSION.CATA, {
 	applyclassicphase(CATA_PHASE_HOUR_OF_TWILIGHT, inst(184, {	-- End Time
-		description = "Consists of three bosses. The first boss can either be Echo of Baine in the Obsidian Dragonshrine, or Echo of Sylvanas in the Ruby Dragonshrine. The second boss is either Echo of Jaina in the Azure Dragonshrine, or Echo of Tyrande in the Emerald Dragonshrine. Murozond is always the last boss.",
+		description = CONSISTS_OF_THREE_BOSSES_THE_FIRST_BOSS_CAN_DESCRIPTION,
 		mapID = 401,
 		coords = {
 			{ 57.7, 30.4, CAVERNS_OF_TIME },	-- dungeon entrance

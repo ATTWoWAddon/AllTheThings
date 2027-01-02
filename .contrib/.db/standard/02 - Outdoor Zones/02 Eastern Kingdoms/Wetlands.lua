@@ -2,6 +2,44 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local THIS_QUEST_GETS_MARKED_AS_COMPLETED_WHEN_YOU_B4AAE_DESCRIPTION = createLocalizationString({
+	readable = "This quest gets marked as completed when you complete the quest 'Return the Statuette'...",
+	constant = "THIS_QUEST_GETS_MARKED_AS_COMPLETED_WHEN_YOU_B4AAE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This quest gets marked as completed when you complete the quest 'Return the Statuette' (25805).",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "当你完成任务‘归还雕像’（25805）后，此任务会被标记为已完成。",
+		-- TODO: tw = "",
+	},
+});
+local TEACHES_YOU_HOW_TO_SUMMON_THE_PET_CRIMSON_DESCRIPTION = createLocalizationString({
+	readable = "Teaches you how to summon the pet Crimson Whelpling. The best spot to farm this pet is...",
+	constant = "TEACHES_YOU_HOW_TO_SUMMON_THE_PET_CRIMSON_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Teaches you how to summon the pet Crimson Whelpling.\n\nThe best spot to farm this pet is near the border with The Twilight Highlands. There is a \"battle\" going on between Ebon Slavehunters and Dragonmaw Whelpstealers. Around four of them meet at this point to wage war with each other. They spawn roughly every 15 seconds and engage again, so you don't even have to move. Having skinning helps so you can clear the big Ebon Slavehunter corpses, but it isn't needed.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "教你学会召唤宠物赤红雏龙。\n\n刷这只宠物最好的地点在与暮光高地接壤的边界附近。那里正有一场“战斗”在如火如荼地进行，参战双方是黑曜奴隶猎手和龙喉窃龙者。大约有四个会在这一带相遇并互相厮杀。他们大约每15秒刷新一次并再次交战，所以你甚至不用移动。会剥皮能方便你清理黑曜奴隶猎手的大型尸体，不过这并不是必需的。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(EASTERN_KINGDOMS, WETLANDS, {
 	lore =
 	-- #if AFTER CATA
@@ -913,7 +951,7 @@ maproot(EASTERN_KINGDOMS, WETLANDS, {
 			}),
 			q(286, {	-- Return the Statuette
 				-- #if AFTER 4.0.3
-				description = "This quest gets marked as completed when you complete the quest 'Return the Statuette' (25805).",
+				description = THIS_QUEST_GETS_MARKED_AS_COMPLETED_WHEN_YOU_B4AAE_DESCRIPTION,
 				-- #endif
 				sourceQuest = 285,	-- Search More Hovels
 				provider = { "o", 259 },	-- Half-buried Barrel
@@ -1447,7 +1485,7 @@ maproot(EASTERN_KINGDOMS, WETLANDS, {
 			}),
 			q(299, {	-- Uncovering the Past
 				-- #if BEFORE 4.0.3
-				description = "The quest items spawn randomly in the dig site below.",
+				description = [[~L.THE_QUEST_ITEMS_SPAWN_RANDOMLY_IN_THE_DIG_DESCRIPTION]],
 				-- #endif
 				qg = 1077,	-- Prospector Whelgar
 				coord = { 38.8, 52.2, WETLANDS },
@@ -2376,7 +2414,7 @@ maproot(EASTERN_KINGDOMS, WETLANDS, {
 			}),
 			i(8499, {	-- Tiny Crimson Whelpling (item) / Crimson Whelpling (PET!)
 				-- #if AFTER CATA
-				description = "Teaches you how to summon the pet Crimson Whelpling.\n\nThe best spot to farm this pet is near the border with The Twilight Highlands. There is a \"battle\" going on between Ebon Slavehunters and Dragonmaw Whelpstealers. Around four of them meet at this point to wage war with each other. They spawn roughly every 15 seconds and engage again, so you don't even have to move. Having skinning helps so you can clear the big Ebon Slavehunter corpses, but it isn't needed.",
+				description = TEACHES_YOU_HOW_TO_SUMMON_THE_PET_CRIMSON_DESCRIPTION,
 				coord = { 67.3, 47.2, WETLANDS },
 				-- #endif
 				crs = {

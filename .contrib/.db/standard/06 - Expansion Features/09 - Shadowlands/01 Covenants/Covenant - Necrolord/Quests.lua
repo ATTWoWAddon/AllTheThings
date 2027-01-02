@@ -109,7 +109,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 						coord = { 71.0, 27.4, MALDRAXXUS },
 					}),
 					i(183394, {	-- Discarded Grimoire (CI!)
-						description = "This may drop for any character on your account once the toy 'Acolyte's Guise' has been learned by a Necrolord character.",
+						description = [[~L.THIS_MAY_DROP_FOR_ANY_CHARACTER_ON_YOUR_DESCRIPTION]],
 					}),
 				},
 			}),
@@ -165,7 +165,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 				}),
 			}),
 			q(58504, {	-- Accusatory Missive
-				description = "Requires Renown 17.",
+				description = [[~L.REQUIRES_RENOWN_6F503_DESCRIPTION]],
 				sourceQuests = { 62161 },	-- Blood from a Bone
 				provider = { "n", 161907 },	-- Baroness Draka
 				coord = { 49.8, 50.6, SEAT_OF_THE_PRIMUS },
@@ -352,7 +352,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 				},
 			}),
 			q(58833, {	-- Calling in All Favors
-				description = "Requires Renown 20.",
+				description = [[~L.REQUIRES_RENOWN_14D0A_DESCRIPTION]],
 				sourceQuests = { 62391 },	-- Mobilize Maldraxxus
 				provider = { "n", 161907 },	-- Baroness Draka
 				coord = { 49.6, 50.6, SEAT_OF_THE_PRIMUS },
@@ -378,7 +378,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 						provider = { "n", 174031 },	-- Sorcerer Vutral
 					}),
 					i(183397, {	-- Sorcerer's Blade (CI!)
-						description = "This may drop for any character on your account once the toy 'Acolyte's Guise' has been learned by a Necrolord character.",
+						description = [[~L.THIS_MAY_DROP_FOR_ANY_CHARACTER_ON_YOUR_DESCRIPTION]],
 					}),
 				},
 			}),
@@ -580,7 +580,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 				},
 			}),
 			q(59555, {	-- Enemy at the Door
-				description = "Requires Renown 5.",
+				description = [[~L.REQUIRES_RENOWN_015B8_DESCRIPTION]],
 				sourceQuests = { 62448 },	-- Securing the House
 				provider = { "n", 161907 },	-- Baroness Draka
 				coord = { 49.6, 50.7, SEAT_OF_THE_PRIMUS },
@@ -643,7 +643,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 				coord = { 49.7, 50.6, SEAT_OF_THE_PRIMUS },
 			}),
 			q(62169, {	-- Eyes to the Sky
-				description = "Requires Renown 8.",
+				description = [[~L.REQUIRES_RENOWN_EB775_DESCRIPTION]],
 				sourceQuests = { 57648, },	-- The Impossible Plan
 				provider = { "n", 161907 },	-- Baroness Draka
 				coord = { 49.6, 50.4, SEAT_OF_THE_PRIMUS },
@@ -791,7 +791,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 						coord = { 68.2, 29.8, MALDRAXXUS },
 					}),
 					i(183399, {	-- Ritualist's Mantle (CI!)
-						description = "This may drop for any character on your account once the toy 'Acolyte's Guise' has been learned by a Necrolord character.",
+						description = [[~L.THIS_MAY_DROP_FOR_ANY_CHARACTER_ON_YOUR_DESCRIPTION]],
 					}),
 				},
 			}),
@@ -811,24 +811,24 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 				coord = { 44.3, 28.3, 1652 },	-- Vault of Souls
 			}),
 			q(63343, {	-- Necrolord Tactician
-				description = "Requires Renown 22.",
+				description = [[~L.REQUIRES_RENOWN_8731B_DESCRIPTION]],
 				provider = { "n", 175998 },	-- Elspeth Larink
 				coord = { 46.5, 40.2, SEAT_OF_THE_PRIMUS },
 				timeline = { ADDED_9_0_2_LAUNCH, REMOVED_9_1_0 },
 			}),
 			q(64084, {	-- Necrolord Tactician
-				description = "Requires Renown 59.",
+				description = [[~L.REQUIRES_RENOWN_76604_DESCRIPTION]],
 				provider = { "n", 175998 },	-- Elspeth Larink
 				coord = { 46.5, 40.2, SEAT_OF_THE_PRIMUS },
 			}),
 			q(63342, {	-- Necrolord Veteran
-				description = "Requires Renown 7.",
+				description = [[~L.REQUIRES_RENOWN_286FB_DESCRIPTION]],
 				provider = { "n", 175998 },	-- Elspeth Larink
 				coord = { 46.5, 40.2, SEAT_OF_THE_PRIMUS },
 				timeline = { ADDED_9_0_2_LAUNCH, REMOVED_9_1_0 },
 			}),
 			q(64324, {	-- Necrolord Veteran #2
-				description = "Requires Renown 43.",
+				description = [[~L.REQUIRES_RENOWN_B1AD9_DESCRIPTION]],
 				provider = { "n", 175998 },	-- Elspeth Larink
 				coord = { 46.5, 40.2, SEAT_OF_THE_PRIMUS },
 			}),
@@ -1085,7 +1085,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 						},
 					}),
 					i(183401, {	-- Amethystine Dye (CI!)
-						description = "This may drop for any character on your account once the toy 'Acolyte's Guise' has been learned by a Necrolord character.",
+						description = [[~L.THIS_MAY_DROP_FOR_ANY_CHARACTER_ON_YOUR_DESCRIPTION]],
 					}),
 				},
 			}),
@@ -1335,7 +1335,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 				coord = { 27.3, 23.8, MALDRAXXUS },
 			}),
 			q(59625, {	-- The Only Cure
-				description = "Requires Renown 11.",
+				description = [[~L.REQUIRES_RENOWN_ABAE6_DESCRIPTION]],
 				sourceQuests = { 58820 },	-- Bindings of Fleshcrafting
 				provider = { "n", 161988 },	-- Alexandros Mograine
 				coord = { 49.0, 51.6, SEAT_OF_THE_PRIMUS },
@@ -1409,7 +1409,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 				},
 			}),
 			q(61739, {	-- The Wayward Baron
-				description = "Requires Renown 20.",
+				description = [[~L.REQUIRES_RENOWN_14D0A_DESCRIPTION]],
 				sourceQuests = { 62388 },	-- House of Rituals
 				provider = { "n", 173172 },	-- Balmedar
 				coord = { 49.7, 49.8, SEAT_OF_THE_PRIMUS },
@@ -1506,7 +1506,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 				},
 			}),
 			q(62864, {	-- Return Lost Souls (10 soul version)
-				description = "Requires Renown 15.",
+				description = [[~L.REQUIRES_RENOWN_FF115_DESCRIPTION]],
 				-- sourceQuests = {  },	-- TODO
 				provider = { "n", 167748 },	-- Osbourne Black <Soul Warden>
 				coord = { 46.5, 42.2, SEAT_OF_THE_PRIMUS },
@@ -1528,7 +1528,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 				},
 			}),
 			q(62865, {	-- Return Lost Souls (15 soul version)
-				description = "Requires Renown 24.",
+				description = [[~L.REQUIRES_RENOWN_74695_DESCRIPTION]],
 				-- sourceQuests = {  },	-- TODO
 				provider = { "n", 167748 },	-- Osbourne Black <Soul Warden>
 				coord = { 46.5, 42.2, SEAT_OF_THE_PRIMUS },
@@ -1550,7 +1550,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 				},
 			}),
 			q(62866, {	-- Return Lost Souls (20 soul version)
-				description = "Requires Renown 32.",
+				description = [[~L.REQUIRES_RENOWN_A7C4B_DESCRIPTION]],
 				sourceQuests = { 62846 },	-- Sanctum Improvements
 				provider = { "n", 167748 },	-- Osbourne Black <Soul Warden>
 				coord = { 46.5, 42.2, SEAT_OF_THE_PRIMUS },

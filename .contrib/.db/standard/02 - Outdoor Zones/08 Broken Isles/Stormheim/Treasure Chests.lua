@@ -2,6 +2,26 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local THESE_REPEATABLE_CHESTS_SPAWN_ALL_OVER_THE_MAP_69F19_DESCRIPTION = createLocalizationString({
+	readable = "These repeatable chests spawn all over the map in Stormheim.",
+	constant = "THESE_REPEATABLE_CHESTS_SPAWN_ALL_OVER_THE_MAP_69F19_DESCRIPTION",
+	export = true,
+	text = {
+		en = "These repeatable chests spawn all over the map in Stormheim.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "这些可重复开启的宝箱会刷新在风暴峡湾地图各处。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(BROKEN_ISLES, STORMHEIM, {
 	n(TREASURES, {
 		o(241717, {	-- Glimmering Treasure Chest
@@ -185,7 +205,7 @@ maproot(BROKEN_ISLES, STORMHEIM, {
 		o(241153, {	-- Small Treasure Chest
 			questID = 38483,
 			coord = { 50.3, 41.0, STORMHEIM },
-			description = "Inside the cave.",
+			description = [[~L.INSIDE_THE_CAVE_DESCRIPTION]],
 		}),
 		o(269079, {	-- Small Treasure Chest
 			coord = { 59.9, 70.8, STORMHEIM },
@@ -272,7 +292,7 @@ maproot(BROKEN_ISLES, STORMHEIM, {
 			coord = { 78.4, 71.4, STORMHEIM },
 		}),
 		o(255963, {	-- Vrykul Ancestral Chest
-			description = "These repeatable chests spawn all over the map in Stormheim."
+			description = THESE_REPEATABLE_CHESTS_SPAWN_ALL_OVER_THE_MAP_69F19_DESCRIPTION
 		}),
 	}),
 });

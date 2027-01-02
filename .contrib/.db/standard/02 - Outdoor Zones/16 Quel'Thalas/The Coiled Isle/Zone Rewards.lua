@@ -2,11 +2,31 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local CAN_BE_FOUND_IN_WATERS_AND_AROUND_COASTAL_DESCRIPTION = createLocalizationString({
+	readable = "Can be found in waters, and around coastal areas of The Coiled Isle.",
+	constant = "CAN_BE_FOUND_IN_WATERS_AND_AROUND_COASTAL_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Can be found in waters, and around coastal areas of The Coiled Isle.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "可在盘卷蛇岛的水域及沿海区域找到。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.THE_COILED_ISLE, {
 	n(ZONE_REWARDS, {
 		filter(REAGENTS, {
 			o(656135, {	-- Slumbering Starfish
-				description = "Can be found in waters, and around coastal areas of The Coiled Isle.",
+				description = CAN_BE_FOUND_IN_WATERS_AND_AROUND_COASTAL_DESCRIPTION,
 				groups = {
 					i(274596),	-- Beached Asteroid
 					i(274597),	-- Bulbous Benthos

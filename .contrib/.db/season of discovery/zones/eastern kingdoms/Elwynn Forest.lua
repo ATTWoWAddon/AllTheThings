@@ -2,6 +2,44 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local KNEEL_KNEEL_INSIDE_NORTHSHIRE_ABBEY_TO_GAIN_A_DESCRIPTION = createLocalizationString({
+	readable = "Kneel (/kneel) inside Northshire Abbey to gain a Meditation buff, then use the Rune to...",
+	constant = "KNEEL_KNEEL_INSIDE_NORTHSHIRE_ABBEY_TO_GAIN_A_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Kneel (/kneel) inside Northshire Abbey to gain a Meditation buff, then use the Rune to complete the quest.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在北郡修道院内跪下（/kneel）以获得冥想增益效果，然后使用符文完成任务。",
+		-- TODO: tw = "",
+	},
+});
+local BRING_THE_UNIDENTIFIED_ARTIFACT_BACK_TO_THE_WARLOCK_DESCRIPTION = createLocalizationString({
+	readable = "Bring the Unidentified Artifact back to the warlock trainer in the zone to receive the...",
+	constant = "BRING_THE_UNIDENTIFIED_ARTIFACT_BACK_TO_THE_WARLOCK_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Bring the Unidentified Artifact back to the warlock trainer in the zone to receive the Powerless Artifact and then come back to acquire this item.\n\nBring it to Gakin in Stormwind City to receive the rune.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "将未鉴定神器带回该区域的术士训练师处，换取无力神器，然后再回来获取此物品。\n\n把它带给暴风城的加金，即可获得符文。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(EASTERN_KINGDOMS, ELWYNN_FOREST, {
 	lore = "Elwynn Forest is the starting zone for Human characters. It is a lush valley with farmers and loggers, with Stormwind City at its center. The mines are infested by kobolds and the farmlands have been taken over by the Defias.",
 	icon = 236761,
@@ -166,7 +204,7 @@ maproot(EASTERN_KINGDOMS, ELWYNN_FOREST, {
 							objective(1, {	-- 0/1 Learn Spell: Engrave Gloves - Penance
 								provider = { "i", 205951 },	-- Memory of a Troubled Acolyte
 								coord = { 48.2, 30.2, ELWYNN_FOREST },
-								description = "Kneel (/kneel) inside Northshire Abbey to gain a Meditation buff, then use the Rune to complete the quest.",
+								description = KNEEL_KNEEL_INSIDE_NORTHSHIRE_ABBEY_TO_GAIN_A_DESCRIPTION,
 								cr = 80,	-- Kobold Laborer
 							}),
 							recipe(402862),	-- Engrave Gloves - Penance
@@ -734,7 +772,7 @@ maproot(EASTERN_KINGDOMS, ELWYNN_FOREST, {
 						},
 					}),
 					i(1191, {	-- Bag of Marbles
-						description = "One of the single best PvE defensive cooldowns. Choose your targets wisely... Save for Patchwerk!",
+						description = [[~L.ONE_OF_THE_SINGLE_BEST_PVE_DEFENSIVE_COOLDOWNS_DESCRIPTION]],
 					}),
 				},
 			}),
@@ -808,7 +846,7 @@ maproot(EASTERN_KINGDOMS, ELWYNN_FOREST, {
 				lvl = 5,
 			}),
 			q(7678, {	-- Palomino Exchange
-				description = "If you are one of the poor unfortunate souls that turned in your unique mount for one of the generic mounts, I'm so sorry.",
+				description = [[~L.IF_YOU_ARE_ONE_OF_THE_POOR_UNFORTUNATE_EFC69_DESCRIPTION]],
 				qg = 384,	-- Katie Hunter
 				coord = { 84.0, 65.4, ELWYNN_FOREST },
 				timeline = { REMOVED_1_4_0 },
@@ -1048,7 +1086,7 @@ maproot(EASTERN_KINGDOMS, ELWYNN_FOREST, {
 				lvl = 6,
 			}),
 			q(7677, {	-- White Stallion Exchange
-				description = "If you are one of the poor unfortunate souls that turned in your unique mount for one of the generic mounts, I'm so sorry.",
+				description = [[~L.IF_YOU_ARE_ONE_OF_THE_POOR_UNFORTUNATE_EFC69_DESCRIPTION]],
 				qg = 384,	-- Katie Hunter
 				coord = { 84.0, 65.4, ELWYNN_FOREST },
 				timeline = { REMOVED_1_4_0 },
@@ -1084,7 +1122,7 @@ maproot(EASTERN_KINGDOMS, ELWYNN_FOREST, {
 						},
 					}),
 					i(205183, {	-- Fel-Powered Artifact
-						description = "Bring the Unidentified Artifact back to the warlock trainer in the zone to receive the Powerless Artifact and then come back to acquire this item.\n\nBring it to Gakin in Stormwind City to receive the rune.",
+						description = BRING_THE_UNIDENTIFIED_ARTIFACT_BACK_TO_THE_WARLOCK_DESCRIPTION,
 						cost = { { "i", 205182, 1 } },	-- Powerless Artifact
 						classes = { WARLOCK },
 					}),
@@ -1280,7 +1318,7 @@ maproot(EASTERN_KINGDOMS, ELWYNN_FOREST, {
 				},
 			}),
 			n(844, {	-- Antonio Perelli <Traveling Salesman>
-				description = "This vendor travels in a big circuit from Elwynn Forest (stopping in Goldshire) to Westfall (stopping in Sentinel Hill) to Duskwood (stopping in Darkshire) to Redridge Mountains (stopping in Lakeshire) and then back to Elwynn Forest. If you cannot find him in this zone, check one of the other three.",
+				description = [[~L.THIS_VENDOR_TRAVELS_IN_A_BIG_CIRCUIT_FROM_DESCRIPTION]],
 				coords = {
 					{ 19.6, 60.6, DUSKWOOD },
 					{ 50.8, 66.6, DUSKWOOD },
@@ -1522,7 +1560,7 @@ maproot(EASTERN_KINGDOMS, ELWYNN_FOREST, {
 				},
 			})),
 			applyclassicphase(SOD_PHASE_ONE, i(205945, {	-- Memory of an Imprisoned Savior
-				description = "This can drop from any of the Rare Creatures in the zone.",
+				description = [[~L.THIS_CAN_DROP_FROM_ANY_OF_THE_RARE_DESCRIPTION]],
 				coords = {
 					{ 41.6, 79.2, ELWYNN_FOREST },
 					{ 63.6, 55.4, ELWYNN_FOREST },

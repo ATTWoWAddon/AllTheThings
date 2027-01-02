@@ -2,6 +2,98 @@
 --      E X P A N S I O N   F E A T U R E S    M O D U L E       --
 -------------------------------------------------------------------
 
+-- Descriptions used by this file.
+local EVEN_THOUGH_MIGUEL_CAN_BE_FOUND_IN_NUMEROUS_DESCRIPTION = createLocalizationString({
+	readable = "Even though Miguel can be found in numerous places around the Dragon Isles, this quest...",
+	constant = "EVEN_THOUGH_MIGUEL_CAN_BE_FOUND_IN_NUMEROUS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Even though Miguel can be found in numerous places around the Dragon Isles, this quest is only offered in Valdrakken once the Dragon Shard of Knowledge chain has been completed.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "尽管米格尔可以在巨龙群岛的许多地方找到，但只有当“巨龙知识碎片”任务链完成后，此任务才会在瓦德拉肯提供。",
+		-- TODO: tw = "",
+	},
+});
+local IN_ORDER_TO_CAPTURE_A_SOUL_WITH_EMPTY_DESCRIPTION = createLocalizationString({
+	readable = "In order to capture a soul with Empty Soul Cage, the elite air elemental must die while...",
+	constant = "IN_ORDER_TO_CAPTURE_A_SOUL_WITH_EMPTY_DESCRIPTION",
+	export = true,
+	text = {
+		en = "In order to capture a soul with Empty Soul Cage, the elite air elemental must die while having the Zapthrottle Soul Inhaler debuff.\n\nOnce you receive the soul, do not open the item until the Encaged turns into Docile, which will happen once the 15-minute timer expires.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "要使用空荡荡的灵魂牢笼捕获精魂，必须让精英空气元素在带有气阀灵魂吸入器减益效果时死亡。\n\n获得精魂后，在“囚禁”状态变为“温顺”之前不要打开该物品；这一变化会在15分钟计时结束后发生。",
+		-- TODO: tw = "",
+	},
+});
+local IN_ORDER_TO_CAPTURE_A_SOUL_WITH_EMPTY_C2157_DESCRIPTION = createLocalizationString({
+	readable = "In order to capture a soul with Empty Soul Cage, the elite earth elemental must die whi...",
+	constant = "IN_ORDER_TO_CAPTURE_A_SOUL_WITH_EMPTY_C2157_DESCRIPTION",
+	export = true,
+	text = {
+		en = "In order to capture a soul with Empty Soul Cage, the elite earth elemental must die while having the Zapthrottle Soul Inhaler debuff.\n\nOnce you receive the soul, do not open the item until the Encaged turns into Docile, which will happen once the 15-minute timer expires.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "要使用空荡荡的灵魂牢笼捕获精魂，必须让精英土元素在带有气阀灵魂吸入器减益效果时死亡。\n\n获得精魂后，在“囚禁”状态变为“温顺”之前不要打开该物品；这一变化会在15分钟计时结束后发生。",
+		-- TODO: tw = "",
+	},
+});
+local IN_ORDER_TO_CAPTURE_A_SOUL_WITH_EMPTY_8BCDD_DESCRIPTION = createLocalizationString({
+	readable = "In order to capture a soul with Empty Soul Cage, the elite fire elemental must die whil...",
+	constant = "IN_ORDER_TO_CAPTURE_A_SOUL_WITH_EMPTY_8BCDD_DESCRIPTION",
+	export = true,
+	text = {
+		en = "In order to capture a soul with Empty Soul Cage, the elite fire elemental must die while having the Zapthrottle Soul Inhaler debuff.\n\nOnce you receive the soul, do not open the item until the Encaged turns into Docile, which will happen once the 15-minute timer expires.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "要使用空荡荡的灵魂牢笼捕获精魂，必须让精英火元素在带有气阀灵魂吸入器减益效果时死亡。\n\n获得精魂后，在“囚禁”状态变为“温顺”之前不要打开该物品；这一变化会在15分钟计时结束后发生。",
+		-- TODO: tw = "",
+	},
+});
+local IN_ORDER_TO_CAPTURE_A_SOUL_WITH_EMPTY_28724_DESCRIPTION = createLocalizationString({
+	readable = "In order to capture a soul with Empty Soul Cage, the elite frost elemental must die whi...",
+	constant = "IN_ORDER_TO_CAPTURE_A_SOUL_WITH_EMPTY_28724_DESCRIPTION",
+	export = true,
+	text = {
+		en = "In order to capture a soul with Empty Soul Cage, the elite frost elemental must die while having the Zapthrottle Soul Inhaler debuff.\n\nOnce you receive the soul, do not open the item until the Encaged turns into Docile, which will happen once the 15-minute timer expires.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "要使用空荡荡的灵魂牢笼捕获精魂，必须让精英冰霜元素在带有气阀灵魂吸入器减益效果时死亡。\n\n获得精魂后，在“囚禁”状态变为“温顺”之前不要打开该物品；这一变化会在15分钟计时结束后发生。",
+		-- TODO: tw = "",
+	},
+});
+
 root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 	n(PROFESSIONS, {
 		n(ACHIEVEMENTS, {
@@ -150,7 +242,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 				},
 			}),
 			q(70126, {	-- A Finishing Touch
-				description = "Even though Miguel can be found in numerous places around the Dragon Isles, this quest is only offered in Valdrakken once the Dragon Shard of Knowledge chain has been completed.",
+				description = EVEN_THOUGH_MIGUEL_CAN_BE_FOUND_IN_NUMEROUS_DESCRIPTION,
 				sourceQuests = {
 					69979,	-- A Worthy Hunt
 					67298,	-- The Wonders of the World
@@ -524,7 +616,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 		}),
 		n(SPECIAL, {
 			i(200932, {	-- Encaged Airy Soul
-				description = "In order to capture a soul with Empty Soul Cage, the elite air elemental must die while having the Zapthrottle Soul Inhaler debuff.\n\nOnce you receive the soul, do not open the item until the Encaged turns into Docile, which will happen once the 15-minute timer expires.",
+				description = IN_ORDER_TO_CAPTURE_A_SOUL_WITH_EMPTY_DESCRIPTION,
 				provider = { "i", 199414 },	-- Zapthrottle Soul Inhaler
 				cost = { { "i", 200938, 1 } },	-- 1x Empty Soul Cage
 				coord = { 58.2, 66.6, THE_AZURE_SPAN },
@@ -536,7 +628,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 				},
 			}),
 			i(200936, {	-- Encaged Earthen Soul
-				description = "In order to capture a soul with Empty Soul Cage, the elite earth elemental must die while having the Zapthrottle Soul Inhaler debuff.\n\nOnce you receive the soul, do not open the item until the Encaged turns into Docile, which will happen once the 15-minute timer expires.",
+				description = IN_ORDER_TO_CAPTURE_A_SOUL_WITH_EMPTY_C2157_DESCRIPTION,
 				provider = { "i", 199414 },	-- Zapthrottle Soul Inhaler
 				cost = { { "i", 200938, 1 } },	-- 1x Empty Soul Cage
 				coords = {
@@ -552,7 +644,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 				},
 			}),
 			i(200931, {	-- Encaged Fiery Soul
-				description = "In order to capture a soul with Empty Soul Cage, the elite fire elemental must die while having the Zapthrottle Soul Inhaler debuff.\n\nOnce you receive the soul, do not open the item until the Encaged turns into Docile, which will happen once the 15-minute timer expires.",
+				description = IN_ORDER_TO_CAPTURE_A_SOUL_WITH_EMPTY_8BCDD_DESCRIPTION,
 				provider = { "i", 199414 },	-- Zapthrottle Soul Inhaler
 				cost = { { "i", 200938, 1 } },	-- 1x Empty Soul Cage
 				coord = { 78.4, 38.8, THE_AZURE_SPAN },
@@ -564,7 +656,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 				},
 			}),
 			i(200934, {	-- Encaged Frosty Soul
-				description = "In order to capture a soul with Empty Soul Cage, the elite frost elemental must die while having the Zapthrottle Soul Inhaler debuff.\n\nOnce you receive the soul, do not open the item until the Encaged turns into Docile, which will happen once the 15-minute timer expires.",
+				description = IN_ORDER_TO_CAPTURE_A_SOUL_WITH_EMPTY_28724_DESCRIPTION,
 				provider = { "i", 199414 },	-- Zapthrottle Soul Inhaler
 				cost = { { "i", 200938, 1 } },	-- 1x Empty Soul Cage
 				coord = { 58.2, 66.6, THE_AZURE_SPAN },

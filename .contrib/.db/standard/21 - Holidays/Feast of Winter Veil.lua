@@ -2,6 +2,764 @@
 --     H O L I D A Y S  M O D U L E       --
 --------------------------------------------
 
+-- Descriptions used by this file.
+local IF_THERAMORE_IS_PHASED_TALK_TO_ZIDORMI_TO_DESCRIPTION = createLocalizationString({
+	readable = "If Theramore is phased, talk to Zidormi to the west of the city.",
+	constant = "IF_THERAMORE_IS_PHASED_TALK_TO_ZIDORMI_TO_DESCRIPTION",
+	export = true,
+	text = {
+		en = "If Theramore is phased, talk to Zidormi to the west of the city.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "如果塞拉摩处于相位状态，请与城市西边的希多尔米交谈。",
+		-- TODO: tw = "",
+	},
+});
+local LOCATED_ON_THE_HORDE_GUNSHIP_IN_THE_AIR_DESCRIPTION = createLocalizationString({
+	readable = "Located on the horde gunship in the air.",
+	constant = "LOCATED_ON_THE_HORDE_GUNSHIP_IN_THE_AIR_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Located on the horde gunship in the air.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "位于空中的部落炮艇上。",
+		-- TODO: tw = "",
+	},
+});
+local IF_YOU_HAVE_OBTAINED_BOTH_ITEMS_BUT_YOU_DESCRIPTION = createLocalizationString({
+	readable = "If you have obtained both items but you didn't earn the achievement, try throwing both...",
+	constant = "IF_YOU_HAVE_OBTAINED_BOTH_ITEMS_BUT_YOU_DESCRIPTION",
+	export = true,
+	text = {
+		en = "If you have obtained both items but you didn't earn the achievement, try throwing both balls to a friend.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "如果你已经获得了这两件物品，却没有获得成就，试着把两个球都扔给一位朋友。",
+		-- TODO: tw = "",
+	},
+});
+local IF_YOU_HAVE_OBTAINED_BOTH_ITEMS_BUT_YOU_5AC5A_DESCRIPTION = createLocalizationString({
+	readable = "If you have obtained both items but you didn't earn the achievement, try throwing both...",
+	constant = "IF_YOU_HAVE_OBTAINED_BOTH_ITEMS_BUT_YOU_5AC5A_DESCRIPTION",
+	export = true,
+	text = {
+		en = "If you have obtained both items but you didn't earn the achievement, try throwing both balls to a friend.\n\nIf you learned the toys on 2 different characters, the achievement can't be completed",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "如果你已经获得了这两件物品，却没有获得成就，试着把两个球都扔给一位朋友。\n\n如果你是在2个不同的角色上学会这些玩具的，则该成就无法完成。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_PET_SPAWNS_INSIDE_THE_GLOBE_LOCATED_IN_DESCRIPTION = createLocalizationString({
+	readable = "This pet spawns inside the globe located in Orgrimmar or Ironforge, and since 2019 its...",
+	constant = "THIS_PET_SPAWNS_INSIDE_THE_GLOBE_LOCATED_IN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This pet spawns inside the globe located in Orgrimmar or Ironforge, and since 2019 its spawn rate has been greatly increased. Only one yeti is up at a time. When it spawns it will be a Level 1-3 Yeti by itself so be prepared. If you have a hard time competing with others for the pet you can make a macro that does the following:\n\n|cFFFFFFFF/tar globe yeti|r\n\n Spam this macro along with an |cFFFFFFFFInteract With Target|r key bind.\n\nYou can also try doing it while in War Mode since there are usually less people.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "这只宠物会生成在奥格瑞玛或铁炉堡的雪景球内，自2019年起，其刷新率已大幅提高。同一时间只会出现一只雪人。它刷新时将是1-3级的雪人，且是单独出现，所以请做好准备。如果你很难与他人竞争这只宠物，可以制作一个执行以下内容的宏：\n\n|cFFFFFFFF/tar 迷你雪人|r\n\n 请反复使用此宏，并配合|cFFFFFFFF与目标互动|r快捷键。\n\n你也可以尝试在战争模式下进行，因为那里通常人更少。",
+		-- TODO: tw = "",
+	},
+});
+local THESE_RECIPES_ARE_MAILED_TO_CHARACTERS_WITH_THE_3FE8F_DESCRIPTION = createLocalizationString({
+	readable = "These recipes are mailed to characters with the corresponding profession(s) at the star...",
+	constant = "THESE_RECIPES_ARE_MAILED_TO_CHARACTERS_WITH_THE_3FE8F_DESCRIPTION",
+	export = true,
+	text = {
+		en = "These recipes are mailed to characters with the corresponding profession(s) at the start of the event. They can also be purchased from several seasonal vendors.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "这些配方会在活动开始时邮寄给拥有对应专业的角色。它们也可以从几位节日商人处购买。",
+		-- TODO: tw = "",
+	},
+});
+local HORDE_TAILORS_RECEIVE_THIS_PATTERN_IN_THE_MAIL_DESCRIPTION = createLocalizationString({
+	readable = "Horde Tailors receive this pattern in the mail, but Alliance Tailors can learn it from...",
+	constant = "HORDE_TAILORS_RECEIVE_THIS_PATTERN_IN_THE_MAIL_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Horde Tailors receive this pattern in the mail, but Alliance Tailors can learn it from the Neutral holiday vendor in Shattrath.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "部落裁缝会通过邮件收到这张图样，但联盟裁缝可以从沙塔斯的中立节日商人那里学会它。",
+		-- TODO: tw = "",
+	},
+});
+local HORDE_TAILORS_RECEIVE_THIS_PATTERN_IN_THE_MAIL_C27E2_DESCRIPTION = createLocalizationString({
+	readable = "Horde Tailors receive this pattern in the mail, but Alliance Tailors that are adventuro...",
+	constant = "HORDE_TAILORS_RECEIVE_THIS_PATTERN_IN_THE_MAIL_C27E2_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Horde Tailors receive this pattern in the mail, but Alliance Tailors that are adventurous can learn it from the Neutral holiday vendor in Orgrimmar.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "部落裁缝会通过邮件收到这张图样，但勇于冒险的联盟裁缝可以从奥格瑞玛的中立节日商人那里学会它。",
+		-- TODO: tw = "",
+	},
+});
+local ALLIANCE_TAILORS_RECEIVE_THIS_PATTERN_IN_THE_MAIL_DESCRIPTION = createLocalizationString({
+	readable = "Alliance Tailors receive this pattern in the mail, but Horde Tailors can learn it from...",
+	constant = "ALLIANCE_TAILORS_RECEIVE_THIS_PATTERN_IN_THE_MAIL_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Alliance Tailors receive this pattern in the mail, but Horde Tailors can learn it from the Neutral holiday vendor in Shattrath.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "联盟裁缝会通过邮件收到这张图样，但部落裁缝可以从沙塔斯的中立节日商人那里学会它。",
+		-- TODO: tw = "",
+	},
+});
+local ALLIANCE_TAILORS_RECEIVE_THIS_PATTERN_IN_THE_MAIL_52369_DESCRIPTION = createLocalizationString({
+	readable = "Alliance Tailors receive this pattern in the mail, but Horde Tailors that are adventuro...",
+	constant = "ALLIANCE_TAILORS_RECEIVE_THIS_PATTERN_IN_THE_MAIL_52369_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Alliance Tailors receive this pattern in the mail, but Horde Tailors that are adventurous can learn it from the Neutral holiday vendor in Stormwind.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "联盟裁缝会通过邮件收到这张图样，但勇于冒险的部落裁缝可以从暴风城的中立节日商人那里学会它。",
+		-- TODO: tw = "",
+	},
+});
+local GIFT_FROM_DESCRIPTION = createLocalizationString({
+	readable = "Gift from 2015.",
+	constant = "GIFT_FROM_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Gift from 2015.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "2015年的礼物。",
+		-- TODO: tw = "",
+	},
+});
+local GIFT_FROM_D0BB7_DESCRIPTION = createLocalizationString({
+	readable = "Gift from 2016.",
+	constant = "GIFT_FROM_D0BB7_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Gift from 2016.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "2016年的礼物。",
+		-- TODO: tw = "",
+	},
+});
+local GIFT_FROM_YOU_WILL_RECEIVE_ONLY_ONE_FACTIONS_DESCRIPTION = createLocalizationString({
+	readable = "Gift from 2017. You will receive only one faction's Hearthstation. In order to obtain t...",
+	constant = "GIFT_FROM_YOU_WILL_RECEIVE_ONLY_ONE_FACTIONS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Gift from 2017. You will receive only one faction's Hearthstation. In order to obtain the opposite faction's, you will need to have a character on that side open this gift.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "2017年的礼物。你只会获得一个阵营的炉石站。若要获得对立阵营的炉石站，你需要让对应阵营的角色打开这份礼物。",
+		-- TODO: tw = "",
+	},
+});
+local GIFT_FROM_02110_DESCRIPTION = createLocalizationString({
+	readable = "Gift from 2018.",
+	constant = "GIFT_FROM_02110_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Gift from 2018.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "2018年的礼物。",
+		-- TODO: tw = "",
+	},
+});
+local GIFT_FROM_008B2_DESCRIPTION = createLocalizationString({
+	readable = "Gift from 2019.",
+	constant = "GIFT_FROM_008B2_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Gift from 2019.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "2019年的礼物。",
+		-- TODO: tw = "",
+	},
+});
+local GIFT_FROM_DF88D_DESCRIPTION = createLocalizationString({
+	readable = "Gift from 2020.",
+	constant = "GIFT_FROM_DF88D_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Gift from 2020.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "2020年的礼物。",
+		-- TODO: tw = "",
+	},
+});
+local GIFT_FROM_528A7_DESCRIPTION = createLocalizationString({
+	readable = "Gift from 2021.",
+	constant = "GIFT_FROM_528A7_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Gift from 2021.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "2021年的礼物。",
+		-- TODO: tw = "",
+	},
+});
+local GIFT_FROM_43F1D_DESCRIPTION = createLocalizationString({
+	readable = "Gift from 2022.",
+	constant = "GIFT_FROM_43F1D_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Gift from 2022.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "2022年的礼物。",
+		-- TODO: tw = "",
+	},
+});
+local GIFT_FROM_17008_DESCRIPTION = createLocalizationString({
+	readable = "Gift from 2023.",
+	constant = "GIFT_FROM_17008_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Gift from 2023.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "2023年的礼物。",
+		-- TODO: tw = "",
+	},
+});
+local GIFT_FROM_F91BC_DESCRIPTION = createLocalizationString({
+	readable = "Gift from 2024.",
+	constant = "GIFT_FROM_F91BC_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Gift from 2024.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "2024年的礼物。",
+		-- TODO: tw = "",
+	},
+});
+local GIFT_FROM_FBFFC_DESCRIPTION = createLocalizationString({
+	readable = "Gift from 2025.",
+	constant = "GIFT_FROM_FBFFC_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Gift from 2025.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "2025年的礼物。",
+		-- TODO: tw = "",
+	},
+});
+local GIFT_FROM_652D2_DESCRIPTION = createLocalizationString({
+	readable = "Gift from 2026.",
+	constant = "GIFT_FROM_652D2_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Gift from 2026.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "2026年的礼物。",
+		-- TODO: tw = "",
+	},
+});
+local GIFT_FROM_CF07A_DESCRIPTION = createLocalizationString({
+	readable = "Gift from 2007.",
+	constant = "GIFT_FROM_CF07A_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Gift from 2007.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "2007年的礼物。",
+		-- TODO: tw = "",
+	},
+});
+local GIFT_FROM_08384_DESCRIPTION = createLocalizationString({
+	readable = "Gift from 2008.",
+	constant = "GIFT_FROM_08384_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Gift from 2008.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "2008年的礼物。",
+		-- TODO: tw = "",
+	},
+});
+local GIFT_FROM_A97A0_DESCRIPTION = createLocalizationString({
+	readable = "Gift from 2009.",
+	constant = "GIFT_FROM_A97A0_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Gift from 2009.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "2009年的礼物。",
+		-- TODO: tw = "",
+	},
+});
+local GIFT_FROM_CB7D9_DESCRIPTION = createLocalizationString({
+	readable = "Gift from 2010.",
+	constant = "GIFT_FROM_CB7D9_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Gift from 2010.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "2010年的礼物。",
+		-- TODO: tw = "",
+	},
+});
+local GIFT_FROM_26299_DESCRIPTION = createLocalizationString({
+	readable = "Gift from 2011.",
+	constant = "GIFT_FROM_26299_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Gift from 2011.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "2011年的礼物。",
+		-- TODO: tw = "",
+	},
+});
+local GIFT_FROM_E4247_DESCRIPTION = createLocalizationString({
+	readable = "Gift from 2012.",
+	constant = "GIFT_FROM_E4247_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Gift from 2012.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "2012年的礼物。",
+		-- TODO: tw = "",
+	},
+});
+local GIFT_FROM_39556_DESCRIPTION = createLocalizationString({
+	readable = "Gift from 2013.",
+	constant = "GIFT_FROM_39556_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Gift from 2013.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "2013年的礼物。",
+		-- TODO: tw = "",
+	},
+});
+local GIFT_FROM_F3EEA_DESCRIPTION = createLocalizationString({
+	readable = "Gift from 2014.",
+	constant = "GIFT_FROM_F3EEA_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Gift from 2014.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "2014年的礼物。",
+		-- TODO: tw = "",
+	},
+});
+local GIFT_FROM_YOU_WILL_RECEIVE_ONLY_ONE_FACTIONS_0E750_DESCRIPTION = createLocalizationString({
+	readable = "Gift from 2017. You will receive only one factions Toy Weapon Set. In order to obtain t...",
+	constant = "GIFT_FROM_YOU_WILL_RECEIVE_ONLY_ONE_FACTIONS_0E750_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Gift from 2017. You will receive only one factions Toy Weapon Set. In order to obtain the opposite factions, you will need to have a character on that side open this gift.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "2017年的礼物。你只会获得一个阵营的玩具武器套装。若要获得对立阵营的套装，你需要让对应阵营的角色打开这份礼物。",
+		-- TODO: tw = "",
+	},
+});
+local GIFT_FROM_YOU_WILL_RECEIVE_ONLY_ONE_FACTIONS_3C89F_DESCRIPTION = createLocalizationString({
+	readable = "Gift from 2018. You will receive only one factions Toy Armor Set In order to obtain the...",
+	constant = "GIFT_FROM_YOU_WILL_RECEIVE_ONLY_ONE_FACTIONS_3C89F_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Gift from 2018. You will receive only one factions Toy Armor Set  In order to obtain the opposite factions, you will need to have a character on that side open this gift.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "2018年的礼物。你只会获得一个阵营的玩具护甲套装。若要获得对立阵营的套装，你需要让对应阵营的角色打开这份礼物。",
+		-- TODO: tw = "",
+	},
+});
+local EXCHANGES_THE_GAUDY_WINTER_VEIL_SWEATER_FOR_GOLD_DESCRIPTION = createLocalizationString({
+	readable = "Exchanges the Gaudy Winter Veil Sweater for gold at a Smokywood Pastures merchant.",
+	constant = "EXCHANGES_THE_GAUDY_WINTER_VEIL_SWEATER_FOR_GOLD_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Exchanges the Gaudy Winter Veil Sweater for gold at a Smokywood Pastures merchant.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "可在烟林牧场商人处将俗丽的冬幕节毛衣兑换为金币。",
+		-- TODO: tw = "",
+	},
+});
+local TALK_TO_FATHER_WINTERS_HELPER_NEAR_THE_QUESTGIVER_DESCRIPTION = createLocalizationString({
+	readable = "Talk to Father Winter's Helper near the questgiver to get transportation to Alterac.",
+	constant = "TALK_TO_FATHER_WINTERS_HELPER_NEAR_THE_QUESTGIVER_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Talk to Father Winter's Helper near the questgiver to get transportation to Alterac.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "与任务给予者附近的冬天爷爷的助手交谈，即可获得前往奥特兰克的交通。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_GIFT_IS_GRANTED_TO_ANY_PLAYER_BELOW_DESCRIPTION = createLocalizationString({
+	readable = "This gift is granted to any player below max level. This gift doesn't drop any of the r...",
+	constant = "THIS_GIFT_IS_GRANTED_TO_ANY_PLAYER_BELOW_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This gift is granted to any player below max level. This gift doesn't drop any of the rare seasonal items thus it is not worth farming.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "这份礼物会发放给所有未满级的玩家。这份礼物不会掉落任何稀有节日物品，因此不值得反复刷取。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_GIFT_IS_GRANTED_TO_ANY_CHARACTERS_COMPLETING_DESCRIPTION = createLocalizationString({
+	readable = "This gift is granted to any characters completing the daily quest, which requires lvl 30.",
+	constant = "THIS_GIFT_IS_GRANTED_TO_ANY_CHARACTERS_COMPLETING_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This gift is granted to any characters completing the daily quest, which requires lvl 30.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "这份礼物会发放给所有完成该日常任务的角色，该任务需要30级。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_BECOMES_UN_SAVED_IF_YOU_REMOVE_THE_DESCRIPTION = createLocalizationString({
+	readable = "This becomes un-saved if you remove the decorations even though the decorations remain...",
+	constant = "THIS_BECOMES_UN_SAVED_IF_YOU_REMOVE_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This becomes un-saved if you remove the decorations even though the decorations remain unlocked.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "如果移除装饰，此内容会变为未保存状态，即使该装饰仍然处于解锁状态。",
+		-- TODO: tw = "",
+	},
+});
+local GIVEN_TO_YOU_AFTER_SUCCESSFULL_CAROLING_DESCRIPTION = createLocalizationString({
+	readable = "Given to you after successfull Caroling.",
+	constant = "GIVEN_TO_YOU_AFTER_SUCCESSFULL_CAROLING_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Given to you after successfull Caroling.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "成功唱完颂歌后获得。",
+		-- TODO: tw = "",
+	},
+});
+local APPEARS_ON_THE_GROUND_AFTER_TAKING_A_SLEIGHRIDE_DESCRIPTION = createLocalizationString({
+	readable = "Appears on the ground after taking a sleighride.",
+	constant = "APPEARS_ON_THE_GROUND_AFTER_TAKING_A_SLEIGHRIDE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Appears on the ground after taking a sleighride.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "乘坐雪橇后出现在地面上。",
+		-- TODO: tw = "",
+	},
+});
+local DROPS_ON_THE_GROUND_AFTER_SUCCESSFULLY_HANDING_AWAY_DESCRIPTION = createLocalizationString({
+	readable = "Drops on the ground after successfully handing away first batch of Winter Veil Gifts.",
+	constant = "DROPS_ON_THE_GROUND_AFTER_SUCCESSFULLY_HANDING_AWAY_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Drops on the ground after successfully handing away first batch of Winter Veil Gifts.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "成功送出第一批冬幕节礼物后掉落在地面上。",
+		-- TODO: tw = "",
+	},
+});
+local GIVEN_TO_YOU_AFTER_FAILING_TO_DEFEND_A_DESCRIPTION = createLocalizationString({
+	readable = "Given to you after failing to defend a 'Tree-fense' event.",
+	constant = "GIVEN_TO_YOU_AFTER_FAILING_TO_DEFEND_A_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Given to you after failing to defend a 'Tree-fense' event.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在防守'圣诞树保卫战'事件失败后获得。",
+		-- TODO: tw = "",
+	},
+});
+local THROWN_AT_NPCS_ACHIEVEMENT_DESCRIPTION = createLocalizationString({
+	readable = "Counts towards the Achievement even if thrown at NPCs.",
+	constant = "THROWN_AT_NPCS_ACHIEVEMENT_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Counts towards the Achievement even if thrown at NPCs.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "即使扔向非玩家角色，也会计入成就。",
+		-- TODO: tw = "",
+	},
+});
+
 FEAST_OF_WINTER_VEIL_HEADER = createHeader({
 	readable = "Feast of Winter Veil",
 	constant = "FEAST_OF_WINTER_VEIL_HEADER",
@@ -395,7 +1153,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 				crit(6231, {	-- Brother Karman in Theramore
 					provider = { "n", 8140 },	-- Brother Karman
 					-- #if AFTER MOP
-					description = "If Theramore is phased, talk to Zidormi to the west of the city.",
+					description = IF_THERAMORE_IS_PHASED_TALK_TO_ZIDORMI_TO_DESCRIPTION,
 					-- #endif
 					coords = {
 						-- #if AFTER CATA
@@ -480,7 +1238,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 				}),
 				crit(6662, {	-- Brother Keltan in Icecrown
 					provider = { "n", 31261 },	-- Brother Keltan
-					description = "Located on the horde gunship in the air.",
+					description = LOCATED_ON_THE_HORDE_GUNSHIP_IN_THE_AIR_DESCRIPTION,
 					coord = { 69.4, 42.4, ICECROWN },
 				}),
 			},
@@ -681,11 +1439,10 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 		}),
 		ach(7852, {	-- They're Both Footballs? (2012)
 			-- #if AFTER 6.0.0
-			description =
 				-- #if AFTER 11.0.7
-				"If you have obtained both items but you didn't earn the achievement, try throwing both balls to a friend.",
+				description = IF_YOU_HAVE_OBTAINED_BOTH_ITEMS_BUT_YOU_DESCRIPTION,
 				-- #else
-				"If you have obtained both items but you didn't earn the achievement, try throwing both balls to a friend.\n\nIf you learned the toys on 2 different characters, the achievement can't be completed",
+				description = IF_YOU_HAVE_OBTAINED_BOTH_ITEMS_BUT_YOU_5AC5A_DESCRIPTION,
 				-- #endif
 			-- #endif
 			_doautomation = true,
@@ -783,7 +1540,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 	-- #if AFTER 7.3.0.24727
 	filter(BATTLE_PETS, {
 		petbattle(pet(2114, {	-- Globe Yeti (PET!)
-			description = "This pet spawns inside the globe located in Orgrimmar or Ironforge, and since 2019 its spawn rate has been greatly increased. Only one yeti is up at a time. When it spawns it will be a Level 1-3 Yeti by itself so be prepared. If you have a hard time competing with others for the pet you can make a macro that does the following:\n\n|cFFFFFFFF/tar globe yeti|r\n\n Spam this macro along with an |cFFFFFFFFInteract With Target|r key bind.\n\nYou can also try doing it while in War Mode since there are usually less people.",
+			description = THIS_PET_SPAWNS_INSIDE_THE_GLOBE_LOCATED_IN_DESCRIPTION,
 			timeline = { ADDED_7_3_0 },
 			maps = { ORGRIMMAR, IRONFORGE },
 		})),
@@ -1024,29 +1781,26 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 		}),
 	}),
 	n(MAILBOX, {
-		description =
 			-- #if AFTER TBC
-			"These recipes are mailed to characters with the corresponding profession(s) at the start of the event. They can also be purchased from several seasonal vendors.",
+			description = THESE_RECIPES_ARE_MAILED_TO_CHARACTERS_WITH_THE_3FE8F_DESCRIPTION,
 			-- #else
-			"These recipes are mailed to characters with the corresponding profession(s) at the start of the event.",
+			description = [[~L.THESE_RECIPES_ARE_MAILED_TO_CHARACTERS_WITH_THE_DESCRIPTION]],
 			-- #endif
 		groups = {
 			-- #if AFTER TBC
 			i(34261, {	-- Pattern: Green Winter Clothes (RECIPE!)
-				description =
 					-- #if AFTER TBC
-					"Horde Tailors receive this pattern in the mail, but Alliance Tailors can learn it from the Neutral holiday vendor in Shattrath.",
+					description = HORDE_TAILORS_RECEIVE_THIS_PATTERN_IN_THE_MAIL_DESCRIPTION,
 					-- #else
-					"Horde Tailors receive this pattern in the mail, but Alliance Tailors that are adventurous can learn it from the Neutral holiday vendor in Orgrimmar.",
+					description = HORDE_TAILORS_RECEIVE_THIS_PATTERN_IN_THE_MAIL_C27E2_DESCRIPTION,
 					-- #endif
 				timeline = { ADDED_2_3_0 },
 			}),
 			i(34319, {	-- Pattern: Red Winter Clothes (RECIPE!)
-				description =
 					-- #if AFTER TBC
-					"Alliance Tailors receive this pattern in the mail, but Horde Tailors can learn it from the Neutral holiday vendor in Shattrath.",
+					description = ALLIANCE_TAILORS_RECEIVE_THIS_PATTERN_IN_THE_MAIL_DESCRIPTION,
 					-- #else
-					"Alliance Tailors receive this pattern in the mail, but Horde Tailors that are adventurous can learn it from the Neutral holiday vendor in Stormwind.",
+					description = ALLIANCE_TAILORS_RECEIVE_THIS_PATTERN_IN_THE_MAIL_52369_DESCRIPTION,
 					-- #endif
 				timeline = { ADDED_2_3_0 },
 			}),
@@ -1056,7 +1810,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 			i(17724),	-- Pattern: Green Holiday Shirt (RECIPE!)
 			-- #endif
 			i(17712, {	-- Winter Veil Disguise Kit (TOY!)
-				description = "Greatfather Winter will mail this to you 24 hours after you complete the 'A Smokywood Pastures Thank You!' quest.",
+				description = [[~L.GREATFATHER_WINTER_WILL_MAIL_THIS_TO_YOU_HOURS_DESCRIPTION]],
 				sourceQuests = {
 					7045,	-- A Smokywood Pastures' Thank You! (Alliance)
 					6984,	-- A Smokywood Pastures' Thank You! (Horde)
@@ -1184,7 +1938,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 			},
 		}),
 		q(39658, {	-- A Gently Shaken Gift (2015)
-			description = "Gift from 2015.",
+			description = GIFT_FROM_DESCRIPTION,
 			provider = { "o", 180746 },	-- Gently Shaken Gift
 			timeline = { ADDED_6_2_2, REMOVED_7_0_3 },
 			maps = { IRONFORGE, ORGRIMMAR },
@@ -1197,7 +1951,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 			},
 		}),
 		q(43364, {	-- A Gently Shaken Gift (2016)
-			description = "Gift from 2016.",
+			description = GIFT_FROM_D0BB7_DESCRIPTION,
 			provider = { "o", 180746 },	-- Gently Shaken Gift
 			timeline = { ADDED_7_0_3, REMOVED_7_3_5 },
 			maps = { IRONFORGE, ORGRIMMAR },
@@ -1210,7 +1964,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 			},
 		}),
 		q(50420, {	-- A Gently Shaken Gift (2017)
-			description = "Gift from 2017. You will receive only one faction's Hearthstation. In order to obtain the opposite faction's, you will need to have a character on that side open this gift.",
+			description = GIFT_FROM_YOU_WILL_RECEIVE_ONLY_ONE_FACTIONS_DESCRIPTION,
 			provider = { "o", 180746 },	-- Gently Shaken Gift
 			timeline = { ADDED_7_3_5, REMOVED_8_0_1 },
 			maps = { IRONFORGE, ORGRIMMAR },
@@ -1230,7 +1984,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 			},
 		}),
 		q(53011, {	-- A Gently Shaken Gift (2018)
-			description = "Gift from 2018.",
+			description = GIFT_FROM_02110_DESCRIPTION,
 			provider = { "o", 180746 },	-- Gently Shaken Gift
 			timeline = { ADDED_8_0_1, REMOVED_8_2_5 },
 			maps = { IRONFORGE, ORGRIMMAR },
@@ -1243,7 +1997,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 			},
 		}),
 		q(57643, {	-- A Gently Shaken Gift (2019)
-			description = "Gift from 2019.",
+			description = GIFT_FROM_008B2_DESCRIPTION,
 			provider = { "o", 180746 },	-- Gently Shaken Gift
 			timeline = { ADDED_8_2_5, REMOVED_9_0_1 },	-- Should have been removed earlier?
 			maps = { IRONFORGE, ORGRIMMAR },
@@ -1256,7 +2010,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 			},
 		}),
 		q(60238, {	-- A Gently Shaken Gift (2020)
-			description = "Gift from 2020.",
+			description = GIFT_FROM_DF88D_DESCRIPTION,
 			provider = { "o", 180746 },	-- Gently Shaken Gift
 			timeline = { ADDED_9_0_1, REMOVED_9_0_2 },
 			maps = { IRONFORGE, ORGRIMMAR },
@@ -1269,7 +2023,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 			},
 		}),
 		q(64581, {	-- A Gently Shaken Gift (2021)
-			description = "Gift from 2021.",
+			description = GIFT_FROM_528A7_DESCRIPTION,
 			provider = { "o", 180746 },	-- Gently Shaken Gift
 			timeline = { ADDED_9_1_5, REMOVED_9_1_5 },
 			maps = { IRONFORGE, ORGRIMMAR },
@@ -1282,7 +2036,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 			},
 		}),
 		q(66508, {	-- A Gently Shaken Gift (2022)
-			description = "Gift from 2022.",
+			description = GIFT_FROM_43F1D_DESCRIPTION,
 			provider = { "o", 180746 },	-- Gently Shaken Gift
 			timeline = { ADDED_10_0_2_LAUNCH, REMOVED_10_0_2_LAUNCH },
 			maps = { IRONFORGE, ORGRIMMAR },
@@ -1294,7 +2048,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 			},
 		}),
 		q(78504, {	-- A Gently Shaken Gift (2023)
-			description = "Gift from 2023.",
+			description = GIFT_FROM_17008_DESCRIPTION,
 			provider = { "o", 180746 },	-- Gently Shaken Gift
 			timeline = { ADDED_10_2_0, REMOVED_10_2_0 },
 			maps = { IRONFORGE, ORGRIMMAR },
@@ -1306,7 +2060,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 			},
 		}),
 		q(80684, {	-- A Gently Shaken Gift (2024)
-			description = "Gift from 2024.",
+			description = GIFT_FROM_F91BC_DESCRIPTION,
 			provider = { "o", 180746 },	-- Gently Shaken Gift
 			timeline = { ADDED_11_0_7, REMOVED_11_0_7 },
 			maps = { IRONFORGE, ORGRIMMAR },
@@ -1324,7 +2078,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 			},
 		}),
 		q(91041, {	-- A Gently Shaken Gift (2025)
-			description = "Gift from 2025.",
+			description = GIFT_FROM_FBFFC_DESCRIPTION,
 			provider = { "o", 180746 },	-- Gently Shaken Gift
 			coords = {
 				{ 33.4, 65.6, IRONFORGE },
@@ -1339,7 +2093,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 			},
 		}),
 		q(99262, {	-- A Gently Shaken Gift (2026)
-			description = "Gift from 2026.",
+			description = GIFT_FROM_652D2_DESCRIPTION,
 			provider = { "o", 180746 },	-- Gently Shaken Gift
 			coords = {
 				{ 33.4, 65.6, IRONFORGE },
@@ -1427,7 +2181,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 		},
 		q(11528, {	-- A Winter Veil Gift (2007)
 			-- #if NOT ANYCLASSIC
-			description = "Gift from 2007.",
+			description = GIFT_FROM_CF07A_DESCRIPTION,
 			-- #endif
 			provider = { "o", 187236 },	-- Winter Veil Gift
 			timeline = {
@@ -1455,7 +2209,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 		}),
 		q(13203, {	-- A Winter Veil Gift (2008)
 			-- #if NOT ANYCLASSIC
-			description = "Gift from 2008.",
+			description = GIFT_FROM_08384_DESCRIPTION,
 			-- #endif
 			provider = { "o", 187236 },	-- Winter Veil Gift
 			timeline = {
@@ -1491,7 +2245,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 		}),
 		q(13966, {	-- A Winter Veil Gift (2009)
 			-- #if NOT ANYCLASSIC
-			description = "Gift from 2009.",
+			description = GIFT_FROM_A97A0_DESCRIPTION,
 			-- #endif
 			provider = { "o", 187236 },	-- Winter Veil Gift
 			timeline = { ADDED_3_3_0, REMOVED_4_0_3_LAUNCH },
@@ -1512,7 +2266,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 		}),
 		q(28878, {	-- A Winter Veil Gift (2010)
 			-- #if NOT ANYCLASSIC
-			description = "Gift from 2010.",
+			description = GIFT_FROM_CB7D9_DESCRIPTION,
 			-- #endif
 			provider = { "o", 187236 },	-- Winter Veil Gift
 			timeline = { ADDED_4_0_3_LAUNCH, REMOVED_4_2_0 },
@@ -1530,7 +2284,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 		}),
 		q(29385, {	-- A Winter Veil Gift (2011)
 			-- #if NOT ANYCLASSIC
-			description = "Gift from 2011.",
+			description = GIFT_FROM_26299_DESCRIPTION,
 			-- #endif
 			provider = { "o", 187236 },	-- Winter Veil Gift
 			timeline = { ADDED_4_2_0, REMOVED_5_1_0 },
@@ -1550,7 +2304,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 		}),
 		q(32106, {	-- A Winter Veil Gift (2012)
 			-- #if NOT ANYCLASSIC
-			description = "Gift from 2012.",
+			description = GIFT_FROM_E4247_DESCRIPTION,
 			-- #endif
 			provider = { "o", 187236 },	-- Winter Veil Gift
 			timeline = { ADDED_5_1_0, REMOVED_5_4_0 },
@@ -1569,7 +2323,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 		}),
 		q(33252, {	-- A Winter Veil Gift (2013)
 			-- #if NOT ANYCLASSIC
-			description = "Gift from 2013.",
+			description = GIFT_FROM_39556_DESCRIPTION,
 			-- #endif
 			provider = { "o", 187236 },	-- Winter Veil Gift
 			timeline = { ADDED_5_4_0, REMOVED_6_0_2 },
@@ -1586,7 +2340,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 			},
 		}),
 		q(36617, {	-- A Winter Veil Gift (2014)
-			description = "Gift from 2014.",
+			description = GIFT_FROM_F3EEA_DESCRIPTION,
 			provider = { "o", 187236 },	-- Winter Veil Gift
 			timeline = { ADDED_6_0_2, REMOVED_6_2_2 },
 			maps = { IRONFORGE, ORGRIMMAR },
@@ -1599,7 +2353,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 			},
 		}),
 		q(39659, {	-- A Winter Veil Gift (2015)
-			description = "Gift from 2015.",
+			description = GIFT_FROM_DESCRIPTION,
 			provider = { "o", 187236 },	-- Winter Veil Gift
 			timeline = { ADDED_6_2_2, REMOVED_7_0_3 },
 			maps = { IRONFORGE, ORGRIMMAR },
@@ -1612,7 +2366,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 			},
 		}),
 		q(43363, {	-- A Winter Veil Gift (2016)
-			description = "Gift from 2016.",
+			description = GIFT_FROM_D0BB7_DESCRIPTION,
 			provider = { "o", 187236 },	-- Winter Veil Gift
 			timeline = { ADDED_7_0_3, REMOVED_7_3_0 },
 			maps = { IRONFORGE, ORGRIMMAR },
@@ -1625,7 +2379,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 			},
 		}),
 		q(47751, {	-- A Winter Veil Gift (2017)
-			description = "Gift from 2017. You will receive only one factions Toy Weapon Set. In order to obtain the opposite factions, you will need to have a character on that side open this gift.",
+			description = GIFT_FROM_YOU_WILL_RECEIVE_ONLY_ONE_FACTIONS_0E750_DESCRIPTION,
 			provider = { "o", 187236 },	-- Winter Veil Gift
 			timeline = { ADDED_7_3_0, REMOVED_8_0_1_LAUNCH },
 			maps = { IRONFORGE, ORGRIMMAR },
@@ -1639,7 +2393,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 			},
 		}),
 		q(52965, {	-- A Winter Veil Gift (2018)
-			description = "Gift from 2018. You will receive only one factions Toy Armor Set  In order to obtain the opposite factions, you will need to have a character on that side open this gift.",
+			description = GIFT_FROM_YOU_WILL_RECEIVE_ONLY_ONE_FACTIONS_3C89F_DESCRIPTION,
 			provider = { "o", 187236 },	-- Winter Veil Gift
 			timeline = { ADDED_8_0_1, REMOVED_8_2_5 },
 			maps = { IRONFORGE, ORGRIMMAR },
@@ -1653,7 +2407,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 			},
 		}),
 		q(57642, {	-- A Winter Veil Gift (2019)
-			description = "Gift from 2019.",
+			description = GIFT_FROM_008B2_DESCRIPTION,
 			provider = { "o", 187236 },	-- Winter Veil Gift
 			timeline = { ADDED_8_2_5, REMOVED_9_0_1 },	-- Should have been removed earlier?
 			maps = { IRONFORGE, ORGRIMMAR },
@@ -1667,7 +2421,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 			},
 		}),
 		q(60239, {	-- A Winter Veil Gift (2020)
-			description = "Gift from 2020.",
+			description = GIFT_FROM_DF88D_DESCRIPTION,
 			provider = { "o", 187236 },	-- Winter Veil Gift
 			timeline = { ADDED_9_0_1, REMOVED_9_0_2 },
 			maps = { IRONFORGE, ORGRIMMAR },
@@ -1680,7 +2434,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 			},
 		}),
 		q(64639, {	-- A Winter Veil Gift (2021)
-			description = "Gift from 2021.",
+			description = GIFT_FROM_528A7_DESCRIPTION,
 			provider = { "o", 187236 },	-- Winter Veil Gift
 			timeline = { ADDED_9_1_5, REMOVED_9_1_5 },
 			maps = { IRONFORGE, ORGRIMMAR },
@@ -1693,7 +2447,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 			},
 		}),
 		q(66507, {	-- A Winter Veil Gift (2022)
-			description = "Gift from 2022.",
+			description = GIFT_FROM_43F1D_DESCRIPTION,
 			provider = { "o", 187236 },	-- Winter Veil Gift
 			timeline = { ADDED_10_0_2_LAUNCH, REMOVED_10_0_2_LAUNCH },
 			maps = { IRONFORGE, ORGRIMMAR },
@@ -1706,7 +2460,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 			},
 		}),
 		q(78131, {	-- A Winter Veil Gift (2023)
-			description = "Gift from 2023.",
+			description = GIFT_FROM_17008_DESCRIPTION,
 			provider = { "o", 187236 },	-- Winter Veil Gift
 			timeline = { ADDED_10_2_0, REMOVED_10_2_0 },
 			maps = { IRONFORGE, ORGRIMMAR },
@@ -1719,7 +2473,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 			},
 		}),
 		q(80685, {	-- A Winter Veil Gift (2024)
-			description = "Gift from 2024.",
+			description = GIFT_FROM_F91BC_DESCRIPTION,
 			provider = { "o", 187236 },	-- Winter Veil Gift
 			timeline = { ADDED_11_0_7, REMOVED_11_0_7 },
 			maps = { IRONFORGE, ORGRIMMAR },
@@ -1733,7 +2487,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 			},
 		}),
 		q(91042, {	-- A Winter Veil Gift (2025)
-			description = "Gift from 2025.",
+			description = GIFT_FROM_FBFFC_DESCRIPTION,
 			provider = { "o", 187236 },	-- Winter Veil Gift
 			coords = {
 				{ 33.5, 66.5, IRONFORGE },
@@ -1750,7 +2504,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 			},
 		}),
 		q(99263, {	-- A Winter Veil Gift (2026)
-			description = "Gift from 2026.",
+			description = GIFT_FROM_652D2_DESCRIPTION,
 			provider = { "o", 187236 },	-- Winter Veil Gift
 			coords = {
 				{ 33.5, 66.5, IRONFORGE },
@@ -1766,7 +2520,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 			},
 		}),
 		q(99343, {	-- A Tiny, Fragile Gift (2026)
-			description = "Gift from 2026.",
+			description = GIFT_FROM_652D2_DESCRIPTION,
 			provider = { "o", 702445 },	-- Tiny, Fragile Gift
 			coords = {
 				{ 33.4, 65.6, IRONFORGE },
@@ -1982,7 +2736,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 			},
 		}),
 		q(8860, {	-- New Year Celebrations! (Alliance)
-			description = "This quest is only available on December 31. Quest can be obtained from Wonderform Operator in any major city.",
+			description = [[~L.THIS_QUEST_IS_ONLY_AVAILABLE_ON_DECEMBER_QUEST_DESCRIPTION]],
 			qg = 15732,	-- Wonderform Operator <Smokywood Pastures>
 			maps = {
 				-- #if AFTER WRATH
@@ -2013,7 +2767,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 			},
 		}),
 		q(8861, {	-- New Year Celebrations! (Horde)
-			description = "This quest is only available on December 31. Quest can be obtained from Wonderform Operator in any major city.",
+			description = [[~L.THIS_QUEST_IS_ONLY_AVAILABLE_ON_DECEMBER_QUEST_DESCRIPTION]],
 			qg = 15732,	-- Wonderform Operator <Smokywood Pastures>
 			maps = {
 				-- #if AFTER WRATH
@@ -2074,7 +2828,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 			lvl = 30,
 		}),
 		q(29382, {	-- Thanks, But No Thanks (Alliance)
-			description = "Exchanges the Gaudy Winter Veil Sweater for gold at a Smokywood Pastures merchant.",
+			description = EXCHANGES_THE_GAUDY_WINTER_VEIL_SWEATER_FOR_GOLD_DESCRIPTION,
 			qs = 70928,	-- Gift Receipt (QS!)
 			timeline = { ADDED_4_2_0, REMOVED_4_2_0 },
 			races = ALLIANCE_ONLY,
@@ -2086,7 +2840,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 			},
 		}),
 		q(29383, {	-- Thanks, But No Thanks (Horde)
-			description = "Exchanges the Gaudy Winter Veil Sweater for gold at a Smokywood Pastures merchant.",
+			description = EXCHANGES_THE_GAUDY_WINTER_VEIL_SWEATER_FOR_GOLD_DESCRIPTION,
 			qs = 70932,	-- Gift Receipt (QS!)
 			timeline = { ADDED_4_2_0, REMOVED_4_2_0 },
 			races = HORDE_ONLY,
@@ -2118,7 +2872,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 			lvl = 10,
 		}),
 		q(8763, {	-- The Hero of the Day (Alliance)
-			description = 'Requires Cooking Skill Level 300',
+			description = [[~L.REQUIRES_COOKING_SKILL_LEVEL_DESCRIPTION]],
 			sourceQuest = 8762,	-- Metzen the Reindeer (Alliance)
 			qg = 13433,	-- Wulmort Jinglepocket <Smokywood Pastures>
 			coords = {
@@ -2144,7 +2898,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 			},
 		}),
 		q(8799, {	-- The Hero of the Day (Horde)
-			description = 'Requires Cooking Skill Level 300',
+			description = [[~L.REQUIRES_COOKING_SKILL_LEVEL_DESCRIPTION]],
 			sourceQuest = 8746,	-- Metzen the Reindeer (Horde)
 			qg = 13418,	-- Kaymard Copperpinch <Smokywood Pastures>
 			coords = {
@@ -2227,7 +2981,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 				i(17727, {	-- Smokywood Pastures Gift Pack
 					-- #if BEFORE 6.2.2.20395
 					-- Not linked with a sym: these reagents are used for so much that every ingredient of the quest would lead to them.
-					description = "Contains either Bolts of Linen Cloth, Copper Bars, Light Leather or Mageroyal.",
+					description = [[~L.CONTAINS_EITHER_BOLTS_OF_LINEN_CLOTH_COPPER_BARS_DESCRIPTION]],
 					-- #else
 					i(128647, { timeline = { ADDED_6_2_2 } }),	-- Fizzy Apple Cider
 					-- #endif
@@ -2286,7 +3040,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 			},
 		}),
 		q(8827,{	-- Winter's Presents [A]
-			description = "This quest becomes available after the 25th.",
+			description = [[~L.THIS_QUEST_BECOMES_AVAILABLE_AFTER_THE_25TH_DESCRIPTION]],
 			qg = 15732,	-- Wonderform Operator <Smokywood Pastures>
 			maps = {
 				-- #if AFTER WRATH
@@ -2310,7 +3064,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 			isYearly = true,
 		}),
 		q(8828, {	-- Winter's Presents [H]
-			description = "This quest becomes available after the 25th.",
+			description = [[~L.THIS_QUEST_BECOMES_AVAILABLE_AFTER_THE_25TH_DESCRIPTION]],
 			qg = 15732,	-- Wonderform Operator <Smokywood Pastures>
 			maps = {
 				-- #if AFTER WRATH
@@ -2371,7 +3125,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 		}),
 		{	-- You're a Mean One...
 			-- #if AFTER TWW
-			description = "Talk to Father Winter's Helper near the questgiver to get transportation to Alterac.",
+			description = TALK_TO_FATHER_WINTERS_HELPER_NEAR_THE_QUESTGIVER_DESCRIPTION,
 			-- #endif
 			allianceQuestData = q(7043, {	-- You're a Mean One... [A]
 				sourceQuest = 7042,	-- Stolen Winter Veil Treats (Alliance)
@@ -2429,7 +3183,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 					groups = { i(17662) },	-- Stolen Treats
 				}),
 				i(149503, {	-- Stolen Gift
-					description = "This gift is granted to any player below max level. This gift doesn't drop any of the rare seasonal items thus it is not worth farming.",
+					description = THIS_GIFT_IS_GRANTED_TO_ANY_PLAYER_BELOW_DESCRIPTION,
 					timeline = { ADDED_7_2_5, REMOVED_11_0_5 },	-- Danny Donkey: Stolen Present (116762) is rewarded in it's place with TWW, making it unobtainable.
 					lvl = {
 						-- #if AFTER SL
@@ -2474,7 +3228,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 				i(116762, {	-- Stolen Present
 					timeline = { ADDED_6_0_2 },
 					-- #if AFTER TWW
-					description = "This gift is granted to any characters completing the daily quest, which requires lvl 30.",
+					description = THIS_GIFT_IS_GRANTED_TO_ANY_CHARACTERS_COMPLETING_DESCRIPTION,
 					-- #endif
 					lvl = {
 						-- #if AFTER TWW
@@ -2533,7 +3287,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 	-- #endif
 	n(VENDORS, {
 		n_CommonVendorItems({
-			description = "These items can be found on any of the holiday vendors.",
+			description = [[~L.THESE_ITEMS_CAN_BE_FOUND_ON_ANY_OF_DESCRIPTION]],
 			crs = {
 				13433,	-- Wulmort Jinglepocket <Smokywood Pastures>
 				13420,	-- Penney Copperpinch <Smokywood Pastures>
@@ -2659,7 +3413,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 					cost = { { "i", 128659, 5 } },	-- 5x Merry Supplies
 				}),
 				i(128668, {	-- Festive Outfits
-					description = "This becomes un-saved if you remove the decorations even though the decorations remain unlocked.",
+					description = THIS_BECOMES_UN_SAVED_IF_YOU_REMOVE_THE_DESCRIPTION,
 					cost = { { "i", 128659, 5 } },	-- 5x Merry Supplies
 					questID = 39671,	-- apparently repeatable if you remove the festive decorations... or might be the wrong QuestID for the unlock specifically
 					repeatable = true,
@@ -2777,7 +3531,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 		}),
 	}),
 	n(15760, {	-- Winter Reveler
-		description = "Type /kiss while targeting any Winter Reveler to receive one of the following items.\n\nNOTE: While the debuff persists, you will be unable to kiss another one.",
+		description = [[~L.TYPE_KISS_WHILE_TARGETING_ANY_WINTER_REVELER_TO_DESCRIPTION]],
 		crs = {
 			-- #if AFTER TBC
 			22998,	-- Blood Elf Female Winter Reveler
@@ -2872,7 +3626,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 				}),
 				-- Dailies
 				q(99601, {	-- A Musical Gift
-					description = "Given to you after successfull Caroling.",
+					description = GIVEN_TO_YOU_AFTER_SUCCESSFULL_CAROLING_DESCRIPTION,
 					provider = { "o", 706627 },	-- A Musical Gift
 					coords = {
 						{ 53.7, 33.2, FOUNDERS_POINT },
@@ -2892,7 +3646,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 					groups = { i(ENCHANTED_SNOWFLAKE) },
 				}),
 				q(99631, {	-- A Slightly Jostled Gift
-					description = "Appears on the ground after taking a sleighride.",
+					description = APPEARS_ON_THE_GROUND_AFTER_TAKING_A_SLEIGHRIDE_DESCRIPTION,
 					provider = { "o", 706900 },	-- A Slightly Jostled Gift
 					coords = {
 						{ 53.8, 33.7, FOUNDERS_POINT },
@@ -2902,7 +3656,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 					groups = { i(ENCHANTED_SNOWFLAKE) },
 				}),
 				q(99644, {	-- A Wintery Fresh Gift
-					description = "Drops on the ground after successfully handing away first batch of Winter Veil Gifts.",
+					description = DROPS_ON_THE_GROUND_AFTER_SUCCESSFULLY_HANDING_AWAY_DESCRIPTION,
 					provider = { "o", 706918 },	-- A Wintery Fresh Gift
 					maps = { FOUNDERS_POINT, RAZORWIND_SHORES },
 					cost = { { "i", 290355, 3 } },	-- 3x Winter Veil Gift
@@ -2910,7 +3664,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 					groups = { i(ENCHANTED_SNOWFLAKE) },
 				}),
 				q(93452, {	-- Retrieved Crumpled Present
-					description = "Given to you after failing to defend a 'Tree-fense' event.",
+					description = GIVEN_TO_YOU_AFTER_FAILING_TO_DEFEND_A_DESCRIPTION,
 					provider = { "o", 613217 },	-- Retrieved Crumpled Present
 					coords = {
 						{ 40.8, 61.3, FOUNDERS_POINT },
@@ -2938,7 +3692,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 						{ 53.7, 33.7, FOUNDERS_POINT },
 						{ 51.8, 54.1, RAZORWIND_SHORES },
 					},
-					groups = { i(290355, { description = "Counts towards the Achievement even if thrown at NPCs." }) },	-- Winter Veil Gift
+					groups = { i(290355, { description = THROWN_AT_NPCS_ACHIEVEMENT_DESCRIPTION }) },	-- Winter Veil Gift
 				}),
 			}),
 		},

@@ -1,3 +1,95 @@
+-- Descriptions used by this file.
+local THE_FOLLOWING_CAN_DROP_FROM_THE_FINAL_BOSS_275D9_DESCRIPTION = createLocalizationString({
+	readable = "The following can drop from the final boss of any Celestial dungeon.",
+	constant = "THE_FOLLOWING_CAN_DROP_FROM_THE_FINAL_BOSS_275D9_DESCRIPTION",
+	export = true,
+	text = {
+		en = "The following can drop from the final boss of any Celestial dungeon.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "以下物品可能由任意天神地下城的最终首领掉落。",
+		-- TODO: tw = "",
+	},
+});
+local TWO_TOKENS_DROP_PER_BOSS_IN_CELESTIAL_AND_DESCRIPTION = createLocalizationString({
+	readable = "Two tokens drop per boss in Celestial and the final boss of each dungeon will drop an e...",
+	constant = "TWO_TOKENS_DROP_PER_BOSS_IN_CELESTIAL_AND_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Two tokens drop per boss in Celestial and the final boss of each dungeon will drop an extra three tokens if players have defeated all of the other bosses in the dungeon.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "天神地下城中每个首领掉落两个徽记，若玩家已击败地下城中的所有其他首领，最终首领将额外掉落三个徽记。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_CAN_DROP_FROM_ANY_PHYSICAL_LAST_BOSS_DESCRIPTION = createLocalizationString({
+	readable = "This can drop from any \"physical\" last boss of a Celestial dungeon.",
+	constant = "THIS_CAN_DROP_FROM_ANY_PHYSICAL_LAST_BOSS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This can drop from any \"physical\" last boss of a Celestial dungeon.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "这可从天神地下城中任何“物理”最终首领身上掉落。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_CAN_DROP_FROM_ANY_LAST_BOSS_OF_DESCRIPTION = createLocalizationString({
+	readable = "This can drop from any last boss of a Celestial dungeon.",
+	constant = "THIS_CAN_DROP_FROM_ANY_LAST_BOSS_OF_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This can drop from any last boss of a Celestial dungeon.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "这可从天神地下城的任意最终首领处掉落。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_CAN_DROP_FROM_ANY_MAGICAL_LAST_BOSS_DESCRIPTION = createLocalizationString({
+	readable = "This can drop from any \"magical\" last boss of a Celestial dungeon.",
+	constant = "THIS_CAN_DROP_FROM_ANY_MAGICAL_LAST_BOSS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This can drop from any \"magical\" last boss of a Celestial dungeon.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "这可从天神地下城中任何“魔法”最终首领身上掉落。",
+		-- TODO: tw = "",
+	},
+});
+
 ---------------------------------------------------
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
@@ -209,7 +301,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.MOP, applyclassicphase(MOP_PHA
 			}),
 			n(COMMON_BOSS_DROPS, {
 				OnInit = FUNCTION_TEMPLATES.OnInit.CELESTIAL_DUNGEON_DIFFICULTY_BUFFS,
-				description = "The following can drop from the final boss of any Celestial dungeon.",
+				description = THE_FOLLOWING_CAN_DROP_FROM_THE_FINAL_BOSS_275D9_DESCRIPTION,
 				maps = CELESTIAL_DUNGEON_MAPS,
 				crs = CELESTIAL_DUNGEON_LAST_BOSSES,
 				groups = appendGroups(
@@ -329,21 +421,21 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.MOP, applyclassicphase(MOP_PHA
 				-- #if AFTER 5.5.5
 				applyclassicphase(MOP_PHASE_SIEGE_OF_ORGRIMMAR_CELESTIAL_DUNGEONS, currency(AUGUST_STONE_CLUSTER, {
 					OnInit = FUNCTION_TEMPLATES.OnInit.CELESTIAL_DUNGEON_DIFFICULTY_BUFFS,
-					description = "Two tokens drop per boss in Celestial and the final boss of each dungeon will drop an extra three tokens if players have defeated all of the other bosses in the dungeon.",
+					description = TWO_TOKENS_DROP_PER_BOSS_IN_CELESTIAL_AND_DESCRIPTION,
 					maps = CELESTIAL_DUNGEON_MAPS,
 					crs = CELESTIAL_DUNGEON_BOSSES,
 				})),
 				-- #elseif AFTER 5.5.3
 				applyclassicphase(MOP_PHASE_RISE_OF_THE_THUNDER_KING_CELESTIAL_DUNGEONS, currency(AUGUST_STONE_SHARD, {
 					OnInit = FUNCTION_TEMPLATES.OnInit.CELESTIAL_DUNGEON_DIFFICULTY_BUFFS,
-					description = "Two tokens drop per boss in Celestial and the final boss of each dungeon will drop an extra three tokens if players have defeated all of the other bosses in the dungeon.",
+					description = TWO_TOKENS_DROP_PER_BOSS_IN_CELESTIAL_AND_DESCRIPTION,
 					maps = CELESTIAL_DUNGEON_MAPS,
 					crs = CELESTIAL_DUNGEON_BOSSES,
 				})),
 				-- #else
 				currency(AUGUST_STONE_FRAGMENT, {
 					OnInit = FUNCTION_TEMPLATES.OnInit.CELESTIAL_DUNGEON_DIFFICULTY_BUFFS,
-					description = "Two tokens drop per boss in Celestial and the final boss of each dungeon will drop an extra three tokens if players have defeated all of the other bosses in the dungeon.",
+					description = TWO_TOKENS_DROP_PER_BOSS_IN_CELESTIAL_AND_DESCRIPTION,
 					maps = CELESTIAL_DUNGEON_MAPS,
 					crs = CELESTIAL_DUNGEON_BOSSES,
 				}),
@@ -351,11 +443,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.MOP, applyclassicphase(MOP_PHA
 				i(87208, {	-- Sigil of Power
 					OnInit = FUNCTION_TEMPLATES.OnInit.CELESTIAL_DUNGEON_DIFFICULTY_BUFFS,
 					-- #if BEFORE 5.5.3
-					description = "This can drop from any \"physical\" last boss of a Celestial dungeon.",
+					description = THIS_CAN_DROP_FROM_ANY_PHYSICAL_LAST_BOSS_DESCRIPTION,
 					maps = CELESTIAL_DUNGEON_MAPS_SIGIL_OF_POWER,
 					crs = CELESTIAL_DUNGEON_LAST_BOSSES_SIGIL_OF_POWER,
 					-- #else
-					description = "This can drop from any last boss of a Celestial dungeon.",
+					description = THIS_CAN_DROP_FROM_ANY_LAST_BOSS_OF_DESCRIPTION,
 					maps = CELESTIAL_DUNGEON_MAPS,
 					crs = CELESTIAL_DUNGEON_LAST_BOSSES,
 					-- #endif
@@ -363,11 +455,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.MOP, applyclassicphase(MOP_PHA
 				i(87209, {	-- Sigil of Wisdom
 					OnInit = FUNCTION_TEMPLATES.OnInit.CELESTIAL_DUNGEON_DIFFICULTY_BUFFS,
 					-- #if BEFORE 5.5.3
-					description = "This can drop from any \"magical\" last boss of a Celestial dungeon.",
+					description = THIS_CAN_DROP_FROM_ANY_MAGICAL_LAST_BOSS_DESCRIPTION,
 					maps = CELESTIAL_DUNGEON_MAPS_SIGIL_OF_WISDOM,
 					crs = CELESTIAL_DUNGEON_LAST_BOSSES_SIGIL_OF_WISDOM,
 					-- #else
-					description = "This can drop from any last boss of a Celestial dungeon.",
+					description = THIS_CAN_DROP_FROM_ANY_LAST_BOSS_OF_DESCRIPTION,
 					maps = CELESTIAL_DUNGEON_MAPS,
 					crs = CELESTIAL_DUNGEON_LAST_BOSSES,
 					-- #endif

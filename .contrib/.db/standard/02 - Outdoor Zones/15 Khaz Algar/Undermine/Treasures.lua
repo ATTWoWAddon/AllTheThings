@@ -2,6 +2,116 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local ON_THE_ROOF_DESCRIPTION = createLocalizationString({
+	readable = "On the roof.",
+	constant = "ON_THE_ROOF_DESCRIPTION",
+	export = true,
+	text = {
+		en = "On the roof.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在屋顶上。",
+		-- TODO: tw = "",
+	},
+});
+local TURN_THE_NEARBY_VALVE_TO_SPEW_THE_DICE_DESCRIPTION = createLocalizationString({
+	readable = "Turn the nearby valve to spew the dice onto the walkway.",
+	constant = "TURN_THE_NEARBY_VALVE_TO_SPEW_THE_DICE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Turn the nearby valve to spew the dice onto the walkway.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "转动附近的阀门，将骰子喷到步道上。",
+		-- TODO: tw = "",
+	},
+});
+local UNDERGROUND_IN_THE_NEARBY_SEWER_DESCRIPTION = createLocalizationString({
+	readable = "Underground in the nearby sewer.",
+	constant = "UNDERGROUND_IN_THE_NEARBY_SEWER_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Underground in the nearby sewer.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "位于附近下水道的地下。",
+		-- TODO: tw = "",
+	},
+});
+local INSIDE_THE_CAVE_ON_A_TABLE_DESCRIPTION = createLocalizationString({
+	readable = "Inside the cave on a table.",
+	constant = "INSIDE_THE_CAVE_ON_A_TABLE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Inside the cave on a table.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在洞穴内的一张桌子上。",
+		-- TODO: tw = "",
+	},
+});
+local YOU_WILL_ONLY_BE_ABLE_TO_OBTAIN_THE_DESCRIPTION = createLocalizationString({
+	readable = "You will only be able to obtain the recipe if you already know the Classic cooking reci...",
+	constant = "YOU_WILL_ONLY_BE_ABLE_TO_OBTAIN_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "You will only be able to obtain the recipe if you already know the Classic cooking recipe: Undermine Clam Chowder.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "只有已学会经典烹饪食谱“安德麦蚌肉杂烩”，才能获得这张食谱。",
+		-- TODO: tw = "",
+	},
+});
+local ON_THE_ROOF_FCE3E_DESCRIPTION = createLocalizationString({
+	readable = "On the roof",
+	constant = "ON_THE_ROOF_FCE3E_DESCRIPTION",
+	export = true,
+	text = {
+		en = "On the roof",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在屋顶上",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(KHAZ_ALGAR, UNDERMINE, {
 	n(TREASURES, {
 		o(469858, {	-- Shiny Trash Can
@@ -20,12 +130,12 @@ maproot(KHAZ_ALGAR, UNDERMINE, {
 			questID = 86567,
 		}),
 		o(476066, {	-- Abandoned Toolbox
-			description = "On the roof.",
+			description = ON_THE_ROOF_DESCRIPTION,
 			coord = { 40.8, 21.3, UNDERMINE },
 			questID = 85422,
 		}),
 		o(495592, {	-- Blackened Dice
-			description = "Turn the nearby valve to spew the dice onto the walkway.",
+			description = TURN_THE_NEARBY_VALVE_TO_SPEW_THE_DICE_DESCRIPTION,
 			coord = { 39.0, 59.6, UNDERMINE },
 			questID = 85814,
 			groups = {
@@ -67,12 +177,12 @@ maproot(KHAZ_ALGAR, UNDERMINE, {
 			},
 		}),
 		o(502893, {	-- First Half of Noggenfogger's Journal
-			description = "Underground in the nearby sewer.",
+			description = UNDERGROUND_IN_THE_NEARBY_SEWER_DESCRIPTION,
 			coord = { 39.6, 26.9, UNDERMINE },
 			questID = 86572,
 		}),
 		o(502903, {	-- Gallywix's Notes
-			description = "Inside the cave on a table.",
+			description = INSIDE_THE_CAVE_ON_A_TABLE_DESCRIPTION,
 			sourceQuest = 83129,	-- Nowhere Left to Hide
 			coord = { 60.9, 64.3, UNDERMINE },
 			questID = 86573,
@@ -195,7 +305,7 @@ maproot(KHAZ_ALGAR, UNDERMINE, {
 			},
 		}),
 		o(509567, {	-- The Undermine Guide to Authentic Cooking
-			description = "You will only be able to obtain the recipe if you already know the Classic cooking recipe: Undermine Clam Chowder.",
+			description = YOU_WILL_ONLY_BE_ABLE_TO_OBTAIN_THE_DESCRIPTION,
 			coord = { 38.5, 88.5, UNDERMINE },
 			groups = { i(235800) },	-- Recipe: Authentic Undermine Clam Chowder (RECIPE!)
 		}),
@@ -211,7 +321,7 @@ maproot(KHAZ_ALGAR, UNDERMINE, {
 			},
 		}),
 		o(490816, {	-- Unexploded Fireworks
-			description = "On the roof",
+			description = ON_THE_ROOF_FCE3E_DESCRIPTION,
 			coord = { 48.4, 43.1, UNDERMINE },
 			questID = 85683,
 			groups = {

@@ -3,23 +3,23 @@
 -------------------------------------------------------------------
 
 local WISPS_OF_MEMORY = i(186472, {	-- Wisps of Memory
-	description = "Rewarded at 52, 67 and 76 Renown.",
+	description = [[~L.REWARDED_AT_AND_RENOWN_DESCRIPTION]],
 });
 
 root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect = "SL_COV_NEC" }, {
 	n(NECROLORD, {
 		n(RENOWN, {
-			description = "These are rewards automatically granted by reaching a specific level of Renown.",
+			description = [[~L.THESE_ARE_REWARDS_AUTOMATICALLY_GRANTED_BY_REACHING_A_DESCRIPTION]],
 			groups = {
 				i(186524, {	-- A Tiny Vial of Slime (Pepe!)
-					description = "Requires Renown 56.",
+					description = [[~L.REQUIRES_RENOWN_28D25_DESCRIPTION]],
 					timeline = { ADDED_9_1_0 },
 				}),
 				i(181821, {	-- Armored Plaguerot Tauralus (MOUNT!)
-					description = "Requires Renown 39.",
+					description = [[~L.REQUIRES_RENOWN_621C7_DESCRIPTION]],
 				}),
 				i(186487, {	-- Maldraxxian Corpsefly (MOUNT!)
-					description = "Requires Renown 45.",
+					description = [[~L.REQUIRES_RENOWN_D89AD_DESCRIPTION]],
 				}),
 				--[[
 				title_gendered(426, 427, {	-- Baron / Baroness
@@ -27,23 +27,23 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 				}),
 				]]--
 				title_male(426, {	-- Baron <Name>
-					description = "Requires Renown 40.",
+					description = [[~L.REQUIRES_RENOWN_60850_DESCRIPTION]],
 				}),
 				title_female(427, {	-- Baroness <Name>
-					description = "Requires Renown 40.",
+					description = [[~L.REQUIRES_RENOWN_60850_DESCRIPTION]],
 				}),
 				title(443, {	-- Sword of the Primus
-					description = "Requires Renown 80.",
+					description = [[~L.REQUIRES_RENOWN_A8359_DESCRIPTION]],
 				}),
 				iensemble(186503, {	-- Ensemble: Initiate's Necromantle Vestments
-					description = "Requires Renown 60.",
+					description = [[~L.REQUIRES_RENOWN_1D6FB_DESCRIPTION]],
 				}),
 				i(188004, {	-- Crate of Anima-Infused Parts
-					description = "Rewarded at 15 and 24 Renown.",
+					description = [[~L.REWARDED_AT_AND_RENOWN_932A5_DESCRIPTION]],
 				}),
 				WISPS_OF_MEMORY,
 				SL_Legendaries({
-					description = "Requires Renown 48.",
+					description = [[~L.REQUIRES_RENOWN_F4ABB_DESCRIPTION]],
 					groups = {
 						i(186568),	-- Memory of an Abomination's Frenzy
 						i(187118),	-- Memory of the Demonic Oath

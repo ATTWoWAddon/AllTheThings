@@ -1,6 +1,153 @@
 -----------------------------------------------------
 --       P R O F E S S I O N S   M O D U L E       --
 -----------------------------------------------------
+
+-- Descriptions used by this file.
+local REQUIRES_KUL_TIRAN_ENGINEERING_DESCRIPTION = createLocalizationString({
+	readable = "Requires 150 Kul Tiran Engineering.",
+	constant = "REQUIRES_KUL_TIRAN_ENGINEERING_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Requires 150 Kul Tiran Engineering.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "需要150点库尔提拉斯工程学。",
+		-- TODO: tw = "",
+	},
+});
+local REQUIRES_ZANDALARI_ENGINEERING_DESCRIPTION = createLocalizationString({
+	readable = "Requires 150 Zandalari Engineering.",
+	constant = "REQUIRES_ZANDALARI_ENGINEERING_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Requires 150 Zandalari Engineering.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "需要150点赞达拉工程学。",
+		-- TODO: tw = "",
+	},
+});
+local YOU_CAN_COLLECT_ADDITIONAL_PORTAL_OPTIONS_RANDOM_LOCATION_DESCRIPTION = createLocalizationString({
+	readable = "You can collect additional portal options. RANDOM LOCATION = Carelessly leap into the p...",
+	constant = "YOU_CAN_COLLECT_ADDITIONAL_PORTAL_OPTIONS_RANDOM_LOCATION_DESCRIPTION",
+	export = true,
+	text = {
+		en = "You can collect additional portal options.\nRANDOM LOCATION = Carelessly leap into the portal...\nTHE WAKING SHORES = Pray return to the Waking Shores.\nOHN’AHRAN PLAINS = Clomp your hooves, imaginary or otherwise...\nTHE AZURE SPAN = Ensure your arrival at the Azure Span...\nTHALDRASZUS = Audibly spell out 'Thaldraszus'...\nTHE FORBIDDEN REACH = Disregard the word 'Forbidden' and venture...\nZARALEK CAVERN = Flip the portal horizontally...\nEMERALD DREAM = Close your eyes and snore loudly.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "你可以收集更多传送门选项。\n随机地点 = 漫不经心地跃入传送门……\n觉醒海岸 = 祈祷着返回觉醒海岸。\n欧恩哈拉平原 = 跺响你的蹄子，不管是真是假……\n碧蓝林海 = 务必让自己抵达碧蓝林海……\n索德拉苏斯 = 大声拼出“索德拉苏斯”……\n禁忌离岛 = 无视“禁忌”二字，冒险前往……\n查拉雷克洞窟 = 将传送门水平翻转……\n翡翠梦境 = 闭上眼睛，大声打鼾。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_QUEST_CAN_ONLY_BE_PICKED_UP_PRIOR_2647A_DESCRIPTION = createLocalizationString({
+	readable = "This quest can only be picked up PRIOR to learning Dragon Isles Engineering.",
+	constant = "THIS_QUEST_CAN_ONLY_BE_PICKED_UP_PRIOR_2647A_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This quest can only be picked up PRIOR to learning Dragon Isles Engineering.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "此任务只能在学会巨龙群岛工程学之前接取。",
+		-- TODO: tw = "",
+	},
+});
+local INTERACT_WITH_THE_NOTE_NEXT_TO_THE_ROCKET_DESCRIPTION = createLocalizationString({
+	readable = "Interact with the Note next to the rocket, then gather the items in the surrounding are...",
+	constant = "INTERACT_WITH_THE_NOTE_NEXT_TO_THE_ROCKET_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Interact with the Note next to the rocket, then gather the items in the surrounding area. You may need to leave and return to the area after gathering all objects for the treasure to be clickable after that.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "与火箭旁边的纸条互动，然后收集周围区域里的物品。收集齐所有物品后，你可能需要离开并返回该区域，之后宝藏才能点击。",
+		-- TODO: tw = "",
+	},
+});
+local CLICK_ON_THE_THREE_EXPOSED_ITEMS_TO_MAKE_DESCRIPTION = createLocalizationString({
+	readable = "Click on the three exposed items to make the treasure appear.",
+	constant = "CLICK_ON_THE_THREE_EXPOSED_ITEMS_TO_MAKE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Click on the three exposed items to make the treasure appear.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "点击三件暴露在外的物品，让宝藏出现。",
+		-- TODO: tw = "",
+	},
+});
+local DROPS_FROM_ANY_DRAGON_KIN_PROTO_DRAKES_DRAGONLIKE_DESCRIPTION = createLocalizationString({
+	readable = "Drops from any Dragon-kin/Proto Drakes/Dragonlike beasts. Coordinates link to the spot(...",
+	constant = "DROPS_FROM_ANY_DRAGON_KIN_PROTO_DRAKES_DRAGONLIKE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Drops from any Dragon-kin/Proto Drakes/Dragonlike beasts.\nCoordinates link to the spot(s) we found best.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "任何龙类/始祖幼龙/龙形野兽都会掉落。\n坐标链接指向我们发现的最佳地点。",
+		-- TODO: tw = "",
+	},
+});
+local DROPS_FROM_ANY_TYRHOLD_ESQUE_MOB_COORDINATES_LINK_DESCRIPTION = createLocalizationString({
+	readable = "Drops from any Tyrhold-esque mob. Coordinates link to Tyrhold where almost any mob can...",
+	constant = "DROPS_FROM_ANY_TYRHOLD_ESQUE_MOB_COORDINATES_LINK_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Drops from any Tyrhold-esque mob.\nCoordinates link to Tyrhold where almost any mob can drop it.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "提尔要塞里那类机械守卫都有几率掉落。\n坐标指向提尔要塞，那里大部分敌人都有几率掉落。",
+		-- TODO: tw = "",
+	},
+});
+
 root(ROOTS.Professions, prof(ENGINEERING, bubbleDownSelf({ requireSkill = ENGINEERING }, {
 	n(ACHIEVEMENTS, timelineSelf({ timeline = { ADDED_10_1_7 } }, {
 		ach(18901, {	-- Chromatic Calibration: Holo-Gogs (automated)
@@ -161,7 +308,7 @@ root(ROOTS.Professions, prof(ENGINEERING, bubbleDownSelf({ requireSkill = ENGINE
 		})),
 		n(REWARDS, {
 			i(11423, {	-- Gnome Engineer's Renewal Gift
-				description = "If you destroy your Gnome Engineer Membership Card, you can renew your membership for 2 Gold and will receive this gift in the mail in about a day.",
+				description = [[~L.IF_YOU_DESTROY_YOUR_GNOME_ENGINEER_MEMBERSHIP_CARD_DESCRIPTION]],
 				provider = { "i", 10790 },	-- Gnome Engineer Membership Card
 				timeline = { REMOVED_4_0_3 },
 				groups = {
@@ -171,7 +318,7 @@ root(ROOTS.Professions, prof(ENGINEERING, bubbleDownSelf({ requireSkill = ENGINE
 				},
 			}),
 			i(11422, {	-- Goblin Engineer's Renewal Gift
-				description = "If you destroy your Goblin Engineer Membership Card, you can renew your membership for 2 Gold and will receive this gift in the mail in about a day.",
+				description = [[~L.IF_YOU_DESTROY_YOUR_GOBLIN_ENGINEER_MEMBERSHIP_CARD_DESCRIPTION]],
 				provider = { "i", 10791 },	-- Goblin Engineer Membership Card
 				timeline = { REMOVED_4_0_3 },
 				groups = {
@@ -529,7 +676,7 @@ root(ROOTS.Professions, prof(ENGINEERING, bubbleDownSelf({ requireSkill = ENGINE
 			}),
 			------ Tools of Trade Questline ------
 			q(55028, {	-- It's Scrap Work... [A]
-				description = "Requires 150 Kul Tiran Engineering.",
+				description = REQUIRES_KUL_TIRAN_ENGINEERING_DESCRIPTION,
 				provider = { "n", 136059 },	-- Layla Evenkeel
 				coord = { 77.4, 14.2, BORALUS },
 				timeline = { ADDED_8_1_5 },
@@ -540,7 +687,7 @@ root(ROOTS.Professions, prof(ENGINEERING, bubbleDownSelf({ requireSkill = ENGINE
 				},
 			}),
 			q(55031, {	-- It's Scrap Work... [H]
-				description = "Requires 150 Zandalari Engineering.",
+				description = REQUIRES_ZANDALARI_ENGINEERING_DESCRIPTION,
 				provider = { "n", 131840 },	-- Shuga Blastcaps
 				coord = { 45.1, 40.6, DAZARALOR },
 				timeline = { ADDED_8_1_5 },
@@ -698,7 +845,7 @@ root(ROOTS.Professions, prof(ENGINEERING, bubbleDownSelf({ requireSkill = ENGINE
 		})),
 		n(QUESTS, {
 			i(198156, {	-- Wyrmhole Generator: Dragon Isles (TOY!)
-				description = "You can collect additional portal options.\nRANDOM LOCATION = Carelessly leap into the portal...\nTHE WAKING SHORES = Pray return to the Waking Shores.\nOHN’AHRAN PLAINS = Clomp your hooves, imaginary or otherwise...\nTHE AZURE SPAN = Ensure your arrival at the Azure Span...\nTHALDRASZUS = Audibly spell out 'Thaldraszus'...\nTHE FORBIDDEN REACH = Disregard the word 'Forbidden' and venture...\nZARALEK CAVERN = Flip the portal horizontally...\nEMERALD DREAM = Close your eyes and snore loudly.",
+				description = YOU_CAN_COLLECT_ADDITIONAL_PORTAL_OPTIONS_RANDOM_LOCATION_DESCRIPTION,
 				-- Object IDs and quest IDs are put at random to each other.
 				-- There seems to be no way of getting the correct object ID for the Deactivated Signal Transmitter in game. (does not matter for ATT purpose)
 				groups = {
@@ -774,7 +921,7 @@ root(ROOTS.Professions, prof(ENGINEERING, bubbleDownSelf({ requireSkill = ENGINE
 				},
 			}),
 			q(72242, {	-- Dragon Isles Engineering
-				description = "This quest can only be picked up PRIOR to learning Dragon Isles Engineering.",
+				description = THIS_QUEST_CAN_ONLY_BE_PICKED_UP_PRIOR_2647A_DESCRIPTION,
 				provider = { "n", 190535 },	-- Quizla Blastcaps
 				coord = { 75.9, 33.2, THE_WAKING_SHORES },
 				lockCriteria = { 1,
@@ -783,7 +930,7 @@ root(ROOTS.Professions, prof(ENGINEERING, bubbleDownSelf({ requireSkill = ENGINE
 				},
 			}),
 			q(70359, {	-- Dragon Isles Engineering
-				description = "This quest can only be picked up PRIOR to learning Dragon Isles Engineering.",
+				description = THIS_QUEST_CAN_ONLY_BE_PICKED_UP_PRIOR_2647A_DESCRIPTION,
 				provider = { "n", 192165 },	-- Winnie Fingerspring <Engineering Trainer>
 				coord = { 43.0, 66.5, THE_WAKING_SHORES },
 				lockCriteria = { 1,
@@ -911,7 +1058,7 @@ root(ROOTS.Professions, prof(ENGINEERING, bubbleDownSelf({ requireSkill = ENGINE
 			}),
 		})),
 		filter(RECIPES, {
-			description = "These are learned by specialization.",
+			description = [[~L.THESE_ARE_LEARNED_BY_SPECIALIZATION_DESCRIPTION]],
 			groups = sharedData({ cost = {{ "c", PROFESSION_KNOWLEDGE.DF.ENGINEERING, 1 }} }, {
 				r(382345),	-- Assorted Safety Fuses
 				r(382408),	-- Cartomancy Cannon
@@ -946,7 +1093,7 @@ root(ROOTS.Professions, prof(ENGINEERING, bubbleDownSelf({ requireSkill = ENGINE
 				},
 			}),
 			o(380571, {	-- Boomthyr Rocket
-				description = "Interact with the Note next to the rocket, then gather the items in the surrounding area. You may need to leave and return to the area after gathering all objects for the treasure to be clickable after that.",
+				description = INTERACT_WITH_THE_NOTE_NEXT_TO_THE_ROCKET_DESCRIPTION,
 				questID = 70270,
 				coord = { 56.0, 44.9, THE_WAKING_SHORES },
 				groups = {
@@ -975,7 +1122,7 @@ root(ROOTS.Professions, prof(ENGINEERING, bubbleDownSelf({ requireSkill = ENGINE
 				},
 			}),
 			o(380560, {	-- Disabled Tesla Coil
-				description = "Click on the three exposed items to make the treasure appear.",
+				description = CLICK_ON_THE_THREE_EXPOSED_ITEMS_TO_MAKE_DESCRIPTION,
 				questID = 70275,
 				coord = { 49.1, 77.5, THE_WAKING_SHORES },
 				groups = {
@@ -1015,7 +1162,7 @@ root(ROOTS.Professions, prof(ENGINEERING, bubbleDownSelf({ requireSkill = ENGINE
 				},
 			}),
 			o(410458, {	-- Insomniotron
-				description = "In cavern.",
+				description = [[~L.IN_CAVERN_DESCRIPTION]],
 				coord = { 49.0, 70.9, 2254 },
 				questID = 78279,
 				timeline = { ADDED_10_2_0 },
@@ -1059,7 +1206,7 @@ root(ROOTS.Professions, prof(ENGINEERING, bubbleDownSelf({ requireSkill = ENGINE
 			i(198611),	-- Engineering Details
 			q(74111, {	-- DF Inscription Order: Engineering
 				name = "DF Inscription Order: Engineering",
-				description = "Requires a crafting order from Inscription.",
+				description = [[~L.REQUIRES_A_CRAFTING_ORDER_FROM_INSCRIPTION_DESCRIPTION]],
 				provider = { "i", 198510 },	-- Draconic Treatise on Engineering
 			}),
 			q(66379, {	-- DF Weekly Engineering Knowledgepoint #1
@@ -1072,14 +1219,14 @@ root(ROOTS.Professions, prof(ENGINEERING, bubbleDownSelf({ requireSkill = ENGINE
 			}),
 			q(70517, {	-- DF Weekly Engineering Knowledgepoint #3
 				name = "DF Engineering Drop #1: Dragon-esque",
-				description = "Drops from any Dragon-kin/Proto Drakes/Dragonlike beasts.\nCoordinates link to the spot(s) we found best.",
+				description = DROPS_FROM_ANY_DRAGON_KIN_PROTO_DRAKES_DRAGONLIKE_DESCRIPTION,
 				provider = { "i", 198970 },	-- Infinitely Attachable Pair o' Docks
 				coord = { 49.4, 62.6, THALDRASZUS },
 				crs = { 196632 },	-- Reservoir Dapple
 			}),
 			q(70516, {	-- DF Weekly Engineering Knowledgepoint #4
 				name = "DF Engineering Drop #2: Tyrhold Ancient",
-				description = "Drops from any Tyrhold-esque mob.\nCoordinates link to Tyrhold where almost any mob can drop it.",
+				description = DROPS_FROM_ANY_TYRHOLD_ESQUE_MOB_COORDINATES_LINK_DESCRIPTION,
 				provider = { "i", 198969 },	-- Keeper's Mark
 				coord = { 57.2, 60.4, THALDRASZUS },
 				crs = { 193244 },	-- Titan Defense Matrix
@@ -1121,7 +1268,7 @@ root(ROOTS.Professions, prof(ENGINEERING, bubbleDownSelf({ requireSkill = ENGINE
 			}),
 		}),
 		filter(RECIPES, {
-			description = "These are learned by specialization.",
+			description = [[~L.THESE_ARE_LEARNED_BY_SPECIALIZATION_DESCRIPTION]],
 			groups = sharedData({ cost = {{ "c", PROFESSION_KNOWLEDGE.TWW.ENGINEERING, 1 }} }, {
 				r(447356),	-- Adjustable Cogwheel
 				r(447333),	-- Aqirite Fueled Samophlange
@@ -1199,7 +1346,7 @@ root(ROOTS.Professions, prof(ENGINEERING, bubbleDownSelf({ requireSkill = ENGINE
 			i(228775),	-- Algari Engineer's Notepad
 			q(83728, {	-- TWW Inscription Order: Engineering
 				name = "TWW Inscription Order: Engineering",
-				description = "Requires a crafting order from Inscription.",
+				description = [[~L.REQUIRES_A_CRAFTING_ORDER_FROM_INSCRIPTION_DESCRIPTION]],
 				provider = { "i", 222621 },	-- Algari Treatise on Engineering
 			}),
 			q(83260, {	-- TWW Weekly Engineering Knowledgepoint #1
@@ -1276,7 +1423,7 @@ root(ROOTS.Professions, prof(ENGINEERING, bubbleDownSelf({ requireSkill = ENGINE
 			}),
 		}),
 		filter(RECIPES, {
-			description = "These are learned by specialization.",
+			description = [[~L.THESE_ARE_LEARNED_BY_SPECIALIZATION_DESCRIPTION]],
 			groups = sharedData({ cost = {{ "c", PROFESSION_KNOWLEDGE.MID.ENGINEERING, 1 }} }, {
 				r(1229875),	-- Aetherlume Bands
 				r(1229876),	-- Aetherlume Bracelets
@@ -1369,7 +1516,7 @@ root(ROOTS.Professions, prof(ENGINEERING, bubbleDownSelf({ requireSkill = ENGINE
 			i(263456),	-- Thalassian Engineer's Notepad
 			q(95138, {	-- MID Inscription Order: Engineering
 				name = "MID Inscription Order: Engineering",
-				description = "Requires a crafting order from Inscription.",
+				description = [[~L.REQUIRES_A_CRAFTING_ORDER_FROM_INSCRIPTION_DESCRIPTION]],
 				provider = { "i", 245809 },	-- Thalassian Treatise on Engineering
 			}),
 			q(93534, {	-- MID Weekly Engineering Knowledgepoint #1

@@ -584,7 +584,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.IRONFORGE, {
 							objective(5, {	-- 0/1 Standard Issue Flare Gun
 								questID = 3449,	-- Arcane Runes
 								provider = { "i", 10444 },	-- Standard Issue Flare Gun
-								description = "DO NOT LEAVE IRONFORGE WITHOUT THIS.\n - Crieve",
+								description = [[~L.DO_NOT_LEAVE_IRONFORGE_WITHOUT_THIS_CRIEVE_DESCRIPTION]],
 								coord = { 77.0, 91.0, MAP.AZSHARA },
 							}),
 						},
@@ -821,7 +821,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.IRONFORGE, {
 						cost = {{ "i", 6214, 4 }},	-- 4x Heavy Copper Maul
 					}),
 					i(6735, {	-- Plans: Ironforge Breastplate (RECIPE!)
-						description = "This item can be sold on the Neutral Auction House to Horde Blacksmiths for a... nominal fee.\n\nOnly naturally accessible to Alliance Blacksmiths.",
+						description = [[~L.THIS_ITEM_CAN_BE_SOLD_ON_THE_NEUTRAL_DESCRIPTION]],
 					}),
 				},
 			}),
@@ -1387,7 +1387,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.IRONFORGE, {
 		n(VENDORS, {
 			n(7978, {	-- Bimble Longberry <Fruit Vendor>
 				coord = { 32.4, 21.2, MAP.IRONFORGE },
-				description = "Walks around The Mystic Ward.",
+				description = [[~L.WALKS_AROUND_THE_MYSTIC_WARD_DESCRIPTION]],
 				races = ALLIANCE_ONLY,
 				sym = {
 					SymSelector.select("VENDOR_FOOD_FRUIT"),	-- Fruit
@@ -1740,7 +1740,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.IRONFORGE, {
 			}),
 			n(5109, {	-- Myra Tyrngaarde <Bread Vendor>
 				coord = { 29.8, 67.5, MAP.IRONFORGE },
-				description = "Walks around The Commons.",
+				description = [[~L.WALKS_AROUND_THE_COMMONS_DESCRIPTION]],
 				races = ALLIANCE_ONLY,
 				sym = {
 					SymSelector.select("VENDOR_FOOD_BREAD"),	-- Bread
@@ -1818,7 +1818,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.IRONFORGE, {
 			}),
 			n(5124, {	-- Sognar Cliffbeard <Meat Vendor>
 				coord = { 62.1, 72.0, MAP.IRONFORGE },
-				description = "Walks around The Military Ward.",
+				description = [[~L.WALKS_AROUND_THE_MILITARY_WARD_DESCRIPTION]],
 				races = ALLIANCE_ONLY,
 				sym = {
 					SymSelector.select("VENDOR_FOOD_MEAT"),	-- Meat
@@ -1839,7 +1839,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.IRONFORGE, {
 			}),
 			n(9099, {	-- Sraaz <Pie Vendor>
 				coord = { 46.6, 47.2, MAP.IRONFORGE },
-				description = "Walks around The Great Forge.",
+				description = [[~L.WALKS_AROUND_THE_GREAT_FORGE_DESCRIPTION]],
 				races = ALLIANCE_ONLY,
 				groups = {
 					i(8950),	-- Homemade Cherry Pie
@@ -1888,7 +1888,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.IRONFORGE, {
 			n(8117, {	-- Wizbang Booms
 				coord = { 31.8, 63.4, MAP.IRONFORGE },
 				races = ALLIANCE_ONLY,
-				description = "This NPC is only available on July 4th.",
+				description = [[~L.THIS_NPC_IS_ONLY_AVAILABLE_ON_JULY_4TH_DESCRIPTION]],
 				sym = {{ "select", "itemID",
 					8626,	-- Blue Sparkler
 					8625,	-- White Sparkler

@@ -2,6 +2,80 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local HUNTERS_NEED_TO_USE_HUNTERS_MARK_DESCRIPTION = createLocalizationString({
+	readable = "Hunters need to use Hunter's Mark.",
+	constant = "HUNTERS_NEED_TO_USE_HUNTERS_MARK_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Hunters need to use Hunter's Mark.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "猎人需要使用猎人印记。",
+		-- TODO: tw = "",
+	},
+});
+local WHILE_THIS_SUPPOSEDLY_CAN_DROP_FROM_THE_DRONES_DESCRIPTION = createLocalizationString({
+	readable = "While this supposedly can drop from the Drones, don't bother. Go loot the chest in Loch...",
+	constant = "WHILE_THIS_SUPPOSEDLY_CAN_DROP_FROM_THE_DRONES_DESCRIPTION",
+	export = true,
+	text = {
+		en = "While this supposedly can drop from the Drones, don't bother. Go loot the chest in Loch Modan instead!",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "虽然据说这种东西可以从迪菲亚苦工身上掉落，但别费劲了。直接去洛克莫丹开箱子吧！",
+		-- TODO: tw = "",
+	},
+});
+local THIS_RUNE_CAN_DROP_FROM_ANY_OF_THE_DESCRIPTION = createLocalizationString({
+	readable = "This Rune can drop from any of the Rare creatures in the zone.",
+	constant = "THIS_RUNE_CAN_DROP_FROM_ANY_OF_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This Rune can drop from any of the Rare creatures in the zone.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "这枚符文可由该区域的任意稀有生物掉落。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_WILL_ONLY_DROP_IF_YOU_HAVE_GILLSBANE_DESCRIPTION = createLocalizationString({
+	readable = "This will only drop if you have Gillsbane equipped and haven't completed your Quick Str...",
+	constant = "THIS_WILL_ONLY_DROP_IF_YOU_HAVE_GILLSBANE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This will only drop if you have Gillsbane equipped and haven't completed your Quick Strike rune yet.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "只有在你装备了鱼鳃克星且尚未完成速击符文时，才会掉落此物品。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(EASTERN_KINGDOMS, WESTFALL, {
 	lore =
 		"Westfall borders the Kingdom of Stormwind and is mostly populated by humans not under the Alliance's complete control. The region was stolen right under the Alliance's nose by its own bitter people. This rich land has lain fallow since the Second War, but it is now held by the Defias Brotherhood. Stormwind claims the land as its own, but it has found little time to be concerned with it, with insufficient funds and might to retake the region. A handful of farmers still try to keep their land, and some even attempt a tithe to Stormwind every year, but most only grow enough to feed themselves. The Defias Brotherhood controls much of the region, focused in the southern area of Moonbrook.\n\nOnce a rich agricultural center, much of Westfall now lies fallow and forgotten. The Defias Brotherhood, renegade humans who wield secrecy and technology against Stormwind, control much of the area. Bandits and gnolls raid those farms that remain, and Stormwind's resources are stretched too thin to protect the beleaguered populace. Westfall has the mild temperatures of Elwynn, but winds batter it both from the sea and from Duskwood. The bare farmlands add little to break the wind, which can cut through clothing on a blustery day.",
@@ -51,7 +125,7 @@ maproot(EASTERN_KINGDOMS, WESTFALL, {
 		}),
 		pickpocketing({
 			i(7923,	{	-- Defias Tower Key (QI!)
-				description = "Can also be killed for the key, though hits hard for lower level rogues.",
+				description = [[~L.CAN_ALSO_BE_KILLED_FOR_THE_KEY_THOUGH_DESCRIPTION]],
 				coord = { 68.6, 72.2, WESTFALL },
 				cr = 7051,	-- Malformed Defias Drone
 			}),
@@ -149,8 +223,7 @@ maproot(EASTERN_KINGDOMS, WESTFALL, {
 				},
 			}),
 			q(3861, {	-- CLUCK!
-				description =
-					"Simply target any Chicken and spam |cFFFFD700/chicken|r at it until it emotes at you. This will take about 100 emotes. (make a macro!)\n\nOnce it does, type /cheer with it targetted.\n\nThe Chicken will never turn friendly for a Horde player, even if they get the emote.",
+				description = [[~L.SIMPLY_TARGET_ANY_CHICKEN_AND_SPAM_CHICKEN_AT_DESCRIPTION]],
 				qg = 620,	-- Chicken
 				maps = {
 					DUSKWOOD,
@@ -169,7 +242,7 @@ maproot(EASTERN_KINGDOMS, WESTFALL, {
 						cost = {{ "i", 11109, 1 }},	-- Special Chicken Feed
 					}),
 					i(11110, {	-- Westfall Chicken (PET!)
-						description = "A Horde player can get this pet if they have an Alliance character complete the quest itself and allow the Horde player to loot the egg.",
+						description = [[~L.A_HORDE_PLAYER_CAN_GET_THIS_PET_IF_DESCRIPTION]],
 					}),
 				},
 			}),
@@ -684,7 +757,7 @@ maproot(EASTERN_KINGDOMS, WESTFALL, {
 				},
 			})),
 			n(520, {	-- Brack
-				description = "Brack is running up and down the beach.",
+				description = [[~L.BRACK_IS_RUNNING_UP_AND_DOWN_THE_BEACH_DESCRIPTION]],
 				coords = {
 					{ 26.2, 65.6, WESTFALL },
 					{ 26.6, 56.4, WESTFALL },
@@ -711,7 +784,7 @@ maproot(EASTERN_KINGDOMS, WESTFALL, {
 					{ 51.0, 47.0, WESTFALL },
 					{ 51.6, 55.6, WESTFALL },
 				},
-				description = "Hunters need to use Hunter's Mark.",
+				description = HUNTERS_NEED_TO_USE_HUNTERS_MARK_DESCRIPTION,
 				classes = { HUNTER },
 				groups = {
 					i(208777, {	-- Rune of the Sniper
@@ -783,8 +856,7 @@ maproot(EASTERN_KINGDOMS, WESTFALL, {
 				},
 			})),
 			n(572, {	-- Leprithus
-				description =
-					"Spawns at BOTH the northern and west-most southern spawn points at approximately 20:00/8 PM server time. If you are quick, you could probably snag both.",
+				description = [[~L.SPAWNS_AT_BOTH_THE_NORTHERN_AND_WEST_MOST_DESCRIPTION]],
 				coords = {
 					{ 42.4, 30.8, WESTFALL },
 					{ 65.2, 63.2, WESTFALL },
@@ -802,8 +874,7 @@ maproot(EASTERN_KINGDOMS, WESTFALL, {
 				},
 			}),
 			n(1424, {	-- Master Digger
-				description =
-					"Spawns inside Jangolode Mine.",
+				description = [[~L.SPAWNS_INSIDE_JANGOLODE_MINE_DESCRIPTION]],
 				coord = { 46.2, 18.6, WESTFALL },
 				groups = {
 					i(6205),	-- Burrowing Shovel
@@ -833,7 +904,7 @@ maproot(EASTERN_KINGDOMS, WESTFALL, {
 				},
 			})),
 			n(519, {	-- Slark
-				description = "Slark is running around the beach.",
+				description = [[~L.SLARK_IS_RUNNING_AROUND_THE_BEACH_DESCRIPTION]],
 				coords = {
 					{ 26.2, 65.6, WESTFALL },
 					{ 26.6, 56.4, WESTFALL },
@@ -1002,7 +1073,7 @@ maproot(EASTERN_KINGDOMS, WESTFALL, {
 				cr = 124,	-- Riverpaw Brute
 			}),
 			i(2673, {	-- Coyote Meat
-				description = "Only drops from coyotes in Westfall.",
+				description = [[~L.ONLY_DROPS_FROM_COYOTES_IN_WESTFALL_DESCRIPTION]],
 				coord = { 49.4, 24.5, WESTFALL },	-- Furlbrow's Pumpkin Farm
 				crs = {
 					834,	-- Coyote
@@ -1090,7 +1161,7 @@ maproot(EASTERN_KINGDOMS, WESTFALL, {
 				},
 			})),
 			applyclassicphase(SOD_PHASE_ONE, i(209420, {	-- Gillsbane
-				description = "Supposedly this will not drop if you've completed the Quick Strike rune already.",
+				description = [[~L.SUPPOSEDLY_THIS_WILL_NOT_DROP_IF_YOUVE_COMPLETED_DESCRIPTION]],
 				coords = {
 					{ 48.6, 21.8, WESTFALL },
 					{ 47.6, 39.2, WESTFALL },
@@ -1139,7 +1210,7 @@ maproot(EASTERN_KINGDOMS, WESTFALL, {
 				},
 			}),
 			applyclassicphase(SOD_PHASE_ONE, i(208851, {	-- Libram of Justice
-				description = "While this supposedly can drop from the Drones, don't bother. Go loot the chest in Loch Modan instead!",
+				description = WHILE_THIS_SUPPOSEDLY_CAN_DROP_FROM_THE_DRONES_DESCRIPTION,
 				coord = { 69.8, 72.4, WESTFALL },
 				classes = { PALADIN },
 				races = ALLIANCE_ONLY,
@@ -1236,7 +1307,7 @@ maproot(EASTERN_KINGDOMS, WESTFALL, {
 				cr = 453,	-- Riverpaw Mystic
 			}),
 			applyclassicphase(SOD_PHASE_ONE, i(208741, {	-- Rune of Endless Rage
-				description = "This Rune can drop from any of the Rare creatures in the zone.",
+				description = THIS_RUNE_CAN_DROP_FROM_ANY_OF_THE_DESCRIPTION,
 				coord = { 34.4, 84.6, WESTFALL },
 				classes = { WARRIOR },
 				cr = 391,	-- Old Murk-Eye
@@ -1269,7 +1340,7 @@ maproot(EASTERN_KINGDOMS, WESTFALL, {
 				},
 			}),
 			applyclassicphase(SOD_PHASE_ONE, i(209045, {	-- Soul of the Sea
-				description = "This will only drop if you have Gillsbane equipped and haven't completed your Quick Strike rune yet.",
+				description = THIS_WILL_ONLY_DROP_IF_YOU_HAVE_GILLSBANE_DESCRIPTION,
 				provider = { "i", 209420 },	-- Gillsbane
 				coords = {
 					-- various common map locations where 'crs' may be found

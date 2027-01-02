@@ -2,6 +2,98 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local KILL_FEROCIOUS_GRIZZLED_BEARS_UNTIL_THE_PROTECTOR_APPEARS_DESCRIPTION = createLocalizationString({
+	readable = "Kill Ferocious Grizzled Bears until the protector appears.",
+	constant = "KILL_FEROCIOUS_GRIZZLED_BEARS_UNTIL_THE_PROTECTOR_APPEARS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Kill Ferocious Grizzled Bears until the protector appears.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "击杀凶暴的灰斑熊，直到守护者出现。",
+		-- TODO: tw = "",
+	},
+});
+local CAST_CURSE_OF_RECKLESSNESS_ON_HIM_DESCRIPTION = createLocalizationString({
+	readable = "Cast Curse of Recklessness on him.",
+	constant = "CAST_CURSE_OF_RECKLESSNESS_ON_HIM_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Cast Curse of Recklessness on him.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "对他施放鲁莽诅咒。",
+		-- TODO: tw = "",
+	},
+});
+local YOU_WILL_NEED_TO_USE_SPRINT_TO_MAKE_DESCRIPTION = createLocalizationString({
+	readable = "You will need to use Sprint to make the jump to the platform.",
+	constant = "YOU_WILL_NEED_TO_USE_SPRINT_TO_MAKE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "You will need to use Sprint to make the jump to the platform.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "你需要使用疾跑才能跳到平台上。",
+		-- TODO: tw = "",
+	},
+});
+local USE_LIFE_TAP_IN_A_SAFE_AREA_TO_DESCRIPTION = createLocalizationString({
+	readable = "Use Life Tap in a safe area to summon the Tortured Soul.",
+	constant = "USE_LIFE_TAP_IN_A_SAFE_AREA_TO_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Use Life Tap in a safe area to summon the Tortured Soul.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在安全区域使用生命分流，召唤受折磨的灵魂。",
+		-- TODO: tw = "",
+	},
+});
+local MOON_CAST_MOONFIRE_A_LOT_EMERALD_DREAM_CAST_DESCRIPTION = createLocalizationString({
+	readable = "Moon: Cast Moonfire a lot. Emerald Dream: Cast Healing Touch (Rank 1) a lot. Wild: Shap...",
+	constant = "MOON_CAST_MOONFIRE_A_LOT_EMERALD_DREAM_CAST_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Moon: Cast Moonfire a lot.\nEmerald Dream: Cast Healing Touch (Rank 1) a lot.\nWild: Shapeshift a lot.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "月光：频繁施放月火术。\n翡翠梦境：频繁施放治疗之触（1级）。\n野性：频繁变形。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(EASTERN_KINGDOMS, SILVERPINE_FOREST, {
 	lore = "Silverpine Forest is a vast ancient wood that runs along Lordaeron's rugged western coast. The land ranges from fairly flat to hilly, and is nestled among even taller mountains. The forest is eerily silent save for the occasional unnatural howling echoing among the trees. Mossy overhangs shiver in the cold breeze, and the trees are all sickly or dying. Dilapidated farmsteads and abandoned mines dot the land, home now to the darker denizens of the woods.\n\nThis woodland is haunted and wild, characterized by its tall, silver-barked pines towering over grassy knolls. The Alliance once protected Silverpine Forest when it was verdant and lively. Now the place is shrouded in ghostly mists. Forsaken control the northern forest. What remains of the human population retains control of the southern forest, but they are desperate and their forces thinly stretched. Dalaran sends frequent expeditions into Silverpine to defend these people and study the undead plague and worgen curse — a mysterious affliction that causes its victims to transform into bloodthirsty, lycanthropic worgen when the moon rises.",
 	icon = 236830,
@@ -468,7 +560,7 @@ maproot(EASTERN_KINGDOMS, SILVERPINE_FOREST, {
 							{ "n", 1773 },	-- Rot Hide Mystic
 							{ "n", 1772 },	-- Rot Hide Gladerunner
 						},
-						description = "You must kill Rot Hide Mystics and Rot Hide Gladerunners until Nightlash spawns.",
+						description = [[~L.YOU_MUST_KILL_ROT_HIDE_MYSTICS_AND_ROT_DESCRIPTION]],
 						coord = { 45.8, 20.4, SILVERPINE_FOREST },
 						cr = 1983,	-- Nightlash
 					}),
@@ -564,7 +656,7 @@ maproot(EASTERN_KINGDOMS, SILVERPINE_FOREST, {
 						cost = {{ "i", 3164, 6 }},	-- 6x Discolored Worg Heart
 					}),
 					i(4597, {	-- Recipe: Discolored Healing Potion (RECIPE!)
-						description = "This item can be sold on the Neutral Auction House to Alliance Alchemists for a... nominal fee.\n\nOnly naturally accessible to Horde Alchemists.",
+						description = [[~L.THIS_ITEM_CAN_BE_SOLD_ON_THE_NEUTRAL_33BE3_DESCRIPTION]],
 					}),
 				},
 			}),
@@ -584,14 +676,14 @@ maproot(EASTERN_KINGDOMS, SILVERPINE_FOREST, {
 				races = HORDE_ONLY,
 				groups = {
 					i(8491, {	-- Black Tabby Cat (PET!)
-						description = "This item is only naturally accessible to Horde players due to the allegiance of the mobs that drop this item. If you were to sell this item on the Neutral AH you might be able to fetch a pretty penny to collectors.",
+						description = [[~L.THIS_ITEM_IS_ONLY_NATURALLY_ACCESSIBLE_TO_HORDE_56377_DESCRIPTION]],
 						timeline = { ADDED_1_11_1 },
 					}),
 					i(4437, {	-- Channeler's Staff
-						description = "This item is only naturally accessible to Horde players due to the allegiance of the mobs that drop this item. If you were to sell this item on the Neutral AH you might be able to fetch a pretty penny to collectors.",
+						description = [[~L.THIS_ITEM_IS_ONLY_NATURALLY_ACCESSIBLE_TO_HORDE_56377_DESCRIPTION]],
 					}),
 					i(4436, {	-- Jewel-encrusted Sash
-						description = "This item is only naturally accessible to Horde players due to the allegiance of the mobs that drop this item. If you were to sell this item on the Neutral AH you might be able to fetch a pretty penny to collectors.",
+						description = [[~L.THIS_ITEM_IS_ONLY_NATURALLY_ACCESSIBLE_TO_HORDE_56377_DESCRIPTION]],
 					}),
 				},
 			}),
@@ -617,7 +709,7 @@ maproot(EASTERN_KINGDOMS, SILVERPINE_FOREST, {
 				},
 			}),
 			applyclassicphase(SOD_PHASE_ONE, n(211736, {	-- Grizzled Protector
-				description = "Kill Ferocious Grizzled Bears until the protector appears.",
+				description = KILL_FEROCIOUS_GRIZZLED_BEARS_UNTIL_THE_PROTECTOR_APPEARS_DESCRIPTION,
 				classes = { HUNTER },
 				crs = { 1778 },	-- Ferocious Grizzled Bear
 				groups = {
@@ -673,7 +765,7 @@ maproot(EASTERN_KINGDOMS, SILVERPINE_FOREST, {
 				},
 			}),
 			applyclassicphase(SOD_PHASE_ONE, n(212763, {	-- Sadistic Fiend
-				description = "Cast Curse of Recklessness on him.",
+				description = CAST_CURSE_OF_RECKLESSNESS_ON_HIM_DESCRIPTION,
 				coord = { 58.2, 45.2, SILVERPINE_FOREST },
 				groups = {
 					i(208750, {	-- Rune of Channeling
@@ -729,7 +821,7 @@ maproot(EASTERN_KINGDOMS, SILVERPINE_FOREST, {
 				},
 			})),
 			applyclassicphase(SOD_PHASE_ONE, i(208772, {	-- Rune of Saber Slash
-				description = "You will need to use Sprint to make the jump to the platform.",
+				description = YOU_WILL_NEED_TO_USE_SPRINT_TO_MAKE_DESCRIPTION,
 				provider = { "o", 409131 },	-- Rusty Chest
 				coord = { 45.2, 67.2, SILVERPINE_FOREST },
 				classes = { ROGUE },
@@ -902,11 +994,11 @@ maproot(EASTERN_KINGDOMS, SILVERPINE_FOREST, {
 			}),
 			-- This was moved to Hillsbrad Foothills!
 			i(4767, {	-- Coppercloth Gloves
-				description = "This item is only naturally accessible to Horde players due to the allegiance of the mobs that drop this item. If you were to sell this item on the Neutral AH you might be able to fetch a pretty penny to collectors.",
+				description = [[~L.THIS_ITEM_IS_ONLY_NATURALLY_ACCESSIBLE_TO_HORDE_56377_DESCRIPTION]],
 				cr = 3578,	-- Dalaran Miner
 			}),
 			i(5110, {	-- Dalaran Wizard's Robe
-				description = "This item is only naturally accessible to Horde players due to the allegiance of the mobs that drop this item.",
+				description = [[~L.THIS_ITEM_IS_ONLY_NATURALLY_ACCESSIBLE_TO_HORDE_6B844_DESCRIPTION]],
 				crs = {
 					2120,	-- Archmage Ataeric
 					1867,	-- Dalaran Apprentice
@@ -936,7 +1028,7 @@ maproot(EASTERN_KINGDOMS, SILVERPINE_FOREST, {
 				},
 			}),
 			applyclassicphase(SOD_PHASE_ONE, i(210696, {	-- Rot Bane
-				description = "Supposedly this will not drop if you've completed the Quick Strike rune already.",
+				description = [[~L.SUPPOSEDLY_THIS_WILL_NOT_DROP_IF_YOUVE_COMPLETED_DESCRIPTION]],
 				coord = { 66.2, 31.0, SILVERPINE_FOREST },
 				classes = { WARRIOR },
 				cr = 212598,	-- Recke Grinnes
@@ -976,7 +1068,7 @@ maproot(EASTERN_KINGDOMS, SILVERPINE_FOREST, {
 				},
 			})),
 			applyclassicphase(SOD_PHASE_ONE, i(210713, {	-- Tortured Soul
-				description = "Use Life Tap in a safe area to summon the Tortured Soul.",
+				description = USE_LIFE_TAP_IN_A_SAFE_AREA_TO_DESCRIPTION,
 				coord = { 59.4, 70.8, SILVERPINE_FOREST },
 				classes = { WARLOCK },
 				crs = {
@@ -985,7 +1077,7 @@ maproot(EASTERN_KINGDOMS, SILVERPINE_FOREST, {
 				},
 			})),
 			applyclassicphase(SOD_PHASE_ONE, i(210195, {	-- Unbalanced Idol
-				description = "Moon: Cast Moonfire a lot.\nEmerald Dream: Cast Healing Touch (Rank 1) a lot.\nWild: Shapeshift a lot.",
+				description = MOON_CAST_MOONFIRE_A_LOT_EMERALD_DREAM_CAST_DESCRIPTION,
 				coord = { 52.8, 27.4, SILVERPINE_FOREST },
 				classes = { DRUID },
 				crs = {

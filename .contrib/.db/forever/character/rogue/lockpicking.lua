@@ -55,7 +55,7 @@ ExportDB.OnTooltipDB.ForLockpicking = [[~function(t, tooltipInfo)
 	end
 end]];
 root(ROOTS.Character, { cl(ROGUE, { lockpicking({
-	description = "Lockpicking needs to be leveled up by practicing on lockboxes found in the world and junkboxes looted by using your pickpocket ability on appropriately leveled mobs.",
+	description = [[~L.LOCKPICKING_NEEDS_TO_BE_LEVELED_UP_BY_PRACTICING_DESCRIPTION]],
 	DontEnforceSkillRequirements = true,
 	OnUpdate = [[_.OnUpdateDB.ForLockpicking]],
 	OnTooltip = [[_.OnTooltipDB.ForLockpicking]],

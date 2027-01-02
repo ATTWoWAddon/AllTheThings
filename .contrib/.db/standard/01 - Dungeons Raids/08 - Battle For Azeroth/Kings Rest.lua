@@ -2,6 +2,98 @@
 --   D U N G E O N S  &  R A I D S  M O D U L E    --
 -----------------------------------------------------
 
+-- Descriptions used by this file.
+local THE_FIRST_TRINKET_IS_IN_THE_FIRST_ROOM_DESCRIPTION = createLocalizationString({
+	readable = "The first trinket is in the first room, on the pedestal in the center of the room.",
+	constant = "THE_FIRST_TRINKET_IS_IN_THE_FIRST_ROOM_DESCRIPTION",
+	export = true,
+	text = {
+		en = "The first trinket is in the first room, on the pedestal in the center of the room.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "第一个饰品在第一个房间内，位于房间中央的基座上。",
+		-- TODO: tw = "",
+	},
+});
+local THE_TRINKET_IS_LOCATED_ON_THE_INSIDE_OF_DESCRIPTION = createLocalizationString({
+	readable = "The trinket is located on the inside of the stairwell that leads up to the closed door...",
+	constant = "THE_TRINKET_IS_LOCATED_ON_THE_INSIDE_OF_DESCRIPTION",
+	export = true,
+	text = {
+		en = "The trinket is located on the inside of the stairwell that leads up to the closed door in the room that is next to the pedestal for the rejected serpent followers.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "饰品位于楼梯间内侧，该楼梯向上通往一扇紧闭的门，所在房间紧邻遭排斥的蛇人追随者的基座。",
+		-- TODO: tw = "",
+	},
+});
+local AT_THE_BRUTE_SLAMS_THE_GROUND_AND_KNOCKS_DESCRIPTION = createLocalizationString({
+	readable = "At 44.2 / 32.6, the brute slams the ground and knocks you up. The trinket is on the ledge.",
+	constant = "AT_THE_BRUTE_SLAMS_THE_GROUND_AND_KNOCKS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "At 44.2 / 32.6, the brute slams the ground and knocks you up. The trinket is on the ledge.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在 44.2 / 32.6 处，蛮兵会猛砸地面并将你击飞。饰品在岩架上。",
+		-- TODO: tw = "",
+	},
+});
+local IT_IS_ON_THE_RIGHT_PILLAR_AFTER_COMING_DESCRIPTION = createLocalizationString({
+	readable = "It is on the right pillar after coming down the stairs to the final boss.",
+	constant = "IT_IS_ON_THE_RIGHT_PILLAR_AFTER_COMING_DESCRIPTION",
+	export = true,
+	text = {
+		en = "It is on the right pillar after coming down the stairs to the final boss.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "走下通往最终首领的楼梯后，它在右侧的柱子上。",
+		-- TODO: tw = "",
+	},
+});
+local ON_THE_FINAL_BOSS_THERE_ARE_TWO_SARCOPHAGI_DESCRIPTION = createLocalizationString({
+	readable = "On the final boss, there are two sarcophagi with 2 greenish stones in front of them. Si...",
+	constant = "ON_THE_FINAL_BOSS_THERE_ARE_TWO_SARCOPHAGI_DESCRIPTION",
+	export = true,
+	text = {
+		en = "On the final boss, there are two sarcophagi with 2 greenish stones in front of them. Simply pull the boss and have 1 party member stand on each stone. Lights will start filling up around the bottom. When they are full, it locks in and the rightmost sarcophagus will begin to shake. Simply kill the boss at this point and Miimii is yours!",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在最终首领处，有两具石棺，每具前面各有 1 块泛绿的石头。只需拉出首领，让每块石头上各站 1 名队员。底部周围的光会开始填充。充满后就会锁定，最右侧的石棺开始晃动。此时只需击杀首领，米咪咪就归你了！",
+		-- TODO: tw = "",
+	},
+});
+
 local InRetailSeason
 -- #IF AFTER 12.1
 InRetailSeason = {	-- MID S2
@@ -134,16 +226,16 @@ root(ROOTS.Instances, expansion(EXPANSION.BFA, {
 				groups = {
 					ach(12722, {	-- It Belongs in a Mausoleum!
 						crit(41269, {	-- First trinket found
-							description = "The first trinket is in the first room, on the pedestal in the center of the room.",
+							description = THE_FIRST_TRINKET_IS_IN_THE_FIRST_ROOM_DESCRIPTION,
 						}),
 						crit(41270, {	-- Second trinket found
-							description = "The trinket is located on the inside of the stairwell that leads up to the closed door in the room that is next to the pedestal for the rejected serpent followers.",
+							description = THE_TRINKET_IS_LOCATED_ON_THE_INSIDE_OF_DESCRIPTION,
 						}),
 						crit(41271, {	-- Third trinket found
-							description = "At 44.2 / 32.6, the brute slams the ground and knocks you up. The trinket is on the ledge.",
+							description = AT_THE_BRUTE_SLAMS_THE_GROUND_AND_KNOCKS_DESCRIPTION,
 						}),
 						crit(41272, {	-- Fourth trinket found
-							description = "It is on the right pillar after coming down the stairs to the final boss.",
+							description = IT_IS_ON_THE_RIGHT_PILLAR_AFTER_COMING_DESCRIPTION,
 						}),
 					}),
 					e(2171, {	-- Mchimba the Embalmer
@@ -158,7 +250,7 @@ root(ROOTS.Instances, expansion(EXPANSION.BFA, {
 							ach(12848),	-- Kings' Rest
 							ach(13008),	-- Kings' Rest Guild Run
 							ach(12723, {	-- How to Keep a Mummy
-								description = "On the final boss, there are two sarcophagi with 2 greenish stones in front of them. Simply pull the boss and have 1 party member stand on each stone. Lights will start filling up around the bottom. When they are full, it locks in and the rightmost sarcophagus will begin to shake. Simply kill the boss at this point and Miimii is yours!",
+								description = ON_THE_FINAL_BOSS_THERE_ARE_TWO_SARCOPHAGI_DESCRIPTION,
 								groups = {
 									i(161214),	-- Miimii (PET!)
 								},

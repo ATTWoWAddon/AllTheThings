@@ -2,6 +2,62 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local COST_IS_BASED_ON_IF_A_EARTH_ENCRUSTED_DESCRIPTION = createLocalizationString({
+	readable = "Cost is based on if a Earth-Encrusted Gem is in your inventory. If none then the ensemb...",
+	constant = "COST_IS_BASED_ON_IF_A_EARTH_ENCRUSTED_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Cost is based on if a Earth-Encrusted Gem is in your inventory. If none then the ensembles are available for Resonance Crystals.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "费用取决于你的背包中是否有一枚覆土宝石。如果没有，则这些套装可以用共鸣水晶购买。",
+		-- TODO: tw = "",
+	},
+});
+local UPGRADE_COST_NORMAL_CREST_RECEIVE_HEROIC_CREST_DESCRIPTION = createLocalizationString({
+	readable = "-- UPGRADE -- Cost: Normal Crest Receive: Heroic Crest",
+	constant = "UPGRADE_COST_NORMAL_CREST_RECEIVE_HEROIC_CREST_DESCRIPTION",
+	export = true,
+	text = {
+		en = "\n|cff4caf50 -- UPGRADE --|r\n\nCost: Normal Crest\nReceive: Heroic Crest",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "\n|cff4caf50 -- 升级 --|r\n\n消耗：普通纹章\n获得：英雄纹章",
+		-- TODO: tw = "",
+	},
+});
+local UPGRADE_COST_HEROIC_CREST_RECEIVE_MYTHIC_CREST_DESCRIPTION = createLocalizationString({
+	readable = "-- UPGRADE -- Cost: Heroic Crest Receive: Mythic Crest",
+	constant = "UPGRADE_COST_HEROIC_CREST_RECEIVE_MYTHIC_CREST_DESCRIPTION",
+	export = true,
+	text = {
+		en = "\n|cff4caf50 -- UPGRADE --|r\n\nCost: Heroic Crest\nReceive: Mythic Crest",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "\n|cff4caf50 -- 升级 --|r\n\n消耗：英雄纹章\n获得：史诗纹章",
+		-- TODO: tw = "",
+	},
+});
+
 local ALGARI_TOKEN_OF_MERIT_S1 = 220769;
 local ALGARI_TOKEN_OF_MERIT_S2 = 230793;
 local ALGARI_TOKEN_OF_MERIT_S3 = 248242;
@@ -639,7 +695,7 @@ maproot(KHAZ_ALGAR, DORNOGAL, {
 			},
 		}),
 		n(224294, {	-- Osidion <Ensemble Vendor>
-			description = "Cost is based on if a Earth-Encrusted Gem is in your inventory. If none then the ensembles are available for Resonance Crystals.",
+			description = COST_IS_BASED_ON_IF_A_EARTH_ENCRUSTED_DESCRIPTION,
 			coord = { 57.3, 60.8, DORNOGAL },
 			groups = sharedData({
 				cost = {
@@ -771,99 +827,99 @@ maproot(KHAZ_ALGAR, DORNOGAL, {
 				-- Season 1
 				-- Trade DOWN
 				i(221268, {	-- Pouch of Weathered Harbinger Crests
-					description = "\n|cffff0000 -- DOWNGRADE --|r\n\nCost: Normal Crest\nReceive: LFR Crest",
+					description = [[~L.DOWNGRADE_COST_NORMAL_CREST_RECEIVE_LFR_CREST_DESCRIPTION]],
 					cost = { { "c", CARVED_HARBINGER_CREST, 15 } },
 					timeline = { ADDED_11_0_2, REMOVED_11_1_0 },
 				}),
 				i(221373, {	-- Satchel of Carved Harbinger Crests
-					description = "\n|cffff0000 -- DOWNGRADE --|r\n\nCost: Heroic Crest\nReceive: Normal Crest",
+					description = [[~L.DOWNGRADE_COST_HEROIC_CREST_RECEIVE_NORMAL_CREST_DESCRIPTION]],
 					cost = { { "c", RUNED_HARBINGER_CREST, 15 } },
 					timeline = { ADDED_11_0_2, REMOVED_11_1_0 },
 				}),
 				i(221375, {	-- Pack of Runed Harbinger Crests
-					description = "\n|cffff0000 -- DOWNGRADE --|r\n\nCost: Mythic Crest\nReceive: Heroic Crest",
+					description = [[~L.DOWNGRADE_COST_MYTHIC_CREST_RECEIVE_HEROIC_CREST_DESCRIPTION]],
 					cost = { { "c", GILDED_HARBINGER_CREST, 15 } },
 					timeline = { ADDED_11_0_2, REMOVED_11_1_0 },
 				}),
 				-- Trade UP
 				i(220767, {	-- Triumphant Satchel of Carved Harbinger Crests
-					description = "\n|cff4caf50 -- UPGRADE --|r\n\nCost: LFR Crest\nReceive: Normal Crest",
+					description = [[~L.UPGRADE_COST_LFR_CREST_RECEIVE_NORMAL_CREST_DESCRIPTION]],
 					cost = { { "c", WEATHERED_HARBINGER_CREST, 90 } },
 					timeline = { ADDED_11_0_2, REMOVED_11_1_0 },
 				}),
 				i(220773, {	-- Celebratory Pack of Runed Harbinger Crests
-					description = "\n|cff4caf50 -- UPGRADE --|r\n\nCost: Normal Crest\nReceive: Heroic Crest",
+					description = UPGRADE_COST_NORMAL_CREST_RECEIVE_HEROIC_CREST_DESCRIPTION,
 					cost = { { "c", CARVED_HARBINGER_CREST, 90 } },
 					timeline = { ADDED_11_0_2, REMOVED_11_1_0 },
 				}),
 				i(220776, {	-- Glorious Cluster of Gilded Harbinger Crests
-					description = "\n|cff4caf50 -- UPGRADE --|r\n\nCost: Heroic Crest\nReceive: Mythic Crest",
+					description = UPGRADE_COST_HEROIC_CREST_RECEIVE_MYTHIC_CREST_DESCRIPTION,
 					cost = { { "c", RUNED_HARBINGER_CREST, 90 } },
 					timeline = { ADDED_11_0_2, REMOVED_11_1_0 },
 				}),
 				-- Season 2
 				-- Trade DOWN
 				i(231267, {	-- Pouch of Weathered Undermine Crests
-					description = "\n|cffff0000 -- DOWNGRADE --|r\n\nCost: Normal Crest\nReceive: LFR Crest",
+					description = [[~L.DOWNGRADE_COST_NORMAL_CREST_RECEIVE_LFR_CREST_DESCRIPTION]],
 					cost = { { "c", CARVED_UNDERMINE_CREST, 15 } },
 					timeline = { ADDED_11_1_0, REMOVED_11_2_0 },
 				}),
 				i(231269, {	-- Satchel of Carved Undermine Crests
-					description = "\n|cffff0000 -- DOWNGRADE --|r\n\nCost: Heroic Crest\nReceive: Normal Crest",
+					description = [[~L.DOWNGRADE_COST_HEROIC_CREST_RECEIVE_NORMAL_CREST_DESCRIPTION]],
 					cost = { { "c", RUNED_UNDERMINE_CREST, 15 } },
 					timeline = { ADDED_11_1_0, REMOVED_11_2_0 },
 				}),
 				i(231270, {	-- Pack of Runed Undermine Crests
-					description = "\n|cffff0000 -- DOWNGRADE --|r\n\nCost: Mythic Crest\nReceive: Heroic Crest",
+					description = [[~L.DOWNGRADE_COST_MYTHIC_CREST_RECEIVE_HEROIC_CREST_DESCRIPTION]],
 					cost = { { "c", GILDED_UNDERMINE_CREST, 15 } },
 					timeline = { ADDED_11_1_0, REMOVED_11_2_0 },
 				}),
 				-- Trade UP
 				i(231153, {	-- Triumphant Satchel of Carved Undermine Crests
-					description = "\n|cff4caf50 -- UPGRADE --|r\n\nCost: LFR Crest\nReceive: Normal Crest",
+					description = [[~L.UPGRADE_COST_LFR_CREST_RECEIVE_NORMAL_CREST_DESCRIPTION]],
 					cost = { { "c", WEATHERED_UNDERMINE_CREST, 45 } },
 					timeline = { ADDED_11_1_0, REMOVED_11_2_0 },
 				}),
 				i(231154, {	-- Celebratory Pack of Runed Undermine Crests
-					description = "\n|cff4caf50 -- UPGRADE --|r\n\nCost: Normal Crest\nReceive: Heroic Crest",
+					description = UPGRADE_COST_NORMAL_CREST_RECEIVE_HEROIC_CREST_DESCRIPTION,
 					cost = { { "c", CARVED_UNDERMINE_CREST, 45 } },
 					timeline = { ADDED_11_1_0, REMOVED_11_2_0 },
 				}),
 				i(231264, {	-- Glorious Cluster of Gilded Undermine Crests
-					description = "\n|cff4caf50 -- UPGRADE --|r\n\nCost: Heroic Crest\nReceive: Mythic Crest",
+					description = UPGRADE_COST_HEROIC_CREST_RECEIVE_MYTHIC_CREST_DESCRIPTION,
 					cost = { { "c", RUNED_UNDERMINE_CREST, 45 } },
 					timeline = { ADDED_11_1_0, REMOVED_11_2_0 },
 				}),
 				-- Season 3
 				-- Trade DOWN
 				i(240928, {	-- Pouch of Weathered Ethereal Crests
-					description = "\n|cffff0000 -- DOWNGRADE --|r\n\nCost: Normal Crest\nReceive: LFR Crest",
+					description = [[~L.DOWNGRADE_COST_NORMAL_CREST_RECEIVE_LFR_CREST_DESCRIPTION]],
 					cost = { { "c", CARVED_ETHEREAL_CREST, 15 } },
 					timeline = { ADDED_11_2_0, REMOVED_12_0_1_LAUNCH },
 				}),
 				i(240927, {	-- Satchel of Carved Ethereal Crests
-					description = "\n|cffff0000 -- DOWNGRADE --|r\n\nCost: Heroic Crest\nReceive: Normal Crest",
+					description = [[~L.DOWNGRADE_COST_HEROIC_CREST_RECEIVE_NORMAL_CREST_DESCRIPTION]],
 					cost = { { "c", WEATHERED_ETHEREAL_CREST, 15 } },
 					timeline = { ADDED_11_2_0, REMOVED_12_0_1_LAUNCH },
 				}),
 				i(240926, {	-- Pack of Runed Ethereal Crests
-					description = "\n|cffff0000 -- DOWNGRADE --|r\n\nCost: Mythic Crest\nReceive: Heroic Crest",
+					description = [[~L.DOWNGRADE_COST_MYTHIC_CREST_RECEIVE_HEROIC_CREST_DESCRIPTION]],
 					cost = { { "c", GILDED_ETHEREAL_CREST, 15 } },
 					timeline = { ADDED_11_2_0, REMOVED_12_0_1_LAUNCH },
 				}),
 				-- Trade UP
 				i(240931, {	-- Triumphant Satchel of Carved Ethereal Crests
-					description = "\n|cff4caf50 -- UPGRADE --|r\n\nCost: LFR Crest\nReceive: Normal Crest",
+					description = [[~L.UPGRADE_COST_LFR_CREST_RECEIVE_NORMAL_CREST_DESCRIPTION]],
 					cost = { { "c", WEATHERED_ETHEREAL_CREST, 45 } },
 					timeline = { ADDED_11_2_0, REMOVED_12_0_1_LAUNCH },
 				}),
 				i(240930, {	-- Celebratory Pack of Runed Ethereal Crests
-					description = "\n|cff4caf50 -- UPGRADE --|r\n\nCost: Normal Crest\nReceive: Heroic Crest",
+					description = UPGRADE_COST_NORMAL_CREST_RECEIVE_HEROIC_CREST_DESCRIPTION,
 					cost = { { "c", CARVED_ETHEREAL_CREST, 45 } },
 					timeline = { ADDED_11_2_0, REMOVED_12_0_1_LAUNCH },
 				}),
 				i(240929, {	-- Glorious Cluster of Gilded Ethereal Crests
-					description = "\n|cff4caf50 -- UPGRADE --|r\n\nCost: Heroic Crest\nReceive: Mythic Crest",
+					description = UPGRADE_COST_HEROIC_CREST_RECEIVE_MYTHIC_CREST_DESCRIPTION,
 					cost = { { "c", RUNED_ETHEREAL_CREST, 45 } },
 					timeline = { ADDED_11_2_0, REMOVED_12_0_1_LAUNCH },
 				}),

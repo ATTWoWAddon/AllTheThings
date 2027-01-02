@@ -3,6 +3,63 @@
 ---------------------------------------------------
 -- CRIEVE NOTE: Don't touch this file without asking. <-- Did someone forget?
 -- Burden of Truth: Classic & TBC.
+
+-- Descriptions used by this file.
+local FOUND_ALONG_THE_WESTERN_COASTLINE_AND_ON_THE_DESCRIPTION = createLocalizationString({
+	readable = "Found along the western coastline and on the little island.",
+	constant = "FOUND_ALONG_THE_WESTERN_COASTLINE_AND_ON_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Found along the western coastline and on the little island.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "沿西海岸和小岛上分布。",
+		-- TODO: tw = "",
+	},
+});
+local USE_YOUR_LOCKPICKING_SKILL_TO_OPEN_THE_BURIAL_DESCRIPTION = createLocalizationString({
+	readable = "Use your lockpicking skill to open the Burial Chests.",
+	constant = "USE_YOUR_LOCKPICKING_SKILL_TO_OPEN_THE_BURIAL_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Use your lockpicking skill to open the Burial Chests.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "使用你的开锁技能打开埋葬宝箱。",
+		-- TODO: tw = "",
+	},
+});
+local ONLY_DROPS_FROM_GIVEN_BATS_IN_GHOSTLANDS_DESCRIPTION = createLocalizationString({
+	readable = "Only drops from given bats in Ghostlands.",
+	constant = "ONLY_DROPS_FROM_GIVEN_BATS_IN_GHOSTLANDS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Only drops from given bats in Ghostlands.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "仅从幽魂之地的指定蝙蝠身上掉落。",
+		-- TODO: tw = "",
+	},
+});
+
 local MASTER_CHEF_GROUPS = {
 	i(27687),	-- Recipe: Bat Bites (RECIPE!)
 	i(22647),	-- Recipe: Crunchy Spider Surprise (RECIPE!)
@@ -79,7 +136,7 @@ maproot(EASTERN_KINGDOMS, applyclassicphase(TBC_PHASE_ONE, {
 				groups = {
 					pet(461),	-- Larva (PET!)
 					pet(463, {	-- Spirit Crab (PET!)
-						description = "Found along the western coastline and on the little island.",
+						description = FOUND_ALONG_THE_WESTERN_COASTLINE_AND_ON_THE_DESCRIPTION,
 					}),
 				},
 			}),
@@ -714,7 +771,7 @@ maproot(EASTERN_KINGDOMS, applyclassicphase(TBC_PHASE_ONE, {
 								{ "i", 23717 },	-- Pitted Gold Band
 								{ "o", 181665 }	-- Burial Chest
 							},
-							description = "Use your lockpicking skill to open the Burial Chests.",
+							description = USE_YOUR_LOCKPICKING_SKILL_TO_OPEN_THE_BURIAL_DESCRIPTION,
 							coord = { 63.8, 28.9, GHOSTLANDS },
 						}),
 						i(23921),	-- Bulging Sack of Silver
@@ -1511,7 +1568,7 @@ maproot(EASTERN_KINGDOMS, applyclassicphase(TBC_PHASE_ONE, {
 			}),
 			n(ZONE_DROPS, {
 				i(27669, {	-- Bat Flesh
-					description = "Only drops from given bats in Ghostlands.",
+					description = ONLY_DROPS_FROM_GIVEN_BATS_IN_GHOSTLANDS_DESCRIPTION,
 					coords = {
 						{ 68.1, 42.5, GHOSTLANDS },	-- Farstrider Enclave, south of.
 						{ 33.8, 64.6, GHOSTLANDS },	-- Deatholme Gate, east of

@@ -2,11 +2,31 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local BECOMES_AVAILABLE_AFTER_ACCEPTING_THE_HOUR_OF_NEED_DESCRIPTION = createLocalizationString({
+	readable = "Becomes available after accepting 'The Hour of Need' (86805).",
+	constant = "BECOMES_AVAILABLE_AFTER_ACCEPTING_THE_HOUR_OF_NEED_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Becomes available after accepting 'The Hour of Need' (86805).",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "接受“危急时刻”（86805）后解锁。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.ISLE_OF_QUELDANAS, {
 	n(QUESTS, {
 		header(HEADERS.Achievement, 62191, {	-- Call of the Light
 			q(91281, {	-- Midnight
-				description = "Requires re-logging to be accepted.",	-- If abandoned, it can be accepted from Image of Lady Liadrin
+				description = [[~L.REQUIRES_RE_LOGGING_TO_BE_ACCEPTED_DESCRIPTION]],	-- If abandoned, it can be accepted from Image of Lady Liadrin
 				provider = { "n", 241677 },	-- Image of Lady Liadrin
 				coords = {
 					{ 53.0, 77.5, ORGRIMMAR },
@@ -131,7 +151,7 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.ISLE_OF_QUELDANAS, {
 				},
 			}),
 			q(89012, {	-- A Safe Path
-				description	= "Becomes available after accepting 'The Hour of Need' (86805).",
+				description = BECOMES_AVAILABLE_AFTER_ACCEPTING_THE_HOUR_OF_NEED_DESCRIPTION,
 				sourceQuests = {
 					86770,	-- Champions of Quel'Danas
 					89271,	-- My Son
@@ -396,7 +416,7 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.ISLE_OF_QUELDANAS, {
 		-- due to hqt after this quest, I currently treat this as end of all intro part for Midnight
 		n(BONUS_OBJECTIVES, {
 			q(89441, {	-- Clear the Decks
-				description	= "Becomes available after accepting 'The Hour of Need' (86805).",
+				description = BECOMES_AVAILABLE_AFTER_ACCEPTING_THE_HOUR_OF_NEED_DESCRIPTION,
 				sourceQuests = {
 					86770,	-- Champions of Quel'Danas
 					89271,	-- My Son

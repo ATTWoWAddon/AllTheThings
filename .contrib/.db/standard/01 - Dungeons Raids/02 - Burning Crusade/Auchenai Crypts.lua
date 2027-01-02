@@ -3,6 +3,45 @@
 -----------------------------------------------------
 
 ------ Encounter Constants ------
+
+-- Descriptions used by this file.
+local THE_SOUL_MIRROR_IS_LOCATED_IN_THE_SAME_DESCRIPTION = createLocalizationString({
+	readable = "The soul mirror is located in the same chamber you pick up the quest from D'ore in Auch...",
+	constant = "THE_SOUL_MIRROR_IS_LOCATED_IN_THE_SAME_DESCRIPTION",
+	export = true,
+	text = {
+		en = "The soul mirror is located in the same chamber you pick up the quest from D'ore in Auchenai Crypts.\n\nDO NOT LEAVE WITHOUT IT.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "灵魂之镜位于奥金尼地穴中你向德欧瑞接取任务的同一个房间内。\n\n不要不带它就离开。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_MOB_WILL_SPAWN_ONCE_THE_EXARCH_REACHES_DESCRIPTION = createLocalizationString({
+	readable = "This mob will spawn once the Exarch reaches 25%. If you want the extra loot, the Exarch...",
+	constant = "THIS_MOB_WILL_SPAWN_ONCE_THE_EXARCH_REACHES_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This mob will spawn once the Exarch reaches 25%. If you want the extra loot, the Exarch must stay alive until he spawns.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "该怪物会在大主教的生命值降至25%时出现。如果你想要额外战利品，必须让大主教存活到它出现。",
+		-- TODO: tw = "",
+	},
+});
+
 local SHIRRAK = 523;
 local EXARCH_MALADAAR = 524;
 
@@ -126,7 +165,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, 
 						}),
 						objective(2, {	-- 0/1 Soul Mirror
 							provider = { "i", 28283 },	-- Soul Mirror
-							description = "The soul mirror is located in the same chamber you pick up the quest from D'ore in Auchenai Crypts.\n\nDO NOT LEAVE WITHOUT IT.",
+							description = THE_SOUL_MIRROR_IS_LOCATED_IN_THE_SAME_DESCRIPTION,
 						}),
 					},
 				}),
@@ -135,16 +174,16 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, 
 			Difficulty(DIFFICULTY.DUNGEON.MULTI.NORMAL_HEROIC).AddGroups({
 				n(COMMON_BOSS_DROPS, {
 					i(28558, {	-- Spirit Shard
-						description = "Spirit Shards are currency tokens dropped by bosses in the Auchindoun instances. For shards to drop the player's faction must control the five Spirit Towers in the Bone Wastes. Bosses in the Mana-Tombs and Auchenai Crypts drop one shard each; bosses in the Sethekk Halls and Shadow Labyrinth drop two each. These can be used to buy gear from Spirit Sage at Allerian Stronghold (Alliance) / Stonebreaker Hold (Horde).",
+						description = [[~L.SPIRIT_SHARDS_ARE_CURRENCY_TOKENS_DROPPED_BY_BOSSES_DESCRIPTION]],
 						timeline = { REMOVED_8_0_1 },
 					}),
 					currency(1704, {	-- Spirit Shard
 						timeline = { ADDED_8_0_1 },
-						description =	-- From 9.1.5 (specific patch unconfirmed) this currency can be obtained regardless of whom controls the Spirit Towers in the Bone Wastes. This could have been true already from 8.0.1, but no reports seems to confirm it.
+						-- From 9.1.5 (specific patch unconfirmed) this currency can be obtained regardless of whom controls the Spirit Towers in the Bone Wastes. This could have been true already from 8.0.1, but no reports seems to confirm it.
 							-- #if AFTER 9.1.5
-							"Spirit Shards are currency tokens dropped by bosses in the Auchindoun instances. Bosses drop one shard each. These can be used to buy gear from Spirit Sage at Allerian Stronghold (Alliance) / Stonebreaker Hold (Horde).",
+							description = [[~L.SPIRIT_SHARDS_ARE_CURRENCY_TOKENS_DROPPED_BY_BOSSES_9833D_DESCRIPTION]],
 							-- #else
-							"Spirit Shards are currency tokens dropped by bosses in the Auchindoun instances. For shards to drop the player's faction must control the five Spirit Towers in the Bone Wastes. Bosses drop one shard each. These can be used to buy gear from Spirit Sage at Allerian Stronghold (Alliance) / Stonebreaker Hold (Horde).",
+							description = [[~L.SPIRIT_SHARDS_ARE_CURRENCY_TOKENS_DROPPED_BY_BOSSES_1A78D_DESCRIPTION]],
 							-- #endif
 					}),
 				}),
@@ -208,7 +247,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, 
 					applyclassicphase(TBC_PHASE_ONE, i(23572)),	-- Primal Nether
 					i(33836),	-- The Exarch's Soul Gem (QI!)
 					n(18478, {	-- Avatar of the Fallen
-						description = "This mob will spawn once the Exarch reaches 25%. If you want the extra loot, the Exarch must stay alive until he spawns.",
+						description = THIS_MOB_WILL_SPAWN_ONCE_THE_EXARCH_REACHES_DESCRIPTION,
 						groups = {
 							i(27878),	-- Auchenai Death Shroud
 							i(27877),	-- Draenic Wildstaff
@@ -224,7 +263,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, 
 			Difficulty(DIFFICULTY.DUNGEON.MULTI.NORMAL_HEROIC).AddGroups({
 				n(COMMON_BOSS_DROPS, {
 					i(28558, {	-- Spirit Shard
-						description = "Spirit Shards are currency tokens dropped by bosses in the Auchindoun instances. For shards to drop the player's faction must control the five Spirit Towers in the Bone Wastes. Bosses in the Mana-Tombs and Auchenai Crypts drop one shard each; bosses in the Sethekk Halls and Shadow Labyrinth drop two each. These can be used to buy gear from Spirit Sage at Allerian Stronghold (Alliance) / Stonebreaker Hold (Horde).",
+						description = [[~L.SPIRIT_SHARDS_ARE_CURRENCY_TOKENS_DROPPED_BY_BOSSES_DESCRIPTION]],
 						timeline = { REMOVED_8_0_1 },
 					}),
 				}),
@@ -257,7 +296,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, 
 			}),
 			Difficulty(DIFFICULTY.DUNGEON.HEROIC, {
 				-- #if BEFORE 4.2.0
-				description = "You need to have a key to the instance in order to access this mode.",
+				description = [[~L.YOU_NEED_TO_HAVE_A_KEY_TO_THE_DESCRIPTION]],
 				attunement = {
 					{ "i", 30633 },	-- Auchenai Key
 					-- #if ANYCLASSIC
@@ -307,7 +346,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, 
 					applyclassicphase(TBC_PHASE_ONE, i(23572)),	-- Primal Nether
 					i(33836),	-- The Exarch's Soul Gem (QI!)
 					n(18478, {	-- Avatar of the Fallen
-						description = "This mob will spawn once the Exarch reaches 25%. If you want the extra loot, the Exarch must stay alive until he spawns.",
+						description = THIS_MOB_WILL_SPAWN_ONCE_THE_EXARCH_REACHES_DESCRIPTION,
 						groups = {
 							i(27878),	-- Auchenai Death Shroud
 							i(27877),	-- Draenic Wildstaff

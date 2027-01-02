@@ -3,6 +3,81 @@
 -----------------------------------------------------
 
 ------ Encounter Constants ------
+
+-- Descriptions used by this file.
+local DEALER_VIJAAD_APPEARS_UPON_DEFEATING_DARKWEAVER_SYTH_DESCRIPTION = createLocalizationString({
+	readable = "Dealer Vijaad appears upon defeating Darkweaver Syth.",
+	constant = "DEALER_VIJAAD_APPEARS_UPON_DEFEATING_DARKWEAVER_SYTH_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Dealer Vijaad appears upon defeating Darkweaver Syth.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "击败暗织者赛斯后会出现商人维贾德。",
+		-- TODO: tw = "",
+	},
+});
+local FOUND_ON_THE_FLOOR_IN_THE_CENTER_OF_DESCRIPTION = createLocalizationString({
+	readable = "Found on the floor in the center of the room before Talon King Ikiss.",
+	constant = "FOUND_ON_THE_FLOOR_IN_THE_CENTER_OF_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Found on the floor in the center of the room before Talon King Ikiss.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "位于利爪之王艾吉斯之前房间中央的地板上。",
+		-- TODO: tw = "",
+	},
+});
+local YOU_CAN_LOOT_THIS_FROM_THE_TALON_KINGS_DESCRIPTION = createLocalizationString({
+	readable = "You can loot this from the Talon King's Coffer after Patch 2.3.0, before that (and perh...",
+	constant = "YOU_CAN_LOOT_THIS_FROM_THE_TALON_KINGS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "You can loot this from the Talon King's Coffer after Patch 2.3.0, before that (and perhaps in TBC Classic), you would loot it from his corpse.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在2.3.0补丁之后，你可以从利爪之王的保险箱中拾取此物品；在此之前（或许在《燃烧的远征》怀旧服中），你需要从他的尸体上拾取。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_SPECIAL_ENCOUNTER_CAN_BE_STARTED_BY_A_DESCRIPTION = createLocalizationString({
+	readable = "This special encounter can be started by a Druid that has completed the 'Vanquish the R...",
+	constant = "THIS_SPECIAL_ENCOUNTER_CAN_BE_STARTED_BY_A_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This special encounter can be started by a Druid that has completed the 'Vanquish the Raven God' quest chain. It's the same quest chain that grants them Swift Flight Form, so if you see a speedy flappy boi out in the world and they join your dungeon group, you're pretty much guaranteed to have a shot at this... unless they forget the quest item (in the keyring) used to summon him. :)\n\nDruids: You can right click this boss to see the quest chain you need to finish.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "此特殊遭遇可由已完成“击败乌鸦之神”任务链的德鲁伊开启。该任务链同样会奖励他们迅捷飞行形态，所以如果你在野外看到一只飞得飞快的毛茸茸大鸟，而它加入了你的副本队伍，那你基本就稳拿这次机会了……除非它忘了带召唤首领所需的任务物品（在钥匙链里）。:)\n\n德鲁伊：你可以右键点击此首领，查看你需要完成的任务链。",
+		-- TODO: tw = "",
+	},
+});
+
 local SYTH = 541;
 local ANZU = 542;
 local IKISS = 543;
@@ -85,7 +160,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, 
 					groups = { i(32449) },	-- Essence-Infused Moonstone
 				})),
 				q(29607, {	-- Eyes of Desire
-					description = "Dealer Vijaad appears upon defeating Darkweaver Syth.",
+					description = DEALER_VIJAAD_APPEARS_UPON_DEFEATING_DARKWEAVER_SYTH_DESCRIPTION,
 					qg = 54847,	-- Dealer Vijaad
 					timeline = { ADDED_4_3_0 },
 					lvl = lvlsquish(65, 65, 15),
@@ -105,7 +180,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, 
 					groups = {
 						objective(1, {	-- 0/1 The Saga of Terokk
 							provider = { "i", 27634 },	-- The Saga of Terokk
-							description = "Found on the floor in the center of the room before Talon King Ikiss.",
+							description = FOUND_ON_THE_FLOOR_IN_THE_CENTER_OF_DESCRIPTION,
 						}),
 						objective(2, {	-- 0/1 Terokk's Mask
 							provider = { "i", 27633 },	-- Terokk's Mask
@@ -168,16 +243,16 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, 
 			Difficulty(DIFFICULTY.DUNGEON.MULTI.NORMAL_HEROIC).AddGroups({
 				CommonBossDrops({
 					i(28558, {	-- Spirit Shard
-						description = "Spirit Shards are currency tokens dropped by bosses in the Auchindoun instances. For shards to drop the player's faction must control the five Spirit Towers in the Bone Wastes. Bosses in the Mana-Tombs and Auchenai Crypts drop one shard each; bosses in the Sethekk Halls and Shadow Labyrinth drop two each. These can be used to buy gear from Spirit Sage at Allerian Stronghold (Alliance) / Stonebreaker Hold (Horde).",
+						description = [[~L.SPIRIT_SHARDS_ARE_CURRENCY_TOKENS_DROPPED_BY_BOSSES_DESCRIPTION]],
 						timeline = { REMOVED_8_0_1 },
 					}),
 					currency(1704, {	-- Spirit Shard
 						timeline = { ADDED_8_0_1 },
-						description =	-- From 9.1.5 (specific patch unconfirmed) this currency can be obtained regardless of whom controls the Spirit Towers in the Bone Wastes. This could have been true already from 8.0.1, but no reports seems to confirm it.
+						-- From 9.1.5 (specific patch unconfirmed) this currency can be obtained regardless of whom controls the Spirit Towers in the Bone Wastes. This could have been true already from 8.0.1, but no reports seems to confirm it.
 							-- #if AFTER 9.1.5
-							"Spirit Shards are currency tokens dropped by bosses in the Auchindoun instances. Bosses drop one shard each. These can be used to buy gear from Spirit Sage at Allerian Stronghold (Alliance) / Stonebreaker Hold (Horde).",
+							description = [[~L.SPIRIT_SHARDS_ARE_CURRENCY_TOKENS_DROPPED_BY_BOSSES_9833D_DESCRIPTION]],
 							-- #else
-							"Spirit Shards are currency tokens dropped by bosses in the Auchindoun instances. For shards to drop the player's faction must control the five Spirit Towers in the Bone Wastes. Bosses drop one shard each. These can be used to buy gear from Spirit Sage at Allerian Stronghold (Alliance) / Stonebreaker Hold (Horde).",
+							description = [[~L.SPIRIT_SHARDS_ARE_CURRENCY_TOKENS_DROPPED_BY_BOSSES_1A78D_DESCRIPTION]],
 							-- #endif
 					}),
 				}),
@@ -212,7 +287,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, 
 					i(27925),	-- Ravenclaw Band
 					i(27981),	-- Sethekk Oracle Cloak
 					i(27991, {	-- Shadow Labyrinth Key
-						description = "You can loot this from the Talon King's Coffer after Patch 2.3.0, before that (and perhaps in TBC Classic), you would loot it from his corpse.",
+						description = YOU_CAN_LOOT_THIS_FROM_THE_TALON_KINGS_DESCRIPTION,
 						timeline = { REMOVED_4_0_3 },
 					}),
 					i(27776),	-- Shoulderpads of Assassination
@@ -263,7 +338,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, 
 			Difficulty(DIFFICULTY.DUNGEON.MULTI.NORMAL_HEROIC).AddGroups({
 				CommonBossDrops({
 					i(28558, {	-- Spirit Shard
-						description = "Spirit Shards are currency tokens dropped by bosses in the Auchindoun instances. For shards to drop the player's faction must control the five Spirit Towers in the Bone Wastes. Bosses in the Mana-Tombs and Auchenai Crypts drop one shard each; bosses in the Sethekk Halls and Shadow Labyrinth drop two each. These can be used to buy gear from Spirit Sage at Allerian Stronghold (Alliance) / Stonebreaker Hold (Horde).",
+						description = [[~L.SPIRIT_SHARDS_ARE_CURRENCY_TOKENS_DROPPED_BY_BOSSES_DESCRIPTION]],
 						timeline = { REMOVED_8_0_1 },
 					}),
 				}),
@@ -295,7 +370,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, 
 					i(27925),	-- Ravenclaw Band
 					i(27981),	-- Sethekk Oracle Cloak
 					i(27991, {	-- Shadow Labyrinth Key
-						description = "You can loot this from the Talon King's Coffer after Patch 2.3.0, before that (and perhaps in TBC Classic), you would loot it from his corpse.",
+						description = YOU_CAN_LOOT_THIS_FROM_THE_TALON_KINGS_DESCRIPTION,
 						timeline = { REMOVED_4_0_3 },
 					}),
 					i(27776),	-- Shoulderpads of Assassination
@@ -316,7 +391,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, 
 			}),
 			Difficulty(DIFFICULTY.DUNGEON.HEROIC, {
 				-- #if BEFORE 4.2.0
-				description = "You need to have a key to the instance in order to access this mode.",
+				description = [[~L.YOU_NEED_TO_HAVE_A_KEY_TO_THE_DESCRIPTION]],
 				attunement = {
 					{ "i", 30633 },	-- Auchenai Key
 					-- #if ANYCLASSIC
@@ -342,7 +417,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, 
 				}),
 				applyclassicphase(TBC_PHASE_TWO_SWIFTFLIGHTFORM, e(542, {	-- Anzu
 					-- #if BEFORE 4.0.1
-					description = "This special encounter can be started by a Druid that has completed the 'Vanquish the Raven God' quest chain. It's the same quest chain that grants them Swift Flight Form, so if you see a speedy flappy boi out in the world and they join your dungeon group, you're pretty much guaranteed to have a shot at this... unless they forget the quest item (in the keyring) used to summon him. :)\n\nDruids: You can right click this boss to see the quest chain you need to finish.",
+					description = THIS_SPECIAL_ENCOUNTER_CAN_BE_STARTED_BY_A_DESCRIPTION,
 					sourceQuest = 11001,	-- Vanquish the Raven God
 					timeline = { ADDED_2_1_0 },
 					cost = { { "i", 32449, 1 } },	-- Essence-Infused Moonstone

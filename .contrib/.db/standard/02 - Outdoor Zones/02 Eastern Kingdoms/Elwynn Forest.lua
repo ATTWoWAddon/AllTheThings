@@ -2,6 +2,98 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local THIS_QUEST_GETS_MARKED_AS_COMPLETED_WHEN_YOU_4D67F_DESCRIPTION = createLocalizationString({
+	readable = "This quest gets marked as completed when you complete the quest 'Rest and Relaxation' (...",
+	constant = "THIS_QUEST_GETS_MARKED_AS_COMPLETED_WHEN_YOU_4D67F_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This quest gets marked as completed when you complete the quest 'Rest and Relaxation' (37112).",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "当你完成“休息和放松”（37112）任务后，此任务会被标记为已完成。",
+		-- TODO: tw = "",
+	},
+});
+local FOUND_COMMONLY_AROUND_THE_SMALL_FARMHOUSE_SW_OF_DESCRIPTION = createLocalizationString({
+	readable = "Found commonly around the small farmhouse SW of Northshire and on Sunstrider Isle.",
+	constant = "FOUND_COMMONLY_AROUND_THE_SMALL_FARMHOUSE_SW_OF_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Found commonly around the small farmhouse SW of Northshire and on Sunstrider Isle.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "常见于北郡西南方的小农舍周围以及逐日岛。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_QUEST_IS_AVAILABLE_TO_HUMANS_UPON_REACHING_DESCRIPTION = createLocalizationString({
+	readable = "This quest is available to Humans upon reaching level 10.",
+	constant = "THIS_QUEST_IS_AVAILABLE_TO_HUMANS_UPON_REACHING_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This quest is available to Humans upon reaching level 10.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "人类达到10级后可接取此任务。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_QUEST_IS_AVAILABLE_TO_HUMANS_UPON_REACHING_9BFA0_DESCRIPTION = createLocalizationString({
+	readable = "This quest is available to Humans upon reaching level 20.",
+	constant = "THIS_QUEST_IS_AVAILABLE_TO_HUMANS_UPON_REACHING_9BFA0_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This quest is available to Humans upon reaching level 20.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "人类达到20级后可接取此任务。",
+		-- TODO: tw = "",
+	},
+});
+local THE_PAMPHLET_THAT_STARTS_THIS_QUEST_IS_SENT_C627F_DESCRIPTION = createLocalizationString({
+	readable = "The pamphlet that starts this quest is sent to Humans in their Mailbox upon reaching th...",
+	constant = "THE_PAMPHLET_THAT_STARTS_THIS_QUEST_IS_SENT_C627F_DESCRIPTION",
+	export = true,
+	text = {
+		en = "The pamphlet that starts this quest is sent to Humans in their Mailbox upon reaching the specified level.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "开启此任务的小册子会在人类达到指定等级时发送到其邮箱。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(EASTERN_KINGDOMS, ELWYNN_FOREST, {
 	lore = "Elwynn Forest is the starting zone for Human characters. It is a lush valley with farmers and loggers, with Stormwind City at its center. The mines are infested by kobolds and the farmlands have been taken over by the Defias.",
 	icon =
@@ -1294,7 +1386,7 @@ maproot(EASTERN_KINGDOMS, ELWYNN_FOREST, {
 					}),
 					q(2158, {	-- Rest and Relaxation
 						-- #if AFTER 6.0.2
-						description = "This quest gets marked as completed when you complete the quest 'Rest and Relaxation' (37112).",
+						description = THIS_QUEST_GETS_MARKED_AS_COMPLETED_WHEN_YOU_4D67F_DESCRIPTION,
 						-- #endif
 						qg = 6774,	-- Falkhaan Isenstrider
 						coords = {
@@ -1925,7 +2017,7 @@ maproot(EASTERN_KINGDOMS, ELWYNN_FOREST, {
 			groups = {
 				pet(374),	-- Black Lamb (PET!)
 				pet(459, {	-- Cat (PET!)
-					description = "Found commonly around the small farmhouse SW of Northshire and on Sunstrider Isle.",
+					description = FOUND_COMMONLY_AROUND_THE_SMALL_FARMHOUSE_SW_OF_DESCRIPTION,
 				}),
 				pet(447),	-- Fawn (PET!)
 				pet(378),	-- Rabbit (PET!)
@@ -2366,7 +2458,7 @@ maproot(EASTERN_KINGDOMS, ELWYNN_FOREST, {
 					}),
 					i(1191, {	-- Bag of Marbles
 						-- #if BEFORE CATA
-						description = "One of the single best PvE defensive cooldowns. Choose your targets wisely... Save for Patchwerk!",
+						description = [[~L.ONE_OF_THE_SINGLE_BEST_PVE_DEFENSIVE_COOLDOWNS_DESCRIPTION]],
 						-- #endif
 						timeline = { REMOVED_4_0_3 },
 					}),
@@ -2436,11 +2528,10 @@ maproot(EASTERN_KINGDOMS, ELWYNN_FOREST, {
 			}),
 			q(32618, {	-- Learn To Ride
 				-- #if BEFORE 10.1.5
-				description =
 					-- #if AFTER SL
-					"This quest is available to Humans upon reaching level 10.",
+					description = THIS_QUEST_IS_AVAILABLE_TO_HUMANS_UPON_REACHING_DESCRIPTION,
 					-- #else
-					"This quest is available to Humans upon reaching level 20.",
+					description = THIS_QUEST_IS_AVAILABLE_TO_HUMANS_UPON_REACHING_9BFA0_DESCRIPTION,
 					-- #endif
 				-- #endif
 				timeline = { ADDED_5_2_0, REMOVED_10_1_5 },
@@ -2457,7 +2548,7 @@ maproot(EASTERN_KINGDOMS, ELWYNN_FOREST, {
 				lvl = 10,
 			}),
 			q(14079, {	-- Learn to Ride in Elwynn Forest
-				description = "The pamphlet that starts this quest is sent to Humans in their Mailbox upon reaching the specified level.",
+				description = THE_PAMPHLET_THAT_STARTS_THIS_QUEST_IS_SENT_C627F_DESCRIPTION,
 				qs = 46875,	-- Riding Training Pamphlet (QS!)
 				timeline = { ADDED_3_3_0, REMOVED_4_0_1 },
 				races = { HUMAN },
@@ -2522,7 +2613,7 @@ maproot(EASTERN_KINGDOMS, ELWYNN_FOREST, {
 				lvl = lvlsquish(5, 5, 1),
 			}),
 			q(7678, {	-- Palomino Exchange
-				description = "If you are one of the poor unfortunate souls that turned in your unique mount for one of the generic mounts, I'm so sorry.",
+				description = [[~L.IF_YOU_ARE_ONE_OF_THE_POOR_UNFORTUNATE_EFC69_DESCRIPTION]],
 				qg = 384,	-- Katie Hunter
 				coord = { 84.0, 65.4, ELWYNN_FOREST },
 				timeline = { REMOVED_1_4_0 },
@@ -2858,7 +2949,7 @@ maproot(EASTERN_KINGDOMS, ELWYNN_FOREST, {
 				lvl = lvlsquish(6, 6, 1),
 			}),
 			q(7677, {	-- White Stallion Exchange
-				description = "If you are one of the poor unfortunate souls that turned in your unique mount for one of the generic mounts, I'm so sorry.",
+				description = [[~L.IF_YOU_ARE_ONE_OF_THE_POOR_UNFORTUNATE_EFC69_DESCRIPTION]],
 				qg = 384,	-- Katie Hunter
 				coord = { 84.0, 65.4, ELWYNN_FOREST },
 				timeline = { REMOVED_1_4_0 },
@@ -3087,7 +3178,7 @@ maproot(EASTERN_KINGDOMS, ELWYNN_FOREST, {
 				},
 			}),
 			n(844, {	-- Antonio Perelli <Traveling Salesman>
-				description = "This vendor travels in a big circuit from Elwynn Forest (stopping in Goldshire) to Westfall (stopping in Sentinel Hill) to Duskwood (stopping in Darkshire) to Redridge Mountains (stopping in Lakeshire) and then back to Elwynn Forest. If you cannot find him in this zone, check one of the other three.",
+				description = [[~L.THIS_VENDOR_TRAVELS_IN_A_BIG_CIRCUIT_FROM_DESCRIPTION]],
 				coords = {
 					-- #if AFTER CATA
 					{ 74.4, 41.2, DUSKWOOD },

@@ -1,3 +1,23 @@
+-- Descriptions used by this file.
+local LOCKPICKING_NOW_SKILLS_UP_AS_YOU_LEVEL_YOU_DESCRIPTION = createLocalizationString({
+	readable = "Lockpicking now skills up as you level, you no longer need to practice. Hovering over y...",
+	constant = "LOCKPICKING_NOW_SKILLS_UP_AS_YOU_LEVEL_YOU_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Lockpicking now skills up as you level, you no longer need to practice. Hovering over your Pick Lock ability will show the current level of box you can open.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "开锁技能现在会随你的等级提升而增长，你不再需要练习。将鼠标悬停在“开锁”技能上，会显示你当前能打开的箱子等级。",
+		-- TODO: tw = "",
+	},
+});
+
 ExportDB.OnUpdateDB.ForLockpicking = [[~function(t)
 	if _.Settings.Collectibles.Recipes then
 		t.collectible = true;
@@ -56,9 +76,9 @@ ExportDB.OnTooltipDB.ForLockpicking = [[~function(t, tooltipInfo)
 end]];
 root(ROOTS.Professions, lockpicking({
 	-- #if AFTER CATA
-	description = "Lockpicking now skills up as you level, you no longer need to practice. Hovering over your Pick Lock ability will show the current level of box you can open.",
+	description = LOCKPICKING_NOW_SKILLS_UP_AS_YOU_LEVEL_YOU_DESCRIPTION,
 	-- #else
-	description = "Lockpicking needs to be leveled up by practicing on lockboxes found in the world and junkboxes looted by using your pickpocket ability on appropriately leveled mobs.",
+	description = [[~L.LOCKPICKING_NEEDS_TO_BE_LEVELED_UP_BY_PRACTICING_DESCRIPTION]],
 	-- TODO: Maybe add a thing in the tooltip for suggestions on where to level next?
 	-- #endif
 	-- This makes it ignore the profession requirement.

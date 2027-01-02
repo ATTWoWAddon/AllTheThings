@@ -2,6 +2,134 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local FOUND_AROUND_THE_DRAGON_WASTES_DESCRIPTION = createLocalizationString({
+	readable = "Found around The Dragon Wastes.",
+	constant = "FOUND_AROUND_THE_DRAGON_WASTES_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Found around The Dragon Wastes.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "可在巨龙废土周围找到。",
+		-- TODO: tw = "",
+	},
+});
+local MUST_BE_ON_OR_HAVE_COMPLETED_PREVENT_THE_DESCRIPTION = createLocalizationString({
+	readable = "Must be on or have completed Prevent the Accord.",
+	constant = "MUST_BE_ON_OR_HAVE_COMPLETED_PREVENT_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Must be on or have completed |cFFFFD700Prevent the Accord|r.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "必须正在做或已完成|cFFFFD700阻止协定|r。",
+		-- TODO: tw = "",
+	},
+});
+local THE_BREADCRUMB_QUESTS_HAVE_COLLECTIBLE_REWARDS_MAKE_SURE_DESCRIPTION = createLocalizationString({
+	readable = "The breadcrumb quests have collectible rewards. Make sure to do one of them before pick...",
+	constant = "THE_BREADCRUMB_QUESTS_HAVE_COLLECTIBLE_REWARDS_MAKE_SURE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "The breadcrumb quests have collectible rewards. Make sure to do one of them before picking up this quest!",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "引路任务有可收藏的奖励。务必在接取此任务前完成其中一个！",
+		-- TODO: tw = "",
+	},
+});
+local MUST_BE_ON_OR_HAVE_COMPLETED_KILL_THE_DESCRIPTION = createLocalizationString({
+	readable = "Must be on or have completed Kill the Cultists for the item to drop.",
+	constant = "MUST_BE_ON_OR_HAVE_COMPLETED_KILL_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Must be on or have completed |cFFFFD700Kill the Cultists|r for the item to drop.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "必须正在做或已完成|cFFFFD700杀死邪教徒|r，该物品才会掉落。",
+		-- TODO: tw = "",
+	},
+});
+local MUST_BE_ON_OR_HAVE_COMPLETED_TORTURE_THE_DESCRIPTION = createLocalizationString({
+	readable = "Must be on or have completed Torture the Torturer.",
+	constant = "MUST_BE_ON_OR_HAVE_COMPLETED_TORTURE_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Must be on or have completed |cFFFFD700Torture the Torturer|r.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "必须正在做或已完成|cFFFFD700折磨拷问者|r。",
+		-- TODO: tw = "",
+	},
+});
+local EXPECT_TO_KILL_HUNDREDS_OF_ACTIC_GRIZZLY_BEARS_DESCRIPTION = createLocalizationString({
+	readable = "Expect to kill hundreds of Actic Grizzly bears before seeing this tome drop.",
+	constant = "EXPECT_TO_KILL_HUNDREDS_OF_ACTIC_GRIZZLY_BEARS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Expect to kill hundreds of Actic Grizzly bears before seeing this tome drop.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "做好击杀数百只北极灰熊才能看到这本典籍掉落的准备。",
+		-- TODO: tw = "",
+	},
+});
+local ONLY_DROPS_FROM_FOREMAN_KALEIKI_WHO_SPAWNS_DURING_DESCRIPTION = createLocalizationString({
+	readable = "Only drops from Foreman Kaleiki, who spawns during the Horde quest 'A Means to an End'....",
+	constant = "ONLY_DROPS_FROM_FOREMAN_KALEIKI_WHO_SPAWNS_DURING_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Only drops from Foreman Kaleiki, who spawns during the Horde quest 'A Means to an End'. The questline starts at Venomspite, and Foreman Kaleiki can be spawned as many times as needed.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "仅由工头卡雷基掉落，他会在部落任务《达到目的的手段》期间刷新。该任务线从怨毒镇开始，工头卡雷基可以根据需要重复刷新任意多次。",
+		-- TODO: tw = "",
+	},
+});
+
 ExportDB.OnTooltipDB.TheKaluak = [[~function(t, tooltipInfo)
 	local reputation = t.reputation;
 	if reputation < 42000 then
@@ -99,7 +227,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 				}},
 				groups = {
 					pet(537, {	-- Dragonbone Hatchling (PET!)
-						description = "Found around The Dragon Wastes.",
+						description = FOUND_AROUND_THE_DRAGON_WASTES_DESCRIPTION,
 						coords = {
 							{ 52.5, 26.0, DRAGONBLIGHT },
 							{ 62.5, 29.5, DRAGONBLIGHT },
@@ -305,7 +433,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					},
 				}),
 				q(12055, {	-- A Strange Device (A)
-					description = "Must be on or have completed |cFFFFD700Prevent the Accord|r.",
+					description = MUST_BE_ON_OR_HAVE_COMPLETED_PREVENT_THE_DESCRIPTION,
 					sourceQuest = 12000,	-- Rifle the Bodies (A)
 					qs = 36742,	-- Goramosh's Strange Device (QS!)
 					coord = { 19.5, 58.1, DRAGONBLIGHT },
@@ -313,7 +441,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					crs = { 26349 },	-- Goramosh
 				}),
 				q(12059, {	-- A Strange Device (H)
-					description = "Must be on or have completed |cFFFFD700Prevent the Accord|r.",
+					description = MUST_BE_ON_OR_HAVE_COMPLETED_PREVENT_THE_DESCRIPTION,
 					sourceQuest = 11999,	-- Rifle the Bodies (H)
 					qs = 36746,	-- Goramosh's Strange Device (QS!)
 					coord = { 19.5, 58.1, DRAGONBLIGHT },
@@ -1240,7 +1368,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					},
 				}),
 				q(11958, {	-- Let Nothing Go To Waste
-					description = "The breadcrumb quests have collectible rewards. Make sure to do one of them before picking up this quest!",
+					description = THE_BREADCRUMB_QUESTS_HAVE_COLLECTIBLE_REWARDS_MAKE_SURE_DESCRIPTION,
 					sourceQuests = {
 						12117,	-- Travel to Moa'ki Harbor (Borean Tundra)
 						12118,	-- Travel to Moa'ki Harbor (Howling Fjord)
@@ -2512,7 +2640,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					crs = { 27680 },	-- Dahlia Suntouch
 				}),
 				q(12168, {	-- The Favor of Zangus
-					description = "Must be on or have completed |cFFFFD700Kill the Cultists|r for the item to drop.",
+					description = MUST_BE_ON_OR_HAVE_COMPLETED_KILL_THE_DESCRIPTION,
 					sourceQuest = 12167,	-- Kill the Cultists
 					qs = 36958,	-- The Favor of Zangus (QS!)
 					races = ALLIANCE_ONLY,
@@ -2802,7 +2930,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					},
 				}),
 				q(12271, {	-- The Rod of Compulsion
-					description = "Must be on or have completed |cFFFFD700Torture the Torturer|r.",
+					description = MUST_BE_ON_OR_HAVE_COMPLETED_TORTURE_THE_DESCRIPTION,
 					sourceQuest = 12245,	-- No Mercy for the Captured
 					qs = 37432,	-- Torturer's Rod (QS!)
 					coord = { 69.7, 71.9, DRAGONBLIGHT },
@@ -3298,7 +3426,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 						}, {	-- Revered
 							i(44200),	-- Ancestral Sinew Wristguards
 							i(50370, {	-- Arcanum of Blissful Mending
-								description = "This version is only visible on the vendor when you aren't at the required reputation to purchase it yet on your current character.",
+								description = [[~L.THIS_VERSION_IS_ONLY_VISIBLE_ON_THE_VENDOR_DESCRIPTION]],
 								timeline = { REMOVED_5_0_4 },
 								filterID = CONSUMABLES,
 							}),
@@ -3389,12 +3517,12 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					crs = { 27333 },	-- Onslaught Mason
 				}),
 				i(120137, {	-- Tome of Polymorph: Polar Bear Cub (CI!)
-					description = "Expect to kill hundreds of Actic Grizzly bears before seeing this tome drop.",
+					description = EXPECT_TO_KILL_HUNDREDS_OF_ACTIC_GRIZZLY_BEARS_DESCRIPTION,
 					timeline = { ADDED_6_0_2 },
 					crs = { 26482 },	-- Arctic Grizzly
 				}),
 				i(38262, {	-- Well-Worn Bat
-					description = "Only drops from Foreman Kaleiki, who spawns during the Horde quest 'A Means to an End'. The questline starts at Venomspite, and Foreman Kaleiki can be spawned as many times as needed.",
+					description = ONLY_DROPS_FROM_FOREMAN_KALEIKI_WHO_SPAWNS_DURING_DESCRIPTION,
 					coord = { 68.2, 74.2, DRAGONBLIGHT },
 					crs = {
 						27238,	-- Foreman Kaleiki

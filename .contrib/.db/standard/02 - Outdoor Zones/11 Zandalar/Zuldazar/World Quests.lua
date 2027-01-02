@@ -897,7 +897,7 @@ maproot(ZANDALAR, ZULDAZAR, {
 						coord = { 49.0, 29.2, ZULDAZAR },
 					}),
 					n(134717, {	-- Umbra'rix
-						description = "This rare is only up when its associated world quest is active.",
+						description = [[~L.THIS_RARE_IS_ONLY_UP_WHEN_ITS_ASSOCIATED_DESCRIPTION]],
 						questID = 50673,
 						isDaily = true,	-- this questID seems to reset / trigger again when you complete the WQ
 						coord = { 49.0, 29.2, ZULDAZAR },

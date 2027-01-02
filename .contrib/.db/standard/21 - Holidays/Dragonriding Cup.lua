@@ -2,6 +2,26 @@
 --     H O L I D A Y S  M O D U L E       --
 --------------------------------------------
 
+-- Descriptions used by this file.
+local FOR_EACH_ACHIEVEMENT_IN_THE_DRAGONRIDING_CUP_PLAYERS_DESCRIPTION = createLocalizationString({
+	readable = "For each achievement in the Dragonriding Cup players earn one badge, with up to 9 badge...",
+	constant = "FOR_EACH_ACHIEVEMENT_IN_THE_DRAGONRIDING_CUP_PLAYERS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "For each achievement in the Dragonriding Cup players earn one badge, with up to 9 badges available per race track by obtaining gold in all three courses.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在驭龙术杯中，每个成就都会让玩家获得一枚徽章；每条赛道最多可获得 9 枚徽章，需要在该赛道的普通、进阶和反向三种模式下都获得金牌。",
+		-- TODO: tw = "",
+	},
+});
+
 local DRAGONRIDING_CUP_ROOT = createHeader({
 	readable = "Dragonriding Cup",
 	constant = "DRAGONRIDING_CUP_HEADER",
@@ -3885,7 +3905,7 @@ root(ROOTS.Holidays, skyriding(applyevent(EVENTS.DRAGONRIDING_CUP, n(DRAGONRIDIN
 		}))),
 		n(ACHIEVEMENTS, {
 			currency(RIDERS_OF_AZEROTH_BADGE, {
-				description = "For each achievement in the Dragonriding Cup players earn one badge, with up to 9 badges available per race track by obtaining gold in all three courses.",
+				description = FOR_EACH_ACHIEVEMENT_IN_THE_DRAGONRIDING_CUP_PLAYERS_DESCRIPTION,
 			}),
 		}),
 		n(VENDORS, {

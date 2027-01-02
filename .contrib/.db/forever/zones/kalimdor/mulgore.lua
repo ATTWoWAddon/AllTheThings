@@ -2,6 +2,26 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local USE_THE_PROVIDED_TOXIN_EXTRACTOR_ON_GNAWED_CORPSES_DESCRIPTION = createLocalizationString({
+	readable = "Use the provided Toxin Extractor on Gnawed Corpses at Gloomrise.",
+	constant = "USE_THE_PROVIDED_TOXIN_EXTRACTOR_ON_GNAWED_CORPSES_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Use the provided Toxin Extractor on Gnawed Corpses at Gloomrise.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在幽暗岭的被啃食尸体上使用提供的毒素提取器。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(MAP.KALIMDOR, MAP.MULGORE, {
 	lore = "A land of windswept mesas and grassy plains, Mulgore is the tauren's ancestral homeland. Centaur often send raiding parties into Mulgore, and the tauren, now with the help of their Horde allies, beat them back. Tauren are naturally a nomadic people, and their tent cities are scattered across the landscape and change with the seasons and the weather.\n\nNow that they are members of the Horde, the tauren have constructed several permanent settlements, including fortified Dalsh-Beran and their capital of Thunder Bluff.",
 	icon = 236809,
@@ -106,7 +126,7 @@ maproot(MAP.KALIMDOR, MAP.MULGORE, {
 						groups = {
 							recipe(8071),	-- Stoneskin Totem
 							i(5175, {	-- Earth Totem
-								description = "You must keep this in your bags forever.",
+								description = [[~L.YOU_MUST_KEEP_THIS_IN_YOUR_BAGS_FOREVER_DESCRIPTION]],
 							}),
 						},
 					}),
@@ -1327,7 +1347,7 @@ maproot(MAP.KALIMDOR, MAP.MULGORE, {
 				lvl = 23,	-- Required level; quest level 30.
 				groups = {
 					objective(1, {	-- 0/5 Gloomrise Toxin Sample
-						description = "Use the provided Toxin Extractor on Gnawed Corpses at Gloomrise.",
+						description = USE_THE_PROVIDED_TOXIN_EXTRACTOR_ON_GNAWED_CORPSES_DESCRIPTION,
 						provider = { "i", 273001 },	-- Gloomrise Toxin Sample
 						cr = 264096,	-- Gnawed Corpse
 					}),
@@ -1668,7 +1688,7 @@ maproot(MAP.KALIMDOR, MAP.MULGORE, {
 				},
 			}),
 			n(3056, {	-- Ghost Howl
-				description = "For this rare mob to appear at one of its random spawn points, you must first speak to Skorn Whitecloud in Bloodhoof Village. It will then appear within 5 to 30 minutes.",
+				description = [[~L.FOR_THIS_RARE_MOB_TO_APPEAR_AT_ONE_DESCRIPTION]],
 				coords = {
 					{ 39.5, 23.9, MAP.MULGORE },
 					{ 48.0, 24.1, MAP.MULGORE },

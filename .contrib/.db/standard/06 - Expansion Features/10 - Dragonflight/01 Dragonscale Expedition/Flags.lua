@@ -2,6 +2,26 @@
 --      E X P A N S I O N   F E A T U R E S    M O D U L E       --
 -------------------------------------------------------------------
 
+-- Descriptions used by this file.
+local REQUIRES_RESEARCH_CARTOGRAPHERS_FLAG_AT_EXPEDITION_SUPPLY_KIT_DESCRIPTION = createLocalizationString({
+	readable = "Requires Research Cartographer's Flag at Expedition Supply Kit.",
+	constant = "REQUIRES_RESEARCH_CARTOGRAPHERS_FLAG_AT_EXPEDITION_SUPPLY_KIT_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Requires Research Cartographer's Flag at Expedition Supply Kit.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "需要先在探险队补给包中研究“制图师的旗帜”。",
+		-- TODO: tw = "",
+	},
+});
+
 local CARTOGRAPHERS_FLAG = createHeader({
 	readable = "Cartographer's Flag",
 	icon = 1723999,
@@ -15,7 +35,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 		n(CARTOGRAPHERS_FLAG, bubbleDownSelf({ minReputation = { FACTION_DRAGONSCALE_EXPEDITION, 7 } }, {
 			n(ACHIEVEMENTS, {
 				ach(15890, {	-- Dragonscale Expedition: The Highest Peaks
-					description = "Requires Research Cartographer's Flag at Expedition Supply Kit.",
+					description = REQUIRES_RESEARCH_CARTOGRAPHERS_FLAG_AT_EXPEDITION_SUPPLY_KIT_DESCRIPTION,
 					coords = {
 						{ 73.4, 38.8, THE_WAKING_SHORES },
 						{ 56.0, 45.3, THE_WAKING_SHORES },

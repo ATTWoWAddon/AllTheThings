@@ -2,6 +2,26 @@
 --      E X P A N S I O N   F E A T U R E S    M O D U L E       --
 -------------------------------------------------------------------
 
+-- Descriptions used by this file.
+local TRAVELS_TO_DIFFERENT_INNS_EACH_DAY_DESCRIPTION = createLocalizationString({
+	readable = "Travels to different inns each day.",
+	constant = "TRAVELS_TO_DIFFERENT_INNS_EACH_DAY_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Travels to different inns each day.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "每天会前往不同的旅店。",
+		-- TODO: tw = "",
+	},
+});
+
 local ADAMANT_SCALES = 193214;
 local AWAKENED_FIRE = 190321;
 local CONTOURED_FOWLFEATHER = 193053;
@@ -453,7 +473,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 				}},
 			}),
 			n(187444, {	-- Kajithalan <Traveling Dragonbrew Vendor>
-				description = "Travels to different inns each day.",
+				description = TRAVELS_TO_DIFFERENT_INNS_EACH_DAY_DESCRIPTION,
 				coords = {
 					{ 28.0, 60.6, OHNAHRAN_PLAINS },
 					{ 52.6, 69.8, THALDRASZUS },

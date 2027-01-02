@@ -2,6 +2,44 @@
 --      E X P A N S I O N   F E A T U R E S    M O D U L E       --
 -------------------------------------------------------------------
 
+-- Descriptions used by this file.
+local THE_MAGE_TOWER_CHALLENGES_WERE_SOLO_ENCOUNTERS_DESIGNED_DESCRIPTION = createLocalizationString({
+	readable = "The Mage Tower Challenges were solo encounters designed for all of the 36 talent specia...",
+	constant = "THE_MAGE_TOWER_CHALLENGES_WERE_SOLO_ENCOUNTERS_DESIGNED_DESCRIPTION",
+	export = true,
+	text = {
+		en = "The Mage Tower Challenges were solo encounters designed for all of the 36 talent specializations in the game during Legion. They were designed to be challenging, but beatable. Access to these challenges was removed with the BFA Prepatch, 8.0.1.\n\nCongratulations to everyone that worked really hard attempting to collect all of these appearances!\n\n - Crieve (31/36)",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "法师塔挑战是军团再临期间为游戏中全部36个天赋专精设计的单人挑战。它们被设计得富有挑战但可以攻克。随着争霸艾泽拉斯前夕补丁8.0.1的上线，这些挑战的入口已被移除。\n\n恭喜每一位为收集所有这些外观而付出艰辛努力的人！\n\n——克里夫（31/36）",
+		-- TODO: tw = "",
+	},
+});
+local THE_MAGE_TOWER_CHALLENGES_ARE_BACK_MORE_CHALLENGING_DESCRIPTION = createLocalizationString({
+	readable = "The Mage Tower Challenges are back, more challenging than ever. Good luck everyone!",
+	constant = "THE_MAGE_TOWER_CHALLENGES_ARE_BACK_MORE_CHALLENGING_DESCRIPTION",
+	export = true,
+	text = {
+		en = "The Mage Tower Challenges are back, more challenging than ever. Good luck everyone!",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "法师塔挑战回来了，比以往更具挑战。祝大家好运！",
+		-- TODO: tw = "",
+	},
+});
+
 local MageTowerFilter
 -- #if BEFORE BFA
 MageTowerFilter = {u = 41};
@@ -22,7 +60,7 @@ local MageTowerFilter92 =
 root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 	-- Original Legion content
 	n(MAGE_TOWER, bubbleDown(MageTowerFilter, {
-		description = "The Mage Tower Challenges were solo encounters designed for all of the 36 talent specializations in the game during Legion. They were designed to be challenging, but beatable. Access to these challenges was removed with the BFA Prepatch, 8.0.1.\n\nCongratulations to everyone that worked really hard attempting to collect all of these appearances!\n\n - Crieve (31/36)",
+		description = THE_MAGE_TOWER_CHALLENGES_WERE_SOLO_ENCOUNTERS_DESIGNED_DESCRIPTION,
 		groups = {
 			ach(11611, {	-- A Challenging Look
 				timeline = { ADDED_7_2_0, REMOVED_8_0_1 },
@@ -286,7 +324,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 	})),
 	-- Rehashed Permanent content
 	n(MAGE_TOWER, bubbleDown(MageTowerFilter92, {
-		description = "The Mage Tower Challenges are back, more challenging than ever. Good luck everyone!",
+		description = THE_MAGE_TOWER_CHALLENGES_ARE_BACK_MORE_CHALLENGING_DESCRIPTION,
 		groups = {
 			n(ACHIEVEMENTS, {
 				ach(15309),	-- A Towering Success

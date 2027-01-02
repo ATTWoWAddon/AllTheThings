@@ -1,7 +1,27 @@
+-- Descriptions used by this file.
+local NO_KNOWN_SOURCES_CONTACT_CRIEVE_IF_YOU_FIND_DESCRIPTION = createLocalizationString({
+	readable = "No known sources, contact Crieve if you find one!",
+	constant = "NO_KNOWN_SOURCES_CONTACT_CRIEVE_IF_YOU_FIND_DESCRIPTION",
+	export = true,
+	text = {
+		en = "No known sources, contact Crieve if you find one!",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "没有已知来源，如果你发现了，请联系Crieve！",
+		-- TODO: tw = "",
+	},
+});
+
 -- See Reference: https://www.wow-petopia.com/classic_bc/abilities.php
 -- #if BEFORE 3.0.2
 profession(261, {	-- Beast Training
-	description = "Lets the Hunter train their pet with various abilities that they have learned.\n\nGets replaced by the Pet Talent Trees in Wrath.",
+	description = [[~L.LETS_THE_HUNTER_TRAIN_THEIR_PET_WITH_VARIOUS_95F86_DESCRIPTION]],
 	timeline = { REMOVED_3_0_2 },
 	classes = { HUNTER },
 	lvl = 10,
@@ -1389,7 +1409,7 @@ profession(261, {	-- Beast Training
 		-- #if AFTER TBC
 		applyclassicphase(TBC_PHASE_ONE, {
 			recipeID = 27063,	-- Thunderstomp [Rank 4]
-			description = "No known sources, contact Crieve if you find one!",
+			description = NO_KNOWN_SOURCES_CONTACT_CRIEVE_IF_YOU_FIND_DESCRIPTION,
 			timeline = { CREATED_2_0_1 },
 			rank = 4,
 			lvl = 60,

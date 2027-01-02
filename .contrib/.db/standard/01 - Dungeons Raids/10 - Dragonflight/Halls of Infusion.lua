@@ -2,9 +2,29 @@
 --   D U N G E O N S  &  R A I D S  M O D U L E    --
 -----------------------------------------------------
 
+-- Descriptions used by this file.
+local THE_ENTRANCE_IS_LOCATED_AT_THE_LAST_LAYER_DESCRIPTION = createLocalizationString({
+	readable = "The Entrance is located at the last layer inside the cyndrical building.",
+	constant = "THE_ENTRANCE_IS_LOCATED_AT_THE_LAST_LAYER_DESCRIPTION",
+	export = true,
+	text = {
+		en = "The Entrance is located at the last layer inside the cyndrical building.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "入口位于圆柱形建筑内的最底层。",
+		-- TODO: tw = "",
+	},
+});
+
 root(ROOTS.Instances, expansion(EXPANSION.DF, {
 	inst(1204, {	-- Halls of Infusion
-		description = "The Entrance is located at the last layer inside the cyndrical building.",
+		description = THE_ENTRANCE_IS_LOCATED_AT_THE_LAST_LAYER_DESCRIPTION,
 		coord = { 59.2, 60.6, THALDRASZUS },
 		maps = {
 			2082,	-- Infuser's Rotunda

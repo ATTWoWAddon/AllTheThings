@@ -2,6 +2,62 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local AS_OF_THIS_ACHIEVEMENT_IS_CURRENTLY_BUGGED_AND_DESCRIPTION = createLocalizationString({
+	readable = "As of 9.2.5, this achievement is currently bugged and only awarding credit occasionally...",
+	constant = "AS_OF_THIS_ACHIEVEMENT_IS_CURRENTLY_BUGGED_AND_DESCRIPTION",
+	export = true,
+	text = {
+		en = "As of 9.2.5, this achievement is currently bugged and only awarding credit occasionally. To work around this, you may have to ride the bat more than once or try another one.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "截至 9.2.5，该成就目前存在漏洞，只会偶尔给予进度。作为变通，你可能需要骑乘蝙蝠不止一次，或者换一只蝙蝠试试。",
+		-- TODO: tw = "",
+	},
+});
+local COORDINATES_LISTED_ARE_A_SINGLE_POINT_ALONG_THE_DESCRIPTION = createLocalizationString({
+	readable = "Coordinates listed are a single point along the path driven by each carriage. Some have...",
+	constant = "COORDINATES_LISTED_ARE_A_SINGLE_POINT_ALONG_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Coordinates listed are a single point along the path driven by each carriage. Some have more circuitous routes than others and will require a longer wait.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "列出的坐标只是各辆马车行驶路线上的一个点。有些马车的路线比其他更绕，因此需要等待更长时间。",
+		-- TODO: tw = "",
+	},
+});
+local EACH_RIDE_COSTS_INFUSED_RUBIES_STAY_ON_THE_DESCRIPTION = createLocalizationString({
+	readable = "Each ride costs 5 Infused Rubies. Stay on the Sinrunner until you get credit for the ride.",
+	constant = "EACH_RIDE_COSTS_INFUSED_RUBIES_STAY_ON_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Each ride costs 5 Infused Rubies. Stay on the Sinrunner until you get credit for the ride.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "每次骑乘需要花费 5 颗注能红宝石。留在罪奔者上，直到你获得骑乘进度。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(SHADOWLANDS, REVENDRETH, {
 	timeline = { ADDED_9_0_2_LAUNCH },
 	groups = {
@@ -81,7 +137,7 @@ maproot(SHADOWLANDS, REVENDRETH, {
 				}),
 			}),
 			ach(14769, {	-- Bat!
-				description = "As of 9.2.5, this achievement is currently bugged and only awarding credit occasionally. To work around this, you may have to ride the bat more than once or try another one.",
+				description = AS_OF_THIS_ACHIEVEMENT_IS_CURRENTLY_BUGGED_AND_DESCRIPTION,
 				crs = { 161015 },	-- Dredbat Statue
 				coords = {	-- there doesn't seem to be a way to track individual bat statue collection, no questID or anything
 					{ 21.7, 50.2, REVENDRETH },
@@ -131,7 +187,7 @@ maproot(SHADOWLANDS, REVENDRETH, {
 				}),
 			}),
 			ach(14771, {	-- The Afterlife Express
-				description = "Coordinates listed are a single point along the path driven by each carriage. Some have more circuitous routes than others and will require a longer wait.",
+				description = COORDINATES_LISTED_ARE_A_SINGLE_POINT_ALONG_THE_DESCRIPTION,
 				groups = {
 					crit(50168, {	-- Chalice Carriage
 						coord = { 47.5, 47.7, REVENDRETH },
@@ -234,7 +290,7 @@ maproot(SHADOWLANDS, REVENDRETH, {
 				}),
 			}),
 			ach(14770, {	-- What We Ride in the Shadows
-				description = "Each ride costs 5 Infused Rubies. Stay on the Sinrunner until you get credit for the ride.",
+				description = EACH_RIDE_COSTS_INFUSED_RUBIES_STAY_ON_THE_DESCRIPTION,
 				crs = { 174032 },	-- Castle Sinrunner
 				groups = {
 					crit(50174, {	-- Old Gate

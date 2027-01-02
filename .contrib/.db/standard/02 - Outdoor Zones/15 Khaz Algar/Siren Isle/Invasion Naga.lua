@@ -2,13 +2,51 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local ONLY_SPAWNS_DURING_NAGA_INVASION_WEEK_DESCRIPTION = createLocalizationString({
+	readable = "Only spawns during Naga invasion week.",
+	constant = "ONLY_SPAWNS_DURING_NAGA_INVASION_WEEK_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Only spawns during Naga invasion week.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "仅在娜迦入侵周刷新。",
+		-- TODO: tw = "",
+	},
+});
+local YOU_MUST_HAVE_THE_PRISMATIC_SNAPDRAGON_MOUNT_BEFORE_DESCRIPTION = createLocalizationString({
+	readable = "You must have the Prismatic Snapdragon Mount before this can drop. Can be looted from N...",
+	constant = "YOU_MUST_HAVE_THE_PRISMATIC_SNAPDRAGON_MOUNT_BEFORE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "You must have the Prismatic Snapdragon Mount before this can drop.\n\nCan be looted from Naga.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "你必须拥有棱彩毒鳍龙坐骑，此物品才会掉落。\n\n可从娜迦身上拾取。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(KHAZ_ALGAR, SIREN_ISLE, {
 	n(INVASION_NAGA, {
-		description = "Every week a faction invades the island.\n\nThe rotation is Vrykul>Naga>Pirates repeat.\n\nZone Drops listed here are only available when the invasion is active.",
+		description = [[~L.EVERY_WEEK_A_FACTION_INVADES_THE_ISLAND_THE_DESCRIPTION]],
 		groups = {
 			petbattle(filter(BATTLE_PETS, {
 				pet(4711, {	-- Snapdragon Pup
-					description = "Only spawns during Naga invasion week.",
+					description = ONLY_SPAWNS_DURING_NAGA_INVASION_WEEK_DESCRIPTION,
 				}),
 			})),
 			n(QUESTS, {
@@ -135,7 +173,7 @@ maproot(KHAZ_ALGAR, SIREN_ISLE, {
 					q(84850, {	-- Serpent's Wrath
 						groups = {
 							i(228647, {	-- Seabed Leviathan's Citrine
-								description = "Only counts for the achievement when looted from the respective World Quest.",
+								description = [[~L.ONLY_COUNTS_FOR_THE_ACHIEVEMENT_WHEN_LOOTED_FROM_DESCRIPTION]],
 							}),
 						},
 					}),
@@ -143,7 +181,7 @@ maproot(KHAZ_ALGAR, SIREN_ISLE, {
 			}),
 			n(ZONE_DROPS, {
 				i(233499, {	-- Royal Snapdragon Treat (CI!)
-					description = "You must have the Prismatic Snapdragon Mount before this can drop.\n\nCan be looted from Naga.",
+					description = YOU_MUST_HAVE_THE_PRISMATIC_SNAPDRAGON_MOUNT_BEFORE_DESCRIPTION,
 					-- n: 229851 (debugger)
 				}),
 			}),

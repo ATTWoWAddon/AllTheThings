@@ -2,6 +2,26 @@
 --      E X P A N S I O N   F E A T U R E S    M O D U L E       --
 -------------------------------------------------------------------
 
+-- Descriptions used by this file.
+local REQUIRES_RENOWN_12E57_DESCRIPTION = createLocalizationString({
+	readable = "Requires Renown 18",
+	constant = "REQUIRES_RENOWN_12E57_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Requires Renown 18",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "需要名望等级18。",
+		-- TODO: tw = "",
+	},
+});
+
 local CURRENCY_DREAM_INFUSION = 2777;
 local DREAM_INFUSION = createHeader({
 	readable = "Dream Infusion",
@@ -85,7 +105,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 				},
 			}),
 			q(78595, {	-- Dream Infused
-				description = "Requires Renown 18",
+				description = REQUIRES_RENOWN_12E57_DESCRIPTION,
 				provider = { "n", 211962 },	-- Merlsysra
 				groups = {
 					currency(CURRENCY_DREAM_INFUSION),

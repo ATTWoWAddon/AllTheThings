@@ -2,6 +2,134 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local KEY_TO_THIS_CHEST_CAN_BE_FOUND_IN_DESCRIPTION = createLocalizationString({
+	readable = "Key to this chest can be found in nearest Buried Treasure.",
+	constant = "KEY_TO_THIS_CHEST_CAN_BE_FOUND_IN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Key to this chest can be found in nearest Buried Treasure.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "开启此宝箱的钥匙可在最近的埋藏宝藏中找到。",
+		-- TODO: tw = "",
+	},
+});
+local PURCHASE_FIRST_THEN_ORANGE_DESCRIPTION = createLocalizationString({
+	readable = "Purchase First, then Orange!.",
+	constant = "PURCHASE_FIRST_THEN_ORANGE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Purchase First, then Orange!.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "第1步购买这瓶，接下来购买香橙启示录！",
+		-- TODO: tw = "",
+	},
+});
+local PURCHASE_FOURTH_DESCRIPTION = createLocalizationString({
+	readable = "Purchase Fourth.",
+	constant = "PURCHASE_FOURTH_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Purchase Fourth.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "第4步购买这瓶。",
+		-- TODO: tw = "",
+	},
+});
+local PURCHASE_SECOND_NEXT_IS_OYSTER_DESCRIPTION = createLocalizationString({
+	readable = "Purchase Second, next is Oyster.",
+	constant = "PURCHASE_SECOND_NEXT_IS_OYSTER_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Purchase Second, next is Oyster.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "第2步购买这瓶，接下来是牡蛎爆发。",
+		-- TODO: tw = "",
+	},
+});
+local PURCHASE_THIRD_NOW_LETS_GET_SOME_MANGORO_MADNESS_DESCRIPTION = createLocalizationString({
+	readable = "Purchase Third, now lets get some Mangoro Madness.",
+	constant = "PURCHASE_THIRD_NOW_LETS_GET_SOME_MANGORO_MADNESS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Purchase Third, now lets get some Mangoro Madness.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "第3步购买这瓶，现在来点曼古鲁之狂吧。",
+		-- TODO: tw = "",
+	},
+});
+local BLUESBERRY_BLAST_ORANGE_O_POCALYPSE_OYSTER_OUTBURST_MANGORO_DESCRIPTION = createLocalizationString({
+	readable = "Bluesberry Blast > Orange O-pocalypse > Oyster Outburst > Mangoro Mania",
+	constant = "BLUESBERRY_BLAST_ORANGE_O_POCALYPSE_OYSTER_OUTBURST_MANGORO_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Bluesberry Blast > Orange O-pocalypse > Oyster Outburst > Mangoro Mania",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "蓝莓轰击 → 香橙启示录 → 牡蛎爆发 → 曼古鲁之狂",
+		-- TODO: tw = "",
+	},
+});
+local LIT_UP_ALL_CANDLES_DESCRIPTION = createLocalizationString({
+	readable = "Lit up all candles.",
+	constant = "LIT_UP_ALL_CANDLES_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Lit up all candles.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "点亮了所有蜡烛。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(KHAZ_ALGAR, THE_RINGING_DEEPS, {
 	n(TREASURES, {
 		o(433773, {	-- Buried Treasure
@@ -40,23 +168,23 @@ maproot(KHAZ_ALGAR, THE_RINGING_DEEPS, {
 		}),
 		-- Repeatable
 		o(452710, {	-- Brimming Deep-Lost Satchel
-			description = "Spawns randomly throughout the zone.",
+			description = [[~L.SPAWNS_RANDOMLY_THROUGHOUT_THE_ZONE_DESCRIPTION]],
 			maps = { THE_RINGING_DEEPS },
 		}),
 		o(452706, {	-- Deep-Lost Satchel
-			description = "Spawns randomly throughout the zone.",
+			description = [[~L.SPAWNS_RANDOMLY_THROUGHOUT_THE_ZONE_DESCRIPTION]],
 			maps = { THE_RINGING_DEEPS },
 		}),
 		o(452696, {	-- Machine Speaker's Reliquary
-			description = "Spawns randomly throughout the zone.",
+			description = [[~L.SPAWNS_RANDOMLY_THROUGHOUT_THE_ZONE_DESCRIPTION]],
 			maps = { THE_RINGING_DEEPS },
 		}),
 		o(452697, {	-- Etched Machine Speaker's Reliquary
-			description = "Spawns randomly throughout the zone.",
+			description = [[~L.SPAWNS_RANDOMLY_THROUGHOUT_THE_ZONE_DESCRIPTION]],
 			maps = { THE_RINGING_DEEPS },
 		}),
 		o(446495, {	-- Pile of Refuse
-			description = "Spawns randomly throughout the zone.",
+			description = [[~L.SPAWNS_RANDOMLY_THROUGHOUT_THE_ZONE_DESCRIPTION]],
 			maps = { THE_RINGING_DEEPS },
 		}),
 		--
@@ -65,7 +193,7 @@ maproot(KHAZ_ALGAR, THE_RINGING_DEEPS, {
 			questID = 82049,
 			-- #if AFTER 11.0.2.56313
 			-- #if BEFORE 11.0.7
-			description = "This object for its achievement is currently disabled by Blizzard and will be readded in a future patch.",
+			description = [[~L.THIS_OBJECT_FOR_ITS_ACHIEVEMENT_IS_CURRENTLY_DISABLED_DESCRIPTION]],
 			-- #endif
 			-- #endif
 			timeline = { ADDED_11_0_2, "removed 11.0.2.56313", ADDED_11_0_7 },
@@ -75,7 +203,7 @@ maproot(KHAZ_ALGAR, THE_RINGING_DEEPS, {
 			questID = 82051,
 			-- #if AFTER 11.0.2.56313
 			-- #if BEFORE 11.0.7
-			description = "This object for its achievement is currently disabled by Blizzard and will be readded in a future patch.",
+			description = [[~L.THIS_OBJECT_FOR_ITS_ACHIEVEMENT_IS_CURRENTLY_DISABLED_DESCRIPTION]],
 			-- #endif
 			-- #endif
 			timeline = { ADDED_11_0_2, "removed 11.0.2.56313", ADDED_11_0_7 },
@@ -114,7 +242,7 @@ maproot(KHAZ_ALGAR, THE_RINGING_DEEPS, {
 			},
 		}),
 		o(433733, {	-- Forgotten Treasure
-			description = "Key to this chest can be found in nearest Buried Treasure.",
+			description = KEY_TO_THIS_CHEST_CAN_BE_FOUND_IN_DESCRIPTION,
 			coord = { 50.5, 53.5, THE_RINGING_DEEPS },
 			questID = 80485,
 			cost = { { "i", 217960, 1 } },	-- Forgotten Key
@@ -123,35 +251,35 @@ maproot(KHAZ_ALGAR, THE_RINGING_DEEPS, {
 			},
 		}),
 		o(444261, {	-- Purchase Bluesberry Blast 5 Silver
-			description = "Purchase First, then Orange!.",
+			description = PURCHASE_FIRST_THEN_ORANGE_DESCRIPTION,
 			coord = { 58.8, 64.2, THE_RINGING_DEEPS },
 			groups = {
 				i(223741),	-- Bluesberry Blast
 			},
 		}),
 		o(444275, {	-- Purchase Mangoro Madness 5 Silver
-			description = "Purchase Fourth.",
+			description = PURCHASE_FOURTH_DESCRIPTION,
 			coord = { 58.8, 64.2, THE_RINGING_DEEPS },
 			groups = {
 				i(223742),	-- Mangoro Madness
 			},
 		}),
 		o(444276, {	-- Purchase Orange O Pocalypse 5 Silver
-			description = "Purchase Second, next is Oyster.",
+			description = PURCHASE_SECOND_NEXT_IS_OYSTER_DESCRIPTION,
 			coord = { 58.8, 64.2, THE_RINGING_DEEPS },
 			groups = {
 				i(223743),	-- Orange O-pocalypse
 			},
 		}),
 		o(444277, {	-- Purchase Oyster Outbreak 5 Silver
-			description = "Purchase Third, now lets get some Mangoro Madness.",
+			description = PURCHASE_THIRD_NOW_LETS_GET_SOME_MANGORO_MADNESS_DESCRIPTION,
 			groups = {
 				i(223744),	-- Oyster Outbreak
 			},
 			coord = { 58.8, 64.2, THE_RINGING_DEEPS },
 		}),
 		o(444256, {	-- Kaja'Cola Machine
-			description = "Bluesberry Blast > Orange O-pocalypse > Oyster Outburst > Mangoro Mania",
+			description = BLUESBERRY_BLAST_ORANGE_O_POCALYPSE_OYSTER_OUTBURST_MANGORO_DESCRIPTION,
 			coord = { 58.8, 64.2, THE_RINGING_DEEPS },
 			questID = 82819,
 			cost = {
@@ -169,7 +297,7 @@ maproot(KHAZ_ALGAR, THE_RINGING_DEEPS, {
 			questID = 82054,
 			-- #if AFTER 11.0.2.56313
 			-- #if BEFORE 11.0.7
-			description = "This object for its achievement is currently disabled by Blizzard and will be readded in a future patch.",
+			description = [[~L.THIS_OBJECT_FOR_ITS_ACHIEVEMENT_IS_CURRENTLY_DISABLED_DESCRIPTION]],
 			-- #endif
 			-- #endif
 			timeline = { ADDED_11_0_2, "removed 11.0.2.56313", ADDED_11_0_7 },
@@ -212,7 +340,7 @@ maproot(KHAZ_ALGAR, THE_RINGING_DEEPS, {
 			questID = 82235,
 		}),
 		o(445403, {	-- Scary Dark Chest
-			description = "Lit up all candles.",
+			description = LIT_UP_ALL_CANDLES_DESCRIPTION,
 			coord = { 58.9, 30.3, THE_RINGING_DEEPS },
 			questID = 82818,
 			groups = {
@@ -224,7 +352,7 @@ maproot(KHAZ_ALGAR, THE_RINGING_DEEPS, {
 			questID = 82052,
 			-- #if AFTER 11.0.2.56313
 			-- #if BEFORE 11.0.7
-			description = "This object for its achievement is currently disabled by Blizzard and will be readded in a future patch.",
+			description = [[~L.THIS_OBJECT_FOR_ITS_ACHIEVEMENT_IS_CURRENTLY_DISABLED_DESCRIPTION]],
 			-- #endif
 			-- #endif
 			timeline = { ADDED_11_0_2, "removed 11.0.2.56313", ADDED_11_0_7 },
@@ -238,7 +366,7 @@ maproot(KHAZ_ALGAR, THE_RINGING_DEEPS, {
 			questID = 82053,
 			-- #if AFTER 11.0.2.56313
 			-- #if BEFORE 11.0.7
-			description = "This object for its achievement is currently disabled by Blizzard and will be readded in a future patch.",
+			description = [[~L.THIS_OBJECT_FOR_ITS_ACHIEVEMENT_IS_CURRENTLY_DISABLED_DESCRIPTION]],
 			-- #endif
 			-- #endif
 			timeline = { ADDED_11_0_2, "removed 11.0.2.56313", ADDED_11_0_7 },

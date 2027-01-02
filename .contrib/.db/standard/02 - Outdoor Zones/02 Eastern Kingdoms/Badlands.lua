@@ -2,6 +2,26 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local IF_YOU_ABANDON_THIS_QUEST_LEAVE_THE_AREA_DESCRIPTION = createLocalizationString({
+	readable = "If you abandon this quest, leave the area then return to the cave.",
+	constant = "IF_YOU_ABANDON_THIS_QUEST_LEAVE_THE_AREA_DESCRIPTION",
+	export = true,
+	text = {
+		en = "If you abandon this quest, leave the area then return to the cave.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "如果你放弃了此任务，请离开该区域后再返回洞穴。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(EASTERN_KINGDOMS, BADLANDS, {
 	lore =
 		-- #if AFTER CATA
@@ -490,7 +510,7 @@ maproot(EASTERN_KINGDOMS, BADLANDS, {
 				},
 			}),
 			q(27930, {	-- Devastation
-				description = "If you abandon this quest, leave the area then return to the cave.",
+				description = IF_YOU_ABANDON_THIS_QUEST_LEAVE_THE_AREA_DESCRIPTION,
 				sourceQuests = { 27858, 27898 },	-- Rheastrasza's Gift (A, H)
 				provider = { "o", 206504 },	-- Rhea's Final Note
 				coord = { 18.9, 30.3, BADLANDS },
@@ -561,7 +581,7 @@ maproot(EASTERN_KINGDOMS, BADLANDS, {
 					}),
 					i(5421, {	-- Fiery Blaze Enchantment
 						-- #if BEFORE 4.0.3
-						description = "Save this for an heirloom weapon in Wrath!",
+						description = [[~L.SAVE_THIS_FOR_AN_HEIRLOOM_WEAPON_IN_WRATH_DESCRIPTION]],
 						-- #endif
 					}),
 				},
@@ -1036,7 +1056,7 @@ maproot(EASTERN_KINGDOMS, BADLANDS, {
 			}),
 			{
 				-- #if BEFORE 4.0.3
-				description = "This quest is repeatable but can only be completed while |cffe50d12Broken Alliances|r or |cff4a54e8Tremors of the Earth|r is in your quest log.",
+				description = [[~L.THIS_QUEST_IS_REPEATABLE_BUT_CAN_ONLY_BE_DESCRIPTION]],
 				-- #endif
 				providers = {
 					{ "o", 2933 },	-- Seal of the Earth

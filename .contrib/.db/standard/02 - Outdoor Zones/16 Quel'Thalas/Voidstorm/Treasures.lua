@@ -2,6 +2,44 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local ENTER_THROUGH_THE_PORTCULLIS_ON_THE_LEFT_SIDE_DESCRIPTION = createLocalizationString({
+	readable = "Enter through the Portcullis on the left side.",
+	constant = "ENTER_THROUGH_THE_PORTCULLIS_ON_THE_LEFT_SIDE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Enter through the Portcullis on the left side.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "从左侧的吊闸门进入。",
+		-- TODO: tw = "",
+	},
+});
+local DRINK_THE_POTION_OF_DISSOCIATION_FROM_THE_NEARBY_DESCRIPTION = createLocalizationString({
+	readable = "Drink the Potion of Dissociation from the nearby table in order to be able to see the Key.",
+	constant = "DRINK_THE_POTION_OF_DISSOCIATION_FROM_THE_NEARBY_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Drink the Potion of Dissociation from the nearby table in order to be able to see the Key.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "喝下附近桌上的解离药剂，才能看到钥匙。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.VOIDSTORM, {
 	n(TREASURES, {
 		-- From Voidstorm Treasures
@@ -90,7 +128,7 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.VOIDSTORM, {
 				groups = { i(266101) },	-- Unused Initiate's Bulwark (COSMETIC!)
 			}),
 			o(618016, {	-- Stellar Stash
-				description = "Enter through the Portcullis on the left side.",
+				description = ENTER_THROUGH_THE_PORTCULLIS_ON_THE_LEFT_SIDE_DESCRIPTION,
 				provider = { "n", 257141 },	-- Stellar Stash
 				coords = {
 					{ 52.2, 31.2, MAP.MIDNIGHT.SLAYERS_RISE_OUTDOOR },	-- Portcullis
@@ -101,7 +139,7 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.VOIDSTORM, {
 			}),
 			header(HEADERS.Object, 572819, {	-- Void-Shielded Tomb
 				o(572819, {	-- Void-Shielded Tomb
-					description = "Drink the Potion of Dissociation from the nearby table in order to be able to see the Key.",
+					description = DRINK_THE_POTION_OF_DISSOCIATION_FROM_THE_NEARBY_DESCRIPTION,
 					coord = { 25.8, 67.3, MAP.MIDNIGHT.VOIDSTORM },
 					questID = 92414,
 					cost = { { "i", 251519, 1 } },	-- 1x Key of Fused Darkness
@@ -174,22 +212,22 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.VOIDSTORM, {
 		}),
 		--Repeatable
 		o(587195, {	-- Mysterious Domanaar Vessel
-			description = "Spawns randomly throughout the zone.",
+			description = [[~L.SPAWNS_RANDOMLY_THROUGHOUT_THE_ZONE_DESCRIPTION]],
 			maps = { MAP.MIDNIGHT.VOIDSTORM },
 		}),
 		o(587240, {	-- Mysterious Domanaar Vessel
-			description = "Spawns randomly throughout the zone.",
+			description = [[~L.SPAWNS_RANDOMLY_THROUGHOUT_THE_ZONE_DESCRIPTION]],
 			maps = { MAP.MIDNIGHT.VOIDSTORM },
 		}),
 		o(587194, {	-- Stashed Singularity Supplies
-			description = "Spawns randomly throughout the zone.",
+			description = [[~L.SPAWNS_RANDOMLY_THROUGHOUT_THE_ZONE_DESCRIPTION]],
 			maps = { MAP.MIDNIGHT.VOIDSTORM },
 			groups = {
 				i(259126),	-- Housing Dye: Void Violet (DECOR!)
 			},
 		}),
 		o(587238, {	-- Stashed Singularity Supplies
-			description = "Spawns randomly throughout the zone.",
+			description = [[~L.SPAWNS_RANDOMLY_THROUGHOUT_THE_ZONE_DESCRIPTION]],
 			maps = { MAP.MIDNIGHT.VOIDSTORM },
 		}),
 	}),

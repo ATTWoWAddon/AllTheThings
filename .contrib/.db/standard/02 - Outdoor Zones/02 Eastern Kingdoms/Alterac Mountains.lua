@@ -43,7 +43,7 @@ maproot(EASTERN_KINGDOMS, ALTERAC_MOUNTAINS, {
 				OnTooltip = [[_.OnTooltipDB.Ravenholdt]],
 			}),
 			faction(FACTION_SYNDICATE, {	-- Syndicate
-				description = "Neutral is the highest you can currently reach with the Syndicate.\n\nDoing this on will tank your Ravenholdt rep, they're mutually exclusive. Get this done on an alt if you want to.",
+				description = [[~L.NEUTRAL_IS_THE_HIGHEST_YOU_CAN_CURRENTLY_REACH_DESCRIPTION]],
 				minReputation = { FACTION_SYNDICATE, NEUTRAL - 1 },
 				maxReputation = { FACTION_SYNDICATE, NEUTRAL },
 			}),
@@ -372,7 +372,7 @@ maproot(EASTERN_KINGDOMS, ALTERAC_MOUNTAINS, {
 				groups = {
 					objective(1, {	-- 0/1 Syndicate Missive
 						provider = { "i", 3601 },	-- Syndicate Missive
-						description = "You can choose to bring Valik a drink or kill Syndicates until you get a missive to drop. Your choice.",
+						description = [[~L.YOU_CAN_CHOOSE_TO_BRING_VALIK_A_DRINK_DESCRIPTION]],
 						crs = {
 							2240,	-- Syndicate Footpad
 							2241,	-- Syndicate Thief
@@ -646,7 +646,7 @@ maproot(EASTERN_KINGDOMS, ALTERAC_MOUNTAINS, {
 				lvl = 30,
 			}),
 			q(6681, {	-- The Manor, Ravenholdt
-				description = "Speak with a Rogue Trainer and use select the chat option to receive the item that gives you this quest.\n\nDO NOT OPEN THE CHEST",
+				description = [[~L.SPEAK_WITH_A_ROGUE_TRAINER_AND_USE_SELECT_DESCRIPTION]],
 				qs = 17126,	-- Seal of Ravenholdt (QS!)
 				qi = 17125,	-- Seal of Ravenholdt (PQI!)
 				timeline = { REMOVED_4_0_3 },
@@ -753,7 +753,7 @@ maproot(EASTERN_KINGDOMS, ALTERAC_MOUNTAINS, {
 				},
 			}),
 			n(2447, {	-- Narillasanz
-				description = "Patrols around the entire zone, but can usually be found along the river to the east.\n\nThis particular rare was used in the original World of Warcraft game packaging facing off against heroes wielding Teebu's Blazing Longsword.",
+				description = [[~L.PATROLS_AROUND_THE_ENTIRE_ZONE_BUT_CAN_USUALLY_DESCRIPTION]],
 				coord = { 79.2, 47.0, ALTERAC_MOUNTAINS },
 				timeline = { REMOVED_4_0_3 },
 			}),

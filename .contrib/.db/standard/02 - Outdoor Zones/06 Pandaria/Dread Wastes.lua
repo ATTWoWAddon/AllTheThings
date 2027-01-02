@@ -2,6 +2,296 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local ONLY_THREE_OF_THE_LISTED_CREATURES_WILL_SPAWN_DESCRIPTION = createLocalizationString({
+	readable = "Only three of the listed creatures will spawn, rotating on a daily basis. Protip: DO NO...",
+	constant = "ONLY_THREE_OF_THE_LISTED_CREATURES_WILL_SPAWN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Only three of the listed creatures will spawn, rotating on a daily basis. Protip: DO NOT complete nor abandon the quest, simply keep it in the quest log untill all is done.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "所列出的生物中，每天只有三种会刷新，并按天轮换。实用提示：不要完成或放弃此任务，只需把它留在任务日志中，直到全部完成。",
+		-- TODO: tw = "",
+	},
+});
+local IF_FOR_SOME_REASON_YOU_CANT_FIND_MALIK_DESCRIPTION = createLocalizationString({
+	readable = "If for some reason you can't find Malik, you can interact with the Halberd of the Unsca...",
+	constant = "IF_FOR_SOME_REASON_YOU_CANT_FIND_MALIK_DESCRIPTION",
+	export = true,
+	text = {
+		en = "If for some reason you can't find Malik, you can interact with the Halberd of the Unscathed instead to get the buff.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "如果出于某种原因你找不到马利克，你可以改为与无伤者之戟互动来获得增益效果。",
+		-- TODO: tw = "",
+	},
+});
+local VERY_COMMON_THROUGH_THE_GRASSY_HILLS_OF_DREAD_DESCRIPTION = createLocalizationString({
+	readable = "Very common through the grassy hills of Dread Wastes, and as a secondary pet.",
+	constant = "VERY_COMMON_THROUGH_THE_GRASSY_HILLS_OF_DREAD_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Very common through the grassy hills of Dread Wastes, and as a secondary pet.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在恐惧废土长满草的山丘间非常常见，也会作为副宠物出现。",
+		-- TODO: tw = "",
+	},
+});
+local CAN_BE_FOUND_ON_THE_HILLSIDE_AROUND_KLAXXIVESS_DESCRIPTION = createLocalizationString({
+	readable = "Can be found on the hillside around Klaxxi'vess, as well as Amber Quarry and common as...",
+	constant = "CAN_BE_FOUND_ON_THE_HILLSIDE_AROUND_KLAXXIVESS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Can be found on the hillside around Klaxxi'vess, as well as Amber Quarry and common as a secondary pet.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "可在卡拉克西维斯周围的山坡以及琥珀矿场找到，也常作为副宠物出现。",
+		-- TODO: tw = "",
+	},
+});
+local CAN_BE_FOUND_IN_MANY_LOCATIONS_AROUND_THE_DESCRIPTION = createLocalizationString({
+	readable = "Can be found in many locations around The Briny Muck, but only 1-2 are spawned at a giv...",
+	constant = "CAN_BE_FOUND_IN_MANY_LOCATIONS_AROUND_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Can be found in many locations around The Briny Muck, but only 1-2 are spawned at a given time. Use a macro to find this pet. Also common as a secondary pet.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "可在咸涩泥沼周围的许多地点找到，但同一时间只会刷新1-2只。使用宏来寻找这只宠物。它也常作为副宠物出现。",
+		-- TODO: tw = "",
+	},
+});
+local ALSO_COMMON_AS_A_SECONDARY_PET_DESCRIPTION = createLocalizationString({
+	readable = "Also common as a secondary pet.",
+	constant = "ALSO_COMMON_AS_A_SECONDARY_PET_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Also common as a secondary pet.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "也常作为副宠物出现。",
+		-- TODO: tw = "",
+	},
+});
+local VERY_COMMON_ON_THE_TRAMPLED_EARTH_ROADS_GOING_DESCRIPTION = createLocalizationString({
+	readable = "Very common on the trampled earth roads going eastwards and northeastwards from the Hea...",
+	constant = "VERY_COMMON_ON_THE_TRAMPLED_EARTH_ROADS_GOING_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Very common on the trampled earth roads going eastwards and northeastwards from the Hearth of Fear. Also common as a secondary pet.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在从恐惧之炉向东和东北方向延伸的被踩踏的土路上非常常见。作为副宠也很常见。",
+		-- TODO: tw = "",
+	},
+});
+local MULTIPLE_CAN_BE_FOUND_AT_THE_GIVEN_COORDS_DESCRIPTION = createLocalizationString({
+	readable = "Multiple can be found at the given coords, as well as individual spawns near living sma...",
+	constant = "MULTIPLE_CAN_BE_FOUND_AT_THE_GIVEN_COORDS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Multiple can be found at the given coords, as well as individual spawns near living small trees around Dread Wastes. Be ware that this pet DOES NOT appear as a secondary pet!",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在给定的坐标处可以找到多只，在恐惧废土各处有生命的矮树附近也有零星刷新。请注意，该宠物绝不会作为副宠出现！",
+		-- TODO: tw = "",
+	},
+});
+local THIS_VERSION_IS_AVAILABLE_IF_KORIK_HAS_NOT_DESCRIPTION = createLocalizationString({
+	readable = "This version is available if Kor'ik has not been killed yet.",
+	constant = "THIS_VERSION_IS_AVAILABLE_IF_KORIK_HAS_NOT_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This version is available if Kor'ik has not been killed yet.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "如果科里克尚未被击杀，则可以接到此版本。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_VERSION_IS_AVAILABLE_IF_KORIK_HAS_BEEN_DESCRIPTION = createLocalizationString({
+	readable = "This version is available if Kor'ik has been killed.",
+	constant = "THIS_VERSION_IS_AVAILABLE_IF_KORIK_HAS_BEEN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This version is available if Kor'ik has been killed.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "如果科里克已被击杀，则可以接到此版本。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_VERSION_IS_ONLY_AVAILABLE_IF_KORIK_HAS_DESCRIPTION = createLocalizationString({
+	readable = "This version is only available if Kor'ik has been killed & you did not complete the oth...",
+	constant = "THIS_VERSION_IS_ONLY_AVAILABLE_IF_KORIK_HAS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This version is only available if Kor'ik has been killed & you did not complete the other version yet. If you did the alt version of this quest, there is no chance you will ever complete this quest on your current character.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "仅当科里克已被击杀且你尚未完成另一个版本时，才可接到此版本。如果你已完成该任务的另一个版本，则当前角色永远无法完成此任务。",
+		-- TODO: tw = "",
+	},
+});
+local GAMBLING_PROBLEM_SHOWED_UP_AT_AMBERSMITH_ZIKK_AFTER_DESCRIPTION = createLocalizationString({
+	readable = "Gambling Problem showed up at Ambersmith Zikk after completed all Paragons except for I...",
+	constant = "GAMBLING_PROBLEM_SHOWED_UP_AT_AMBERSMITH_ZIKK_AFTER_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Gambling Problem showed up at Ambersmith Zikk after completed all Paragons except for |cFF006211Iyyokuk the Lucid and Ka'roz the Locust|r. \nDo not touch any quests at Soggy's Gamble, otherwise you are not eligible for the quest.\n\n By Niixten.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在完成除|cFF006211明澈者伊约库克和蝗虫卡洛兹|r以外的所有至尊者任务后，琥珀铸匠兹克处会出现“赌博问题”。 \n不要接触索吉的赌局处的任何任务，否则你将失去该任务的资格。\n\n 作者：尼克斯滕。",
+		-- TODO: tw = "",
+	},
+});
+local MUST_BE_ON_OR_HAVE_COMPLETED_THE_HEAVENS_DESCRIPTION = createLocalizationString({
+	readable = "Must be on or have completed The Heavens Hum With War.",
+	constant = "MUST_BE_ON_OR_HAVE_COMPLETED_THE_HEAVENS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Must be on or have completed |cFFFFD700The Heavens Hum With War|r.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "必须正在进行或已完成|cFFFFD700天穹战鼓雷鸣|r。",
+		-- TODO: tw = "",
+	},
+});
+local MUST_ALSO_HAVE_COMPLETED_THE_AMBER_IS_THE_DESCRIPTION = createLocalizationString({
+	readable = "Must also have completed the Amber is the Color of My Energy achievement.",
+	constant = "MUST_ALSO_HAVE_COMPLETED_THE_AMBER_IS_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Must also have completed the |cFFFFD700Amber is the Color of My Energy|r achievement.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "还必须完成|cFFFFD700琥珀是我活力的颜色|r成就。",
+		-- TODO: tw = "",
+	},
+});
+local REQUIRES_PLAYERS_ONE_MUST_SIT_ON_THE_RED_DESCRIPTION = createLocalizationString({
+	readable = "Requires 2 players. One must /sit on the red rune while the other must /lay on the gree...",
+	constant = "REQUIRES_PLAYERS_ONE_MUST_SIT_ON_THE_RED_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Requires 2 players. One must |cFFFFD700/sit|r on the red rune while the other must |cFFFFD700/lay|r on the green rune.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "需要2名玩家。一人必须在红色符文上|cFFFFD700/sit|r，另一人必须在绿色符文上|cFFFFD700/lay|r。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_TREASURE_APPEARS_AS_AN_UNMARKED_BATTLE_PET_DESCRIPTION = createLocalizationString({
+	readable = "This treasure appears as an unmarked battle pet snail which roams near Oracle Hiss'ir....",
+	constant = "THIS_TREASURE_APPEARS_AS_AN_UNMARKED_BATTLE_PET_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This treasure appears as an unmarked battle pet snail which roams near Oracle Hiss'ir. Whatever your expectations are, this is a literal snail somewhere near Oracle Hiss'ir, thus not recognised as a solid container by the fancy post-Dragonflight interface!",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "这个宝藏表现为一只没有标记的战斗宠物蜗牛，在神谕者希斯伊尔附近游荡。无论你有何期待，这就是神谕者希斯伊尔附近一只货真价实的蜗牛，因此未被巨龙时代之后花哨的界面识别为固定容器！",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(PANDARIA, DREAD_WASTES, {
 	lore = "The Dread Wastes are an area of Pandaria, located south of Townlong Steppes and west of the Valley of the Four Winds and Vale of Eternal Blossoms. Separated from the rest of Pandaria by the Serpent's Spine constructed during the rule of Lei Shen, the Dread Wastes are the home of the Mantid. The landscape is dotted with massive Kypari trees that produce the amber which the Mantid utilize in many ways. Klaxxi'vess serves as the main quest hub for the zone, but there are two Pandaren settlements, Soggy's Gamble and Sunset Brewgarden, that provide additional quests and are necessary for unlocking all of the Paragons.",
 	icon = 624970,
@@ -11,7 +301,7 @@ maproot(PANDARIA, DREAD_WASTES, {
 			ach(6540),	-- Dread Haste Makes Dread Waste
 			ach(6978),	-- Explore Dread Wastes
 			ach(7316, {	-- Over Their Heads
-				description = "Only three of the listed creatures will spawn, rotating on a daily basis. Protip: DO NOT complete nor abandon the quest, simply keep it in the quest log untill all is done.",
+				description = ONLY_THREE_OF_THE_LISTED_CREATURES_WILL_SPAWN_DESCRIPTION,
 				groups = {
 					crit(20511, {		-- Garalon
 						crs = { 63667 },
@@ -99,7 +389,7 @@ maproot(PANDARIA, DREAD_WASTES, {
 				crit(20956, {	-- Iron Mantid
 					provider = { "n",  62774 },	-- Malik the Unscathed
 					coord = { 55.1, 35.4, DREAD_WASTES },
-					description = "If for some reason you can't find Malik, you can interact with the Halberd of the Unscathed instead to get the buff.",
+					description = IF_FOR_SOME_REASON_YOU_CANT_FIND_MALIK_DESCRIPTION,
 					groups = {
 						o(215872),	-- Halberd of the Unscathed
 					},
@@ -123,28 +413,28 @@ maproot(PANDARIA, DREAD_WASTES, {
 		}),
 		battlepets({
 			pet(742, {	-- Clouded Hedgehog (PET!)
-				description = "Very common through the grassy hills of Dread Wastes, and as a secondary pet.",
+				description = VERY_COMMON_THROUGH_THE_GRASSY_HILLS_OF_DREAD_DESCRIPTION,
 			}),
 			pet(745, {	-- Crunchy Scorpion (PET!)
-				description = "Can be found on the hillside around Klaxxi'vess, as well as Amber Quarry and common as a secondary pet.",
+				description = CAN_BE_FOUND_ON_THE_HILLSIDE_AROUND_KLAXXIVESS_DESCRIPTION,
 				coords = {
 					{ 47.4, 16.8, DREAD_WASTES },	-- Amber Quarry
 					{ 60.2, 25.7, DREAD_WASTES },	-- Klaxxi'vess backhills
 				},
 			}),
 			pet(746, {	-- Emperor Crab (PET!)
-				description = "Can be found in many locations around The Briny Muck, but only 1-2 are spawned at a given time. Use a macro to find this pet. Also common as a secondary pet.",
+				description = CAN_BE_FOUND_IN_MANY_LOCATIONS_AROUND_THE_DESCRIPTION,
 				coord = { 35.7, 60.3, DREAD_WASTES },	-- The Briny Muck
 			}),
 			pet(743, {	-- Rapana Whelk (PET!)
-				description = "Also common as a secondary pet.",
+				description = ALSO_COMMON_AS_A_SECONDARY_PET_DESCRIPTION,
 				coord = { 35.7, 60.3, DREAD_WASTES },	-- The Briny Muck
 			}),
 			pet(744, {	-- Resilient Roach (PET!)
-				description = "Very common on the trampled earth roads going eastwards and northeastwards from the Hearth of Fear. Also common as a secondary pet.",
+				description = VERY_COMMON_ON_THE_TRAMPLED_EARTH_ROADS_GOING_DESCRIPTION,
 			}),
 			pet(741, {	-- Silent Hedgehog (PET!)
-				description = "Multiple can be found at the given coords, as well as individual spawns near living small trees around Dread Wastes. Be ware that this pet DOES NOT appear as a secondary pet!",
+				description = MULTIPLE_CAN_BE_FOUND_AT_THE_GIVEN_COORDS_DESCRIPTION,
 				coord = { 26.3, 49.9, DREAD_WASTES },	-- Venomous Ledge
 			}),
 		}),
@@ -474,7 +764,7 @@ maproot(PANDARIA, DREAD_WASTES, {
 				},
 			}),
 			q(31090, {	-- Better With Age
-				description = "This version is available if Kor'ik has not been killed yet.",
+				description = THIS_VERSION_IS_AVAILABLE_IF_KORIK_HAS_NOT_DESCRIPTION,
 				sourceQuest = 31087,	-- Extending Our Coverage
 				altQuests = { 31681 },	-- Better With Age
 				qg = 65365,	-- Kor'ik
@@ -494,7 +784,7 @@ maproot(PANDARIA, DREAD_WASTES, {
 				},
 			}),
 			q(31681, {	-- Better With Age
-				description = "This version is available if Kor'ik has been killed.",
+				description = THIS_VERSION_IS_AVAILABLE_IF_KORIK_HAS_BEEN_DESCRIPTION,
 				sourceQuest = 31679,	-- Extending Our Coverage
 				altQuests = { 31090 },	-- Better With Age
 				qg = 65975,	-- Zer'ik
@@ -581,7 +871,7 @@ maproot(PANDARIA, DREAD_WASTES, {
 				},
 			}),
 			q(31682, {	-- By the Sea, Nevermore
-				description = "This version is only available if Kor'ik has been killed & you did not complete the other version yet. If you did the alt version of this quest, there is no chance you will ever complete this quest on your current character.",
+				description = THIS_VERSION_IS_ONLY_AVAILABLE_IF_KORIK_HAS_DESCRIPTION,
 				sourceQuests = {
 					31681,	-- Better With Age
 					31680,	-- Crime and Punishment
@@ -601,7 +891,7 @@ maproot(PANDARIA, DREAD_WASTES, {
 				},
 			}),
 			q(31089, {	-- By the Sea, Nevermore
-				description = "This version is available if Kor'ik has not been killed yet.",
+				description = THIS_VERSION_IS_AVAILABLE_IF_KORIK_HAS_NOT_DESCRIPTION,
 				sourceQuests = {
 					31090,	-- Better With Age
 					31088,	-- Crime and Punishment
@@ -665,7 +955,7 @@ maproot(PANDARIA, DREAD_WASTES, {
 				},
 			}),
 			q(31680, {	-- Crime and Punishment
-				description = "This version is available if Kor'ik has been killed.",
+				description = THIS_VERSION_IS_AVAILABLE_IF_KORIK_HAS_BEEN_DESCRIPTION,
 				sourceQuest = 31679,	-- Extending Our Coverage
 				altQuests = { 31088 },	-- Crime and Punishment
 				qg = 65975,	-- Zer'ik
@@ -677,7 +967,7 @@ maproot(PANDARIA, DREAD_WASTES, {
 				},
 			}),
 			q(31088, {	-- Crime and Punishment
-				description = "This version is available if Kor'ik has not been killed yet.",
+				description = THIS_VERSION_IS_AVAILABLE_IF_KORIK_HAS_NOT_DESCRIPTION,
 				sourceQuest = 31087,	-- Extending Our Coverage
 				altQuests = { 31680 },	-- Crime and Punishment
 				qg = 65365,	-- Kor'ik
@@ -871,7 +1161,7 @@ maproot(PANDARIA, DREAD_WASTES, {
 				coord = { 54.0, 20.4, DREAD_WASTES },
 			}),
 			q(31087, {	-- Extending Our Coverage
-				description = "This version is available if Kor'ik has not been killed yet.",
+				description = THIS_VERSION_IS_AVAILABLE_IF_KORIK_HAS_NOT_DESCRIPTION,
 				sourceQuest = 31066,	-- A Cry From Darkness
 				altQuests = { 31679 },	-- Extending Our Coverage
 				qg = 64815,	-- Kor'ik
@@ -891,7 +1181,7 @@ maproot(PANDARIA, DREAD_WASTES, {
 				},
 			}),
 			q(31679, {	-- Extending Our Coverage
-				description = "This version is available if Kor'ik has been killed.",
+				description = THIS_VERSION_IS_AVAILABLE_IF_KORIK_HAS_BEEN_DESCRIPTION,
 				sourceQuest = 31441,	-- Corruption Runs Deep
 				altQuests = { 31087 },	-- Extending Our Coverage
 				qg = 65975,	-- Zer'ik
@@ -1101,7 +1391,7 @@ maproot(PANDARIA, DREAD_WASTES, {
 				},
 			}),
 			q(31727, {	-- Gambling Problem
-				description = "Gambling Problem showed up at Ambersmith Zikk after completed all Paragons except for |cFF006211Iyyokuk the Lucid and Ka'roz the Locust|r. \nDo not touch any quests at Soggy's Gamble, otherwise you are not eligible for the quest.\n\n By Niixten.",
+				description = GAMBLING_PROBLEM_SHOWED_UP_AT_AMBERSMITH_ZIKK_AFTER_DESCRIPTION,
 				sourceQuest = 31398,	-- Falling to Pieces
 				qg = 64599,	-- Ambersmith Zikk
 				coord = { 55.0, 35.5, DREAD_WASTES },
@@ -1628,7 +1918,7 @@ maproot(PANDARIA, DREAD_WASTES, {
 				},
 			}),
 			q(31068, {	-- Sacred Recipe
-				description = "Must be on or have completed |cFFFFD700The Heavens Hum With War|r.",
+				description = MUST_BE_ON_OR_HAVE_COMPLETED_THE_HEAVENS_DESCRIPTION,
 				sourceQuest = 31398,	-- Falling to Pieces
 				provider = { "o", 212389 },	-- Scroll of Auspice
 				coord = { 53.1, 12.4, DREAD_WASTES },
@@ -1886,7 +2176,7 @@ maproot(PANDARIA, DREAD_WASTES, {
 				},
 			}),
 			q(31959, {	-- The Empress' Gambit
-				description = "Must also have completed the |cFFFFD700Amber is the Color of My Energy|r achievement.",
+				description = MUST_ALSO_HAVE_COMPLETED_THE_AMBER_IS_THE_DESCRIPTION,
 				qg = 62774,	-- Malik the Unscathed
 				coord = { 55.1, 35.5, DREAD_WASTES },
 				minReputation = { FACTION_THE_KLAXXI, EXALTED },
@@ -2123,7 +2413,7 @@ maproot(PANDARIA, DREAD_WASTES, {
 				},
 			}),
 			q(31677, {	-- The Warlord's Ashes
-				description = "Requires 2 players. One must |cFFFFD700/sit|r on the red rune while the other must |cFFFFD700/lay|r on the green rune.",
+				description = REQUIRES_PLAYERS_ONE_MUST_SIT_ON_THE_RED_DESCRIPTION,
 				qs = 88715,	-- Ashes of Warlord Gurthan (QS!)
 				coord = { 66.3, 31.7, DREAD_WASTES },
 				isDaily = true,
@@ -2408,7 +2698,7 @@ maproot(PANDARIA, DREAD_WASTES, {
 				},
 			}),
 			n(65552, {	-- Glinting Rapana Whelk
-				description = "This treasure appears as an unmarked battle pet snail which roams near Oracle Hiss'ir. Whatever your expectations are, this is a literal snail somewhere near Oracle Hiss'ir, thus not recognised as a solid container by the fancy post-Dragonflight interface!",
+				description = THIS_TREASURE_APPEARS_AS_AN_UNMARKED_BATTLE_PET_DESCRIPTION,
 				coord = { 42.2, 63.8, DREAD_WASTES },
 				questID = 31432,
 				groups = {

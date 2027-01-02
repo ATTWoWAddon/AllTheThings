@@ -1347,7 +1347,7 @@ maproot(MAP.KALIMDOR, MAP.AZSHARA, {
 			}),
 			n(6651, {	-- Gatekeeper Rageroar
 				isBounty = true,
-				description = "Killing him will reduce your Timbermaw reputation. (DON'T DO IT!)",
+				description = [[~L.KILLING_HIM_WILL_REDUCE_YOUR_TIMBERMAW_REPUTATION_DONT_DESCRIPTION]],
 				coords = {
 					{ 38.4, 32.6, MAP.AZSHARA },
 				},

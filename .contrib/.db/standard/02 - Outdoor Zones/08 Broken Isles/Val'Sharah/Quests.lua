@@ -2,6 +2,44 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local YOU_WILL_ONLY_BE_ABLE_TO_PICK_UP_DESCRIPTION = createLocalizationString({
+	readable = "You will only be able to pick up one 'Return to the Grove' quest, based on the order in...",
+	constant = "YOU_WILL_ONLY_BE_ABLE_TO_PICK_UP_DESCRIPTION",
+	export = true,
+	text = {
+		en = "You will only be able to pick up one 'Return to the Grove' quest, based on the order in which you complete quests. Turning in whichever version you pick up should give you credit for all three.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "根据你完成任务顺序的不同，你只能接取一个“重返林地”任务。无论你接取的是哪个版本，交任务后都应同时计入全部三个任务的进度。",
+		-- TODO: tw = "",
+	},
+});
+local YOU_HAVE_TO_KILL_JINIKKI_THE_PUNCTURER_TO_DESCRIPTION = createLocalizationString({
+	readable = "You have to kill Jinikki the Puncturer to get this quest.",
+	constant = "YOU_HAVE_TO_KILL_JINIKKI_THE_PUNCTURER_TO_DESCRIPTION",
+	export = true,
+	text = {
+		en = "You have to kill Jinikki the Puncturer to get this quest.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "你必须击杀穿刺者金妮基才能获得此任务。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(BROKEN_ISLES, VALSHARAH, {
 	timeline = { ADDED_7_0_3_LAUNCH },
 	groups = {
@@ -86,7 +124,7 @@ maproot(BROKEN_ISLES, VALSHARAH, {
 					},
 				}),
 				q(38323, {	-- Return to the Grove
-					description = "You will only be able to pick up one 'Return to the Grove' quest, based on the order in which you complete quests. Turning in whichever version you pick up should give you credit for all three.",
+					description = YOU_WILL_ONLY_BE_ABLE_TO_PICK_UP_DESCRIPTION,
 					sourceQuests = { 40573 },	-- The Nightmare Lord
 					provider = { "n", 100573 },	-- Evelle Nightwhisper
 					coord = { 62.2, 76.2, VALSHARAH },
@@ -211,7 +249,7 @@ maproot(BROKEN_ISLES, VALSHARAH, {
 					},
 				}),
 				q(38148, {	-- Return to the Grove
-					description = "You will only be able to pick up one 'Return to the Grove' quest, based on the order in which you complete quests. Turning in whichever version you pick up should give you credit for all three.",
+					description = YOU_WILL_ONLY_BE_ABLE_TO_PICK_UP_DESCRIPTION,
 					sourceQuests = { 38147 },	-- Entangled Dreams
 					provider = { "n", 91223 },	-- Koda Steelclaw
 					coords = {
@@ -271,7 +309,7 @@ maproot(BROKEN_ISLES, VALSHARAH, {
 					},
 				}),
 				q(38322, {	-- Return to the Grove
-					description = "You will only be able to pick up one 'Return to the Grove' quest, based on the order in which you complete quests. Turning in whichever version you pick up should give you credit for all three.",
+					description = YOU_WILL_ONLY_BE_ABLE_TO_PICK_UP_DESCRIPTION,
 					sourceQuests = {
 						38225,	-- Death to the Witchmother
 						38235,	-- Solid as a Rock
@@ -1189,7 +1227,7 @@ maproot(BROKEN_ISLES, VALSHARAH, {
 					},
 				}),
 				q(38889, {	-- Adopting the Adorable
-					description = "You have to kill Jinikki the Puncturer to get this quest.",
+					description = YOU_HAVE_TO_KILL_JINIKKI_THE_PUNCTURER_TO_DESCRIPTION,
 					qg = 93677,	-- Shivering Ashmaw Cub
 					coord = { 53.1, 87.9, VALSHARAH },	-- cave entrance
 					crs = { 93686 },	-- Jinikki the Puncturer

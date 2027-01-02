@@ -3,6 +3,27 @@
 -----------------------------------------------------
 
 ------ Encounter Constants ------
+
+-- Descriptions used by this file.
+local YOU_NEED_TO_GET_BENEDICTUS_DOWN_TO_TO_DESCRIPTION = createLocalizationString({
+	readable = "You need to get Benedictus down to 60% to trigger stage two and surrounding Twilight Sp...",
+	constant = "YOU_NEED_TO_GET_BENEDICTUS_DOWN_TO_TO_DESCRIPTION",
+	export = true,
+	text = {
+		en = "You need to get Benedictus down to 60% to trigger stage two and surrounding Twilight Sparks.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "你需要把本尼迪克塔斯打到 60% 血量，才能触发第二阶段以及周围的暮光火花。",
+		-- TODO: tw = "",
+	},
+});
+
 local ARCURION = 322;
 local BENEDICTUS = 341;
 local ASIRA = 342;
@@ -120,7 +141,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CATA, {
 				}),
 				BossOnly(BENEDICTUS, {
 					ach(6132, {	-- Eclipse
-						description = "You need to get Benedictus down to 60% to trigger stage two and surrounding Twilight Sparks.",
+						description = YOU_NEED_TO_GET_BENEDICTUS_DOWN_TO_TO_DESCRIPTION,
 					}),
 					ach(6119),	-- Heroic: Hour of Twilight
 					ach(6122),	-- Heroic: Hour of Twilight Guild Run

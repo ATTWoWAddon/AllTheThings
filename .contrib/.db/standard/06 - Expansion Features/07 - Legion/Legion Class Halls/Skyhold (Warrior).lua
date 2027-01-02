@@ -2,6 +2,116 @@
 --      E X P A N S I O N   F E A T U R E S    M O D U L E       --
 -------------------------------------------------------------------
 
+-- Descriptions used by this file.
+local EVERY_DAY_THERE_IS_A_CHANCE_THAT_SPEAKING_DESCRIPTION = createLocalizationString({
+	readable = "Every day, there is a chance that speaking to Master Smith Helgar will offer a dialogue...",
+	constant = "EVERY_DAY_THERE_IS_A_CHANCE_THAT_SPEAKING_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Every day, there is a chance that speaking to Master Smith Helgar will offer a dialogue option, \"Is there an axe the equal to Strom'kar?\", which will end with being offered the quest Secrets of the Axes. When this quest is active, it is active region-wide, and everyone will have access to it for that day.\n\nThis sends you to speak to High Overlord Saurfang at Krasus' Landing in Dalaran. When done, jump back up to Skyhold and speak again to Master Smith Helgar, who will send you to the Circle of Wills to duel Saurfang.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "每天，你都有机会在与锻造大师赫尔加交谈时看到一个对话选项：“可有与斯多姆卡相媲美的战斧？”，选择后最终会接到任务《战斧的秘密》。此任务激活时在全区域生效，当天所有人都可以接到。\n\n它会让你前往达拉然的克拉苏斯平台与高阶督军萨鲁法尔交谈。完成后，跳回苍穹之顶再次与锻造大师赫尔加交谈，他会派你去意志之环与萨鲁法尔决斗。",
+		-- TODO: tw = "",
+	},
+});
+local READ_THE_SAGA_OF_THE_VALAJAR_TABLET_RIGHT_DESCRIPTION = createLocalizationString({
+	readable = "Read the Saga of the Valajar tablet (right behind your AK research guy) in your Order H...",
+	constant = "READ_THE_SAGA_OF_THE_VALAJAR_TABLET_RIGHT_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Read the Saga of the Valajar tablet (right behind your AK research guy) in your Order Hall first.\nGo to Highmount and go forward into the cave until the zone changes to \"Neltharions Vault\" (just to make sure, the next step can already trigger in front of the cave)\nIf you see the chat emote \"You hear a strange roar from the cavern ahead\"(May not be seen anymore as of 9.1.0) carefully search all gold piles for your appreance (it can be on multiple locations, so search carefully)\nIf you do not see that emote, try visiting the cave the next day...\n\nYou must be spec'd Protection to see the appearance on the ground.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "先在职业大厅阅读瓦拉加尔传奇石碑（就在你的神器知识研究员正后方）。\n前往至高岭，走进洞穴，直到区域名称变为“奈萨里奥的宝库”（无需进入地下城，下一步在洞口外就可能触发）。\n如果你看到聊天表情“你听到前方的洞穴中传来一声怪异的咆哮”（自9.1.0起可能已不再出现），就仔细搜查所有金币堆寻找你的外观（它可能出现在多个位置，请仔细查找）\n如果你没有看到该表情，可以第二天再来洞穴试试……\n\n你必须选择防护专精才能在地面上看到该外观。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_QUEST_INDICATES_IF_THE_APPEARANCE_SPAWNS_AND_DESCRIPTION = createLocalizationString({
+	readable = "This quest indicates if the appearance spawns and can be looted.",
+	constant = "THIS_QUEST_INDICATES_IF_THE_APPEARANCE_SPAWNS_AND_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This quest indicates if the appearance spawns and can be looted.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "此任务用于指示该外观是否会刷新以及能否被拾取。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_QUEST_APPARENTLY_MAKES_YOU_UNABLE_TO_SEE_DESCRIPTION = createLocalizationString({
+	readable = "This quest apparently makes you unable to see/obtain the container while it is true.",
+	constant = "THIS_QUEST_APPARENTLY_MAKES_YOU_UNABLE_TO_SEE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This quest apparently makes you unable to see/obtain the container while it is true.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "当此任务处于激活状态时，你似乎会无法看到或获取该容器。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_ITEM_CAN_DROP_OFF_OF_ANY_VRYKUL_DESCRIPTION = createLocalizationString({
+	readable = "This item can drop off of any Vrykul in the Broken Isles as a Warrior (any spec).",
+	constant = "THIS_ITEM_CAN_DROP_OFF_OF_ANY_VRYKUL_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This item can drop off of any Vrykul in the Broken Isles as a Warrior (any spec).",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "作为战士（任意专精），该物品可由破碎群岛的任意维库人掉落。",
+		-- TODO: tw = "",
+	},
+});
+local THE_CHESTS_SPAWN_EVERY_HOURS_IN_THE_ARENA_DESCRIPTION = createLocalizationString({
+	readable = "The chests spawn every 3 hours in the Arena of Glory, starting at 0:00 Realm Time or 02...",
+	constant = "THE_CHESTS_SPAWN_EVERY_HOURS_IN_THE_ARENA_DESCRIPTION",
+	export = true,
+	text = {
+		en = "\nThe chests spawn every 3 hours in the Arena of Glory, starting at 0:00 Realm Time or 02:00 Realm Time if Daylight Savings Time is active. You must research the 2nd tier order hall upgrade |cFFFFD700For Honor and Glory|r from Einar the Runecaster to see the chest. You can only loot it once per week.\n\nIt can contain the Fury Hidden Appearance items, however, you're better off gathering those items from their respective sources in the outdoor world due to the number of Warriors going for the toy. (IE: Do not open this chest if you already have the toy)",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "\n宝箱每3小时在荣耀竞技场刷新一次，刷新时间为服务器时间0:00，若处于夏令时则为服务器时间02:00。你必须向符文大师埃纳尔研究第2层职业大厅升级|cFFFFD700为了荣誉与荣耀|r才能看到宝箱。每周只能拾取一次。\n\n宝箱中可能包含狂怒专精的隐藏神器外观物品，不过由于争抢该玩具的战士太多，直接从户外世界的各自来源收集这些物品会更好。（也就是说：如果你已经有了这个玩具，就不要打开这个宝箱。）",
+		-- TODO: tw = "",
+	},
+});
+
 local GREAT_ODYN_AND_THE_FIRELORD = createHeader({
 	readable = "Great Odyn and the Firelord",
 	icon = 237446,
@@ -234,7 +344,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 					n(ARTIFACTS, {
 						cl(WARRIOR, ARMS, {
 							q(43643, {	-- Secrets of the Axes
-								description = "Every day, there is a chance that speaking to Master Smith Helgar will offer a dialogue option, \"Is there an axe the equal to Strom'kar?\", which will end with being offered the quest Secrets of the Axes. When this quest is active, it is active region-wide, and everyone will have access to it for that day.\n\nThis sends you to speak to High Overlord Saurfang at Krasus' Landing in Dalaran. When done, jump back up to Skyhold and speak again to Master Smith Helgar, who will send you to the Circle of Wills to duel Saurfang.",
+								description = EVERY_DAY_THERE_IS_A_CHANCE_THAT_SPEAKING_DESCRIPTION,
 								provider = { "n", 96586 },	-- Master Smith Helgar
 								coord = { 41.0, 37.1, SKYHOLD },
 								groups = {
@@ -258,7 +368,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							}),
 						}),
 						cl(WARRIOR, PROTECTION, {
-							description = "Read the Saga of the Valajar tablet (right behind your AK research guy) in your Order Hall first.\nGo to Highmount and go forward into the cave until the zone changes to \"Neltharions Vault\" (just to make sure, the next step can already trigger in front of the cave)\nIf you see the chat emote \"You hear a strange roar from the cavern ahead\"(May not be seen anymore as of 9.1.0) carefully search all gold piles for your appreance (it can be on multiple locations, so search carefully)\nIf you do not see that emote, try visiting the cave the next day...\n\nYou must be spec'd Protection to see the appearance on the ground.",
+							description = READ_THE_SAGA_OF_THE_VALAJAR_TABLET_RIGHT_DESCRIPTION,
 							coords = {
 								{ 45.1, 28.6, SKYHOLD },
 								{ 49.6, 68.5, HIGHMOUNTAIN },
@@ -266,11 +376,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							groups = {
 								q(44311, {	-- Burning Plate of the Worldbreaker Available
 									name = "Burning Plate of the Worldbreaker Available",
-									description = "This quest indicates if the appearance spawns and can be looted.",
+									description = THIS_QUEST_INDICATES_IF_THE_APPEARANCE_SPAWNS_AND_DESCRIPTION,
 								}),
 								q(44312, {	-- Burning Plate of the Worldbreaker Denied
 									name = "Burning Plate of the Worldbreaker Denied",
-									description = "This quest apparently makes you unable to see/obtain the container while it is true.",
+									description = THIS_QUEST_APPARENTLY_MAKES_YOU_UNABLE_TO_SEE_DESCRIPTION,
 									isDaily = true,
 								}),
 								o(257392, {	-- Burning Plate of the Worldbreaker
@@ -1038,7 +1148,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							},
 						}),
 						i(144436, {	-- Lost Legend of Odyn
-							description = "This item can drop off of any Vrykul in the Broken Isles as a Warrior (any spec).",
+							description = THIS_ITEM_CAN_DROP_OFF_OF_ANY_VRYKUL_DESCRIPTION,
 							timeline = { ADDED_7_2_0 },
 							groups = {
 								n(GREAT_ODYN_AND_THE_FIRELORD, { questID = 46223, }),
@@ -1050,7 +1160,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							},
 						}),
 						i(144437, {	-- Lost Legend of the Valarjar
-							description = "This item can drop off of any Vrykul in the Broken Isles as a Warrior (any spec).",
+							description = THIS_ITEM_CAN_DROP_OFF_OF_ANY_VRYKUL_DESCRIPTION,
 							cr = 115732,	-- Jorvild the Trusted (highest drop chance)
 							timeline = { ADDED_7_2_0 },
 							groups = {
@@ -1073,7 +1183,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 						}),
 						gt(408, {	-- For Honor and Glory
 							o(252570, {	-- Skyhold Chest of Riches
-								description = "\nThe chests spawn every 3 hours in the Arena of Glory, starting at 0:00 Realm Time or 02:00 Realm Time if Daylight Savings Time is active. You must research the 2nd tier order hall upgrade |cFFFFD700For Honor and Glory|r from Einar the Runecaster to see the chest. You can only loot it once per week.\n\nIt can contain the Fury Hidden Appearance items, however, you're better off gathering those items from their respective sources in the outdoor world due to the number of Warriors going for the toy. (IE: Do not open this chest if you already have the toy)",
+								description = THE_CHESTS_SPAWN_EVERY_HOURS_IN_THE_ARENA_DESCRIPTION,
 								questID = 43763,	-- Chest of Riches Weekly Lockout
 								isWeekly = true,
 								groups = {

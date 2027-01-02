@@ -559,7 +559,7 @@ maproot(EASTERN_KINGDOMS, SWAMP_OF_SORROWS, {
 				},
 			}),
 			n(1063, {	-- Jade <Victim of the Nightmare>
-				description = "Spawns outside of the entrance to the Sunken Temple.",
+				description = [[~L.SPAWNS_OUTSIDE_OF_THE_ENTRANCE_TO_THE_SUNKEN_DESCRIPTION]],
 			}),
 			n(14445, {	-- Lord Captain Wyrmak / Captain Wyrmak <Victim of the Nightmare> [CATA+]
 				coords = {

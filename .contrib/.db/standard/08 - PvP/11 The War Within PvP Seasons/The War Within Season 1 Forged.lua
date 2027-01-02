@@ -1079,7 +1079,7 @@ root(ROOTS.PVP, pvp(expansion(EXPANSION.TWW, {
 		n(REWARDS, {
 			i(225772, {	-- Artisan's Consortium Advertisement (QS!/QI!)
 				timeline = { ADDED_11_0_2, REMOVED_11_1_0_SEASONSTART },
-				description = "Rewarded within the first few wins in queued PvP Content.",
+				description = [[~L.REWARDED_WITHIN_THE_FIRST_FEW_WINS_IN_QUEUED_DESCRIPTION]],
 			}),
 		}),
 	}),

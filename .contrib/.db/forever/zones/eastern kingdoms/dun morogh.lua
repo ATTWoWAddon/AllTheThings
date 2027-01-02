@@ -143,7 +143,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.DUN_MOROGH, {
 						lvl = 4,
 						groups = {
 							i(5175, {	-- Earth Totem
-								description = "You must keep this in your bags forever.",
+								description = [[~L.YOU_MUST_KEEP_THIS_IN_YOUR_BAGS_FOREVER_DESCRIPTION]],
 							}),
 						},
 					}),
@@ -1275,7 +1275,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.DUN_MOROGH, {
 				},
 			}),
 			q(415, {	-- Rejold's New Brew
-				description = "If you want to finish this, complete 'The Perfect Stout' and then do not accept Shimmer Stout after. Once you grab this quest and return to him, then you can grab Shimmer Stout!",
+				description = [[~L.IF_YOU_WANT_TO_FINISH_THIS_COMPLETE_THE_DESCRIPTION]],
 				qgs = {
 					1378,	-- Pilot Bellowfiz
 					1872,	-- Tharek Blackstone
@@ -1646,7 +1646,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.DUN_MOROGH, {
 				},
 			}),
 			q(433, {	-- The Public Servant
-				description = "The quest 'The Public Servant' gets flagged as not completed on a yearly basis, thus is unintentionally repeatable. This does not affect the collected state of the quest rewards.",
+				description = [[~L.THE_QUEST_THE_PUBLIC_SERVANT_GETS_FLAGGED_AS_DESCRIPTION]],
 				qg = 1977,	-- Senator Mehr Stonehallow
 				coord = { 68.6, 56.0, MAP.DUN_MOROGH },
 				races = ALLIANCE_ONLY,
@@ -1881,7 +1881,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.DUN_MOROGH, {
 				},
 			}),
 			n(1137, {	-- Edan the Howler
-				description = "Located in The Grizzled Den.",
+				description = [[~L.LOCATED_IN_THE_GRIZZLED_DEN_DESCRIPTION]],
 				coords = {
 					{ 43.6, 49.6, MAP.DUN_MOROGH },
 					{ 39.6, 48.2, MAP.DUN_MOROGH },
@@ -2152,7 +2152,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.DUN_MOROGH, {
 		}),
 		n(ZONE_DROPS, {
 			i(2886, {	-- Crag Boar Rib
-				description = "Only drops from Crag Boars in Dun Morogh.",
+				description = [[~L.ONLY_DROPS_FROM_CRAG_BOARS_IN_DUN_MOROGH_DESCRIPTION]],
 				crs = {
 					1125,	-- Crag Boar
 					1689,	-- Scarred Crag Boar

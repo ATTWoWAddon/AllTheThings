@@ -2,6 +2,44 @@
 --     H O L I D A Y S  M O D U L E       --
 --------------------------------------------
 
+-- Descriptions used by this file.
+local CAN_BE_CAUGHT_IN_OPEN_SEA_WATER_IN_3713A_DESCRIPTION = createLocalizationString({
+	readable = "Can be caught in open sea water in Blasted Lands and Swamp of Sorrows from 20th March t...",
+	constant = "CAN_BE_CAUGHT_IN_OPEN_SEA_WATER_IN_3713A_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Can be caught in open sea water in Blasted Lands and Swamp of Sorrows from 20th March to 22nd September.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "3月20日至9月22日期间，可在诅咒之地和悲伤沼泽的开阔海水中钓到。",
+		-- TODO: tw = "",
+	},
+});
+local CAN_BE_CAUGHT_IN_OPEN_SEA_WATER_IN_985FF_DESCRIPTION = createLocalizationString({
+	readable = "Can be caught in open sea water in Blasted Lands and Swamp of Sorrows from 23nd Septemb...",
+	constant = "CAN_BE_CAUGHT_IN_OPEN_SEA_WATER_IN_985FF_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Can be caught in open sea water in Blasted Lands and Swamp of Sorrows from 23nd September to 20th March.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "9月23日至次年3月20日期间，可在诅咒之地和悲伤沼泽的开阔海水中钓到。",
+		-- TODO: tw = "",
+	},
+});
+
 root(ROOTS.Holidays, {
 	applyevent(EVENTS.SEASONAL_FISH_SUMMER_BASS, n(createHeader({
 		readable = "Seasonal Fish: Summer Bass",
@@ -40,11 +78,10 @@ root(ROOTS.Holidays, {
 		},
 		groups = {
 			i(13756, {	-- Raw Summer Bass
-				description =
 					-- #if AFTER CATA
-					"Can be caught in open sea water in Blasted Lands and Swamp of Sorrows from 20th March to 22nd September.",
+					description = CAN_BE_CAUGHT_IN_OPEN_SEA_WATER_IN_3713A_DESCRIPTION,
 					-- #else
-					"Can be caught in open sea water in Azshara, Tanaris, The Hinterlands, Feralas, and STV from 20th March to 22nd September.",
+					description = [[~L.CAN_BE_CAUGHT_IN_OPEN_SEA_WATER_IN_DESCRIPTION]],
 					-- #endif
 			}),
 		},
@@ -86,11 +123,10 @@ root(ROOTS.Holidays, {
 		},
 		groups = {
 			i(13755, {	-- Winter Squid
-				description =
 					-- #if AFTER CATA
-					"Can be caught in open sea water in Blasted Lands and Swamp of Sorrows from 23nd September to 20th March.",
+					description = CAN_BE_CAUGHT_IN_OPEN_SEA_WATER_IN_985FF_DESCRIPTION,
 					-- #else
-					"Can be caught in open sea water in Azshara, Tanaris, The Hinterlands, Feralas, and STV from 23nd September to 20th March.",
+					description = [[~L.CAN_BE_CAUGHT_IN_OPEN_SEA_WATER_IN_A7D0E_DESCRIPTION]],
 					-- #endif
 			}),
 		},

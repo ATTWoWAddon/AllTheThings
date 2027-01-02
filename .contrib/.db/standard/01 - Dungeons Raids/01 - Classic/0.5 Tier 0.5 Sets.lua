@@ -2,6 +2,26 @@
 --   D U N G E O N S  &  R A I D S  M O D U L E    --
 -----------------------------------------------------
 
+-- Descriptions used by this file.
+local IF_YOU_DID_COMPLETE_THE_QUEST_BEFORE_THE_DESCRIPTION = createLocalizationString({
+	readable = "If you did complete the quest before the Cataclysm, you can request a new Brazier from...",
+	constant = "IF_YOU_DID_COMPLETE_THE_QUEST_BEFORE_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "If you did complete the quest before the Cataclysm, you can request a new Brazier from Bodley.\nYou must have the Extra-Dimensional Ghost Revealer In order to see him outside UBRS Entrance in Black Rock Mountain.\nMux Manascrambler in Gadgetzan in Tanaris can assist you in getting the Ghost Revealer.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "如果你在大灾变之前完成了该任务，可以向博德利要一个新的火盆。\n你必须拥有跨维度幽灵显形器，才能看见站在黑石山黑石塔上层入口外的他。\n塔纳利斯加基森的穆克斯·玛纳斯卡波可以协助你获得幽灵显形器。",
+		-- TODO: tw = "",
+	},
+});
+
 local TIER_ZERO_POINT_FIVE_RACES = { DRUID, HUNTER, MAGE, PALADIN, PRIEST, ROGUE, SHAMAN, WARLOCK, WARRIOR };
 
 root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
@@ -1647,7 +1667,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 						LBRS_HALYCONS_LAIR,
 						LBRS_CHAMBER_OF_BATTLE,
 					},
-					description = "Bodley is standing right outside the entrance to Blackrock Spire.",
+					description = [[~L.BODLEY_IS_STANDING_RIGHT_OUTSIDE_THE_ENTRANCE_TO_DESCRIPTION]],
 					cost = { { "i", 22115, 1 } },	-- Extra-Dimensional Ghost Revealer
 					lvl = 58,
 				},
@@ -2022,7 +2042,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 						}),
 						i(22057, {	-- Brazier of Invocation
 							-- #if AFTER CATA
-							description = "If you did complete the quest before the Cataclysm, you can request a new Brazier from Bodley.\nYou must have the Extra-Dimensional Ghost Revealer In order to see him outside UBRS Entrance in Black Rock Mountain.\nMux Manascrambler in Gadgetzan in Tanaris can assist you in getting the Ghost Revealer.",
+							description = IF_YOU_DID_COMPLETE_THE_QUEST_BEFORE_THE_DESCRIPTION,
 							-- #endif
 						}),
 						i(22344),	-- Brazier of Invocation: User's Manual
@@ -2065,7 +2085,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 						}),
 						{
 							itemID = 21986,	-- Banner of Provocation
-							description = "Long after Classic is over, you can use this item to summon Unobtainable bosses and earn quite a bit of gold doing so for Transmog and other purposes. Save this item forever.",
+							description = [[~L.LONG_AFTER_CLASSIC_IS_OVER_YOU_CAN_USE_DESCRIPTION]],
 						},
 					},
 				}),

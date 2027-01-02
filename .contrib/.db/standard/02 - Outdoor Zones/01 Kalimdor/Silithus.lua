@@ -2,6 +2,206 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local THIS_IS_AN_OUTDOOR_ZONE_A_NON_INSTANCED_DESCRIPTION = createLocalizationString({
+	readable = "This is an outdoor zone, a non-instanced version of Temple of Ahn'Qiraj and Ruins of Ah...",
+	constant = "THIS_IS_AN_OUTDOOR_ZONE_A_NON_INSTANCED_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This is an outdoor zone, a non-instanced version of Temple of Ahn'Qiraj and Ruins of Ahn'Qiraj.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "这是一个户外区域，是安其拉神殿和安其拉废墟的非副本版本。",
+		-- TODO: tw = "",
+	},
+});
+local CAN_BE_FOUND_NEAR_THE_GATES_OF_AHNQIRAJ_DESCRIPTION = createLocalizationString({
+	readable = "Can be found near the gates of Ahn'Qiraj, or in the un-instanced zone south of Silithus.",
+	constant = "CAN_BE_FOUND_NEAR_THE_GATES_OF_AHNQIRAJ_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Can be found near the gates of Ahn'Qiraj, or in the un-instanced zone south of Silithus.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "可在安其拉之门附近找到，也可在希利苏斯以南的野外区域找到。",
+		-- TODO: tw = "",
+	},
+});
+local STARTS_SPAWNING_JUNE_21ST_STOPS_SPAWNING_SEPTEMBER_23RD_DESCRIPTION = createLocalizationString({
+	readable = "Starts spawning June 21st. Stops spawning September 23rd.",
+	constant = "STARTS_SPAWNING_JUNE_21ST_STOPS_SPAWNING_SEPTEMBER_23RD_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Starts spawning June 21st. Stops spawning September 23rd.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "6月21日开始刷新，9月23日停止刷新。",
+		-- TODO: tw = "",
+	},
+});
+local SPEAK_TO_ZIDORMI_TO_VISIT_THE_PAST_AND_DESCRIPTION = createLocalizationString({
+	readable = "Speak to Zidormi to visit the past and access this point.",
+	constant = "SPEAK_TO_ZIDORMI_TO_VISIT_THE_PAST_AND_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Speak to Zidormi to visit the past and access this point.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "与希多尔米交谈以回到过去并前往此处。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_IS_A_REWARD_THAT_IS_MAILED_TO_0AD19_DESCRIPTION = createLocalizationString({
+	readable = "This is a reward that is mailed to you in about a day after completing the quest A Terr...",
+	constant = "THIS_IS_A_REWARD_THAT_IS_MAILED_TO_0AD19_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This is a reward that is mailed to you in about a day after completing the quest A Terrible Purpose.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "完成“可怕的目的”任务后，大约一天会通过邮件寄给你此奖励。",
+		-- TODO: tw = "",
+	},
+});
+local BEFORE_CATACLYSM_THIS_WAS_THE_SUMMONING_PLACE_OF_DESCRIPTION = createLocalizationString({
+	readable = "Before Cataclysm, this was the summoning place of Abyssal Templars. Now, it is unusable...",
+	constant = "BEFORE_CATACLYSM_THIS_WAS_THE_SUMMONING_PLACE_OF_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Before Cataclysm, this was the summoning place of Abyssal Templars.\nNow, it is unusable as items required for the summonings can't be obtained.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在《大地的裂变》之前，这里是召唤深渊圣殿骑士的地方。\n如今，由于召唤所需的物品已无法获得，这里已无法使用。",
+		-- TODO: tw = "",
+	},
+});
+local BEFORE_CATACLYSM_THIS_WAS_THE_SUMMONING_PLACE_OF_0588B_DESCRIPTION = createLocalizationString({
+	readable = "Before Cataclysm, this was the summoning place of Abyssal Dukes. Now, it is unusable as...",
+	constant = "BEFORE_CATACLYSM_THIS_WAS_THE_SUMMONING_PLACE_OF_0588B_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Before Cataclysm, this was the summoning place of Abyssal Dukes.\nNow, it is unusable as items required for the summonings can't be obtained.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在《大地的裂变》之前，这里是召唤深渊公爵的地方。\n如今，由于召唤所需的物品已无法获得，这里已无法使用。",
+		-- TODO: tw = "",
+	},
+});
+local BEFORE_CATACLYSM_THIS_WAS_THE_SUMMONING_PLACE_OF_D73EB_DESCRIPTION = createLocalizationString({
+	readable = "Before Cataclysm, this was the summoning place of Abyssal High Council. Now, it is unus...",
+	constant = "BEFORE_CATACLYSM_THIS_WAS_THE_SUMMONING_PLACE_OF_D73EB_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Before Cataclysm, this was the summoning place of Abyssal High Council.\nNow, it is unusable as items required for the summonings can't be obtained.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在《大地的裂变》之前，这里是召唤深渊高阶议会的地方。\n如今，由于召唤所需的物品已无法获得，这里已无法使用。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_ITEM_BECAME_USELESS_AFTER_THE_RELEASE_OF_DESCRIPTION = createLocalizationString({
+	readable = "This item became useless after the release of Cataclysm because the rest of the items c...",
+	constant = "THIS_ITEM_BECAME_USELESS_AFTER_THE_RELEASE_OF_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This item became useless after the release of Cataclysm because the rest of the items can't be obtained.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "随着《大地的裂变》上线，此物品已变得毫无用处，因为其余所需物品已无法获得。",
+		-- TODO: tw = "",
+	},
+});
+local EVEN_THOUGH_THIS_SCROLL_CAN_STILL_BE_OBTAINED_DESCRIPTION = createLocalizationString({
+	readable = "Even though this scroll can still be obtained, it became useless after the release of C...",
+	constant = "EVEN_THOUGH_THIS_SCROLL_CAN_STILL_BE_OBTAINED_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Even though this scroll can still be obtained, it became useless after the release of Cataclysm because the rest of the items are no longer obtainable.\n|cFFE50D12Spending materials listed in the tooltip would be considered a waste.|r",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "尽管此卷轴仍可获得，但随着《大地的裂变》上线，它已失去用处，因为其余物品已无法获得。\n|cFFE50D12花费提示信息中列出的材料将被视为浪费。|r",
+		-- TODO: tw = "",
+	},
+});
+local IN_ORDER_TO_COLLECT_THIS_YOULL_NEED_TO_DESCRIPTION = createLocalizationString({
+	readable = "In order to collect this, you'll need to bind it to you such as by using an enchant / a...",
+	constant = "IN_ORDER_TO_COLLECT_THIS_YOULL_NEED_TO_DESCRIPTION",
+	export = true,
+	text = {
+		en = "In order to collect this, you'll need to bind it to you such as by using an enchant / armor kit on a Cloth user and then relog.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "要收藏此物品，可以用能穿布甲的角色给这件装备附魔或使用护甲片，使其绑定，然后重新登录。",
+		-- TODO: tw = "",
+	},
+});
+
 local CENARION_COMBAT_BADGE = i(20802, {	-- Cenarion Combat Badge
 	timeline = { REMOVED_4_0_3 },
 });
@@ -51,7 +251,7 @@ maproot(KALIMDOR, SILITHUS, {
 	groups = {
 		-- #if AFTER 5.2.0.16634
 		m(AHNQIRAJ_THE_FALLEN_KINGDOM, {
-			description = "This is an outdoor zone, a non-instanced version of Temple of Ahn'Qiraj and Ruins of Ahn'Qiraj.",
+			description = THIS_IS_AN_OUTDOOR_ZONE_A_NON_INSTANCED_DESCRIPTION,
 			icon =
 				-- #if CLASSIC_ANNIVERSARY
 				134895,	-- INV_Qiraj_SkinSandworm
@@ -66,7 +266,7 @@ maproot(KALIMDOR, SILITHUS, {
 					}},
 					groups = {
 						pet(512, {	-- Scarab Hatchling (PET!)
-							description = "Can be found near the gates of Ahn'Qiraj, or in the un-instanced zone south of Silithus.",
+							description = CAN_BE_FOUND_NEAR_THE_GATES_OF_AHNQIRAJ_DESCRIPTION,
 						}),
 					},
 				}),
@@ -121,7 +321,7 @@ maproot(KALIMDOR, SILITHUS, {
 			}},
 			groups = {
 				pet(513, {	-- Qiraji Guardling (PET!)
-					description = "Starts spawning June 21st. Stops spawning September 23rd.",
+					description = STARTS_SPAWNING_JUNE_21ST_STOPS_SPAWNING_SEPTEMBER_23RD_DESCRIPTION,
 				}),
 				pet(433),	-- Spiky Lizard (PET!)
 			},
@@ -160,7 +360,7 @@ maproot(KALIMDOR, SILITHUS, {
 			fp(73, {	-- Cenarion Hold, Silithus (A)
 				cr = 15177,	-- Cloud Skydancer <Hippogryph Master>
 				-- #if AFTER CATA
-				description = "Speak to Zidormi to visit the past and access this point.",
+				description = SPEAK_TO_ZIDORMI_TO_VISIT_THE_PAST_AND_DESCRIPTION,
 				-- #endif
 				coords = {
 					-- #if AFTER CATA
@@ -174,7 +374,7 @@ maproot(KALIMDOR, SILITHUS, {
 			fp(72, {	-- Cenarion Hold, Silithus (H)
 				cr = 15178,	-- Runk Windtamer <Wind Rider Master>
 				-- #if AFTER CATA
-				description = "Speak to Zidormi to visit the past and access this point.",
+				description = SPEAK_TO_ZIDORMI_TO_VISIT_THE_PAST_AND_DESCRIPTION,
 				-- #endif
 				coords = {
 					-- #if AFTER CATA
@@ -241,11 +441,10 @@ maproot(KALIMDOR, SILITHUS, {
 				lvl = lvlsquish(40, 40, 15),
 				groups = {
 					i(20645, {	-- Nature's Whisper
-						description =
 							-- #if AFTER TBC
-							"This is a reward that is mailed to you in about a day after completing the quest A Terrible Purpose.",
+							description = THIS_IS_A_REWARD_THAT_IS_MAILED_TO_0AD19_DESCRIPTION,
 							-- #else
-							"This is a reward that is mailed to you in about a day after completing the quest A Terrible Purpose. Keep this for your Nature Resist set.",
+							description = [[~L.THIS_IS_A_REWARD_THAT_IS_MAILED_TO_DESCRIPTION]],
 							-- #endif
 					}),
 				},
@@ -2063,11 +2262,10 @@ maproot(KALIMDOR, SILITHUS, {
 		}),
 		n(RARES, {
 			o(180456, {	-- Lesser Wind Stone
-				description =
 					-- #if AFTER CATA
-					"Before Cataclysm, this was the summoning place of Abyssal Templars.\nNow, it is unusable as items required for the summonings can't be obtained.",
+					description = BEFORE_CATACLYSM_THIS_WAS_THE_SUMMONING_PLACE_OF_DESCRIPTION,
 					-- #else
-					"Summons one of 4 Abyssal Templars. The ritual requires a Twilight Trappings set. To guarantee that a specific Templar is summoned, a Crest of Beckoning can be used.",
+					description = [[~L.SUMMONS_ONE_OF_ABYSSAL_TEMPLARS_THE_RITUAL_REQUIRES_DESCRIPTION]],
 					-- #endif
 				cost = {
 					{ "i", 20408, 1 },	-- Twilight Cultist Cowl
@@ -2137,11 +2335,10 @@ maproot(KALIMDOR, SILITHUS, {
 				},
 			}),
 			o(180461, {	-- Wind Stone
-				description =
 					-- #if AFTER CATA
-					"Before Cataclysm, this was the summoning place of Abyssal Dukes.\nNow, it is unusable as items required for the summonings can't be obtained.",
+					description = BEFORE_CATACLYSM_THIS_WAS_THE_SUMMONING_PLACE_OF_0588B_DESCRIPTION,
 					-- #else
-					"Summons one of 4 Abyssal Dukes. The ritual requires a Twilight Trappings set and a medallion of station. To guarantee that a specific Duke is summoned, a Signet of Beckoning can be used.",
+					description = [[~L.SUMMONS_ONE_OF_ABYSSAL_DUKES_THE_RITUAL_REQUIRES_DESCRIPTION]],
 					-- #endif
 				cost = {
 					{ "i", 20422, 1 },	-- Twilight Cultist Medallion of Station
@@ -2210,11 +2407,10 @@ maproot(KALIMDOR, SILITHUS, {
 				},
 			}),
 			applyclassicphase(PHASE_THREE_SILITHUS_EXPEDITION_QUESTS, o(180466, {	-- Greater Wind Stone
-				description =
 					-- #if AFTER CATA
-					"Before Cataclysm, this was the summoning place of Abyssal High Council.\nNow, it is unusable as items required for the summonings can't be obtained.",
+					description = BEFORE_CATACLYSM_THIS_WAS_THE_SUMMONING_PLACE_OF_D73EB_DESCRIPTION,
 					-- #else
-					"Summons one of 4 Abyssal High Council bosses. The ritual requires a Twilight Trappings set, a medallion of station, and a ring of lordship. To guarantee that a specific High Council is summoned, a Scepter of Beckoning can be used.",
+					description = [[~L.SUMMONS_ONE_OF_ABYSSAL_HIGH_COUNCIL_BOSSES_THE_DESCRIPTION]],
 					-- #endif
 				cost = {
 					{ "i", 20451, 1 },	-- Twilight Cultist Ring of Lordship
@@ -2469,7 +2665,7 @@ maproot(KALIMDOR, SILITHUS, {
 			}),
 		}),
 		n(REWARDS, {
-			description = "These are rewarded from multiple quests in the zone. Refer to the individual item tooltips for more information.",
+			description = [[~L.THESE_ARE_REWARDED_FROM_MULTIPLE_QUESTS_IN_THE_DESCRIPTION]],
 			groups = {
 				applyclassicphase(PHASE_FIVE_SILITHUS_FIELD_DUTY_QUESTS, i(20808, {	-- Combat Assignment
 					timeline = { REMOVED_4_0_3 },
@@ -2496,7 +2692,7 @@ maproot(KALIMDOR, SILITHUS, {
 				})),
 				applyclassicphase(PHASE_THREE_SILITHUS_EXPEDITION_QUESTS, i(20419, {	-- Crest of Beckoning: Earth
 					-- #if AFTER CATA
-					description = "This item became useless after the release of Cataclysm because the rest of the items can't be obtained.",
+					description = THIS_ITEM_BECAME_USELESS_AFTER_THE_RELEASE_OF_DESCRIPTION,
 					-- #endif
 					cost = {
 						{ "i", 20527, 1 },	-- Scroll: Create Crest of Beckoning (Earth)
@@ -2506,7 +2702,7 @@ maproot(KALIMDOR, SILITHUS, {
 				})),
 				applyclassicphase(PHASE_THREE_SILITHUS_EXPEDITION_QUESTS, i(20416, {	-- Crest of Beckoning: Fire
 					-- #if AFTER CATA
-					description = "This item became useless after the release of Cataclysm because the rest of the items can't be obtained.",
+					description = THIS_ITEM_BECAME_USELESS_AFTER_THE_RELEASE_OF_DESCRIPTION,
 					-- #endif
 					cost = {
 						{ "i", 20518, 1 },	-- Scroll: Create Crest of Beckoning (Fire)
@@ -2516,7 +2712,7 @@ maproot(KALIMDOR, SILITHUS, {
 				})),
 				applyclassicphase(PHASE_THREE_SILITHUS_EXPEDITION_QUESTS, i(20418, {	-- Crest of Beckoning: Thunder
 					-- #if AFTER CATA
-					description = "This item became useless after the release of Cataclysm because the rest of the items can't be obtained.",
+					description = THIS_ITEM_BECAME_USELESS_AFTER_THE_RELEASE_OF_DESCRIPTION,
 					-- #endif
 					cost = {
 						{ "i", 20526, 1 },	-- Scroll: Create Crest of Beckoning (Thunder)
@@ -2526,7 +2722,7 @@ maproot(KALIMDOR, SILITHUS, {
 				})),
 				applyclassicphase(PHASE_THREE_SILITHUS_EXPEDITION_QUESTS, i(20420, {	-- Crest of Beckoning: Water
 					-- #if AFTER CATA
-					description = "This item became useless after the release of Cataclysm because the rest of the items can't be obtained.",
+					description = THIS_ITEM_BECAME_USELESS_AFTER_THE_RELEASE_OF_DESCRIPTION,
 					-- #endif
 					cost = {
 						{ "i", 20528, 1 },	-- Scroll: Create Crest of Beckoning (Water)
@@ -2536,7 +2732,7 @@ maproot(KALIMDOR, SILITHUS, {
 				})),
 				applyclassicphase(PHASE_THREE_SILITHUS_EXPEDITION_QUESTS, i(20449, {	-- Scepter of Beckoning: Stone
 					-- #if AFTER CATA
-					description = "This item became useless after the release of Cataclysm because the rest of the items can't be obtained.",
+					description = THIS_ITEM_BECAME_USELESS_AFTER_THE_RELEASE_OF_DESCRIPTION,
 					-- #endif
 					cost = {
 						{ "i", 20543, 1 },	-- Scroll: Create Scepter of Beckoning (Earth)
@@ -2546,7 +2742,7 @@ maproot(KALIMDOR, SILITHUS, {
 				})),
 				applyclassicphase(PHASE_THREE_SILITHUS_EXPEDITION_QUESTS, i(20447, {	-- Scepter of Beckoning: Fire
 					-- #if AFTER CATA
-					description = "This item became useless after the release of Cataclysm because the rest of the items can't be obtained.",
+					description = THIS_ITEM_BECAME_USELESS_AFTER_THE_RELEASE_OF_DESCRIPTION,
 					-- #endif
 					cost = {
 						{ "i", 20540, 1 },	-- Scroll: Create Scepter of Beckoning (Fire)
@@ -2556,7 +2752,7 @@ maproot(KALIMDOR, SILITHUS, {
 				})),
 				applyclassicphase(PHASE_THREE_SILITHUS_EXPEDITION_QUESTS, i(20448, {	-- Scepter of Beckoning: Thunder
 					-- #if AFTER CATA
-					description = "This item became useless after the release of Cataclysm because the rest of the items can't be obtained.",
+					description = THIS_ITEM_BECAME_USELESS_AFTER_THE_RELEASE_OF_DESCRIPTION,
 					-- #endif
 					cost = {
 						{ "i", 20542, 1 },	-- Scroll: Create Scepter of Beckoning (Thunder)
@@ -2566,7 +2762,7 @@ maproot(KALIMDOR, SILITHUS, {
 				})),
 				applyclassicphase(PHASE_THREE_SILITHUS_EXPEDITION_QUESTS, i(20450, {	-- Scepter of Beckoning: Water
 					-- #if AFTER CATA
-					description = "This item became useless after the release of Cataclysm because the rest of the items can't be obtained.",
+					description = THIS_ITEM_BECAME_USELESS_AFTER_THE_RELEASE_OF_DESCRIPTION,
 					-- #endif
 					cost = {
 						{ "i", 20544, 1 },	-- Scroll: Create Scepter of Beckoning (Water)
@@ -2576,7 +2772,7 @@ maproot(KALIMDOR, SILITHUS, {
 				})),
 				applyclassicphase(PHASE_THREE_SILITHUS_EXPEDITION_QUESTS, i(20435, {	-- Signet of Beckoning: Stone
 					-- #if AFTER CATA
-					description = "This item became useless after the release of Cataclysm because the rest of the items can't be obtained.",
+					description = THIS_ITEM_BECAME_USELESS_AFTER_THE_RELEASE_OF_DESCRIPTION,
 					-- #endif
 					cost = {
 						{ "i", 20533, 1 },	-- Scroll: Create Signet of Beckoning (Earth)
@@ -2586,7 +2782,7 @@ maproot(KALIMDOR, SILITHUS, {
 				})),
 				applyclassicphase(PHASE_THREE_SILITHUS_EXPEDITION_QUESTS, i(20432, {	-- Signet of Beckoning: Fire
 					-- #if AFTER CATA
-					description = "This item became useless after the release of Cataclysm because the rest of the items can't be obtained.",
+					description = THIS_ITEM_BECAME_USELESS_AFTER_THE_RELEASE_OF_DESCRIPTION,
 					-- #endif
 					cost = {
 						{ "i", 20531, 1 },	-- Scroll: Create Signet of Beckoning (Fire)
@@ -2596,7 +2792,7 @@ maproot(KALIMDOR, SILITHUS, {
 				})),
 				applyclassicphase(PHASE_THREE_SILITHUS_EXPEDITION_QUESTS, i(20433, {	-- Signet of Beckoning: Thunder
 					-- #if AFTER CATA
-					description = "This item became useless after the release of Cataclysm because the rest of the items can't be obtained.",
+					description = THIS_ITEM_BECAME_USELESS_AFTER_THE_RELEASE_OF_DESCRIPTION,
 					-- #endif
 					cost = {
 						{ "i", 20532, 1 },	-- Scroll: Create Signet of Beckoning (Thunder)
@@ -2606,7 +2802,7 @@ maproot(KALIMDOR, SILITHUS, {
 				})),
 				applyclassicphase(PHASE_THREE_SILITHUS_EXPEDITION_QUESTS, i(20436, {	-- Signet of Beckoning: Water
 					-- #if AFTER CATA
-					description = "This item became useless after the release of Cataclysm because the rest of the items can't be obtained.",
+					description = THIS_ITEM_BECAME_USELESS_AFTER_THE_RELEASE_OF_DESCRIPTION,
 					-- #endif
 					cost = {
 						{ "i", 20535, 1 },	-- Scroll: Create Signet of Beckoning (Water)
@@ -2615,7 +2811,7 @@ maproot(KALIMDOR, SILITHUS, {
 					},
 				})),
 				applyclassicphase(PHASE_THREE_SILITHUS_EXPEDITION_QUESTS, i(20469, {	-- Decoded True Believer Clippings
-					description = "This will arrive in your mailbox approximately 12-24 hours if either of the quests are turned in.",
+					description = [[~L.THIS_WILL_ARRIVE_IN_YOUR_MAILBOX_APPROXIMATELY_HOURS_DESCRIPTION]],
 					sourceQuests = {
 						8324,	-- Still Believing
 						8323,	-- True Believers
@@ -2630,62 +2826,62 @@ maproot(KALIMDOR, SILITHUS, {
 						applyclassicphase(PHASE_FOUR, i(20555)),	-- Plans: Darkrune Helm (RECIPE!)
 						i(20527, {	-- Scroll: Create Crest of Beckoning (Earth)
 							-- #if AFTER CATA
-							description = "Even though this scroll can still be obtained, it became useless after the release of Cataclysm because the rest of the items are no longer obtainable.\n|cFFE50D12Spending materials listed in the tooltip would be considered a waste.|r",
+							description = EVEN_THOUGH_THIS_SCROLL_CAN_STILL_BE_OBTAINED_DESCRIPTION,
 							-- #endif
 						}),
 						i(20518, {	-- Scroll: Create Crest of Beckoning (Fire)
 							-- #if AFTER CATA
-							description = "Even though this scroll can still be obtained, it became useless after the release of Cataclysm because the rest of the items are no longer obtainable.\n|cFFE50D12Spending materials listed in the tooltip would be considered a waste.|r",
+							description = EVEN_THOUGH_THIS_SCROLL_CAN_STILL_BE_OBTAINED_DESCRIPTION,
 							-- #endif
 						}),
 						i(20526, {	-- Scroll: Create Crest of Beckoning (Thunder)
 							-- #if AFTER CATA
-							description = "Even though this scroll can still be obtained, it became useless after the release of Cataclysm because the rest of the items are no longer obtainable.\n|cFFE50D12Spending materials listed in the tooltip would be considered a waste.|r",
+							description = EVEN_THOUGH_THIS_SCROLL_CAN_STILL_BE_OBTAINED_DESCRIPTION,
 							-- #endif
 						}),
 						i(20528, {	-- Scroll: Create Crest of Beckoning (Water)
 							-- #if AFTER CATA
-							description = "Even though this scroll can still be obtained, it became useless after the release of Cataclysm because the rest of the items are no longer obtainable.\n|cFFE50D12Spending materials listed in the tooltip would be considered a waste.|r",
+							description = EVEN_THOUGH_THIS_SCROLL_CAN_STILL_BE_OBTAINED_DESCRIPTION,
 							-- #endif
 						}),
 						i(20543, {	-- Scroll: Create Scepter of Beckoning (Earth)
 							-- #if AFTER CATA
-							description = "Even though this scroll can still be obtained, it became useless after the release of Cataclysm because the rest of the items are no longer obtainable.\n|cFFE50D12Spending materials listed in the tooltip would be considered a waste.|r",
+							description = EVEN_THOUGH_THIS_SCROLL_CAN_STILL_BE_OBTAINED_DESCRIPTION,
 							-- #endif
 						}),
 						i(20540, {	-- Scroll: Create Scepter of Beckoning (Fire)
 							-- #if AFTER CATA
-							description = "Even though this scroll can still be obtained, it became useless after the release of Cataclysm because the rest of the items are no longer obtainable.\n|cFFE50D12Spending materials listed in the tooltip would be considered a waste.|r",
+							description = EVEN_THOUGH_THIS_SCROLL_CAN_STILL_BE_OBTAINED_DESCRIPTION,
 							-- #endif
 						}),
 						i(20542, {	-- Scroll: Create Scepter of Beckoning (Thunder)
 							-- #if AFTER CATA
-							description = "Even though this scroll can still be obtained, it became useless after the release of Cataclysm because the rest of the items are no longer obtainable.\n|cFFE50D12Spending materials listed in the tooltip would be considered a waste.|r",
+							description = EVEN_THOUGH_THIS_SCROLL_CAN_STILL_BE_OBTAINED_DESCRIPTION,
 							-- #endif
 						}),
 						i(20544, {	-- Scroll: Create Scepter of Beckoning (Water)
 							-- #if AFTER CATA
-							description = "Even though this scroll can still be obtained, it became useless after the release of Cataclysm because the rest of the items are no longer obtainable.\n|cFFE50D12Spending materials listed in the tooltip would be considered a waste.|r",
+							description = EVEN_THOUGH_THIS_SCROLL_CAN_STILL_BE_OBTAINED_DESCRIPTION,
 							-- #endif
 						}),
 						i(20533, {	-- Scroll: Create Signet of Beckoning (Earth)
 							-- #if AFTER CATA
-							description = "Even though this scroll can still be obtained, it became useless after the release of Cataclysm because the rest of the items are no longer obtainable.\n|cFFE50D12Spending materials listed in the tooltip would be considered a waste.|r",
+							description = EVEN_THOUGH_THIS_SCROLL_CAN_STILL_BE_OBTAINED_DESCRIPTION,
 							-- #endif
 						}),
 						i(20531, {	-- Scroll: Create Signet of Beckoning (Fire)
 							-- #if AFTER CATA
-							description = "Even though this scroll can still be obtained, it became useless after the release of Cataclysm because the rest of the items are no longer obtainable.\n|cFFE50D12Spending materials listed in the tooltip would be considered a waste.|r",
+							description = EVEN_THOUGH_THIS_SCROLL_CAN_STILL_BE_OBTAINED_DESCRIPTION,
 							-- #endif
 						}),
 						i(20532, {	-- Scroll: Create Signet of Beckoning (Thunder)
 							-- #if AFTER CATA
-							description = "Even though this scroll can still be obtained, it became useless after the release of Cataclysm because the rest of the items are no longer obtainable.\n|cFFE50D12Spending materials listed in the tooltip would be considered a waste.|r",
+							description = EVEN_THOUGH_THIS_SCROLL_CAN_STILL_BE_OBTAINED_DESCRIPTION,
 							-- #endif
 						}),
 						i(20535, {	-- Scroll: Create Signet of Beckoning (Water)
 							-- #if AFTER CATA
-							description = "Even though this scroll can still be obtained, it became useless after the release of Cataclysm because the rest of the items are no longer obtainable.\n|cFFE50D12Spending materials listed in the tooltip would be considered a waste.|r",
+							description = EVEN_THOUGH_THIS_SCROLL_CAN_STILL_BE_OBTAINED_DESCRIPTION,
 							-- #endif
 						}),
 					},
@@ -2990,7 +3186,7 @@ maproot(KALIMDOR, SILITHUS, {
 			i(20408, {	-- Twilight Cultist Cowl
 				-- #if BEFORE 10.0.5
 				-- #if AFTER 4.0.3
-				description = "In order to collect this, you'll need to bind it to you such as by using an enchant / armor kit on a Cloth user and then relog.",
+				description = IN_ORDER_TO_COLLECT_THIS_YOULL_NEED_TO_DESCRIPTION,
 				-- #endif
 				-- #endif
 				timeline = { REMOVED_7_1_5 },
@@ -3009,7 +3205,7 @@ maproot(KALIMDOR, SILITHUS, {
 			i(20406, {	-- Twilight Cultist Mantle
 				-- #if BEFORE 10.0.5
 				-- #if AFTER 4.0.3
-				description = "In order to collect this, you'll need to bind it to you such as by using an enchant / armor kit on a Cloth user and then relog.",
+				description = IN_ORDER_TO_COLLECT_THIS_YOULL_NEED_TO_DESCRIPTION,
 				-- #endif
 				-- #endif
 				timeline = { REMOVED_7_1_5 },
@@ -3028,7 +3224,7 @@ maproot(KALIMDOR, SILITHUS, {
 			i(20407, {	-- Twilight Cultist Robe
 				-- #if BEFORE 10.0.5
 				-- #if AFTER 4.0.3
-				description = "In order to collect this, you'll need to bind it to you such as by using an enchant / armor kit on a Cloth user and then relog.",
+				description = IN_ORDER_TO_COLLECT_THIS_YOULL_NEED_TO_DESCRIPTION,
 				-- #endif
 				-- #endif
 				timeline = { REMOVED_7_1_5 },

@@ -2,6 +2,26 @@
 --      E X P A N S I O N   F E A T U R E S    M O D U L E       --
 -------------------------------------------------------------------
 
+-- Descriptions used by this file.
+local REPEATABLE_SPECIAL_PREY_MOB_ON_THE_COILED_ISLE_DESCRIPTION = createLocalizationString({
+	readable = "Repeatable special Prey Mob on The Coiled Isle. Spawned as a public event by burning 98...",
+	constant = "REPEATABLE_SPECIAL_PREY_MOB_ON_THE_COILED_ISLE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Repeatable special Prey Mob on The Coiled Isle.\nSpawned as a public event by burning 98x Ossified Relic at a Haunted Brazier. Has Delayed Demise (immune 15s on spawn), keep attacking or he despawns and the Relics are lost.\n\nRequires Preyhunter's Journey Rank 1 unlocked and Prey: Curse of the Isle, activated by Astalor Bloodsworn, npc 266481.\nTo see/fight him and to get loot you must personally burn at least 1x Ossified Relic at the brazier.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "盘卷蛇岛上可重复出现的特殊猎物生物。\n在闹鬼火盆中焚烧 98 个骨化遗物，即可将其作为公共事件生成。拥有“延迟死亡”（生成后免疫 15 秒），持续攻击，否则他会消失，遗物也会丢失。\n\n需要已解锁“猎手之旅”等级 1，以及由非玩家角色阿斯塔洛·血誓（266481）激活的“猎物：岛屿诅咒”。\n要看到他、与他战斗并获取战利品，你必须亲自在火盆中焚烧至少 1 个骨化遗物。",
+		-- TODO: tw = "",
+	},
+});
+
 local PREYSEEKER_BOX_SYM = {
 	SymSelector.select("MIDNIGHT_PREY_EVENT_COMPLETION"),{"pop"},
 	{"where","headerID",ARMOR},{"finalize"},
@@ -549,7 +569,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.MID, {
 			q(91229),	-- Prey: Zadu, Fist of Nalorakk (Nightmare)
 		})),
 		n(258928, {	-- Ral'kala <Terror of the Isle>
-			description = "Repeatable special Prey Mob on The Coiled Isle.\nSpawned as a public event by burning 98x Ossified Relic at a Haunted Brazier. Has Delayed Demise (immune 15s on spawn), keep attacking or he despawns and the Relics are lost.\n\nRequires Preyhunter's Journey Rank 1 unlocked and Prey: Curse of the Isle, activated by Astalor Bloodsworn, npc 266481.\nTo see/fight him and to get loot you must personally burn at least 1x Ossified Relic at the brazier.",
+			description = REPEATABLE_SPECIAL_PREY_MOB_ON_THE_COILED_ISLE_DESCRIPTION,
 			coords = {
 				{ 29.5, 64.9, MAP.MIDNIGHT.THE_COILED_ISLE },
 				{ 52.9, 42.2, MAP.MIDNIGHT.THE_COILED_ISLE },

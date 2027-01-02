@@ -1,3 +1,23 @@
+-- Descriptions used by this file.
+local OFFERED_AUTOMATICALLY_TO_CHARACTERS_BOOSTED_TO_LEVEL_DESCRIPTION = createLocalizationString({
+	readable = "Offered automatically to characters boosted to level 58.",
+	constant = "OFFERED_AUTOMATICALLY_TO_CHARACTERS_BOOSTED_TO_LEVEL_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Offered automatically to characters boosted to level 58.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "会自动向直升至58级的角色提供。",
+		-- TODO: tw = "",
+	},
+});
+
 -------------------------------------------
 --    C H A R A C T E R   M O D U L E    --
 -------------------------------------------
@@ -9,7 +29,7 @@ root(ROOTS.Character, n(CLASS_TRIAL, bubbleDown({ u = REAL_MONEY }, {
 		timeline = { ADDED_1_13_7, REMOVED_3_4_0 },
 		groups = {
 			q(64046, {	-- A New Beginning [Orgrimmar]
-				description = "Offered automatically to characters boosted to level 58.",
+				description = OFFERED_AUTOMATICALLY_TO_CHARACTERS_BOOSTED_TO_LEVEL_DESCRIPTION,
 				maps = { ORGRIMMAR },
 				races = HORDE_ONLY,
 				classes = { WARRIOR, PALADIN, HUNTER, ROGUE, PRIEST, SHAMAN, MAGE, WARLOCK },
@@ -19,7 +39,7 @@ root(ROOTS.Character, n(CLASS_TRIAL, bubbleDown({ u = REAL_MONEY }, {
 				},
 			}),
 			q(64028, {	-- A New Beginning [STORMWIND_CITY City]
-				description = "Offered automatically to characters boosted to level 58.",
+				description = OFFERED_AUTOMATICALLY_TO_CHARACTERS_BOOSTED_TO_LEVEL_DESCRIPTION,
 				maps = { STORMWIND_CITY },
 				races = ALLIANCE_ONLY,
 				lvl = 58,
@@ -28,7 +48,7 @@ root(ROOTS.Character, n(CLASS_TRIAL, bubbleDown({ u = REAL_MONEY }, {
 				},
 			}),
 			q(64047, {	-- A New Beginning [Thunder Bluff]
-				description = "Offered automatically to characters boosted to level 58.",
+				description = OFFERED_AUTOMATICALLY_TO_CHARACTERS_BOOSTED_TO_LEVEL_DESCRIPTION,
 				maps = { THUNDER_BLUFF },
 				races = HORDE_ONLY,
 				classes = { DRUID },

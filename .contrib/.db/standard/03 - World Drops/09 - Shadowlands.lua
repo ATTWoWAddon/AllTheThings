@@ -1,10 +1,31 @@
 -----------------------------------------------------
 --       W O R L D   D R O P S   M O D U L E       --
 -----------------------------------------------------
+
+-- Descriptions used by this file.
+local CAN_BE_FOUND_IN_ANY_SHADOWLANDS_ZONE_WHEN_DESCRIPTION = createLocalizationString({
+	readable = "Can be found in any Shadowlands zone when wearing the googles.",
+	constant = "CAN_BE_FOUND_IN_ANY_SHADOWLANDS_ZONE_WHEN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Can be found in any Shadowlands zone when wearing the googles.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "佩戴护目镜后，可在暗影界的任何区域找到。",
+		-- TODO: tw = "",
+	},
+});
+
 root(ROOTS.WorldDrops, expansion(EXPANSION.SL, {
 	filter(MISC, {
 		i(158932, {	-- Secretest Fish
-			description = "Can be found in any Shadowlands zone when wearing the googles.",
+			description = CAN_BE_FOUND_IN_ANY_SHADOWLANDS_ZONE_WHEN_DESCRIPTION,
 			provider = { "i", 167698 },	-- Secret Fish Goggles
 			maps = {
 				ARDENWEALD,

@@ -2,6 +2,26 @@
 --   D U N G E O N S  &  R A I D S  M O D U L E    --
 -----------------------------------------------------
 
+-- Descriptions used by this file.
+local REQUIRES_SOLO_KILL_OF_ALL_BOSSES_IN_EITHER_DESCRIPTION = createLocalizationString({
+	readable = "Requires solo kill of all bosses in either Heroic or Mythic Plaguefall.",
+	constant = "REQUIRES_SOLO_KILL_OF_ALL_BOSSES_IN_EITHER_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Requires solo kill of all bosses in either Heroic or Mythic Plaguefall.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "需要在英雄或史诗难度的凋魂之殇中单人击杀所有首领。",
+		-- TODO: tw = "",
+	},
+});
+
 root(ROOTS.Instances, expansion(EXPANSION.SL, {
 	inst(1183, {	-- Plaguefall
 		coord = { 59.3, 64.8, MALDRAXXUS },
@@ -114,7 +134,7 @@ root(ROOTS.Instances, expansion(EXPANSION.SL, {
 			d(DIFFICULTY.DUNGEON.MULTI.HEROIC_PLUS, {
 				n(SPECIAL, {
 					mount(346141, {	-- Slime Serpent (MOUNT!)
-						description = "Requires solo kill of all bosses in either Heroic or Mythic Plaguefall.",
+						description = REQUIRES_SOLO_KILL_OF_ALL_BOSSES_IN_EITHER_DESCRIPTION,
 					}),
 				}),
 				e(2404, {	-- Margrave Stradama

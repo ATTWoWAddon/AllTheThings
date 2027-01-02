@@ -2,6 +2,80 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local FOUND_IN_YELLOW_AREAS_ON_THE_MAP_IN_DESCRIPTION = createLocalizationString({
+	readable = "Found in yellow areas on the map in Stormheim.",
+	constant = "FOUND_IN_YELLOW_AREAS_ON_THE_MAP_IN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Found in yellow areas on the map in Stormheim.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "可在风暴峡湾地图上的黄色区域内找到。",
+		-- TODO: tw = "",
+	},
+});
+local FOUND_AROUND_COORDS_AND_ALONG_THE_RIVER_STARTING_DESCRIPTION = createLocalizationString({
+	readable = "Found around coords and along the river starting from Weeping Bluffs.",
+	constant = "FOUND_AROUND_COORDS_AND_ALONG_THE_RIVER_STARTING_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Found around coords and along the river starting from Weeping Bluffs.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "可在所示坐标附近找到，也可以从泣崖开始沿着河流寻找。",
+		-- TODO: tw = "",
+	},
+});
+local FOUND_IN_TIDESKORN_HARBOR_DESCRIPTION = createLocalizationString({
+	readable = "Found in Tideskorn Harbor.",
+	constant = "FOUND_IN_TIDESKORN_HARBOR_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Found in Tideskorn Harbor.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "可在潮石港找到。",
+		-- TODO: tw = "",
+	},
+});
+local BUY_PUNGENT_VRYKUL_GAMALOST_FROM_RIALA_THE_HEARTHWATCHER_DESCRIPTION = createLocalizationString({
+	readable = "1. Buy Pungent Vrykul Gamalost from Riala the Hearthwatcher in Valdisdall. 2. Kill Dire...",
+	constant = "BUY_PUNGENT_VRYKUL_GAMALOST_FROM_RIALA_THE_HEARTHWATCHER_DESCRIPTION",
+	export = true,
+	text = {
+		en = "1. Buy Pungent Vrykul Gamalost from Riala the Hearthwatcher in Valdisdall.\n2. Kill Direbeak Matriarch\n3. /target Orphaned Direbeak\n4. Feed Orphaned Direbeak Pungent Vrykul Gamalost.\n5. Enjoy your new Direbeak Hatchling! Do one quest each day for a mount!|r\n",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "1. 在瓦尔迪斯达尔向看炉者莉亚拉购买刺鼻的维库加马洛斯特奶酪。\n2. 击杀恐嘴龙母兽\n3. /target 失怙的恐嘴龙\n4. 给失怙的恐嘴龙喂食刺鼻的维库加马洛斯特奶酪。\n5. 好好享受你的新宠物恐嘴雏龙吧！每天完成一个任务，就能获得一只坐骑！|r\n",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(BROKEN_ISLES, STORMHEIM, {
 	petbattle(filter(BATTLE_PETS, {
 		sym = {{"select","speciesID",
@@ -21,7 +95,7 @@ maproot(BROKEN_ISLES, STORMHEIM, {
 				coord = { 35.8, 52.2, STORMHEIM },
 			}),
 			pet(1712, {	-- Golden Eaglet (PET!)
-				description = "Found in yellow areas on the map in Stormheim.",
+				description = FOUND_IN_YELLOW_AREAS_ON_THE_MAP_IN_DESCRIPTION,
 			}),
 			pet(1744, {	-- Mist Fox Kit (PET!)
 				coord = { 43.2, 21.2, STORMHEIM },
@@ -30,22 +104,22 @@ maproot(BROKEN_ISLES, STORMHEIM, {
 				coord = { 56.8, 45.5, STORMHEIM },
 			}),
 			pet(1749, {	-- Rose Taipan (PET!)
-				description = "Found in yellow areas on the map in Stormheim.",
+				description = FOUND_IN_YELLOW_AREAS_ON_THE_MAP_IN_DESCRIPTION,
 			}),
 			pet(1736),	-- Slithering Brownscale (PET!)
 			pet(1917, {	-- Stormstruck Beaver (PET!)
-				description = "Found around coords and along the river starting from Weeping Bluffs.",
+				description = FOUND_AROUND_COORDS_AND_ALONG_THE_RIVER_STARTING_DESCRIPTION,
 				coords = {
 					{ 34.8, 52.5, STORMHEIM },
 					{ 52.6, 64.6, STORMHEIM },
 				},
 			}),
 			pet(1750, {	-- Tiny Apparition (PET!)
-				description = "Found in Tideskorn Harbor.",
+				description = FOUND_IN_TIDESKORN_HARBOR_DESCRIPTION,
 				coord = { 55.8, 43.0, STORMHEIM },
 			}),
 			header(HEADERS.NPC, 115785, {	-- Direbeak Hatchling
-				description = "1. Buy Pungent Vrykul Gamalost from Riala the Hearthwatcher in Valdisdall.\n2. Kill Direbeak Matriarch\n3. /target Orphaned Direbeak\n4. Feed Orphaned Direbeak Pungent Vrykul Gamalost.\n5. Enjoy your new Direbeak Hatchling! Do one quest each day for a mount!|r\n",
+				description = BUY_PUNGENT_VRYKUL_GAMALOST_FROM_RIALA_THE_HEARTHWATCHER_DESCRIPTION,
 				crs = { 115742 },	-- Orphaned Direbeak
 				timeline = { ADDED_7_1_0 },
 				groups = {

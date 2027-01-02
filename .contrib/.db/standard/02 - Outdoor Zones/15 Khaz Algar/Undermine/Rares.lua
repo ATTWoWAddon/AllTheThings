@@ -2,6 +2,98 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local REQUIRES_SOMEONE_WITH_RENOWN_WITH_THE_CARTELS_OF_DESCRIPTION = createLocalizationString({
+	readable = "Requires someone with Renown 6 with the Cartels of Undermine and in possession of a 'Ca...",
+	constant = "REQUIRES_SOMEONE_WITH_RENOWN_WITH_THE_CARTELS_OF_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Requires someone with Renown 6 with the Cartels of Undermine and in possession of a 'Canister of Darkfuse Solution' to interact with the De-Pollution Station X1119 to start an event to spawn it.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "需要一名与安德麦财阀名望达到 6 并持有“暗熔溶液罐”的玩家，与除污站 X1119 互动来启动事件，使其刷新。",
+		-- TODO: tw = "",
+	},
+});
+local CAN_BE_SUMMONED_BY_ANYONE_WHO_HAS_A_DESCRIPTION = createLocalizationString({
+	readable = "Can be summoned by anyone who has a contract with the Steamwheedle Cartel.",
+	constant = "CAN_BE_SUMMONED_BY_ANYONE_WHO_HAS_A_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Can be summoned by anyone who has a contract with the Steamwheedle Cartel.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "任何与热砂港财阀签有契约的人都可以召唤。",
+		-- TODO: tw = "",
+	},
+});
+local CAN_BE_SUMMONED_BY_ANYONE_WHO_HAS_A_3E4F4_DESCRIPTION = createLocalizationString({
+	readable = "Can be summoned by anyone who has a contract with the Bilgewater Cartel.",
+	constant = "CAN_BE_SUMMONED_BY_ANYONE_WHO_HAS_A_3E4F4_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Can be summoned by anyone who has a contract with the Bilgewater Cartel.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "任何与锈水财阀签有契约的人都可以召唤。",
+		-- TODO: tw = "",
+	},
+});
+local CAN_BE_SUMMONED_BY_ANYONE_WHO_HAS_A_22591_DESCRIPTION = createLocalizationString({
+	readable = "Can be summoned by anyone who has a contract with the Venture Co.",
+	constant = "CAN_BE_SUMMONED_BY_ANYONE_WHO_HAS_A_22591_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Can be summoned by anyone who has a contract with the Venture Co.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "任何与风险投资公司签有契约的人都可以召唤。",
+		-- TODO: tw = "",
+	},
+});
+local CAN_BE_SUMMONED_BY_ANYOME_WHO_HAS_A_DESCRIPTION = createLocalizationString({
+	readable = "Can be summoned by anyome who has a contract with the Blackwater Cartel.",
+	constant = "CAN_BE_SUMMONED_BY_ANYOME_WHO_HAS_A_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Can be summoned by anyome who has a contract with the Blackwater Cartel.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "任何与黑水财阀签有契约的人都可以召唤。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(KHAZ_ALGAR, UNDERMINE, {
 	n(RARES, {
 		n(COMMON_BOSS_DROPS, {
@@ -137,7 +229,7 @@ maproot(KHAZ_ALGAR, UNDERMINE, {
 			},
 		}),
 		n(231310, {	-- Darkfuse Precipitant
-			description = "Requires someone with Renown 6 with the Cartels of Undermine and in possession of a 'Canister of Darkfuse Solution' to interact with the De-Pollution Station X1119 to start an event to spawn it.",
+			description = REQUIRES_SOMEONE_WITH_RENOWN_WITH_THE_CARTELS_OF_DESCRIPTION,
 			crs = {
 				231329,	-- De-Pollution Station X1119
 				231336,	-- Vignette Bunny [DNT]
@@ -177,7 +269,7 @@ maproot(KHAZ_ALGAR, UNDERMINE, {
 			},
 		}),
 		n(234499, {	-- Giovante
-			description = "Can be summoned by anyone who has a contract with the Steamwheedle Cartel.",
+			description = CAN_BE_SUMMONED_BY_ANYONE_WHO_HAS_A_DESCRIPTION,
 			coord = { 32.0, 76.5, UNDERMINE },
 			crs = { 234751 },	-- Noggenfogger Recall Technician
 			questID = 90489,
@@ -201,7 +293,7 @@ maproot(KHAZ_ALGAR, UNDERMINE, {
 			},
 		}),
 		n(234480, {	-- M.A.G.N.O. (Aurumensis)
-			description = "Can be summoned by anyone who has a contract with the Bilgewater Cartel.",
+			description = CAN_BE_SUMMONED_BY_ANYONE_WHO_HAS_A_3E4F4_DESCRIPTION,
 			coord = { 36.7, 26.3, UNDERMINE },
 			crs = {
 				234819,	-- Magno-Scrapper 9000
@@ -263,7 +355,7 @@ maproot(KHAZ_ALGAR, UNDERMINE, {
 			},
 		}),
 		n(233471, {	-- Scrapchewer
-			description = "Can be summoned by anyone who has a contract with the Venture Co.",
+			description = CAN_BE_SUMMONED_BY_ANYONE_WHO_HAS_A_22591_DESCRIPTION,
 			coord = { 56.8, 79.0, UNDERMINE },
 			crs = {
 				234911,	-- Vignette Bunny [DNT]
@@ -358,7 +450,7 @@ maproot(KHAZ_ALGAR, UNDERMINE, {
 			},
 		}),
 		n(233472, {	-- Voltstrike the Charged
-			description = "Can be summoned by anyome who has a contract with the Blackwater Cartel.",
+			description = CAN_BE_SUMMONED_BY_ANYOME_WHO_HAS_A_DESCRIPTION,
 			crs = { 234889 },	-- Vignette Bunny
 			coord = { 62.7, 26.1, UNDERMINE },
 			questID = 90490,

@@ -2,6 +2,62 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local SPAWNS_EVERY_HOUR_AT_THE_MINUTE_MARK_DESCRIPTION = createLocalizationString({
+	readable = "Spawns every hour at the 50 minute mark.",
+	constant = "SPAWNS_EVERY_HOUR_AT_THE_MINUTE_MARK_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Spawns every hour at the 50 minute mark.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "每小时的第50分钟刷新。",
+		-- TODO: tw = "",
+	},
+});
+local ANY_ITEM_BOUGHT_VIA_SEEDBLOOMS_CAN_ALSO_BE_DESCRIPTION = createLocalizationString({
+	readable = "Any item bought via Seedbloom's can also be obtained randomly from The Emerald Bounty e...",
+	constant = "ANY_ITEM_BOUGHT_VIA_SEEDBLOOMS_CAN_ALSO_BE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Any item bought via Seedbloom's can also be obtained randomly from The Emerald Bounty event while planting or contributing a Small Dreamseed, Plump Dreamseed, or Gigantic Dreamseed.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "通过种子花购买的任何物品，也可以在翡翠赏金事件中种植或贡献小型梦种、饱满的梦种或巨型梦种时随机获得。",
+		-- TODO: tw = "",
+	},
+});
+local CAN_RANDOMLY_SPAWN_NEAR_ANY_PLANTING_SPOT_DESCRIPTION = createLocalizationString({
+	readable = "Can randomly spawn near any planting spot.",
+	constant = "CAN_RANDOMLY_SPAWN_NEAR_ANY_PLANTING_SPOT_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Can randomly spawn near any planting spot.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "可能在任意种植点附近随机刷新。",
+		-- TODO: tw = "",
+	},
+});
+
 local SEEDBLOOM = 211376;
 local EMERALD_BOUNTY = createHeader({
 	readable = "Emerald Bounty",
@@ -84,7 +140,7 @@ maproot(DRAGON_ISLES, EMERALD_DREAM, {
 					}),
 					crit(62397, {	-- Whisperbloom Sapling (n: 211059)
 						coord = { 51.2, 58.7, EMERALD_DREAM },
-						description = "Spawns every hour at the 50 minute mark.",
+						description = SPAWNS_EVERY_HOUR_AT_THE_MINUTE_MARK_DESCRIPTION,
 					}),
 					crit(62028, {	-- Ysera's Clover (n: 208443)
 						coord = { 59.2, 58.8, EMERALD_DREAM },
@@ -164,7 +220,7 @@ maproot(DRAGON_ISLES, EMERALD_DREAM, {
 					isWeekly = true,
 					groups = {
 						i(SEEDBLOOM, {
-							description = "Any item bought via Seedbloom's can also be obtained randomly from The Emerald Bounty event while planting or contributing a Small Dreamseed, Plump Dreamseed, or Gigantic Dreamseed.",
+							description = ANY_ITEM_BOUGHT_VIA_SEEDBLOOMS_CAN_ALSO_BE_DESCRIPTION,
 						}),
 						i(211394, {	-- Harvested Dreamseed Cache
 							sym = {
@@ -184,7 +240,7 @@ maproot(DRAGON_ISLES, EMERALD_DREAM, {
 					providers = {
 						{ "n", 210063 },	-- Coagulating Dreams (vignette)
 					},
-					description = "Can randomly spawn near any planting spot.",
+					description = CAN_RANDOMLY_SPAWN_NEAR_ANY_PLANTING_SPOT_DESCRIPTION,
 					questID = 77856,
 					isWeekly = true,
 				}),

@@ -2,6 +2,44 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local COMPLETING_THIS_QUEST_WILL_ALLOW_YOU_TO_MEDITATE_0C7B3_DESCRIPTION = createLocalizationString({
+	readable = "Completing this quest will allow you to meditate in the same manner as the humans and d...",
+	constant = "COMPLETING_THIS_QUEST_WILL_ALLOW_YOU_TO_MEDITATE_0C7B3_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Completing this quest will allow you to meditate in the same manner as the humans and dwarves.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "完成此任务后，你就能像人类和矮人一样冥想。",
+		-- TODO: tw = "",
+	},
+});
+local USE_THE_MUSK_AND_TAME_A_DEER_AND_DESCRIPTION = createLocalizationString({
+	readable = "Use the musk and tame a Deer and then bring it to Relaeron.",
+	constant = "USE_THE_MUSK_AND_TAME_A_DEER_AND_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Use the musk and tame a Deer and then bring it to Relaeron.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "使用麝香驯服一只鹿，然后把它带到雷拉隆那里。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(KALIMDOR, DARNASSUS, {
 	lore = "The atmosphere inside the city is quiet and tranquil. It does not have the feeling of confinement that one would feel in Stormwind or Ironforge, where the buildings are grouped close together. Darnassus is open to the sky, and the graceful bridges spanning the lake around which it is built set the buildings wide apart. The elegant bridges, beautiful groves, and leaf-covered pathways that dot the city's landscape are testaments to the night elves' reverence for nature. One of Darnassus's most notable structures is the stunning Temple of the Moon, the center of worship for High Priestess Tyrande Whisperwind and her Sisters of Elune. The prime reason why the city's population is so low is that it is isolated: Teldrassil is a small island away from the main mass of Azeroth, and the only way to gain access from another continent is to fly or sail to Rut'theran Village, a small settlement at the base of Teldrassil, and from there step into the glowing portal to the city proper. Darnassus is home to night elves of all vocations and remains a symbol of the night elves' rich culture and glorious history.",
 	icon = 255141,
@@ -169,7 +207,7 @@ maproot(KALIMDOR, DARNASSUS, {
 				groups = {
 					objective(1, {	-- 0/1 Sethir's Journal
 						provider = { "i", 7737 },	-- Sethir's Journal
-						description = "This item can only be pickpocketed.",
+						description = [[~L.THIS_ITEM_CAN_ONLY_BE_PICKPOCKETED_DESCRIPTION]],
 						coord = { 37.6, 22.2, TELDRASSIL },
 						cr = 6909,	-- Sethir the Ancient
 					}),
@@ -203,7 +241,7 @@ maproot(KALIMDOR, DARNASSUS, {
 				lvl = 16,
 			}),
 			q(7671, {	-- Frostsaber Replacement
-				description = "If you are one of the poor unfortunate souls that turned in your unique mount for one of the generic mounts I'm so sorry.",
+				description = [[~L.IF_YOU_ARE_ONE_OF_THE_POOR_UNFORTUNATE_DESCRIPTION]],
 				qg = 4730,	-- Lelanai
 				coords = {
 					{ 38.3, 15.3, DARNASSUS },
@@ -319,7 +357,7 @@ maproot(KALIMDOR, DARNASSUS, {
 				lvl = 10,
 			}),
 			q(7672, {	-- Nightsaber Replacement
-				description = "If you are one of the poor unfortunate souls that turned in your unique mount for one of the generic mounts I'm so sorry.",
+				description = [[~L.IF_YOU_ARE_ONE_OF_THE_POOR_UNFORTUNATE_DESCRIPTION]],
 				qg = 4730,	-- Lelanai
 				coords = {
 					{ 38.3, 15.3, DARNASSUS },
@@ -372,7 +410,7 @@ maproot(KALIMDOR, DARNASSUS, {
 				},
 			})),
 			applyclassicphase(SOD_PHASE_ONE, q(78193, {	-- Secrets of the Light (2/2)
-				description = "Completing this quest will allow you to meditate in the same manner as the humans and dwarves.",
+				description = COMPLETING_THIS_QUEST_WILL_ALLOW_YOU_TO_MEDITATE_0C7B3_DESCRIPTION,
 				sourceQuest = 78192,	-- Secrets of the Light (1/2)
 				qg = 211188,	-- Maethra Slagheart
 				coord = { 38.2, 89.2, DARNASSUS },
@@ -395,7 +433,7 @@ maproot(KALIMDOR, DARNASSUS, {
 				groups = {
 					objective(1, {	-- Pray over the Supplicant
 						provider = { "n", 215095 },	-- Supplicant
-						description = "You must first have your Meditation buff and then use /pray on the kneeling Supplicant.",
+						description = [[~L.YOU_MUST_FIRST_HAVE_YOUR_MEDITATION_BUFF_AND_DESCRIPTION]],
 					}),
 				},
 			})),
@@ -699,7 +737,7 @@ maproot(KALIMDOR, DARNASSUS, {
 				races = ALLIANCE_ONLY,
 				groups = {
 					i(22250, {	-- Herb Pouch
-						description = "Only select Herbalism Suppliers sells this pouch.",
+						description = [[~L.ONLY_SELECT_HERBALISM_SUPPLIERS_SELLS_THIS_POUCH_DESCRIPTION]],
 						providers = {
 							{ "n", 4216},	-- Chardryn <Herbalism Supplies>
 							{ "n", 5503},	-- Eldraeith <Herbalism Supplies> [TBC+] / <Herbalism Supplier>
@@ -1004,7 +1042,7 @@ maproot(KALIMDOR, DARNASSUS, {
 				},
 			}),
 			applyclassicphase(SOD_PHASE_ONE, n(209948, {	-- Relaeron <Caretaker>
-				description = "Use the musk and tame a Deer and then bring it to Relaeron.",
+				description = USE_THE_MUSK_AND_TAME_A_DEER_AND_DESCRIPTION,
 				coord = { 39.8, 9.2, DARNASSUS },
 				cost = { { "i", 208607, 1 } },	-- 1x Deer Musk
 				maps = { TELDRASSIL },

@@ -2,9 +2,101 @@
 --      E X P A N S I O N   F E A T U R E S    M O D U L E       --
 -------------------------------------------------------------------
 
+-- Descriptions used by this file.
+local THE_ANGLERS_ARE_A_GROUP_OF_PANDAREN_FISHERMEN_DESCRIPTION = createLocalizationString({
+	readable = "The Anglers are a group of Pandaren fishermen that hope to feed their people and grow t...",
+	constant = "THE_ANGLERS_ARE_A_GROUP_OF_PANDAREN_FISHERMEN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "The Anglers are a group of Pandaren fishermen that hope to feed their people and grow their knowledge of fishing.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "垂钓翁是一群熊猫人渔夫，他们希望能养活自己的族人，并不断提升钓鱼知识。",
+		-- TODO: tw = "",
+	},
+});
+local FOUND_WHILE_FISHING_IN_ANY_INLAND_BODY_OF_DESCRIPTION = createLocalizationString({
+	readable = "Found while fishing in any inland body of water on Pandaria.",
+	constant = "FOUND_WHILE_FISHING_IN_ANY_INLAND_BODY_OF_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Found while fishing in any inland body of water on Pandaria.\n\n",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在潘达利亚任意内陆水域钓鱼时获得。\n\n",
+		-- TODO: tw = "",
+	},
+});
+local FOUND_WHILE_FISHING_IN_ANY_INLAND_BODY_OF_A9A8A_DESCRIPTION = createLocalizationString({
+	readable = "Found while fishing in any inland body of water on Pandaria.",
+	constant = "FOUND_WHILE_FISHING_IN_ANY_INLAND_BODY_OF_A9A8A_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Found while fishing in any inland body of water on Pandaria.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在潘达利亚任意内陆水域钓鱼时获得。",
+		-- TODO: tw = "",
+	},
+});
+local FOUND_WHILE_FISHING_IN_INLAND_WATER_NEAR_SHA_DESCRIPTION = createLocalizationString({
+	readable = "Found while fishing in inland water near Sha-touched land.",
+	constant = "FOUND_WHILE_FISHING_IN_INLAND_WATER_NEAR_SHA_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Found while fishing in inland water near Sha-touched land.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在煞能侵蚀的陆地附近的内陆水域钓鱼时获得。",
+		-- TODO: tw = "",
+	},
+});
+local FISHED_OUT_OF_THE_DAILY_PANDARIA_FISHING_HOLES_DESCRIPTION = createLocalizationString({
+	readable = "Fished out of the daily Pandaria fishing holes.",
+	constant = "FISHED_OUT_OF_THE_DAILY_PANDARIA_FISHING_HOLES_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Fished out of the daily Pandaria fishing holes.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "从潘达利亚的日常钓鱼点钓获。",
+		-- TODO: tw = "",
+	},
+});
+
 root(ROOTS.ExpansionFeatures, applyclassicphase(MOP_PHASE_ONE, expansion(EXPANSION.MOP, {
 	header(HEADERS.Faction, FACTION_THE_ANGLERS, {
-		description = "The Anglers are a group of Pandaren fishermen that hope to feed their people and grow their knowledge of fishing.",
+		description = THE_ANGLERS_ARE_A_GROUP_OF_PANDAREN_FISHERMEN_DESCRIPTION,
 		maps = { KRASARANG_WILDS },
 		icon = 643874,
 		lvl = lvlsquish(85, 85, 10),
@@ -253,7 +345,7 @@ root(ROOTS.ExpansionFeatures, applyclassicphase(MOP_PHASE_ONE, expansion(EXPANSI
 					},
 				}),
 				q(31443, {	-- Flying Tiger Gourami
-					description = "Found while fishing in any inland body of water on Pandaria.\n\n",
+					description = FOUND_WHILE_FISHING_IN_ANY_INLAND_BODY_OF_DESCRIPTION,
 					qs = 86542,	-- Flying Tiger Gourami (QS!)
 					requireSkill = FISHING,
 					isDaily = true,
@@ -274,7 +366,7 @@ root(ROOTS.ExpansionFeatures, applyclassicphase(MOP_PHASE_ONE, expansion(EXPANSI
 					},
 				}),
 				q(31446, {	-- Mimic Octopus
-					description = "Found while fishing in any inland body of water on Pandaria.",
+					description = FOUND_WHILE_FISHING_IN_ANY_INLAND_BODY_OF_A9A8A_DESCRIPTION,
 					qs = 86545,	-- Mimic Octopus (QS!)
 					requireSkill = FISHING,
 					isDaily = true,
@@ -295,7 +387,7 @@ root(ROOTS.ExpansionFeatures, applyclassicphase(MOP_PHASE_ONE, expansion(EXPANSI
 					},
 				}),
 				q(31444, {	-- Spinefish Alpha
-					description = "Found while fishing in inland water near Sha-touched land.",
+					description = FOUND_WHILE_FISHING_IN_INLAND_WATER_NEAR_SHA_DESCRIPTION,
 					qs = 86544,	-- Spinefish Alpha (QS!)
 					requireSkill = FISHING,
 					isDaily = true,
@@ -319,7 +411,7 @@ root(ROOTS.ExpansionFeatures, applyclassicphase(MOP_PHASE_ONE, expansion(EXPANSI
 			}),
 			n(RARES, {
 				n(70323, {	-- Krakkanon
-					description = "Fished out of the daily Pandaria fishing holes.",
+					description = FISHED_OUT_OF_THE_DAILY_PANDARIA_FISHING_HOLES_DESCRIPTION,
 					coords = {
 						{ 26.4, 16.0, DREAD_WASTES },
 						{ 33.2, 33.2, KRASARANG_WILDS },

@@ -2,6 +2,242 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local IF_YOU_BY_ANY_CHANCE_ABANDON_THIS_QUEST_DESCRIPTION = createLocalizationString({
+	readable = "If you, by any chance, abandon this quest, you can get it back from Magistrate Solomon...",
+	constant = "IF_YOU_BY_ANY_CHANCE_ABANDON_THIS_QUEST_DESCRIPTION",
+	export = true,
+	text = {
+		en = "If you, by any chance, abandon this quest, you can get it back from Magistrate Solomon at the Lakeshire Town Hall.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "如果你万一放弃了此任务，可以到湖畔镇市政厅找治安官所罗门重新接取。",
+		-- TODO: tw = "",
+	},
+});
+local IF_YOU_BY_ANY_CHANCE_ABANDON_THIS_QUEST_57E7F_DESCRIPTION = createLocalizationString({
+	readable = "If you, by any chance, abandon this quest, you can get it back from Colonel Troteman at...",
+	constant = "IF_YOU_BY_ANY_CHANCE_ABANDON_THIS_QUEST_57E7F_DESCRIPTION",
+	export = true,
+	text = {
+		en = "If you, by any chance, abandon this quest, you can get it back from Colonel Troteman at the Keeshan's Post.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "如果你万一放弃了此任务，可以到基沙恩哨站找特罗特曼上校重新接取。",
+		-- TODO: tw = "",
+	},
+});
+local ONCE_OBTAINED_THE_QUEST_HAS_TO_BE_COMPLETED_DESCRIPTION = createLocalizationString({
+	readable = "Once obtained, the Quest has to be completed. It can't be abandoned.",
+	constant = "ONCE_OBTAINED_THE_QUEST_HAS_TO_BE_COMPLETED_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Once obtained, the Quest has to be completed. It can't be abandoned.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "此任务一旦获得就必须完成，无法放弃。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_QUEST_SEEMS_TO_BE_UNOBTAINABLE_AT_HIGHER_DESCRIPTION = createLocalizationString({
+	readable = "This quest seems to be unobtainable at higher levels, so if you want to collect the tra...",
+	constant = "THIS_QUEST_SEEMS_TO_BE_UNOBTAINABLE_AT_HIGHER_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This quest seems to be unobtainable at higher levels, so if you want to collect the transmog from this quest then you'll need to do it early.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "此任务在较高等级时似乎无法接取，所以如果你想收集此任务奖励的幻化外观，就需要尽早完成。",
+		-- TODO: tw = "",
+	},
+});
+local IF_YOU_BY_ANY_CHANCE_ABANDON_THIS_QUEST_26962_DESCRIPTION = createLocalizationString({
+	readable = "If you, by any chance, abandon this quest, you can get it back from Colonel Troteman at...",
+	constant = "IF_YOU_BY_ANY_CHANCE_ABANDON_THIS_QUEST_26962_DESCRIPTION",
+	export = true,
+	text = {
+		en = "If you, by any chance, abandon this quest, you can get it back from Colonel Troteman at the Lakeshire Town Hall.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "如果你万一放弃了此任务，可以到湖畔镇市政厅找特罗特曼上校重新接取。",
+		-- TODO: tw = "",
+	},
+});
+local IF_YOU_BY_ANY_CHANCE_ABANDON_THIS_QUEST_BE1DA_DESCRIPTION = createLocalizationString({
+	readable = "If you, by any chance, abandon this quest, you can get it back from John J. Keeshan at...",
+	constant = "IF_YOU_BY_ANY_CHANCE_ABANDON_THIS_QUEST_BE1DA_DESCRIPTION",
+	export = true,
+	text = {
+		en = "If you, by any chance, abandon this quest, you can get it back from John J. Keeshan at the Shalewind Canyon.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "如果你万一放弃了此任务，可以到沙风峡谷找约翰·J·基沙恩重新接取。",
+		-- TODO: tw = "",
+	},
+});
+local IF_YOU_BY_ANY_CHANCE_ABANDON_THIS_QUEST_8C39E_DESCRIPTION = createLocalizationString({
+	readable = "If you, by any chance, abandon this quest, you can get it back from John J. Keeshan at...",
+	constant = "IF_YOU_BY_ANY_CHANCE_ABANDON_THIS_QUEST_8C39E_DESCRIPTION",
+	export = true,
+	text = {
+		en = "If you, by any chance, abandon this quest, you can get it back from John J. Keeshan at the Camp Everstill.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "如果你万一放弃了此任务，可以到永望营地找约翰·J·基沙恩重新接取。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_IS_A_STEALTHED_CREATURE_YOU_CAN_TARGET_DESCRIPTION = createLocalizationString({
+	readable = "This is a stealthed creature. You can target it with the macro '/tar Rohh'.",
+	constant = "THIS_IS_A_STEALTHED_CREATURE_YOU_CAN_TARGET_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This is a stealthed creature. You can target it with the macro '/tar Rohh'.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "这是一种潜行生物。你可以使用宏“/tar Rohh”将其设为目标。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_ITEM_DROPS_FROM_BOTH_BLACKROCK_RENEGADES_BLACKROCK_DESCRIPTION = createLocalizationString({
+	readable = "This item drops from both Blackrock Renegades & Blackrock Hunters. Renegades might have...",
+	constant = "THIS_ITEM_DROPS_FROM_BOTH_BLACKROCK_RENEGADES_BLACKROCK_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This item drops from both Blackrock Renegades & Blackrock Hunters. Renegades might have a higher droprate, but are unavailable for Alliance characters who have completed the 'First Blood' storyline due to phasing.\nPhasing can be circumvented with Party Sync, using an Alliance alt that haven't reached the quest progress trigger for this phasing, or using a Horde alt.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "此物品由黑石叛徒和黑石猎人掉落。黑石叛徒的掉落率可能更高，但由于位面机制，已完成“第一滴血”任务线的联盟角色无法看到它们。\n可以通过队伍同步绕开位面限制：使用尚未触发此位面的任务进度的联盟小号，或使用部落小号。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_ITEM_ONLY_DROPS_FROM_BLACKROCK_SCOUTS_WHICH_DESCRIPTION = createLocalizationString({
+	readable = "This item only drops from Blackrock Scouts, which are unavailable for Alliance characte...",
+	constant = "THIS_ITEM_ONLY_DROPS_FROM_BLACKROCK_SCOUTS_WHICH_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This item only drops from Blackrock Scouts, which are unavailable for Alliance characters who have completed the 'First Blood' storyline due to phasing.\nPhasing can be circumvented with Party Sync, using an Alliance alt that haven't reached the quest progress trigger for this phasing, or using a Horde alt.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "此物品仅由黑石斥候掉落，由于位面机制，已完成“第一滴血”任务线的联盟角色无法看到它们。\n可以通过队伍同步绕开位面限制：使用尚未触发此位面的任务进度的联盟小号，或使用部落小号。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_ITEM_ONLY_DROPS_FROM_BLACKROCK_RENEGADES_WHICH_DESCRIPTION = createLocalizationString({
+	readable = "This item only drops from Blackrock Renegades, which are unavailable for Alliance chara...",
+	constant = "THIS_ITEM_ONLY_DROPS_FROM_BLACKROCK_RENEGADES_WHICH_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This item only drops from Blackrock Renegades, which are unavailable for Alliance characters who have completed the 'First Blood' storyline due to phasing.\nPhasing can be circumvented with Party Sync, using an Alliance alt that haven't reached the quest progress trigger for this phasing, or using a Horde alt.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "此物品仅由黑石叛徒掉落，由于位面机制，已完成“第一滴血”任务线的联盟角色无法看到它们。\n可以通过队伍同步绕开位面限制：使用尚未触发此位面的任务进度的联盟小号，或使用部落小号。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_ITEM_ONLY_DROPS_FROM_BLACKROCK_WARDEN_WHICH_DESCRIPTION = createLocalizationString({
+	readable = "This item only drops from Blackrock Warden, which are unavailable for Alliance characte...",
+	constant = "THIS_ITEM_ONLY_DROPS_FROM_BLACKROCK_WARDEN_WHICH_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This item only drops from Blackrock Warden, which are unavailable for Alliance characters who have completed the quest 'Detonation' due to phasing.\nPhasing can be circumvented with Party Sync, using an Alliance alt that haven't reached the quest progress trigger for this phasing, or using a Horde alt.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "此物品仅由黑石守望者掉落，由于位面机制，已完成任务“引爆”的联盟角色无法看到它们。\n可以通过队伍同步绕开位面限制：使用尚未触发此位面的任务进度的联盟小号，或使用部落小号。",
+		-- TODO: tw = "",
+	},
+});
+local RETHBAN_ORES_ONLY_PURPOSE_WAS_TO_BE_AN_DESCRIPTION = createLocalizationString({
+	readable = "Rethban Ore's only purpose was to be an objective to a quest that got removed with Cata...",
+	constant = "RETHBAN_ORES_ONLY_PURPOSE_WAS_TO_BE_AN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Rethban Ore's only purpose was to be an objective to a quest that got removed with Cataclysm. Thus it is useless and safe to discard.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "瑞斯班矿石唯一的用途是作为某个任务的目标物品，而该任务已随大灾变被移除。因此它毫无用处，可以放心丢弃。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(EASTERN_KINGDOMS, REDRIDGE_MOUNTAINS, {
 	lore =
 	-- #if AFTER CATA
@@ -238,7 +474,7 @@ maproot(EASTERN_KINGDOMS, REDRIDGE_MOUNTAINS, {
 						provider = { "i", 7871 },	-- Token of Thievery (QI!)
 					}),
 					i(7907, {	-- Certificate of Thievery
-						description = "This item has no function, but if you get caught, just hand them this like you're Ron Swanson.",
+						description = [[~L.THIS_ITEM_HAS_NO_FUNCTION_BUT_IF_YOU_DESCRIPTION]],
 					}),
 				},
 			}),
@@ -404,7 +640,7 @@ maproot(EASTERN_KINGDOMS, REDRIDGE_MOUNTAINS, {
 				},
 			}),
 			q(26514, {	-- Canyon Romp
-				description = "If you, by any chance, abandon this quest, you can get it back from Magistrate Solomon at the Lakeshire Town Hall.",
+				description = IF_YOU_BY_ANY_CHANCE_ABANDON_THIS_QUEST_DESCRIPTION,
 				sourceQuest = 26512,	-- Tuning the Gnomecorder
 				qg = 344,	-- Magistrate Solomon
 				coord = { 28.9, 41.1, REDRIDGE_MOUNTAINS },
@@ -424,7 +660,7 @@ maproot(EASTERN_KINGDOMS, REDRIDGE_MOUNTAINS, {
 				},
 			}),
 			q(26714, {	-- Darkblaze, Brood of the Worldbreaker
-				description = "If you, by any chance, abandon this quest, you can get it back from Colonel Troteman at the Keeshan's Post.",
+				description = IF_YOU_BY_ANY_CHANCE_ABANDON_THIS_QUEST_57E7F_DESCRIPTION,
 				sourceQuest = 26713,	-- Showdown at Stonewatch
 				qg = 43733,	-- Colonel Troteman
 				coord = { 60.6, 36.6, REDRIDGE_MOUNTAINS },
@@ -528,7 +764,7 @@ maproot(EASTERN_KINGDOMS, REDRIDGE_MOUNTAINS, {
 				},
 			}),
 			q(26519, {	-- He Who Controls the Ettins
-				description = "Once obtained, the Quest has to be completed. It can't be abandoned.",
+				description = ONCE_OBTAINED_THE_QUEST_HAS_TO_BE_COMPLETED_DESCRIPTION,
 				sourceQuest = 26512,	-- Tuning the Gnomecorder
 				qs = 58898,	-- Dirt-Stained Scroll (QS!)
 				timeline = { ADDED_4_0_3 },
@@ -549,7 +785,7 @@ maproot(EASTERN_KINGDOMS, REDRIDGE_MOUNTAINS, {
 			q(26365, {	-- Hero's Call: Redridge Mountains! (From NPCs)
 				-- #IF BEFORE 11.0.5
 				-- [Unsure prior to this]
-				description = "This quest seems to be unobtainable at higher levels, so if you want to collect the transmog from this quest then you'll need to do it early.",
+				description = THIS_QUEST_SEEMS_TO_BE_UNOBTAINABLE_AT_HIGHER_DESCRIPTION,
 				-- #ENDIF
 				qgs = {
 					-- #if AFTER LEGION
@@ -621,7 +857,7 @@ maproot(EASTERN_KINGDOMS, REDRIDGE_MOUNTAINS, {
 				},
 			}),
 			q(26573, {	-- His Heart Must Be In It
-				description = "If you, by any chance, abandon this quest, you can get it back from Colonel Troteman at the Lakeshire Town Hall.",
+				description = IF_YOU_BY_ANY_CHANCE_ABANDON_THIS_QUEST_26962_DESCRIPTION,
 				sourceQuest = 26571,	-- Weapons of War
 				qg = 43221,	-- Colonel Troteman
 				coord = { 28.7, 40.7, REDRIDGE_MOUNTAINS },
@@ -1316,7 +1552,7 @@ maproot(EASTERN_KINGDOMS, REDRIDGE_MOUNTAINS, {
 				},
 			}),
 			q(26694, {	-- The Grand Magus Doane
-				description = "If you, by any chance, abandon this quest, you can get it back from John J. Keeshan at the Shalewind Canyon.",
+				description = IF_YOU_BY_ANY_CHANCE_ABANDON_THIS_QUEST_BE1DA_DESCRIPTION,
 				sourceQuest = 26693,	-- The Dark Tower
 				qg = 43611,	-- John J. Keeshan
 				qi = 59522,	-- Key of Ilgalar (PQI!)
@@ -1412,7 +1648,7 @@ maproot(EASTERN_KINGDOMS, REDRIDGE_MOUNTAINS, {
 				races = ALLIANCE_ONLY,
 			}),
 			q(26544, {	-- They've Wised Up...
-				description = "If you, by any chance, abandon this quest, you can get it back from Magistrate Solomon at the Lakeshire Town Hall.",
+				description = IF_YOU_BY_ANY_CHANCE_ABANDON_THIS_QUEST_DESCRIPTION,
 				sourceQuest = 26514,	-- Canyon Romp
 				qg = 344,	-- Magistrate Solomon
 				coord = { 28.9, 41.1, REDRIDGE_MOUNTAINS },
@@ -1434,7 +1670,7 @@ maproot(EASTERN_KINGDOMS, REDRIDGE_MOUNTAINS, {
 				races = ALLIANCE_ONLY,
 			}),
 			q(26651, {	-- To Win a War, You Gotta Become War
-				description = "If you, by any chance, abandon this quest, you can get it back from John J. Keeshan at the Camp Everstill.",
+				description = IF_YOU_BY_ANY_CHANCE_ABANDON_THIS_QUEST_8C39E_DESCRIPTION,
 				sourceQuest = 26646,	-- Prisoners of War
 				qg = 43458,	-- John J. Keeshan
 				qi = 60385,	-- Bravo Company Field Kit (PQI!)
@@ -1620,7 +1856,7 @@ maproot(EASTERN_KINGDOMS, REDRIDGE_MOUNTAINS, {
 				lvl = 20,
 			}),
 			q(26545, {	-- Yowler Must Die!
-				description = "If you, by any chance, abandon this quest, you can get it back from Magistrate Solomon at the Lakeshire Town Hall.",
+				description = IF_YOU_BY_ANY_CHANCE_ABANDON_THIS_QUEST_DESCRIPTION,
 				sourceQuest = 26544,	-- They've Wised Up...
 				qg = 344,	-- Magistrate Solomon
 				coord = { 28.9, 41.1, REDRIDGE_MOUNTAINS },
@@ -1731,7 +1967,7 @@ maproot(EASTERN_KINGDOMS, REDRIDGE_MOUNTAINS, {
 			}),
 			n(947, {	-- Rohh the Silent
 				-- #if AFTER CATA
-				description = "This is a stealthed creature. You can target it with the macro '/tar Rohh'.",
+				description = THIS_IS_A_STEALTHED_CREATURE_YOU_CAN_TARGET_DESCRIPTION,
 				-- #endif
 				coords = {
 					-- #if AFTER CATA
@@ -2006,7 +2242,7 @@ maproot(EASTERN_KINGDOMS, REDRIDGE_MOUNTAINS, {
 			}),
 			i(1455, {	-- Blackrock Champion's Axe
 				-- #if AFTER 10.1.7
-				description = "This item drops from both Blackrock Renegades & Blackrock Hunters. Renegades might have a higher droprate, but are unavailable for Alliance characters who have completed the 'First Blood' storyline due to phasing.\nPhasing can be circumvented with Party Sync, using an Alliance alt that haven't reached the quest progress trigger for this phasing, or using a Horde alt.",
+				description = THIS_ITEM_DROPS_FROM_BOTH_BLACKROCK_RENEGADES_BLACKROCK_DESCRIPTION,
 				-- #endif
 				timeline = { REMOVED_4_0_3, ADDED_10_1_7 },
 				crs = {
@@ -2040,7 +2276,7 @@ maproot(EASTERN_KINGDOMS, REDRIDGE_MOUNTAINS, {
 			}),
 			i(1448, {	-- Blackrock Gauntlets
 				-- #if AFTER 10.1.7
-				description = "This item only drops from Blackrock Scouts, which are unavailable for Alliance characters who have completed the 'First Blood' storyline due to phasing.\nPhasing can be circumvented with Party Sync, using an Alliance alt that haven't reached the quest progress trigger for this phasing, or using a Horde alt.",
+				description = THIS_ITEM_ONLY_DROPS_FROM_BLACKROCK_SCOUTS_WHICH_DESCRIPTION,
 				-- #endif
 				timeline = { REMOVED_4_0_3, ADDED_10_1_7 },
 				crs = {
@@ -2062,7 +2298,7 @@ maproot(EASTERN_KINGDOMS, REDRIDGE_MOUNTAINS, {
 			}),
 			i(1296, {	-- Blackrock Mace
 				-- #if AFTER 10.1.7
-				description = "This item only drops from Blackrock Renegades, which are unavailable for Alliance characters who have completed the 'First Blood' storyline due to phasing.\nPhasing can be circumvented with Party Sync, using an Alliance alt that haven't reached the quest progress trigger for this phasing, or using a Horde alt.",
+				description = THIS_ITEM_ONLY_DROPS_FROM_BLACKROCK_RENEGADES_WHICH_DESCRIPTION,
 				-- #endif
 				timeline = { REMOVED_4_0_3, ADDED_10_1_7 },
 				crs = {
@@ -2205,7 +2441,7 @@ maproot(EASTERN_KINGDOMS, REDRIDGE_MOUNTAINS, {
 			}),
 			i(1299, {	-- Lesser Belt of the Spire
 				-- #if AFTER 10.1.7
-				description = "This item only drops from Blackrock Warden, which are unavailable for Alliance characters who have completed the quest 'Detonation' due to phasing.\nPhasing can be circumvented with Party Sync, using an Alliance alt that haven't reached the quest progress trigger for this phasing, or using a Horde alt.",
+				description = THIS_ITEM_ONLY_DROPS_FROM_BLACKROCK_WARDEN_WHICH_DESCRIPTION,
 				-- #endif
 				timeline = { REMOVED_4_0_3, ADDED_10_1_7 },
 				crs = {
@@ -2224,7 +2460,7 @@ maproot(EASTERN_KINGDOMS, REDRIDGE_MOUNTAINS, {
 			}),
 			i(1300, {	-- Lesser Staff of the Spire
 				-- #if AFTER 10.1.7
-				description = "This item only drops from Blackrock Warden, which are unavailable for Alliance characters who have completed the quest 'Detonation' due to phasing.\nPhasing can be circumvented with Party Sync, using an Alliance alt that haven't reached the quest progress trigger for this phasing, or using a Horde alt.",
+				description = THIS_ITEM_ONLY_DROPS_FROM_BLACKROCK_WARDEN_WHICH_DESCRIPTION,
 				-- #endif
 				timeline = { REMOVED_4_0_3, ADDED_10_1_7 },
 				crs = {
@@ -2278,7 +2514,7 @@ maproot(EASTERN_KINGDOMS, REDRIDGE_MOUNTAINS, {
 			}),
 			i(2798, {	-- Rethban Ore
 				-- #if AFTER CATA
-				description = "Rethban Ore's only purpose was to be an objective to a quest that got removed with Cataclysm. Thus it is useless and safe to discard.",
+				description = RETHBAN_ORES_ONLY_PURPOSE_WAS_TO_BE_AN_DESCRIPTION,
 				-- #endif
 				providers = {
 					{ "n", 580 },	-- Redridge Drudger
@@ -2456,7 +2692,7 @@ maproot(EASTERN_KINGDOMS, REDRIDGE_MOUNTAINS, {
 				crs = {
 					428,	-- Dire Condor
 				},
-				description = "Only drops from Dire Condors in Redridge Mountains."
+				description = [[~L.ONLY_DROPS_FROM_DIRE_CONDORS_IN_REDRIDGE_MOUNTAINS_DESCRIPTION]]
 			}),
 		}),
 	},

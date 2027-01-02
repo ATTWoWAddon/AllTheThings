@@ -2,6 +2,80 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local MUST_FLY_UP_TO_REACH_HIM_DESCRIPTION = createLocalizationString({
+	readable = "Must fly up to reach him.",
+	constant = "MUST_FLY_UP_TO_REACH_HIM_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Must fly up to reach him.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "必须飞上去才能到达他那里。",
+		-- TODO: tw = "",
+	},
+});
+local PHASES_BETWEEN_VISIBLE_AND_UNTETHERED_SPACE_EVERY_SECONDS_DESCRIPTION = createLocalizationString({
+	readable = "Phases between Visible and Untethered space every 10 seconds.",
+	constant = "PHASES_BETWEEN_VISIBLE_AND_UNTETHERED_SPACE_EVERY_SECONDS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Phases between Visible and Untethered space every 10 seconds.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "每10秒在可见空间与无束空间之间切换相位。",
+		-- TODO: tw = "",
+	},
+});
+local PHASES_BETWEEN_VISIBLE_AND_UNTETHERED_SPACE_EVERY_SECONDS_CC986_DESCRIPTION = createLocalizationString({
+	readable = "Phases between Visible and Untethered space every 15-20 seconds.",
+	constant = "PHASES_BETWEEN_VISIBLE_AND_UNTETHERED_SPACE_EVERY_SECONDS_CC986_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Phases between Visible and Untethered space every 15-20 seconds.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "每15-20秒在可见空间与无束空间之间切换相位。",
+		-- TODO: tw = "",
+	},
+});
+local YOU_NEED_TO_PHASEDIVE_IN_ORDER_TO_SEE_DESCRIPTION = createLocalizationString({
+	readable = "You need to Phasedive in order to see the Purrkin.",
+	constant = "YOU_NEED_TO_PHASEDIVE_IN_ORDER_TO_SEE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "You need to Phasedive in order to see the Purrkin.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "你需要进行相位潜入才能看到呼噜金。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(KHAZ_ALGAR, KARESH, {
 	n(ACHIEVEMENTS, {
 		ach(42731),	-- Become a Hero. Become a Phasediver!
@@ -22,22 +96,22 @@ maproot(KHAZ_ALGAR, KARESH, {
 				coord = { 47.9, 62.6, KARESH },
 			}),
 			crit(106225, {	-- Empurror
-				description = "Must fly up to reach him.",
+				description = MUST_FLY_UP_TO_REACH_HIM_DESCRIPTION,
 				coord = { 73.2, 23.7, KARESH },
 			}),
 			crit(106226, {	-- K'aresh'ire
-				description = "Phases between Visible and Untethered space every 10 seconds.",
+				description = PHASES_BETWEEN_VISIBLE_AND_UNTETHERED_SPACE_EVERY_SECONDS_DESCRIPTION,
 				coord = { 70.2, 54.2, KARESH },
 			}),
 			crit(106221, {	-- Little Ms. Phaser
-				description = "Phases between Visible and Untethered space every 15-20 seconds.",
+				description = PHASES_BETWEEN_VISIBLE_AND_UNTETHERED_SPACE_EVERY_SECONDS_CC986_DESCRIPTION,
 				coord = { 50.4, 59.2, KARESH },
 			}),
 			crit(106222, {	-- Mar <Alley Queen of Tazavesh>
 				coord = { 61.0, 55.5, KARESH_TAZAVESH },
 			}),
 			crit(106223, {	-- The King in Silver
-				description = "You need to Phasedive in order to see the Purrkin.",
+				description = YOU_NEED_TO_PHASEDIVE_IN_ORDER_TO_SEE_DESCRIPTION,
 				coord = { 47.6, 37.4, KARESH },
 			}),
 		}),

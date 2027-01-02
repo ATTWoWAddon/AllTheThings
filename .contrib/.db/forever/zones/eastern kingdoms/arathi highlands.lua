@@ -2,6 +2,98 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local BRING_THE_RECIPE_TO_SKONK_AT_THE_HIDDEN_DESCRIPTION = createLocalizationString({
+	readable = "Bring the recipe to Skonk at 57.6, 74.6. The hidden path up to him starts at 57.3, 71.8.",
+	constant = "BRING_THE_RECIPE_TO_SKONK_AT_THE_HIDDEN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Bring the recipe to Skonk at 57.6, 74.6. The hidden path up to him starts at 57.3, 71.8.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "把配方带给坐标57.6, 74.6处的斯康克。通往他的隐藏小路起点在57.3, 71.8。",
+		-- TODO: tw = "",
+	},
+});
+local USE_THE_POUCH_FROM_THE_CLIFFS_BEHIND_STROMGARDE_DESCRIPTION = createLocalizationString({
+	readable = "Use the pouch from the cliffs behind Stromgarde Keep: go around the left side of the ke...",
+	constant = "USE_THE_POUCH_FROM_THE_CLIFFS_BEHIND_STROMGARDE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Use the pouch from the cliffs behind Stromgarde Keep: go around the left side of the keep and turn right before the cave. You don't need to go into the water.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在激流堡后方的悬崖处使用袋子：从堡垒左侧绕过去，在洞穴前向右转。你不需要下水。",
+		-- TODO: tw = "",
+	},
+});
+local HORDE_ROGUES_CAN_ALSO_PICK_THIS_UP_WHILE_DESCRIPTION = createLocalizationString({
+	readable = "Horde rogues can also pick this up: while you wear the Syndicate Uniform from the rogue...",
+	constant = "HORDE_ROGUES_CAN_ALSO_PICK_THIS_UP_WHILE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Horde rogues can also pick this up: while you wear the Syndicate Uniform from the rogue quest The Syndicate Sting, Groundskeeper Lomar treats you as Alliance.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "部落潜行者也可以接取此任务：当你穿着潜行者任务“辛迪加之刺”获得的辛迪加制服时，场地管理员洛玛会将你视为联盟成员。",
+		-- TODO: tw = "",
+	},
+});
+local TAKE_IT_FROM_THE_BOX_GUARDED_BY_TWO_DESCRIPTION = createLocalizationString({
+	readable = "Take it from the box guarded by two Syndicate members at the southern end of Thoradin's...",
+	constant = "TAKE_IT_FROM_THE_BOX_GUARDED_BY_TWO_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Take it from the box guarded by two Syndicate members at the southern end of Thoradin's Wall.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "从索拉丁之墙南端由两名辛迪加成员看守的箱子里拿取。",
+		-- TODO: tw = "",
+	},
+});
+local DROPS_FROM_THE_WITHERBARK_GOLIATH_WHO_IS_SUMMONED_DESCRIPTION = createLocalizationString({
+	readable = "Drops from the Witherbark Goliath, who is summoned by striking the gong in the Witherba...",
+	constant = "DROPS_FROM_THE_WITHERBARK_GOLIATH_WHO_IS_SUMMONED_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Drops from the Witherbark Goliath, who is summoned by striking the gong in the Witherbark's den with a Witherbark Mallet. Each kill drops the Wristguards for only one person, so a group needs a kill (and a mallet) for each member.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "由枯木巨头掉落；在枯木巢穴中用枯木木槌敲响铜锣，即可将其召唤出来。每次击杀掉落的护腕只能由一个人拾取，因此队伍中每个成员都需要各自的一次击杀（以及一把木槌）。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(MAP.EASTERN_KINGDOMS, MAP.ARATHI_HIGHLANDS, {
 	lore = "The Arathi Highlands are located in southeastern Lordaeron, east of Hillsbrad Foothills and south of the Hinterlands. It is a flat but craggy region that has traditionally been the home of the humans of Arathor, who gave the region its name. The main hubs of activity are now Refuge Pointe and Hammerfall, which house bases for Alliance and Horde, respectively. The large city of Stromgarde lies in ruins to the southwest, and pockets of Syndicate resistance dot the land. The Boulderfist Ogres also infest Arathor, and prove to be a constant threat to the Alliance, Horde, and Syndicate factions vying for supremacy.",
 	icon = 236712,
@@ -142,7 +234,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.ARATHI_HIGHLANDS, {
 			q(79624, {	-- Anyone Can Cook
 				qs = 213422,	-- Illegible Recipe (QS!)
 				timeline = { TIMELINE.ADDED_1_60_1 },
-				description = "Bring the recipe to Skonk at 57.6, 74.6. The hidden path up to him starts at 57.3, 71.8.",
+				description = BRING_THE_RECIPE_TO_SKONK_AT_THE_HIDDEN_DESCRIPTION,
 				lvl = 32,
 			}),
 			q(696, {	-- Attack on the Tower
@@ -241,7 +333,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.ARATHI_HIGHLANDS, {
 				},
 			}),
 			q(635, {	-- Crystal in the Mountains
-				description = "If you miss out on picking up the necklace first, you can still complete this quest even after finishing the rest of the chain.",
+				description = [[~L.IF_YOU_MISS_OUT_ON_PICKING_UP_THE_DESCRIPTION]],
 				qs = 4614,	-- Pendant of Myzrael (QS!)
 				lvl = 30,
 			}),
@@ -321,7 +413,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.ARATHI_HIGHLANDS, {
 				lvl = 32,
 				groups = {
 					objective(1, {	-- 0/1 Pouch of Tomb Dust thrown into the sea behind Stromgarde
-						description = "Use the pouch from the cliffs behind Stromgarde Keep: go around the left side of the keep and turn right before the cave. You don't need to go into the water.",
+						description = USE_THE_POUCH_FROM_THE_CLIFFS_BEHIND_STROMGARDE_DESCRIPTION,
 						coords = {
 							{ 17.6, 71.9, MAP.ARATHI_HIGHLANDS },
 							{ 19.8, 71.3, MAP.ARATHI_HIGHLANDS },
@@ -383,7 +475,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.ARATHI_HIGHLANDS, {
 			q(92867, {	-- Ground to Keep
 				qg = 219,	-- Groundskeeper Lomar
 				coord = { 27.0, 57.2, MAP.ARATHI_HIGHLANDS },
-				description = "Horde rogues can also pick this up: while you wear the Syndicate Uniform from the rogue quest The Syndicate Sting, Groundskeeper Lomar treats you as Alliance.",
+				description = HORDE_ROGUES_CAN_ALSO_PICK_THIS_UP_WHILE_DESCRIPTION,
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				races = ALLIANCE_ONLY,
 				lvl = 32,
@@ -978,7 +1070,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.ARATHI_HIGHLANDS, {
 					objective(1, {	-- 0/1 Intercepted Shipment
 						provider = { "i", 275882 },	-- Intercepted Shipment
 						coord = { 15.5, 43.0, MAP.ARATHI_HIGHLANDS },
-						description = "Take it from the box guarded by two Syndicate members at the southern end of Thoradin's Wall.",
+						description = TAKE_IT_FROM_THE_BOX_GUARDED_BY_TWO_DESCRIPTION,
 						-- TODO: object ID of the box.
 					}),
 					objective(2, {	-- 0/1 Syndicate Uniform
@@ -1338,7 +1430,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.ARATHI_HIGHLANDS, {
 				races = ALLIANCE_ONLY,
 				groups = {
 					i(13288, {	-- Pattern: Raptor Hide Belt (RECIPE!)
-						description = "Horde Players Beware: even if you buy this item off the Auction House, it is currently unlearnable. Only Alliance players are able to properly learn this pattern. Fire up your bug reports.",
+						description = [[~L.HORDE_PLAYERS_BEWARE_EVEN_IF_YOU_BUY_THIS_DESCRIPTION]],
 						races = ALLIANCE_ONLY,
 						isLimited = true,
 					}),
@@ -1482,7 +1574,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.ARATHI_HIGHLANDS, {
 			}),
 			i(5624, {	-- Circlet of the Order
 				cr = 2584,	-- Stromgarde Defender
-				description = "This item is only naturally accessible to Horde players due to the allegiance of the creatures that drop this item.",
+				description = [[~L.THIS_ITEM_IS_ONLY_NATURALLY_ACCESSIBLE_TO_HORDE_DESCRIPTION]],
 				coords = {
 					{ 26.0, 58.0, MAP.ARATHI_HIGHLANDS },
 					{ 22.0, 62.2, MAP.ARATHI_HIGHLANDS },
@@ -1516,7 +1608,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.ARATHI_HIGHLANDS, {
 				},
 			}),
 			i(253711, {	-- Goliath's Wristguards (QS!)
-				description = "Drops from the Witherbark Goliath, who is summoned by striking the gong in the Witherbark's den with a Witherbark Mallet. Each kill drops the Wristguards for only one person, so a group needs a kill (and a mallet) for each member.",
+				description = DROPS_FROM_THE_WITHERBARK_GOLIATH_WHO_IS_SUMMONED_DESCRIPTION,
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				cost = { { "i", 216483, 1 } },	-- Witherbark Mallet
 				cr = 218032,	-- Witherbark Goliath
@@ -1528,7 +1620,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.ARATHI_HIGHLANDS, {
 					2780,	-- Caretaker Nevlin
 					2781,	-- Caretaker Weston
 				},
-				description = "This item is only naturally accessible to Horde players due to the allegiance of the creatures that drop this item.",
+				description = [[~L.THIS_ITEM_IS_ONLY_NATURALLY_ACCESSIBLE_TO_HORDE_DESCRIPTION]],
 				coord = { 22.8, 61.4, MAP.ARATHI_HIGHLANDS },
 			}),
 			i(213422, {	-- Illegible Recipe (QS!)

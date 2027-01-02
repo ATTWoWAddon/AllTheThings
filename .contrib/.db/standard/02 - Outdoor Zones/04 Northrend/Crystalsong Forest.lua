@@ -2,6 +2,26 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local CAN_BE_FOUND_BENEATH_THE_IRONWALL_DAM_SEPARATING_DESCRIPTION = createLocalizationString({
+	readable = "Can be found beneath the Ironwall Dam separating Icecrown from Crystalsong Forest.",
+	constant = "CAN_BE_FOUND_BENEATH_THE_IRONWALL_DAM_SEPARATING_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Can be found beneath the Ironwall Dam separating Icecrown from Crystalsong Forest.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "可在分隔冰冠冰川与晶歌森林的铁墙水坝下方找到。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 	m(CRYSTALSONG_FOREST, {
 		lore = "Crystalsong Forest is a tranquil forest in the center of Northrend, from which Dalaran floats above. Originally intended to be the site of the Argent Tournament, it is a peaceful zone with hardly any quests.",
@@ -64,7 +84,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 			}),
 			n(SPECIAL, {
 				applyclassicphase(WRATH_PHASE_TWO, i(45000, {	-- Winter Hyacinth
-					description = "Can be found beneath the Ironwall Dam separating Icecrown from Crystalsong Forest.",
+					description = CAN_BE_FOUND_BENEATH_THE_IRONWALL_DAM_SEPARATING_DESCRIPTION,
 					provider = { "o", 194213 },	-- Winter Hyacinth
 					coords = {
 						{ 18.5, 15.7, CRYSTALSONG_FOREST },

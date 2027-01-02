@@ -48,7 +48,7 @@ instanceroot(64, {	-- Shadowfang Keep
 							{ "i", 6283 },	-- The Book of Ur
 							{ "o", 36738 },	-- The Book of Ur
 						},
-						description = "Can be found on a bookshelf in the circular room with Fenrus.",
+						description = [[~L.CAN_BE_FOUND_ON_A_BOOKSHELF_IN_THE_DESCRIPTION]],
 					}),
 					i(4534),	-- Steel-Clasped Bracers
 					i(6335),	-- Grizzled Boots
@@ -163,7 +163,7 @@ instanceroot(64, {	-- Shadowfang Keep
 		}),
 		n(RARES, {
 			n(3872, {	-- Deathsworn Captain
-				description = "Can be found in place of a Tormented Officer patrolling the outdoor wall section just after the boss Commander Springvale.",
+				description = [[~L.CAN_BE_FOUND_IN_PLACE_OF_A_TORMENTED_DESCRIPTION]],
 				groups = {
 					i(6641),	-- Haunting Blade
 					i(6642),	-- Phantom Armor

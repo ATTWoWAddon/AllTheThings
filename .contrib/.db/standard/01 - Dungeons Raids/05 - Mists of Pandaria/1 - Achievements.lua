@@ -2,6 +2,26 @@
 --   D U N G E O N S  &  R A I D S  M O D U L E    --
 -----------------------------------------------------
 
+-- Descriptions used by this file.
+local PLAYERS_MUST_COMPLETE_EACH_DUNGEON_LISTED_BELOW_WITHIN_DESCRIPTION = createLocalizationString({
+	readable = "Players must complete EACH: dungeon listed below within the time limit during Season 1...",
+	constant = "PLAYERS_MUST_COMPLETE_EACH_DUNGEON_LISTED_BELOW_WITHIN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Players must complete |cFFE50D12EACH:|r dungeon listed below within the time limit during Season 1 to be a Mistwalker.\n\nTemple of the Jade Serpent: 8m 30s\n\nStormstout Brewery: 6m 30s\n\nGate of the Setting Sun: 5m 30s\n\nShado-Pan Monastery: 10m 30s\n\nSiege of Niuzao Temple: 10m 15s\n\nMogu’shan Palace: 6m 45s\n\nScholomance: 7m 15s\n\nScarlet Halls: 4m 15s\n\nScarlet Monastery: 5m 30s",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "要成为迷雾行者，玩家必须在第 1 赛季期间限时完成以下地下城。|cFFE50D12每个：|r\n\n青龙寺：8 分 30 秒\n\n风暴烈酒酿造厂：6 分 30 秒\n\n残阳关：5 分 30 秒\n\n影踪禅院：10 分 30 秒\n\n围攻砮皂寺：10 分 15 秒\n\n魔古山宫殿：6 分 45 秒\n\n通灵学院：7 分 15 秒\n\n血色大厅：4 分 15 秒\n\n血色修道院：5 分 30 秒",
+		-- TODO: tw = "",
+	},
+});
+
 root(ROOTS.Instances, expansion(EXPANSION.MOP, {
 	applyclassicphase(MOP_PHASE_ONE, n(ACHIEVEMENTS, {
 		timeline = { ADDED_5_0_4 },
@@ -275,7 +295,7 @@ root(ROOTS.Instances, expansion(EXPANSION.MOP, {
 			-- #endif
 			-- #if ANYCLASSIC
 			ach(62055, {	-- The Mistwalker (Season 1)
-				description = "Players must complete |cFFE50D12EACH:|r dungeon listed below within the time limit during Season 1 to be a Mistwalker.\n\nTemple of the Jade Serpent: 8m 30s\n\nStormstout Brewery: 6m 30s\n\nGate of the Setting Sun: 5m 30s\n\nShado-Pan Monastery: 10m 30s\n\nSiege of Niuzao Temple: 10m 15s\n\nMogu’shan Palace: 6m 45s\n\nScholomance: 7m 15s\n\nScarlet Halls: 4m 15s\n\nScarlet Monastery: 5m 30s",
+				description = PLAYERS_MUST_COMPLETE_EACH_DUNGEON_LISTED_BELOW_WITHIN_DESCRIPTION,
 				timeline = { ADDED_5_5_2, REMOVED_5_5_3 },
 				groups = {
 					title(255),	-- Mistwalker <Name>

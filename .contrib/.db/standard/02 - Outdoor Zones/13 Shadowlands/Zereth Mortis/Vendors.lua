@@ -2,6 +2,26 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local ONLY_AVAILABLE_WHILE_DEAD_DESCRIPTION = createLocalizationString({
+	readable = "Only available while dead.",
+	constant = "ONLY_AVAILABLE_WHILE_DEAD_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Only available while dead.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "仅在死亡状态下可用。",
+		-- TODO: tw = "",
+	},
+});
+
 local SANDWORN_RELIC = 190189;
 local function Sym_BrokerItem(...)
 	return {
@@ -211,7 +231,7 @@ maproot(SHADOWLANDS, ZERETH_MORTIS, {
 				},
 			}),
 			n(185092, {	-- Shade of Irik-tu
-				description = "Only available while dead.",
+				description = ONLY_AVAILABLE_WHILE_DEAD_DESCRIPTION,
 				coord = { 34.6, 48.1, ZERETH_MORTIS },
 				groups = {
 					i(189467),	-- Schematic: Ineffable Skitterer

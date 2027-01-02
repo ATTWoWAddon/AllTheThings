@@ -6,7 +6,7 @@ maproot(SHADOWLANDS, BASTION, {
 	timeline = { ADDED_9_0_2_LAUNCH },
 	groups = {
 		n(ZONE_REWARDS, {
-			description = "These items can drop from repeatable treasure chests and are sometimes awarded from world quests or table missions.",
+			description = [[~L.THESE_ITEMS_CAN_DROP_FROM_REPEATABLE_TREASURE_CHESTS_DESCRIPTION]],
 			groups = {
 				i(181721),	-- Ascendent Valor Signet
 				i(181603),	-- Forgehand's Chain

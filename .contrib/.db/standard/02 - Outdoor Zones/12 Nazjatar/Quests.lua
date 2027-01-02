@@ -2,6 +2,1052 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local OFFERED_WHEN_BLADESMAN_INOWARI_REACHES_RANK_DESCRIPTION = createLocalizationString({
+	readable = "Offered when Bladesman Inowari reaches rank 2.",
+	constant = "OFFERED_WHEN_BLADESMAN_INOWARI_REACHES_RANK_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Offered when |cFFFFD700Bladesman Inowari|r reaches rank 2.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "当|cFFFFD700剑士伊诺瓦里|r达到 2 级时提供。",
+		-- TODO: tw = "",
+	},
+});
+local OFFERED_WHEN_POEN_GILLBRACK_REACHES_RANK_DESCRIPTION = createLocalizationString({
+	readable = "Offered when Poen Gillbrack reaches rank 7.",
+	constant = "OFFERED_WHEN_POEN_GILLBRACK_REACHES_RANK_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Offered when |cFFFFD700Poen Gillbrack|r reaches rank 7.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "当|cFFFFD700波恩·吉尔布拉克|r达到 7 级时提供。",
+		-- TODO: tw = "",
+	},
+});
+local OFFERED_WHEN_HUNTER_AKANA_REACHES_RANK_DESCRIPTION = createLocalizationString({
+	readable = "Offered when Hunter Akana reaches rank 2.",
+	constant = "OFFERED_WHEN_HUNTER_AKANA_REACHES_RANK_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Offered when |cFFFFD700Hunter Akana|r reaches rank 2.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "当|cFFFFD700猎人阿卡纳|r达到 2 级时提供。",
+		-- TODO: tw = "",
+	},
+});
+local OFFERED_WHEN_BLADESMAN_INOWARI_REACHES_RANK_518B8_DESCRIPTION = createLocalizationString({
+	readable = "Offered when Bladesman Inowari reaches rank 7.",
+	constant = "OFFERED_WHEN_BLADESMAN_INOWARI_REACHES_RANK_518B8_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Offered when |cFFFFD700Bladesman Inowari|r reaches rank 7.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "当|cFFFFD700剑士伊诺瓦里|r达到 7 级时提供。",
+		-- TODO: tw = "",
+	},
+});
+local OFFERED_WHEN_HUNTER_AKANA_REACHES_RANK_7878D_DESCRIPTION = createLocalizationString({
+	readable = "Offered when Hunter Akana reaches rank 5.",
+	constant = "OFFERED_WHEN_HUNTER_AKANA_REACHES_RANK_7878D_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Offered when |cFFFFD700Hunter Akana|r reaches rank 5.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "当|cFFFFD700猎人阿卡纳|r达到 5 级时提供。",
+		-- TODO: tw = "",
+	},
+});
+local REQUIRES_VIM_BRINEHEART_AS_YOUR_FRIEND_DESCRIPTION = createLocalizationString({
+	readable = "Requires Vim Brineheart as your friend.",
+	constant = "REQUIRES_VIM_BRINEHEART_AS_YOUR_FRIEND_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Requires |cFFFFD700Vim Brineheart|r as your friend.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "需要|cFFFFD700维姆·盐心|r成为你的好友。",
+		-- TODO: tw = "",
+	},
+});
+local OFFERED_WHEN_NERI_SHARPFIN_REACHES_RANK_DESCRIPTION = createLocalizationString({
+	readable = "Offered when Neri Sharpfin reaches rank 9.",
+	constant = "OFFERED_WHEN_NERI_SHARPFIN_REACHES_RANK_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Offered when |cFFFFD700Neri Sharpfin|r reaches rank 9.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "当|cFFFFD700内里·锐鳍|r达到 9 级时提供。",
+		-- TODO: tw = "",
+	},
+});
+local REQUIRES_FARSEER_ORI_AS_YOUR_FRIEND_DESCRIPTION = createLocalizationString({
+	readable = "Requires Farseer Ori as your friend.",
+	constant = "REQUIRES_FARSEER_ORI_AS_YOUR_FRIEND_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Requires |cFFFFD700Farseer Ori|r as your friend.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "需要|cFFFFD700先知奥莉|r成为你的好友。",
+		-- TODO: tw = "",
+	},
+});
+local REQUIRES_NERI_SHARPFIN_AS_YOUR_FRIEND_DESCRIPTION = createLocalizationString({
+	readable = "Requires Neri Sharpfin as your friend.",
+	constant = "REQUIRES_NERI_SHARPFIN_AS_YOUR_FRIEND_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Requires |cFFFFD700Neri Sharpfin|r as your friend.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "需要|cFFFFD700内里·锐鳍|r成为你的好友。",
+		-- TODO: tw = "",
+	},
+});
+local REQUIRES_HUNTER_AKANA_AS_YOUR_FRIEND_DESCRIPTION = createLocalizationString({
+	readable = "Requires Hunter Akana as your friend.",
+	constant = "REQUIRES_HUNTER_AKANA_AS_YOUR_FRIEND_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Requires |cFFFFD700Hunter Akana|r as your friend.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "需要|cFFFFD700猎人阿卡纳|r成为你的好友。",
+		-- TODO: tw = "",
+	},
+});
+local REQUIRES_POEN_GILLBRACK_AS_YOUR_FRIEND_DESCRIPTION = createLocalizationString({
+	readable = "Requires Poen Gillbrack as your friend.",
+	constant = "REQUIRES_POEN_GILLBRACK_AS_YOUR_FRIEND_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Requires |cFFFFD700Poen Gillbrack|r as your friend.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "需要|cFFFFD700波恩·吉尔布拉克|r成为你的好友。",
+		-- TODO: tw = "",
+	},
+});
+local MUST_COMPLETE_THIS_QUEST_FOR_THE_REST_OF_DESCRIPTION = createLocalizationString({
+	readable = "Must complete this quest for the rest of the zone to become available.",
+	constant = "MUST_COMPLETE_THIS_QUEST_FOR_THE_REST_OF_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Must complete this quest for the rest of the zone to become available.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "必须完成此任务，才能开放该区域的其余内容。",
+		-- TODO: tw = "",
+	},
+});
+local OFFERED_WHEN_HUNTER_AKANA_REACHES_RANK_12C7C_DESCRIPTION = createLocalizationString({
+	readable = "Offered when Hunter Akana reaches rank 7.",
+	constant = "OFFERED_WHEN_HUNTER_AKANA_REACHES_RANK_12C7C_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Offered when |cFFFFD700Hunter Akana|r reaches rank 7.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "当|cFFFFD700猎人阿卡纳|r达到 7 级时提供。",
+		-- TODO: tw = "",
+	},
+});
+local OFFERED_WHEN_NERI_SHARPFIN_REACHES_RANK_45597_DESCRIPTION = createLocalizationString({
+	readable = "Offered when Neri Sharpfin reaches rank 2.",
+	constant = "OFFERED_WHEN_NERI_SHARPFIN_REACHES_RANK_45597_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Offered when |cFFFFD700Neri Sharpfin|r reaches rank 2.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "当|cFFFFD700内里·锐鳍|r达到 2 级时提供。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_QUEST_IS_NOT_AVAILABLE_UNLESS_YOU_HAVE_DESCRIPTION = createLocalizationString({
+	readable = "This quest is not available unless you have 150 in Kul Tiran Alchemy, Blacksmithing, En...",
+	constant = "THIS_QUEST_IS_NOT_AVAILABLE_UNLESS_YOU_HAVE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This quest is not available unless you have 150 in Kul Tiran Alchemy, Blacksmithing, Engineering, Jewelcrafting, Leatherworking, or Tailoring.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "除非你的库尔提拉斯炼金术、锻造、工程学、珠宝加工、制皮或裁缝达到 150，否则无法接取此任务。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_QUEST_IS_NOT_AVAILABLE_UNLESS_YOU_HAVE_3CD26_DESCRIPTION = createLocalizationString({
+	readable = "This quest is not available unless you have 150 in Zandalari Alchemy, Blacksmithing, En...",
+	constant = "THIS_QUEST_IS_NOT_AVAILABLE_UNLESS_YOU_HAVE_3CD26_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This quest is not available unless you have 150 in Zandalari Alchemy, Blacksmithing, Engineering, Jewelcrafting, Leatherworking, or Tailoring.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "除非你的赞达拉炼金术、锻造、工程学、珠宝加工、制皮或裁缝达到 150，否则无法接取此任务。",
+		-- TODO: tw = "",
+	},
+});
+local OFFERED_WHEN_NERI_SHARPFIN_REACHES_RANK_F0614_DESCRIPTION = createLocalizationString({
+	readable = "Offered when Neri Sharpfin reaches rank 5.",
+	constant = "OFFERED_WHEN_NERI_SHARPFIN_REACHES_RANK_F0614_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Offered when |cFFFFD700Neri Sharpfin|r reaches rank 5.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "当|cFFFFD700内里·锐鳍|r达到 5 级时提供。",
+		-- TODO: tw = "",
+	},
+});
+local OFFERED_WHEN_BLADESMAN_INOWARI_REACHES_RANK_5D291_DESCRIPTION = createLocalizationString({
+	readable = "Offered when Bladesman Inowari reaches rank 20.",
+	constant = "OFFERED_WHEN_BLADESMAN_INOWARI_REACHES_RANK_5D291_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Offered when |cFFFFD700Bladesman Inowari|r reaches rank 20.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "当|cFFFFD700剑士伊诺瓦里|r达到 20 级时提供。",
+		-- TODO: tw = "",
+	},
+});
+local REQUIRES_BLADESMAN_INOWARI_AS_YOUR_FRIEND_DESCRIPTION = createLocalizationString({
+	readable = "Requires Bladesman Inowari as your friend.",
+	constant = "REQUIRES_BLADESMAN_INOWARI_AS_YOUR_FRIEND_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Requires |cFFFFD700Bladesman Inowari|r as your friend.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "需要|cFFFFD700剑士伊诺瓦里|r成为你的好友。",
+		-- TODO: tw = "",
+	},
+});
+local MATCH_PURPLE_RUNES_DESCRIPTION = createLocalizationString({
+	readable = "Match 3 purple runes.",
+	constant = "MATCH_PURPLE_RUNES_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Match 3 purple runes.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "匹配 3 个紫色符文。",
+		-- TODO: tw = "",
+	},
+});
+local OFFERED_WHEN_POEN_GILLBRACK_REACHES_RANK_B16B0_DESCRIPTION = createLocalizationString({
+	readable = "Offered when Poen Gillbrack reaches rank 13.",
+	constant = "OFFERED_WHEN_POEN_GILLBRACK_REACHES_RANK_B16B0_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Offered when |cFFFFD700Poen Gillbrack|r reaches rank 13.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "当|cFFFFD700波恩·吉尔布拉克|r达到 13 级时提供。",
+		-- TODO: tw = "",
+	},
+});
+local OFFERED_WHEN_VIM_BRINEHEART_REACHES_RANK_DESCRIPTION = createLocalizationString({
+	readable = "Offered when Vim Brineheart reaches Rank 9.",
+	constant = "OFFERED_WHEN_VIM_BRINEHEART_REACHES_RANK_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Offered when |cFFFFD700Vim Brineheart|r reaches Rank 9.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "当|cFFFFD700维姆·盐心|r达到 9 级时提供。",
+		-- TODO: tw = "",
+	},
+});
+local OFFERED_WHEN_POEN_GILLBRACK_REACHES_RANK_8353E_DESCRIPTION = createLocalizationString({
+	readable = "Offered when Poen Gillbrack reaches rank 20.",
+	constant = "OFFERED_WHEN_POEN_GILLBRACK_REACHES_RANK_8353E_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Offered when |cFFFFD700Poen Gillbrack|r reaches rank 20.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "当|cFFFFD700波恩·吉尔布拉克|r达到 20 级时提供。",
+		-- TODO: tw = "",
+	},
+});
+local OFFERED_WHEN_NERI_SHARPFIN_REACHES_RANK_C0038_DESCRIPTION = createLocalizationString({
+	readable = "Offered when Neri Sharpfin reaches rank 20.",
+	constant = "OFFERED_WHEN_NERI_SHARPFIN_REACHES_RANK_C0038_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Offered when |cFFFFD700Neri Sharpfin|r reaches rank 20.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "当|cFFFFD700内里·锐鳍|r达到 20 级时提供。",
+		-- TODO: tw = "",
+	},
+});
+local OFFERED_WHEN_FARSEER_ORI_REACHES_RANK_DESCRIPTION = createLocalizationString({
+	readable = "Offered when Farseer Ori reaches Rank 7.",
+	constant = "OFFERED_WHEN_FARSEER_ORI_REACHES_RANK_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Offered when |cFFFFD700Farseer Ori|r reaches Rank 7.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "当|cFFFFD700先知奥莉|r达到 7 级时提供。",
+		-- TODO: tw = "",
+	},
+});
+local OFFERED_WHEN_HUNTER_AKANA_REACHES_RANK_0A11A_DESCRIPTION = createLocalizationString({
+	readable = "Offered when Hunter Akana reaches rank 9.",
+	constant = "OFFERED_WHEN_HUNTER_AKANA_REACHES_RANK_0A11A_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Offered when |cFFFFD700Hunter Akana|r reaches rank 9.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "当|cFFFFD700猎人阿卡纳|r达到 9 级时提供。",
+		-- TODO: tw = "",
+	},
+});
+local OFFERED_WHEN_VIM_BRINEHEART_REACHES_RANK_F0C1A_DESCRIPTION = createLocalizationString({
+	readable = "Offered when Vim Brineheart reaches rank 2.",
+	constant = "OFFERED_WHEN_VIM_BRINEHEART_REACHES_RANK_F0C1A_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Offered when |cFFFFD700Vim Brineheart|r reaches rank 2.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "当|cFFFFD700维姆·盐心|r达到 2 级时提供。",
+		-- TODO: tw = "",
+	},
+});
+local OFFERED_WHEN_FARSEER_ORI_REACHES_RANK_1F8A1_DESCRIPTION = createLocalizationString({
+	readable = "Offered when Farseer Ori reaches rank 20.",
+	constant = "OFFERED_WHEN_FARSEER_ORI_REACHES_RANK_1F8A1_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Offered when |cFFFFD700Farseer Ori|r reaches rank 20.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "当|cFFFFD700先知奥莉|r达到 20 级时提供。",
+		-- TODO: tw = "",
+	},
+});
+local LOOT_THE_ARCANE_CHEST_AT_THE_PROVIDED_COORDINATES_DESCRIPTION = createLocalizationString({
+	readable = "Loot the Arcane Chest at the provided coordinates to get the item that starts this quest.",
+	constant = "LOOT_THE_ARCANE_CHEST_AT_THE_PROVIDED_COORDINATES_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Loot the Arcane Chest at the provided coordinates to get the item that starts this quest.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在提供的坐标处拾取奥术宝箱，即可获得开启此任务的任务物品。",
+		-- TODO: tw = "",
+	},
+});
+local OFFERED_WHEN_BLADESMAN_INOWARI_REACHES_RANK_5EDAC_DESCRIPTION = createLocalizationString({
+	readable = "Offered when Bladesman Inowari reaches Rank 13.",
+	constant = "OFFERED_WHEN_BLADESMAN_INOWARI_REACHES_RANK_5EDAC_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Offered when |cFFFFD700Bladesman Inowari|r reaches Rank 13.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "当|cFFFFD700剑士伊诺瓦里|r达到 13 级时提供。",
+		-- TODO: tw = "",
+	},
+});
+local OFFERED_WHEN_FARSEER_ORI_REACHES_RANK_88E63_DESCRIPTION = createLocalizationString({
+	readable = "Offered when Farseer Ori reaches Rank 13.",
+	constant = "OFFERED_WHEN_FARSEER_ORI_REACHES_RANK_88E63_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Offered when |cFFFFD700Farseer Ori|r reaches Rank 13.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "当|cFFFFD700先知奥莉|r达到 13 级时提供。",
+		-- TODO: tw = "",
+	},
+});
+local REP_WITH_YOUR_NAZJATAR_FACTION_DESCRIPTION = createLocalizationString({
+	readable = "500 rep with your Nazjatar faction",
+	constant = "REP_WITH_YOUR_NAZJATAR_FACTION_DESCRIPTION",
+	export = true,
+	text = {
+		en = "500 rep with your Nazjatar faction",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "获得 500 点纳沙塔尔阵营声望",
+		-- TODO: tw = "",
+	},
+});
+local OFFERED_WHEN_VIM_BRINEHEART_REACHES_RANK_4BC9B_DESCRIPTION = createLocalizationString({
+	readable = "Offered when Vim Brineheart reaches Rank 13.",
+	constant = "OFFERED_WHEN_VIM_BRINEHEART_REACHES_RANK_4BC9B_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Offered when |cFFFFD700Vim Brineheart|r reaches Rank 13.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "当|cFFFFD700维姆·盐心|r达到 13 级时提供。",
+		-- TODO: tw = "",
+	},
+});
+local OFFERED_WHEN_BLADESMAN_INOWARI_REACHES_RANK_92B2D_DESCRIPTION = createLocalizationString({
+	readable = "Offered when Bladesman Inowari reaches Rank 5.",
+	constant = "OFFERED_WHEN_BLADESMAN_INOWARI_REACHES_RANK_92B2D_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Offered when |cFFFFD700Bladesman Inowari|r reaches Rank 5.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "当|cFFFFD700剑士伊诺瓦里|r达到 5 级时提供。",
+		-- TODO: tw = "",
+	},
+});
+local UNLOCKS_THE_REST_OF_THE_ZONE_AND_OPENS_DESCRIPTION = createLocalizationString({
+	readable = "Unlocks the rest of the zone and opens up World Quests.",
+	constant = "UNLOCKS_THE_REST_OF_THE_ZONE_AND_OPENS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Unlocks the rest of the zone and opens up World Quests.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "解锁该区域的其余内容并开启世界任务。",
+		-- TODO: tw = "",
+	},
+});
+local OBTAINED_FROM_THE_FIRST_ARCANE_CHEST_YOU_FIND_DESCRIPTION = createLocalizationString({
+	readable = "Obtained from the first Arcane Chest you find.",
+	constant = "OBTAINED_FROM_THE_FIRST_ARCANE_CHEST_YOU_FIND_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Obtained from the first Arcane Chest you find.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "从你找到的第一个奥术宝箱中获得。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_EVENT_TAKES_PLACE_EVERY_HOURS_BASED_ON_DESCRIPTION = createLocalizationString({
+	readable = "This event takes place every 3 hours (based on realm time, it starts at 3:00, 6:00, 9:0...",
+	constant = "THIS_EVENT_TAKES_PLACE_EVERY_HOURS_BASED_ON_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This event takes place every 3 hours (based on realm time, it starts at 3:00, 6:00, 9:00, and 12:00 for NA realms; 1:00, 4:00, 7:00, and 10:00 for EU realms). A zonewide announcement will say \"|cffe1780cThe air crackles with power as Azshara's forces begin summoning a minion from the depths|r,\" and a purple skull will appear on your map to indicate where the event is taking place.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "此事件每 3 小时发生一次（基于服务器时间；美服为 3:00、6:00、9:00 和 12:00；欧服为 1:00、4:00、7:00 和 10:00）。全区域公告会播报：“|cffe1780c空气噼啪作响，充盈着能量，艾萨拉的部队开始从深渊召唤爪牙|r”，地图上会出现一个紫色骷髅标记，指示事件发生的位置。",
+		-- TODO: tw = "",
+	},
+});
+local OFFERED_WHEN_POEN_GILLBRACK_REACHES_RANK_E510F_DESCRIPTION = createLocalizationString({
+	readable = "Offered when Poen Gillbrack reaches Rank 5.",
+	constant = "OFFERED_WHEN_POEN_GILLBRACK_REACHES_RANK_E510F_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Offered when |cFFFFD700Poen Gillbrack|r reaches Rank 5.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "当|cFFFFD700波恩·吉尔布拉克|r达到 5 级时提供。",
+		-- TODO: tw = "",
+	},
+});
+local OFFERED_WHEN_NERI_SHARPFIN_REACHES_RANK_6455B_DESCRIPTION = createLocalizationString({
+	readable = "Offered when Neri Sharpfin reaches rank 13.",
+	constant = "OFFERED_WHEN_NERI_SHARPFIN_REACHES_RANK_6455B_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Offered when |cFFFFD700Neri Sharpfin|r reaches rank 13.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "当|cFFFFD700内里·锐鳍|r达到 13 级时提供。",
+		-- TODO: tw = "",
+	},
+});
+local OFFERED_WHEN_VIM_BRINEHEART_REACHES_RANK_55513_DESCRIPTION = createLocalizationString({
+	readable = "Offered when Vim Brineheart reaches Rank 7.",
+	constant = "OFFERED_WHEN_VIM_BRINEHEART_REACHES_RANK_55513_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Offered when |cFFFFD700Vim Brineheart|r reaches Rank 7.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "当|cFFFFD700维姆·盐心|r达到 7 级时提供。",
+		-- TODO: tw = "",
+	},
+});
+local DODGE_THE_FLEEING_CIVILIANS_DESCRIPTION = createLocalizationString({
+	readable = "Dodge the fleeing civilians.",
+	constant = "DODGE_THE_FLEEING_CIVILIANS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Dodge the fleeing civilians.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "躲避逃跑的平民。",
+		-- TODO: tw = "",
+	},
+});
+local OFFERED_WHEN_FARSEER_ORI_REACHES_RANK_D307F_DESCRIPTION = createLocalizationString({
+	readable = "Offered when Farseer Ori reaches Rank 5.",
+	constant = "OFFERED_WHEN_FARSEER_ORI_REACHES_RANK_D307F_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Offered when |cFFFFD700Farseer Ori|r reaches Rank 5.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "当|cFFFFD700先知奥莉|r达到 5 级时提供。",
+		-- TODO: tw = "",
+	},
+});
+local OFFERED_WHEN_FARSEER_ORI_REACHES_RANK_3C482_DESCRIPTION = createLocalizationString({
+	readable = "Offered when Farseer Ori reaches Rank 9.",
+	constant = "OFFERED_WHEN_FARSEER_ORI_REACHES_RANK_3C482_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Offered when |cFFFFD700Farseer Ori|r reaches Rank 9.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "当|cFFFFD700先知奥莉|r达到 9 级时提供。",
+		-- TODO: tw = "",
+	},
+});
+local OFFERED_WHEN_FARSEER_ORI_REACHES_RANK_D8204_DESCRIPTION = createLocalizationString({
+	readable = "Offered when Farseer Ori reaches rank 2.",
+	constant = "OFFERED_WHEN_FARSEER_ORI_REACHES_RANK_D8204_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Offered when |cFFFFD700Farseer Ori|r reaches rank 2.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "当|cFFFFD700先知奥莉|r达到 2 级时提供。",
+		-- TODO: tw = "",
+	},
+});
+local OFFERED_WHEN_VIM_BRINEHEART_REACHES_RANK_333BE_DESCRIPTION = createLocalizationString({
+	readable = "Offered when Vim Brineheart reaches rank 20.",
+	constant = "OFFERED_WHEN_VIM_BRINEHEART_REACHES_RANK_333BE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Offered when |cFFFFD700Vim Brineheart|r reaches rank 20.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "当|cFFFFD700维姆·盐心|r达到 20 级时提供。",
+		-- TODO: tw = "",
+	},
+});
+local OFFERED_WHEN_HUNTER_AKANA_REACHES_RANK_A48CC_DESCRIPTION = createLocalizationString({
+	readable = "Offered when Hunter Akana reaches rank 20.",
+	constant = "OFFERED_WHEN_HUNTER_AKANA_REACHES_RANK_A48CC_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Offered when |cFFFFD700Hunter Akana|r reaches rank 20.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "当|cFFFFD700猎人阿卡纳|r达到 20 级时提供。",
+		-- TODO: tw = "",
+	},
+});
+local OFFERED_WHEN_BLADESMAN_INOWARI_REACHES_RANK_6058A_DESCRIPTION = createLocalizationString({
+	readable = "Offered when Bladesman Inowari reaches rank 9.",
+	constant = "OFFERED_WHEN_BLADESMAN_INOWARI_REACHES_RANK_6058A_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Offered when |cFFFFD700Bladesman Inowari|r reaches rank 9.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "当|cFFFFD700剑士伊诺瓦里|r达到 9 级时提供。",
+		-- TODO: tw = "",
+	},
+});
+local OFFERED_WHEN_POEN_GILLBRACK_REACHES_RANK_641CB_DESCRIPTION = createLocalizationString({
+	readable = "Offered when Poen Gillbrack reaches rank 2.",
+	constant = "OFFERED_WHEN_POEN_GILLBRACK_REACHES_RANK_641CB_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Offered when |cFFFFD700Poen Gillbrack|r reaches rank 2.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "当|cFFFFD700波恩·吉尔布拉克|r达到 2 级时提供。",
+		-- TODO: tw = "",
+	},
+});
+local GERMINATING_SEED_CAN_DROP_FROM_ANY_RARE_IN_DESCRIPTION = createLocalizationString({
+	readable = "Germinating Seed can drop from any rare in Nazjatar.",
+	constant = "GERMINATING_SEED_CAN_DROP_FROM_ANY_RARE_IN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Germinating Seed can drop from any rare in Nazjatar.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "萌芽的种子可以从纳沙塔尔的任意稀有生物身上掉落。",
+		-- TODO: tw = "",
+	},
+});
+local CHUM_CAN_DROP_FROM_ANY_RARE_IN_NAZJATAR_DESCRIPTION = createLocalizationString({
+	readable = "Chum can drop from any rare in Nazjatar.",
+	constant = "CHUM_CAN_DROP_FROM_ANY_RARE_IN_NAZJATAR_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Chum can drop from any rare in Nazjatar.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "鱼饵可以从纳沙塔尔的任意稀有生物身上掉落。",
+		-- TODO: tw = "",
+	},
+});
+local BRINESTONE_PICKAXE_CAN_DROP_FROM_ANY_RARE_IN_DESCRIPTION = createLocalizationString({
+	readable = "Brinestone Pickaxe can drop from any rare in Nazjatar or be mined from Osmenite Deposit...",
+	constant = "BRINESTONE_PICKAXE_CAN_DROP_FROM_ANY_RARE_IN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Brinestone Pickaxe can drop from any rare in Nazjatar or be mined from Osmenite Deposits or Seams.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "盐石镐可以从纳沙塔尔的任意稀有生物身上掉落，也可以从奥瑟迈特矿藏或矿脉中开采获得。",
+		-- TODO: tw = "",
+	},
+});
+local OFFERED_WHEN_NERI_SHARPFIN_REACHES_RANK_40FA7_DESCRIPTION = createLocalizationString({
+	readable = "Offered when Neri Sharpfin reaches rank 7.",
+	constant = "OFFERED_WHEN_NERI_SHARPFIN_REACHES_RANK_40FA7_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Offered when |cFFFFD700Neri Sharpfin|r reaches rank 7.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "当|cFFFFD700内里·锐鳍|r达到 7 级时提供。",
+		-- TODO: tw = "",
+	},
+});
+local OFFERED_WHEN_VIM_BRINEHEART_REACHES_RANK_B6A9D_DESCRIPTION = createLocalizationString({
+	readable = "Offered when Vim Brineheart reaches Rank 5.",
+	constant = "OFFERED_WHEN_VIM_BRINEHEART_REACHES_RANK_B6A9D_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Offered when |cFFFFD700Vim Brineheart|r reaches Rank 5.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "当|cFFFFD700维姆·盐心|r达到 5 级时提供。",
+		-- TODO: tw = "",
+	},
+});
+local OFFERED_WHEN_POEN_GILLBRACT_REACHES_RANK_DESCRIPTION = createLocalizationString({
+	readable = "Offered when Poen Gillbract reaches Rank 9.",
+	constant = "OFFERED_WHEN_POEN_GILLBRACT_REACHES_RANK_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Offered when |cFFFFD700Poen Gillbract|r reaches Rank 9.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "当|cFFFFD700波恩·吉尔布拉克|r达到 9 级时提供。",
+		-- TODO: tw = "",
+	},
+});
+local DEEPCORAL_SNAPDRAGON_MOUNT_DESCRIPTION = createLocalizationString({
+	readable = "Learning this mount also unlocks the Alliance Deepcoral Snapdragon mount.",
+	constant = "DEEPCORAL_SNAPDRAGON_MOUNT_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Learning this mount also unlocks the Alliance |cFFA330C9Deepcoral Snapdragon|r mount.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "学会此坐骑还会解锁联盟的|cFFA330C9深瑚毒鳍龙|r坐骑。",
+		-- TODO: tw = "",
+	},
+});
+local BOOK_OF_THE_UNSHACKLED_TOY_DESCRIPTION = createLocalizationString({
+	readable = "Learning this toy also unlocks the Horde Book of the Unshackled toy.",
+	constant = "BOOK_OF_THE_UNSHACKLED_TOY_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Learning this toy also unlocks the Horde |cFF0070DEBook of the Unshackled|r toy.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "学会此玩具还会解锁部落的|cFF0070DE破镣者之书|r玩具。",
+		-- TODO: tw = "",
+	},
+});
+local CARVED_ANKOAN_CHARM_TOY_DESCRIPTION = createLocalizationString({
+	readable = "Learning this toy also unlocks the Alliance Carved Ankoan Charm toy.",
+	constant = "CARVED_ANKOAN_CHARM_TOY_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Learning this toy also unlocks the Alliance |cFF0070DECarved Ankoan Charm|r toy.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "学会此玩具还会解锁联盟的|cFF0070DE剑鱼人雕刻幸运符|r玩具。",
+		-- TODO: tw = "",
+	},
+});
+local SNAPDRAGON_KELPSTALKER_MOUNT_DESCRIPTION = createLocalizationString({
+	readable = "Learning this mount also unlocks the Horde Snapdragon Kelpstalker mount.",
+	constant = "SNAPDRAGON_KELPSTALKER_MOUNT_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Learning this mount also unlocks the Horde |cFFA330C9Snapdragon Kelpstalker|r mount.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "学会此坐骑还会解锁部落的|cFFA330C9毒鳍龙猎藻者|r坐骑。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(NAZJATAR, {
 	timeline = { ADDED_8_2_0 },
 	groups = {
@@ -68,36 +1114,36 @@ maproot(NAZJATAR, {
 				qi = 169778,	-- Enchanting Crystal (QI!)
 			}),
 			q(56787, {	-- Additional Supplies
-				description = "Offered when |cFFFFD700Bladesman Inowari|r reaches rank 2.",
+				description = OFFERED_WHEN_BLADESMAN_INOWARI_REACHES_RANK_DESCRIPTION,
 				qg = 154297,	-- Bladesman Inowari
 				races = ALLIANCE_ONLY,
 				groups = { i(169903) },	-- Nazjatar Survival Pack
 			}),
 			q(56810, {	-- A Friend Indeed
-				description = "Offered when |cFFFFD700Poen Gillbrack|r reaches rank 7.",
+				description = OFFERED_WHEN_POEN_GILLBRACK_REACHES_RANK_DESCRIPTION,
 				qg = 151310,	-- Kelfin Scout (Poen Gillbrack)
 				races = HORDE_ONLY,
 				groups = { i(169919) },	-- Unshackled Commendation Crate
 			}),
 			q(56777, {	-- A Gift From The Clan
-				description = "Offered when |cFFFFD700Hunter Akana|r reaches rank 2.",
+				description = OFFERED_WHEN_HUNTER_AKANA_REACHES_RANK_DESCRIPTION,
 				qg = 150202,	-- Waveblade Hunter (Hunter Akana)
 				races = ALLIANCE_ONLY,
 				groups = { i(169903) },	-- Nazjatar Survival Pack
 			}),
 			q(56789, {	-- A Gift of Supplies
-				description = "Offered when |cFFFFD700Bladesman Inowari|r reaches rank 7.",
+				description = OFFERED_WHEN_BLADESMAN_INOWARI_REACHES_RANK_518B8_DESCRIPTION,
 				qg = 154297,	-- Bladesman Inowari
 				races = ALLIANCE_ONLY,
 				groups = { i(169904) },	-- Ankoan Commendation Crate
 			}),
 			q(56778, {	-- A Glint of the Darkness
-				description = "Offered when |cFFFFD700Hunter Akana|r reaches rank 5.",
+				description = OFFERED_WHEN_HUNTER_AKANA_REACHES_RANK_7878D_DESCRIPTION,
 				qg = 150202,	-- Waveblade Hunter (Hunter Akana)
 				races = ALLIANCE_ONLY,
 			}),
 			q(55984, {	-- A Good Offense
-				description = "Requires |cFFFFD700Vim Brineheart|r as your friend.",
+				description = REQUIRES_VIM_BRINEHEART_AS_YOUR_FRIEND_DESCRIPTION,
 				sourceQuest = 55500,	-- Save a Friend	-- todo: verify sourceQuest. Most likely after unlocking the conch
 				qg = 153623,	-- Korl
 				coord = { 36.3, 30.1, NAZJATAR },
@@ -121,13 +1167,13 @@ maproot(NAZJATAR, {
 				},
 			}),
 			q(56816, {	-- A Kelfin's Best Friend
-				description = "Offered when |cFFFFD700Neri Sharpfin|r reaches rank 9.",
+				description = OFFERED_WHEN_NERI_SHARPFIN_REACHES_RANK_DESCRIPTION,
 				qg = 151300,	-- Kelfin Scout (Neri Sharpfin)
 				coord = { 45.0, 60.9, NAZJATAR },
 				races = HORDE_ONLY,
 			}),
 			q(55636, {	-- A Life's Work
-				description = "Requires |cFFFFD700Farseer Ori|r as your friend.",
+				description = REQUIRES_FARSEER_ORI_AS_YOUR_FRIEND_DESCRIPTION,
 				sourceQuest = 56156,	-- A Tempered Blade
 				provider = { "o", 325853 },	-- Empty Bookcase
 				coord = { 78.4, 28.6, NAZJATAR },
@@ -148,7 +1194,7 @@ maproot(NAZJATAR, {
 				},
 			}),
 			q(55993, {	-- A Little Edge
-				description = "Requires |cFFFFD700Neri Sharpfin|r as your friend.",
+				description = REQUIRES_NERI_SHARPFIN_AS_YOUR_FRIEND_DESCRIPTION,
 				qg = 153743,	-- Kade Makreef
 				coord = { 26.0, 41.8, NAZJATAR },
 				races = HORDE_ONLY,
@@ -172,7 +1218,7 @@ maproot(NAZJATAR, {
 				},
 			}),
 			q(55662, {	-- Arcane Cache (A)
-				description = "Requires |cFFFFD700Hunter Akana|r as your friend.",
+				description = REQUIRES_HUNTER_AKANA_AS_YOUR_FRIEND_DESCRIPTION,
 				sourceQuest = 56156,	-- A Tempered Blade
 				provider = { "o", 325894 },	-- Arcane Cache
 				coord = { 53.1, 28.3, NAZJATAR },
@@ -194,7 +1240,7 @@ maproot(NAZJATAR, {
 				},
 			}),
 			q(56233, {	-- Arcane Cache (H)
-				description = "Requires |cFFFFD700Poen Gillbrack|r as your friend.",
+				description = REQUIRES_POEN_GILLBRACK_AS_YOUR_FRIEND_DESCRIPTION,
 				sourceQuest = 55500,	-- Save a Friend
 				provider = { "o", 325894 },	-- Arcane Cache
 				coord = { 53.1, 28.3, NAZJATAR },
@@ -240,7 +1286,7 @@ maproot(NAZJATAR, {
 				},
 			}),
 			q(56156, {	-- A Tempered Blade
-				description = "Must complete this quest for the rest of the zone to become available.",
+				description = MUST_COMPLETE_THIS_QUEST_FOR_THE_REST_OF_DESCRIPTION,
 				sourceQuest = 55363,	-- Rescue The Farseer
 				qg = 154248,	-- Bladesman Inowari
 				coord = { 39.4, 53.4, NAZJATAR },
@@ -263,7 +1309,7 @@ maproot(NAZJATAR, {
 				},
 			}),
 			q(56779, {	-- A Valorous Reward
-				description = "Offered when |cFFFFD700Hunter Akana|r reaches rank 7.",
+				description = OFFERED_WHEN_HUNTER_AKANA_REACHES_RANK_12C7C_DESCRIPTION,
 				qg = 150202,	-- Hunter Akana
 				races = ALLIANCE_ONLY,
 				groups = { i(169904) },	-- Ankoan Commendation Crate
@@ -367,7 +1413,7 @@ maproot(NAZJATAR, {
 				},
 			}),
 			q(56813, {	-- An Unexpected Friend
-				description = "Offered when |cFFFFD700Neri Sharpfin|r reaches rank 2.",
+				description = OFFERED_WHEN_NERI_SHARPFIN_REACHES_RANK_45597_DESCRIPTION,
 				qgs = {
 					149904,	-- Neri Sharpfin
 					151300,	-- Kelfin Scout
@@ -402,7 +1448,7 @@ maproot(NAZJATAR, {
 				},
 			}),
 			q(56346, {	-- Ancient Technology
-				description = "This quest is not available unless you have 150 in Kul Tiran Alchemy, Blacksmithing, Engineering, Jewelcrafting, Leatherworking, or Tailoring.",
+				description = THIS_QUEST_IS_NOT_AVAILABLE_UNLESS_YOU_HAVE_DESCRIPTION,
 				sourceQuest = 56156,	-- A Tempered Blade
 				provider = { "o", 327596 },	-- Broken Abyssal Focus
 				coord = { 38.1, 36.9, NAZJATAR },
@@ -410,7 +1456,7 @@ maproot(NAZJATAR, {
 				qi = 169320,	-- Broken Power Core (QI!)
 			}),
 			q(56354, {	-- Ancient Technology
-				description = "This quest is not available unless you have 150 in Zandalari Alchemy, Blacksmithing, Engineering, Jewelcrafting, Leatherworking, or Tailoring.",
+				description = THIS_QUEST_IS_NOT_AVAILABLE_UNLESS_YOU_HAVE_3CD26_DESCRIPTION,
 				sourceQuest = 55500,	-- Save a Friend
 				provider = { "o", 327596 },	-- Broken Abyssal Focus
 				coord = { 38.1, 36.9, NAZJATAR },
@@ -418,7 +1464,7 @@ maproot(NAZJATAR, {
 				qi = 169320,	-- Broken Power Core (QI!)
 			}),
 			q(56814, {	-- Anytime You Need a Friend
-				description = "Offered when |cFFFFD700Neri Sharpfin|r reaches rank 5.",
+				description = OFFERED_WHEN_NERI_SHARPFIN_REACHES_RANK_F0614_DESCRIPTION,
 				qgs = {
 					149904,	-- Neri Sharpfin
 					151300,	-- Kelfin Scout
@@ -427,7 +1473,7 @@ maproot(NAZJATAR, {
 				groups = { i(169908) },	-- Cleverly Concealed Supplies
 			}),
 			q(56218, {	-- Beauty in the Deeps
-				description = "Offered when |cFFFFD700Bladesman Inowari|r reaches rank 20.",
+				description = OFFERED_WHEN_BLADESMAN_INOWARI_REACHES_RANK_5D291_DESCRIPTION,
 				qgs = {
 					154297,	-- Bladesman Inowari
 					149803,	-- Bladesman Inowari (inactive in front of the bonfire)
@@ -1020,7 +2066,7 @@ maproot(NAZJATAR, {
 				},
 			}),
 			q(56370, {	-- Break a Few Eggs (A)
-				description = "Requires |cFFFFD700Hunter Akana|r as your friend.",
+				description = REQUIRES_HUNTER_AKANA_AS_YOUR_FRIEND_DESCRIPTION,
 				sourceQuest = 56156,	-- A Tempered Blade
 				qgs = {
 					154075,	-- Tracker Kenji
@@ -1039,7 +2085,7 @@ maproot(NAZJATAR, {
 				},
 			}),
 			q(55986, {	-- Break a Few Eggs (H)
-				description = "Requires |cFFFFD700Neri Sharpfin|r as your friend.",
+				description = REQUIRES_NERI_SHARPFIN_AS_YOUR_FRIEND_DESCRIPTION,
 				sourceQuest = 55500,	-- Save A Friend	-- confirm sourceQuest. Possibly "The Needs of the People" instead?
 				qg = 153684,	-- Caitfin Gills
 				coord = { 70.2, 23.2, NAZJATAR },
@@ -1178,7 +2224,7 @@ maproot(NAZJATAR, {
 				},
 			}),
 			q(55681, {	-- Crab Marks The Spot
-				description = "Requires |cFFFFD700Bladesman Inowari|r as your friend.",
+				description = REQUIRES_BLADESMAN_INOWARI_AS_YOUR_FRIEND_DESCRIPTION,
 				sourceQuest = 56156,	-- A Tempered Blade
 				provider = { "o", 325954 },	-- Illegible Treasure Map
 				coord = { 43.8, 54.5, NAZJATAR },
@@ -1373,7 +2419,7 @@ maproot(NAZJATAR, {
 				groups = { i(168850) },	-- Time-Lost Battlefield Memento (Rank 1)
 			})),
 			q(56001, {	-- Drunk Angry Murlocs (A)
-				description = "Requires |cFFFFD700Bladesman Inowari|r as your friend.",
+				description = REQUIRES_BLADESMAN_INOWARI_AS_YOUR_FRIEND_DESCRIPTION,
 				sourceQuest = 56156,	-- A Tempered Blade
 				qg = 153884,	-- King Mrgl-Mrgl
 				coord = { 25.5, 26.5, NAZJATAR },
@@ -1391,7 +2437,7 @@ maproot(NAZJATAR, {
 				},
 			}),
 			q(56265, {	-- Drunk Angry Murlocs (H)
-				description = "Requires |cFFFFD700Poen Gillbrack|r as your friend.",
+				description = REQUIRES_POEN_GILLBRACK_AS_YOUR_FRIEND_DESCRIPTION,
 				sourceQuest = 55500,	-- Save A Friend
 				qg = 153884,	-- King Mrgl-Mrgl
 				coord = { 25.5, 26.5, NAZJATAR },
@@ -1504,14 +2550,14 @@ maproot(NAZJATAR, {
 				},
 			}),
 			q(56246, {	-- Enchanted Lock (A)
-				description = "Match 3 purple runes.",
+				description = MATCH_PURPLE_RUNES_DESCRIPTION,
 				sourceQuest = 56243,	-- Diaries of the Dead
 				provider = { "o", 327592 },	-- Enchanted Lock
 				coord = { 78.8, 41.1, NAZJATAR },
 				races = ALLIANCE_ONLY,
 			}),
 			q(56245, {	-- Enchanted Lock (H)
-				description = "Match 3 purple runes.",
+				description = MATCH_PURPLE_RUNES_DESCRIPTION,
 				sourceQuest = 56244,	-- Diaries of the Dead
 				provider = { "o", 327592 },	-- Enchanted Lock
 				coord = { 78.8, 41.1, NAZJATAR },
@@ -1532,7 +2578,7 @@ maproot(NAZJATAR, {
 				},
 			}),
 			q(55985, {	-- Extra Shiny
-				description = "Requires |cFFFFD700Neri Sharpfin|r as your friend.",
+				description = REQUIRES_NERI_SHARPFIN_AS_YOUR_FRIEND_DESCRIPTION,
 				sourceQuest = 55500,	-- Save a Friend
 				qg = 153685,	-- Mari Lazarfin
 				coord = { 60.8, 30.9, NAZJATAR },
@@ -1583,7 +2629,7 @@ maproot(NAZJATAR, {
 				},
 			}),
 			q(56149, {	-- Feed Them All (A)
-				description = "Requires |cFFFFD700Hunter Akana|r as your friend.",
+				description = REQUIRES_HUNTER_AKANA_AS_YOUR_FRIEND_DESCRIPTION,
 				sourceQuest = 56156,	-- A Tempered Blade
 				qg = 154235,	-- Harvester Akaro
 				coord = { 55.6, 47.0, NAZJATAR },
@@ -1603,7 +2649,7 @@ maproot(NAZJATAR, {
 				},
 			}),
 			q(55715, {	-- Feed Them All (H)
-				description = "Requires |cFFFFD700Poen Gillbrack|r as your friend.",
+				description = REQUIRES_POEN_GILLBRACK_AS_YOUR_FRIEND_DESCRIPTION,
 				sourceQuest = 55500,	-- Save a Friend
 				qg = 152786,	-- Oben Sandfin
 				coord = { 57.4, 45.6, NAZJATAR },
@@ -1623,7 +2669,7 @@ maproot(NAZJATAR, {
 				},
 			}),
 			q(55661, {	-- Fighting Venomous With Venom	-- TODO:  verify sourceQuest
-				description = "Requires |cFFFFD700Neri Sharpfin|r as your friend.",
+				description = REQUIRES_NERI_SHARPFIN_AS_YOUR_FRIEND_DESCRIPTION,
 				sourceQuest = 55500,	-- Save a Friend
 				qg = 153777,	-- Cando Mikfin
 				coord = { 64.5, 48.5, NAZJATAR },
@@ -1656,7 +2702,7 @@ maproot(NAZJATAR, {
 				},
 			}),
 			q(55846, {	-- Forbidden Rituals
-				description = "Requires |cFFFFD700Farseer Ori|r as your friend.",
+				description = REQUIRES_FARSEER_ORI_AS_YOUR_FRIEND_DESCRIPTION,
 				sourceQuest = 56156,	-- A Tempered Blade
 				qg = 153147,	-- Apprentice Ukaro
 				coord = { 56.5, 29.2, NAZJATAR },
@@ -1678,7 +2724,7 @@ maproot(NAZJATAR, {
 				},
 			}),
 			q(55683, {	-- Forgotten Memories
-				description = "Requires |cFFFFD700Farseer Ori|r as your friend.",
+				description = REQUIRES_FARSEER_ORI_AS_YOUR_FRIEND_DESCRIPTION,
 				sourceQuest = 56156,	-- A Tempered Blade
 				qg = 152716,	-- Arylina
 				coord = { 78.5, 26.8, NAZJATAR },
@@ -1729,7 +2775,7 @@ maproot(NAZJATAR, {
 				},
 			}),
 			q(56812, {	-- Friendship Is Magic
-				description = "Offered when |cFFFFD700Poen Gillbrack|r reaches rank 13.",
+				description = OFFERED_WHEN_POEN_GILLBRACK_REACHES_RANK_B16B0_DESCRIPTION,
 				sourceQuest = 55500,	-- Save a Friend
 				qg = 151310,	-- Kelfin Scout (Poen Gillbrack)
 				races = HORDE_ONLY,
@@ -1743,7 +2789,7 @@ maproot(NAZJATAR, {
 				groups = { i(168847) },	-- Pearl of Manifest Ambitions (Rank 2)
 			}),
 			q(56806, {	-- Friends Through Eternity
-				description = "Offered when |cFFFFD700Vim Brineheart|r reaches Rank 9.",
+				description = OFFERED_WHEN_VIM_BRINEHEART_REACHES_RANK_DESCRIPTION,
 				sourceQuest = 55500,	-- Save a Friend
 				qgs = {
 					151309,	-- Kelfin Scout (Vim Brineheart)
@@ -1753,7 +2799,7 @@ maproot(NAZJATAR, {
 				groups = { i(169916) },	-- Brew-Soaked Supplies
 			}),
 			q(55871, {	-- Gather Friends	-- also triggered 56544, 56682
-				description = "Requires |cFFFFD700Poen Gillbrack|r as your friend.",
+				description = REQUIRES_POEN_GILLBRACK_AS_YOUR_FRIEND_DESCRIPTION,
 				sourceQuest = 55500,	-- Save a Friend
 				qg = 151311,	-- Narm
 				coord = { 26.6, 42.3, NAZJATAR },
@@ -1832,21 +2878,21 @@ maproot(NAZJATAR, {
 				},
 			}),
 			q(56215, {	-- Glittering Shell
-				description = "Offered when |cFFFFD700Poen Gillbrack|r reaches rank 20.",
+				description = OFFERED_WHEN_POEN_GILLBRACK_REACHES_RANK_8353E_DESCRIPTION,
 				qg = 151310,	-- Poen Gillbrack
 				races = HORDE_ONLY,
 				lvl = 120,
 				groups = { i(169353) },	-- Lustrous Glimmershell (PET!)
 			}),
 			q(56214, {	-- Good Girl
-				description = "Offered when |cFFFFD700Neri Sharpfin|r reaches rank 20.",
+				description = OFFERED_WHEN_NERI_SHARPFIN_REACHES_RANK_C0038_DESCRIPTION,
 				qg = 151300,	-- Neri Sharpfin
 				races = HORDE_ONLY,
 				lvl = 120,
-				groups = { i(169199, { description = "Learning this mount also unlocks the Alliance |cFFA330C9Deepcoral Snapdragon|r mount." }) },	-- Snapdragon Kelpstalker (MOUNT!)
+				groups = { i(169199, { description = DEEPCORAL_SNAPDRAGON_MOUNT_DESCRIPTION }) },	-- Snapdragon Kelpstalker (MOUNT!)
 			}),
 			q(56784, {	-- Helpful Provisions
-				description = "Offered when |cFFFFD700Farseer Ori|r reaches Rank 7.",
+				description = OFFERED_WHEN_FARSEER_ORI_REACHES_RANK_DESCRIPTION,
 				sourceQuest = 56156,	-- A Tempered Blade
 				qg = 154304,	-- Farseer Ori
 				races = ALLIANCE_ONLY,
@@ -1862,7 +2908,7 @@ maproot(NAZJATAR, {
 				races = ALLIANCE_ONLY,
 			}),
 			q(56780, {	-- Hidden, But Dangerous
-				description = "Offered when |cFFFFD700Hunter Akana|r reaches rank 9.",
+				description = OFFERED_WHEN_HUNTER_AKANA_REACHES_RANK_0A11A_DESCRIPTION,
 				sourceQuest = 56156,	-- A Tempered Blade
 				qg = 150202,	-- Hunter Akana
 				races = ALLIANCE_ONLY,
@@ -1910,7 +2956,7 @@ maproot(NAZJATAR, {
 				races = HORDE_ONLY,
 			}),
 			q(56803, {	-- Just A Friend
-				description = "Offered when |cFFFFD700Vim Brineheart|r reaches rank 2.",
+				description = OFFERED_WHEN_VIM_BRINEHEART_REACHES_RANK_F0C1A_DESCRIPTION,
 				-- sourceQuest = ,
 				qgs = {
 					149906,	-- Vim Brineheart
@@ -1920,7 +2966,7 @@ maproot(NAZJATAR, {
 				races = HORDE_ONLY,
 			}),
 			q(56150, {	-- Kill the Kritch (A)
-				description = "Requires |cFFFFD700Hunter Akana|r as your friend.",
+				description = REQUIRES_HUNTER_AKANA_AS_YOUR_FRIEND_DESCRIPTION,
 				sourceQuest = 56156,	-- A Tempered Blade
 				qg = 153537,	-- Rlgmrr
 				coord = { 45.0, 76.7, NAZJATAR },
@@ -1947,14 +2993,14 @@ maproot(NAZJATAR, {
 				},
 			}),
 			q(56216, {	-- Last Heirloom
-				description = "Offered when |cFFFFD700Farseer Ori|r reaches rank 20.",
+				description = OFFERED_WHEN_FARSEER_ORI_REACHES_RANK_1F8A1_DESCRIPTION,
 				qgs = {
 					154304,	-- Farseer Ori (active bodyguard ID)
 					149805,	-- (inactive in front of the bonfire)
 				},
 				races = ALLIANCE_ONLY,
 				lvl = 120,
-				groups = { i(170155, { description = "Learning this toy also unlocks the Horde |cFF0070DEBook of the Unshackled|r toy." }) },	-- Carved Ankoan Charm (TOY!)
+				groups = { i(170155, { description = BOOK_OF_THE_UNSHACKLED_TOY_DESCRIPTION }) },	-- Carved Ankoan Charm (TOY!)
 			}),
 			q(56095, {	-- Legacy of Nar'anan
 				sourceQuests = {
@@ -1979,7 +3025,7 @@ maproot(NAZJATAR, {
 				},
 			}),
 			q(57086, {	-- Legacy of the Mad Mage
-				description = "Loot the Arcane Chest at the provided coordinates to get the item that starts this quest.",
+				description = LOOT_THE_ARCANE_CHEST_AT_THE_PROVIDED_COORDINATES_DESCRIPTION,
 				qs = 170512,	-- Lesser Benthic Arcanocrystal (QS!)
 				coord = { 79.4, 27.2, NAZJATAR },
 				groups = {
@@ -2026,7 +3072,7 @@ maproot(NAZJATAR, {
 				},
 			}),
 			q(56146, {	-- Making Kelpberry Wine (A)
-				description = "Requires |cFFFFD700Bladesman Inowari|r as your friend.",
+				description = REQUIRES_BLADESMAN_INOWARI_AS_YOUR_FRIEND_DESCRIPTION,
 				sourceQuest = 56156,	-- A Tempered Blade
 				provider = { "o", 325869 },	-- Empty Cask
 				coord = { 59.5, 42.0, NAZJATAR },
@@ -2145,7 +3191,7 @@ maproot(NAZJATAR, {
 				},
 			}),
 			q(54949, {	-- More Mouths To Feed
-				description = "Requires |cFFFFD700Hunter Akana|r as your friend.",
+				description = REQUIRES_HUNTER_AKANA_AS_YOUR_FRIEND_DESCRIPTION,
 				sourceQuest = 56156,	-- A Tempered Blade
 				qg = 150123,	-- Tracker Onu
 				coord = { 35.0, 49.0, NAZJATAR },
@@ -2159,7 +3205,7 @@ maproot(NAZJATAR, {
 				},
 			}),
 			q(56153, {	-- Most Delicious Clams (A)
-				description = "Requires |cFFFFD700Bladesman Inowari|r as your friend.",
+				description = REQUIRES_BLADESMAN_INOWARI_AS_YOUR_FRIEND_DESCRIPTION,
 				sourceQuest = 56156,	-- A Tempered Blade
 				qg = 154239,	-- Tracker Otaru
 				coord = { 45.6, 19.6, NAZJATAR },
@@ -2176,7 +3222,7 @@ maproot(NAZJATAR, {
 				},
 			}),
 			q(56035, {	-- Most Delicious Clams (H)
-				description = "Requires |cFFFFD700Poen Gillbrack|r as your friend.",
+				description = REQUIRES_POEN_GILLBRACK_AS_YOUR_FRIEND_DESCRIPTION,
 				sourceQuest = 55500,	-- Save a Friend	-- todo: verify sourceQuest. Most likely after unlocking the conch
 				qg = 153900,	-- Sardina Lauray
 				coord = { 48.7, 22.6, NAZJATAR },
@@ -2193,7 +3239,7 @@ maproot(NAZJATAR, {
 				},
 			}),
 			q(56002, {	-- Mgglurky's Mugglrgl
-				description = "Requires |cFFFFD700Farseer Ori|r as your friend.",
+				description = REQUIRES_FARSEER_ORI_AS_YOUR_FRIEND_DESCRIPTION,
 				sourceQuest = 56156,	-- A Tempered Blade
 				qg = 153884,	-- King Mrgl-Mrgl
 				coord = { 25.4, 26.3, NAZJATAR },
@@ -2215,14 +3261,14 @@ maproot(NAZJATAR, {
 				},
 			}),
 			q(56791, {	-- Mysterious Treasure
-				description = "Offered when |cFFFFD700Bladesman Inowari|r reaches Rank 13.",
+				description = OFFERED_WHEN_BLADESMAN_INOWARI_REACHES_RANK_5EDAC_DESCRIPTION,
 				sourceQuest = 56156,	-- A Tempered Blade
 				qg = 154297,	-- Bladesman Inowari
 				races = ALLIANCE_ONLY,
 				qi = 169917,	-- Mysterious Azshari Chest
 			}),
 			q(56786, {	-- Naga Treasure
-				description = "Offered when |cFFFFD700Farseer Ori|r reaches Rank 13.",
+				description = OFFERED_WHEN_FARSEER_ORI_REACHES_RANK_88E63_DESCRIPTION,
 				sourceQuest = 56156,	-- A Tempered Blade
 				qg = 154304,	-- Farseer Ori
 				races = ALLIANCE_ONLY,
@@ -2340,7 +3386,7 @@ maproot(NAZJATAR, {
 				coord = { 80.2, 31.8, NAZJATAR },
 			}),
 			q(55625, {	-- Pearls of Unimaginable Power
-				description = "Requires |cFFFFD700Farseer Ori|r as your friend.",
+				description = REQUIRES_FARSEER_ORI_AS_YOUR_FRIEND_DESCRIPTION,
 				sourceQuest = 56156,	-- A Tempered Blade
 				qg = 152407,	-- Arcanist Owara
 				coord = { 31.5, 37.6, NAZJATAR },
@@ -2371,7 +3417,7 @@ maproot(NAZJATAR, {
 				},
 			}),
 			q(55845, {	-- Plans of Attack
-				description = "Requires |cFFFFD700Bladesman Inowari|r as your friend.",
+				description = REQUIRES_BLADESMAN_INOWARI_AS_YOUR_FRIEND_DESCRIPTION,
 				sourceQuest = 56156,	-- A Tempered Blade
 				provider = { "o", 326148 },	-- Naga Attack Plans
 				coord = { 37.2, 19.2, NAZJATAR },
@@ -2380,7 +3426,7 @@ maproot(NAZJATAR, {
 				qi = 168396,	-- Assault Plans (QI!)
 			}),
 			q(55877, {	-- Plug the Geysers (H)
-				description = "Requires |cFFFFD700Vim Brineheart|r as your friend.",
+				description = REQUIRES_VIM_BRINEHEART_AS_YOUR_FRIEND_DESCRIPTION,
 				sourceQuest = 55500,	-- Save a Friend
 				qg = 153522,	-- Scout Tuli
 				coord = { 48.0, 46.6, NAZJATAR },
@@ -2393,7 +3439,7 @@ maproot(NAZJATAR, {
 				},
 			}),
 			q(56157, {	-- Plug the Geysers
-				description = "Requires |cFFFFD700Farseer Ori|r as your friend.",
+				description = REQUIRES_FARSEER_ORI_AS_YOUR_FRIEND_DESCRIPTION,
 				sourceQuest = 56156,	-- A Tempered Blade
 				qg = 154246,	-- Apprentice Inari
 				coord = { 31.0, 37.7, NAZJATAR },
@@ -2410,7 +3456,7 @@ maproot(NAZJATAR, {
 				},
 			}),
 			q(56158, {	-- Plug the Geysers
-				description = "Requires |cFFFFD700Farseer Ori|r as your friend.",
+				description = REQUIRES_FARSEER_ORI_AS_YOUR_FRIEND_DESCRIPTION,
 				sourceQuest = 56156,	-- A Tempered Blade (maybe add 57041 for selecting Farseer Ori for the day?)
 				qg = 154245,	-- Apprentice Unato
 				coord = { 45.9, 76.6, NAZJATAR },
@@ -2423,7 +3469,7 @@ maproot(NAZJATAR, {
 				},
 			}),
 			q(56159, {	-- Plug the Geysers (A)
-				description = "Requires |cFFFFD700Farseer Ori|r as your friend.",
+				description = REQUIRES_FARSEER_ORI_AS_YOUR_FRIEND_DESCRIPTION,
 				sourceQuest = 56156,	-- A Tempered Blade (maybe add 57041 for selecting Farseer Ori for the day?)
 				qg = 154244,	-- Apprentice Uataro
 				coord = { 44.6, 45.2, NAZJATAR },
@@ -2436,7 +3482,7 @@ maproot(NAZJATAR, {
 				},
 			}),
 			q(56160, {	-- Plug the Geysers
-				description = "Requires |cFFFFD700Bladesman Inowari|r as your friend.",	-- NOT Farseer Ori!
+				description = REQUIRES_BLADESMAN_INOWARI_AS_YOUR_FRIEND_DESCRIPTION,	-- NOT Farseer Ori!
 				sourceQuest = 56156,	-- A Tempered Blade
 				qg = 154243,	-- Apprentice Aonari
 				coord = { 71.5, 31.5, NAZJATAR },
@@ -2449,7 +3495,7 @@ maproot(NAZJATAR, {
 				},
 			}),
 			q(56155, {	-- Plug the Geysers
-				description = "Requires |cFFFFD700Farseer Ori|r as your friend.",
+				description = REQUIRES_FARSEER_ORI_AS_YOUR_FRIEND_DESCRIPTION,
 				sourceQuest = 56156,	-- A Tempered Blade
 				qg = 154247,	-- Apprentice Utapo
 				coord = { 60.7, 50.2, NAZJATAR },
@@ -2466,7 +3512,7 @@ maproot(NAZJATAR, {
 				},
 			}),
 			q(55874, {	-- Plug the Geysers
-				description = "Requires |cFFFFD700Vim Brineheart|r as your friend.",
+				description = REQUIRES_VIM_BRINEHEART_AS_YOUR_FRIEND_DESCRIPTION,
 				sourceQuest = 55500,	-- Save a Friend
 				qg = 153524,	-- Scout Kleda
 				coord = { 60.6, 52.8, NAZJATAR },
@@ -2483,7 +3529,7 @@ maproot(NAZJATAR, {
 				},
 			}),
 			q(55875, {	-- Plug the Geysers
-				description = "Requires |cFFFFD700Vim Brineheart|r as your friend.",
+				description = REQUIRES_VIM_BRINEHEART_AS_YOUR_FRIEND_DESCRIPTION,
 				sourceQuest = 55500,	-- Save a Friend
 				qg = 153834,	-- Scout Tambrine
 				coord = { 33.5, 47.9, NAZJATAR },
@@ -2500,7 +3546,7 @@ maproot(NAZJATAR, {
 				},
 			}),
 			q(55876, {	-- Plug the Geysers
-				description = "Requires |cFFFFD700Vim Brineheart|r as your friend.",
+				description = REQUIRES_VIM_BRINEHEART_AS_YOUR_FRIEND_DESCRIPTION,
 				sourceQuest = 55500,	-- Save a Friend
 				qg = 153833,	-- Scout Newly
 				coord = { 48.2, 73.8, NAZJATAR },
@@ -2513,7 +3559,7 @@ maproot(NAZJATAR, {
 				},
 			}),
 			q(55878, {	-- Plug the Geysers
-				description = "Requires |cFFFFD700Vim Brineheart|r as your friend.",
+				description = REQUIRES_VIM_BRINEHEART_AS_YOUR_FRIEND_DESCRIPTION,
 				sourceQuest = 55500,	-- Save a Friend
 				qg = 153819,	-- Scout Barbscale
 				coord = { 71.5, 32.4, NAZJATAR },
@@ -2526,7 +3572,7 @@ maproot(NAZJATAR, {
 				},
 			}),
 			q(56151, {	-- Poen's Favorite Dish
-				description = "Requires |cFFFFD700Poen Gillbrack|r as your friend.",
+				description = REQUIRES_POEN_GILLBRACK_AS_YOUR_FRIEND_DESCRIPTION,
 				sourceQuest = 55500,	-- Save a Friend
 				qg = 151635,	-- Slen Darkroe
 				coord = { 50.8, 64.7, NAZJATAR },
@@ -2546,7 +3592,7 @@ maproot(NAZJATAR, {
 				},
 			}),
 			q(55637, {	-- Poor, Unfortunate Souls
-				description = "Requires |cFFFFD700Bladesman Inowari|r as your friend.",
+				description = REQUIRES_BLADESMAN_INOWARI_AS_YOUR_FRIEND_DESCRIPTION,
 				sourceQuest = 56156,	-- A Tempered Blade
 				qg = 152494,	-- Elycina Starcaller
 				coord = { 74.2, 24.8, NAZJATAR },
@@ -2597,7 +3643,7 @@ maproot(NAZJATAR, {
 				},
 			}),
 			q(56050, {	-- PvP Event: Battle for Nazjatar
-				description = "500 rep with your Nazjatar faction",
+				description = REP_WITH_YOUR_NAZJATAR_FACTION_DESCRIPTION,
 				isWeekly = true,
 				groups = {
 					objective(1, {	-- 0/100% Clear Nazjatar of the opposing faction and slay Players
@@ -2611,7 +3657,7 @@ maproot(NAZJATAR, {
 				},
 			}),
 			q(56807, {	-- Real Friends Help Hide Bodies
-				description = "Offered when |cFFFFD700Vim Brineheart|r reaches Rank 13.",
+				description = OFFERED_WHEN_VIM_BRINEHEART_REACHES_RANK_4BC9B_DESCRIPTION,
 				sourceQuest = 55500,	-- Save a Friend
 				qgs = {
 					151309,	-- Kelfin Scout (Vim Brineheart)
@@ -2639,14 +3685,14 @@ maproot(NAZJATAR, {
 				},
 			}),
 			q(56788, {	-- Reclaimed Treasure
-				description = "Offered when |cFFFFD700Bladesman Inowari|r reaches Rank 5.",
+				description = OFFERED_WHEN_BLADESMAN_INOWARI_REACHES_RANK_92B2D_DESCRIPTION,
 				sourceQuest = 56156,	-- A Tempered Blade
 				qg = 154297,	-- Bladesman Inowari
 				races = ALLIANCE_ONLY,
 				groups = { i(169905) },	-- Faintly Glowing Supplies
 			}),
 			q(55728, {	-- Reinforced Cache
-				description = "Requires |cFFFFD700Bladesman Inowari|r as your friend.",
+				description = REQUIRES_BLADESMAN_INOWARI_AS_YOUR_FRIEND_DESCRIPTION,
 				sourceQuest = 56156,	-- A Tempered Blade
 				provider = { "o", 326047 },	-- Reinforced Cache
 				coord = { 45.0, 22.1, NAZJATAR },
@@ -2672,7 +3718,7 @@ maproot(NAZJATAR, {
 				},
 			}),
 			q(56231, {	-- Reinforced Cache
-				description = "Requires |cFFFFD700Vim Brineheart|r as your friend.",
+				description = REQUIRES_VIM_BRINEHEART_AS_YOUR_FRIEND_DESCRIPTION,
 				sourceQuest = 55500,	-- Save a Friend
 				provider = { "o", 326047 },	-- Reinforced Cache
 				coord = { 45.0, 22.1, NAZJATAR },
@@ -2698,7 +3744,7 @@ maproot(NAZJATAR, {
 				},
 			}),
 			q(55659, {	-- Relics of the Sundering
-				description = "Requires |cFFFFD700Hunter Akana|r as your friend.",
+				description = REQUIRES_HUNTER_AKANA_AS_YOUR_FRIEND_DESCRIPTION,
 				sourceQuest = 56156,	-- A Tempered Blade
 				qg = 152532,	-- Shirelle McFadden
 				coord = { 78.9, 42.5, NAZJATAR },
@@ -3065,7 +4111,7 @@ maproot(NAZJATAR, {
 				qi = 168753,	-- Chitterspine Roe (QI!)
 			}),
 			q(55500, {	-- Save a Friend
-				description = "Unlocks the rest of the zone and opens up World Quests.",
+				description = UNLOCKS_THE_REST_OF_THE_ZONE_AND_OPENS_DESCRIPTION,
 				sourceQuest = 55385,	-- Scouting the Pens
 				qg = 152047,	-- Poen Gillbrack
 				coord = { 38.8, 42.4, NAZJATAR },
@@ -3336,7 +4382,7 @@ maproot(NAZJATAR, {
 				},
 			}),
 			q(55701, {	-- Snapdragon Claws
-				description = "Requires |cFFFFD700Hunter Akana|r as your friend.",
+				description = REQUIRES_HUNTER_AKANA_AS_YOUR_FRIEND_DESCRIPTION,
 				sourceQuest = 56156,	-- A Tempered Blade
 				qg = 152737,	-- Tracker Ikuto
 				coord = { 62.5, 51.7, NAZJATAR },
@@ -3458,17 +4504,17 @@ maproot(NAZJATAR, {
 				},
 			}),
 			q(56239, {	-- Strange Silver Knife (A)
-				description = "Obtained from the first Arcane Chest you find.",
+				description = OBTAINED_FROM_THE_FIRST_ARCANE_CHEST_YOU_FIND_DESCRIPTION,
 				qs = 169215,	-- Silver Knife (QS!)
 				races = ALLIANCE_ONLY,
 			}),
 			q(56240, {	-- Strange Silver Knife (H)
-				description = "Obtained from the first Arcane Chest you find.",
+				description = OBTAINED_FROM_THE_FIRST_ARCANE_CHEST_YOU_FIND_DESCRIPTION,
 				qs = 169216,	-- Silver Knife (QS!)
 				races = HORDE_ONLY,
 			}),
 			q(56830, {	-- Summons from the Deep
-				description = "This event takes place every 3 hours (based on realm time, it starts at 3:00, 6:00, 9:00, and 12:00 for NA realms; 1:00, 4:00, 7:00, and 10:00 for EU realms). A zonewide announcement will say \"|cffe1780cThe air crackles with power as Azshara's forces begin summoning a minion from the depths|r,\" and a purple skull will appear on your map to indicate where the event is taking place.",
+				description = THIS_EVENT_TAKES_PLACE_EVERY_HOURS_BASED_ON_DESCRIPTION,
 				coords = {
 					{ 48.5, 40.4, NAZJATAR },
 					{ 58.2, 28.7, NAZJATAR },
@@ -3486,7 +4532,7 @@ maproot(NAZJATAR, {
 				},
 			}),
 			q(56809, {	-- Super Friends
-				description = "Offered when |cFFFFD700Poen Gillbrack|r reaches Rank 5.",
+				description = OFFERED_WHEN_POEN_GILLBRACK_REACHES_RANK_E510F_DESCRIPTION,
 				sourceQuest = 55500,	-- Save a Friend
 				qg = 151310,	-- Kelfin Scout (Poen Gillbrack)
 				races = HORDE_ONLY,
@@ -3497,7 +4543,7 @@ maproot(NAZJATAR, {
 				},
 			}),
 			q(56817, {	-- Thank You For Being A Friend
-				description = "Offered when |cFFFFD700Neri Sharpfin|r reaches rank 13.",
+				description = OFFERED_WHEN_NERI_SHARPFIN_REACHES_RANK_6455B_DESCRIPTION,
 				qg = 151300,	-- Kelfin Scout (Neri Sharpfin)
 				races = HORDE_ONLY,
 				groups = { i(169920) },	-- Neri's Spare Supplies
@@ -3523,7 +4569,7 @@ maproot(NAZJATAR, {
 				},
 			}),
 			q(56805, {	-- That's What Friends Are For
-				description = "Offered when |cFFFFD700Vim Brineheart|r reaches Rank 7.",
+				description = OFFERED_WHEN_VIM_BRINEHEART_REACHES_RANK_55513_DESCRIPTION,
 				sourceQuest = 55500,	-- Save a Friend
 				qgs = {
 					151309,	-- Kelfin Scout (Vim Brineheart)
@@ -3533,7 +4579,7 @@ maproot(NAZJATAR, {
 				groups = { i(169919) },	-- Unshackled Commendation Crate
 			}),
 			q(55665, {	-- The Dark Garden
-				description = "Requires |cFFFFD700Poen Gillbrack|r as your friend.",
+				description = REQUIRES_POEN_GILLBRACK_AS_YOUR_FRIEND_DESCRIPTION,
 				sourceQuest = 55500,	-- Save a Friend
 				qg = 152787,	-- Moris Criz
 				coord = { 56.0, 18.4, NAZJATAR },
@@ -3645,7 +4691,7 @@ maproot(NAZJATAR, {
 				},
 			}),
 			q(56312, {	-- The Ever Drowning (H)
-				description = "Dodge the fleeing civilians.",
+				description = DODGE_THE_FLEEING_CIVILIANS_DESCRIPTION,
 				sourceQuest = 56310,	-- City of Drowned Friends
 				qg = 154661,	-- First Arcanist Thalyssra
 				coord = { 73.9, 41.7, NAZJATAR },
@@ -3712,7 +4758,7 @@ maproot(NAZJATAR, {
 				},
 			}),
 			q(55751, {	-- The Heart of the Water
-				description = "Requires |cFFFFD700Poen Gillbrack|r as your friend.",
+				description = REQUIRES_POEN_GILLBRACK_AS_YOUR_FRIEND_DESCRIPTION,
 				sourceQuest = 55500,	-- Save a Friend
 				qg = 153685,	-- Mari Lazarfin
 				coord = { 60.8, 30.9, NAZJATAR },
@@ -3771,7 +4817,7 @@ maproot(NAZJATAR, {
 				},
 			}),
 			q(56783, {	-- The Lambent Lockbox
-				description = "Offered when |cFFFFD700Farseer Ori|r reaches Rank 5.",
+				description = OFFERED_WHEN_FARSEER_ORI_REACHES_RANK_D307F_DESCRIPTION,
 				sourceQuest = 56156,	-- A Tempered Blade
 				qg = 154304,	-- Farseer Ori
 				races = ALLIANCE_ONLY,
@@ -3784,7 +4830,7 @@ maproot(NAZJATAR, {
 				races = ALLIANCE_ONLY,
 			}),
 			q(56785, {	-- The Mystic Chest
-				description = "Offered when |cFFFFD700Farseer Ori|r reaches Rank 9.",
+				description = OFFERED_WHEN_FARSEER_ORI_REACHES_RANK_3C482_DESCRIPTION,
 				sourceQuest = 56156,	-- A Tempered Blade
 				qg = 154304,	-- Farseer Ori
 				races = ALLIANCE_ONLY,
@@ -3828,7 +4874,7 @@ maproot(NAZJATAR, {
 				},
 			}),
 			q(56782, {	-- The Speaker's Gift (also gave credit for Horde quest 56803 "Just a Friend")
-				description = "Offered when |cFFFFD700Farseer Ori|r reaches rank 2.",
+				description = OFFERED_WHEN_FARSEER_ORI_REACHES_RANK_D8204_DESCRIPTION,
 				qg = 154304,	-- Waveblade Shaman (Farseer Ori)
 				races = ALLIANCE_ONLY,
 				groups = { i(169903) },	-- Nazjatar Survival Pack
@@ -3889,7 +4935,7 @@ maproot(NAZJATAR, {
 				},
 			}),
 			q(55633, {	-- The Sunken Chest
-				description = "Requires |cFFFFD700Bladesman Inowari|r as your friend.",
+				description = REQUIRES_BLADESMAN_INOWARI_AS_YOUR_FRIEND_DESCRIPTION,
 				sourceQuest = 56156,	-- A Tempered Blade
 				provider = { "o", 325795 },	-- Sunken Chest
 				coord = { 45.7, 83.7, NAZJATAR },
@@ -3945,11 +4991,11 @@ maproot(NAZJATAR, {
 				},
 			}),
 			q(56219, {	-- Tome of Tears
-				description = "Offered when |cFFFFD700Vim Brineheart|r reaches rank 20.",
+				description = OFFERED_WHEN_VIM_BRINEHEART_REACHES_RANK_333BE_DESCRIPTION,
 				qg = 151309,	-- Vim Brineheart
 				races = HORDE_ONLY,
 				lvl = 120,
-				groups = { i(170154, { description = "Learning this toy also unlocks the Alliance |cFF0070DECarved Ankoan Charm|r toy." }) },	-- Book of the Unshackled (TOY!)
+				groups = { i(170154, { description = CARVED_ANKOAN_CHARM_TOY_DESCRIPTION }) },	-- Book of the Unshackled (TOY!)
 			}),
 			q(55883, {	-- To Soar Like a Ray
 				sourceQuest = 55500,	-- Save a Friend
@@ -3974,7 +5020,7 @@ maproot(NAZJATAR, {
 				races = HORDE_ONLY,
 			}),
 			q(56781, {	-- Treasure in the Deep
-				description = "Offered when |cFFFFD700Hunter Akana|r reaches rank 20.",
+				description = OFFERED_WHEN_HUNTER_AKANA_REACHES_RANK_A48CC_DESCRIPTION,
 				qg = 150202,	-- Hunter Akana
 				races = ALLIANCE_ONLY,
 				groups = { i(169917) },	-- Mysterious Azshari Cache
@@ -3994,7 +5040,7 @@ maproot(NAZJATAR, {
 				groups = { spell(305101) },	-- Curios of Nazjatar
 			}),
 			q(56790, {	-- Treasure to Find
-				description = "Offered when |cFFFFD700Bladesman Inowari|r reaches rank 9.",
+				description = OFFERED_WHEN_BLADESMAN_INOWARI_REACHES_RANK_6058A_DESCRIPTION,
 				qg = 154297,	-- Bladesman Inowari
 				races = ALLIANCE_ONLY,
 				groups = {
@@ -4004,7 +5050,7 @@ maproot(NAZJATAR, {
 				},
 			}),
 			q(56152, {	-- Turn the Scale (A)
-				description = "Requires |cFFFFD700Hunter Akana|r as your friend.",
+				description = REQUIRES_HUNTER_AKANA_AS_YOUR_FRIEND_DESCRIPTION,
 				qg = 154238,	-- Tracker Akatani
 				coord = { 31.2, 37.5, NAZJATAR },
 				races = ALLIANCE_ONLY,
@@ -4025,7 +5071,7 @@ maproot(NAZJATAR, {
 				},
 			}),
 			q(55980, {	-- Turn the Scale (H)
-				description = "Requires |cFFFFD700Vim Brineheart|r as your friend.",
+				description = REQUIRES_VIM_BRINEHEART_AS_YOUR_FRIEND_DESCRIPTION,
 				qg = 153543,	-- Krato Flipperfoot
 				coord = { 34.4, 37.8, NAZJATAR },
 				races = HORDE_ONLY,
@@ -4046,7 +5092,7 @@ maproot(NAZJATAR, {
 				},
 			}),
 			q(55032, {	-- Unchained Resistance
-				description = "Requires |cFFFFD700Hunter Akana|r as your friend.",
+				description = REQUIRES_HUNTER_AKANA_AS_YOUR_FRIEND_DESCRIPTION,
 				sourceQuest = 56156,	-- A Tempered Blade
 				qg = 150553,	-- Tracker Okaju
 				coord = { 48.4, 52.5, NAZJATAR },
@@ -4116,7 +5162,7 @@ maproot(NAZJATAR, {
 				},
 			}),
 			q(55714, {	-- Void Cache (A)
-				description = "Requires |cFFFFD700Farseer Ori|r as your friend.",
+				description = REQUIRES_FARSEER_ORI_AS_YOUR_FRIEND_DESCRIPTION,
 				sourceQuest = 56156,	-- A Tempered Blade (maybe add 57041 for selecting Farseer Ori for the day?)
 				provider = { "o", 326026 },	-- Void Cache
 				coord = { 56.3, 15.0, NAZJATAR },
@@ -4136,7 +5182,7 @@ maproot(NAZJATAR, {
 				},
 			}),
 			q(56232, {	-- Void Cache (H)
-				description = "Requires |cFFFFD700Neri Sharpfin|r as your friend.",
+				description = REQUIRES_NERI_SHARPFIN_AS_YOUR_FRIEND_DESCRIPTION,
 				sourceQuest = 55500,	-- Save a Friend
 				provider = { "o", 326026 },	-- Void Cache
 				coord = { 56.3, 15.0, NAZJATAR },
@@ -4156,7 +5202,7 @@ maproot(NAZJATAR, {
 				},
 			}),
 			q(55777, {	-- WANTED: Braxicus
-				description = "Requires |cFFFFD700Hunter Akana|r as your friend.",
+				description = REQUIRES_HUNTER_AKANA_AS_YOUR_FRIEND_DESCRIPTION,
 				provider = { "o", 326140 },	-- Bounty Board
 				coord = { 39.1, 54.1, NAZJATAR },
 				races = ALLIANCE_ONLY,
@@ -4170,7 +5216,7 @@ maproot(NAZJATAR, {
 				},
 			}),
 			q(55770, {	-- WANTED: Commander Sarj'eth (A)
-				description = "Requires |cFFFFD700Farseer Ori|r as your friend.",
+				description = REQUIRES_FARSEER_ORI_AS_YOUR_FRIEND_DESCRIPTION,
 				provider = { "o", 326141 },	-- Bounty Board
 				coord = { 39.1, 54.1, NAZJATAR },
 				races = ALLIANCE_ONLY,
@@ -4197,7 +5243,7 @@ maproot(NAZJATAR, {
 				},
 			}),
 			q(55776, {	-- WANTED: Emorneth
-				description = "Requires |cFFFFD700Hunter Akana|r as your friend.",
+				description = REQUIRES_HUNTER_AKANA_AS_YOUR_FRIEND_DESCRIPTION,
 				sourceQuests = { 56156 },	-- A Tempered Blade
 				provider = { "o", 326140 },	-- Bounty Board
 				coord = { 39.2, 54.1, NAZJATAR },
@@ -4211,7 +5257,7 @@ maproot(NAZJATAR, {
 				},
 			}),
 			q(55773, {	-- WANTED: Gler'thogg (A)
-				description = "Requires |cFFFFD700Bladesman Inowari|r as your friend.",
+				description = REQUIRES_BLADESMAN_INOWARI_AS_YOUR_FRIEND_DESCRIPTION,
 				sourceQuest = 56156,	-- A Tempered Blade
 				provider = { "o", 326142 },	-- Bounty Board
 				coord = { 39.2, 54.1, NAZJATAR },
@@ -4226,7 +5272,7 @@ maproot(NAZJATAR, {
 				},
 			}),
 			q(56226, {	-- WANTED: Gler'thogg (H)
-				description = "Requires |cFFFFD700Vim Brineheart|r as your friend.",
+				description = REQUIRES_VIM_BRINEHEART_AS_YOUR_FRIEND_DESCRIPTION,
 				sourceQuest = 55500,	-- Save a Friend
 				provider = { "o", 327585 },	-- Bounty Board
 				coord = { 48.0, 61.5, NAZJATAR },
@@ -4241,7 +5287,7 @@ maproot(NAZJATAR, {
 				},
 			}),
 			q(55775, {	-- WANTED: Haggronar
-				description = "Requires |cFFFFD700Hunter Akana|r as your friend.",
+				description = REQUIRES_HUNTER_AKANA_AS_YOUR_FRIEND_DESCRIPTION,
 				sourceQuest = 56156,	-- A Tempered Blade
 				provider = { "o", 326140 },	-- Bounty Board
 				coord = { 39.2, 54.1, NAZJATAR },
@@ -4256,7 +5302,7 @@ maproot(NAZJATAR, {
 				},
 			}),
 			q(55774, {	-- WANTED: Inquisitor Ithriza (A)
-				description = "Requires |cFFFFD700Farseer Ori|r as your friend.",
+				description = REQUIRES_FARSEER_ORI_AS_YOUR_FRIEND_DESCRIPTION,
 				sourceQuest = 56156,	-- A Tempered Blade (maybe add 57041 for selecting Farseer Ori for the day?)
 				provider = { "o", 326141 },	-- Bounty Board
 				coord = { 39.2, 54.1, NAZJATAR },
@@ -4284,7 +5330,7 @@ maproot(NAZJATAR, {
 				},
 			}),
 			q(55772, {	-- WANTED: Lady Narjiss (A)
-				description = "Requires |cFFFFD700Farseer Ori|r as your friend.",
+				description = REQUIRES_FARSEER_ORI_AS_YOUR_FRIEND_DESCRIPTION,
 				provider = { "o", 326141 },	-- Bounty Board
 				coord = { 39.1, 54.1, NAZJATAR },
 				races = ALLIANCE_ONLY,
@@ -4298,7 +5344,7 @@ maproot(NAZJATAR, {
 				},
 			}),
 			q(56225, {	-- WANTED: Lady Narjiss (H)
-				description = "Requires |cFFFFD700Neri Sharpfin|r as your friend.",
+				description = REQUIRES_NERI_SHARPFIN_AS_YOUR_FRIEND_DESCRIPTION,
 				provider = { "o", 327585 },	-- Bounty Board
 				coord = { 47.9, 61.3, NAZJATAR },
 				races = HORDE_ONLY,
@@ -4312,7 +5358,7 @@ maproot(NAZJATAR, {
 				},
 			}),
 			q(55750, {	-- WANTED: Lady Naz'jess
-				description = "Requires |cFFFFD700Bladesman Inowari|r as your friend.",
+				description = REQUIRES_BLADESMAN_INOWARI_AS_YOUR_FRIEND_DESCRIPTION,
 				sourceQuest = 56156,	-- A Tempered Blade
 				provider = { "o", 326142 },	-- Bounty Board
 				coord = { 39.1, 54.1, NAZJATAR },
@@ -4342,7 +5388,7 @@ maproot(NAZJATAR, {
 				},
 			}),
 			q(55771, {	-- WANTED: Lord Ha'kass
-				description = "Requires |cFFFFD700Bladesman Inowari|r as your friend.",
+				description = REQUIRES_BLADESMAN_INOWARI_AS_YOUR_FRIEND_DESCRIPTION,
 				sourceQuest = 56156,	-- A Tempered Blade
 				provider = { "o", 326142 },	-- Bounty Board
 				coord = { 39.1, 54.1, NAZJATAR },
@@ -4357,7 +5403,7 @@ maproot(NAZJATAR, {
 				},
 			}),
 			q(56224, {	-- WANTED: Lord Ha'kass
-				description = "Requires |cFFFFD700Vim Brineheart|r as your friend.",
+				description = REQUIRES_VIM_BRINEHEART_AS_YOUR_FRIEND_DESCRIPTION,
 				sourceQuest = 55500,	-- Save a Friend
 				provider = { "o", 327585 },	-- Bounty Board
 				coord = { 48.0, 61.5, NAZJATAR },
@@ -4396,7 +5442,7 @@ maproot(NAZJATAR, {
 				races = HORDE_ONLY,
 			}),
 			q(56808, {	-- We're Going To Be Friends
-				description = "Offered when |cFFFFD700Poen Gillbrack|r reaches rank 2.",
+				description = OFFERED_WHEN_POEN_GILLBRACK_REACHES_RANK_641CB_DESCRIPTION,
 				qgs = {
 					149902,	-- Poen Gillbrack
 					151310,	-- Kelfin Scout (Poen Gillbrack)
@@ -4404,7 +5450,7 @@ maproot(NAZJATAR, {
 				races = HORDE_ONLY,
 			}),
 			q(56000, {	-- We've Got Crabs! (A)
-				description = "Requires |cFFFFD700Hunter Akana|r as your friend.",
+				description = REQUIRES_HUNTER_AKANA_AS_YOUR_FRIEND_DESCRIPTION,
 				sourceQuest = 56156,	-- A Tempered Blade
 				qg = 153884,	-- King Mrgl-Mrgl
 				coord = { 25.5, 26.5, NAZJATAR },
@@ -4417,7 +5463,7 @@ maproot(NAZJATAR, {
 				},
 			}),
 			q(56264, {	-- We've Got Crabs! (H)
-				description = "Requires |cFFFFD700Poen Gillbrack|r as your friend.",
+				description = REQUIRES_POEN_GILLBRACK_AS_YOUR_FRIEND_DESCRIPTION,
 				sourceQuest = 55500,	-- Save a Friend	-- todo: verify sourceQuest. Most likely after unlocking the conch
 				qg = 153884,	-- King Mrgl-Mrgl
 				coord = { 25.4, 26.3, NAZJATAR },
@@ -4486,7 +5532,7 @@ maproot(NAZJATAR, {
 				},
 			}),
 			q(55426, {	-- What Will It Grow?
-				description = "Germinating Seed can drop from any rare in Nazjatar.",
+				description = GERMINATING_SEED_CAN_DROP_FROM_ANY_RARE_IN_DESCRIPTION,
 				qs = 167786,	-- Germinating Seed (QS!)
 				_drop = { "g" },	-- Drops Zin'anthid
 				groups = {
@@ -4499,7 +5545,7 @@ maproot(NAZJATAR, {
 				},
 			}),
 			q(55602, {	-- What Will It Lure?
-				description = "Chum can drop from any rare in Nazjatar.",
+				description = CHUM_CAN_DROP_FROM_ANY_RARE_IN_NAZJATAR_DESCRIPTION,
 				qs = 168155,	-- Chum (QS!)
 				_drop = { "g" },
 				groups = {
@@ -4526,7 +5572,7 @@ maproot(NAZJATAR, {
 				},
 			}),
 			q(55531, {	-- What Will It Mine?
-				description = "Brinestone Pickaxe can drop from any rare in Nazjatar or be mined from Osmenite Deposits or Seams.",
+				description = BRINESTONE_PICKAXE_CAN_DROP_FROM_ANY_RARE_IN_DESCRIPTION,
 				qs = 168081,	-- Brinestone Pickaxe (QS!)
 				_drop = { "g" },	-- Drop Osmemite Ore
 				groups = {
@@ -4597,7 +5643,7 @@ maproot(NAZJATAR, {
 				races = ALLIANCE_ONLY,
 			}),
 			q(56154, {	-- Where They Hide
-				description = "Requires |cFFFFD700Bladesman Inowari|r as your friend.",
+				description = REQUIRES_BLADESMAN_INOWARI_AS_YOUR_FRIEND_DESCRIPTION,
 				sourceQuest = 56156,	-- A Tempered Blade
 				qg = 154241,	-- Seeker Anagi
 				coord = { 41.3, 58.2, NAZJATAR },
@@ -4612,7 +5658,7 @@ maproot(NAZJATAR, {
 				},
 			}),
 			q(55872, {	-- Where They Hide
-				description = "Requires |cFFFFD700Vim Brineheart|r as your friend.",
+				description = REQUIRES_VIM_BRINEHEART_AS_YOUR_FRIEND_DESCRIPTION,
 				sourceQuest = 55500,	-- Save a Friend
 				providers = {
 					{ "o", 326142 },	-- Bounty Board
@@ -4630,23 +5676,23 @@ maproot(NAZJATAR, {
 				},
 			}),
 			q(56217, {	-- Wild Tame
-				description = "Offered when |cFFFFD700Hunter Akana|r reaches rank 20.",
+				description = OFFERED_WHEN_HUNTER_AKANA_REACHES_RANK_A48CC_DESCRIPTION,
 				qgs = {
 					150202,	-- Hunter Akana	(active bodyguard ID)
 					149804,	-- Hunter Akana (inactive in front of the bonfire)
 				},
 				races = ALLIANCE_ONLY,
 				lvl = 120,
-				groups = { i(169200, { description = "Learning this mount also unlocks the Horde |cFFA330C9Snapdragon Kelpstalker|r mount." }) },	-- Deepcoral Snapdragon (MOUNT!)
+				groups = { i(169200, { description = SNAPDRAGON_KELPSTALKER_MOUNT_DESCRIPTION }) },	-- Deepcoral Snapdragon (MOUNT!)
 			}),
 			q(56815, {	-- With A Little Help From My Friends
-				description = "Offered when |cFFFFD700Neri Sharpfin|r reaches rank 7.",
+				description = OFFERED_WHEN_NERI_SHARPFIN_REACHES_RANK_40FA7_DESCRIPTION,
 				qg = 151300,	-- Kelfin Scout (Neri Sharpfin)
 				races = HORDE_ONLY,
 				groups = { i(169919) },	-- Unshackled Commendation Crate
 			}),
 			q(56804, {	-- With Friends Like You, Who Needs Anemones?
-				description = "Offered when |cFFFFD700Vim Brineheart|r reaches Rank 5.",
+				description = OFFERED_WHEN_VIM_BRINEHEART_REACHES_RANK_B6A9D_DESCRIPTION,
 				sourceQuest = 55500,	-- Save a Friend
 				qg = 151309,	-- Vim Brineheart
 				races = HORDE_ONLY,
@@ -4709,7 +5755,7 @@ maproot(NAZJATAR, {
 				},
 			}),
 			q(56811, {	-- You've Got A Friend In Me
-				description = "Offered when |cFFFFD700Poen Gillbract|r reaches Rank 9.",
+				description = OFFERED_WHEN_POEN_GILLBRACT_REACHES_RANK_DESCRIPTION,
 				sourceQuest = 55500,	-- Save a Friend
 				qg = 151310,	-- Kelfin Scout (Poen Gillbrac)
 				races = HORDE_ONLY,

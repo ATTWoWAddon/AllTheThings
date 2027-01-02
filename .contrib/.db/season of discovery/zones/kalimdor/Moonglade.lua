@@ -2,6 +2,26 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local SHE_WILL_ONLY_OFFER_TO_TEACH_YOU_THE_DESCRIPTION = createLocalizationString({
+	readable = "She will only offer to teach you the recipes after you have collected an Inert Mantle o...",
+	constant = "SHE_WILL_ONLY_OFFER_TO_TEACH_YOU_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "She will only offer to teach you the recipes after you have collected an Inert Mantle of Nightmares once already by completing the Waking the Nightmare quest from ST.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "只有在你通过完成阿塔哈卡神庙的“唤醒梦魇”任务已经收集过一次失能梦魇之膜之后，她才会提出教你这些配方。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(KALIMDOR, MOONGLADE, {
 	lore = "Moonglade is both home of the Cenarion Circle and a haven for all druids. It is an uncorrupted neutral zone, protected by mountains and shrouded in green light, without any hostile mobs or gathering resources. The main village of Nighthaven is maintained by the Cenarion Circle and features druid trainers and a rare robe vendor, Geenia Sunshadow, who sells items like Formal Dangui.",
 	icon = 135758,
@@ -542,7 +562,7 @@ maproot(KALIMDOR, MOONGLADE, {
 		n(PROFESSIONS, {
 			applyclassicphase(SOD_PHASE_THREE, n(222188, {	-- Shadowy Figure
 				sourceQuest = 81986,	-- Waking the Nightmare
-				description = "She will only offer to teach you the recipes after you have collected an Inert Mantle of Nightmares once already by completing the Waking the Nightmare quest from ST.",
+				description = SHE_WILL_ONLY_OFFER_TO_TEACH_YOU_THE_DESCRIPTION,
 				timeline = { ADDED_1_15_2 },
 				lvl = 50,
 				groups = {

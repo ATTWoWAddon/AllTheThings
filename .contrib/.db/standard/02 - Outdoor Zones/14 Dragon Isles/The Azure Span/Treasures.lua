@@ -2,6 +2,116 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local BEHIND_THE_DRAGON_STATUE_NEXT_TO_THE_MOUNTAIN_DESCRIPTION = createLocalizationString({
+	readable = "Behind the dragon statue next to the mountain.",
+	constant = "BEHIND_THE_DRAGON_STATUE_NEXT_TO_THE_MOUNTAIN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Behind the dragon statue next to the mountain.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在山旁边的龙雕像后面。",
+		-- TODO: tw = "",
+	},
+});
+local ON_THE_ANVIL_IN_THE_TUSKAAR_AREA_DESCRIPTION = createLocalizationString({
+	readable = "On the anvil in the Tuskaar area.",
+	constant = "ON_THE_ANVIL_IN_THE_TUSKAAR_AREA_DESCRIPTION",
+	export = true,
+	text = {
+		en = "On the anvil in the Tuskaar area.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在海象人区域的铁砧上。",
+		-- TODO: tw = "",
+	},
+});
+local VISIBLE_WHEN_REACHING_FISHING_SKILL_INCLUDING_EQUIPMENT_BONUSES_DESCRIPTION = createLocalizationString({
+	readable = "Visible when reaching 50 Fishing Skill (including Equipment Bonuses).",
+	constant = "VISIBLE_WHEN_REACHING_FISHING_SKILL_INCLUDING_EQUIPMENT_BONUSES_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Visible when reaching 50 Fishing Skill (including Equipment Bonuses).",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "钓鱼技能达到50点（包含装备加成）时可见。",
+		-- TODO: tw = "",
+	},
+});
+local USE_NEARBY_STICK_AND_TREE_SAP_TO_LURE_DESCRIPTION = createLocalizationString({
+	readable = "Use nearby Stick and Tree Sap to lure the bird.",
+	constant = "USE_NEARBY_STICK_AND_TREE_SAP_TO_LURE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Use nearby Stick and Tree Sap to lure the bird.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "使用附近的树枝和树液引诱这只鸟。",
+		-- TODO: tw = "",
+	},
+});
+local NEXT_TO_THE_DRAGON_STATUE_ON_THE_GROUND_DESCRIPTION = createLocalizationString({
+	readable = "Next to the dragon statue on the ground.",
+	constant = "NEXT_TO_THE_DRAGON_STATUE_ON_THE_GROUND_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Next to the dragon statue on the ground.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在龙雕像旁边的地面上。",
+		-- TODO: tw = "",
+	},
+});
+local UNDERNEATH_THE_BACK_LEFT_FOOT_OF_THE_DRAGON_DESCRIPTION = createLocalizationString({
+	readable = "Underneath the back left foot of the dragon statue.",
+	constant = "UNDERNEATH_THE_BACK_LEFT_FOOT_OF_THE_DRAGON_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Underneath the back left foot of the dragon statue.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在龙雕像的左后爪下方。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(DRAGON_ISLES, THE_AZURE_SPAN, {
 	timeline = { ADDED_10_0_2_LAUNCH },
 	groups = {
@@ -20,14 +130,14 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, {
 			}),
 			o(381362, {	-- Chunk of Sculpture
 				coord = { 60.1, 60.1, THE_AZURE_SPAN },
-				description = "Behind the dragon statue next to the mountain.",
+				description = BEHIND_THE_DRAGON_STATUE_NEXT_TO_THE_MOUNTAIN_DESCRIPTION,
 				groups = {
 					i(199895),	-- Chunk of Sculpture
 				},
 			}),
 			o(381356, {	-- Coldwashed Dragonclaw
 				coord = { 47.1, 38.9, THE_AZURE_SPAN },
-				description = "Underwater.",
+				description = [[~L.UNDERWATER_DESCRIPTION]],
 				groups = {
 					i(199843),	-- Coldwashed Dragonclaw
 				},
@@ -75,25 +185,25 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, {
 				},
 				groups = {
 					i(201368, {	-- Brackenhide Hollow Barbslinger
-						description = "Drops from Gnoll Creatures or Decay Covered Chests around Bracken Hollow.",
+						description = [[~L.DROPS_FROM_GNOLL_CREATURES_OR_DECAY_COVERED_CHESTS_DESCRIPTION]],
 					}),
 					i(201363, {	-- Brackenhide Hollow Maul
-						description = "Drops from Gnoll Creatures or Decay Covered Chests around Bracken Hollow.",
+						description = [[~L.DROPS_FROM_GNOLL_CREATURES_OR_DECAY_COVERED_CHESTS_DESCRIPTION]],
 					}),
 					i(201365, {	-- Brackenhide Gnoll Guard
-						description = "Drops from Gnoll Creatures or Decay Covered Chests around Bracken Hollow.",
+						description = [[~L.DROPS_FROM_GNOLL_CREATURES_OR_DECAY_COVERED_CHESTS_DESCRIPTION]],
 					}),
 					i(201370, {	-- Brackenhide Skullcracker
-						description = "Drops from Gnoll Creatures or Decay Covered Chests around Bracken Hollow.",
+						description = [[~L.DROPS_FROM_GNOLL_CREATURES_OR_DECAY_COVERED_CHESTS_DESCRIPTION]],
 					}),
 					i(201369, {	-- Hollow Greatwood Pestilence
-						description = "Drops from Gnoll Creatures or Decay Covered Chests around Bracken Hollow.",
+						description = [[~L.DROPS_FROM_GNOLL_CREATURES_OR_DECAY_COVERED_CHESTS_DESCRIPTION]],
 					}),
 					i(201367, {	-- Hollow Hunter's Sticker
-						description = "Drops from Gnoll Creatures or Decay Covered Chests around Bracken Hollow.",
+						description = [[~L.DROPS_FROM_GNOLL_CREATURES_OR_DECAY_COVERED_CHESTS_DESCRIPTION]],
 					}),
 					i(194312, {	-- Pattern: Gnoll Tent (RECIPE!)
-						description = "Drops from Gnoll Creatures or Decay Covered Chests around Bracken Hollow.",
+						description = [[~L.DROPS_FROM_GNOLL_CREATURES_OR_DECAY_COVERED_CHESTS_DESCRIPTION]],
 					}),
 				},
 			}),
@@ -120,7 +230,7 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, {
 				},
 			}),
 			o(381511, {	-- Harpoon Head
-				description = "On the anvil in the Tuskaar area.",
+				description = ON_THE_ANVIL_IN_THE_TUSKAAR_AREA_DESCRIPTION,
 				coord = { 12.9, 48.7, THE_AZURE_SPAN },
 				groups = {
 					i(200076),	-- Harpoon Head
@@ -137,14 +247,14 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, {
 				},
 			}),
 			o(381513, {	-- Old Pickaxe
-				description = "Visible when reaching 50 Fishing Skill (including Equipment Bonuses).",
+				description = VISIBLE_WHEN_REACHING_FISHING_SKILL_INCLUDING_EQUIPMENT_BONUSES_DESCRIPTION,
 				coord = { 18.9, 24.3, THE_AZURE_SPAN },
 				groups = {
 					i(200078),	-- Pickaxe Blade
 				},
 			}),
 			n(195373, {	-- Pepper Hammer
-				description = "Use nearby Stick and Tree Sap to lure the bird.",
+				description = USE_NEARBY_STICK_AND_TREE_SAP_TO_LURE_DESCRIPTION,
 				coord = { 26.5, 46.3, THE_AZURE_SPAN },
 				questID = 70441,
 				groups = {
@@ -159,7 +269,7 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, {
 				},
 			}),
 			o(383660, {	-- Salt Crystal
-				description = "In a cave.",
+				description = [[~L.IN_A_CAVE_6F95A_DESCRIPTION]],
 				coord = { 11.6, 41.0, THE_AZURE_SPAN },
 				groups = {
 					i(201033),	-- Magical Salt Crystal
@@ -183,7 +293,7 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, {
 			}),
 			o(381353, {	-- Stone Dragontooth
 				coord = { 69.2, 47.6, THE_AZURE_SPAN },
-				description = "Next to the dragon statue on the ground.",
+				description = NEXT_TO_THE_DRAGON_STATUE_ON_THE_GROUND_DESCRIPTION,
 				groups = {
 					i(199842),	-- Stone Dragontooth
 				},
@@ -229,7 +339,7 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, {
 			}),
 			o(381354, {	-- Wrapped Gold Band
 				coord = { 47.3, 24.6, THE_AZURE_SPAN },
-				description = "Underneath the back left foot of the dragon statue.",
+				description = UNDERNEATH_THE_BACK_LEFT_FOOT_OF_THE_DRAGON_DESCRIPTION,
 				groups = {
 					i(199840),	-- Wrapped Gold Band
 				},

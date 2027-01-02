@@ -2,6 +2,62 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local SPAWNS_IN_THE_MASTERS_CELLAR_DURING_THE_EARLY_DESCRIPTION = createLocalizationString({
+	readable = "Spawns in The Master's Cellar during the early morning between midnight and 9:00am PST(...",
+	constant = "SPAWNS_IN_THE_MASTERS_CELLAR_DURING_THE_EARLY_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Spawns in |cFFFFD700The Master's Cellar|r during the early morning between midnight and 9:00am PST(US)/CEST(EU)/AEST(OCE).",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在午夜至上午9:00之间于|cFFFFD700主人的地窖|r刷新，具体为美服太平洋时间/欧服欧洲中部夏令时间/大洋洲澳大利亚东部标准时间。",
+		-- TODO: tw = "",
+	},
+});
+local SPAWNS_IN_THE_MASTERS_CELLAR_DURING_THE_EARLY_3F74D_DESCRIPTION = createLocalizationString({
+	readable = "Spawns in The Master's Cellar during the early morning between midnight and 9:00am real...",
+	constant = "SPAWNS_IN_THE_MASTERS_CELLAR_DURING_THE_EARLY_3F74D_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Spawns in |cFFFFD700The Master's Cellar|r during the early morning between midnight and 9:00am realm time.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "于服务器时间午夜至上午9:00之间在|cFFFFD700主人的地窖|r刷新。",
+		-- TODO: tw = "",
+	},
+});
+local BEHIND_THE_WOODEN_DOOR_DESCRIPTION = createLocalizationString({
+	readable = "Behind the wooden door",
+	constant = "BEHIND_THE_WOODEN_DOOR_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Behind the wooden door",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在木门后面",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(EASTERN_KINGDOMS, DEADWIND_PASS, {
 	lore =
 		-- #if BEFORE TBC
@@ -35,11 +91,10 @@ maproot(EASTERN_KINGDOMS, DEADWIND_PASS, {
 				timeline = { ADDED_5_1_0 },
 			}),
 			pet(439, {	-- Restless Shadeling (PET!)
-				description =
 					-- #if AFTER 5.1.0
-					"Spawns in |cFFFFD700The Master's Cellar|r during the early morning between midnight and 9:00am PST(US)/CEST(EU)/AEST(OCE).",
+					description = SPAWNS_IN_THE_MASTERS_CELLAR_DURING_THE_EARLY_DESCRIPTION,
 					-- #else
-					"Spawns in |cFFFFD700The Master's Cellar|r during the early morning between midnight and 9:00am realm time.",
+					description = SPAWNS_IN_THE_MASTERS_CELLAR_DURING_THE_EARLY_3F74D_DESCRIPTION,
 					-- #endif
 			}),
 		}),
@@ -139,7 +194,7 @@ maproot(EASTERN_KINGDOMS, DEADWIND_PASS, {
 		-- #if AFTER 10.2.5
 		n(TREASURES, {
 			o(421150, {	-- Carved Eye
-				description = "Behind the wooden door",
+				description = BEHIND_THE_WOODEN_DOOR_DESCRIPTION,
 				coord = { 43.9, 72.8, DEADWIND_PASS },
 				timeline = { ADDED_10_2_5 },
 				groups = {

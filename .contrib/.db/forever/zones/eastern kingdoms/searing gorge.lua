@@ -476,7 +476,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.SEARING_GORGE, {
 				},
 			}),
 			q(3368, {	-- Suntara Stones (2/2)
-				description = "The Singed Letter will be on the ground after you finish escorting Dorius Stonetender.",
+				description = [[~L.THE_SINGED_LETTER_WILL_BE_ON_THE_GROUND_DESCRIPTION]],
 				sourceQuest = 3367,	-- Suntara Stones (1/2)
 				provider = { "o", 175704 },	-- Singed Letter
 				qs = 10443,	-- Singed Letter (QS!)

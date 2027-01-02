@@ -1,6 +1,243 @@
 -------------------------------------------------------------------
 --      E X P A N S I O N   F E A T U R E S    M O D U L E       --
 -------------------------------------------------------------------
+
+-- Descriptions used by this file.
+local REWARDED_BY_A_QUEST_IN_YOUR_CLASSS_ORDER_DESCRIPTION = createLocalizationString({
+	readable = "Rewarded by a quest in your class's Order Hall campaign.",
+	constant = "REWARDED_BY_A_QUEST_IN_YOUR_CLASSS_ORDER_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Rewarded by a quest in your class's Order Hall campaign.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "由你职业的职业大厅战役中的某个任务奖励。",
+		-- TODO: tw = "",
+	},
+});
+local RECRUIT_CHAMPIONS_FOR_YOUR_CLASSS_ORDER_HALL_DESCRIPTION = createLocalizationString({
+	readable = "Recruit 6 Champions for your class's Order Hall.",
+	constant = "RECRUIT_CHAMPIONS_FOR_YOUR_CLASSS_ORDER_HALL_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Recruit 6 Champions for your class's Order Hall.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "为你的职业大厅招募 6 名勇士。",
+		-- TODO: tw = "",
+	},
+});
+local REACH_HONORED_REPUTATION_WITH_THE_NIGHTFALLEN_DESCRIPTION = createLocalizationString({
+	readable = "Reach Honored reputation with the Nightfallen.",
+	constant = "REACH_HONORED_REPUTATION_WITH_THE_NIGHTFALLEN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Reach Honored reputation with the Nightfallen.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "将堕夜精灵的声望提升至尊敬。",
+		-- TODO: tw = "",
+	},
+});
+local COMPLETE_LEGION_DUNGEONS_ON_ANY_DIFFICULTY_DESCRIPTION = createLocalizationString({
+	readable = "Complete 8 Legion dungeons on any difficulty.",
+	constant = "COMPLETE_LEGION_DUNGEONS_ON_ANY_DIFFICULTY_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Complete 8 Legion dungeons on any difficulty.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "以任意难度完成 8 个军团再临地下城。",
+		-- TODO: tw = "",
+	},
+});
+local COMPLETE_YOUR_CLASSS_ORDER_HALL_CAMPAIGN_DESCRIPTION = createLocalizationString({
+	readable = "Complete your class's Order Hall campaign.",
+	constant = "COMPLETE_YOUR_CLASSS_ORDER_HALL_CAMPAIGN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Complete your class's Order Hall campaign.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "完成你的职业大厅战役。",
+		-- TODO: tw = "",
+	},
+});
+local REACH_REVERED_REPUTATION_WITH_ANY_BROKEN_ISLES_FACTIONS_DESCRIPTION = createLocalizationString({
+	readable = "Reach Revered reputation with any 2 Broken Isles factions.",
+	constant = "REACH_REVERED_REPUTATION_WITH_ANY_BROKEN_ISLES_FACTIONS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Reach Revered reputation with any 2 Broken Isles factions.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "将任意 2 个破碎群岛阵营的声望提升至崇敬。",
+		-- TODO: tw = "",
+	},
+});
+local COMPLETE_THE_ARSENAL_OF_POWER_ACHIEVEMENT_DESCRIPTION = createLocalizationString({
+	readable = "Complete the Arsenal of Power achievement.",
+	constant = "COMPLETE_THE_ARSENAL_OF_POWER_ACHIEVEMENT_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Complete the Arsenal of Power achievement.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "完成“力量军械库”成就。",
+		-- TODO: tw = "",
+	},
+});
+local REACH_EXALTED_REPUTATION_WITH_THE_NIGHTFALLEN_DESCRIPTION = createLocalizationString({
+	readable = "Reach Exalted reputation with the Nightfallen.",
+	constant = "REACH_EXALTED_REPUTATION_WITH_THE_NIGHTFALLEN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Reach Exalted reputation with the Nightfallen.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "将堕夜精灵的声望提升至崇拜。",
+		-- TODO: tw = "",
+	},
+});
+local PROGRESS_INDICATES_NUMBER_OF_LEGION_DUNGEONS_COMPLETED_DESCRIPTION = createLocalizationString({
+	readable = "Progress indicates number of Legion Dungeons completed",
+	constant = "PROGRESS_INDICATES_NUMBER_OF_LEGION_DUNGEONS_COMPLETED_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Progress indicates number of Legion Dungeons completed",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "进度显示已完成的军团再临地下城数量",
+		-- TODO: tw = "",
+	},
+});
+local PROGRESS_INDICATES_NUMBER_OF_LEGION_WORLD_QUESTS_COMPLETED_DESCRIPTION = createLocalizationString({
+	readable = "Progress indicates number of Legion World Quests completed",
+	constant = "PROGRESS_INDICATES_NUMBER_OF_LEGION_WORLD_QUESTS_COMPLETED_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Progress indicates number of Legion World Quests completed",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "进度显示已完成的军团再临世界任务数量",
+		-- TODO: tw = "",
+	},
+});
+local PROGRESS_INDICATES_NUMBER_OF_PLAYERS_DEFEATED_IN_PVP_DESCRIPTION = createLocalizationString({
+	readable = "Progress indicates number of players defeated in PvP",
+	constant = "PROGRESS_INDICATES_NUMBER_OF_PLAYERS_DEFEATED_IN_PVP_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Progress indicates number of players defeated in PvP",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "进度显示在玩家对战中击败的玩家数量",
+		-- TODO: tw = "",
+	},
+});
+local THIS_CACHE_APPEARS_EVERY_WEEKS_AS_A_CLASS_DESCRIPTION = createLocalizationString({
+	readable = "This cache appears every 2 weeks as a class hall mission reward. The reward of the cach...",
+	constant = "THIS_CACHE_APPEARS_EVERY_WEEKS_AS_A_CLASS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This cache appears every 2 weeks as a class hall mission reward. The reward of the cache scales with how many bosses you've killed in a difficulty. Killing 13 Normal Bosses upgrades the cache quality to Normal the next time the mission appears, same with Heroic & Mythic.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "该宝箱每 2 周作为职业大厅任务奖励出现一次。宝箱的奖励取决于你在某个难度下已击杀的首领数量。击杀 13 个普通难度首领即可在下次任务出现时将宝箱品质提升至普通，英雄与史诗难度同理。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_CACHE_APPEARS_EVERY_WEEKS_AS_A_CLASS_C5EE3_DESCRIPTION = createLocalizationString({
+	readable = "This cache appears every 2 weeks as a class hall mission reward. The reward of the cach...",
+	constant = "THIS_CACHE_APPEARS_EVERY_WEEKS_AS_A_CLASS_C5EE3_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This cache appears every 2 weeks as a class hall mission reward. The reward of the cache scales with how many bosses you've killed in a difficulty. Killing 13 Raid Finder Bosses upgrades the cache quality to Normal the next time the mission appears, same with Heroic & Mythic.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "该宝箱每 2 周作为职业大厅任务奖励出现一次。宝箱的奖励取决于你在某个难度下已击杀的首领数量。击杀 13 个随机团队首领即可在下次任务出现时将宝箱品质提升至普通，英雄与史诗难度同理。",
+		-- TODO: tw = "",
+	},
+});
+
 root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 	n(CLASS_HALL, {
 		icon = 1408997,
@@ -11,7 +248,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 		n(ACHIEVEMENTS, {
 			ach(11298, {	-- A Classy Outfit
 				crit(5212, {	-- Class Hall Helm Earned
-					description = "Rewarded by a quest in your class's Order Hall campaign.",
+					description = REWARDED_BY_A_QUEST_IN_YOUR_CLASSS_ORDER_DESCRIPTION,
 					sourceQuests = {
 						44217,	-- Armor Fit For A Deathlord (Death Knight)
 						44213,	-- You Will Be Prepared! (Demon Hunter)
@@ -29,7 +266,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 				}),
 				-- #IF ANYCLASSIC
 				crit(2, {	-- Class Hall Bracers Earned
-					description = "Recruit 6 Champions for your class's Order Hall.",
+					description = RECRUIT_CHAMPIONS_FOR_YOUR_CLASSS_ORDER_HALL_DESCRIPTION,
 					sourceQuests = {
 						44246,	-- Champion: Rottgut (Death Knight)
 						42776,	-- Two Worthies (Demon Hunter)
@@ -46,14 +283,14 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 					},
 				}),
 				crit(30499, {	-- Class Hall Gloves Earned
-					description = "Reach Honored reputation with the Nightfallen.",
+					description = REACH_HONORED_REPUTATION_WITH_THE_NIGHTFALLEN_DESCRIPTION,
 					minReputation = { FACTION_THE_NIGHTFALLEN, HONORED },
 				}),
 				crit(4, {	-- Class Hall Leggings Earned
-					description = "Complete 8 Legion dungeons on any difficulty.",
+					description = COMPLETE_LEGION_DUNGEONS_ON_ANY_DIFFICULTY_DESCRIPTION,
 				}),
 				crit(5, {	-- Class Hall Chestpiece Earned
-					description = "Complete your class's Order Hall campaign.",
+					description = COMPLETE_YOUR_CLASSS_ORDER_HALL_CAMPAIGN_DESCRIPTION,
 					sourceQuests = {
 						43686,	-- The Fourth Horseman (Death Knight)
 						43186,	-- I Am the Slayer! (Demon Hunter)
@@ -70,13 +307,13 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 					},
 				}),
 				crit(6, {	-- Class Hall Boots Earned
-					description = "Reach Revered reputation with any 2 Broken Isles factions.",
+					description = REACH_REVERED_REPUTATION_WITH_ANY_BROKEN_ISLES_FACTIONS_DESCRIPTION,
 				}),
 				crit(44848, {	-- Class Hall Belt Earned
-					description = "Complete the Arsenal of Power achievement.",
+					description = COMPLETE_THE_ARSENAL_OF_POWER_ACHIEVEMENT_DESCRIPTION,
 				}),
 				crit(8, {	-- Class Hall Shoulders Earned
-					description = "Reach Exalted reputation with the Nightfallen.",
+					description = REACH_EXALTED_REPUTATION_WITH_THE_NIGHTFALLEN_DESCRIPTION,
 					minReputation = { FACTION_THE_NIGHTFALLEN, EXALTED },
 				}),
 				-- #ENDIF
@@ -102,13 +339,13 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 				_noautomation = true,	-- nests criteria under the below HATs
 				groups = {
 					ach(11152, {	-- Hidden Tracking - Appearance Unlock - Hidden - Color 2
-						description = "Progress indicates number of Legion Dungeons completed",
+						description = PROGRESS_INDICATES_NUMBER_OF_LEGION_DUNGEONS_COMPLETED_DESCRIPTION,
 					}),
 					ach(11153, {	-- Hidden Tracking - Appearance Unlock - Hidden - Color 3
-						description = "Progress indicates number of Legion World Quests completed",
+						description = PROGRESS_INDICATES_NUMBER_OF_LEGION_WORLD_QUESTS_COMPLETED_DESCRIPTION,
 					}),
 					pvp(ach(11154, {	-- Hidden Tracking - Appearance Unlock - Hidden - Color 4
-						description = "Progress indicates number of players defeated in PvP",
+						description = PROGRESS_INDICATES_NUMBER_OF_PLAYERS_DEFEATED_IN_PVP_DESCRIPTION,
 					})),
 				},
 			}),
@@ -265,7 +502,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							}),
 							-- Every Mission can return any Cache, but they all return the same name ingame, so its cleaner to list them under the mission. Description also clarifies how the boxes work
 							i(153502, {	-- Cache of Antoran Treasures [Looking For Raid]
-								description = "This cache appears every 2 weeks as a class hall mission reward. The reward of the cache scales with how many bosses you've killed in a difficulty. Killing 13 Normal Bosses upgrades the cache quality to Normal the next time the mission appears, same with Heroic & Mythic.",
+								description = THIS_CACHE_APPEARS_EVERY_WEEKS_AS_A_CLASS_DESCRIPTION,
 								skipFill = true,
 								sym = {
 									{"select", "instanceID", 946},	-- Select Antorus, the Burning Throne
@@ -321,7 +558,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							}),
 							-- Every Mission can return any Cache, but they all return the same name ingame, so its cleaner to list them under the mission. Description also clarifies how the boxes work
 							i(153504, {	-- Cache of Antoran Treasures (Normal)
-								description = "This cache appears every 2 weeks as a class hall mission reward. The reward of the cache scales with how many bosses you've killed in a difficulty. Killing 13 Normal Bosses upgrades the cache quality to Normal the next time the mission appears, same with Heroic & Mythic.",
+								description = THIS_CACHE_APPEARS_EVERY_WEEKS_AS_A_CLASS_DESCRIPTION,
 								skipFill = true,
 								sym = {
 									{"select", "instanceID", 946},	-- Select Antorus, the Burning Throne
@@ -377,7 +614,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							}),
 							-- Every Mission can return any Cache, but they all return the same name ingame, so its cleaner to list them under the mission. Description also clarifies how the boxes work
 							i(153501, {	-- Cache of Antoran Treasures (Heroic)
-								description = "This cache appears every 2 weeks as a class hall mission reward. The reward of the cache scales with how many bosses you've killed in a difficulty. Killing 13 Normal Bosses upgrades the cache quality to Normal the next time the mission appears, same with Heroic & Mythic.",
+								description = THIS_CACHE_APPEARS_EVERY_WEEKS_AS_A_CLASS_DESCRIPTION,
 								skipFill = true,
 								sym = {
 									{"select", "instanceID", 946},	-- Select Antorus, the Burning Throne
@@ -433,7 +670,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							}),
 							-- Every Mission can return any Cache, but they all return the same name ingame, so its cleaner to list them under the mission. Description also clarifies how the boxes work
 							i(153503, {	-- Cache of Antoran Treasures (Mythic)
-								description = "This cache appears every 2 weeks as a class hall mission reward. The reward of the cache scales with how many bosses you've killed in a difficulty. Killing 13 Normal Bosses upgrades the cache quality to Normal the next time the mission appears, same with Heroic & Mythic.",
+								description = THIS_CACHE_APPEARS_EVERY_WEEKS_AS_A_CLASS_DESCRIPTION,
 								skipFill = true,
 								sym = {
 									{"select", "instanceID", 946},	-- Select Antorus, the Burning Throne
@@ -1007,7 +1244,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							}),
 							-- Every Mission can return any Cache, but they all return the same name ingame, so its cleaner to list them under the mission. Description also clarifies how the boxes work
 							i(147518, {	-- Cache of Fel Treasures (Raid Finder)
-								description = "This cache appears every 2 weeks as a class hall mission reward. The reward of the cache scales with how many bosses you've killed in a difficulty. Killing 13 Normal Bosses upgrades the cache quality to Normal the next time the mission appears, same with Heroic & Mythic.",
+								description = THIS_CACHE_APPEARS_EVERY_WEEKS_AS_A_CLASS_DESCRIPTION,
 								skipFill = true,
 								sym = {{"select", "instanceID", 875}, {"pop"}, {"where", "difficultyID", 17 }, {"pop"}, {"pop"}, {"is","encounterID"}, {"pop"}, {"isnt", "c"}, {"contains", "f", 1, 2, 3, 4, 5, 6, 7, 8, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 31, 32, 33, 34, 35, 51, 52, 53, 54 }},
 							}),
@@ -1049,7 +1286,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							}),
 							-- Every Mission can return any Cache, but they all return the same name ingame, so its cleaner to list them under the mission. Description also clarifies how the boxes work
 							i(147519, {	-- Cache of Fel Treasures (Normal)
-								description = "This cache appears every 2 weeks as a class hall mission reward. The reward of the cache scales with how many bosses you've killed in a difficulty. Killing 13 Raid Finder Bosses upgrades the cache quality to Normal the next time the mission appears, same with Heroic & Mythic.",
+								description = THIS_CACHE_APPEARS_EVERY_WEEKS_AS_A_CLASS_C5EE3_DESCRIPTION,
 								skipFill = true,
 								sym = {{"select", "instanceID", 875}, {"pop"}, {"where", "difficultyID", 14 }, {"pop"}, {"is","encounterID"}, {"pop"}, {"isnt", "c"}, {"contains", "f", 1, 2, 3, 4, 5, 6, 7, 8, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 31, 32, 33, 34, 35, 51, 52, 53, 54 }},
 							}),
@@ -1091,7 +1328,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							}),
 							-- Every Mission can return any Cache, but they all return the same name ingame, so its cleaner to list them under the mission. Description also clarifies how the boxes work
 							i(147520, {	-- Cache of Fel Treasures (Heroic)
-								description = "This cache appears every 2 weeks as a class hall mission reward. The reward of the cache scales with how many bosses you've killed in a difficulty. Killing 13 Raid Finder Bosses upgrades the cache quality to Normal the next time the mission appears, same with Heroic & Mythic.",
+								description = THIS_CACHE_APPEARS_EVERY_WEEKS_AS_A_CLASS_C5EE3_DESCRIPTION,
 								skipFill = true,
 								sym = {{"select", "instanceID", 875}, {"pop"}, {"where", "difficultyID", 15 }, {"pop"}, {"is","encounterID"}, {"pop"}, {"isnt", "c"}, {"contains", "f", 1, 2, 3, 4, 5, 6, 7, 8, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 31, 32, 33, 34, 35, 51, 52, 53, 54 }},
 							}),
@@ -1133,7 +1370,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							}),
 							-- Every Mission can return any Cache, but they all return the same name ingame, so its cleaner to list them under the mission. Description also clarifies how the boxes work
 							i(147521, {	-- Cache of Fel Treasures (Mythic)
-								description = "This cache appears every 2 weeks as a class hall mission reward. The reward of the cache scales with how many bosses you've killed in a difficulty. Killing 13 Raid Finder Bosses upgrades the cache quality to Normal the next time the mission appears, same with Heroic & Mythic.",
+								description = THIS_CACHE_APPEARS_EVERY_WEEKS_AS_A_CLASS_C5EE3_DESCRIPTION,
 								skipFill = true,
 								sym = {{"select", "instanceID", 875}, {"pop"}, {"where", "difficultyID", 16 }, {"pop"}, {"is","encounterID"}, {"pop"}, {"isnt", "c"}, {"contains", "f", 1, 2, 3, 4, 5, 6, 7, 8, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 31, 32, 33, 34, 35, 51, 52, 53, 54 }},
 							}),

@@ -1,6 +1,27 @@
 -- See Reference: https://www.wow-petopia.com/classic_bc/abilities.php
+
+-- Descriptions used by this file.
+local LETS_THE_HUNTER_TRAIN_THEIR_PET_WITH_VARIOUS_DESCRIPTION = createLocalizationString({
+	readable = "Lets the Hunter train their pet with various abilities that they have learned.",
+	constant = "LETS_THE_HUNTER_TRAIN_THEIR_PET_WITH_VARIOUS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Lets the Hunter train their pet with various abilities that they have learned.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "让猎人可以用学到的各种技能训练自己的宠物。",
+		-- TODO: tw = "",
+	},
+});
+
 root(ROOTS.Character, { cl(HUNTER, { prof(261, {	-- Beast Training
-	description = "Lets the Hunter train their pet with various abilities that they have learned.",
+	description = LETS_THE_HUNTER_TRAIN_THEIR_PET_WITH_VARIOUS_DESCRIPTION,
 	classes = { HUNTER },
 	lvl = 10,
 	-- _teachSpell: each rank is known through the spell that teaches it to the Hunter (exported as teachSpellID).

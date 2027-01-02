@@ -1,6 +1,6 @@
 profession(BLACKSMITHING, {
 	prof(9787, {	-- Weaponsmith
-		description = "These items can only be crafted by Blacksmiths who have completed the Way of the Weaponsmith quest chain.\n\nNOTE: You may only have one of these specializations active per character. If you wish to finish your collection, you must level several Blacksmiths and complete the opposing specialization(s).",
+		description = [[~L.THESE_ITEMS_CAN_ONLY_BE_CRAFTED_BY_BLACKSMITHS_D4744_DESCRIPTION]],
 		sourceQuests = {
 			82662,	-- The Way of the Weaponsmith [Alliance]
 			82665,	-- The Way of the Weaponsmith [Horde]
@@ -8,13 +8,13 @@ profession(BLACKSMITHING, {
 		groups = {
 			prof(17041, {	-- Master Axesmith
 				sourceQuest = 5306,	-- Snakestone of the Shadow Huntress [Master Axesmith]
-				description = "These items can only be crafted by Master Axesmith specialized Weaponsmiths.",
+				description = [[~L.THESE_ITEMS_CAN_ONLY_BE_CRAFTED_BY_MASTER_DESCRIPTION]],
 				groups = {
 					{
 						name = "Annihilator",
 						recipeID = 16991,
 						requireSkill = 17041,
-						description = "Blizzard stated that Annihilator was an item that forced 1 member of the raid into a role that did not fit their design, so they've decided to not include Annihilator.",
+						description = [[~L.ANNIHILATOR_DESCRIPTION]],
 						timeline = { REMOVED_1_15_0 },
 					},
 					{
@@ -44,7 +44,7 @@ profession(BLACKSMITHING, {
 				sourceQuests = {
 					84496,	-- Sweet Serenity [Master Hammersmith]
 				},
-				description = "These items can only be crafted by Master Hammersmith specialized Weaponsmiths.",
+				description = [[~L.THESE_ITEMS_CAN_ONLY_BE_CRAFTED_BY_MASTER_ECF70_DESCRIPTION]],
 				groups = {
 					applyclassicphase(PHASE_THREE_RECIPES, {
 						name = "Ebon Hand",
@@ -100,7 +100,7 @@ profession(BLACKSMITHING, {
 			}),
 			prof(17039, {	-- Master Swordsmith
 				sourceQuest = 5307,	-- Corruption [Master Swordsmith]
-				description = "These items can only be crafted by Master Swordsmith specialized Weaponsmiths.",
+				description = [[~L.THESE_ITEMS_CAN_ONLY_BE_CRAFTED_BY_MASTER_10BB4_DESCRIPTION]],
 				groups = {
 					{
 						name = "Arcanite Champion",
@@ -148,7 +148,7 @@ profession(BLACKSMITHING, {
 			}),
 			{
 				name = "Weapons",
-				description = "These can be crafted by any Weaponsmith.",
+				description = [[~L.THESE_CAN_BE_CRAFTED_BY_ANY_WEAPONSMITH_DESCRIPTION]],
 				categoryID = 227,
 				groups = {
 					applyclassicphase(PHASE_THREE_RECIPES, {

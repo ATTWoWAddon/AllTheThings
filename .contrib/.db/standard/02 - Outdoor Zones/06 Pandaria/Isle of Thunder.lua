@@ -2,6 +2,116 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local KILL_DRAKKARI_GOD_HULK_PATROLLING_ON_FOOT_PATH_DESCRIPTION = createLocalizationString({
+	readable = "Kill Drakkari God-Hulk patrolling on foot path near coord, then drink a Zandalari Potio...",
+	constant = "KILL_DRAKKARI_GOD_HULK_PATROLLING_ON_FOOT_PATH_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Kill Drakkari God-Hulk patrolling on foot path near coord, then drink a Zandalari Potion nearby.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "击杀在坐标附近小路上巡逻的达卡莱神躯巨像，然后在附近喝下赞达拉药水。",
+		-- TODO: tw = "",
+	},
+});
+local YOU_ARE_GIVEN_ONE_KEY_FOR_TURNING_IN_DESCRIPTION = createLocalizationString({
+	readable = "You are given one key for turning in the quest itself and then can find these contained...",
+	constant = "YOU_ARE_GIVEN_ONE_KEY_FOR_TURNING_IN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "You are given one key for turning in the quest itself and then can find these contained within the chests scattered about within the citadel.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "交任务本身会奖励你一把钥匙，之后你可以在堡垒内各处散落的箱子中找到这些物品。",
+		-- TODO: tw = "",
+	},
+});
+local TALKING_TO_TENWU_OF_THE_RED_SMOKE_WILL_DESCRIPTION = createLocalizationString({
+	readable = "Talking to Tenwu of the Red Smoke will end your timed run with the bonus of an extra Bu...",
+	constant = "TALKING_TO_TENWU_OF_THE_RED_SMOKE_WILL_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Talking to Tenwu of the Red Smoke will end your timed run with the bonus of an extra Burial Trove Key.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "与赤烟腾武交谈将结束你的限时挑战，并额外奖励一把陪葬宝库钥匙。",
+		-- TODO: tw = "",
+	},
+});
+local YOU_WILL_NEED_STONES_TO_SUMMON_SPECIAL_RARES_DESCRIPTION = createLocalizationString({
+	readable = "You will need 3 stones to summon special rares at their specific spawn points.",
+	constant = "YOU_WILL_NEED_STONES_TO_SUMMON_SPECIAL_RARES_DESCRIPTION",
+	export = true,
+	text = {
+		en = "You will need 3 stones to summon special rares at their specific spawn points.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "你需要3块石头才能在它们特定的刷新点召唤特殊稀有怪。",
+		-- TODO: tw = "",
+	},
+});
+local WHETHER_THIS_WILL_BE_LOOTABLE_FROM_RARES_DESCRIPTION = createLocalizationString({
+	readable = "Whether this will be lootable from Rares.",
+	constant = "WHETHER_THIS_WILL_BE_LOOTABLE_FROM_RARES_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Whether this will be lootable from Rares.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "是否能从稀有怪身上拾取。",
+		-- TODO: tw = "",
+	},
+});
+local LOCATED_UNDERNEATH_THE_BUILDING_DESCRIPTION = createLocalizationString({
+	readable = "Located underneath the building.",
+	constant = "LOCATED_UNDERNEATH_THE_BUILDING_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Located underneath the building.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "位于建筑物下方。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(PANDARIA, {
 	applyclassicphase(MOP_PHASE_RISE_OF_THE_THUNDER_KING, m(ISLE_OF_THUNDER, {
 		lore = "The Isle of Thunder is an island found northwest of Kun-Lai Summit and Townlong Steppes. Members of the newly-formed Kirin Tor Offensive and the Sunreaver Onslaught are facing off to lay claim to the isle before the other faction does. Members of the Shado-Pan Assault are united in their singular drive to take down Lei Shen at his seat of power, the Throne of Thunder, once and for all.",
@@ -75,7 +185,7 @@ maproot(PANDARIA, {
 				achpart(8109, 8110),	-- The Mogu Below-gu
 				ach(8110),	-- These Mogu Have Gotta Go-gu (automated)
 				ach(8111, {	-- This Isn't Even My Final Form
-					description = "Kill Drakkari God-Hulk patrolling on foot path near coord, then drink a Zandalari Potion nearby.",
+					description = KILL_DRAKKARI_GOD_HULK_PATROLLING_ON_FOOT_PATH_DESCRIPTION,
 					coord = { 36.6, 70.2, ISLE_OF_THUNDER },
 					providers = {
 						{ "n", 69200 },	-- Drakkari God-Hulk
@@ -930,13 +1040,13 @@ maproot(PANDARIA, {
 							coord = { 53.6, 19.2, 518 },	-- Thunder King's Citadel
 							groups = {
 								i(95497, {	-- Burial Trove Key
-									description = "You are given one key for turning in the quest itself and then can find these contained within the chests scattered about within the citadel.",
+									description = YOU_ARE_GIVEN_ONE_KEY_FOR_TURNING_IN_DESCRIPTION,
 								}),
 								i(95491),	-- Tattered Historical Parchments
 							},
 						}),
 						n(70321, {	-- Tenwu of the Red Smoke
-							description = "Talking to Tenwu of the Red Smoke will end your timed run with the bonus of an extra Burial Trove Key.",
+							description = TALKING_TO_TENWU_OF_THE_RED_SMOKE_WILL_DESCRIPTION,
 							coord = { 52.6, 10.2, 518 },	-- Thunder King's Citadel
 						}),
 						n(TREASURES, {
@@ -1055,14 +1165,14 @@ maproot(PANDARIA, {
 					i(94130),	-- Incantation of Haqin
 					i(95350),	-- Incantation of Vu
 					i(94221, {	-- Shan'ze Ritual Stone
-						description = "You will need 3 stones to summon special rares at their specific spawn points.",
+						description = YOU_WILL_NEED_STONES_TO_SUMMON_SPECIAL_RARES_DESCRIPTION,
 					}),
 					i(97268, {	-- Tome of Valor
 						timeline = { REMOVED_5_3_0 },
 					}),
 					-- TODO: maybe make it more clear this is a 'looted' trigger via built-in handling?
 					header(HEADERS.Item, 94221, {	-- Shan'ze Ritual Stone [looted]
-						description = "Whether this will be lootable from Rares.",
+						description = WHETHER_THIS_WILL_BE_LOOTABLE_FROM_RARES_DESCRIPTION,
 						questID = 32610,
 						isDaily = true,
 					}),
@@ -1191,11 +1301,11 @@ maproot(PANDARIA, {
 					groups = {
 						i(95566),	-- Ra'sha's Sacrificial Dagger
 						i(94158, {	-- Big Bag of Zandalari Supplies
-							description = "Can contain all sorts of crafting reagents, gems, and BOE epics normally found on rares in Pandaria.",
+							description = [[~L.CAN_CONTAIN_ALL_SORTS_OF_CRAFTING_REAGENTS_GEMS_DESCRIPTION]],
 							sym = {{"select","itemID",87218},{"groupfill"}},	-- Big Bag of Arms
 						}),
 						i(94159, {	-- Small Bag of Zandalari Supplies
-							description = "Can contain all sorts of herbs, ore, and cloth.",
+							description = [[~L.CAN_CONTAIN_ALL_SORTS_OF_HERBS_ORE_AND_DESCRIPTION]],
 						}),
 					},
 				}),
@@ -1265,7 +1375,7 @@ maproot(PANDARIA, {
 					},
 				}),
 				n(69471, {	-- Spirit of Warlord Teng
-					description = "Located underneath the building.",
+					description = LOCATED_UNDERNEATH_THE_BUILDING_DESCRIPTION,
 					coord = { 35.6, 63.8, ISLE_OF_THUNDER },
 					crs = { 70201 },	-- Spiritual Ritual Stone
 					groups = {

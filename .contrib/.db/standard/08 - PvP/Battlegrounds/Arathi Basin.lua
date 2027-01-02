@@ -2,6 +2,26 @@
 --      P L A Y E R   V S   P L A Y E R      --
 -----------------------------------------------
 
+-- Descriptions used by this file.
+local AVAILABLE_DURING_BRAWL_COMP_STOMP_DESCRIPTION = createLocalizationString({
+	readable = "Available during Brawl: Comp Stomp",
+	constant = "AVAILABLE_DURING_BRAWL_COMP_STOMP_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Available during Brawl: Comp Stomp",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "可在“PvP乱斗：人机对决”期间获得。",
+		-- TODO: tw = "",
+	},
+});
+
 ExportDB.OnTooltipDB.ForArathiBasin = [[~function(t, tooltipInfo)
 	local reputation = t.reputation;
 	if reputation >= 0 and reputation < 42000 then
@@ -991,7 +1011,7 @@ battleground(ARATHI_BASIN, {
 				timeline = { REMOVED_3_3_3 },
 			}),
 			i(185048, {	-- Shoveltusk Soul
-				description = "Available during Brawl: Comp Stomp",
+				description = AVAILABLE_DURING_BRAWL_COMP_STOMP_DESCRIPTION,
 				timeline = { ADDED_9_0_5 },
 				customCollect = "SL_COV_NFA",	-- Night Fae
 			}),

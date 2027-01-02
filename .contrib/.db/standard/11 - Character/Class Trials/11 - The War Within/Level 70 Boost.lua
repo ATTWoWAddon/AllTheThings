@@ -9,7 +9,7 @@ root(ROOTS.Character, n(CLASS_TRIAL, {
 			-- Note: [As of October 13th, 2020 Level 110 trials became Level 48 trials]
 			-- Note: [As of November 11th, 2021 48 Trials became 50 Trials with a mix of ids from 48 Trials and 50 (SL Char Boost)]
 			-- Note: BETA 10.0.2 50 Trials became 60 Trials
-			description = "These are gained by using a Level 70 Boost of that particular class.  Each class has one default spec.  Shamans and Druids have two specs available and both are needed to 100% each category.",
+			description = [[~L.THESE_ARE_GAINED_BY_USING_A_LEVEL_BOOST_8F93E_DESCRIPTION]],
 			lvl = 70,
 			groups = {
 				i(185940),	-- Pristine Survival Kit

@@ -2,6 +2,26 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local AKA_RED_SHIRT_GUY_YOU_MUST_BE_A_DESCRIPTION = createLocalizationString({
+	readable = "AKA Red Shirt Guy You must be a member of the Horde in order to attack this NPC.",
+	constant = "AKA_RED_SHIRT_GUY_YOU_MUST_BE_A_DESCRIPTION",
+	export = true,
+	text = {
+		en = "AKA Red Shirt Guy\n\nYou must be a member of the Horde in order to attack this NPC.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "又名“红衬衫”\n\n你必须属于部落才能攻击此非玩家角色。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(EASTERN_KINGDOMS, IRONFORGE, {
 	lore =
 		-- #if AFTER CATA
@@ -149,15 +169,14 @@ maproot(EASTERN_KINGDOMS, IRONFORGE, {
 					races = ALLIANCE_ONLY,
 				}),
 				i(34484, {	-- Old Ironjaw
-					description =
 						-- #if BEFORE WRATH
-						"Keep this in your bank until Achievements are added, otherwise you'll need to obtain it again. Fair warning!",
+						description = [[~L.KEEP_THIS_IN_YOUR_BANK_UNTIL_ACHIEVEMENTS_ARE_DESCRIPTION]],
 						-- #elseif BEFORE LEGION
-						"Keep this in your bank until Transmog is added, otherwise you'll need to obtain it again. Fair warning!",
+						description = [[~L.KEEP_THIS_IN_YOUR_BANK_UNTIL_TRANSMOG_IS_DESCRIPTION]],
 						-- #elseif AFTER TWW
-						"Keep this in your bank until the appearance can be learned again, otherwise you'll need to obtain it again. Fair warning!",
+						description = [[~L.KEEP_THIS_IN_YOUR_BANK_UNTIL_THE_APPEARANCE_DESCRIPTION]],
 						-- #else
-						nil,
+						description = nil,
 						-- #endif
 					timeline = { ADDED_2_3_0 },
 					-- #if AFTER TWW
@@ -540,7 +559,7 @@ maproot(EASTERN_KINGDOMS, IRONFORGE, {
 							objective(5, {	-- 0/1 Standard Issue Flare Gun
 								questID = 3449,	-- Arcane Runes
 								provider = { "i", 10444 },	-- Standard Issue Flare Gun
-								description = "DO NOT LEAVE IRONFORGE WITHOUT THIS.\n - Crieve",
+								description = [[~L.DO_NOT_LEAVE_IRONFORGE_WITHOUT_THIS_CRIEVE_DESCRIPTION]],
 								coord = { 77.0, 91.0, AZSHARA },
 							}),
 						},
@@ -708,7 +727,7 @@ maproot(EASTERN_KINGDOMS, IRONFORGE, {
 						cost = {{ "i", 6214, 4 }},	-- 4x Heavy Copper Maul
 					}),
 					i(6735, {	-- Plans: Ironforge Breastplate (RECIPE!)
-						description = "This item can be sold on the Neutral Auction House to Horde Blacksmiths for a... nominal fee.\n\nOnly naturally accessible to Alliance Blacksmiths.",
+						description = [[~L.THIS_ITEM_CAN_BE_SOLD_ON_THE_NEUTRAL_DESCRIPTION]],
 					}),
 				},
 			}),
@@ -789,7 +808,7 @@ maproot(EASTERN_KINGDOMS, IRONFORGE, {
 				-- #endif
 			}),
 			q(6609, {	-- I Got Nothin' Left!
-				description = "Requires 225 Fishing to start this quest.",
+				description = [[~L.REQUIRES_FISHING_TO_START_THIS_QUEST_DESCRIPTION]],
 				qg = 5161,	-- Grimnur Stonebrand <Fishing Trainer>
 				coord = { 48.2, 6.6, IRONFORGE },
 				timeline = { REMOVED_4_0_3 },
@@ -1227,7 +1246,7 @@ maproot(EASTERN_KINGDOMS, IRONFORGE, {
 					-- #if AFTER TBC
 					i(33792, {	-- Plans: Heavy Copper Longsword (RECIPE!)
 						-- #if BEFORE MOP
-						description = "This item can be sold on the Neutral Auction House to Horde Blacksmiths for a... nominal fee.\n\nOnly naturally accessible to Alliance Blacksmiths.",
+						description = [[~L.THIS_ITEM_CAN_BE_SOLD_ON_THE_NEUTRAL_DESCRIPTION]],
 						-- #endif
 						timeline = { ADDED_2_3_0 },
 					}),
@@ -1514,7 +1533,7 @@ maproot(EASTERN_KINGDOMS, IRONFORGE, {
 		n(RARES, {
 			n(51596, {	-- Wildhammer Fact Checker
 				coord = { 38.6, 54.8, IRONFORGE },
-				description = "AKA Red Shirt Guy\n\nYou must be a member of the Horde in order to attack this NPC.",
+				description = AKA_RED_SHIRT_GUY_YOU_MUST_BE_A_DESCRIPTION,
 				timeline = { ADDED_4_0_3 },
 				races = HORDE_ONLY,
 				groups = {
@@ -1526,7 +1545,7 @@ maproot(EASTERN_KINGDOMS, IRONFORGE, {
 		n(VENDORS, {
 			n(7978, {	-- Bimble Longberry <Fruit Vendor>
 				coord = { 32.4, 21.2, IRONFORGE },
-				description = "Walks around The Mystic Ward.",
+				description = [[~L.WALKS_AROUND_THE_MYSTIC_WARD_DESCRIPTION]],
 				races = ALLIANCE_ONLY,
 				sym = {
 					SymSelector.select("VENDOR_FOOD_FRUIT"),	-- Fruit
@@ -2150,7 +2169,7 @@ maproot(EASTERN_KINGDOMS, IRONFORGE, {
 			}),
 			n(5109, {	-- Myra Tyrngaarde <Bread Vendor>
 				coord = { 29.8, 67.5, IRONFORGE },
-				description = "Walks around The Commons.",
+				description = [[~L.WALKS_AROUND_THE_COMMONS_DESCRIPTION]],
 				races = ALLIANCE_ONLY,
 				groups = {
 					i(4541),	-- Freshly Baked Bread
@@ -2246,7 +2265,7 @@ maproot(EASTERN_KINGDOMS, IRONFORGE, {
 			}),
 			n(5124, {	-- Sognar Cliffbeard <Meat Vendor>
 				coord = { 62.1, 72.0, IRONFORGE },
-				description = "Walks around The Military Ward.",
+				description = [[~L.WALKS_AROUND_THE_MILITARY_WARD_DESCRIPTION]],
 				races = ALLIANCE_ONLY,
 				sym = {
 					SymSelector.select("VENDOR_FOOD_MEAT"),	-- Meat
@@ -2267,7 +2286,7 @@ maproot(EASTERN_KINGDOMS, IRONFORGE, {
 			}),
 			n(9099, {	-- Sraaz <Pie Vendor>
 				coord = { 46.6, 47.2, IRONFORGE },
-				description = "Walks around The Great Forge.",
+				description = [[~L.WALKS_AROUND_THE_GREAT_FORGE_DESCRIPTION]],
 				races = ALLIANCE_ONLY,
 				groups = {
 					i(8950),	-- Homemade Cherry Pie
@@ -2340,11 +2359,10 @@ maproot(EASTERN_KINGDOMS, IRONFORGE, {
 			n(8117, {	-- Wizbang Booms
 				coord = { 31.8, 63.4, IRONFORGE },
 				races = ALLIANCE_ONLY,
-				description =
 					-- #if BEFORE 10.1
-					"This NPC is only available on July 4th (US) or September 30th (EU).",
+					description = [[~L.THIS_NPC_IS_ONLY_AVAILABLE_ON_JULY_4TH_136FA_DESCRIPTION]],
 					-- #else
-					"This NPC is only available on July 4th.",
+					description = [[~L.THIS_NPC_IS_ONLY_AVAILABLE_ON_JULY_4TH_DESCRIPTION]],
 					-- #endif
 				sym = {{"select","itemID",
 					8626,	-- Blue Sparkler

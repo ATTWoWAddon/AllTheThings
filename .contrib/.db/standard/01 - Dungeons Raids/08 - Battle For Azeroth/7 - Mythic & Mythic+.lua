@@ -2,6 +2,62 @@
 --   D U N G E O N S  &  R A I D S  M O D U L E    --
 -----------------------------------------------------
 
+-- Descriptions used by this file.
+local REQUIRES_COMPLETING_A_MYTHIC_AND_LOOTING_THE_CHEST_DESCRIPTION = createLocalizationString({
+	readable = "Requires completing a +4 Mythic and looting the chest at the end of the dungeon.",
+	constant = "REQUIRES_COMPLETING_A_MYTHIC_AND_LOOTING_THE_CHEST_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Requires completing a +4 Mythic and looting the chest at the end of the dungeon.\n",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "需要完成一次 +4 史诗钥石地下城，并拾取地下城尽头的宝箱。\n",
+		-- TODO: tw = "",
+	},
+});
+local REQUIRES_COMPLETING_A_MYTHIC_AND_LOOTING_THE_CHEST_C561A_DESCRIPTION = createLocalizationString({
+	readable = "Requires completing a +7 Mythic and looting the chest at the end of the dungeon.",
+	constant = "REQUIRES_COMPLETING_A_MYTHIC_AND_LOOTING_THE_CHEST_C561A_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Requires completing a +7 Mythic and looting the chest at the end of the dungeon.\n",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "需要完成一次 +7 史诗钥石地下城，并拾取地下城尽头的宝箱。\n",
+		-- TODO: tw = "",
+	},
+});
+local THE_AMOUNT_OF_FOCUSED_LIFE_ANIMA_YOU_RECEIVE_DESCRIPTION = createLocalizationString({
+	readable = "The amount of Focused Life Anima you receive from your weekly chest varies depending on...",
+	constant = "THE_AMOUNT_OF_FOCUSED_LIFE_ANIMA_YOU_RECEIVE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "The amount of |cff9832dfFocused Life Anima|r you receive from your weekly chest varies depending on the highest Mythic+ you completed during the previous week.\n\n+2 to +3 - 1\n+4 to +6 - 2\n+7 to +9 - 3\n+10 to +14 - 5\n+15 or higher - 8\n\nIf you have already earned a Rank 3 Mythic+ essence, you will receive more Anima in your weekly chest.\n",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "你从每周宝箱中获得的|cff9832df聚焦生命心能|r数量取决于你上周完成的最高史诗钥石地下城。\n\n+2 至 +3 - 1\n+4 至 +6 - 2\n+7 至 +9 - 3\n+10 至 +14 - 5\n+15 或更高 - 8\n\n如果你已经获得了 3 级史诗钥石精华，你将从每周宝箱中获得更多心能。\n",
+		-- TODO: tw = "",
+	},
+});
+
 root(ROOTS.Instances, expansion(EXPANSION.BFA, {
 	d(DIFFICULTY.DUNGEON.MYTHIC, {
 		n(AZERITE_ESSENCES, {
@@ -50,33 +106,33 @@ root(ROOTS.Instances, expansion(EXPANSION.BFA, {
 			groups = {
 				i(169491),	-- Focused Life Anima
 				i(168399, {	-- Fetish of the Dark Caverns (Rank 1)
-					description = "Requires completing a +4 Mythic and looting the chest at the end of the dungeon.\n",
+					description = REQUIRES_COMPLETING_A_MYTHIC_AND_LOOTING_THE_CHEST_DESCRIPTION,
 				}),
 				i(168558, {	-- Fetish of the Deep Dungeons (Rank 2)
-					description = "Requires completing a +7 Mythic and looting the chest at the end of the dungeon.\n",
+					description = REQUIRES_COMPLETING_A_MYTHIC_AND_LOOTING_THE_CHEST_C561A_DESCRIPTION,
 				}),
 				i(168559, {	-- Fetish of the Hidden Labyrinths (Rank 3)
-					description = "The amount of |cff9832dfFocused Life Anima|r you receive from your weekly chest varies depending on the highest Mythic+ you completed during the previous week.\n\n+2 to +3 - 1\n+4 to +6 - 2\n+7 to +9 - 3\n+10 to +14 - 5\n+15 or higher - 8\n\nIf you have already earned a Rank 3 Mythic+ essence, you will receive more Anima in your weekly chest.\n",
+					description = THE_AMOUNT_OF_FOCUSED_LIFE_ANIMA_YOU_RECEIVE_DESCRIPTION,
 					cost = { { "i", 169491, 15 } },	-- 15x Focused Life Anima
 				}),
 				i(168620, {	-- Converging Lens of the Focusing Iris (Rank 1)
-					description = "Requires completing a +4 Mythic and looting the chest at the end of the dungeon.\n",
+					description = REQUIRES_COMPLETING_A_MYTHIC_AND_LOOTING_THE_CHEST_DESCRIPTION,
 				}),
 				i(168621, {	-- Magnifying Lens of the Focusing Iris (Rank 2)
-					description = "Requires completing a +7 Mythic and looting the chest at the end of the dungeon.\n",
+					description = REQUIRES_COMPLETING_A_MYTHIC_AND_LOOTING_THE_CHEST_C561A_DESCRIPTION,
 				}),
 				i(168622, {	-- Stabilizing Lens of the Focusing Iris (Rank 3)
-					description = "The amount of |cff9832dfFocused Life Anima|r you receive from your weekly chest varies depending on the highest Mythic+ you completed during the previous week.\n\n+2 to +3 - 1\n+4 to +6 - 2\n+7 to +9 - 3\n+10 to +14 - 5\n+15 or higher - 8\n\nIf you have already earned a Rank 3 Mythic+ essence, you will receive more Anima in your weekly chest.\n",
+					description = THE_AMOUNT_OF_FOCUSED_LIFE_ANIMA_YOU_RECEIVE_DESCRIPTION,
 					cost = { { "i", 169491, 15 } },	-- 15x Focused Life Anima
 				}),
 				i(168924, {	-- Bursting Seed of Life (Rank 1)
-					description = "Requires completing a +4 Mythic and looting the chest at the end of the dungeon.\n",
+					description = REQUIRES_COMPLETING_A_MYTHIC_AND_LOOTING_THE_CHEST_DESCRIPTION,
 				}),
 				i(168925, {	-- Replicating Seed of Abundance (Rank 2)
-					description = "Requires completing a +7 Mythic and looting the chest at the end of the dungeon.\n",
+					description = REQUIRES_COMPLETING_A_MYTHIC_AND_LOOTING_THE_CHEST_C561A_DESCRIPTION,
 				}),
 				i(168926, {	-- Lingering Seed of Renewal (Rank 3)
-					description = "The amount of |cff9832dfFocused Life Anima|r you receive from your weekly chest varies depending on the highest Mythic+ you completed during the previous week.\n\n+2 to +3 - 1\n+4 to +6 - 2\n+7 to +9 - 3\n+10 to +14 - 5\n+15 or higher - 8\n\nIf you have already earned a Rank 3 Mythic+ essence, you will receive more Anima in your weekly chest.\n",
+					description = THE_AMOUNT_OF_FOCUSED_LIFE_ANIMA_YOU_RECEIVE_DESCRIPTION,
 					cost = { { "i", 169491, 15 } },	-- 15x Focused Life Anima
 				}),
 			},

@@ -2,6 +2,170 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local THE_BEST_PLACE_TO_CATCH_THESE_SEEMS_TO_DESCRIPTION = createLocalizationString({
+	readable = "The best place to catch these seems to be south of Windshear Hold, but it can definitel...",
+	constant = "THE_BEST_PLACE_TO_CATCH_THESE_SEEMS_TO_DESCRIPTION",
+	export = true,
+	text = {
+		en = "The best place to catch these seems to be south of Windshear Hold, but it can definitely be found in other listed places.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "捕获这些生物的最佳地点似乎是风剪要塞以南，但在列出的其他地方也肯定能找到。",
+		-- TODO: tw = "",
+	},
+});
+local CAN_BE_FOUND_SOUTH_OF_WINDSHEAR_HOLD_IN_DESCRIPTION = createLocalizationString({
+	readable = "Can be found south of Windshear Hold in Webwinder Hollow with larger spiders.",
+	constant = "CAN_BE_FOUND_SOUTH_OF_WINDSHEAR_HOLD_IN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Can be found south of Windshear Hold in Webwinder Hollow with larger spiders.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "可在风剪要塞以南的织网者洼地找到，与较大的蜘蛛在一起。",
+		-- TODO: tw = "",
+	},
+});
+local IF_YOU_ABANDON_THIS_QUEST_YOU_CAN_PICK_850B5_DESCRIPTION = createLocalizationString({
+	readable = "If you abandon this quest, you can pick it up again from Hierophant Malyk at Farwatcher...",
+	constant = "IF_YOU_ABANDON_THIS_QUEST_YOU_CAN_PICK_850B5_DESCRIPTION",
+	export = true,
+	text = {
+		en = "If you abandon this quest, you can pick it up again from Hierophant Malyk at Farwatcher's Glen.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "如果放弃此任务，你可以在远望者峡谷的祭司长玛利克处再次接取。",
+		-- TODO: tw = "",
+	},
+});
+local HOUNDMASTER_JONATHAN_WALKS_HIS_RESTLESS_HUNGRY_PUPS_AROUND_DESCRIPTION = createLocalizationString({
+	readable = "Houndmaster Jonathan walks his restless, hungry pups, around the tree.",
+	constant = "HOUNDMASTER_JONATHAN_WALKS_HIS_RESTLESS_HUNGRY_PUPS_AROUND_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Houndmaster Jonathan walks his restless, hungry pups, around the tree.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "驯犬师乔纳森绕树遛着他那些躁动不安、饥肠辘辘的幼犬。",
+		-- TODO: tw = "",
+	},
+});
+local IF_YOU_ABANDON_THIS_QUEST_YOU_CAN_PICK_AC284_DESCRIPTION = createLocalizationString({
+	readable = "If you abandon this quest, you can pick it up again from Lieutenant Paulson at the barr...",
+	constant = "IF_YOU_ABANDON_THIS_QUEST_YOU_CAN_PICK_AC284_DESCRIPTION",
+	export = true,
+	text = {
+		en = "If you abandon this quest, you can pick it up again from Lieutenant Paulson at the barricade near the entrance of The Deep Reaches.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "如果放弃此任务，你可以在深岩裂谷入口附近的路障旁从保尔森中尉处再次接取。",
+		-- TODO: tw = "",
+	},
+});
+local WARNING_IF_YOU_COMPLETE_TO_BE_HORDE_THIS_DESCRIPTION = createLocalizationString({
+	readable = "Warning: If you complete To Be Horde..., this quest cannot be completed.",
+	constant = "WARNING_IF_YOU_COMPLETE_TO_BE_HORDE_THIS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Warning: If you complete |cFFFFD700To Be Horde...|r, this quest cannot be completed.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "警告：如果完成|cFFFFD700成为部落……|r，此任务将无法完成。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_QUEST_CANNOT_BE_COMPLETED_AFTER_LEVEL_AFTER_DESCRIPTION = createLocalizationString({
+	readable = "This quest cannot be completed after level 30, after reaching Exalted with Orgrimmar, o...",
+	constant = "THIS_QUEST_CANNOT_BE_COMPLETED_AFTER_LEVEL_AFTER_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This quest cannot be completed after level 30, after reaching Exalted with Orgrimmar, or after finishing the Stonetalon Mountains questline.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "达到30级后、在奥格瑞玛的声望达到崇拜后，或完成石爪山脉任务线后，此任务将无法完成。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_QUEST_CANNOT_BE_COMPLETED_AFTER_LEVEL_AFTER_E96CA_DESCRIPTION = createLocalizationString({
+	readable = "This quest cannot be completed after level 30, after reaching Exalted with Darnassus, o...",
+	constant = "THIS_QUEST_CANNOT_BE_COMPLETED_AFTER_LEVEL_AFTER_E96CA_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This quest cannot be completed after level 30, after reaching Exalted with Darnassus, or after finishing the Stonetalon Mountains questline.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "达到30级后、与达纳苏斯声望达到崇拜后，或完成石爪山脉任务线后，此任务将无法完成。",
+		-- TODO: tw = "",
+	},
+});
+local CAN_SPAWN_AFTER_KILLING_ANY_PRIDEWING_BEASTS_WARNING_DESCRIPTION = createLocalizationString({
+	readable = "Can spawn after killing any Pridewing Beasts. Warning: This creaure scales with charact...",
+	constant = "CAN_SPAWN_AFTER_KILLING_ANY_PRIDEWING_BEASTS_WARNING_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Can spawn after killing any Pridewing Beasts.\n|cffe50d12Warning|r: This creaure scales with character level up to level cap!",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "击杀任意巨翼兽后可能刷新。\n|cffe50d12警告|r：此生物会随角色等级提升，直至等级上限！",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(KALIMDOR, STONETALON_MOUNTAINS, {
 	lore =
 		-- #if AFTER CATA
@@ -60,10 +224,10 @@ maproot(KALIMDOR, STONETALON_MOUNTAINS, {
 			groups = {
 				pet(488),	-- Coral Snake (PET!)
 				pet(412, {	-- Spider (PET!)
-					description = "The best place to catch these seems to be south of Windshear Hold, but it can definitely be found in other listed places.",
+					description = THE_BEST_PLACE_TO_CATCH_THESE_SEEMS_TO_DESCRIPTION,
 				}),
 				pet(506, {	-- Venomspitter Hatchling (PET!)
-					description = "Can be found south of Windshear Hold in Webwinder Hollow with larger spiders.",
+					description = CAN_BE_FOUND_SOUTH_OF_WINDSHEAR_HOLD_IN_DESCRIPTION,
 				}),
 			},
 		}),
@@ -631,7 +795,7 @@ maproot(KALIMDOR, STONETALON_MOUNTAINS, {
 				races = ALLIANCE_ONLY,
 			}),
 			q(25931, {	-- Brood of Seldarria
-				description = "If you abandon this quest, you can pick it up again from Hierophant Malyk at Farwatcher's Glen.",
+				description = IF_YOU_ABANDON_THIS_QUEST_YOU_CAN_PICK_850B5_DESCRIPTION,
 				sourceQuest = 25930,	-- Ascending the Vale
 				qg = 41487,	-- Hierophant Malyk
 				coord = { 33.1, 59.6, STONETALON_MOUNTAINS },
@@ -1189,7 +1353,7 @@ maproot(KALIMDOR, STONETALON_MOUNTAINS, {
 				-- #endif
 			})),
 			q(25935, {	-- Hungry Pups
-				description = "Houndmaster Jonathan walks his restless, hungry pups, around the tree.",
+				description = HOUNDMASTER_JONATHAN_WALKS_HIS_RESTLESS_HUNGRY_PUPS_AROUND_DESCRIPTION,
 				sourceQuest = 25925,	-- Thal'darah's Vengeance
 				qg = 41638,	-- Houndmaster Jonathan (mobileNPC)
 				coords = {
@@ -1276,7 +1440,7 @@ maproot(KALIMDOR, STONETALON_MOUNTAINS, {
 				},
 			}),
 			q(25808, {	-- Is This Thing On?
-				description = "If you abandon this quest, you can pick it up again from Lieutenant Paulson at the barricade near the entrance of The Deep Reaches.",
+				description = IF_YOU_ABANDON_THIS_QUEST_YOU_CAN_PICK_AC284_DESCRIPTION,
 				sourceQuest = 25806,	-- They Put the Assass in... Never Mind
 				qg = 41277,	-- Lieutenant Paulson
 				coord = { 72.1, 76.0, STONETALON_MOUNTAINS },
@@ -1527,7 +1691,7 @@ maproot(KALIMDOR, STONETALON_MOUNTAINS, {
 				races = ALLIANCE_ONLY,
 			}),
 			q(26028, {	-- Mr. D's Wild Ride
-				description = "Warning: If you complete |cFFFFD700To Be Horde...|r, this quest cannot be completed.",
+				description = WARNING_IF_YOU_COMPLETE_TO_BE_HORDE_THIS_DESCRIPTION,
 				sourceQuest = 26026,	-- Dream of a Better Tomorrow
 				qg = 40907,	-- Clarissa
 				coord = { 66.1, 64.2, STONETALON_MOUNTAINS },
@@ -1892,7 +2056,7 @@ maproot(KALIMDOR, STONETALON_MOUNTAINS, {
 			}),
 			q(26009, {	-- Seek and Destroy
 				-- #if BEFORE 9.0.1
-				description = "This quest cannot be completed after level 30, after reaching Exalted with Orgrimmar, or after finishing the Stonetalon Mountains questline.",
+				description = THIS_QUEST_CANNOT_BE_COMPLETED_AFTER_LEVEL_AFTER_DESCRIPTION,
 				-- #endif
 				sourceQuest = 26004,	-- Krom'gar Fortress
 				altQuests = { 26115 },	-- To Be Horde...
@@ -2268,7 +2432,7 @@ maproot(KALIMDOR, STONETALON_MOUNTAINS, {
 			}),
 			q(25671, {	-- Thinning the Horde
 				-- #if BEFORE 9.0.1
-				description = "This quest cannot be completed after level 30, after reaching Exalted with Darnassus, or after finishing the Stonetalon Mountains questline.",
+				description = THIS_QUEST_CANNOT_BE_COMPLETED_AFTER_LEVEL_AFTER_E96CA_DESCRIPTION,
 				-- #endif
 				sourceQuest = 25652,	-- Commandeer That Balloon!
 				qg = 40896,	-- Lord Fallowmere
@@ -2488,11 +2652,10 @@ maproot(KALIMDOR, STONETALON_MOUNTAINS, {
 				},
 			}),
 			n(4015, {	-- Pridewing Patriarch
-				description =
 					-- #if AFTER 7.2.0
-					"Can spawn after killing any Pridewing Beasts.\n|cffe50d12Warning|r: This creaure scales with character level up to level cap!",
+					description = CAN_SPAWN_AFTER_KILLING_ANY_PRIDEWING_BEASTS_WARNING_DESCRIPTION,
 					-- #else
-					"Can spawn after killing any Pridewing Beasts.",
+					description = [[~L.CAN_SPAWN_AFTER_KILLING_ANY_PRIDEWING_BEASTS_DESCRIPTION]],
 					-- #endif
 				coords = {
 					-- #if AFTER 7.2.0

@@ -2,6 +2,170 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local FLYING_AROUND_IN_AREA_ASSIGNED_COORDS_EASIEST_SPOT_DESCRIPTION = createLocalizationString({
+	readable = "Flying around in area, assigned coords easiest spot to pull it.",
+	constant = "FLYING_AROUND_IN_AREA_ASSIGNED_COORDS_EASIEST_SPOT_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Flying around in area, assigned coords easiest spot to pull it.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "会在区域内盘旋飞行，标注的坐标是最容易引到它的地点。",
+		-- TODO: tw = "",
+	},
+});
+local CAN_SPAWN_ALMOST_ANYWHERE_ON_THE_ISLAND_DESCRIPTION = createLocalizationString({
+	readable = "Can spawn almost anywhere on the island.",
+	constant = "CAN_SPAWN_ALMOST_ANYWHERE_ON_THE_ISLAND_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Can spawn almost anywhere on the island.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "几乎可以在岛上任何地方刷新。",
+		-- TODO: tw = "",
+	},
+});
+local THE_TOY_CAN_DROP_ON_EVERY_KILL_AND_DESCRIPTION = createLocalizationString({
+	readable = "The toy can drop on every kill and is unaffected by daily lockout.",
+	constant = "THE_TOY_CAN_DROP_ON_EVERY_KILL_AND_DESCRIPTION",
+	export = true,
+	text = {
+		en = "The toy can drop on every kill and is unaffected by daily lockout.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "每次击杀都有几率掉落该玩具，不受每日锁定限制。",
+		-- TODO: tw = "",
+	},
+});
+local CAN_BE_FOUND_DURING_THE_STORM_IN_A_DESCRIPTION = createLocalizationString({
+	readable = "Can be found during the storm in a house on the 2nd floor, on a bed.",
+	constant = "CAN_BE_FOUND_DURING_THE_STORM_IN_A_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Can be found during the storm in a house on the 2nd floor, on a bed.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "可在风暴期间于一座房屋 2 楼的床上找到。",
+		-- TODO: tw = "",
+	},
+});
+local IN_THE_BACK_OF_THE_LEFT_ROOM_OF_DESCRIPTION = createLocalizationString({
+	readable = "In the back of the left room of the Forgotten Vault during a storm.",
+	constant = "IN_THE_BACK_OF_THE_LEFT_ROOM_OF_DESCRIPTION",
+	export = true,
+	text = {
+		en = "In the back of the left room of the Forgotten Vault during a storm.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "风暴期间位于遗忘宝库左侧房间的深处。",
+		-- TODO: tw = "",
+	},
+});
+local WESTERN_COORDINATES_FRAGMENT_IS_GATHERED_FROM_A_DIRTPILE_DESCRIPTION = createLocalizationString({
+	readable = "Western coordinates fragment is gathered from a dirtpile, next to a Kul Tiran Ghost. So...",
+	constant = "WESTERN_COORDINATES_FRAGMENT_IS_GATHERED_FROM_A_DIRTPILE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Western coordinates fragment is gathered from a dirtpile, next to a Kul Tiran Ghost.\nSouthern coordinates Fragment in front of a ghost inside a cave.\nNorthern coordinates Fragment is found in the hands of a ghost in another cave.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "西部坐标碎片可在土堆处采集，就在一名库尔提拉斯幽灵旁边。\n南部坐标碎片在一处洞穴内，位于一只幽灵前方。\n北部坐标碎片在另一处洞穴中，位于一只幽灵手中。",
+		-- TODO: tw = "",
+	},
+});
+local FOUND_IN_CHESTS_AND_TREASURES_DURING_A_STORM_DESCRIPTION = createLocalizationString({
+	readable = "Found in chests and treasures during a storm.",
+	constant = "FOUND_IN_CHESTS_AND_TREASURES_DURING_A_STORM_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Found in chests and treasures during a storm.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "风暴期间可在箱子和宝箱中找到。",
+		-- TODO: tw = "",
+	},
+});
+local YOU_MUST_HAVE_THE_PRISMATIC_SNAPDRAGON_MOUNT_BEFORE_B36B0_DESCRIPTION = createLocalizationString({
+	readable = "You must have the Prismatic Snapdragon Mount before this can drop. Can be looted from c...",
+	constant = "YOU_MUST_HAVE_THE_PRISMATIC_SNAPDRAGON_MOUNT_BEFORE_B36B0_DESCRIPTION",
+	export = true,
+	text = {
+		en = "You must have the Prismatic Snapdragon Mount before this can drop.\n\nCan be looted from crab mobs during tempest.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "必须先拥有棱彩毒鳍龙坐骑，才会掉落。\n\n暴风雨期间可从螃蟹类敌人身上拾取。",
+		-- TODO: tw = "",
+	},
+});
+local DROPS_RARELY_FROM_ANY_ENEMIES_ON_THE_ISLAND_DESCRIPTION = createLocalizationString({
+	readable = "Drops rarely from any enemies on the island during a storm.",
+	constant = "DROPS_RARELY_FROM_ANY_ENEMIES_ON_THE_ISLAND_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Drops rarely from any enemies on the island during a storm.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "风暴期间，岛上任何敌人都有小概率掉落。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(KHAZ_ALGAR, SIREN_ISLE, {
 	header(HEADERS.Spell, 458069, {	-- Seafury Tempest (Storm)
 		petbattle(filter(BATTLE_PETS, {
@@ -92,12 +256,12 @@ maproot(KHAZ_ALGAR, SIREN_ISLE, {
 				questID = 85404,
 			}),
 			n(231353, {	-- Tempest Talon
-				description = "Flying around in area, assigned coords easiest spot to pull it.",
+				description = FLYING_AROUND_IN_AREA_ASSIGNED_COORDS_EASIEST_SPOT_DESCRIPTION,
 				coord = { 40.9, 62.0, SIREN_ISLE },
 				questID = 85403,
 			}),
 			n(228547, {	-- Slaughtershell
-				description = "Can spawn almost anywhere on the island.",
+				description = CAN_SPAWN_ALMOST_ANYWHERE_ON_THE_ISLAND_DESCRIPTION,
 				coords = {
 					{ 39.4, 18.0, SIREN_ISLE },
 					{ 49.8, 44.4, SIREN_ISLE },
@@ -121,7 +285,7 @@ maproot(KHAZ_ALGAR, SIREN_ISLE, {
 				questID = 85406,
 				groups = {
 					i(235017, {	-- Glittering Vault Shard (TOY!)
-						description = "The toy can drop on every kill and is unaffected by daily lockout.",
+						description = THE_TOY_CAN_DROP_ON_EVERY_KILL_AND_DESCRIPTION,
 					}),
 					i(232571),	-- Whirling Runekey
 				},
@@ -129,19 +293,19 @@ maproot(KHAZ_ALGAR, SIREN_ISLE, {
 		})),
 		n(TREASURES, {
 			o(507120, {	-- Ducky Friend
-				description = "Can be found during the storm in a house on the 2nd floor, on a bed.",
+				description = CAN_BE_FOUND_DURING_THE_STORM_IN_A_DESCRIPTION,
 				coord = { 39.2, 54.2, SIREN_ISLE },
 				groups = {
 					i(233447),	-- Marmaduke's "Ducky Friend"
 				},
 			}),
 			o(499127, {	-- Runemarked Coffer
-				description = "In the back of the left room of the Forgotten Vault during a storm.",
+				description = IN_THE_BACK_OF_THE_LEFT_ROOM_OF_DESCRIPTION,
 				coord = { 26.6, 23.9, 2375 },
 				questID = 85859,
 			}),
 			i(234327, {	-- Turbulent Fragment
-				description = "Western coordinates fragment is gathered from a dirtpile, next to a Kul Tiran Ghost.\nSouthern coordinates Fragment in front of a ghost inside a cave.\nNorthern coordinates Fragment is found in the hands of a ghost in another cave.",
+				description = WESTERN_COORDINATES_FRAGMENT_IS_GATHERED_FROM_A_DIRTPILE_DESCRIPTION,
 				coords = {
 					{ 38.19, 51.78, SIREN_ISLE },
 					{ 67.07, 78.44, SIREN_ISLE },
@@ -152,7 +316,7 @@ maproot(KHAZ_ALGAR, SIREN_ISLE, {
 				cost = { { "i", 234327, 3 } },
 			}),
 			i(232605, {	-- Thunderous Fragment
-				description = "Found in chests and treasures during a storm.",
+				description = FOUND_IN_CHESTS_AND_TREASURES_DURING_A_STORM_DESCRIPTION,
 			}),
 			i(232573, {	-- Thunderous Runekey
 				cost = { { "i", 232605, 5 } },
@@ -185,7 +349,7 @@ maproot(KHAZ_ALGAR, SIREN_ISLE, {
 				crs = { 230827 },	-- Stormtouched Pridetalon
 			}),
 			i(233498, {	-- Storminfused Snapdragon Treat (CI!)
-				description = "You must have the Prismatic Snapdragon Mount before this can drop.\n\nCan be looted from crab mobs during tempest.",
+				description = YOU_MUST_HAVE_THE_PRISMATIC_SNAPDRAGON_MOUNT_BEFORE_B36B0_DESCRIPTION,
 				crs = {
 					231986,	-- Deepwater Matriarch
 					232080,	-- Deepwater Eggtender
@@ -201,7 +365,7 @@ maproot(KHAZ_ALGAR, SIREN_ISLE, {
 				-- n: 227625 (from debugger)
 			}),
 			i(234328, {
-				description = "Drops rarely from any enemies on the island during a storm.",
+				description = DROPS_RARELY_FROM_ANY_ENEMIES_ON_THE_ISLAND_DESCRIPTION,
 			}),
 			i(232572, {	-- Torrential Runekey
 				cost = { { "i", 234328, 7 } },

@@ -2,13 +2,33 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local CAN_BE_COLLECTED_IN_MINUTES_INSIDE_THE_NELTHARUS_DESCRIPTION = createLocalizationString({
+	readable = "Can be collected in <10 minutes inside the Neltharus dungeon, by staying near the entra...",
+	constant = "CAN_BE_COLLECTED_IN_MINUTES_INSIDE_THE_NELTHARUS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Can be collected in <10 minutes inside the Neltharus dungeon, by staying near the entrance. They spawn very quickly here for some reason.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在奈萨鲁斯地下城入口附近待着，不到10分钟就能收集齐。不知为何，它们在这里刷新得非常快。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(DRAGON_ISLES, THE_WAKING_SHORES, {
 	timeline = { ADDED_10_0_2_LAUNCH },
 	groups = {
 		n(ZONE_DROPS, {
 			i(199216),	-- A Box of Rocks
 			i(202062, {	-- Ash Feather
-				description = "Can be collected in <10 minutes inside the Neltharus dungeon, by staying near the entrance. They spawn very quickly here for some reason.",
+				description = CAN_BE_COLLECTED_IN_MINUTES_INSIDE_THE_NELTHARUS_DESCRIPTION,
 				cost = { { "i", 199177, 1 } },	-- Ash Feather Amulet
 				crs = {
 					195759,	-- Ash Feather

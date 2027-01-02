@@ -2,6 +2,44 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local WITHOUT_USING_THE_PARTY_SYNC_FEATURE_YOU_CANNOT_DESCRIPTION = createLocalizationString({
+	readable = "Without using the Party Sync feature, you cannot complete both this quest and Rating Ra...",
+	constant = "WITHOUT_USING_THE_PARTY_SYNC_FEATURE_YOU_CANNOT_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Without using the Party Sync feature, you cannot complete both this quest and |cffffff00Rating Razik|r on the same character.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "如果不使用小队同步功能，你无法在同一个角色上同时完成此任务和|cffffff00评估拉齐克|r。",
+		-- TODO: tw = "",
+	},
+});
+local WITHOUT_USING_THE_PARTY_SYNC_FEATURE_YOU_CANNOT_93AA3_DESCRIPTION = createLocalizationString({
+	readable = "Without using the Party Sync feature, you cannot complete both this quest and Procuring...",
+	constant = "WITHOUT_USING_THE_PARTY_SYNC_FEATURE_YOU_CANNOT_93AA3_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Without using the Party Sync feature, you cannot complete both this quest and |cffffff00Procuring a Prototype|r on the same character.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "如果不使用小队同步功能，你无法在同一个角色上同时完成此任务和|cffffff00获取原型机|r。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(BROKEN_ISLES, HIGHMOUNTAIN, {
 	n(QUESTS, {
 		q(40216, {	-- A Hunter at Heart
@@ -1144,7 +1182,7 @@ maproot(BROKEN_ISLES, HIGHMOUNTAIN, {
 			},
 		}),
 		q(39386, {	-- Procuring a Prototype
-			description = "Without using the Party Sync feature, you cannot complete both this quest and |cffffff00Rating Razik|r on the same character.",
+			description = WITHOUT_USING_THE_PARTY_SYNC_FEATURE_YOU_CANNOT_DESCRIPTION,
 			sourceQuests = {
 				39178,	-- Moose on the Loose
 				40228,	-- Scout it Out
@@ -1155,7 +1193,7 @@ maproot(BROKEN_ISLES, HIGHMOUNTAIN, {
 			isBreadcrumb = true,
 		}),
 		q(39417, {	-- Rating Razik
-			description = "Without using the Party Sync feature, you cannot complete both this quest and |cffffff00Procuring a Prototype|r on the same character.",
+			description = WITHOUT_USING_THE_PARTY_SYNC_FEATURE_YOU_CANNOT_93AA3_DESCRIPTION,
 			sourceQuests = { 39656 },	-- Wolf Pack Attack
 			altQuests = { 39386 },	-- Procuring a Prototype
 			provider = { "n", 96513 },	-- Razik Gazbolt

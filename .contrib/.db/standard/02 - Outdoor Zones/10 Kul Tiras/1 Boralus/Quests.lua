@@ -2,6 +2,44 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local ALLIANCE_OUTPOSTS_ALLOW_YOU_TO_SET_UP_ADDITIONAL_DESCRIPTION = createLocalizationString({
+	readable = "Alliance Outposts allow you to set up additional bases in Zandalar. You can buy Scoutin...",
+	constant = "ALLIANCE_OUTPOSTS_ALLOW_YOU_TO_SET_UP_ADDITIONAL_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Alliance Outposts allow you to set up additional bases in Zandalar. You can buy Scouting Reports from Vindicator Jaelaana, the vendor next to Wind's Redemption. Each one will start a mission on your Mission Command Table. After you complete the initial questline, you'll be offered additional missions to upgrade your outposts.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "联盟前哨站让你可以在赞达拉建立更多基地。你可以从“风之救赎”号旁的商人守备官贾拉娜那里购买侦察报告。每份报告都会在你的任务指挥台上开启一个任务。完成初始任务线后，你还会获得额外的任务来升级你的前哨站。",
+		-- TODO: tw = "",
+	},
+});
+local IF_NOT_ENCOUNTERED_THE_REGULAR_WAY_THIS_CAN_DESCRIPTION = createLocalizationString({
+	readable = "If not encountered the regular way, this can be obtained via party sync. You need to sy...",
+	constant = "IF_NOT_ENCOUNTERED_THE_REGULAR_WAY_THIS_CAN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "If not encountered the regular way, this can be obtained via party sync. You need to sync with a character which has just started BFA and gotten the portals unlocked in Boralus, but hasn't proceeded further. You then need to pick up the quest A Dying World and run it again. Continue up to and finish the quest Infusing the Heart. Then this quest should pop up for you.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "如果不是通过正常途径遇到，可以通过队伍同步获得。你需要与一个刚刚开始争霸艾泽拉斯、已解锁伯拉勒斯传送门但尚未继续推进进度的角色进行同步。然后你需要接取“濒死世界”任务并重新完成一遍。继续推进直到完成“灌注之心”任务。之后此任务应该就会为你弹出。",
+		-- TODO: tw = "",
+	},
+});
+
 local ASPIRANTS_EQUIPMENT_CACHE = i(167744, {	-- Aspirant's Equipment Cache
 	sym = {
 		{ "sub", "pvp_gear_base", EXPANSION.BFA, SEASON_CORRUPTED, PVP_ASPIRANT },{"merge"},	-- BFA header > Season 4 header > Aspirant gear header
@@ -18,17 +56,17 @@ maproot(KUL_TIRAS, BORALUS, {
 			pvp(n(PVP, {
 				n(AZERITE_ESSENCES, {
 					i(169902, {	-- Finger-Bone Trophy of Battle (Rank 1)
-						description = "Requires earning 500 Conquest and opening your weekly chest.\n",
+						description = [[~L.REQUIRES_EARNING_CONQUEST_AND_OPENING_YOUR_WEEKLY_CHEST_DESCRIPTION]],
 					}),
 					i(169901, {	-- Etched Bone Trophy of the Vanquished (Rank 2)
-						description = "Requires reaching 1,000 rating in PvP and opening your next weekly chest.\n",
+						description = [[~L.REQUIRES_REACHING_RATING_IN_PVP_AND_OPENING_YOUR_DESCRIPTION]],
 					}),
 					i(169900, {	-- Rib-Bone Choker of Dominance (Rank 3)
-						description = "The amount of |cff9832dfBurgeoning Battlefield Furor|r you receive from your weekly chest varies depending on your rating.\n\nUnranked - 1\nCombatant - 3\nChallenger - 5\nRival - 6\nDuelist - 8\nElite - 10\n",
+						description = [[~L.THE_AMOUNT_OF_BURGEONING_BATTLEFIELD_FUROR_YOU_RECEIVE_DESCRIPTION]],
 						cost = { { "i", 169590, 15 } },	-- 15x Burgeoning Battlefield Furor
 					}),
 					i(169899, {	-- Polished Skull Trophy (Rank 4)
-						description = "Requires reaching Elite rating in PvP and opening your next weekly chest.\n",
+						description = [[~L.REQUIRES_REACHING_ELITE_RATING_IN_PVP_AND_OPENING_DESCRIPTION]],
 						cost = { { "i", 169590, 15 } },	-- 15x Burgeoning Battlefield Furor
 						u = REMOVED_FROM_GAME,	-- Removed // Old PvP Elite/Gladiator
 					}),
@@ -196,7 +234,7 @@ maproot(KUL_TIRAS, BORALUS, {
 				}),
 			})),
 			n(OUTPOSTS, {
-				description = "Alliance Outposts allow you to set up additional bases in Zandalar. You can buy Scouting Reports from Vindicator Jaelaana, the vendor next to Wind's Redemption. Each one will start a mission on your Mission Command Table. After you complete the initial questline, you'll be offered additional missions to upgrade your outposts.",
+				description = ALLIANCE_OUTPOSTS_ALLOW_YOU_TO_SET_UP_ADDITIONAL_DESCRIPTION,
 				groups = {
 					i(165880, {	-- Outpost Upgrade: Arom's Stand (CI!)
 						cost = { { "c", WAR_RESOURCES, 500 } },
@@ -1024,7 +1062,7 @@ maproot(KUL_TIRAS, BORALUS, {
 				},
 			}),
 			q(56031, {	-- The Wolf's Offensive
-				description = "If not encountered the regular way, this can be obtained via party sync. You need to sync with a character which has just started BFA and gotten the portals unlocked in Boralus, but hasn't proceeded further. You then need to pick up the quest A Dying World and run it again. Continue up to and finish the quest Infusing the Heart. Then this quest should pop up for you.",
+				description = IF_NOT_ENCOUNTERED_THE_REGULAR_WAY_THIS_CAN_DESCRIPTION,
 				races = ALLIANCE_ONLY,
 				isBreadcrumb = true,
 			}),
@@ -1081,7 +1119,7 @@ maproot(KUL_TIRAS, BORALUS, {
 				races = ALLIANCE_ONLY,
 			}),
 			q(75877, {	-- Time to Fly
-				description = "Reaching Level 30 will make this quest pop up.",
+				description = [[~L.REACHING_LEVEL_WILL_MAKE_THIS_QUEST_POP_UP_DESCRIPTION]],
 				lvl = 30,
 				races = ALLIANCE_ONLY,
 				timeline = { ADDED_10_1_5 },

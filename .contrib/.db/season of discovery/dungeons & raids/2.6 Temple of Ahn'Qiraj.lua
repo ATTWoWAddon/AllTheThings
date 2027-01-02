@@ -2,6 +2,44 @@
 --   D U N G E O N S  &  R A I D S  M O D U L E    --
 -----------------------------------------------------
 
+-- Descriptions used by this file.
+local RANDOMLY_SPAWNS_IN_THE_TEMPLE_OF_AHNQIRAJ_AND_DESCRIPTION = createLocalizationString({
+	readable = "Randomly spawns in the Temple of Ahn'Qiraj and will despawn within 10seconds after bein...",
+	constant = "RANDOMLY_SPAWNS_IN_THE_TEMPLE_OF_AHNQIRAJ_AND_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Randomly spawns in the Temple of Ahn'Qiraj and will despawn within 10seconds after being attacked",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在安其拉神殿中随机刷新，受到攻击后会在10秒内消失",
+		-- TODO: tw = "",
+	},
+});
+local DESCENT_INTO_MADNESS_WHEN_PLAYERS_ENTER_AHNQIRAJ_BOTH_DESCRIPTION = createLocalizationString({
+	readable = "Descent into Madness! When players enter Ahn'Qiraj (both Ruins and Temple), and arrive...",
+	constant = "DESCENT_INTO_MADNESS_WHEN_PLAYERS_ENTER_AHNQIRAJ_BOTH_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Descent into Madness!\n\nWhen players enter Ahn'Qiraj (both Ruins and Temple), and arrive at the first boss, they will see an obelisk. By interacting with the obelisk (deactivating it), they add additional mechanics to the raid, and the raid will have a finite number of attempts to defeat the next 3 bosses. Each boss has an individual obelisk that must be deactivated to continue. Doing so will give you bonus loot chests and you also receive a Void-Touched Emblem which turns Temple of Ahn'Qiraj Weapons into a 'Voidtouched' variant of the weapon. They have a neat void appearance despite providing no difference in quality. (Cosmetic only!)",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "坠入疯狂！\n\n当玩家进入安其拉（废墟和神殿皆是如此）并抵达第一个首领时，会看到一座方尖碑。与方尖碑互动（将其停用）会给团队副本增加额外机制，同时团队只有有限次数的尝试机会来击败接下来的3个首领。每个首领都有一座独立的方尖碑，必须将其停用才能继续。这样做会给予你额外的战利品宝箱，你还会获得一枚虚空之触徽记，它能把安其拉神殿的武器变成“虚空之触”变体。这种武器拥有炫酷的虚空外观，但品质没有任何差异。（仅外观！）",
+		-- TODO: tw = "",
+	},
+});
+
 local ANACHRONOS_COORD;
 ANACHRONOS_COORD = { 65.0, 50.0, TANARIS };
 local SILITHID_ROYALTY_SHARED_DROPS = COMMON_BOSS_DROPS;
@@ -1546,7 +1584,7 @@ instanceroot(744, applyclassicphase(PHASE_FIVE, {	-- Temple of Ahn'Qiraj
 				},
 			}),
 			i(21229, {	-- Qiraji Lord's Insignia
-				description = "Drops from all bosses, can be turned in to the NPC named Kandrostrasz for reputation with the Brood of Nozdormu and Cenarion Circle. Kandrostrasz can be found with Andorgos and Vethsera inside the temple after killing The Prophet Skeram, in a chamber on the left side.",
+				description = [[~L.DROPS_FROM_ALL_BOSSES_CAN_BE_TURNED_IN_DESCRIPTION]],
 				crs = {
 					15516,	-- Battleguard Sartura
 					15276,	-- Emperor Vek'lor
@@ -1576,7 +1614,7 @@ instanceroot(744, applyclassicphase(PHASE_FIVE, {	-- Temple of Ahn'Qiraj
 				i(20874),	-- Idol of the Sun
 				i(20882),	-- Idol of War
 				i(21156, {	-- Scarab Bag
-					description = "Contains a couple of random scarabs.",
+					description = [[~L.CONTAINS_A_COUPLE_OF_RANDOM_SCARABS_DESCRIPTION]],
 				}),
 			},
 		}),
@@ -1602,8 +1640,7 @@ instanceroot(744, applyclassicphase(PHASE_FIVE, {	-- Temple of Ahn'Qiraj
 			},
 		}),
 				n(SILITHID_ROYALTY_SHARED_DROPS, {
-					description =
-						"This can be a fairly -buggy- encounter if you don't do it right. Kill 1 boss at a time and allow it to get consumed. Then kill the next one and allow it to also get consumed. The last boss you leave alive determines the loot that can drop. These items can drop from killing the Silithid Royalty bosses regardless of order. For the other items, refer to their individual listings.",
+					description = [[~L.THIS_CAN_BE_A_FAIRLY_BUGGY_ENCOUNTER_IF_DESCRIPTION]],
 					providers = {
 						{ "n", 15511 },	-- Lord Kri
 						{ "n", 15543 },	-- Princess Yauj
@@ -1619,7 +1656,7 @@ instanceroot(744, applyclassicphase(PHASE_FIVE, {	-- Temple of Ahn'Qiraj
 					},
 				}),
 				n(15511, {	-- Lord Kri
-					description = "Killing this boss last can drop the following items.",
+					description = [[~L.KILLING_THIS_BOSS_LAST_CAN_DROP_THE_FOLLOWING_DESCRIPTION]],
 					groups = {
 						i(21603),	-- Wand of Qiraji Nobility
 						i(21680),	-- Vest of Swift Execution
@@ -1628,7 +1665,7 @@ instanceroot(744, applyclassicphase(PHASE_FIVE, {	-- Temple of Ahn'Qiraj
 					},
 				}),
 				n(15543, {	-- Princess Yauj
-					description = "Killing this boss last can drop the following items.",
+					description = [[~L.KILLING_THIS_BOSS_LAST_CAN_DROP_THE_FOLLOWING_DESCRIPTION]],
 					groups = {
 						i(21683),	-- Mantle of the Desert Crusade
 						i(21684),	-- Mantle of the Desert's Fury
@@ -1638,7 +1675,7 @@ instanceroot(744, applyclassicphase(PHASE_FIVE, {	-- Temple of Ahn'Qiraj
 					},
 				}),
 				n(15544, {	-- Vem
-					description = "Killing this boss last can drop the following items.",
+					description = [[~L.KILLING_THIS_BOSS_LAST_CAN_DROP_THE_FOLLOWING_DESCRIPTION]],
 					groups = {
 						i(21690),	-- Angelista's Charm
 						i(21689),	-- Gloves of Ebru
@@ -1683,8 +1720,7 @@ instanceroot(744, applyclassicphase(PHASE_FIVE, {	-- Temple of Ahn'Qiraj
 			},
 		}),
 		e(1548, {	-- Viscidus
-			description =
-				"This boss requires 200 frost hits to freeze. Once frozen, you need 75 melee hits to shatter him. Equipping barov peasant caller trinket and using it after boss freezes will help to do this.",
+			description = [[~L.THIS_BOSS_REQUIRES_FROST_HITS_TO_FREEZE_ONCE_DESCRIPTION]],
 			creatureID = 15299,
 			groups = {
 				i(20928),	-- Qiraji Bindings of Command
@@ -1808,7 +1844,7 @@ instanceroot(744, applyclassicphase(PHASE_FIVE, {	-- Temple of Ahn'Qiraj
 						},
 					}),
 					i(21229, {	-- Qiraji Lord's Insignia
-						description = "Drops from all bosses, can be turned in to the NPC named Kandrostrasz for reputation with the Brood of Nozdormu and Cenarion Circle. Kandrostrasz can be found with Andorgos and Vethsera inside the temple after killing The Prophet Skeram, in a chamber on the left side.",
+						description = [[~L.DROPS_FROM_ALL_BOSSES_CAN_BE_TURNED_IN_DESCRIPTION]],
 						crs = {
 							15516,	-- Battleguard Sartura
 							15276,	-- Emperor Vek'lor
@@ -1859,7 +1895,7 @@ instanceroot(744, applyclassicphase(PHASE_FIVE, {	-- Temple of Ahn'Qiraj
 				}),
 				n(SPECIAL, {
 					n(234193, {		-- Gilded Scarab
-						description = "Randomly spawns in the Temple of Ahn'Qiraj and will despawn within 10seconds after being attacked",
+						description = RANDOMLY_SPAWNS_IN_THE_TEMPLE_OF_AHNQIRAJ_AND_DESCRIPTION,
 						groups = {
 							i(235526),	-- Formula: Enchant Bracer - Spell Power
 							i(235528),	-- Formula: Enchant Bracer - Agility
@@ -2364,7 +2400,7 @@ instanceroot(744, applyclassicphase(PHASE_FIVE, {	-- Temple of Ahn'Qiraj
 					},
 				}),
 				n(SILITHID_ROYALTY_SHARED_DROPS, {
-					description = "These items can drop from killing the Silithid Royalty bosses regardless of order. For the other items, refer to their individual listings.",
+					description = [[~L.THESE_ITEMS_CAN_DROP_FROM_KILLING_THE_SILITHID_DESCRIPTION]],
 					providers = {
 						{ "n", 15511 },	-- Lord Kri
 						{ "n", 15543 },	-- Princess Yauj
@@ -2380,7 +2416,7 @@ instanceroot(744, applyclassicphase(PHASE_FIVE, {	-- Temple of Ahn'Qiraj
 					},
 				}),
 				n(15511, {	-- Lord Kri
-					description = "Killing this boss last can drop the following items.",
+					description = [[~L.KILLING_THIS_BOSS_LAST_CAN_DROP_THE_FOLLOWING_DESCRIPTION]],
 					groups = {
 						i(233568),	-- Vest of Swift Execution
 						i(233569),	-- Ring of the Devoured
@@ -2389,7 +2425,7 @@ instanceroot(744, applyclassicphase(PHASE_FIVE, {	-- Temple of Ahn'Qiraj
 					},
 				}),
 				n(15543, {	-- Princess Yauj
-					description = "Killing this boss last can drop the following items.",
+					description = [[~L.KILLING_THIS_BOSS_LAST_CAN_DROP_THE_FOLLOWING_DESCRIPTION]],
 					groups = {
 						i(233563),	-- Mantle of Phrenic Power
 						i(233564),	-- Bile-Covered Gauntlets
@@ -2399,7 +2435,7 @@ instanceroot(744, applyclassicphase(PHASE_FIVE, {	-- Temple of Ahn'Qiraj
 					},
 				}),
 				n(15544, {	-- Vem
-					description = "Killing this boss last can drop the following items.",
+					description = [[~L.KILLING_THIS_BOSS_LAST_CAN_DROP_THE_FOLLOWING_DESCRIPTION]],
 					groups = {
 						i(233559),	-- Gloves of Ebru
 						i(233560),	-- Ooze-Ridden Gauntlets
@@ -2453,7 +2489,7 @@ instanceroot(744, applyclassicphase(PHASE_FIVE, {	-- Temple of Ahn'Qiraj
 					},
 				}),
 				e(1548, {	-- Viscidus
-						description = "This boss requires 200 frost hits to freeze. Once frozen, you need 75 melee hits to shatter him. Equipping barov peasant caller trinket and using it after boss freezes will help to do this.",
+						description = [[~L.THIS_BOSS_REQUIRES_FROST_HITS_TO_FREEZE_ONCE_DESCRIPTION]],
 						creatureID = 15299,
 						groups = {
 							i(233369),	-- Qiraji Bindings of Dominance
@@ -2560,7 +2596,7 @@ instanceroot(744, applyclassicphase(PHASE_FIVE, {	-- Temple of Ahn'Qiraj
 					},
 				}),
 				n(AQ_TEMPLE_HARDMODE, {
-					description = "Descent into Madness!\n\nWhen players enter Ahn'Qiraj (both Ruins and Temple), and arrive at the first boss, they will see an obelisk. By interacting with the obelisk (deactivating it), they add additional mechanics to the raid, and the raid will have a finite number of attempts to defeat the next 3 bosses. Each boss has an individual obelisk that must be deactivated to continue. Doing so will give you bonus loot chests and you also receive a Void-Touched Emblem which turns Temple of Ahn'Qiraj Weapons into a 'Voidtouched' variant of the weapon. They have a neat void appearance despite providing no difference in quality. (Cosmetic only!)",
+					description = DESCENT_INTO_MADNESS_WHEN_PLAYERS_ENTER_AHNQIRAJ_BOTH_DESCRIPTION,
 					groups = {
 						i(233351),	-- Light Green Qiraji Resonating Crystal
 						i(233352),	-- Dark Blue Qiraji Resonating Crystal

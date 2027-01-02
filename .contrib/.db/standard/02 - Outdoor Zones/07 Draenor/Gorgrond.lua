@@ -2,6 +2,404 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local COMPLETING_THE_ACHIEVEMENT_WILL_ALLOW_YOU_TO_BUY_DESCRIPTION = createLocalizationString({
+	readable = "Completing the Achievement will allow you to buy 'Gorgrond Treasure Map' from Grakis in...",
+	constant = "COMPLETING_THE_ACHIEVEMENT_WILL_ALLOW_YOU_TO_BUY_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Completing the Achievement will allow you to buy 'Gorgrond Treasure Map' from Grakis in Stormshield.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "完成该成就后，你可以在暴风之盾向格拉基斯购买“戈尔隆德宝藏地图”。",
+		-- TODO: tw = "",
+	},
+});
+local COMPLETING_THE_ACHIEVEMENT_WILL_ALLOW_YOU_TO_BUY_DAC23_DESCRIPTION = createLocalizationString({
+	readable = "Completing the Achievement will allow you to buy 'Gorgrond Treasure Map' from Srikka in...",
+	constant = "COMPLETING_THE_ACHIEVEMENT_WILL_ALLOW_YOU_TO_BUY_DAC23_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Completing the Achievement will allow you to buy 'Gorgrond Treasure Map' from Srikka in Warspear.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "完成该成就后，你可以在战争之矛向斯里卡购买“戈尔隆德宝藏地图”。",
+		-- TODO: tw = "",
+	},
+});
+local BEST_GENERAL_LOCATIONS_TO_FIND_THESE_ARE_AROUND_DESCRIPTION = createLocalizationString({
+	readable = "Best general locations to find these are around the coords. Killing other nearby critte...",
+	constant = "BEST_GENERAL_LOCATIONS_TO_FIND_THESE_ARE_AROUND_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Best general locations to find these are around the coords. Killing other nearby critters helps spawn them.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "找到它们的最佳大致位置在此坐标附近。击杀附近的其他小动物有助于它们刷新。",
+		-- TODO: tw = "",
+	},
+});
+local FOUND_MOSTLY_IN_AND_AROUND_GRONN_CANYON_DESCRIPTION = createLocalizationString({
+	readable = "Found mostly in and around Gronn Canyon.",
+	constant = "FOUND_MOSTLY_IN_AND_AROUND_GRONN_CANYON_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Found mostly in and around Gronn Canyon.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "主要出现在戈隆峡谷及其周边。",
+		-- TODO: tw = "",
+	},
+});
+local FOUND_IN_A_SMALL_AREA_AROUND_THIS_COORDINATE_DESCRIPTION = createLocalizationString({
+	readable = "Found in a small area around this coordinate.",
+	constant = "FOUND_IN_A_SMALL_AREA_AROUND_THIS_COORDINATE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Found in a small area around this coordinate.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在此坐标附近的一小片区域内。",
+		-- TODO: tw = "",
+	},
+});
+local AVAILABLE_ONCE_YOU_COMPLETE_THE_OBJECTIVES_FOR_FAIR_DESCRIPTION = createLocalizationString({
+	readable = "Available once you complete the objectives for Fair Warning and Leave Every Solder Behind.",
+	constant = "AVAILABLE_ONCE_YOU_COMPLETE_THE_OBJECTIVES_FOR_FAIR_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Available once you complete the objectives for |cFFFFD700Fair Warning|r and |cFFFFD700Leave Every Solder Behind|r.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "完成|cFFFFD700预先警告|r和|cFFFFD700抛下每个士兵|r的目标后即可接取。",
+		-- TODO: tw = "",
+	},
+});
+local YOU_MUST_DEFEND_TORMMOK_AGAINST_A_FEW_WAVES_DESCRIPTION = createLocalizationString({
+	readable = "You must defend Tormmok against a few waves of enemies before he will become your follo...",
+	constant = "YOU_MUST_DEFEND_TORMMOK_AGAINST_A_FEW_WAVES_DESCRIPTION",
+	export = true,
+	text = {
+		en = "You must defend Tormmok against a few waves of enemies before he will become your follower.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "你必须帮助托莫克抵挡几波敌人的进攻，之后他才会成为你的随从。",
+		-- TODO: tw = "",
+	},
+});
+local TALK_TO_BLOOK_TO_START_A_FIGHT_THEN_DESCRIPTION = createLocalizationString({
+	readable = "Talk to Blook to start a fight, then defeat him.",
+	constant = "TALK_TO_BLOOK_TO_START_A_FIGHT_THEN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Talk to Blook to start a fight, then defeat him.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "与布鲁克交谈以开始战斗，然后击败他。",
+		-- TODO: tw = "",
+	},
+});
+local MUST_HAVE_ACCEPTED_OR_COMPLETED_SCOUT_FORENSICS_IN_DESCRIPTION = createLocalizationString({
+	readable = "Must have accepted or completed Scout Forensics in order to obtain the item that starts...",
+	constant = "MUST_HAVE_ACCEPTED_OR_COMPLETED_SCOUT_FORENSICS_IN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Must have accepted or completed |cFF4A54E8Scout Forensics|r in order to obtain the item that starts the Quest.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "必须已接取或完成|cFF4A54E8斥候鉴证|r，才能获得触发该任务的任务物品。",
+		-- TODO: tw = "",
+	},
+});
+local MUST_HAVE_ACCEPTED_OR_COMPLETED_BASIC_SKULLTAKING_IN_DESCRIPTION = createLocalizationString({
+	readable = "Must have accepted or completed Basic Skulltaking in order to obtain the item that star...",
+	constant = "MUST_HAVE_ACCEPTED_OR_COMPLETED_BASIC_SKULLTAKING_IN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Must have accepted or completed |cFFE50D12Basic Skulltaking|r in order to obtain the item that starts the Quest.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "必须已接取或完成|cFFE50D12基础取颅术|r，才能获得触发该任务的任务物品。",
+		-- TODO: tw = "",
+	},
+});
+local AVAILABLE_AFTER_BUILDING_BEASTWATCH_AND_SELECTING_THE_LUMBER_DESCRIPTION = createLocalizationString({
+	readable = "Available after building Beastwatch and selecting the Lumber Mill or the Sparring Arena.",
+	constant = "AVAILABLE_AFTER_BUILDING_BEASTWATCH_AND_SELECTING_THE_LUMBER_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Available after building Beastwatch and selecting the Lumber Mill or the Sparring Arena.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "建成兽王哨站并选择伐木场或对练竞技场后即可接取。",
+		-- TODO: tw = "",
+	},
+});
+local KILL_BASTEN_LAST_OR_YOU_WILL_NOT_BE_DESCRIPTION = createLocalizationString({
+	readable = "Kill Basten LAST or you will not be able to loot him.",
+	constant = "KILL_BASTEN_LAST_OR_YOU_WILL_NOT_BE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Kill Basten LAST or you will not be able to loot him.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "请最后再击杀巴斯坦，否则你将无法拾取他的掉落。",
+		-- TODO: tw = "",
+	},
+});
+local WILL_SPAWN_IN_THE_AREA_THAT_IS_ON_DESCRIPTION = createLocalizationString({
+	readable = "Will spawn in the area that is on fire.",
+	constant = "WILL_SPAWN_IN_THE_AREA_THAT_IS_ON_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Will spawn in the area that is on fire.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "会在着火的区域内刷新。",
+		-- TODO: tw = "",
+	},
+});
+local LOCATED_IN_THE_CAVE_DESCRIPTION = createLocalizationString({
+	readable = "Located in the cave.",
+	constant = "LOCATED_IN_THE_CAVE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Located in the cave.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "位于洞穴中。",
+		-- TODO: tw = "",
+	},
+});
+local POUNDFIST_HAS_A_RESPAWN_TIMER_BETWEEN_HOURS_MOUNT_DESCRIPTION = createLocalizationString({
+	readable = "Poundfist has a respawn timer between 48-142 hours. Mount drop rate is 100% for all par...",
+	constant = "POUNDFIST_HAS_A_RESPAWN_TIMER_BETWEEN_HOURS_MOUNT_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Poundfist has a respawn timer between 48-142 hours. Mount drop rate is 100% for all participants.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "重拳的刷新时间在48-142小时之间。所有参与者获得坐骑的掉落率均为100%。",
+		-- TODO: tw = "",
+	},
+});
+local WHEN_YOURE_INSIDE_THE_FISSURE_OF_FURY_CAVE_DESCRIPTION = createLocalizationString({
+	readable = "When you're inside the Fissure of Fury cave, follow the spiral path to the bottom. The...",
+	constant = "WHEN_YOURE_INSIDE_THE_FISSURE_OF_FURY_CAVE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "When you're inside the Fissure of Fury cave, follow the spiral path to the bottom. The treasure is in little corner nubbin in the upper-right section of the map (across from the part of the map with water on it).",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "当你进入狂怒裂隙的洞穴后，沿着螺旋形路线一直走到最底部。宝藏就在地图右上方区域的一个小角落里（与地图上带水域的区域相对）。",
+		-- TODO: tw = "",
+	},
+});
+local INSIDE_THE_FORGOTTEN_CAVES_WITH_PALE_AND_SPIDERS_DESCRIPTION = createLocalizationString({
+	readable = "Inside The Forgotten Caves with Pale and Spiders.",
+	constant = "INSIDE_THE_FORGOTTEN_CAVES_WITH_PALE_AND_SPIDERS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Inside The Forgotten Caves with Pale and Spiders.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "位于被遗忘的洞穴内，与苍白者和蜘蛛在一起。",
+		-- TODO: tw = "",
+	},
+});
+local INSIDE_GLUTS_BURROW_DESCRIPTION = createLocalizationString({
+	readable = "Inside Glut's burrow.",
+	constant = "INSIDE_GLUTS_BURROW_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Inside Glut's burrow.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在格卢特的地洞内。",
+		-- TODO: tw = "",
+	},
+});
+local ON_A_TREE_BRANCH_ABOVE_THESE_COORDINATES_DESCRIPTION = createLocalizationString({
+	readable = "On a tree branch above these coordinates.",
+	constant = "ON_A_TREE_BRANCH_ABOVE_THESE_COORDINATES_DESCRIPTION",
+	export = true,
+	text = {
+		en = "On a tree branch above these coordinates.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在这些坐标上方的树枝上。",
+		-- TODO: tw = "",
+	},
+});
+local HANGING_AT_THE_LEDGE_OF_A_BEAM_CAN_DESCRIPTION = createLocalizationString({
+	readable = "Hanging at the ledge of a beam. Can be accessed from the top of the tower or by precise...",
+	constant = "HANGING_AT_THE_LEDGE_OF_A_BEAM_CAN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Hanging at the ledge of a beam. Can be accessed from the top of the tower or by precise flying.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "悬挂在一根横梁的边缘。可以从塔顶到达，也可以通过精准飞行取得。",
+		-- TODO: tw = "",
+	},
+});
+local TIED_TO_A_ROPE_JUMPING_AROUND_REQUIRED_TO_DESCRIPTION = createLocalizationString({
+	readable = "Tied to a rope. Jumping around required to access the platform.",
+	constant = "TIED_TO_A_ROPE_JUMPING_AROUND_REQUIRED_TO_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Tied to a rope. Jumping around required to access the platform.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "绑在一根绳子上。需要来回跳跃才能到达平台。",
+		-- TODO: tw = "",
+	},
+});
+local THE_EGG_HATCHES_INTO_A_TOY_AFTER_DAYS_DESCRIPTION = createLocalizationString({
+	readable = "The egg hatches into a toy after 7 days.",
+	constant = "THE_EGG_HATCHES_INTO_A_TOY_AFTER_DAYS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "The egg hatches into a toy after 7 days.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "这颗蛋会在7天后孵化成一件玩具。",
+		-- TODO: tw = "",
+	},
+});
+
 local COMMON_TREASURE_SYM = {{"select","itemID",
 	-- Weapons
 	116508,	-- Creeperclaw Axe
@@ -161,12 +559,12 @@ maproot(DRAENOR, GORGROND, {
 				sym = {{ "achievement_criteria" }},
 			}),
 			ach(8923, {	-- Putting the Gore in Gorgrond (A)
-				description = "Completing the Achievement will allow you to buy 'Gorgrond Treasure Map' from Grakis in Stormshield.",
+				description = COMPLETING_THE_ACHIEVEMENT_WILL_ALLOW_YOU_TO_BUY_DESCRIPTION,
 				races = ALLIANCE_ONLY,
 				sym = {{ "achievement_criteria" }},
 			}),
 			ach(8924, {	-- Putting the Gore in Gorgrond (H)
-				description = "Completing the Achievement will allow you to buy 'Gorgrond Treasure Map' from Srikka in Warspear.",
+				description = COMPLETING_THE_ACHIEVEMENT_WILL_ALLOW_YOU_TO_BUY_DAC23_DESCRIPTION,
 				races = HORDE_ONLY,
 				sym = {{ "achievement_criteria" }},
 			}),
@@ -186,14 +584,14 @@ maproot(DRAENOR, GORGROND, {
 				pet(1469),	-- Junglebeak (PET!)
 				pet(702),	-- Leopard Tree Frog (PET!)
 				pet(1594, {	-- Mudback Calf (PET!)
-					description = "Best general locations to find these are around the coords. Killing other nearby critters helps spawn them.",
+					description = BEST_GENERAL_LOCATIONS_TO_FIND_THESE_ARE_AROUND_DESCRIPTION,
 					coords = {
 						{ 46.0, 90.8, GORGROND },
 						{ 40.8, 77.4, GORGROND },
 					},
 				}),
 				pet(1615, {	-- Parched Lizard (PET!)
-					description = "Found mostly in and around Gronn Canyon.",
+					description = FOUND_MOSTLY_IN_AND_AROUND_GRONN_CANYON_DESCRIPTION,
 				}),
 				pet(568, {	-- Silkbead Snail (PET!)
 					coords = {
@@ -202,7 +600,7 @@ maproot(DRAENOR, GORGROND, {
 					},
 				}),
 				pet(1463, {	-- Wood Wasp (PET!)
-					description = "Found in a small area around this coordinate.",
+					description = FOUND_IN_A_SMALL_AREA_AROUND_THIS_COORDINATE_DESCRIPTION,
 					coord = { 50.8, 80.2, GORGROND },
 				}),
 			},
@@ -1280,7 +1678,7 @@ maproot(DRAENOR, GORGROND, {
 			}),
 			header(HEADERS.Spell, 171866, {	-- Sparring Arena
 				q(35210, {	-- A Great Escape
-					description = "Available once you complete the objectives for |cFFFFD700Fair Warning|r and |cFFFFD700Leave Every Solder Behind|r.",
+					description = AVAILABLE_ONCE_YOU_COMPLETE_THE_OBJECTIVES_FOR_FAIR_DESCRIPTION,
 					sourceQuests = {
 						35128,	-- Fair Warning
 						35129,	-- Leave Every Soldier Behind
@@ -2294,7 +2692,7 @@ maproot(DRAENOR, GORGROND, {
 				}),
 			})),
 			q(36037, {	-- A Centurion Without a Cause
-				description = "You must defend Tormmok against a few waves of enemies before he will become your follower.",
+				description = YOU_MUST_DEFEND_TORMMOK_AGAINST_A_FEW_WAVES_DESCRIPTION,
 				qg = 83820,	-- High Centurion Tormmok
 				coord = { 44.9, 86.9, GORGROND },
 				groups = { follower(193) },	-- Tormmok
@@ -2530,7 +2928,7 @@ maproot(DRAENOR, GORGROND, {
 				lvl = 92,
 			})),
 			q(34279, {	-- I Am Blook
-				description = "Talk to Blook to start a fight, then defeat him.",
+				description = TALK_TO_BLOOK_TO_START_A_FIGHT_THEN_DESCRIPTION,
 				qg = 78030,	-- Blook
 				coord = { 41.3, 91.5, GORGROND },
 				groups = { follower(189) },	-- Blook
@@ -2611,14 +3009,14 @@ maproot(DRAENOR, GORGROND, {
 				},
 			}),
 			q(35642, {	-- Mysterious Pod (A)
-				description = "Must have accepted or completed |cFF4A54E8Scout Forensics|r in order to obtain the item that starts the Quest.",
+				description = MUST_HAVE_ACCEPTED_OR_COMPLETED_SCOUT_FORENSICS_IN_DESCRIPTION,
 				sourceQuest = 35633,	-- Scout Forensics
 				qs = 113260,	-- Glowing Red Pod (QS!)
 				races = ALLIANCE_ONLY,
 				cr = 80714,	-- Fungal Lurcher
 			}),
 			q(35021, {	-- Mysterious Pod (H)
-				description = "Must have accepted or completed |cFFE50D12Basic Skulltaking|r in order to obtain the item that starts the Quest.",
+				description = MUST_HAVE_ACCEPTED_OR_COMPLETED_BASIC_SKULLTAKING_IN_DESCRIPTION,
 				sourceQuest = 35016,	-- Basic Skulltaking
 				qs = 112378,	-- Glowing Red Pod (QS!)
 				races = HORDE_ONLY,
@@ -2679,7 +3077,7 @@ maproot(DRAENOR, GORGROND, {
 				},
 			}),
 			q(33689, {	-- Plant Pruning (H)
-				description = "Available after building Beastwatch and selecting the Lumber Mill or the Sparring Arena.",
+				description = AVAILABLE_AFTER_BUILDING_BEASTWATCH_AND_SELECTING_THE_LUMBER_DESCRIPTION,
 				sourceQuest = 35151,	-- Your Base, Your Choice
 				qg = 81731,	-- Rakthoth
 				coord = { 49.3, 49.7, GORGROND },
@@ -3526,7 +3924,7 @@ maproot(DRAENOR, GORGROND, {
 				groups = { i(118222) },	-- Spirit of Bashiok (TOY!)
 			}),
 			n(86257, {	-- Basten (Protectors of the Grove)
-				description = "Kill Basten LAST or you will not be able to loot him.",
+				description = KILL_BASTEN_LAST_OR_YOU_WILL_NOT_BE_DESCRIPTION,
 				questID = 37369,
 				isDaily = true,
 				coord = { 69.2, 44.6, GORGROND },
@@ -3580,7 +3978,7 @@ maproot(DRAENOR, GORGROND, {
 				groups = { i(119225) },	-- Studded Gronn-Stitched Girdle
 			}),
 			n(88580, {	-- Firestarter Grash
-				description = "Will spawn in the area that is on fire.",
+				description = WILL_SPAWN_IN_THE_AREA_THAT_IS_ON_DESCRIPTION,
 				questID = 37373,
 				isDaily = true,
 				coords = {
@@ -3595,7 +3993,7 @@ maproot(DRAENOR, GORGROND, {
 				groups = { i(118221) },	-- Petrification Stone (TOY!)
 			}),
 			n(81038, {	-- Gelgor of the Blue Flame
-				description = "Located in the cave.",
+				description = LOCATED_IN_THE_CAVE_DESCRIPTION,
 				questID = 36391,
 				coords = {
 					{ 43.5, 48.1, GORGROND },	-- Cave Entrance
@@ -3612,7 +4010,7 @@ maproot(DRAENOR, GORGROND, {
 				groups = { i(118229) },	-- Resonant Hidecrystal of the Gorger
 			}),
 			n(78269, {	-- Gnarljaw
-				description = "At the bottom of the cave.",
+				description = [[~L.AT_THE_BOTTOM_OF_THE_CAVE_DESCRIPTION]],
 				questID = 37413,
 				isDaily = true,
 				coords = {
@@ -3667,7 +4065,7 @@ maproot(DRAENOR, GORGROND, {
 				},
 			}),
 			n(78260, {	-- King Slime
-				description = "At the bottom of the cave.",
+				description = [[~L.AT_THE_BOTTOM_OF_THE_CAVE_DESCRIPTION]],
 				questID = 37412,
 				isDaily = true,
 				coords = {
@@ -3713,7 +4111,7 @@ maproot(DRAENOR, GORGROND, {
 				groups = { i(118208) },	-- Broodmother's Kiss
 			}),
 			n(50985, {	-- Poundfist
-				description = "Poundfist has a respawn timer between 48-142 hours. Mount drop rate is 100% for all participants.",
+				description = POUNDFIST_HAS_A_RESPAWN_TIMER_BETWEEN_HOURS_MOUNT_DESCRIPTION,
 				coords = {
 					{ 42.0, 25.0, GORGROND },
 					{ 51.4, 43.1, GORGROND },
@@ -3798,7 +4196,7 @@ maproot(DRAENOR, GORGROND, {
 					coord = { 42.4, 54.8, GORGROND },
 				}),
 				o(236265, {	-- Aged Stone Container
-					description = "When you're inside the Fissure of Fury cave, follow the spiral path to the bottom. The treasure is in little corner nubbin in the upper-right section of the map (across from the part of the map with water on it).",
+					description = WHEN_YOURE_INSIDE_THE_FISSURE_OF_FURY_CAVE_DESCRIPTION,
 					questID = 36723,
 					coord = { 47.5, 43.7, GORGROND },
 				}),
@@ -4006,7 +4404,7 @@ maproot(DRAENOR, GORGROND, {
 					coord = { 47.2, 51.8, GORGROND },
 				}),
 				o(233505, {	-- Unknown Petrified Egg
-					description = "Inside The Forgotten Caves with Pale and Spiders.",
+					description = INSIDE_THE_FORGOTTEN_CAVES_WITH_PALE_AND_SPIDERS_DESCRIPTION,
 					questID = 36713,
 					coords = {
 						{ 51.4, 77.6, GORGROND },	-- Cave Entrance
@@ -4044,7 +4442,7 @@ maproot(DRAENOR, GORGROND, {
 				groups = { i(118715) },	-- Cracked Femur
 			}),
 			o(236169, {	-- Harvestable Precious Crystal
-				description = "Inside Glut's burrow.",
+				description = INSIDE_GLUTS_BURROW_DESCRIPTION,
 				questID = 36651,
 				coords = {
 					{ 46.1, 50.0, GORGROND },	-- Crystal
@@ -4060,7 +4458,7 @@ maproot(DRAENOR, GORGROND, {
 				coord = { 43.7, 42.5, GORGROND },
 			}),
 			o(233149, {	-- Laughing Skull Cache
-				description = "On a tree branch above these coordinates.",
+				description = ON_A_TREE_BRANCH_ABOVE_THESE_COORDINATES_DESCRIPTION,
 				questID = 35709,
 				coord = { 44.2, 74.3, GORGROND },
 			}),
@@ -4093,7 +4491,7 @@ maproot(DRAENOR, GORGROND, {
 				groups = { i(118703) },	-- Diary of Balldir Deeprock
 			}),
 			o(236149, {	-- Sasha's Secret Stash
-				description = "Hanging at the ledge of a beam. Can be accessed from the top of the tower or by precise flying.",
+				description = HANGING_AT_THE_LEDGE_OF_A_BEAM_CAN_DESCRIPTION,
 				questID = 36631,
 				coord = { 39.0, 68.1, GORGROND },
 				sym = COMMON_TREASURE_SYM,
@@ -4104,13 +4502,13 @@ maproot(DRAENOR, GORGROND, {
 				groups = { i(118713) },	-- Iron Lookout's Arbalest
 			}),
 			o(236092, {	-- Stashed Emergency Rucksack
-				description = "Tied to a rope. Jumping around required to access the platform.",
+				description = TIED_TO_A_ROPE_JUMPING_AROUND_REQUIRED_TO_DESCRIPTION,
 				questID = 36604,
 				coord = { 48.1, 93.4, GORGROND },
 				sym = COMMON_TREASURE_SYM,
 			}),
 			o(231069, {	-- Strange Looking Dagger
-				description = "Inside The Forgotten Caves with Pale and Spiders.",
+				description = INSIDE_THE_FORGOTTEN_CAVES_WITH_PALE_AND_SPIDERS_DESCRIPTION,
 				questID = 34940,
 				coords = {
 					{ 53.0, 80.0, GORGROND },	-- Dagger Location
@@ -4138,7 +4536,7 @@ maproot(DRAENOR, GORGROND, {
 				coord = { 48.9, 47.3, GORGROND },
 				groups = {
 					i(118705, {	-- Warm Goren Egg
-						description = "The egg hatches into a toy after 7 days.",
+						description = THE_EGG_HATCHES_INTO_A_TOY_AFTER_DAYS_DESCRIPTION,
 						groups = { i(118716) },	-- Goren Garb (TOY!)
 					}),
 				},

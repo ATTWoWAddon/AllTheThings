@@ -1,3 +1,23 @@
+-- Descriptions used by this file.
+local BLIZZARD_BROKE_AUTO_COMPLETE_QUESTS_SO_UNTIL_THEY_DESCRIPTION = createLocalizationString({
+	readable = "Blizzard broke auto complete quests, so until they fix that system, this can't be turne...",
+	constant = "BLIZZARD_BROKE_AUTO_COMPLETE_QUESTS_SO_UNTIL_THEY_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Blizzard broke auto complete quests, so until they fix that system, this can't be turned in.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "暴雪把任务自动完成功能弄坏了，所以在他们修复该系统之前，此任务无法交付。",
+		-- TODO: tw = "",
+	},
+});
+
 -----------------------------------------------------
 --   D U N G E O N S  &  R A I D S  M O D U L E    --
 -----------------------------------------------------
@@ -352,7 +372,7 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_T
 			n(QUESTS, {
 				q(29851, {	-- Champion of the Tournament
 					-- #if BEFORE 5.0.4
-					description = "Blizzard broke auto complete quests, so until they fix that system, this can't be turned in.",
+					description = BLIZZARD_BROKE_AUTO_COMPLETE_QUESTS_SO_UNTIL_THEY_DESCRIPTION,
 					isBounty = true,
 					-- #endif
 					qg = 34996,	-- Highlord Tirion Fordring

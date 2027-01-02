@@ -2,6 +2,44 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local DISMOUNT_AND_CLICK_THROUGH_DIALOGUE_TO_OBTAIN_QUEST_DESCRIPTION = createLocalizationString({
+	readable = "Dismount, and click through dialogue to obtain quest.",
+	constant = "DISMOUNT_AND_CLICK_THROUGH_DIALOGUE_TO_OBTAIN_QUEST_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Dismount, and click through dialogue to obtain quest.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "下坐骑，然后点击对话选项获取任务。",
+		-- TODO: tw = "",
+	},
+});
+local TAKES_DAYS_TO_TURN_INTO_THIS_DESCRIPTION = createLocalizationString({
+	readable = "Takes 3 days to turn into this.",
+	constant = "TAKES_DAYS_TO_TURN_INTO_THIS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Takes 3 days to turn into this.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "需要3天才能转化为这个。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(DRAGON_ISLES, EMERALD_DREAM, {
 	timeline = { ADDED_10_2_0 },
 	groups = {
@@ -1778,7 +1816,7 @@ maproot(DRAGON_ISLES, EMERALD_DREAM, {
 			}),
 			-- Sprout weekly?
 			q(77677, {	-- Some Water...
-				description = "Dismount, and click through dialogue to obtain quest.",
+				description = DISMOUNT_AND_CLICK_THROUGH_DIALOGUE_TO_OBTAIN_QUEST_DESCRIPTION,
 				-- sourceQuests = {
 				-- 	77283,	-- A Multi-Front Battle
 				-- 	77887,	-- 'World Quest Unlock' (spellID 421687)
@@ -1865,7 +1903,7 @@ maproot(DRAGON_ISLES, EMERALD_DREAM, {
 						},
 					}),
 					i(208647, {	-- Primed Emerald Dream Fertilizer (QI!)
-						description = "Takes 3 days to turn into this.",
+						description = TAKES_DAYS_TO_TURN_INTO_THIS_DESCRIPTION,
 						cost = { { "i", 208646, 1 } },	-- Combined Fertilizer Ingredients (QI!)
 					}),
 				},

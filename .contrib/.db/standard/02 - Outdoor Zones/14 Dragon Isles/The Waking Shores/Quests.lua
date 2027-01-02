@@ -2,6 +2,44 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local TO_OBTAIN_THIS_QUEST_YOU_MUST_ENTER_THE_DESCRIPTION = createLocalizationString({
+	readable = "To obtain this quest, you must enter the vault located at 27, 61. Once inside, head dow...",
+	constant = "TO_OBTAIN_THIS_QUEST_YOU_MUST_ENTER_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "To obtain this quest, you must enter the vault located at 27, 61. Once inside, head down the stairs and take a left, and then another left into the room. This room will have a bookshelf on it with the item to start this quest.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "要获得此任务，你必须进入位于27, 61的宝库。进入后沿楼梯下去，左转，再左转进入房间。房间里的书架上放着开始此任务所需的物品。",
+		-- TODO: tw = "",
+	},
+});
+local TALK_TO_EMILIA_BELLOCQ_AND_CHOSE_HER_DIALOGUE_DESCRIPTION = createLocalizationString({
+	readable = "Talk to Emilia Bellocq and chose her dialogue option to complete this quest and unlock...",
+	constant = "TALK_TO_EMILIA_BELLOCQ_AND_CHOSE_HER_DIALOGUE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Talk to Emilia Bellocq and chose her dialogue option to complete this quest and unlock the objects required to complete achievement Fragments of History",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "与艾米莉亚·贝洛克交谈并选择她的对话选项，完成任务并解锁完成成就“历史碎片”所需的物品。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(DRAGON_ISLES, THE_WAKING_SHORES, {
 	timeline = { ADDED_10_0_2_LAUNCH },
 	groups = {
@@ -1841,7 +1879,7 @@ maproot(DRAGON_ISLES, THE_WAKING_SHORES, {
 					},
 				}),
 				q(70268, {	-- Memories Revived
-					description = "To obtain this quest, you must enter the vault located at 27, 61. Once inside, head down the stairs and take a left, and then another left into the room. This room will have a bookshelf on it with the item to start this quest.",
+					description = TO_OBTAIN_THIS_QUEST_YOU_MUST_ENTER_THE_DESCRIPTION,
 					sourceQuests = { 70134 },	-- Memories
 					qs = 198661,	-- Partially Destroyed Diary (QS!)
 					coord = { 23.0, 60.0, THE_WAKING_SHORES },
@@ -1963,7 +2001,7 @@ maproot(DRAGON_ISLES, THE_WAKING_SHORES, {
 			header(HEADERS.Achievement, 16323, {	-- Fragments of History
 				q(70231, {	-- Talk to Emilia Bellocq
 					name = "Talk to Emilia Bellocq",
-					description = "Talk to Emilia Bellocq and chose her dialogue option to complete this quest and unlock the objects required to complete achievement Fragments of History",
+					description = TALK_TO_EMILIA_BELLOCQ_AND_CHOSE_HER_DIALOGUE_DESCRIPTION,
 					provider = { "n", 193915 },	-- Emilia Bellocq
 					coord = { 75.4, 34.0, THE_WAKING_SHORES },
 				}),

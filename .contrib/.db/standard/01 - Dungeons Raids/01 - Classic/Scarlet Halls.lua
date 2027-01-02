@@ -3,6 +3,27 @@
 -----------------------------------------------------
 
 ------ Encounter Constants ------
+
+-- Descriptions used by this file.
+local CAN_BE_LOOTED_FROM_A_BOOKSHELF_IF_THE_DESCRIPTION = createLocalizationString({
+	readable = "Can be looted from a bookshelf if the boss didn't burn them.",
+	constant = "CAN_BE_LOOTED_FROM_A_BOOKSHELF_IF_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Can be looted from a bookshelf if the boss didn't burn them.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "如果首领没有烧掉它们，可以从书架上拾取。",
+		-- TODO: tw = "",
+	},
+});
+
 local BRAUN = 660;
 local HARLAN = 654;
 local KOEGLER = 656;
@@ -37,7 +58,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 						coord = { 48.4, 20.0, SCARLET_HALLS_ATHENAEUM },
 						groups = {
 							i(82469, {	-- Ancient Tome of Teleport: Dalaran (CI!)
-								description = "Can be looted from a bookshelf if the boss didn't burn them.",
+								description = CAN_BE_LOOTED_FROM_A_BOOKSHELF_IF_THE_DESCRIPTION,
 							}),
 						},
 					}),

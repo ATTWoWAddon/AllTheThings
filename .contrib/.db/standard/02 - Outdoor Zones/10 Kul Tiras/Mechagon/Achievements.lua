@@ -2,12 +2,68 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local EACH_CRITERIA_CAN_BE_EARNED_BY_CREATING_WEAPONS_DESCRIPTION = createLocalizationString({
+	readable = "Each criteria can be earned by creating weapons with Rocket-Chief Fuselage during the T...",
+	constant = "EACH_CRITERIA_CAN_BE_EARNED_BY_CREATING_WEAPONS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Each criteria can be earned by creating weapons with Rocket-Chief Fuselage during the |cFFffd200Toys for Destruction|r daily.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "每个条件都可以在|cFFffd200毁灭玩具|r日常任务期间，与火箭主管福斯莱格一起制作武器来完成。",
+		-- TODO: tw = "",
+	},
+});
+local WHEN_YOU_FIND_SCRAPPY_USE_AN_ENERGY_CELL_DESCRIPTION = createLocalizationString({
+	readable = "When you find Scrappy, use an Energy Cell to revive him and then feed him a |CffffffffM...",
+	constant = "WHEN_YOU_FIND_SCRAPPY_USE_AN_ENERGY_CELL_DESCRIPTION",
+	export = true,
+	text = {
+		en = "When you find Scrappy, use an |cff0070ddEnergy Cell|r to revive him and then feed him a |CffffffffMechano-Treat|r. He runs around after being revived by any player, so if you can't find him try using a /tar macro in the general Rustbolt area.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "找到斯克雷皮后，使用一个|cff0070dd能量电池|r复活他，然后喂他一个|Cffffffff机甲零食|r。任何玩家复活他后，他都会四处乱跑，所以如果找不到他，可以尝试在锈栓镇一带使用 /tar 宏。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_BECOMES_A_TOY_IN_DESCRIPTION = createLocalizationString({
+	readable = "This becomes a toy in 11.1.5.",
+	constant = "THIS_BECOMES_A_TOY_IN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This becomes a toy in 11.1.5.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "此物品会在11.1.5版本中变为玩具。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(KUL_TIRAS, MECHAGON, {
 	timeline = { ADDED_8_2_0 },
 	groups = {
 		n(ACHIEVEMENTS, {
 			ach(13790, {	-- Armed for Action
-				description = "Each criteria can be earned by creating weapons with Rocket-Chief Fuselage during the |cFFffd200Toys for Destruction|r daily.",
+				description = EACH_CRITERIA_CAN_BE_EARNED_BY_CREATING_WEAPONS_DESCRIPTION,
 			}),
 			ach(13513, {	-- Available in Eight Colors (unlocks paint: Battletorn Blue)
 				sym = {{ "achievement_criteria" }},
@@ -497,7 +553,7 @@ maproot(KUL_TIRAS, MECHAGON, {
 				}),
 			}),
 			ach(13696, {	-- Scrappy's Best Friend
-				description = "When you find Scrappy, use an |cff0070ddEnergy Cell|r to revive him and then feed him a |CffffffffMechano-Treat|r. He runs around after being revived by any player, so if you can't find him try using a /tar macro in the general Rustbolt area.",
+				description = WHEN_YOU_FIND_SCRAPPY_USE_AN_ENERGY_CELL_DESCRIPTION,
 				coords = {
 					{ 70.4, 30.8, MECHAGON },
 					{ 71.8, 34.2, MECHAGON },
@@ -519,7 +575,7 @@ maproot(KUL_TIRAS, MECHAGON, {
 				groups = {
 					i(167698, {	-- Secret Fish Goggles
 						-- #if BEFORE 11.1.5
-						description = "This becomes a toy in 11.1.5.",
+						description = THIS_BECOMES_A_TOY_IN_DESCRIPTION,
 						-- #endif
 					}),
 					crit(44737, {	-- Bottom Feeding Stinkfish

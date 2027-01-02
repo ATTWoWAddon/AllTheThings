@@ -2,10 +2,84 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local NEAR_VRAXTHUL_ON_THE_EAST_SIDE_OF_A_DESCRIPTION = createLocalizationString({
+	readable = "Near Vrax'thul, on the east side of a black pillar.",
+	constant = "NEAR_VRAXTHUL_ON_THE_EAST_SIDE_OF_A_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Near Vrax'thul, on the east side of a black pillar.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在弗拉克苏尔附近，一根黑色柱子的东侧。",
+		-- TODO: tw = "",
+	},
+});
+local CAN_BE_FOUND_INSIDE_THE_IMP_CAVE_DESCRIPTION = createLocalizationString({
+	readable = "Can be found inside the imp cave.",
+	constant = "CAN_BE_FOUND_INSIDE_THE_IMP_CAVE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Can be found inside the imp cave.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "可在小鬼洞穴内找到。",
+		-- TODO: tw = "",
+	},
+});
+local NEXT_TO_THE_ALTAR_DESCRIPTION = createLocalizationString({
+	readable = "Next to the altar.",
+	constant = "NEXT_TO_THE_ALTAR_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Next to the altar.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在祭坛旁边。",
+		-- TODO: tw = "",
+	},
+});
+local LOCATED_BEHIND_THE_FEL_WATERFALL_DESCRIPTION = createLocalizationString({
+	readable = "Located behind the fel waterfall.",
+	constant = "LOCATED_BEHIND_THE_FEL_WATERFALL_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Located behind the fel waterfall.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "位于邪能瀑布后方。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(BROKEN_ISLES, ARGUS, ANTORAN_WASTES, {
 	n(TREASURES, {
 		o(277205, {	-- Ancient Legion War Cache
-			description = "You will need |cFFFFD700Light's Judgment|r to get into the cave.",
+			description = [[~L.YOU_WILL_NEED_LIGHTS_JUDGMENT_TO_GET_INTO_DESCRIPTION]],
 			coord = { 65.9, 39.9, ANTORAN_WASTES },
 			questID = 49018,
 			groups = {
@@ -14,23 +88,23 @@ maproot(BROKEN_ISLES, ARGUS, ANTORAN_WASTES, {
 			},
 		}),
 		o(277206, {	-- Fel-Bound Chest
-			description = "You will need |cFFFFD700Light's Judgment|r to get into the cave.",
+			description = [[~L.YOU_WILL_NEED_LIGHTS_JUDGMENT_TO_GET_INTO_DESCRIPTION]],
 			coord = { 52.2, 27.2, ANTORAN_WASTES },
 			questID = 49019,
 		}),
 		o(277204, {	-- Forgotten Legion Supplies
-			description = "You will need |cFFFFD700Lightforged Warframe|r to get into the cave.",
+			description = [[~L.YOU_WILL_NEED_LIGHTFORGED_WARFRAME_TO_GET_INTO_DESCRIPTION]],
 			coord = { 58.8, 59.2, ANTORAN_WASTES },
 			questID = 49017,
 		}),
 		o(276425, {	-- Intact Fiend Bone
-			description = "Near Vrax'thul, on the east side of a black pillar.",
+			description = NEAR_VRAXTHUL_ON_THE_EAST_SIDE_OF_A_DESCRIPTION,
 			cost = { { "i", 152786, 1 } },	-- Call of the Devourer
 			coord = { 52.4, 35.3, ANTORAN_WASTES },
 			groups = { i(152991) },	-- Fiend Bone
 		}),
 		o(276424, {	-- Intact Imp Bones
-			description = "Can be found inside the imp cave.",
+			description = CAN_BE_FOUND_INSIDE_THE_IMP_CAVE_DESCRIPTION,
 			cost = { { "i", 152786, 1 } },	-- Call of the Devourer
 			coords = {
 				{ 65.6, 26.3, ANTORAN_WASTES },	-- Entrance
@@ -39,13 +113,13 @@ maproot(BROKEN_ISLES, ARGUS, ANTORAN_WASTES, {
 			groups = { i(152992) },	-- Imp Bone
 		}),
 		o(276426, {	-- Intact Ur'zul Bone
-			description = "Next to the altar.",
+			description = NEXT_TO_THE_ALTAR_DESCRIPTION,
 			cost = { { "i", 152786, 1 } },	-- Call of the Devourer
 			coord = { 50.4, 56.1, ANTORAN_WASTES },
 			groups = { i(152993) },	-- Ur'zul Bone
 		}),
 		o(277207, {	-- Legion Treasure Hoard
-			description = "Located behind the fel waterfall.",
+			description = LOCATED_BEHIND_THE_FEL_WATERFALL_DESCRIPTION,
 			coord = { 49.2, 59.5, ANTORAN_WASTES },
 			questID = 49020,
 			groups = {
@@ -54,7 +128,7 @@ maproot(BROKEN_ISLES, ARGUS, ANTORAN_WASTES, {
 			},
 		}),
 		o(277346, {	-- Missing Augari Chest
-			description = "Use |cFFFFD700Shroud of Arcane Echoes|r to open the chest.",
+			description = [[~L.USE_SHROUD_OF_ARCANE_ECHOES_TO_OPEN_THE_DESCRIPTION]],
 			coord = { 57.5, 63.5, ANTORAN_WASTES },
 			questID = 49159,
 			groups = { i(153285) },	-- Augari Wakener's Mantle

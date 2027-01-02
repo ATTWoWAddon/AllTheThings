@@ -1,6 +1,27 @@
 -------------
 -- FISHING --
 -------------
+
+-- Descriptions used by this file.
+local REWARDED_FOR_FISHING_DESCRIPTION = createLocalizationString({
+	readable = "Rewarded for fishing",
+	constant = "REWARDED_FOR_FISHING_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Rewarded for fishing",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "钓鱼奖励",
+		-- TODO: tw = "",
+	},
+});
+
 CLASSIC_FISHING = {
 	r(7620, {	-- Fishing (Apprentice)
 		-- #if NOT ANYCLASSIC
@@ -101,7 +122,7 @@ MOP_FISHING = applyclassicphase(MOP_PHASE_LANDFALL, bubbleDownFiltered({ timelin
 	r(7738),	-- Fishing Poles
 }));
 DRAENOR_FISHING = applyclassicphase(WOD_PHASE_ONE, i(111356, {
-	description = "Rewarded for fishing",
+	description = REWARDED_FOR_FISHING_DESCRIPTION,
 	timeline = { ADDED_6_0_3_LAUNCH },
 	groups = {
 		r(158743, {	-- Fishing (Draenor Master)

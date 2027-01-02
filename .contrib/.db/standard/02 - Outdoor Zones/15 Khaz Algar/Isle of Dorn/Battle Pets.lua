@@ -21,7 +21,7 @@ maproot(KHAZ_ALGAR, ISLE_OF_DORN, {
 				},
 			}),
 			pet(3361, {	-- Diamond Crab (PET!)
-				description = "Backline pet only.",
+				description = [[~L.BACKLINE_PET_ONLY_DESCRIPTION]],
 			}),
 			pet(4538, {	-- Cobalt Ramolith (PET!)
 				coord = { 25.5, 62.0, ISLE_OF_DORN },

@@ -1,9 +1,30 @@
 ---------------------------------------------------
 --     P R O M O T I O N S   M O D U L E     --
 ---------------------------------------------------
+
+-- Descriptions used by this file.
+local THESE_REWARDS_ARE_AVAILABLE_TO_ANYONE_WHO_PURCHASED_DESCRIPTION = createLocalizationString({
+	readable = "These rewards are available to anyone who purchased a World of Warcraft: Forever Skybor...",
+	constant = "THESE_REWARDS_ARE_AVAILABLE_TO_ANYONE_WHO_PURCHASED_DESCRIPTION",
+	export = true,
+	text = {
+		en = "These rewards are available to anyone who purchased a World of Warcraft: Forever Skyborne Heroic Pack, Skyborne Epic Pack or Warcraft Forever Collection.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "这些奖励面向所有购买了《魔兽世界：无限》苍穹英雄礼包、苍穹史诗礼包或《魔兽永恒》典藏合集的玩家。",
+		-- TODO: tw = "",
+	},
+});
+
 root(ROOTS.Promotions, n(COLLECTORS_EDITION, bubbleDownSelf({ u = REAL_MONEY }, {
 	n(WORLD_OF_WARCRAFT_FOREVER_COLLECTORS, {
-		description = "These rewards are available to anyone who purchased a World of Warcraft: Forever Skyborne Heroic Pack, Skyborne Epic Pack or Warcraft Forever Collection.",
+		description = THESE_REWARDS_ARE_AVAILABLE_TO_ANYONE_WHO_PURCHASED_DESCRIPTION,
 		timeline = { TIMELINE.ADDED_1_60_1 },
 		groups = {
 			n(HEROIC_EDITION, {	-- Skyborne Heroic Pack
@@ -27,7 +48,7 @@ root(ROOTS.Promotions, n(COLLECTORS_EDITION, bubbleDownSelf({ u = REAL_MONEY }, 
 	expansion(EXPANSION.CLASSIC, {
 		n(REWARDS, {
 			timeline = { TIMELINE.REMOVED_1_60_1 },
-			description = "These rewards were made available to anyone who purchased an original Collector's Edition of World of Warcraft.\n\nThere may still be copies online, but expect to lose a sizable chunk of real world currency for it.",
+			description = [[~L.THESE_REWARDS_WERE_MADE_AVAILABLE_TO_ANYONE_WHO_DESCRIPTION]],
 			groups = {
 				i(13584),	-- Mini Diablo (PET!)
 				i(13583),	-- Panda Cub (PET!)

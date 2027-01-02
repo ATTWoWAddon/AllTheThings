@@ -2,6 +2,170 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local INTERACT_WITH_BLACK_BLOOD_EXTRACTORS_IN_AREA_OR_DESCRIPTION = createLocalizationString({
+	readable = "Interact with Black Blood Extractors in area or stand in Black Blood pools until you re...",
+	constant = "INTERACT_WITH_BLACK_BLOOD_EXTRACTORS_IN_AREA_OR_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Interact with Black Blood Extractors in area or stand in Black Blood pools until you reach at least 50 Unseeming Shift debuff to see Corrupted Memory near the cache. Kill it to obtain key for cache.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "与区域内的黑血提取器互动，或站在黑血池中，直到获得至少50层“无明异变”减益效果，才能看到宝箱附近的腐化记忆。击杀它即可获得宝箱钥匙。",
+		-- TODO: tw = "",
+	},
+});
+local BELOW_THE_TERRACE_HANGING_FROM_THE_CEILING_DESCRIPTION = createLocalizationString({
+	readable = "Below the terrace, hanging from the ceiling.",
+	constant = "BELOW_THE_TERRACE_HANGING_FROM_THE_CEILING_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Below the terrace, hanging from the ceiling.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在露台下方，悬挂在天花板上。",
+		-- TODO: tw = "",
+	},
+});
+local ABOVE_ON_A_WEB_NEAR_THE_CEILING_DESCRIPTION = createLocalizationString({
+	readable = "Above on a web, near the ceiling.",
+	constant = "ABOVE_ON_A_WEB_NEAR_THE_CEILING_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Above on a web, near the ceiling.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在上方，靠近天花板的一张蛛网上。",
+		-- TODO: tw = "",
+	},
+});
+local BELOW_HANGING_FROM_A_BRIDGE_DESCRIPTION = createLocalizationString({
+	readable = "Below, hanging from a bridge.",
+	constant = "BELOW_HANGING_FROM_A_BRIDGE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Below, hanging from a bridge.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在下方，悬挂在一座桥上。",
+		-- TODO: tw = "",
+	},
+});
+local RESPAWN_TIMER_AROUND_MINUTES_DESCRIPTION = createLocalizationString({
+	readable = "Respawn timer around 5 minutes.",
+	constant = "RESPAWN_TIMER_AROUND_MINUTES_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Respawn timer around 5 minutes.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "刷新时间约为5分钟。",
+		-- TODO: tw = "",
+	},
+});
+local HAS_A_CHANCE_TO_SPAWN_INSTEAD_OF_SUREKI_DESCRIPTION = createLocalizationString({
+	readable = "Has a chance to spawn instead of Sureki Strongbox randomly throughout the zone.",
+	constant = "HAS_A_CHANCE_TO_SPAWN_INSTEAD_OF_SUREKI_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Has a chance to spawn instead of Sureki Strongbox randomly throughout the zone.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在该区域各处随机刷新时，有几率替代苏雷基保险箱出现。",
+		-- TODO: tw = "",
+	},
+});
+local ITS_A_TRAP_NAVIGATE_THROUGH_THE_WEB_TRAPS_DESCRIPTION = createLocalizationString({
+	readable = "IT'S A TRAP! Navigate through the web traps to get to the treasure.",
+	constant = "ITS_A_TRAP_NAVIGATE_THROUGH_THE_WEB_TRAPS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "IT'S A TRAP! Navigate through the web traps to get to the treasure.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "这是个陷阱！穿过蛛网陷阱才能到达宝藏。",
+		-- TODO: tw = "",
+	},
+});
+local ONE_OF_THREE_SILK_SCRAPS_REQUIRED_TO_OPEN_DESCRIPTION = createLocalizationString({
+	readable = "One of three Silk Scraps required to open 'Weaving Supplies'.",
+	constant = "ONE_OF_THREE_SILK_SCRAPS_REQUIRED_TO_OPEN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "One of three Silk Scraps required to open 'Weaving Supplies'.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "打开“织造补给品”所需的三块丝绸碎片之一。",
+		-- TODO: tw = "",
+	},
+});
+local COLLECT_COLORED_SILK_SCRAP_FROM_THE_NEARBY_PLATFORM_DESCRIPTION = createLocalizationString({
+	readable = "Collect colored Silk Scrap from the nearby platform in order to open the treasure chest.",
+	constant = "COLLECT_COLORED_SILK_SCRAP_FROM_THE_NEARBY_PLATFORM_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Collect colored Silk Scrap from the nearby platform in order to open the treasure chest.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "从附近的平台上收集彩色丝绸碎片，以打开宝箱。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(KHAZ_ALGAR, AZJ_KAHET, {
 	n(TREASURES, {
 		o(446419, {	-- Concealed Contraband
@@ -24,7 +188,7 @@ maproot(KHAZ_ALGAR, AZJ_KAHET, {
 			},
 		}),
 		o(446404, {	-- Memory Cache
-			description = "Interact with Black Blood Extractors in area or stand in Black Blood pools until you reach at least 50 Unseeming Shift debuff to see Corrupted Memory near the cache. Kill it to obtain key for cache.",
+			description = INTERACT_WITH_BLACK_BLOOD_EXTRACTORS_IN_AREA_OR_DESCRIPTION,
 			coord = { 62.7, 87.9, AZJ_KAHET_LOWER },
 			questID = 82520,
 			crs = { 223908 },	-- Corrupted Memory
@@ -38,12 +202,12 @@ maproot(KHAZ_ALGAR, AZJ_KAHET, {
 			questID = 82722,
 		}),
 		o(446101, {	-- Nerubian Offerings
-			description = "Below the terrace, hanging from the ceiling.",
+			description = BELOW_THE_TERRACE_HANGING_FROM_THE_CEILING_DESCRIPTION,
 			coord = { 31.6, 20.7, NERUBAR },
 			questID = 82720,
 		}),
 		o(446423, {	-- Nest Egg
-			description = "Above on a web, near the ceiling.",
+			description = ABOVE_ON_A_WEB_NEAR_THE_CEILING_DESCRIPTION,
 			coord = { 49.5, 43.73, AZJ_KAHET },
 			questID = 82529,
 			groups = {
@@ -51,19 +215,19 @@ maproot(KHAZ_ALGAR, AZJ_KAHET, {
 			},
 		}),
 		o(446135, {	-- Niffen Stash
-			description = "Below, hanging from a bridge.",
+			description = BELOW_HANGING_FROM_A_BRIDGE_DESCRIPTION,
 			coord = { 54.5, 50.81, AZJ_KAHET },
 			questID = 82721,
 		}),
 		o(445360, {	-- Pilfered Loot
-			description = "Respawn timer around 5 minutes.",
+			description = RESPAWN_TIMER_AROUND_MINUTES_DESCRIPTION,
 			coords = {	-- Spawn points shared with Stashed Loot
 				{ 22.9, 50.3, AZJ_KAHET },	-- Inside Wildcamp Or'lay
 				{ 76.4, 58.1, AZJ_KAHET },	-- Inside the cave in Mmarl
 			},
 		}),
 		o(445275, {	-- Royal Sureki Strongbox
-			description = "Has a chance to spawn instead of Sureki Strongbox randomly throughout the zone.",
+			description = HAS_A_CHANCE_TO_SPAWN_INSTEAD_OF_SUREKI_DESCRIPTION,
 			maps = { AZJ_KAHET },
 		}),
 		o(446299, {	-- Silk-spun Supplies
@@ -72,18 +236,18 @@ maproot(KHAZ_ALGAR, AZJ_KAHET, {
 			questID = 82719,
 		}),
 		o(444844, {	-- Stashed Loot
-			description = "Respawn timer around 5 minutes.",
+			description = RESPAWN_TIMER_AROUND_MINUTES_DESCRIPTION,
 			coords = {	-- Spawn points shared with Pilfered Loot
 				{ 22.9, 50.3, AZJ_KAHET },	-- Inside Wildcamp Or'lay
 				{ 76.4, 58.1, AZJ_KAHET },	-- Inside the cave in Mmarl
 			},
 		}),
 		o(444800, {	-- Sureki Strongbox
-			description = "Spawns randomly throughout the zone.",
+			description = [[~L.SPAWNS_RANDOMLY_THROUGHOUT_THE_ZONE_DESCRIPTION]],
 			maps = { AZJ_KAHET },
 		}),
 		o(446421, {	-- Trapped Trove
-			description = "IT'S A TRAP! Navigate through the web traps to get to the treasure.",
+			description = ITS_A_TRAP_NAVIGATE_THROUGH_THE_WEB_TRAPS_DESCRIPTION,
 			coord = { 67.4, 74.4, NERUBAR },
 			-- INFO: This is the HQT that triggers ingame when you loot it (Confirmed by Braghe, 2024-08-10)
 			questID = 82727,
@@ -111,28 +275,28 @@ maproot(KHAZ_ALGAR, AZJ_KAHET, {
 		}),
 		-- I know these three are out of order here but they are related to the "Weaving Supplies". -Exodius
 		o(446437, {	-- Crimson Thread
-			description = "One of three Silk Scraps required to open 'Weaving Supplies'.",
+			description = ONE_OF_THREE_SILK_SCRAPS_REQUIRED_TO_OPEN_DESCRIPTION,
 			coord = { 72.7, 39.7, AZJ_KAHET },
 			groups = {
 				i(223902),	-- Crimson Silk Scrap
 			},
 		}),
 		o(446438, {	-- Gold Thread
-			description = "One of three Silk Scraps required to open 'Weaving Supplies'.",
+			description = ONE_OF_THREE_SILK_SCRAPS_REQUIRED_TO_OPEN_DESCRIPTION,
 			coord = { 74.2, 37.7, AZJ_KAHET },
 			groups = {
 				i(223903),	-- Gold Silk Scrap
 			},
 		}),
 		o(446435, {	-- Violet Thread
-			description = "One of three Silk Scraps required to open 'Weaving Supplies'.",
+			description = ONE_OF_THREE_SILK_SCRAPS_REQUIRED_TO_OPEN_DESCRIPTION,
 			coord = { 74.8, 42.9, AZJ_KAHET },
 			groups = {
 				i(223901),	-- Violet Silk Scrap
 			},
 		}),
 		o(446420, {	-- "Weaving Supplies"
-			description = "Collect colored Silk Scrap from the nearby platform in order to open the treasure chest.",
+			description = COLLECT_COLORED_SILK_SCRAP_FROM_THE_NEARBY_PLATFORM_DESCRIPTION,
 			questID = 82527,
 			coord = { 78.6, 33.2, AZJ_KAHET },
 			cost = {
@@ -195,7 +359,7 @@ maproot(KHAZ_ALGAR, AZJ_KAHET, {
 			questID = 82079,
 			-- #if AFTER 11.0.2.56313
 			-- #if BEFORE 11.0.7
-			description = "This object for its achievement is currently disabled by Blizzard and will be readded in a future patch.",
+			description = [[~L.THIS_OBJECT_FOR_ITS_ACHIEVEMENT_IS_CURRENTLY_DISABLED_DESCRIPTION]],
 			-- #endif
 			-- #endif
 			timeline = { ADDED_11_0_2, "removed 11.0.2.56313", ADDED_11_0_7 },
@@ -205,7 +369,7 @@ maproot(KHAZ_ALGAR, AZJ_KAHET, {
 			questID = 82069,
 			-- #if AFTER 11.0.2.56313
 			-- #if BEFORE 11.0.7
-			description = "This object for its achievement is currently disabled by Blizzard and will be readded in a future patch.",
+			description = [[~L.THIS_OBJECT_FOR_ITS_ACHIEVEMENT_IS_CURRENTLY_DISABLED_DESCRIPTION]],
 			-- #endif
 			-- #endif
 			timeline = { ADDED_11_0_2, "removed 11.0.2.56313", ADDED_11_0_7 },
@@ -215,7 +379,7 @@ maproot(KHAZ_ALGAR, AZJ_KAHET, {
 			questID = 82067,
 			-- #if AFTER 11.0.2.56313
 			-- #if BEFORE 11.0.7
-			description = "This object for its achievement is currently disabled by Blizzard and will be readded in a future patch.",
+			description = [[~L.THIS_OBJECT_FOR_ITS_ACHIEVEMENT_IS_CURRENTLY_DISABLED_DESCRIPTION]],
 			-- #endif
 			-- #endif
 			timeline = { ADDED_11_0_2, "removed 11.0.2.56313", ADDED_11_0_7 },
@@ -225,7 +389,7 @@ maproot(KHAZ_ALGAR, AZJ_KAHET, {
 			questID = 82085,
 			-- #if AFTER 11.0.2.56313
 			-- #if BEFORE 11.0.7
-			description = "This object for its achievement is currently disabled by Blizzard and will be readded in a future patch.",
+			description = [[~L.THIS_OBJECT_FOR_ITS_ACHIEVEMENT_IS_CURRENTLY_DISABLED_DESCRIPTION]],
 			-- #endif
 			-- #endif
 			timeline = { ADDED_11_0_2, "removed 11.0.2.56313", ADDED_11_0_7 },
@@ -235,7 +399,7 @@ maproot(KHAZ_ALGAR, AZJ_KAHET, {
 			questID = 82082,
 			-- #if AFTER 11.0.2.56313
 			-- #if BEFORE 11.0.7
-			description = "This object for its achievement is currently disabled by Blizzard and will be readded in a future patch.",
+			description = [[~L.THIS_OBJECT_FOR_ITS_ACHIEVEMENT_IS_CURRENTLY_DISABLED_DESCRIPTION]],
 			-- #endif
 			-- #endif
 			timeline = { ADDED_11_0_2, "removed 11.0.2.56313", ADDED_11_0_7 },

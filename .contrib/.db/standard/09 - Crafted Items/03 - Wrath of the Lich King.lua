@@ -1,6 +1,621 @@
 ---------------------------------------------
 --    C R A F T A B L E S   M O D U L E    --
 ---------------------------------------------
+
+-- Descriptions used by this file.
+local OBTAINED_FROM_DISENCHANTING_UNCOMMON_GREEN_QUALITY_WOTLK_GARMENT_DESCRIPTION = createLocalizationString({
+	readable = "Obtained from disenchanting uncommon (green) quality WotLK garments, amulets, rings, sh...",
+	constant = "OBTAINED_FROM_DISENCHANTING_UNCOMMON_GREEN_QUALITY_WOTLK_GARMENT_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Obtained from disenchanting uncommon (green) quality WotLK garments, amulets, rings, shields and off-hand frills.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "通过附魔分解巫妖王之怒的优秀（绿色）品质护甲、项链、戒指、盾牌和副手物品获得。",
+		-- TODO: tw = "",
+	},
+});
+local OBTAINED_FROM_DISENCHANTING_UNCOMMON_GREEN_QUALITY_WOTLK_G_0169F_DESCRIPTION = createLocalizationString({
+	readable = "Obtained from disenchanting uncommon (green) quality WotLK garments, amulets, rings, sh...",
+	constant = "OBTAINED_FROM_DISENCHANTING_UNCOMMON_GREEN_QUALITY_WOTLK_G_0169F_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Obtained from disenchanting uncommon (green) quality WotLK garments, amulets, rings, shields and off-hand frills within the ilvl bracket 130-182.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "通过附魔分解物品等级范围130-182内的巫妖王之怒优秀（绿色）品质护甲、项链、戒指、盾牌和副手物品获得。",
+		-- TODO: tw = "",
+	},
+});
+local OBTAINED_FROM_DISENCHANTING_UNCOMMON_GREEN_QUALITY_WOTLK_WEAPONS_DESCRIPTION = createLocalizationString({
+	readable = "Obtained from disenchanting uncommon (green) quality WotLK weapons, except shields and...",
+	constant = "OBTAINED_FROM_DISENCHANTING_UNCOMMON_GREEN_QUALITY_WOTLK_WEAPONS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Obtained from disenchanting uncommon (green) quality WotLK weapons, except shields and off-hand frills.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "通过附魔分解巫妖王之怒的优秀（绿色）品质武器获得，盾牌和副手物品除外。",
+		-- TODO: tw = "",
+	},
+});
+local OBTAINED_FROM_DISENCHANTING_UNCOMMON_GREEN_QUALITY_WOTLK_W_B2ACB_DESCRIPTION = createLocalizationString({
+	readable = "Obtained from disenchanting uncommon (green) quality WotLK weapons within the ilvl brac...",
+	constant = "OBTAINED_FROM_DISENCHANTING_UNCOMMON_GREEN_QUALITY_WOTLK_W_B2ACB_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Obtained from disenchanting uncommon (green) quality WotLK weapons within the ilvl bracket 154-182, except shields and off-hand frills.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "通过附魔分解物品等级范围154-182的巫妖王之怒优秀（绿色）品质武器获得，盾牌和副手物品除外。",
+		-- TODO: tw = "",
+	},
+});
+local OBTAINED_FROM_DISENCHANTING_UNCOMMON_GREEN_QUALITY_WOTLK_W_68121_DESCRIPTION = createLocalizationString({
+	readable = "Obtained from disenchanting uncommon (green) quality WotLK weapons, except shields and...",
+	constant = "OBTAINED_FROM_DISENCHANTING_UNCOMMON_GREEN_QUALITY_WOTLK_W_68121_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Obtained from disenchanting uncommon (green) quality WotLK weapons, except shields and off-hand frills. This gives you Greater Cosmic Essence which you then have to split into Lesser Cosmic Essence.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "通过附魔分解巫妖王之怒的优秀（绿色）品质武器获得，盾牌和副手物品除外。这会产出强效宇宙精华，随后你需要将其分裂为次级宇宙精华。",
+		-- TODO: tw = "",
+	},
+});
+local OBTAINED_FROM_DISENCHANTING_UNCOMMON_GREEN_QUALITY_WOTLK_W_7D224_DESCRIPTION = createLocalizationString({
+	readable = "Obtained from disenchanting uncommon (green) quality WotLK weapons within the ilvl brac...",
+	constant = "OBTAINED_FROM_DISENCHANTING_UNCOMMON_GREEN_QUALITY_WOTLK_W_7D224_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Obtained from disenchanting uncommon (green) quality WotLK weapons within the ilvl bracket 130-150, except shields and off-hand frills.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "通过附魔分解物品等级范围130-150的巫妖王之怒优秀（绿色）品质武器获得，盾牌和副手物品除外。",
+		-- TODO: tw = "",
+	},
+});
+local OBTAINED_FROM_DISENCHANTING_ALL_EPIC_PURPLE_QUALITY_WOTLK_DESCRIPTION = createLocalizationString({
+	readable = "Obtained from disenchanting all epic (purple) quality WotLK gear.",
+	constant = "OBTAINED_FROM_DISENCHANTING_ALL_EPIC_PURPLE_QUALITY_WOTLK_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Obtained from disenchanting all epic (purple) quality WotLK gear.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "通过附魔分解所有巫妖王之怒史诗（紫色）品质装备获得。",
+		-- TODO: tw = "",
+	},
+});
+local OBTAINED_FROM_DISENCHANTING_ALL_EPIC_PURPLE_QUALITY_WOTLK_33BC3_DESCRIPTION = createLocalizationString({
+	readable = "Obtained from disenchanting all epic (purple) quality WotLK gear within the ilvl bracke...",
+	constant = "OBTAINED_FROM_DISENCHANTING_ALL_EPIC_PURPLE_QUALITY_WOTLK_33BC3_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Obtained from disenchanting all epic (purple) quality WotLK gear within the ilvl bracket 200-225.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "通过附魔分解物品等级范围200-225内的所有巫妖王之怒史诗（紫色）品质装备获得。",
+		-- TODO: tw = "",
+	},
+});
+local OBTAINED_FROM_DISENCHANTING_ALL_RARE_BLUE_QUALITY_WOTLK_DESCRIPTION = createLocalizationString({
+	readable = "Obtained from disenchanting all rare (blue) quality WotLK gear.",
+	constant = "OBTAINED_FROM_DISENCHANTING_ALL_RARE_BLUE_QUALITY_WOTLK_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Obtained from disenchanting all rare (blue) quality WotLK gear.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "通过附魔分解所有巫妖王之怒精良（蓝色）品质装备获得。",
+		-- TODO: tw = "",
+	},
+});
+local OBTAINED_FROM_DISENCHANTING_ALL_RARE_BLUE_QUALITY_WOTLK_E03CA_DESCRIPTION = createLocalizationString({
+	readable = "Obtained from disenchanting all rare (blue) quality WotLK gear within the ilvl bracket...",
+	constant = "OBTAINED_FROM_DISENCHANTING_ALL_RARE_BLUE_QUALITY_WOTLK_E03CA_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Obtained from disenchanting all rare (blue) quality WotLK gear within the ilvl bracket 167-200.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "通过附魔分解物品等级范围167-200内的所有巫妖王之怒精良（蓝色）品质装备获得。",
+		-- TODO: tw = "",
+	},
+});
+local SEEMINGLY_NO_LONGER_OBTAINABLE_BUT_FROM_NICHE_MEANS_DESCRIPTION = createLocalizationString({
+	readable = "Seemingly no longer obtainable but from niche means, there never was any use for them b...",
+	constant = "SEEMINGLY_NO_LONGER_OBTAINABLE_BUT_FROM_NICHE_MEANS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Seemingly no longer obtainable but from niche means, there never was any use for them but to convert into Dream Shards.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "似乎已不再通过常规途径获得，只可能从某些小众途径获取；它们除了转化为梦境碎片外从未有其他用途。",
+		-- TODO: tw = "",
+	},
+});
+local OBTAINED_FROM_DISENCHANTING_ALL_RARE_BLUE_QUALITY_WOTLK_1F24D_DESCRIPTION = createLocalizationString({
+	readable = "Obtained from disenchanting all rare (blue) quality WotLK gear within the ilvl bracket...",
+	constant = "OBTAINED_FROM_DISENCHANTING_ALL_RARE_BLUE_QUALITY_WOTLK_1F24D_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Obtained from disenchanting all rare (blue) quality WotLK gear within the ilvl bracket 130-166.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "通过附魔分解物品等级范围130-166内的所有巫妖王之怒精良（蓝色）品质装备获得。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_ITEM_WAS_MADE_REDUNDANT_WITH_DRAGONFLIGHT_AND_DESCRIPTION = createLocalizationString({
+	readable = "This item was made redundant with Dragonflight and cannot be equipped as a profession t...",
+	constant = "THIS_ITEM_WAS_MADE_REDUNDANT_WITH_DRAGONFLIGHT_AND_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This item was made redundant with Dragonflight and cannot be equipped as a profession tool. Thus its gathering skill bonus is no longer recognised and have no uses but leveling up Northrend Engineering.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "该物品在巨龙时代中已变得多余，无法作为专业技能工具装备。因此其采集技能加成不再生效，除了提升诺森德工程学外别无他用。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_ITEM_WAS_MADE_REDUNDANT_WITH_DRAGONFLIGHT_AND_EB741_DESCRIPTION = createLocalizationString({
+	readable = "This item was made redundant with Dragonflight and cannot be equipped as a profession t...",
+	constant = "THIS_ITEM_WAS_MADE_REDUNDANT_WITH_DRAGONFLIGHT_AND_EB741_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This item was made redundant with Dragonflight and cannot be equipped as a profession tool, despite being recognised as a blacksmith hammer. Its mining skill bonus is no longer recognised.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "该物品在巨龙时代中已变得多余，无法作为专业技能工具装备，尽管它仍被认定为铁匠锤。其采矿技能加成不再生效。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_STILL_ISNT_A_TOY_BLIZZARD_DESCRIPTION = createLocalizationString({
+	readable = "This still isn't a toy... BLIZZARD.",
+	constant = "THIS_STILL_ISNT_A_TOY_BLIZZARD_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This still isn't a toy... BLIZZARD.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "这仍然不是玩具……暴雪。",
+		-- TODO: tw = "",
+	},
+});
+local TOO_FEW_AND_FAR_BETWEEN_TO_BE_RELIABLY_DESCRIPTION = createLocalizationString({
+	readable = "Too few and far between to be reliably farmed on it's own.",
+	constant = "TOO_FEW_AND_FAR_BETWEEN_TO_BE_RELIABLY_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Too few and far between to be reliably farmed on it's own.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "数量过于稀少且分布零散，无法单独可靠地刷取。",
+		-- TODO: tw = "",
+	},
+});
+local KILL_AN_ANIMAL_AND_THEN_SWIM_IN_A_DESCRIPTION = createLocalizationString({
+	readable = "Kill an animal and then swim in a body of water to create a pool to fish from.",
+	constant = "KILL_AN_ANIMAL_AND_THEN_SWIM_IN_A_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Kill an animal and then swim in a body of water to create a pool to fish from.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "击杀一只动物，然后游到水域中，即可生成一个可供钓鱼的鱼群。",
+		-- TODO: tw = "",
+	},
+});
+local THE_SCHOOLS_HAVE_SHARED_SPAWN_WITH_MOONGLOW_CUTTLEFISH_DESCRIPTION = createLocalizationString({
+	readable = "The schools have shared spawn with Moonglow Cuttlefish Schools. Borean Tundra have most...",
+	constant = "THE_SCHOOLS_HAVE_SHARED_SPAWN_WITH_MOONGLOW_CUTTLEFISH_DESCRIPTION",
+	export = true,
+	text = {
+		en = "The schools have shared spawn with Moonglow Cuttlefish Schools. Borean Tundra have most schools.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "这种鱼群与月光墨鱼群共享刷新点。北风苔原的鱼群最多。",
+		-- TODO: tw = "",
+	},
+});
+local CAN_BE_CAUGHT_IN_SCHOOLS_OR_OPEN_WATER_DESCRIPTION = createLocalizationString({
+	readable = "Can be caught in schools or open water in Northrend.",
+	constant = "CAN_BE_CAUGHT_IN_SCHOOLS_OR_OPEN_WATER_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Can be caught in schools or open water in Northrend.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "可在诺森德的鱼群或开阔水域钓到。",
+		-- TODO: tw = "",
+	},
+});
+local SCHOOLS_CAN_BE_FOUND_IN_INLAND_WATERS_DESCRIPTION = createLocalizationString({
+	readable = "Schools can be found in inland waters.",
+	constant = "SCHOOLS_CAN_BE_FOUND_IN_INLAND_WATERS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Schools can be found in inland waters.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "鱼群出现在内陆水域。",
+		-- TODO: tw = "",
+	},
+});
+local CAN_BE_CAUGHT_IN_THE_FOUNTAIN_DESCRIPTION = createLocalizationString({
+	readable = "Can be caught in the fountain.",
+	constant = "CAN_BE_CAUGHT_IN_THE_FOUNTAIN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Can be caught in the fountain.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "可在喷泉中钓到。",
+		-- TODO: tw = "",
+	},
+});
+local CAN_BE_CAUGHT_IN_ANY_WATERS_ON_BOTH_DESCRIPTION = createLocalizationString({
+	readable = "Can be caught in any waters on both WotLK and Legion Dalaran.",
+	constant = "CAN_BE_CAUGHT_IN_ANY_WATERS_ON_BOTH_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Can be caught in any waters on both WotLK and Legion Dalaran.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "可在巫妖王之怒和军团再临的达拉然的任意水域钓到。",
+		-- TODO: tw = "",
+	},
+});
+local THE_SCHOOLS_HAVE_SHARED_SPAWN_WITH_DEEP_SEA_DESCRIPTION = createLocalizationString({
+	readable = "The schools have shared spawn with Deep Sea Monsterbelly Schools. Borean Tundra have mo...",
+	constant = "THE_SCHOOLS_HAVE_SHARED_SPAWN_WITH_DEEP_SEA_DESCRIPTION",
+	export = true,
+	text = {
+		en = "The schools have shared spawn with Deep Sea Monsterbelly Schools. Borean Tundra have most schools.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "这种鱼群与深海巨腹鱼群共享刷新点。北风苔原的鱼群最多。",
+		-- TODO: tw = "",
+	},
+});
+local EAT_THIS_BEFORE_IT_DESPAWNS_DESCRIPTION = createLocalizationString({
+	readable = "Eat this before it despawns!",
+	constant = "EAT_THIS_BEFORE_IT_DESPAWNS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Eat this before it despawns!",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在消失前吃掉它！",
+		-- TODO: tw = "",
+	},
+});
+local CAN_BE_CAUGHT_ON_THE_SEASIDE_AROUND_NORTHREND_DESCRIPTION = createLocalizationString({
+	readable = "Can be caught on the seaside around Northrend.",
+	constant = "CAN_BE_CAUGHT_ON_THE_SEASIDE_AROUND_NORTHREND_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Can be caught on the seaside around Northrend.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "可在诺森德周边的海边钓到。",
+		-- TODO: tw = "",
+	},
+});
+local CAN_BE_CAUGHT_OUTSIDE_VIOLET_HOLD_ON_BOTH_DESCRIPTION = createLocalizationString({
+	readable = "Can be caught outside Violet Hold on both WotLK and Legion Dalaran.",
+	constant = "CAN_BE_CAUGHT_OUTSIDE_VIOLET_HOLD_ON_BOTH_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Can be caught outside Violet Hold on both WotLK and Legion Dalaran.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "可在巫妖王之怒和军团再临的达拉然的紫罗兰监狱外钓到。",
+		-- TODO: tw = "",
+	},
+});
+local IS_OBTAINED_FROM_GATHERING_OTHER_HERBS_DESCRIPTION = createLocalizationString({
+	readable = "Is obtained from gathering other herbs.",
+	constant = "IS_OBTAINED_FROM_GATHERING_OTHER_HERBS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Is obtained from gathering other herbs.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "通过采集其他草药获得。",
+		-- TODO: tw = "",
+	},
+});
+local CAN_UNCOMMONLY_BE_LOOTED_WHEN_GATHERING_WOTLK_HERBS_DESCRIPTION = createLocalizationString({
+	readable = "Can uncommonly be looted when gathering WotLK herbs.",
+	constant = "CAN_UNCOMMONLY_BE_LOOTED_WHEN_GATHERING_WOTLK_HERBS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Can uncommonly be looted when gathering WotLK herbs.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "采集巫妖王之怒的草药时偶尔可拾取。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_VERSION_OF_THE_OFF_HAND_IS_A_DESCRIPTION = createLocalizationString({
+	readable = "This version of the off-hand is a placeholder for the four available versions of it, an...",
+	constant = "THIS_VERSION_OF_THE_OFF_HAND_IS_A_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This version of the off-hand is a placeholder for the four available versions of it, and crafting it gives you a random one of the four. The four available versions of the off-hands have the same stats, but offer a different coloured giant wholf.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "该版本的副手物品是四种可用版本的占位符，制作它会随机获得四种之一。四种可用副手版本属性相同，但提供的巨型狼颜色不同。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_GEM_IS_MOST_RELIABLY_OBTAINED_FROM_ICY_DESCRIPTION = createLocalizationString({
+	readable = "This gem is most reliably obtained from Icy Prism with Jewelcrafting, prospecting Saron...",
+	constant = "THIS_GEM_IS_MOST_RELIABLY_OBTAINED_FROM_ICY_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This gem is most reliably obtained from Icy Prism with Jewelcrafting, prospecting Saronite and Titanium Ores offering the second best drop rate.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "该宝石最可靠的获取方式是通过珠宝加工的冰冻棱柱，而通过珠宝加工选矿萨隆邪铁矿石和泰坦神铁矿石则是第二高的掉落率。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_GEM_IS_MOST_RELIABLY_OBTAINED_FROM_TRANSMUTATION_DESCRIPTION = createLocalizationString({
+	readable = "This gem is most reliably obtained from transmutation with Alchemy, while prospecting T...",
+	constant = "THIS_GEM_IS_MOST_RELIABLY_OBTAINED_FROM_TRANSMUTATION_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This gem is most reliably obtained from transmutation with Alchemy, while prospecting Titanium Ores with Jewelcrafting offers the second best drop rate (5%).",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "该宝石最可靠的获取方式是通过炼金术转化，而通过珠宝加工选矿泰坦神铁矿石则是第二高的掉落率（5%）。",
+		-- TODO: tw = "",
+	},
+});
+local THE_FOLLOWING_ITEMS_CAN_BE_GATHERED_BY_SKINNING_01C9E_DESCRIPTION = createLocalizationString({
+	readable = "The following items can be gathered by skinning creatures on Northrend. Note that Borea...",
+	constant = "THE_FOLLOWING_ITEMS_CAN_BE_GATHERED_BY_SKINNING_01C9E_DESCRIPTION",
+	export = true,
+	text = {
+		en = "The following items can be gathered by skinning creatures on Northrend. Note that Borean Leather is the most common reagent to get from skinning. All other skinned reagents have a lower than 100% drop chance from skinning the respective mobs, thus you must expect having to skin multiple creatures to obtain the reagent.\n\nThis header will often not show everything uncollected it contains, even when enabling 'Debug Mode'. The best way to track specific reagents is to do /att item:[itemID] or pop out this header.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "以下物品可通过在诺森德剥皮生物获得。请注意，北地皮是剥皮最常见的材料。所有其他剥皮材料从相应怪物身上剥取的掉落率均低于100%，因此你可能需要剥多只生物才能获得。\n\n此标题通常不会显示其中包含的所有未收集物品，即使启用了“调试模式”。追踪特定材料的最佳方式是输入 /att item:[itemID] 或将此标题弹出查看。",
+		-- TODO: tw = "",
+	},
+});
+local ARCTIC_FUR_IS_A_RARE_SKINNED_DROP_FROM_DESCRIPTION = createLocalizationString({
+	readable = "Arctic Fur is a rare skinned drop from any skinnable creatures.",
+	constant = "ARCTIC_FUR_IS_A_RARE_SKINNED_DROP_FROM_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Arctic Fur is a rare skinned drop from any skinnable creatures.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "极地毛皮是从任意可剥皮生物身上剥取到的稀有掉落。",
+		-- TODO: tw = "",
+	},
+});
+local CAN_BE_SKINNED_FROM_ANY_SKINNABLE_WOTLK_MOBS_DESCRIPTION = createLocalizationString({
+	readable = "Can be skinned from any skinnable WotLK mobs.",
+	constant = "CAN_BE_SKINNED_FROM_ANY_SKINNABLE_WOTLK_MOBS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Can be skinned from any skinnable WotLK mobs.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "可从巫妖王之怒任意可剥皮的怪物身上剥取。",
+		-- TODO: tw = "",
+	},
+});
+
 root(ROOTS.Craftables, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_ONE, timelineSelf({ timeline = { ADDED_3_0_3 } }, {
 	i(180055, {timeline = { ADDED_9_0_1 }}),	-- Relic of the Past I
 	i(180057, {timeline = { ADDED_9_0_1 }}),	-- Relic of the Past II
@@ -195,14 +810,14 @@ root(ROOTS.Craftables, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_
 	prof(BLACKSMITHING, {
 		-- #if BEFORE CATA
 		prof(9788, {	-- Armorsmith
-			description = "These items can only be crafted by Blacksmiths who have completed the Art of the Armorsmith quest chain.",
+			description = [[~L.THESE_ITEMS_CAN_ONLY_BE_CRAFTED_BY_BLACKSMITHS_DESCRIPTION]],
 			groups = {
 				i(41189, {timeline = {REMOVED_4_0_3}}),	-- Chestplate of Conquest
 				i(41190, {timeline = {REMOVED_4_0_3}}),	-- Legplates of Conquest
 			},
 		}),
 		prof(9787, {	-- Weaponsmith
-			description = "These items can only be crafted by Blacksmiths who have completed the Way of the Weaponsmith quest chain.",
+			description = [[~L.THESE_ITEMS_CAN_ONLY_BE_CRAFTED_BY_BLACKSMITHS_43C47_DESCRIPTION]],
 			groups = {
 				i(41186, {timeline = {REMOVED_4_0_3}}),	-- Corroded Saronite Edge
 				i(41187, {timeline = {REMOVED_4_0_3}}),	-- Corroded Saronite Woundbringer
@@ -443,48 +1058,48 @@ root(ROOTS.Craftables, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_
 			-- Dust:
 			i(34054, {	-- Infinite Dust
 				-- #if AFTER 9.0.1
-				description = "Obtained from disenchanting uncommon (green) quality WotLK garments, amulets, rings, shields and off-hand frills.",
+				description = OBTAINED_FROM_DISENCHANTING_UNCOMMON_GREEN_QUALITY_WOTLK_GARMENT_DESCRIPTION,
 				-- #elseif BEFORE WOD
-				description = "Obtained from disenchanting uncommon (green) quality WotLK garments, amulets, rings, shields and off-hand frills within the ilvl bracket 130-182.",
+				description = OBTAINED_FROM_DISENCHANTING_UNCOMMON_GREEN_QUALITY_WOTLK_G_0169F_DESCRIPTION,
 				-- #endif
 			}),
 			-- Essences:
 			i(34055, {	-- Greater Cosmic Essence
 				cost = { { "i", 34056, 3 } },	-- 3x Lesser Cosmic Essence
 				-- #if AFTER 9.0.1
-				description = "Obtained from disenchanting uncommon (green) quality WotLK weapons, except shields and off-hand frills.",
+				description = OBTAINED_FROM_DISENCHANTING_UNCOMMON_GREEN_QUALITY_WOTLK_WEAPONS_DESCRIPTION,
 				-- #elseif BEFORE WOD
-				description = "Obtained from disenchanting uncommon (green) quality WotLK weapons within the ilvl bracket 154-182, except shields and off-hand frills.",
+				description = OBTAINED_FROM_DISENCHANTING_UNCOMMON_GREEN_QUALITY_WOTLK_W_B2ACB_DESCRIPTION,
 				-- #endif
 			}),
 			i(34056, {	-- Lesser Cosmic Essence
 				-- #if AFTER 9.0.1
-				description = "Obtained from disenchanting uncommon (green) quality WotLK weapons, except shields and off-hand frills. This gives you Greater Cosmic Essence which you then have to split into Lesser Cosmic Essence.",
+				description = OBTAINED_FROM_DISENCHANTING_UNCOMMON_GREEN_QUALITY_WOTLK_W_68121_DESCRIPTION,
 				-- #elseif BEFORE WOD
-				description = "Obtained from disenchanting uncommon (green) quality WotLK weapons within the ilvl bracket 130-150, except shields and off-hand frills.",
+				description = OBTAINED_FROM_DISENCHANTING_UNCOMMON_GREEN_QUALITY_WOTLK_W_7D224_DESCRIPTION,
 				-- #endif
 			}),
 			-- Shards and crystals:
 			i(34057, {	-- Abyss Crystal
 				-- #if AFTER 9.0.1
-				description = "Obtained from disenchanting all epic (purple) quality WotLK gear.",
+				description = OBTAINED_FROM_DISENCHANTING_ALL_EPIC_PURPLE_QUALITY_WOTLK_DESCRIPTION,
 				-- #elseif BEFORE WOD
-				description = "Obtained from disenchanting all epic (purple) quality WotLK gear within the ilvl bracket 200-225.",
+				description = OBTAINED_FROM_DISENCHANTING_ALL_EPIC_PURPLE_QUALITY_WOTLK_33BC3_DESCRIPTION,
 				-- #endif
 			}),
 			i(34052, {	-- Dream Shard
 				cost = { { "i", 34053, 3 } },	-- 3x Small Dream Shard
 				-- #if AFTER 9.0.1
-				description = "Obtained from disenchanting all rare (blue) quality WotLK gear.",
+				description = OBTAINED_FROM_DISENCHANTING_ALL_RARE_BLUE_QUALITY_WOTLK_DESCRIPTION,
 				-- #elseif BEFORE WOD
-				description = "Obtained from disenchanting all rare (blue) quality WotLK gear within the ilvl bracket 167-200.",
+				description = OBTAINED_FROM_DISENCHANTING_ALL_RARE_BLUE_QUALITY_WOTLK_E03CA_DESCRIPTION,
 				-- #endif
 			}),
 			i(34053, {	-- Small Dream Shard
 				-- #if AFTER 9.0.1
-				description = "Seemingly no longer obtainable but from niche means, there never was any use for them but to convert into Dream Shards.",
+				description = SEEMINGLY_NO_LONGER_OBTAINABLE_BUT_FROM_NICHE_MEANS_DESCRIPTION,
 				-- #elseif BEFORE WOD
-				description = "Obtained from disenchanting all rare (blue) quality WotLK gear within the ilvl bracket 130-166.",
+				description = OBTAINED_FROM_DISENCHANTING_ALL_RARE_BLUE_QUALITY_WOTLK_1F24D_DESCRIPTION,
 				-- #endif
 			}),
 		}),
@@ -581,7 +1196,7 @@ root(ROOTS.Craftables, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_
 	}),
 	prof(ENGINEERING, {
 		prof(GNOMISH_ENGINEERING, {
-			description = "These items can only be crafted by Engineers who have completed the Gnomish Engineering quest chain.",
+			description = [[~L.THESE_ITEMS_CAN_ONLY_BE_CRAFTED_BY_ENGINEERS_DESCRIPTION]],
 			groups = {
 				filter(TOYS, {
 					i(40895, {	-- Gnomish X-Ray Specs (TOY!)
@@ -592,7 +1207,7 @@ root(ROOTS.Craftables, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_
 			},
 		}),
 		prof(GOBLIN_ENGINEERING, {
-			description = "These items can only be crafted by Engineers who have completed the Goblin Engineering quest chain.",
+			description = [[~L.THESE_ITEMS_CAN_ONLY_BE_CRAFTED_BY_ENGINEERS_196A1_DESCRIPTION]],
 			groups = {
 				filter(MISC, {
 					i(42641),	-- Global Thermal Sapper Charge
@@ -635,7 +1250,7 @@ root(ROOTS.Craftables, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_
 		filter(MISC, {
 			i(40893, {	-- Bladed Pickaxe
 				-- #if AFTER 10.0
-				description = "This item was made redundant with Dragonflight and cannot be equipped as a profession tool. Thus its gathering skill bonus is no longer recognised and have no uses but leveling up Northrend Engineering.",
+				description = THIS_ITEM_WAS_MADE_REDUNDANT_WITH_DRAGONFLIGHT_AND_DESCRIPTION,
 				-- #endif
 			}),
 			i(44951, {	-- Box of Bombs
@@ -647,13 +1262,13 @@ root(ROOTS.Craftables, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_
 			i(47828, {timeline = { ADDED_3_2_0 }}),	-- Goblin Beam Welder
 			i(40892, {	-- Hammer Pick
 				-- #if AFTER 10.0
-				description = "This item was made redundant with Dragonflight and cannot be equipped as a profession tool, despite being recognised as a blacksmith hammer. Its mining skill bonus is no longer recognised.",
+				description = THIS_ITEM_WAS_MADE_REDUNDANT_WITH_DRAGONFLIGHT_AND_EB741_DESCRIPTION,
 				-- #endif
 			}),
 			i(37567),	-- Healing Injector Kit
 			-- #if NOT ANYCLASSIC
 			i(49040, {	-- Jeeves
-				description = "This still isn't a toy... BLIZZARD.",
+				description = THIS_STILL_ISNT_A_TOY_BLIZZARD_DESCRIPTION,
 			}),
 			-- #endif
 			i(41164, {timeline = {REMOVED_4_0_1}}),	-- Mammoth Cutters
@@ -714,7 +1329,7 @@ root(ROOTS.Craftables, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_
 		}),
 		i(23821, {	-- Zapthrottle Mote Extractor
 			n(24879, {	-- Arctic Cloud (Gas cloud)
-				description = "Too few and far between to be reliably farmed on it's own.",
+				description = TOO_FEW_AND_FAR_BETWEEN_TO_BE_RELIABLY_DESCRIPTION,
 				maps = { DRAGONBLIGHT, ICECROWN, THE_STORM_PEAKS, },
 				requireSkill = ENGINEERING,
 			}),
@@ -724,12 +1339,12 @@ root(ROOTS.Craftables, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_
 					{ 84.0, 71.5, WINTERGRASP },	-- The Cauldron of Flames
 					{ 45.65, 24.6, SHOLAZAR_BASIN },	-- The Savage Thicket
 				},
-				description = "Too few and far between to be reliably farmed on it's own.",
+				description = TOO_FEW_AND_FAR_BETWEEN_TO_BE_RELIABLY_DESCRIPTION,
 				requireSkill = ENGINEERING,
 			}),
 			n(32544, {	-- Steam Cloud (Gas cloud)
 				coord = { 66.0, 27.0, BOREAN_TUNDRA },	-- The Geyser Fields
-				description = "Too few and far between to be reliably farmed on it's own.",
+				description = TOO_FEW_AND_FAR_BETWEEN_TO_BE_RELIABLY_DESCRIPTION,
 				maps = { SHOLAZAR_BASIN },
 				requireSkill = ENGINEERING,
 			}),
@@ -747,7 +1362,7 @@ root(ROOTS.Craftables, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_
 			maps_disp = { SHOLAZAR_BASIN },
 		}),
 		i(45905, {	-- Bloodtooth Frenzy (Dalaran Fishing daily quest objective)
-			description = "Kill an animal and then swim in a body of water to create a pool to fish from.",
+			description = KILL_AN_ANIMAL_AND_THEN_SWIM_IN_A_DESCRIPTION,
 		}),
 		i(41808, {	-- Bonescale Snapper
 			maps_disp = {
@@ -764,7 +1379,7 @@ root(ROOTS.Craftables, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_
 			},
 		}),
 		i(41805, {	-- Borean Man O' War
-			description = "Schools can be found on the seaside.",
+			description = [[~L.SCHOOLS_CAN_BE_FOUND_ON_THE_SEASIDE_DESCRIPTION]],
 			maps_disp = { BOREAN_TUNDRA },
 		}),
 		i(41800, {	-- Deep Sea Monsterbelly
@@ -773,35 +1388,34 @@ root(ROOTS.Craftables, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_
 				DRAGONBLIGHT,
 				HOWLING_FJORD,
 			},
-			description = "The schools have shared spawn with Moonglow Cuttlefish Schools. Borean Tundra have most schools.",
+			description = THE_SCHOOLS_HAVE_SHARED_SPAWN_WITH_MOONGLOW_CUTTLEFISH_DESCRIPTION,
 		}),
 		i(41807, {	-- Dragonfin Angelfish
 			maps_disp = { DRAGONBLIGHT },
 		}),
 		i(44703, {	-- Dark Herring
 			maps_disp = { HOWLING_FJORD },
-			description =
 				-- #if BEFORE LEGION
-				"Keep this in your bank until Transmog is added, otherwise you'll need to obtain it again. Fair warning!",
+				description = [[~L.KEEP_THIS_IN_YOUR_BANK_UNTIL_TRANSMOG_IS_DESCRIPTION]],
 				-- #elseif AFTER TWW
-				"Keep this in your bank until the appearance can be learned again, otherwise you'll need to obtain it again. Fair warning!",
+				description = [[~L.KEEP_THIS_IN_YOUR_BANK_UNTIL_THE_APPEARANCE_DESCRIPTION]],
 				-- #else
-				nil,
+				description = nil,
 				-- #endif
 				-- #if AFTER TWW
 				collectible = false,	-- remove when Blizzard fix fish collection
 				-- #endif
 		}),
 		i(44505, {	-- Dustbringer
-			description = "Can be caught in schools or open water in Northrend.",
+			description = CAN_BE_CAUGHT_IN_SCHOOLS_OR_OPEN_WATER_DESCRIPTION,
 		}),
 		i(41810, {	-- Fangtooth Herring
-			description = "Schools can be found in inland waters.",
+			description = SCHOOLS_CAN_BE_FOUND_IN_INLAND_WATERS_DESCRIPTION,
 			maps_disp = { HOWLING_FJORD },
 		}),
 		i(43646, {	-- Fountain Goldfish
 			maps_disp = { NORTHREND_DALARAN },
-			description = "Can be caught in the fountain.",
+			description = CAN_BE_CAUGHT_IN_THE_FOUNTAIN_DESCRIPTION,
 		}),
 		i(45909, {	-- Giant Darkwater Clam
 			maps_disp = { WINTERGRASP },
@@ -812,14 +1426,14 @@ root(ROOTS.Craftables, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_
 			},
 		}),
 		i(41809, {	-- Glacial Salmon
-			description = "Schools can be found in inland waters.",
+			description = SCHOOLS_CAN_BE_FOUND_IN_INLAND_WATERS_DESCRIPTION,
 			maps_disp = { GRIZZLY_HILLS },
 		}),
 		i(41814, {	-- Glassfin Minnow
 			maps_disp = { CRYSTALSONG_FOREST },
 		}),
 		i(41802, {	-- Imperial Manta Ray
-			description = "Schools can be found on the seaside.",
+			description = [[~L.SCHOOLS_CAN_BE_FOUND_ON_THE_SEASIDE_DESCRIPTION]],
 			maps_disp = {
 				BOREAN_TUNDRA,
 				DRAGONBLIGHT,
@@ -828,7 +1442,7 @@ root(ROOTS.Craftables, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_
 			},
 		}),
 		i(43572, {	-- Magic Eater
-			description = "Can be caught in any waters on both WotLK and Legion Dalaran.",
+			description = CAN_BE_CAUGHT_IN_ANY_WATERS_ON_BOTH_DESCRIPTION,
 			maps_disp = {
 				NORTHREND_DALARAN,
 				NORTHREND_THE_UNDERBELLY,
@@ -840,7 +1454,7 @@ root(ROOTS.Craftables, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_
 				DRAGONBLIGHT,
 				HOWLING_FJORD,
 			},
-			description = "The schools have shared spawn with Deep Sea Monsterbelly Schools. Borean Tundra have most schools.",
+			description = THE_SCHOOLS_HAVE_SHARED_SPAWN_WITH_DEEP_SEA_DESCRIPTION,
 		}),
 		i(41806, {	-- Musselback Sculpin
 			maps_disp = { BOREAN_TUNDRA },
@@ -849,7 +1463,7 @@ root(ROOTS.Craftables, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_
 			maps_disp = { SHOLAZAR_BASIN },
 		}),
 		i(45902, {	-- Phantom Ghostfish (Dalaran Fishing daily quest objective)
-			description = "Eat this before it despawns!",
+			description = EAT_THIS_BEFORE_IT_DESPAWNS_DESCRIPTION,
 			maps_disp = { SHOLAZAR_BASIN },
 			_noautomation = true,
 		}),
@@ -871,7 +1485,7 @@ root(ROOTS.Craftables, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_
 			},
 		}),
 		i(41803, {	-- Rockfin Grouper
-			description = "Can be caught on the seaside around Northrend.",
+			description = CAN_BE_CAUGHT_ON_THE_SEASIDE_AROUND_NORTHREND_DESCRIPTION,
 			maps_disp = {
 				BOREAN_TUNDRA,
 				DRAGONBLIGHT,
@@ -896,7 +1510,7 @@ root(ROOTS.Craftables, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_
 			-- #endif
 		}),
 		i(43571, {	-- Sewer Carp
-			description = "Can be caught in any waters on both WotLK and Legion Dalaran.",
+			description = CAN_BE_CAUGHT_IN_ANY_WATERS_ON_BOTH_DESCRIPTION,
 			maps_disp = {
 				NORTHREND_DALARAN,
 				NORTHREND_THE_UNDERBELLY,
@@ -904,11 +1518,11 @@ root(ROOTS.Craftables, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_
 		}),
 		i(43647, {	-- Shimmering Minnow
 			maps_disp = { NORTHREND_DALARAN },
-			description = "Can be caught outside Violet Hold on both WotLK and Legion Dalaran.",
+			description = CAN_BE_CAUGHT_OUTSIDE_VIOLET_HOLD_ON_BOTH_DESCRIPTION,
 		}),
 		i(43652, {	-- Slippery Eel
 			maps_disp = { NORTHREND_DALARAN },
-			description = "Can be caught outside Violet Hold on both WotLK and Legion Dalaran.",
+			description = CAN_BE_CAUGHT_OUTSIDE_VIOLET_HOLD_ON_BOTH_DESCRIPTION,
 		}),
 		i(45904, {	-- Terrorfish (Dalaran Fishing daily quest objective)
 			maps_disp = { WINTERGRASP },
@@ -917,7 +1531,7 @@ root(ROOTS.Craftables, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_
 		-- Recipe
 		filter(RECIPES, {
 			i(34109, {	-- Weather-Beaten Journal (RECIPE!)
-				description = "Can be fished from schools.",
+				description = [[~L.CAN_BE_FISHED_FROM_SCHOOLS_DESCRIPTION]],
 			}),
 		}),
 	}),
@@ -933,7 +1547,7 @@ root(ROOTS.Craftables, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_
 				-- #if AFTER WOD
 				cost = { { "i", 108358, 10 } },	-- 10x Deadnettle Bramble
 				-- #endif
-				description = "Is obtained from gathering other herbs.",
+				description = IS_OBTAINED_FROM_GATHERING_OTHER_HERBS_DESCRIPTION,
 			}),
 			i(108358, { timeline = { ADDED_6_0_2 } }),	-- Deadnettle Bramble
 			i(39970, {	-- Fire Leaf
@@ -944,7 +1558,7 @@ root(ROOTS.Craftables, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_
 			}),
 			i(108359, { timeline = { ADDED_6_0_2 } }),	-- Fire Leaf Bramble
 			i(36908, {	-- Frost Lotus
-				description = "Can uncommonly be looted when gathering WotLK herbs.",
+				description = CAN_UNCOMMONLY_BE_LOOTED_WHEN_GATHERING_WOTLK_HERBS_DESCRIPTION,
 			}),
 			i(36901, {	-- Goldclover
 				-- #if AFTER WOD
@@ -954,7 +1568,7 @@ root(ROOTS.Craftables, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_
 					{ 48.8, 48.4, DRAGONBLIGHT },	-- Ruby Dragonshrine
 					{ 63.5, 72.5, DRAGONBLIGHT },	-- Emerald Dragonshrine
 				},
-				description = "Found on grassy terrain.",
+				description = [[~L.FOUND_ON_GRASSY_TERRAIN_DESCRIPTION]],
 			}),
 			i(108352, { timeline = { ADDED_6_0_2 } }),	-- Goldclover Leaf
 			i(36906, {	-- Icethorn
@@ -974,7 +1588,7 @@ root(ROOTS.Craftables, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_
 				cost = { { "i", 108357, 10 } },	-- 10x Talandra's Rose Petal
 				-- #endif
 				coord = { 33.2, 66.7, ZULDRAK },	-- Lower Zul'Drak
-				description = "Found around the lower tiers of Zul'Drak.",
+				description = [[~L.FOUND_AROUND_THE_LOWER_TIERS_OF_ZULDRAK_DESCRIPTION]],
 			}),
 			i(108357, { timeline = { ADDED_6_0_2 } }),	-- Talandra's Rose Petal
 			i(36904, {	-- Tiger Lily
@@ -982,7 +1596,7 @@ root(ROOTS.Craftables, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_
 				cost = { { "i", 108354, 10 } },	-- 10x Tiger Lily Petal
 				-- #endif
 				coord = { 51.6, 45.0, BOREAN_TUNDRA },	-- Lake Kum'uya
-				description = "Found around inland waters and waterways.",
+				description = [[~L.FOUND_AROUND_INLAND_WATERS_AND_WATERWAYS_DESCRIPTION]],
 			}),
 			i(108354, { timeline = { ADDED_6_0_2 } }),	-- Tiger Lily Petal
 		}),
@@ -1063,7 +1677,7 @@ root(ROOTS.Craftables, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_
 			i(44210),	-- Faces of Doom
 			i(38322),	-- Iron-Bound Tome
 			salvagerecipe(64051, 45854, {	-- Rituals of the New Moon
-				description = "This version of the off-hand is a placeholder for the four available versions of it, and crafting it gives you a random one of the four. The four available versions of the off-hands have the same stats, but offer a different coloured giant wholf.",
+				description = THIS_VERSION_OF_THE_OFF_HAND_IS_A_DESCRIPTION,
 				timeline = { ADDED_3_1_0 },
 				groups = {
 					i(45850),	-- Rituals of the New Moon (red wolf)
@@ -1138,7 +1752,7 @@ root(ROOTS.Craftables, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_
 					timeline = { ADDED_3_2_0 },
 				}))},
 				sharedData({	-- Uncommon quality (green) gems:
-					description = "This gem is most reliably obtained from prospecting ore with Jewelcrafting.",
+					description = [[~L.THIS_GEM_IS_MOST_RELIABLY_OBTAINED_FROM_PROSPECTING_6F8A5_DESCRIPTION]],
 					providers = {
 						{ "i", 36909 },	-- Cobalt Ore
 						{ "i", 36912 },	-- Saronite Ore
@@ -1153,7 +1767,7 @@ root(ROOTS.Craftables, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_
 					i(36920),	-- Sun Crystal
 				}),
 				sharedData({	-- Rare quality (blue) gems:
-					description = "This gem is most reliably obtained from Icy Prism with Jewelcrafting, prospecting Saronite and Titanium Ores offering the second best drop rate.",
+					description = THIS_GEM_IS_MOST_RELIABLY_OBTAINED_FROM_ICY_DESCRIPTION,
 					providers = {
 						{ "i", 44943 },	-- Icy Prism
 						{ "i", 36912 },	-- Saronite Ore
@@ -1168,7 +1782,7 @@ root(ROOTS.Craftables, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_
 					i(36927),	-- Twilight Opal
 				}),
 				applyclassicphase(WRATH_PHASE_THREE, sharedData({	-- Epic quality (purple) gems:
-					description = "This gem is most reliably obtained from transmutation with Alchemy, while prospecting Titanium Ores with Jewelcrafting offers the second best drop rate (5%).",
+					description = THIS_GEM_IS_MOST_RELIABLY_OBTAINED_FROM_TRANSMUTATION_DESCRIPTION,
 					provider = { "i", 36910 },	-- Titanium Ore
 					timeline = { ADDED_3_2_0 },
 				}, {
@@ -2157,14 +2771,14 @@ root(ROOTS.Craftables, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_
 		}),
 	}),
 	prof(SKINNING, {
-		description = "The following items can be gathered by skinning creatures on Northrend. Note that Borean Leather is the most common reagent to get from skinning. All other skinned reagents have a lower than 100% drop chance from skinning the respective mobs, thus you must expect having to skin multiple creatures to obtain the reagent.\n\nThis header will often not show everything uncollected it contains, even when enabling 'Debug Mode'. The best way to track specific reagents is to do /att item:[itemID] or pop out this header.",
+		description = THE_FOLLOWING_ITEMS_CAN_BE_GATHERED_BY_SKINNING_01C9E_DESCRIPTION,
 		groups = {
 			i(44128, {	-- Arctic Fur
-				description = "Arctic Fur is a rare skinned drop from any skinnable creatures.",
+				description = ARCTIC_FUR_IS_A_RARE_SKINNED_DROP_FROM_DESCRIPTION,
 			}),
 			i(33568, {	-- Borean Leather
 				cost = { { "i", 33567, 5 } },	-- 5x Borean Leather Scraps
-				description = "Can be skinned from any skinnable WotLK mobs.",
+				description = CAN_BE_SKINNED_FROM_ANY_SKINNABLE_WOTLK_MOBS_DESCRIPTION,
 			}),
 			i(33567),	-- Borean Leather Scraps
 			i(38557, {	-- Icy Dragonscale

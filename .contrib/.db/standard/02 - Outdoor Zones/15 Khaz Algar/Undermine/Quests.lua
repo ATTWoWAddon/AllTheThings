@@ -2,6 +2,26 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local YOU_DO_NOT_NEED_TO_HAVE_DONE_THE_DESCRIPTION = createLocalizationString({
+	readable = "You do not need to have done the Undermine campaign on that character to see this chest.",
+	constant = "YOU_DO_NOT_NEED_TO_HAVE_DONE_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "You do not need to have done the Undermine campaign on that character to see this chest.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "无需在该角色上完成安德麦战役即可看到此宝箱。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(KHAZ_ALGAR, UNDERMINE, {
 	n(QUESTS, {
 		header(HEADERS.Achievement, 40900, {	-- Undermined
@@ -1207,7 +1227,7 @@ maproot(KHAZ_ALGAR, UNDERMINE, {
 						coord = { 43.5, 51.1, UNDERMINE },
 					}),
 					o(508377, {	-- Renzik's Lockbox
-						description = "You do not need to have done the Undermine campaign on that character to see this chest.",
+						description = YOU_DO_NOT_NEED_TO_HAVE_DONE_THE_DESCRIPTION,
 						sourceQuest = 85190,	-- Settled Dust
 						coord = { 30.7, 86.1, WESTFALL },
 						questID = 86904,

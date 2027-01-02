@@ -2,6 +2,620 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local IN_ORDER_TO_GET_THE_RELICS_EXCEPT_THE_DESCRIPTION = createLocalizationString({
+	readable = "In order to get the relics, except the Bust, use Jewel of Transformation in the area an...",
+	constant = "IN_ORDER_TO_GET_THE_RELICS_EXCEPT_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "In order to get the relics, except the Bust, use Jewel of Transformation in the area and then break boulder piles.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "要获得除半身像以外的遗物，请在该区域使用变形宝石，然后打碎巨石堆。",
+		-- TODO: tw = "",
+	},
+});
+local SPAWNS_IN_THE_BUILDING_BEHIND_THE_RING_OF_DESCRIPTION = createLocalizationString({
+	readable = "Spawns in the building behind The Ring of Blood. Kill 15 mobs that spawn around him in...",
+	constant = "SPAWNS_IN_THE_BUILDING_BEHIND_THE_RING_OF_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Spawns in the building behind The Ring of Blood. Kill 15 mobs that spawn around him in order to attack him.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在鲜血之环后面的建筑中刷新。击杀围绕他刷新的15只怪物，才能攻击他。",
+		-- TODO: tw = "",
+	},
+});
+local COMPLETING_THE_ACHIEVEMENT_WILL_ALLOW_YOU_TO_BUY_9FCF6_DESCRIPTION = createLocalizationString({
+	readable = "Completing the Achievement will allow you to buy 'Nagrand Treasure Map' from Grakis in...",
+	constant = "COMPLETING_THE_ACHIEVEMENT_WILL_ALLOW_YOU_TO_BUY_9FCF6_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Completing the Achievement will allow you to buy 'Nagrand Treasure Map' from Grakis in Stormshield.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "完成该成就后，你可以在暴风之盾向格拉基斯购买“纳格兰宝藏地图”。",
+		-- TODO: tw = "",
+	},
+});
+local COMPLETING_THE_ACHIEVEMENT_WILL_ALLOW_YOU_TO_BUY_F7A64_DESCRIPTION = createLocalizationString({
+	readable = "Completing the Achievement will allow you to buy 'Nagrand Treasure Map' from Srikka in...",
+	constant = "COMPLETING_THE_ACHIEVEMENT_WILL_ALLOW_YOU_TO_BUY_F7A64_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Completing the Achievement will allow you to buy 'Nagrand Treasure Map' from Srikka in Warspear.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "完成该成就后，你可以在战争之矛向斯里卡购买“纳格兰宝藏地图”。",
+		-- TODO: tw = "",
+	},
+});
+local FLIES_IN_A_LARGE_PATH_STARTING_NORTH_OF_DESCRIPTION = createLocalizationString({
+	readable = "Flies in a large path starting north of Lok-Rath and west of the Throne of the Elements.",
+	constant = "FLIES_IN_A_LARGE_PATH_STARTING_NORTH_OF_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Flies in a large path starting north of |cFFFFD700Lok-Rath|r and west of the |cFFFFD700Throne of the Elements|r.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "沿着一条大范围路线飞行，起点位于|cFFFFD700洛克拉斯|r以北、|cFFFFD700元素王座|r以西。",
+		-- TODO: tw = "",
+	},
+});
+local STARTS_DROPPING_DURING_ELEMENTAL_ATTUNEMENT_DESCRIPTION = createLocalizationString({
+	readable = "Starts dropping during Elemental Attunement.",
+	constant = "STARTS_DROPPING_DURING_ELEMENTAL_ATTUNEMENT_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Starts dropping during |cFFFFD700Elemental Attunement|r.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在|cFFFFD700元素调谐|r期间开始掉落。",
+		-- TODO: tw = "",
+	},
+});
+local AVAILABLE_DURING_THE_TRIAL_OF_HEART_DESCRIPTION = createLocalizationString({
+	readable = "Available during The Trial of Heart.",
+	constant = "AVAILABLE_DURING_THE_TRIAL_OF_HEART_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Available during |cFFFFD700The Trial of Heart|r.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在|cFFFFD700心灵试炼|r期间可接取。",
+		-- TODO: tw = "",
+	},
+});
+local ONLY_AVAILABLE_IF_YOU_DO_NOT_ACCEPT_THE_DESCRIPTION = createLocalizationString({
+	readable = "Only available if you do not accept The Friend o' My Enemy from Hansel Heavyhands.",
+	constant = "ONLY_AVAILABLE_IF_YOU_DO_NOT_ACCEPT_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Only available if you do not accept |cFFFFD700The Friend o' My Enemy|r from Hansel Heavyhands.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "只有在你没有接受汉森·重手给的|cFFFFD700敌人的朋友|r时，才可接取。",
+		-- TODO: tw = "",
+	},
+});
+local ONLY_AVAILABLE_IF_YOU_DO_NOT_ACCEPT_THE_0AFC5_DESCRIPTION = createLocalizationString({
+	readable = "Only available if you do not accept The Friend of My Enemy from Thrall.",
+	constant = "ONLY_AVAILABLE_IF_YOU_DO_NOT_ACCEPT_THE_0AFC5_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Only available if you do not accept |cFFFFD700The Friend of My Enemy|r from Thrall.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "只有在你没有接受萨尔给的|cFFFFD700我敌人的朋友|r时，才可接取。",
+		-- TODO: tw = "",
+	},
+});
+local KILL_BOLKAR_THE_CRUEL_TO_LOOT_GOLDMANES_CAGE_DESCRIPTION = createLocalizationString({
+	readable = "Kill Bolkar the Cruel to loot Goldmane's Cage Key, then use the key on the cage.",
+	constant = "KILL_BOLKAR_THE_CRUEL_TO_LOOT_GOLDMANES_CAGE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Kill |cFFFFD700Bolkar the Cruel|r to loot |cFFFFD700Goldmane's Cage Key|r, then use the key on the cage.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "击杀|cFFFFD700残忍的博尔卡|r以拾取|cFFFFD700金鬃的笼子钥匙|r，然后用钥匙打开笼子。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_VERSION_IS_OFFERED_IF_YOU_DO_NOT_DESCRIPTION = createLocalizationString({
+	readable = "This version is offered if you do not leave Rangari Ogir's area after turning in Operat...",
+	constant = "THIS_VERSION_IS_OFFERED_IF_YOU_DO_NOT_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This version is offered if you do not leave Rangari Ogir's area after turning in Operation: Surprise Party.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "如果你在交付“惊喜派对行动”后没有离开游侠奥吉尔的区域，就会提供这个版本的任务。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_VERSION_IS_OFFERED_IF_YOU_LEFT_RANGARI_DESCRIPTION = createLocalizationString({
+	readable = "This version is offered if you left Rangari Ogir's area after turning in Operation: Sur...",
+	constant = "THIS_VERSION_IS_OFFERED_IF_YOU_LEFT_RANGARI_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This version is offered if you left Rangari Ogir's area after turning in Operation: Surprise Party.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "如果你在交付“惊喜派对行动”后离开了游侠奥吉尔的区域，就会提供这个版本的任务。",
+		-- TODO: tw = "",
+	},
+});
+local MUST_HAVE_THE_GLADIATORS_SANCTUM_IN_YOUR_GARRISON_DESCRIPTION = createLocalizationString({
+	readable = "Must have the Gladiator's Sanctum in your garrison.",
+	constant = "MUST_HAVE_THE_GLADIATORS_SANCTUM_IN_YOUR_GARRISON_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Must have the |cFFFFD700Gladiator's Sanctum|r in your garrison.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "你的要塞中必须拥有|cFFFFD700角斗士圣所|r。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_QUEST_IS_ONLY_AVAILABLE_IF_YOU_DO_DESCRIPTION = createLocalizationString({
+	readable = "This quest is only available if you do not accept Blood of the Burning Blade from Lantr...",
+	constant = "THIS_QUEST_IS_ONLY_AVAILABLE_IF_YOU_DO_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This quest is only available if you do not accept |cFFFFD700Blood of the Burning Blade|r from Lantresor of the Blade.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "只有在你没有接受兰特瑞索·火刃给的|cFFFFD700火刃之血|r时，才可接取此任务。",
+		-- TODO: tw = "",
+	},
+});
+local THE_ITEM_THAT_STARTS_THIS_QUEST_HAS_A_DBD69_DESCRIPTION = createLocalizationString({
+	readable = "The item that starts this quest has a chance to drop from any of the daily bounties off...",
+	constant = "THE_ITEM_THAT_STARTS_THIS_QUEST_HAS_A_DBD69_DESCRIPTION",
+	export = true,
+	text = {
+		en = "The item that starts this quest has a chance to drop from any of the daily bounties offered in your garrison (Renzik 'The Shiv' for Alliance and Shadow Hunter Ty'jin for Horde).\n\nThe item isn't looted, but will pop directly into your inventory when the quest mob dies. If it doesn't drop the first time, you can camp the mob for more chances. You'll get a total of three invitations, which you can sell or trade.\n",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "触发此任务的任务物品有几率从你所在要塞提供的任意日常悬赏中掉落（联盟方为雷恩齐克·“匕首”，部落方为暗影猎手泰金）。\n\n这件物品不需要拾取，任务怪物死亡时会直接弹入你的背包。如果第一次没有掉落，你可以蹲守这只怪物来争取更多机会。你总共会获得三张邀请函，可以将其出售或交易。\n",
+		-- TODO: tw = "",
+	},
+});
+local USE_THE_PLUNGER_NEXT_TO_THE_CAVE_DESCRIPTION = createLocalizationString({
+	readable = "Use the plunger next to the cave.",
+	constant = "USE_THE_PLUNGER_NEXT_TO_THE_CAVE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Use the plunger next to the cave.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "使用洞穴旁的地精炸弹起爆器。",
+		-- TODO: tw = "",
+	},
+});
+local USE_THE_ABANDONED_FISHING_ROD_DESCRIPTION = createLocalizationString({
+	readable = "Use the Abandoned Fishing Rod.",
+	constant = "USE_THE_ABANDONED_FISHING_ROD_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Use the |cFFFFD700Abandoned Fishing Rod|r.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "使用|cFFFFD700被遗弃的鱼竿|r。",
+		-- TODO: tw = "",
+	},
+});
+local KILL_MOKGOL_PACK_LEADERS_TO_GET_THE_SECRET_DESCRIPTION = createLocalizationString({
+	readable = "Kill Mok'gol Pack Leaders to get the Secret Meeting Details, and then blow the Signal H...",
+	constant = "KILL_MOKGOL_PACK_LEADERS_TO_GET_THE_SECRET_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Kill Mok'gol Pack Leaders to get the Secret Meeting Details, and then blow the Signal Horn at 42.1, 36.84 to summon Gortag and Krahl.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "击杀莫克戈尔狼群头目以获取秘密会议详情，然后在42.1, 36.84处吹响信号号角，召唤戈尔塔格和克拉尔。",
+		-- TODO: tw = "",
+	},
+});
+local KILL_ABOUT_GOREN_IN_THE_AREA_TO_DRAW_DESCRIPTION = createLocalizationString({
+	readable = "Kill about 15 goren in the area to draw out Graveltooth. He will yell 3 times before ap...",
+	constant = "KILL_ABOUT_GOREN_IN_THE_AREA_TO_DRAW_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Kill about 15 goren in the area to draw out Graveltooth. He will yell 3 times before appearing.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在区域内击杀大约15只戈伦以引出砾牙。它出现前会喊叫3次。",
+		-- TODO: tw = "",
+	},
+});
+local USE_THE_BRAZIERS_AROUND_THE_PIT_TO_SUMMON_DESCRIPTION = createLocalizationString({
+	readable = "Use the 3 braziers around the pit to summon him.",
+	constant = "USE_THE_BRAZIERS_AROUND_THE_PIT_TO_SUMMON_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Use the 3 braziers around the pit to summon him.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "使用坑洞周围的3个火盆来召唤他。",
+		-- TODO: tw = "",
+	},
+});
+local KILL_MOKGOL_PACK_LEADERS_TO_GET_THE_SECRET_0659D_DESCRIPTION = createLocalizationString({
+	readable = "Kill Mok'gol Pack Leaders to get the Secret Meeting Details, and then blow the Signal H...",
+	constant = "KILL_MOKGOL_PACK_LEADERS_TO_GET_THE_SECRET_0659D_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Kill Mok'gol Pack Leaders to get the Secret Meeting Details, and then blow the Signal Horn at 42.1, 36.8 to summon Gortag and Krahl.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "击杀莫克戈尔狼群头目以获取秘密会议详情，然后在42.1, 36.8处吹响信号号角，召唤戈尔塔格和克拉尔。",
+		-- TODO: tw = "",
+	},
+});
+local KILL_MOBS_NEAR_HIM_TO_MAKE_HIM_ATTACKABLE_DESCRIPTION = createLocalizationString({
+	readable = "Kill 15 mobs near him to make him attackable.",
+	constant = "KILL_MOBS_NEAR_HIM_TO_MAKE_HIM_ATTACKABLE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Kill 15 mobs near him to make him attackable.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "击杀他附近的15只怪物，才能使他变为可攻击状态。",
+		-- TODO: tw = "",
+	},
+});
+local LUKHOK_HAS_A_RESPAWN_TIMER_BETWEEN_HOURS_MOUNT_DESCRIPTION = createLocalizationString({
+	readable = "Luk'hok has a respawn timer between 12-28 hours. Mount drop rate is 100% for all partic...",
+	constant = "LUKHOK_HAS_A_RESPAWN_TIMER_BETWEEN_HOURS_MOUNT_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Luk'hok has a respawn timer between 12-28 hours. Mount drop rate is 100% for all participants.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "卢克霍克的刷新时间在12-28小时之间。所有参与者获得坐骑的掉落率均为100%。",
+		-- TODO: tw = "",
+	},
+});
+local NAKK_THE_THUNDERER_HAS_A_RESPAWN_TIMER_BETWEEN_DESCRIPTION = createLocalizationString({
+	readable = "Nakk the Thunderer has a respawn timer between 12-28 hours. Mount drop rate is 100% for...",
+	constant = "NAKK_THE_THUNDERER_HAS_A_RESPAWN_TIMER_BETWEEN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Nakk the Thunderer has a respawn timer between 12-28 hours. Mount drop rate is 100% for all participants.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "雷霆者纳克的刷新时间在12-28小时之间。所有参与者获得坐骑的掉落率均为100%。",
+		-- TODO: tw = "",
+	},
+});
+local MUST_BE_ON_ASSAULT_ON_THE_BROKEN_PRECIPICE_DESCRIPTION = createLocalizationString({
+	readable = "Must be on Assault on the Broken Precipice. Click on blue crystals to transform into an...",
+	constant = "MUST_BE_ON_ASSAULT_ON_THE_BROKEN_PRECIPICE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Must be on Assault on the Broken Precipice. Click on blue crystals to transform into an ogre, and then click on the trophy in the middle of the pit.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "必须正在执行“突袭破碎悬崖”任务。点击蓝色水晶变身为食人魔，然后点击坑洞中央的奖杯。",
+		-- TODO: tw = "",
+	},
+});
+local SPAWNS_AFTER_ABANDONED_CHEST_IS_LOOTED_DESCRIPTION = createLocalizationString({
+	readable = "Spawns after abandoned chest is looted.",
+	constant = "SPAWNS_AFTER_ABANDONED_CHEST_IS_LOOTED_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Spawns after abandoned chest is looted.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "拾取被遗弃的宝箱后刷新。",
+		-- TODO: tw = "",
+	},
+});
+local SPAWNS_AT_ANGUISH_POINT_AND_WANDERS_THE_ZONE_DESCRIPTION = createLocalizationString({
+	readable = "Spawns at Anguish Point and wanders the zone, moving clockwise. Your best bet is to cam...",
+	constant = "SPAWNS_AT_ANGUISH_POINT_AND_WANDERS_THE_ZONE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Spawns at Anguish Point and wanders the zone, moving clockwise. Your best bet is to camp his spawnpoint.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在痛苦角刷新，并按顺时针方向在该区域游荡。最好的办法是蹲守它的刷新点。",
+		-- TODO: tw = "",
+	},
+});
+local HIDDEN_BEHIND_SOME_REEDS_BY_THE_BRIDGE_DESCRIPTION = createLocalizationString({
+	readable = "Hidden behind some reeds by the bridge.",
+	constant = "HIDDEN_BEHIND_SOME_REEDS_BY_THE_BRIDGE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Hidden behind some reeds by the bridge.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "藏在桥边的一些芦苇后面。",
+		-- TODO: tw = "",
+	},
+});
+local HANGING_IN_A_TREE_DESCRIPTION = createLocalizationString({
+	readable = "Hanging in a tree.",
+	constant = "HANGING_IN_A_TREE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Hanging in a tree.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "挂在树上。",
+		-- TODO: tw = "",
+	},
+});
+local FOLLOW_COORDINATES_IN_ORDER_START_AT_CAVE_AND_DESCRIPTION = createLocalizationString({
+	readable = "Follow coordinates in order, start at cave and follow the ramp to reach the treasure.",
+	constant = "FOLLOW_COORDINATES_IN_ORDER_START_AT_CAVE_AND_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Follow coordinates in order, start at cave and follow the ramp to reach the treasure.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "按顺序跟随坐标前进，从洞穴开始并沿着坡道走即可到达宝藏。",
+		-- TODO: tw = "",
+	},
+});
+local ACTIVATE_THE_TOTEMS_IN_ORDER_AIR_EARTH_WATER_DESCRIPTION = createLocalizationString({
+	readable = "Activate the totems in order: Air, Earth, Water, Fire",
+	constant = "ACTIVATE_THE_TOTEMS_IN_ORDER_AIR_EARTH_WATER_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Activate the totems in order: Air, Earth, Water, Fire",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "按顺序激活图腾：空气、大地、水、火。",
+		-- TODO: tw = "",
+	},
+});
+local KILL_MOKGOL_WOLFSONG_FOR_A_WOLF_TOTEM_DIG_DESCRIPTION = createLocalizationString({
+	readable = "Kill Mok'gol Wolfsong for a Wolf Totem, dig in dirt piles as a spectral wolf at a chanc...",
+	constant = "KILL_MOKGOL_WOLFSONG_FOR_A_WOLF_TOTEM_DIG_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Kill Mok'gol Wolfsong for a Wolf Totem, dig in dirt piles as a spectral wolf at a chance to find this item.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "击杀莫克戈尔·狼歌以获得狼图腾，然后变身为幽灵狼在土堆中挖掘，有机会找到此物品。",
+		-- TODO: tw = "",
+	},
+});
+local HIDDEN_IN_THE_TREE_DESCRIPTION = createLocalizationString({
+	readable = "Hidden in the tree.",
+	constant = "HIDDEN_IN_THE_TREE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Hidden in the tree.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "藏在树上。",
+		-- TODO: tw = "",
+	},
+});
+local DROPS_WHILE_ON_A_QUEST_SHOOTING_THE_BREEZE_DESCRIPTION = createLocalizationString({
+	readable = "Drops while on a Quest Shooting the Breeze.",
+	constant = "DROPS_WHILE_ON_A_QUEST_SHOOTING_THE_BREEZE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Drops while on a Quest |cFFFFD700Shooting the Breeze|r.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在进行 |cFFFFD700闲聊一番|r 任务时掉落。",
+		-- TODO: tw = "",
+	},
+});
+
 local COMMON_TREASURE_SYM = {{"select","itemID",
 	-- Weapons
 	116627,	-- Howling Axe
@@ -89,7 +703,7 @@ maproot(DRAENOR, DRAENOR_NAGRAND, {
 			}),
 			ach(8942),	-- Explore Nagrand
 			ach(9610, {	-- History of Violence (Broken Precipice)
-				description = "In order to get the relics, except the Bust, use Jewel of Transformation in the area and then break boulder piles.",
+				description = IN_ORDER_TO_GET_THE_RELICS_EXCEPT_THE_DESCRIPTION,
 				groups = {
 					crit(26397),	-- Krog the Dominator's Hammer
 					crit(26399, {	-- Thak the Conqueror's Bust
@@ -100,16 +714,16 @@ maproot(DRAENOR, DRAENOR_NAGRAND, {
 				},
 			}),
 			ach(9617, {	-- Making the Cut (Gorian Proving Grounds)
-				description = "Spawns in the building behind The Ring of Blood. Kill 15 mobs that spawn around him in order to attack him.",
+				description = SPAWNS_IN_THE_BUILDING_BEHIND_THE_RING_OF_DESCRIPTION,
 				cr = 88210,	-- Krud the Eviscerator
 			}),
 			ach(8927, {	-- Nagrandeur (Alliance)
-				description = "Completing the Achievement will allow you to buy 'Nagrand Treasure Map' from Grakis in Stormshield.",
+				description = COMPLETING_THE_ACHIEVEMENT_WILL_ALLOW_YOU_TO_BUY_9FCF6_DESCRIPTION,
 				races = ALLIANCE_ONLY,
 				sym = {{ "achievement_criteria" }},
 			}),
 			ach(8928, {	-- Nagrandeur (Horde)
-				description = "Completing the Achievement will allow you to buy 'Nagrand Treasure Map' from Srikka in Warspear.",
+				description = COMPLETING_THE_ACHIEVEMENT_WILL_ALLOW_YOU_TO_BUY_F7A64_DESCRIPTION,
 				races = HORDE_ONLY,
 				sym = {{ "achievement_criteria" }},
 			}),
@@ -337,7 +951,7 @@ maproot(DRAENOR, DRAENOR_NAGRAND, {
 							groups = { i(118659) },	-- Mu'gra's Head
 						}),
 						n(86750, {	-- Thek'talon
-							description = "Flies in a large path starting north of |cFFFFD700Lok-Rath|r and west of the |cFFFFD700Throne of the Elements|r.",
+							description = FLIES_IN_A_LARGE_PATH_STARTING_NORTH_OF_DESCRIPTION,
 							coords = {
 								{ 64.4, 26.2, DRAENOR_NAGRAND },
 								{ 57.4, 31.4, DRAENOR_NAGRAND },
@@ -583,7 +1197,7 @@ maproot(DRAENOR, DRAENOR_NAGRAND, {
 				},
 			}),
 			q(33928, {	-- A Wrong of Earth and Fire
-				description = "Starts dropping during |cFFFFD700Elemental Attunement|r.",
+				description = STARTS_DROPPING_DURING_ELEMENTAL_ATTUNEMENT_DESCRIPTION,
 				qs = 113080,	-- A Molten Core (QS!)
 				coord = { 68.9, 10.1, DRAENOR_NAGRAND },
 				cr = 80586,	-- Magmire
@@ -631,7 +1245,7 @@ maproot(DRAENOR, DRAENOR_NAGRAND, {
 				isBreadcrumb = true,
 			}),
 			q(36193, {	-- An Act of Kindness
-				description = "Available during |cFFFFD700The Trial of Heart|r.",
+				description = AVAILABLE_DURING_THE_TRIAL_OF_HEART_DESCRIPTION,
 				sourceQuest = 36167,	-- The Trial of Heart
 				qg = 84459,	-- Rangari Saardar
 				coord = { 49.4, 16.6, DRAENOR_NAGRAND },
@@ -721,7 +1335,7 @@ maproot(DRAENOR, DRAENOR_NAGRAND, {
 				coord = { 53.8, 15.0, DRAENOR_NAGRAND },
 			}),
 			q(34953, {	-- Blood of the Burning Blade
-				description = "Only available if you do not accept |cFFFFD700The Friend o' My Enemy|r from Hansel Heavyhands.",
+				description = ONLY_AVAILABLE_IF_YOU_DO_NOT_ACCEPT_THE_DESCRIPTION,
 				sourceQuest = 34951,	-- They Call Him Lantresor of the Blade
 				altQuests = { 34952 },	-- The Friend o' My Enemy
 				qg = 80161,	-- Lantresor of the Blade
@@ -743,7 +1357,7 @@ maproot(DRAENOR, DRAENOR_NAGRAND, {
 				},
 			}),
 			q(35143, {	-- Blood of the Burning Blade
-				description = "Only available if you do not accept |cFFFFD700The Friend of My Enemy|r from Thrall.",
+				description = ONLY_AVAILABLE_IF_YOU_DO_NOT_ACCEPT_THE_0AFC5_DESCRIPTION,
 				sourceQuest = 34808,	-- More Lazy Peons
 				altQuests = { 34826 },	-- The Friend of My Enemy
 				qg = 80161,	-- Lantresor of the Blade
@@ -1052,7 +1666,7 @@ maproot(DRAENOR, DRAENOR_NAGRAND, {
 				},
 			}),
 			q(35596, {	-- Feline Friends Forever
-				description = "Kill |cFFFFD700Bolkar the Cruel|r to loot |cFFFFD700Goldmane's Cage Key|r, then use the key on the cage.",
+				description = KILL_BOLKAR_THE_CRUEL_TO_LOOT_GOLDMANES_CAGE_DESCRIPTION,
 				qg = 80083,	-- Goldmane the Skinner
 				coord = { 40.4, 76.1, DRAENOR_NAGRAND },
 				crs = { 80080 },	-- Bolkar the Cruel
@@ -1554,7 +2168,7 @@ maproot(DRAENOR, DRAENOR_NAGRAND, {
 				},
 			}),
 			q(34717, {	-- Operation: Just Arrowhead
-				description = "This version is offered if you do not leave Rangari Ogir's area after turning in Operation: Surprise Party.",
+				description = THIS_VERSION_IS_OFFERED_IF_YOU_DO_NOT_DESCRIPTION,
 				sourceQuest = 34682,	-- Operation: Surprise Party
 				qg = 79722,	-- Rangari Ogir
 				coord = { 65.8, 68.6, DRAENOR_NAGRAND },
@@ -1576,7 +2190,7 @@ maproot(DRAENOR, DRAENOR_NAGRAND, {
 				},
 			}),
 			q(34720, {	-- Operation: Just Arrowhead
-				description = "This version is offered if you left Rangari Ogir's area after turning in Operation: Surprise Party.",
+				description = THIS_VERSION_IS_OFFERED_IF_YOU_LEFT_RANGARI_DESCRIPTION,
 				sourceQuest = 34682,	-- Operation: Surprise Party
 				qg = 79722,	-- Rangari Ogir
 				coord = { 65.8, 68.6, DRAENOR_NAGRAND },
@@ -2137,7 +2751,7 @@ maproot(DRAENOR, DRAENOR_NAGRAND, {
 				},
 			}),
 			q(37286, {	-- The Bloodshed Never Ends
-				description = "Must have the |cFFFFD700Gladiator's Sanctum|r in your garrison.",
+				description = MUST_HAVE_THE_GLADIATORS_SANCTUM_IN_YOUR_GARRISON_DESCRIPTION,
 				qg = 87311,	-- Kharg
 				coord = { 33.0, 38.4, DRAENOR_NAGRAND },
 				isWeekly = true,
@@ -2298,7 +2912,7 @@ maproot(DRAENOR, DRAENOR_NAGRAND, {
 				},
 			}),
 			q(34952, {	-- The Friend o' My Enemy
-				description = "This quest is only available if you do not accept |cFFFFD700Blood of the Burning Blade|r from Lantresor of the Blade.",
+				description = THIS_QUEST_IS_ONLY_AVAILABLE_IF_YOU_DO_DESCRIPTION,
 				sourceQuest = 34769,	-- A Choice to Make
 				altQuests = { 34953 },	-- Blood of the Burning Blade
 				qg = 79954,	-- Hansel Heavyhands
@@ -2320,7 +2934,7 @@ maproot(DRAENOR, DRAENOR_NAGRAND, {
 				},
 			}),
 			q(34826, {	-- The Friend of My Enemy
-				description = "This quest is only available if you do not accept |cFFFFD700Blood of the Burning Blade|r from Lantresor of the Blade.",
+				description = THIS_QUEST_IS_ONLY_AVAILABLE_IF_YOU_DO_DESCRIPTION,
 				sourceQuest = 34808,	-- More Lazy Peons
 				altQuests = { 35143 },	-- Blood of the Burning Blade
 				qg = 80003,	-- Thrall
@@ -2678,7 +3292,7 @@ maproot(DRAENOR, DRAENOR_NAGRAND, {
 				},
 			}),
 			q(37981, {	-- The World Famous Ring of Blood!
-				description = "The item that starts this quest has a chance to drop from any of the daily bounties offered in your garrison (Renzik 'The Shiv' for Alliance and Shadow Hunter Ty'jin for Horde).\n\nThe item isn't looted, but will pop directly into your inventory when the quest mob dies. If it doesn't drop the first time, you can camp the mob for more chances. You'll get a total of three invitations, which you can sell or trade.\n",
+				description = THE_ITEM_THAT_STARTS_THIS_QUEST_HAS_A_DBD69_DESCRIPTION,
 				qs = 122190,	-- Ring of Blood Invitation (QS!)
 				groups = {
 					objective(1, {	-- 0/1 Skull Chewer pulverized
@@ -3143,7 +3757,7 @@ maproot(DRAENOR, DRAENOR_NAGRAND, {
 			n(82826, {	-- Berserk T-300 Series Mark II
 				questID = 35735,
 				coord = { 76.9, 64.3, DRAENOR_NAGRAND },
-				description = "Use the plunger next to the cave.",
+				description = USE_THE_PLUNGER_NEXT_TO_THE_CAVE_DESCRIPTION,
 				groups = { i(116823) },	-- Katealystic Konverter
 			}),
 			n(87837, {	-- Bonebreaker
@@ -3187,7 +3801,7 @@ maproot(DRAENOR, DRAENOR_NAGRAND, {
 				coord = { 89.0, 41.0, DRAENOR_NAGRAND },
 			}),
 			n(82975, {	-- Fangler
-				description = "Use the |cFFFFD700Abandoned Fishing Rod|r.",
+				description = USE_THE_ABANDONED_FISHING_ROD_DESCRIPTION,
 				questID = 35836,
 				coord = { 75.3, 10.9, DRAENOR_NAGRAND },
 			}),
@@ -3221,7 +3835,7 @@ maproot(DRAENOR, DRAENOR_NAGRAND, {
 				groups = { i(116916) },	-- Gorepetal's Gentle Grasp
 			}),
 			n(87344, {	-- Gortag Steelgrip
-				description = "Kill Mok'gol Pack Leaders to get the Secret Meeting Details, and then blow the Signal Horn at 42.1, 36.84 to summon Gortag and Krahl.",
+				description = KILL_MOKGOL_PACK_LEADERS_TO_GET_THE_SECRET_DESCRIPTION,
 				questID = 37472,
 				isDaily = true,
 				coord = { 42.6, 36.2, DRAENOR_NAGRAND },
@@ -3234,7 +3848,7 @@ maproot(DRAENOR, DRAENOR_NAGRAND, {
 				},
 			}),
 			n(84263, {	-- Graveltooth
-				description = "Kill about 15 goren in the area to draw out Graveltooth. He will yell 3 times before appearing.",
+				description = KILL_ABOUT_GOREN_IN_THE_AREA_TO_DRAW_DESCRIPTION,
 				questID = 36159,
 				coord = { 84.0, 36.8, DRAENOR_NAGRAND },
 				groups = { i(118689) },	-- Graveltooth's Manacles
@@ -3265,7 +3879,7 @@ maproot(DRAENOR, DRAENOR_NAGRAND, {
 			n(78161, {	-- Hyperious
 				questID = 34862,
 				coord = { 87.0, 55.0, DRAENOR_NAGRAND },
-				description = "Use the 3 braziers around the pit to summon him.",
+				description = USE_THE_BRAZIERS_AROUND_THE_PIT_TO_SUMMON_DESCRIPTION,
 				groups = { i(116799) },	-- Smoldering Heart of Hyperious
 			}),
 			n(86959, {	-- Karosh Blackwind
@@ -3276,14 +3890,14 @@ maproot(DRAENOR, DRAENOR_NAGRAND, {
 				groups = { i(119355) },	-- Leggings of Howling Winds
 			}),
 			n(87239, {	-- Krahl Deadeye
-				description = "Kill Mok'gol Pack Leaders to get the Secret Meeting Details, and then blow the Signal Horn at 42.1, 36.8 to summon Gortag and Krahl.",
+				description = KILL_MOKGOL_PACK_LEADERS_TO_GET_THE_SECRET_0659D_DESCRIPTION,
 				questID = 37473,
 				isDaily = true,
 				coord = { 42.6, 36.2, DRAENOR_NAGRAND },
 				lvl = 100,
 			}),
 			n(88210, {	-- Krud the Eviscerator
-				description = "Kill 15 mobs near him to make him attackable.",
+				description = KILL_MOBS_NEAR_HIM_TO_MAKE_HIM_ATTACKABLE_DESCRIPTION,
 				questID = 37398,
 				isDaily = true,
 				coord = { 58.2, 12.0, DRAENOR_NAGRAND },
@@ -3295,7 +3909,7 @@ maproot(DRAENOR, DRAENOR_NAGRAND, {
 				isDaily = true,
 			}),
 			n(50981, {	-- Luk'hok
-				description = "Luk'hok has a respawn timer between 12-28 hours. Mount drop rate is 100% for all participants.",
+				description = LUKHOK_HAS_A_RESPAWN_TIMER_BETWEEN_HOURS_MOUNT_DESCRIPTION,
 				coords = {	-- **Coords unconfirmed, relied on wowhead**
 					{ 84.6, 64.0, DRAENOR_NAGRAND },
 					{ 79.6, 56.6, DRAENOR_NAGRAND },
@@ -3316,7 +3930,7 @@ maproot(DRAENOR, DRAENOR_NAGRAND, {
 				groups = { i(118690) },	-- Empty Crawdad Trap
 			}),
 			n(50990, {	-- Nakk the Thunderer
-				description = "Nakk the Thunderer has a respawn timer between 12-28 hours. Mount drop rate is 100% for all participants.",
+				description = NAKK_THE_THUNDERER_HAS_A_RESPAWN_TIMER_BETWEEN_DESCRIPTION,
 				coords = {
 					{ 62.8, 15.8, DRAENOR_NAGRAND },
 					{ 65.0, 20.2, DRAENOR_NAGRAND },
@@ -3352,7 +3966,7 @@ maproot(DRAENOR, DRAENOR_NAGRAND, {
 				groups = { i(120317) },	-- Pristine Hide of the Pit Beast
 			}),
 			n(87846, {	-- Pit Slayer
-				description = "Must be on Assault on the Broken Precipice. Click on blue crystals to transform into an ogre, and then click on the trophy in the middle of the pit.",
+				description = MUST_BE_ON_ASSAULT_ON_THE_BROKEN_PRECIPICE_DESCRIPTION,
 				questID = 37397,
 				isDaily = true,
 				coord = { 39.6, 14.6, DRAENOR_NAGRAND },	-- **Coords unconfirmed, relied on wowhead**
@@ -3394,7 +4008,7 @@ maproot(DRAENOR, DRAENOR_NAGRAND, {
 				questID = 35912,
 				cr = 83559,	-- Highwayman
 				coord = { 60.9, 47.78, DRAENOR_NAGRAND },
-				description = "Spawns after abandoned chest is looted.",
+				description = SPAWNS_AFTER_ABANDONED_CHEST_IS_LOOTED_DESCRIPTION,
 				groups = { i(116834) },	-- Whitesea's Waistwrap
 			}),
 			n(80057, {	-- Soulfang
@@ -3408,7 +4022,7 @@ maproot(DRAENOR, DRAENOR_NAGRAND, {
 				groups = { i(116814) },	-- Tura'aka's Clipped Wing
 			}),
 			n(81330, {	-- Warleader Tome
-				description = "Spawns at Anguish Point and wanders the zone, moving clockwise. Your best bet is to camp his spawnpoint.",
+				description = SPAWNS_AT_ANGUISH_POINT_AND_WANDERS_THE_ZONE_DESCRIPTION,
 				questID = 37546,
 				isDaily = true,
 				coord = { 81.3, 60.3, DRAENOR_NAGRAND },
@@ -3439,7 +4053,7 @@ maproot(DRAENOR, DRAENOR_NAGRAND, {
 			o(233642, {	-- Abu'Gar's Favorite Lure
 				--questID = 36072,
 				coord = { 38.4, 49.3, DRAENOR_NAGRAND },
-				description = "Hidden behind some reeds by the bridge.",
+				description = HIDDEN_BEHIND_SOME_REEDS_BY_THE_BRIDGE_DESCRIPTION,
 				groups = { i(114245) },	-- Abu'Gar's Favorite Lure
 			}),
 			o(233452, {	-- A Pile of Dirt
@@ -3472,11 +4086,11 @@ maproot(DRAENOR, DRAENOR_NAGRAND, {
 			o(232406, {	-- Adventurer's Pack
 				questID = 35597,
 				coord = { 69.9, 52.5, DRAENOR_NAGRAND },
-				description = "Hanging in a tree.",
+				description = HANGING_IN_A_TREE_DESCRIPTION,
 				sym = COMMON_TREASURE_SYM,
 			}),
 			o(233658, {	-- Adventurer's Pouch
-				description = "Follow coordinates in order, start at cave and follow the ramp to reach the treasure.",
+				description = FOLLOW_COORDINATES_IN_ORDER_START_AT_CAVE_AND_DESCRIPTION,
 				questID = 36088,
 				coords = {
 					{ 56.4, 61.8, DRAENOR_NAGRAND },	-- Cave Entrance
@@ -3514,7 +4128,7 @@ maproot(DRAENOR, DRAENOR_NAGRAND, {
 				groups = { i(116760) },	-- Saberon-Fang Shanker
 			}),
 			o(233973, {	-- Bounty of the Elements
-				description = "Activate the totems in order: Air, Earth, Water, Fire",
+				description = ACTIVATE_THE_TOTEMS_IN_ORDER_AIR_EARTH_WATER_DESCRIPTION,
 				questID = 36174,
 				coord = { 77.1, 16.6, DRAENOR_NAGRAND },
 			}),
@@ -3578,7 +4192,7 @@ maproot(DRAENOR, DRAENOR_NAGRAND, {
 			}),
 			n(87528, {	-- Gnarled Bone
 				questID = 37136,
-				description = "Kill Mok'gol Wolfsong for a Wolf Totem, dig in dirt piles as a spectral wolf at a chance to find this item.",
+				description = KILL_MOKGOL_WOLFSONG_FOR_A_WOLF_TOTEM_DIG_DESCRIPTION,
 				coords = {
 					{ 43.0, 35.6, DRAENOR_NAGRAND },
 					{ 45.7, 37.1, DRAENOR_NAGRAND },
@@ -3595,7 +4209,7 @@ maproot(DRAENOR, DRAENOR_NAGRAND, {
 			o(232571, {	-- Goblin Pack
 				questID = 35576,
 				coord = { 47.2, 74.3, DRAENOR_NAGRAND },
-				description = "Hidden in the tree.",
+				description = HIDDEN_IN_THE_TREE_DESCRIPTION,
 			}),
 			o(233134, {	-- Golden Kaliri Egg
 				questID = 35694,
@@ -3749,7 +4363,7 @@ maproot(DRAENOR, DRAENOR_NAGRAND, {
 			}),
 			n(87525, {	-- Warsong Remains
 				questID = 37133,
-				description = "Kill Mok'gol Wolfsong for a Wolf Totem, dig in dirt piles as a spectral wolf at a chance to find this item.",
+				description = KILL_MOKGOL_WOLFSONG_FOR_A_WOLF_TOTEM_DIG_DESCRIPTION,
 				coords = {
 					{ 43.0, 35.6, DRAENOR_NAGRAND },
 					{ 45.7, 37.1, DRAENOR_NAGRAND },
@@ -3779,7 +4393,7 @@ maproot(DRAENOR, DRAENOR_NAGRAND, {
 			}),
 			n(87527, {	-- Wolf Pup Remains
 				questID = 37135,
-				description = "Kill Mok'gol Wolfsong for a Wolf Totem, dig in dirt piles as a spectral wolf at a chance to find this item.",
+				description = KILL_MOKGOL_WOLFSONG_FOR_A_WOLF_TOTEM_DIG_DESCRIPTION,
 				coords = {
 					{ 43.0, 35.6, DRAENOR_NAGRAND },
 					{ 45.7, 37.1, DRAENOR_NAGRAND },
@@ -3823,13 +4437,13 @@ maproot(DRAENOR, DRAENOR_NAGRAND, {
 		}),
 		n(ZONE_DROPS, {
 			i(113109, {	-- Frostwolf Axe
-				description = "Drops while on a Quest |cFFFFD700Shooting the Breeze|r.",
+				description = DROPS_WHILE_ON_A_QUEST_SHOOTING_THE_BREEZE_DESCRIPTION,
 				sourceQuest = 35376,	-- Shooting the Breeze (H)
 				races = HORDE_ONLY,
 				cr = 78278,	-- Breezestrider Talbuk
 			}),
 			i(113107, {	-- Rangari Arrow
-				description = "Drops while on a Quest |cFFFFD700Shooting the Breeze|r.",
+				description = DROPS_WHILE_ON_A_QUEST_SHOOTING_THE_BREEZE_DESCRIPTION,
 				sourceQuest = 35338,	-- Shooting the Breeze (A)
 				races = ALLIANCE_ONLY,
 				cr = 78278,	-- Breezestrider Talbuk

@@ -2,6 +2,44 @@
 --      E X P A N S I O N   F E A T U R E S    M O D U L E       --
 -------------------------------------------------------------------
 
+-- Descriptions used by this file.
+local REQUIRES_RENOWN_DEPENDING_ON_THE_LEVEL_OF_YOUR_DESCRIPTION = createLocalizationString({
+	readable = "Requires Renown 32. Depending on the level of your Queen's Conservatory this will rewar...",
+	constant = "REQUIRES_RENOWN_DEPENDING_ON_THE_LEVEL_OF_YOUR_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Requires Renown 32. Depending on the level of your Queen's Conservatory this will reward higher quality spirits. Rank 5 will grant you an Epic Spirit.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "需要名望等级32。奖励的精魂品质取决于你女王温室的等级。5级将给予你一个史诗品质的精魂。",
+		-- TODO: tw = "",
+	},
+});
+local AVAILABLE_WHEN_SKIPPING_NIGHT_FAE_COVENANT_INTRO_QUESTS_DESCRIPTION = createLocalizationString({
+	readable = "Available when skipping Night Fae covenant intro quests.",
+	constant = "AVAILABLE_WHEN_SKIPPING_NIGHT_FAE_COVENANT_INTRO_QUESTS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Available when skipping Night Fae covenant intro quests.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "跳过法夜盟约起始任务时可用。",
+		-- TODO: tw = "",
+	},
+});
+
 local CONDUIT_GROUP = {
 	-- DK
 	i(182113),	-- Fleeting Wind
@@ -149,25 +187,25 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 				coord = { 47.6, 36.4, THE_TRUNK },
 			}),
 			q(63347, {	-- Night Fae Tactician
-				description = "Requires Renown 22.",
+				description = [[~L.REQUIRES_RENOWN_8731B_DESCRIPTION]],
 				provider = { "n", 176096 },	-- Laurel
 				coord = { 34.0, 37.0, THE_TRUNK },
 				timeline = { ADDED_9_0_2_LAUNCH, REMOVED_9_1_0 },
 			}),
 			q(64085, {	-- Night Fae Tactician #2
-				description = "Requires Renown 59.",
+				description = [[~L.REQUIRES_RENOWN_76604_DESCRIPTION]],
 				provider = { "n", 176096 },	-- Laurel
 				coord = { 34.0, 37.0, THE_TRUNK },
 			}),
 			q(63346, {	-- Night Fae Veteran
-				description = "Requires Renown 7.",
+				description = [[~L.REQUIRES_RENOWN_286FB_DESCRIPTION]],
 				sourceQuests = { 62899 },	-- The Endless Forest
 				provider = { "n", 176096 },	-- Laurel
 				coord = { 34.0, 37.0, THE_TRUNK },
 				timeline = { ADDED_9_0_2_LAUNCH, REMOVED_9_1_0 },
 			}),
 			q(64322, {	-- Night Fae Veteran #2
-				description = "Requires Renown 43.",
+				description = [[~L.REQUIRES_RENOWN_B1AD9_DESCRIPTION]],
 				provider = { "n", 176096 },	-- Laurel
 				coord = { 34.0, 37.0, THE_TRUNK },
 			}),
@@ -223,7 +261,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 				},
 			}),
 			q(62858, {	-- Return Lost Souls (10 soul version)
-				description = "Requires Renown 15.",
+				description = [[~L.REQUIRES_RENOWN_FF115_DESCRIPTION]],
 				sourceQuests = { 58160 },	-- For Queen and Grove!
 				provider = { "n", 158553 },	-- Flutterby
 				coord = { 33.9, 43.5, THE_TRUNK },
@@ -245,7 +283,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 				},
 			}),
 			q(62859, {	-- Return Lost Souls (15 soul version)
-				description = "Requires Renown 24.",
+				description = [[~L.REQUIRES_RENOWN_74695_DESCRIPTION]],
 				sourceQuests = { 58160 },	-- For Queen and Grove!
 				provider = { "n", 158553 },	-- Flutterby
 				coord = { 33.9, 43.5, THE_TRUNK },
@@ -267,7 +305,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 				},
 			}),
 			q(62860, {	-- Return Lost Souls (20 soul version)
-				description = "Requires Renown 32. Depending on the level of your Queen's Conservatory this will reward higher quality spirits. Rank 5 will grant you an Epic Spirit.",
+				description = REQUIRES_RENOWN_DEPENDING_ON_THE_LEVEL_OF_YOUR_DESCRIPTION,
 				sourceQuests = { 58104 },	-- Show, Don't Tell
 				provider = { "n", 158553 },	-- Flutterby
 				coord = { 33.9, 43.5, THE_TRUNK },
@@ -478,7 +516,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 				},
 			}),
 			q(63006, {	-- For Queen and Grove! [Covenant Intro Skip]
-				description = "Available when skipping Night Fae covenant intro quests.",
+				description = AVAILABLE_WHEN_SKIPPING_NIGHT_FAE_COVENANT_INTRO_QUESTS_DESCRIPTION,
 				sourceQuests = { 58104 },	-- Show, Don't Tell
 				altQuests = { 58160 },	-- For Queen and Grove! [Covenant Intro Skip]
 				qg = 161509,	-- Lady Moonberry
@@ -659,7 +697,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 
 			-- Chapter 4: Da Boss (Renown 8 required to start)
 			q(59809, {	-- On De Other Side
-				description = "Requires Renown 8.",
+				description = [[~L.REQUIRES_RENOWN_EB775_DESCRIPTION]],
 				sourceQuests = { 59242 },	-- Their New Home
 				provider = { "n", 166265 },	-- Mask of Bwonsamdi
 				coord = { 44.6, 37.6, THE_TRUNK },

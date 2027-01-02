@@ -2,9 +2,245 @@
 --      E X P A N S I O N   F E A T U R E S    M O D U L E       --
 -------------------------------------------------------------------
 
+-- Descriptions used by this file.
+local GAIN_REPUTATION_WITH_THIS_FACTION_BY_TRAINING_A_DESCRIPTION = createLocalizationString({
+	readable = "Gain reputation with this faction by training a cloud serpent hatchling, and eventually...",
+	constant = "GAIN_REPUTATION_WITH_THIS_FACTION_BY_TRAINING_A_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Gain reputation with this faction by training a cloud serpent hatchling, and eventually you will earn either an Azure, Golden, or Jade Cloud Serpent mount. More rewards are unlocked by reaching Revered and Exalted with the faction, including a toy, more mounts, and Jewelcrafting designs.\n\nThe quest chain begins with |cFFefc400Wild Things|r.\n\n",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "通过训练云端翔龙幼龙来提升该阵营的声望，最终你将获得碧蓝云端翔龙、金色云端翔龙或翡翠云端翔龙坐骑之一。达到崇敬和崇拜后还会解锁更多奖励，包括玩具、更多坐骑以及珠宝加工图纸。\n\n任务链始于|cFFefc400局势失控|r。\n\n",
+		-- TODO: tw = "",
+	},
+});
+local THE_FOLLOWING_PETS_REQUIRE_EXALTED_WITH_ORDER_OF_DESCRIPTION = createLocalizationString({
+	readable = "The following pets require Exalted with Order of the Cloud Serpent and can be found aro...",
+	constant = "THE_FOLLOWING_PETS_REQUIRE_EXALTED_WITH_ORDER_OF_DESCRIPTION",
+	export = true,
+	text = {
+		en = "The following pets require Exalted with Order of the Cloud Serpent and can be found around The Arboretum.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "以下宠物需要云端翔龙骑士团崇拜，可在苗圃周围找到。",
+		-- TODO: tw = "",
+	},
+});
+local REQUIRES_WINDWOOL_OR_HEAVY_WINDWOOL_BANDAGES_ANY_OTHER_DESCRIPTION = createLocalizationString({
+	readable = "Requires Windwool- or Heavy Windwool Bandages. Any other bandages will not provide prog...",
+	constant = "REQUIRES_WINDWOOL_OR_HEAVY_WINDWOOL_BANDAGES_ANY_OTHER_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Requires Windwool- or Heavy Windwool Bandages. Any other bandages will not provide progression regardless of how well they heal.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "需要风绒绷带或厚风绒绷带。其他任何绷带都无法推进任务，无论治疗量多高。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_QUEST_IS_ON_A_ROTATION_THUS_ONLY_DESCRIPTION = createLocalizationString({
+	readable = "This quest is on a rotation thus only occasionally available. There are no other quests...",
+	constant = "THIS_QUEST_IS_ON_A_ROTATION_THUS_ONLY_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This quest is on a rotation thus only occasionally available. There are no other quests in it's place from the quest giver.\nIs also available for players who are Exalted with the faction given prerequisite quests are completed.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "此任务轮换刷新，因此只是偶尔可接。任务发布者处没有其他任务可以替代它。\n在完成前置任务的前提下，与该阵营达到崇拜的玩家也可以接取。",
+		-- TODO: tw = "",
+	},
+});
+local CONTAINS_A_USELESS_GREY_ITEM_BASED_ON_HOW_DESCRIPTION = createLocalizationString({
+	readable = "Contains a useless grey item based on how well you place in the race. Sell to vendor be...",
+	constant = "CONTAINS_A_USELESS_GREY_ITEM_BASED_ON_HOW_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Contains a useless grey item based on how well you place in the race. Sell to vendor before it's duration runs out.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "包含一件根据你在比赛中的名次而定的无用灰色物品。请在持续时间结束前将其出售给商人。",
+		-- TODO: tw = "",
+	},
+});
+local CONTAINS_A_REWARD_OF_VALOR_POINTS_BASED_ON_DESCRIPTION = createLocalizationString({
+	readable = "Contains a reward of Valor Points based on how well you place in the race.",
+	constant = "CONTAINS_A_REWARD_OF_VALOR_POINTS_BASED_ON_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Contains a reward of Valor Points based on how well you place in the race.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "包含根据你在比赛中的名次而给予的勇气点数奖励。",
+		-- TODO: tw = "",
+	},
+});
+local YOU_CAN_DO_AS_MANY_ATTEMPTS_AS_YOU_DESCRIPTION = createLocalizationString({
+	readable = "You can do as many attempts as you need, simply dismount the serpent or abandon the que...",
+	constant = "YOU_CAN_DO_AS_MANY_ATTEMPTS_AS_YOU_DESCRIPTION",
+	export = true,
+	text = {
+		en = "You can do as many attempts as you need, simply dismount the serpent or abandon the quest.\n\nYou can easily get the first place by doing the run on your own fast flying mount. Simply be mounted and activate autorun while interacting with the quest giver.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "你可以进行任意次数的尝试，只需从翔龙上下来或放弃任务即可。\n\n骑上你自己的快速飞行坐骑完成赛程，就能轻松获得第一名。只需在与任务发布者互动时保持骑乘状态并开启自动奔跑。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_IS_A_TERRIBLY_DESIGNED_ESCORT_QUEST_WRAPPED_DESCRIPTION = createLocalizationString({
+	readable = "This is a terribly designed escort quest wrapped as a tutorial, where the tutorial part...",
+	constant = "THIS_IS_A_TERRIBLY_DESIGNED_ESCORT_QUEST_WRAPPED_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This is a terribly designed escort quest wrapped as a tutorial, where the tutorial part only will be a distraction for unfamiliar players. Your main objective is to keep up with the Instructor, which means cutting corners and going through cloud rings for speed boosts. Read through the monologue in the chat afterwards for the information dump.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "这是一个设计糟糕、伪装成教程的护送任务，其中的教程部分只会分散不熟悉游戏的玩家的注意力。你的主要目标是跟上教官，这意味着要抄近道并穿过云环来获得加速。完成后再阅读聊天栏中的独白，以获取大量信息。",
+		-- TODO: tw = "",
+	},
+});
+local YOU_WILL_RECEIVE_THE_MOUNT_THAT_CORRESPONDS_TO_DESCRIPTION = createLocalizationString({
+	readable = "You will receive the mount that corresponds to the color of egg you selected. To get th...",
+	constant = "YOU_WILL_RECEIVE_THE_MOUNT_THAT_CORRESPONDS_TO_DESCRIPTION",
+	export = true,
+	text = {
+		en = "You will receive the mount that corresponds to the color of egg you selected. To get the other two mounts, you may purchase them from the vendor or do the questline again on another character.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "你将获得与所选龙蛋颜色对应的坐骑。要获得另外两种坐骑，你可以从商人处购买，或者用另一个角色再次完成该任务线。",
+		-- TODO: tw = "",
+	},
+});
+local YOU_ARE_OFFERED_THIS_QUEST_AFTER_LOOTING_A_DESCRIPTION = createLocalizationString({
+	readable = "You are offered this quest after looting a Cloud Serpent mount without having completed...",
+	constant = "YOU_ARE_OFFERED_THIS_QUEST_AFTER_LOOTING_A_DESCRIPTION",
+	export = true,
+	text = {
+		en = "You are offered this quest after looting a Cloud Serpent mount without having completed the introductory quest for the Order of the Cloud Serpent.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "如果你拾取了云端翔龙坐骑但尚未完成云端翔龙骑士团的前置引导任务，就会接到此任务。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_IS_LEARNED_BY_COMPLETING_THE_RIDING_THE_DESCRIPTION = createLocalizationString({
+	readable = "This is learned by completing the Riding the Skies quest chain upon reaching Exalted wi...",
+	constant = "THIS_IS_LEARNED_BY_COMPLETING_THE_RIDING_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This is learned by completing the Riding the Skies quest chain upon reaching Exalted with the Order of the Cloud Serpents.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在云端翔龙骑士团达到崇拜并完成展翅高飞任务链后即可学会。",
+		-- TODO: tw = "",
+	},
+});
+local COLLECT_THESE_UNTIL_EXALTED_FOR_TURN_IN_REPUTATION_DESCRIPTION = createLocalizationString({
+	readable = "Collect these until exalted for turn-in reputation with the Order of the Cloud Serpents.",
+	constant = "COLLECT_THESE_UNTIL_EXALTED_FOR_TURN_IN_REPUTATION_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Collect these until exalted for turn-in reputation with the Order of the Cloud Serpents.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在达到崇拜前收集这些物品，交给云端翔龙骑士团以换取声望。",
+		-- TODO: tw = "",
+	},
+});
+local PURCHASABLE_LEARNABLE_BY_ANY_CHARACTER_EXALTED_WITH_ORDER_DESCRIPTION = createLocalizationString({
+	readable = "Purchasable/learnable by any character exalted with Order of the Cloud Serpent.",
+	constant = "PURCHASABLE_LEARNABLE_BY_ANY_CHARACTER_EXALTED_WITH_ORDER_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Purchasable/learnable by any character exalted with Order of the Cloud Serpent.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "任何与云端翔龙骑士团达到崇拜的角色均可购买/学习。",
+		-- TODO: tw = "",
+	},
+});
+
 root(ROOTS.ExpansionFeatures, applyclassicphase(MOP_PHASE_ONE, expansion(EXPANSION.MOP, {
 	header(HEADERS.Faction, FACTION_ORDER_OF_THE_CLOUD_SERPENT, {
-		description = "Gain reputation with this faction by training a cloud serpent hatchling, and eventually you will earn either an Azure, Golden, or Jade Cloud Serpent mount. More rewards are unlocked by reaching Revered and Exalted with the faction, including a toy, more mounts, and Jewelcrafting designs.\n\nThe quest chain begins with |cFFefc400Wild Things|r.\n\n",
+		description = GAIN_REPUTATION_WITH_THIS_FACTION_BY_TRAINING_A_DESCRIPTION,
 		maps = { THE_JADE_FOREST },
 		icon = 646324,
 		lvl = lvlsquish(90, 90, 10),
@@ -13,7 +249,7 @@ root(ROOTS.ExpansionFeatures, applyclassicphase(MOP_PHASE_ONE, expansion(EXPANSI
 				ach(6550),	-- Order of the Cloud Serpent
 			}),
 			battlepets({
-				description = "The following pets require Exalted with Order of the Cloud Serpent and can be found around The Arboretum.",
+				description = THE_FOLLOWING_PETS_REQUIRE_EXALTED_WITH_ORDER_OF_DESCRIPTION,
 				minReputation = { FACTION_ORDER_OF_THE_CLOUD_SERPENT, EXALTED },
 				groups = {
 					pet(819),	-- Wild Crimson Hatchling (PET!)
@@ -155,7 +391,7 @@ root(ROOTS.ExpansionFeatures, applyclassicphase(MOP_PHASE_ONE, expansion(EXPANSI
 					},
 				}),
 				q(30148, {	-- Just a Flesh Wound
-					description = "Requires Windwool- or Heavy Windwool Bandages. Any other bandages will not provide progression regardless of how well they heal.",
+					description = REQUIRES_WINDWOOL_OR_HEAVY_WINDWOOL_BANDAGES_ANY_OTHER_DESCRIPTION,
 					sourceQuest = 30142,	-- It's A...
 					qg = 58413,	-- Jenova Longeye
 					coord = { 57.3, 45.1, THE_JADE_FOREST },	-- midpoint of NPC's path
@@ -497,7 +733,7 @@ root(ROOTS.ExpansionFeatures, applyclassicphase(MOP_PHASE_ONE, expansion(EXPANSI
 					},
 				}),
 				q(30152, {	-- The Sky Race
-					description = "This quest is on a rotation thus only occasionally available. There are no other quests in it's place from the quest giver.\nIs also available for players who are Exalted with the faction given prerequisite quests are completed.",
+					description = THIS_QUEST_IS_ON_A_ROTATION_THUS_ONLY_DESCRIPTION,
 					sourceQuest = 30144,	-- Flight Training: Ring Round-Up
 					qg = 58420,	-- Instructor Windblade
 					coord = { 58.5, 43.7, THE_JADE_FOREST },
@@ -511,9 +747,9 @@ root(ROOTS.ExpansionFeatures, applyclassicphase(MOP_PHASE_ONE, expansion(EXPANSI
 						}),
 						i(90537, {	-- Winner's Reward
 							-- #if AFTER LEGION
-							description = "Contains a useless grey item based on how well you place in the race. Sell to vendor before it's duration runs out.",
+							description = CONTAINS_A_USELESS_GREY_ITEM_BASED_ON_HOW_DESCRIPTION,
 							-- #else
-							description = "Contains a reward of Valor Points based on how well you place in the race.",
+							description = CONTAINS_A_REWARD_OF_VALOR_POINTS_BASED_ON_DESCRIPTION,
 							-- #endif
 							groups = {
 								i(90543),	-- Fifth Place Valorous Commendation
@@ -525,7 +761,7 @@ root(ROOTS.ExpansionFeatures, applyclassicphase(MOP_PHASE_ONE, expansion(EXPANSI
 							},
 						}),
 						ach(7290, {	-- How To Strain Your Dragon
-							description = "You can do as many attempts as you need, simply dismount the serpent or abandon the quest.\n\nYou can easily get the first place by doing the run on your own fast flying mount. Simply be mounted and activate autorun while interacting with the quest giver.",
+							description = YOU_CAN_DO_AS_MANY_ATTEMPTS_AS_YOU_DESCRIPTION,
 						}),
 						ach(7291),	-- In a Trail of Smoke
 					},
@@ -712,7 +948,7 @@ root(ROOTS.ExpansionFeatures, applyclassicphase(MOP_PHASE_ONE, expansion(EXPANSI
 					},
 				}),
 				q(30145, {	-- Flight Training: Full Speed Ahead
-					description = "This is a terribly designed escort quest wrapped as a tutorial, where the tutorial part only will be a distraction for unfamiliar players. Your main objective is to keep up with the Instructor, which means cutting corners and going through cloud rings for speed boosts. Read through the monologue in the chat afterwards for the information dump.",
+					description = THIS_IS_A_TERRIBLY_DESIGNED_ESCORT_QUEST_WRAPPED_DESCRIPTION,
 					sourceQuest = 30144,	-- Flight Training: Ring Round-Up
 					qg = 58420,	-- Instructor Windblade
 					coord = { 58.5, 43.7, THE_JADE_FOREST },
@@ -774,7 +1010,7 @@ root(ROOTS.ExpansionFeatures, applyclassicphase(MOP_PHASE_ONE, expansion(EXPANSI
 					isBreadcrumb = true,
 				}),
 				q(31810, {	-- Riding the Skies (Azure)
-					description = "You will receive the mount that corresponds to the color of egg you selected. To get the other two mounts, you may purchase them from the vendor or do the questline again on another character.",
+					description = YOU_WILL_RECEIVE_THE_MOUNT_THAT_CORRESPONDS_TO_DESCRIPTION,
 					qg = 58564,	-- Elder Anli
 					coord = { 57.7, 45.0, THE_JADE_FOREST },
 					minReputation = { FACTION_ORDER_OF_THE_CLOUD_SERPENT, EXALTED },
@@ -783,7 +1019,7 @@ root(ROOTS.ExpansionFeatures, applyclassicphase(MOP_PHASE_ONE, expansion(EXPANSI
 					},
 				}),
 				q(31811, {	-- Riding the Skies (Golden)
-					description = "You will receive the mount that corresponds to the color of egg you selected. To get the other two mounts, you may purchase them from the vendor or do the questline again on another character.",
+					description = YOU_WILL_RECEIVE_THE_MOUNT_THAT_CORRESPONDS_TO_DESCRIPTION,
 					qg = 58564,	-- Elder Anli
 					coord = { 57.7, 45.0, THE_JADE_FOREST },
 					minReputation = { FACTION_ORDER_OF_THE_CLOUD_SERPENT, EXALTED },
@@ -792,7 +1028,7 @@ root(ROOTS.ExpansionFeatures, applyclassicphase(MOP_PHASE_ONE, expansion(EXPANSI
 					},
 				}),
 				q(30188, {	-- Riding the Skies (Jade)
-					description = "You will receive the mount that corresponds to the color of egg you selected. To get the other two mounts, you may purchase them from the vendor or do the questline again on another character.",
+					description = YOU_WILL_RECEIVE_THE_MOUNT_THAT_CORRESPONDS_TO_DESCRIPTION,
 					qg = 58564,	-- Elder Anli
 					coord = { 57.7, 45.0, THE_JADE_FOREST },
 					minReputation = { FACTION_ORDER_OF_THE_CLOUD_SERPENT, EXALTED },
@@ -801,7 +1037,7 @@ root(ROOTS.ExpansionFeatures, applyclassicphase(MOP_PHASE_ONE, expansion(EXPANSI
 					},
 				}),
 				q(32461, {	-- The Order of the Cloud Serpent
-					description = "You are offered this quest after looting a Cloud Serpent mount without having completed the introductory quest for the Order of the Cloud Serpent.",
+					description = YOU_ARE_OFFERED_THIS_QUEST_AFTER_LOOTING_A_DESCRIPTION,
 					timeline = { ADDED_5_1_0 },
 					isBreadcrumb = true,
 				}),
@@ -891,7 +1127,7 @@ root(ROOTS.ExpansionFeatures, applyclassicphase(MOP_PHASE_ONE, expansion(EXPANSI
 						31811,	-- Riding the Skies (Golden)
 						30188,	-- Riding the Skies (Jade)
 					},
-					description = "This is learned by completing the Riding the Skies quest chain upon reaching Exalted with the Order of the Cloud Serpents.",
+					description = THIS_IS_LEARNED_BY_COMPLETING_THE_RIDING_THE_DESCRIPTION,
 					minReputation = { FACTION_ORDER_OF_THE_CLOUD_SERPENT, EXALTED },
 					timeline = { ADDED_5_0_4, REMOVED_6_0_2 },
 				}),
@@ -899,7 +1135,7 @@ root(ROOTS.ExpansionFeatures, applyclassicphase(MOP_PHASE_ONE, expansion(EXPANSI
 			-- #endif
 			n(TREASURES, {
 				o(214945, {	-- Onyx Egg
-					description = "Collect these until exalted for turn-in reputation with the Order of the Cloud Serpents.",
+					description = COLLECT_THESE_UNTIL_EXALTED_FOR_TURN_IN_REPUTATION_DESCRIPTION,
 					coords = {
 						{ 62.0, 29.6, THE_JADE_FOREST },
 						{ 62.2, 29.3, THE_JADE_FOREST },
@@ -963,7 +1199,7 @@ root(ROOTS.ExpansionFeatures, applyclassicphase(MOP_PHASE_ONE, expansion(EXPANSI
 						}, {	-- Exalted
 							i(83877),	-- Design: Jeweled Onyx Panther (RECIPE!)
 							i(183123, {	-- How to School Your Serpent (CI!)
-								description = "Purchasable/learnable by any character exalted with Order of the Cloud Serpent.",
+								description = PURCHASABLE_LEARNABLE_BY_ANY_CHARACTER_EXALTED_WITH_ORDER_DESCRIPTION,
 								timeline = { ADDED_9_0_1 },
 							}),
 							-- #if ANYCLASSIC

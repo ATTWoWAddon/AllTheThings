@@ -2,6 +2,314 @@
 --     H O L I D A Y S  M O D U L E       --
 --------------------------------------------
 
+-- Descriptions used by this file.
+local CAN_ONLY_BE_USED_ON_PARTY_MEMBERS_OF_DESCRIPTION = createLocalizationString({
+	readable = "Can only be used on party members of your faction.",
+	constant = "CAN_ONLY_BE_USED_ON_PARTY_MEMBERS_OF_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Can only be used on party members of your faction.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "只能对己方阵营的小队成员使用。",
+		-- TODO: tw = "",
+	},
+});
+local YOU_NEED_TIER_GARRISON_FOR_THIS_DESCRIPTION = createLocalizationString({
+	readable = "You need Tier 3 garrison for this.",
+	constant = "YOU_NEED_TIER_GARRISON_FOR_THIS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "You need Tier 3 garrison for this.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "你需要3级要塞才能获得此内容。",
+		-- TODO: tw = "",
+	},
+});
+local EAT_TRICKY_TREATS_QUICKLY_TO_TRIGGER_THE_DEBUFF_DESCRIPTION = createLocalizationString({
+	readable = "Eat 2-10 Tricky Treats quickly to trigger the debuff. Results may vary.",
+	constant = "EAT_TRICKY_TREATS_QUICKLY_TO_TRIGGER_THE_DEBUFF_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Eat 2-10 Tricky Treats quickly to trigger the debuff. Results may vary.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "快速吃下2-10颗奶糖以触发减益效果。结果可能因人而异。",
+		-- TODO: tw = "",
+	},
+});
+local YOU_CAN_ONLY_GET_TRANSFORMED_BY_PARTY_MEMBERS_DESCRIPTION = createLocalizationString({
+	readable = "You can only get transformed by party members of your faction.",
+	constant = "YOU_CAN_ONLY_GET_TRANSFORMED_BY_PARTY_MEMBERS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "You can only get transformed by party members of your faction.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "只有己方阵营的小队成员才能把你变形。",
+		-- TODO: tw = "",
+	},
+});
+local YOU_CAN_LOOT_THE_LOOT_STUFFED_FILLED_PUMPKIN_DESCRIPTION = createLocalizationString({
+	readable = "You can loot the Loot-Stuffed Filled Pumpkin once a day per character by queueing for t...",
+	constant = "YOU_CAN_LOOT_THE_LOOT_STUFFED_FILLED_PUMPKIN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "You can loot the Loot-Stuffed Filled Pumpkin once a day per character by queueing for the encounter in the Dungeon Finder.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "每天每个角色可通过在地下城查找器中排队进入该遭遇战，拾取一次塞满战利品的填充南瓜。",
+		-- TODO: tw = "",
+	},
+});
+local YOUR_FIRST_ATTEMPT_OF_THE_DAY_HAS_AN_DESCRIPTION = createLocalizationString({
+	readable = "Your first attempt of the day has an increased chance at the mount, pet, and manuscript...",
+	constant = "YOUR_FIRST_ATTEMPT_OF_THE_DAY_HAS_AN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Your first attempt of the day has an increased chance at the mount, pet, and manuscript. Enabling the curses increases the chances for the mount, at least. Subsequent attempts scan still drop these items, but at a significantly lower rate (as far as we know).",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "每天首次尝试时，坐骑、宠物和手稿的掉落几率都会提高。至少开启诅咒会提高坐骑的掉落几率。后续尝试仍可掉落这些物品，但据我们所知，几率会大幅降低。",
+		-- TODO: tw = "",
+	},
+});
+local WHILE_THE_FIRST_ATTEMPT_EACH_DAY_HAS_A_DESCRIPTION = createLocalizationString({
+	readable = "While the first attempt each day has a greatly increased drop chance, this item can be...",
+	constant = "WHILE_THE_FIRST_ATTEMPT_EACH_DAY_HAS_A_DESCRIPTION",
+	export = true,
+	text = {
+		en = "While the first attempt each day has a greatly increased drop chance, this item can be farmed using multiple characters.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "虽然每天首次尝试的掉落几率会大幅提高，但该物品可以通过多个角色反复刷取。",
+		-- TODO: tw = "",
+	},
+});
+local ENABLING_THE_CURSES_INCREASES_THE_CHANCES_FOR_THE_DESCRIPTION = createLocalizationString({
+	readable = "Enabling the curses increases the chances for the mount. Subsequent attempts scan still...",
+	constant = "ENABLING_THE_CURSES_INCREASES_THE_CHANCES_FOR_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Enabling the curses increases the chances for the mount. Subsequent attempts scan still drop the mount, according to Blizzard, but at a significantly lower rate (as far as we know).",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "开启诅咒会提高坐骑的掉落几率。据暴雪所说，后续尝试仍可掉落坐骑，但据我们所知，几率会大幅降低。",
+		-- TODO: tw = "",
+	},
+});
+local THE_FIRST_ATTEMPT_EACH_DAY_GUARANTEES_GHOULISH_SET_DESCRIPTION = createLocalizationString({
+	readable = "The first attempt each day guarantees 1 'Ghoulish' Set Item per character.",
+	constant = "THE_FIRST_ATTEMPT_EACH_DAY_GUARANTEES_GHOULISH_SET_DESCRIPTION",
+	export = true,
+	text = {
+		en = "The first attempt each day guarantees 1 'Ghoulish' Set Item per character.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "每个角色每天首次尝试时，必定会获得1件'阴森'套装物品。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_ITEM_IS_ONLY_ELIGIBLE_TO_DROP_FOR_1FC77_DESCRIPTION = createLocalizationString({
+	readable = "This item is only eligible to drop for the first attempt per day per Warband, but every...",
+	constant = "THIS_ITEM_IS_ONLY_ELIGIBLE_TO_DROP_FOR_1FC77_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This item is only eligible to drop for the first attempt per day per Warband, but every eligible failed attempt increases the drop chance.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "该物品每天每个战团只有首次尝试有资格掉落，但每次符合条件的失败尝试都会提高掉落几率。",
+		-- TODO: tw = "",
+	},
+});
+local GHASTLY_RATS_GHOST_MAGGOTS_AND_SPECTRAL_SPINNERS_ARE_DESCRIPTION = createLocalizationString({
+	readable = "Ghastly Rats, Ghost Maggots, and Spectral Spinners are only present in your Garrison on...",
+	constant = "GHASTLY_RATS_GHOST_MAGGOTS_AND_SPECTRAL_SPINNERS_ARE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "|cFFFFD700Ghastly Rats|r, |cFFFFD700Ghost Maggots|r, and |cFFFFD700Spectral Spinners|r are only present in your Garrison once the |cFFFFD700Creepy Crawlers|r decoration is applied. This can be bought for |cFFFFD7005 Spooky Supplies|r from |cFFFFD700Izzy Hollyfizzle|r in the Garrison.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "仅当应用了|cFFFFD700恐怖爬行者|r装饰后，|cFFFFD700幽灵老鼠|r、|cFFFFD700幽灵蛆虫|r和|cFFFFD700幽灵织网蛛|r才会出现在你的要塞中。可在要塞中向|cFFFFD700伊兹·冬沫|r用|cFFFFD7005份恐怖补给品|r购买。",
+		-- TODO: tw = "",
+	},
+});
+local THE_CANDY_BUCKET_WILL_RELOCATE_TO_SENTINEL_TOWER_DESCRIPTION = createLocalizationString({
+	readable = "The candy bucket will relocate to Sentinel Tower if the area is phased post Defias attack.",
+	constant = "THE_CANDY_BUCKET_WILL_RELOCATE_TO_SENTINEL_TOWER_DESCRIPTION",
+	export = true,
+	text = {
+		en = "The candy bucket will relocate to Sentinel Tower if the area is phased post Defias attack.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "如果在迪菲亚袭击后该区域进入了相位状态，糖果桶会转移到哨兵塔。",
+		-- TODO: tw = "",
+	},
+});
+local DOES_NOT_MATTER_WHO_YOU_GIVE_IT_TO_DESCRIPTION = createLocalizationString({
+	readable = "Does not matter who you give it to, you still get the pet!",
+	constant = "DOES_NOT_MATTER_WHO_YOU_GIVE_IT_TO_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Does not matter who you give it to, you still get the pet!",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "把它交给谁并不重要，你仍然会获得这只宠物！",
+		-- TODO: tw = "",
+	},
+});
+local SPEAK_WITH_THEOTAR_WITHIN_THE_EMBER_COURT_SCENARIO_DESCRIPTION = createLocalizationString({
+	readable = "Speak with Theotar within The Ember Court scenario to spawn the 'Vision of Sire Denathr...",
+	constant = "SPEAK_WITH_THEOTAR_WITHIN_THE_EMBER_COURT_SCENARIO_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Speak with Theotar within The Ember Court scenario to spawn the 'Vision of Sire Denathrius'. During the final Tribute stage, accept the quest to receive the permanent unlock for your Ember Court.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在灰烬王庭场景战役中与西塔尔交谈，以召唤出'德纳修斯大帝的幻象'。在最后的进贡阶段，接受任务即可为你的灰烬王庭获得永久解锁。",
+		-- TODO: tw = "",
+	},
+});
+local ARACHNIS_IS_ONLY_PRESENT_IN_YOUR_GARRISON_ONCE_DESCRIPTION = createLocalizationString({
+	readable = "Arachnis is only present in your Garrison once the Creepy Crawlers decoration is applie...",
+	constant = "ARACHNIS_IS_ONLY_PRESENT_IN_YOUR_GARRISON_ONCE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "|cFFFFD700Arachnis|r is only present in your Garrison once the |cFFFFD700Creepy Crawlers|r decoration is applied. This can be bought with |cFFFFD7005 Spooky Supplies|r from |cFFFFD700Izzy Hollyfizzle|r in your garrison. (This rare is available all year.)",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "仅当应用了|cFFFFD700恐怖爬行者|r装饰后，|cFFFFD700幽灵织网蛛|r才会出现在你的要塞中。可在你的要塞中向|cFFFFD700伊兹·冬沫|r用|cFFFFD7005份恐怖补给品|r购买。（此稀有生物全年都可出现。）",
+		-- TODO: tw = "",
+	},
+});
+local YOU_NEED_A_TIER_GARRISON_FOR_THIS_DESCRIPTION = createLocalizationString({
+	readable = "You need a Tier 3 garrison for this.",
+	constant = "YOU_NEED_A_TIER_GARRISON_FOR_THIS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "You need a Tier 3 garrison for this.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "你需要3级要塞才能获得此内容。",
+		-- TODO: tw = "",
+	},
+});
+local THE_EXCHANGE_RATE_OF_CANDY_TO_TRICKY_TREATS_DESCRIPTION = createLocalizationString({
+	readable = "The exchange rate of candy to Tricky Treats changes daily and varies between neighborho...",
+	constant = "THE_EXCHANGE_RATE_OF_CANDY_TO_TRICKY_TREATS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "The exchange rate of candy to Tricky Treats changes daily and varies between neighborhoods.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "糖果兑换奶糖的比率每天都会变化，并且因街区而异。",
+		-- TODO: tw = "",
+	},
+});
+
 HALLOWS_END_HEADER = createHeader({
 	readable = "Hallow's End",
 	constant = "HALLOWS_END_HEADER",
@@ -143,7 +451,7 @@ local WANDS_WITH_COST = {
 	i(20410, {	-- Hallowed Wand - Bat
 		cost = { { "i", TRICKY_TREAT, 2 } },
 		-- #if AFTER TWW
-		description = "Can only be used on party members of your faction.",
+		description = CAN_ONLY_BE_USED_ON_PARTY_MEMBERS_OF_DESCRIPTION,
 		-- #endif
 	}),
 	i(128645, {	-- Hallowed Wand - Gargoyle
@@ -157,7 +465,7 @@ local WANDS_WITH_COST = {
 	i(20409, {	-- Hallowed Wand - Ghost
 		cost = { { "i", TRICKY_TREAT, 2 } },
 		-- #if AFTER TWW
-		description = "Can only be used on party members of your faction.",
+		description = CAN_ONLY_BE_USED_ON_PARTY_MEMBERS_OF_DESCRIPTION,
 		-- #endif
 	}),
 	i(116850, {	-- Hallowed Wand - Ghoul
@@ -167,7 +475,7 @@ local WANDS_WITH_COST = {
 	i(20399, {	-- Hallowed Wand - Leper Gnome
 		cost = { { "i", TRICKY_TREAT, 2 } },
 		-- #if AFTER TWW
-		description = "Can only be used on party members of your faction.",
+		description = CAN_ONLY_BE_USED_ON_PARTY_MEMBERS_OF_DESCRIPTION,
 		-- #endif
 	}),
 	i(128646, {	-- Hallowed Wand - Nerubian
@@ -177,13 +485,13 @@ local WANDS_WITH_COST = {
 	i(20398, {	-- Hallowed Wand - Ninja
 		cost = { { "i", TRICKY_TREAT, 2 } },
 		-- #if AFTER TWW
-		description = "Can only be used on party members of your faction.",
+		description = CAN_ONLY_BE_USED_ON_PARTY_MEMBERS_OF_DESCRIPTION,
 		-- #endif
 	}),
 	i(20397, {	-- Hallowed Wand - Pirate
 		cost = { { "i", TRICKY_TREAT, 2 } },
 		-- #if AFTER TWW
-		description = "Can only be used on party members of your faction.",
+		description = CAN_ONLY_BE_USED_ON_PARTY_MEMBERS_OF_DESCRIPTION,
 		-- #endif
 	}),
 	i(20413, {	-- Hallowed Wand - Random
@@ -192,7 +500,7 @@ local WANDS_WITH_COST = {
 	i(20411, {	-- Hallowed Wand - Skeleton
 		cost = { { "i", TRICKY_TREAT, 2 } },
 		-- #if AFTER TWW
-		description = "Can only be used on party members of your faction.",
+		description = CAN_ONLY_BE_USED_ON_PARTY_MEMBERS_OF_DESCRIPTION,
 		-- #endif
 	}),
 	i(116848, {	-- Hallowed Wand - Slime
@@ -210,7 +518,7 @@ local WANDS_WITH_COST = {
 	i(20414, {	-- Hallowed Wand - Wisp
 		cost = { { "i", TRICKY_TREAT, 2 } },
 		-- #if AFTER TWW
-		description = "Can only be used on party members of your faction.",
+		description = CAN_ONLY_BE_USED_ON_PARTY_MEMBERS_OF_DESCRIPTION,
 		-- #endif
 	}),
 };
@@ -423,7 +731,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.HALLOWS_END, n(HALLOWS_END_HEADER, {
 				groups = { title(92) },	-- <Name> the Hallowed
 			}),
 			ach(10365, {	-- A Frightening Friend
-				description = "You need Tier 3 garrison for this.",
+				description = YOU_NEED_TIER_GARRISON_FOR_THIS_DESCRIPTION,
 				coords = {
 					{ 40.1, 70.0, LUNARFALL },	-- Pepe Location (Alliance)
 					{ 70.7, 90.2, FROSTWALL },	-- Pepe Location (Horde)
@@ -578,7 +886,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.HALLOWS_END, n(HALLOWS_END_HEADER, {
 				timeline = { ADDED_12_1_5 },
 			}),
 			ach(288, {	-- Out With It
-				description = "Eat 2-10 Tricky Treats quickly to trigger the debuff. Results may vary.",
+				description = EAT_TRICKY_TREATS_QUICKLY_TO_TRIGGER_THE_DEBUFF_DESCRIPTION,
 				cost = { { "i", TRICKY_TREAT, 3 } },
 				timeline = { ADDED_3_0_2 },
 			}),
@@ -665,7 +973,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.HALLOWS_END, n(HALLOWS_END_HEADER, {
 			}),
 			ach(283, {	-- The Masquerade
 				-- #if AFTER TWW
-				description = "You can only get transformed by party members of your faction.",
+				description = YOU_CAN_ONLY_GET_TRANSFORMED_BY_PARTY_MEMBERS_DESCRIPTION,
 				-- #endif
 				timeline = { ADDED_3_0_2 },
 				groups = {
@@ -786,7 +1094,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.HALLOWS_END, n(HALLOWS_END_HEADER, {
 		n(23682, {	-- Headless Horseman
 			-- #if AFTER WRATH
 			-- #if BEFORE 10.1.7
-			description = "You can loot the Loot-Stuffed Filled Pumpkin once a day per character by queueing for the encounter in the Dungeon Finder.",
+			description = YOU_CAN_LOOT_THE_LOOT_STUFFED_FILLED_PUMPKIN_DESCRIPTION,
 			-- #endif
 			-- #else
 			questID = 11392,	-- Call the Headless Horseman
@@ -894,7 +1202,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.HALLOWS_END, n(HALLOWS_END_HEADER, {
 						{ "exclude", "itemID", 69187, 69188, 69189, 69190, 69192, 69193, 69194, 69195 },	-- Exclude Murloc, Naga, Ogre, Vrykul Masks
 					},
 					-- #if BEFORE 11.2.5
-					description = "Your first attempt of the day has an increased chance at the mount, pet, and manuscript. Enabling the curses increases the chances for the mount, at least. Subsequent attempts scan still drop these items, but at a significantly lower rate (as far as we know).",	-- Manual override for src\Settings\Pages\Interface - Information.lua
+					description = YOUR_FIRST_ATTEMPT_OF_THE_DAY_HAS_AN_DESCRIPTION,	-- Manual override for src\Settings\Pages\Interface - Information.lua
 					-- #endif
 					groups = {
 						ach(980, {	-- The Horseman's Reins
@@ -907,13 +1215,13 @@ root(ROOTS.Holidays, applyevent(EVENTS.HALLOWS_END, n(HALLOWS_END_HEADER, {
 						}),
 						i(211271, {	-- Arfus (PET)
 							-- #if AFTER 11.2.5
-							description = "While the first attempt each day has a greatly increased drop chance, this item can be farmed using multiple characters.",
+							description = WHILE_THE_FIRST_ATTEMPT_EACH_DAY_HAS_A_DESCRIPTION,
 							-- #endif
 						}),
 						i(33292, { timeline = { ADDED_2_2_2 } }),	-- Hallowed Helm
 						i(37012, {	-- Headless Horseman's Mount (MOUNT!)
 							-- #if AFTER 10.1.7
-							description = "Enabling the curses increases the chances for the mount. Subsequent attempts scan still drop the mount, according to Blizzard, but at a significantly lower rate (as far as we know).",
+							description = ENABLING_THE_CURSES_INCREASES_THE_CHANCES_FOR_THE_DESCRIPTION,
 							-- #endif
 							timeline = { ADDED_2_2_2 },
 						}),
@@ -931,61 +1239,61 @@ root(ROOTS.Holidays, applyevent(EVENTS.HALLOWS_END, n(HALLOWS_END_HEADER, {
 						i(33154, { timeline = { ADDED_2_2_2 } }),	-- Sinister Squashling (PET!)
 						i(247721, {	-- The Headless Horseman's Ghoulish Charger (MOUNT!)
 							-- #if AFTER 11.2.5
-							description = "While the first attempt each day has a greatly increased drop chance, this item can be farmed using multiple characters.",
+							description = WHILE_THE_FIRST_ATTEMPT_EACH_DAY_HAS_A_DESCRIPTION,
 							-- #endif
 							timeline = { ADDED_11_2_5 },
 						}),
 						i(247966, {	-- The Horseman's Ghoulish Breastplate
 							-- #if BEFORE 12.0.0
-							description = "The first attempt each day guarantees 1 'Ghoulish' Set Item per character.",
+							description = THE_FIRST_ATTEMPT_EACH_DAY_GUARANTEES_GHOULISH_SET_DESCRIPTION,
 							-- #endif
 							timeline = { ADDED_11_2_5 },
 						}),
 						i(247967, {	-- The Horseman's Ghoulish Cinch
 							-- #if BEFORE 12.0.0
-							description = "The first attempt each day guarantees 1 'Ghoulish' Set Item per character.",
+							description = THE_FIRST_ATTEMPT_EACH_DAY_GUARANTEES_GHOULISH_SET_DESCRIPTION,
 							-- #endif
 							timeline = { ADDED_11_2_5 },
 						}),
 						i(247972, {	-- The Horseman's Ghoulish Cloak
 							-- #if BEFORE 12.0.0
-							description = "The first attempt each day guarantees 1 'Ghoulish' Set Item per character.",
+							description = THE_FIRST_ATTEMPT_EACH_DAY_GUARANTEES_GHOULISH_SET_DESCRIPTION,
 							-- #endif
 							timeline = { ADDED_11_2_5 },
 						}),
 						i(250708, {	-- The Horseman's Ghoulish Cowl
 							-- #if BEFORE 12.0.0
-							description = "The first attempt each day guarantees 1 'Ghoulish' Set Item per character.",
+							description = THE_FIRST_ATTEMPT_EACH_DAY_GUARANTEES_GHOULISH_SET_DESCRIPTION,
 							-- #endif
 							timeline = { ADDED_11_2_5 },
 						}),
 						i(247968, {	-- The Horseman's Ghoulish Greaves
 							-- #if BEFORE 12.0.0
-							description = "The first attempt each day guarantees 1 'Ghoulish' Set Item per character.",
+							description = THE_FIRST_ATTEMPT_EACH_DAY_GUARANTEES_GHOULISH_SET_DESCRIPTION,
 							-- #endif
 							timeline = { ADDED_11_2_5 },
 						}),
 						i(247971, {	-- The Horseman's Ghoulish Grips
 							-- #if BEFORE 12.0.0
-							description = "The first attempt each day guarantees 1 'Ghoulish' Set Item per character.",
+							description = THE_FIRST_ATTEMPT_EACH_DAY_GUARANTEES_GHOULISH_SET_DESCRIPTION,
 							-- #endif
 							timeline = { ADDED_11_2_5 },
 						}),
 						i(247964, {	-- The Horseman's Ghoulish Helm
 							-- #if BEFORE 12.0.0
-							description = "The first attempt each day guarantees 1 'Ghoulish' Set Item per character.",
+							description = THE_FIRST_ATTEMPT_EACH_DAY_GUARANTEES_GHOULISH_SET_DESCRIPTION,
 							-- #endif
 							timeline = { ADDED_11_2_5 },
 						}),
 						i(247965, {	-- The Horseman's Ghoulish Mantle
 							-- #if BEFORE 12.0.0
-							description = "The first attempt each day guarantees 1 'Ghoulish' Set Item per character.",
+							description = THE_FIRST_ATTEMPT_EACH_DAY_GUARANTEES_GHOULISH_SET_DESCRIPTION,
 							-- #endif
 							timeline = { ADDED_11_2_5 },
 						}),
 						i(247969, {	-- The Horseman's Ghoulish Treads
 							-- #if BEFORE 12.0.0
-							description = "The first attempt each day guarantees 1 'Ghoulish' Set Item per character.",
+							description = THE_FIRST_ATTEMPT_EACH_DAY_GUARANTEES_GHOULISH_SET_DESCRIPTION,
 							-- #endif
 							timeline = { ADDED_11_2_5 },
 						}),
@@ -993,7 +1301,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.HALLOWS_END, n(HALLOWS_END_HEADER, {
 						i(117355, { timeline = { ADDED_6_0_2 } }),	-- The Horseman's Horrific Hood
 						i(208485),	-- The Scarlet Key
 						i(208680, {	-- Windborne Velocidrake: Hallow's End Armor (MM!)
-							description = "This item is only eligible to drop for the first attempt per day per Warband, but every eligible failed attempt increases the drop chance.",
+							description = THIS_ITEM_IS_ONLY_ELIGIBLE_TO_DROP_FOR_1FC77_DESCRIPTION,
 						}),
 					},
 				}),
@@ -1192,7 +1500,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.HALLOWS_END, n(HALLOWS_END_HEADER, {
 			},
 		}),
 		petbattle(filter(BATTLE_PETS, {
-			description = "|cFFFFD700Ghastly Rats|r, |cFFFFD700Ghost Maggots|r, and |cFFFFD700Spectral Spinners|r are only present in your Garrison once the |cFFFFD700Creepy Crawlers|r decoration is applied. This can be bought for |cFFFFD7005 Spooky Supplies|r from |cFFFFD700Izzy Hollyfizzle|r in the Garrison.",
+			description = GHASTLY_RATS_GHOST_MAGGOTS_AND_SPECTRAL_SPINNERS_ARE_DESCRIPTION,
 			timeline = { ADDED_6_2_2 },
 			maps = {
 				FROSTWALL,
@@ -2349,7 +2657,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.HALLOWS_END, n(HALLOWS_END_HEADER, {
 					}),
 					candybucket(12340, {	-- Candy Bucket - Westfall, Sentinel Hill, Alliance
 						-- #if AFTER CATA
-						description = "The candy bucket will relocate to Sentinel Tower if the area is phased post Defias attack.",
+						description = THE_CANDY_BUCKET_WILL_RELOCATE_TO_SENTINEL_TOWER_DESCRIPTION,
 						-- #endif
 						provider = { "o", 190047 },	-- Candy Bucket, Westfall
 						coords = {
@@ -4123,7 +4431,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.HALLOWS_END, n(HALLOWS_END_HEADER, {
 				},
 			}),
 			q(29411, {	-- What Now? (Alliance)
-				description = "Does not matter who you give it to, you still get the pet!",
+				description = DOES_NOT_MATTER_WHO_YOU_GIVE_IT_TO_DESCRIPTION,
 				sourceQuest = 29403,	-- The Collector's Agent (Alliance)
 				provider = { "o", 209072 },	-- Stolen Crate
 				qi = 71057,	-- Recovered Crate (PQI!)
@@ -4133,7 +4441,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.HALLOWS_END, n(HALLOWS_END_HEADER, {
 				lvl = lvlsquish(10, 10, 1),
 			}),
 			q(29428, {	-- What Now? (Horde)
-				description = "Does not matter who you give it to, you still get the pet!",
+				description = DOES_NOT_MATTER_WHO_YOU_GIVE_IT_TO_DESCRIPTION,
 				sourceQuest = 29427,	-- The Collector's Agent (Horde)
 				provider = { "o", 209094 },	-- Stolen Crate
 				qi = 71057,	-- Recovered Crate (PQI!)
@@ -4147,7 +4455,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.HALLOWS_END, n(HALLOWS_END_HEADER, {
 			bubbleDownSelf({
 				customCollect = "SL_COV_VEN",
 			},{
-				description = "Speak with Theotar within The Ember Court scenario to spawn the 'Vision of Sire Denathrius'. During the final Tribute stage, accept the quest to receive the permanent unlock for your Ember Court.",
+				description = SPEAK_WITH_THEOTAR_WITHIN_THE_EMBER_COURT_SCENARIO_DESCRIPTION,
 				crs = {
 					165196,	-- Theotar (Inside Ember Court)
 					164966,	-- Temel <The Party Herald> (with a hat)
@@ -4206,7 +4514,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.HALLOWS_END, n(HALLOWS_END_HEADER, {
 			timeline = { ADDED_6_2_2 },
 			groups = {
 				n(96323, {	-- Arachnis
-					description = "|cFFFFD700Arachnis|r is only present in your Garrison once the |cFFFFD700Creepy Crawlers|r decoration is applied. This can be bought with |cFFFFD7005 Spooky Supplies|r from |cFFFFD700Izzy Hollyfizzle|r in your garrison. (This rare is available all year.)",
+					description = ARACHNIS_IS_ONLY_PRESENT_IN_YOUR_GARRISON_ONCE_DESCRIPTION,
 					questID = 39617,
 					isDaily = true,
 					coords = {
@@ -4282,7 +4590,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.HALLOWS_END, n(HALLOWS_END_HEADER, {
 			}),
 			i(20393, {	-- Treat Bag
 				-- #if BEFORE 4.2.0
-				description = "Get this by Trick or Treating at any Innkeeper.",
+				description = [[~L.GET_THIS_BY_TRICK_OR_TREATING_AT_ANY_DESCRIPTION]],
 				sym = {
 					{ "selectparent" },	-- Select the "Rewards" header.
 					{ "pop" },	-- Get the Rewards.
@@ -4341,7 +4649,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.HALLOWS_END, n(HALLOWS_END_HEADER, {
 				},
 			}),
 			o(244568, {	-- Spooky Pepe
-				description = "You need a Tier 3 garrison for this.",
+				description = YOU_NEED_A_TIER_GARRISON_FOR_THIS_DESCRIPTION,
 				coords = {
 					{ 70.7, 90.2, FROSTWALL },	-- Pepe Location [Horde]
 					{ 40.1, 70.1, LUNARFALL },	-- Pepe Location [Alliance]
@@ -4747,7 +5055,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.HALLOWS_END, n(HALLOWS_END_HEADER, {
 				},
 			}),
 			n(252232, {	-- Tricky Treat Trader <Candy Crew>
-				description = "The exchange rate of candy to Tricky Treats changes daily and varies between neighborhoods.",
+				description = THE_EXCHANGE_RATE_OF_CANDY_TO_TRICKY_TREATS_DESCRIPTION,
 				coords = {
 					{ 53.8, 33.6, FOUNDERS_POINT },
 					{ 51.6, 54.6, RAZORWIND_SHORES },

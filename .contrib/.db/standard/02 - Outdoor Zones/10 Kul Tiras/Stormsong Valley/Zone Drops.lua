@@ -2,6 +2,26 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local VERY_LOW_DROP_RATE_DESCRIPTION = createLocalizationString({
+	readable = "Very low drop rate",
+	constant = "VERY_LOW_DROP_RATE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Very low drop rate",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "掉率非常低",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(KUL_TIRAS, STORMSONG_VALLEY, {
 	timeline = { ADDED_8_0_1 },
 	groups = {
@@ -77,7 +97,7 @@ maproot(KUL_TIRAS, STORMSONG_VALLEY, {
 			i(159192),	-- Brineworks Gauntlets
 			i(159193),	-- Brineworks Girdle
 			i(158180, {	-- The Glazer
-				description = "Very low drop rate",
+				description = VERY_LOW_DROP_RATE_DESCRIPTION,
 				coord = { 67.0, 70.0, MAP.BFA.STORMSONG_VALLEY },
 				crs = {
 					131663,	-- Flowing Honey

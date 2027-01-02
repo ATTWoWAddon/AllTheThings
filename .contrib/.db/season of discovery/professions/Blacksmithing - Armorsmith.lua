@@ -1,6 +1,6 @@
 profession(BLACKSMITHING, {
 	prof(9788, {	-- Armorsmith
-		description = "These items can only be crafted by Blacksmiths who have completed the Art of the Armorsmith quest chain.\n\nNOTE: You may only have one of these specializations active per character. If you wish to finish your collection, you must level several Blacksmiths and complete the opposing specialization(s).",
+		description = [[~L.THESE_ITEMS_CAN_ONLY_BE_CRAFTED_BY_BLACKSMITHS_FFF20_DESCRIPTION]],
 		sourceQuests = {
 			85713,	-- The Art of the Armorsmith [Alliance]
 			85712,	-- The Art of the Armorsmith [Horde]

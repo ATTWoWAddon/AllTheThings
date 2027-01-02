@@ -2,6 +2,26 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local THIS_QUEST_STARTS_THE_BATTLE_FOR_AZEROTH_CAMPAIGN_DESCRIPTION = createLocalizationString({
+	readable = "This quest starts the Battle for Azeroth campaign for players from Exile's Reach.",
+	constant = "THIS_QUEST_STARTS_THE_BATTLE_FOR_AZEROTH_CAMPAIGN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This quest starts the Battle for Azeroth campaign for players from Exile's Reach.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "对于从流放者离岛出发的玩家，此任务会开启争霸艾泽拉斯战役。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(EXILES_REACH, bubbleDownSelf({
 		-- Not really any reason to do this. Evokers/Dracthyr will never see this Zone unless enabling Account Mode
 		-- classes = exclude({ DEMONHUNTER, DEATHKNIGHT, EVOKER }, ALL_CLASSES),
@@ -1715,7 +1735,7 @@ maproot(EXILES_REACH, bubbleDownSelf({
 				customCollect = IGNORED_VALUE,	-- Technically only possible by NPE quest completion, but technically no longer NPE when accepting this quest...
 			}),
 			q(58983, {	-- Battle for Azeroth: Tides of War (SL/new player version)
-				description = "This quest starts the Battle for Azeroth campaign for players from Exile's Reach.",
+				description = THIS_QUEST_STARTS_THE_BATTLE_FOR_AZEROTH_CAMPAIGN_DESCRIPTION,
 				sourceQuest = 58912,	-- An Urgent Meeting [A]
 				qg = 163219,	-- Captain Garrick
 				coord = { 85.2, 32.1, STORMWIND_CITY },
@@ -1872,7 +1892,7 @@ maproot(EXILES_REACH, bubbleDownSelf({
 				customCollect = IGNORED_VALUE,	-- Technically only possible by NPE quest completion, but technically no longer NPE when accepting this quest...
 			}),
 			q(60361, {	-- Battle for Azeroth: Mission Statement (SL/new player version)
-				description = "This quest starts the Battle for Azeroth campaign for players from Exile's Reach.",
+				description = THIS_QUEST_STARTS_THE_BATTLE_FOR_AZEROTH_CAMPAIGN_DESCRIPTION,
 				sourceQuest = 60360,	-- An Urgent Meeting
 				qg = 168431,	-- Warlord Breka Grimaxe
 				coord = { 48.3, 71.4, ORGRIMMAR },

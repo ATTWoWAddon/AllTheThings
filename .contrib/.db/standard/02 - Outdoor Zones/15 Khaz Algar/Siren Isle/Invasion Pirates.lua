@@ -2,13 +2,105 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local ONLY_SPAWNS_DURING_PIRATE_INVASION_WEEK_DESCRIPTION = createLocalizationString({
+	readable = "Only spawns during Pirate invasion week.",
+	constant = "ONLY_SPAWNS_DURING_PIRATE_INVASION_WEEK_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Only spawns during Pirate invasion week.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "仅在海盗入侵周刷新。",
+		-- TODO: tw = "",
+	},
+});
+local CAN_BE_PICKPOCKETED_FROM_PIRATES_DESCRIPTION = createLocalizationString({
+	readable = "Can be pickpocketed from Pirates.",
+	constant = "CAN_BE_PICKPOCKETED_FROM_PIRATES_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Can be pickpocketed from Pirates.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "可对海盗使用偷窃获得。",
+		-- TODO: tw = "",
+	},
+});
+local KEY_DROPS_FROM_FIRST_MATE_SHELLSHOCK_ATT_N_DESCRIPTION = createLocalizationString({
+	readable = "Key drops from First Mate Shellshock /att n:228582",
+	constant = "KEY_DROPS_FROM_FIRST_MATE_SHELLSHOCK_ATT_N_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Key drops from First Mate Shellshock\n/att n:228582",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "钥匙由大副壳震掉落\n/att n:228582",
+		-- TODO: tw = "",
+	},
+});
+local YOU_MUST_HAVE_THE_PRISMATIC_SNAPDRAGON_MOUNT_BEFORE_DCDA7_DESCRIPTION = createLocalizationString({
+	readable = "You must have the Prismatic Snapdragon Mount before this can drop. Can be looted from P...",
+	constant = "YOU_MUST_HAVE_THE_PRISMATIC_SNAPDRAGON_MOUNT_BEFORE_DCDA7_DESCRIPTION",
+	export = true,
+	text = {
+		en = "You must have the Prismatic Snapdragon Mount before this can drop.\n\nCan be looted from Pirates.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "必须先拥有棱彩毒鳍龙坐骑，才会掉落。\n\n可从海盗身上拾取。",
+		-- TODO: tw = "",
+	},
+});
+local CAN_BE_LOOTED_FROM_PIRATES_DESCRIPTION = createLocalizationString({
+	readable = "Can be looted from Pirates.",
+	constant = "CAN_BE_LOOTED_FROM_PIRATES_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Can be looted from Pirates.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "可从海盗身上拾取。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(KHAZ_ALGAR, SIREN_ISLE, {
 	n(INVASION_PIRATE, {
-		description = "Every week a faction invades the island.\n\nThe rotation is Vrykul>Naga>Pirates repeat.\n\nZone Drops listed here are only available when the invasion is active.",
+		description = [[~L.EVERY_WEEK_A_FACTION_INVADES_THE_ISLAND_THE_DESCRIPTION]],
 		groups = {
 			petbattle(filter(BATTLE_PETS, {
 				pet(4710, {	-- Pillaged Parrot
-					description = "Only spawns during Pirate invasion week.",
+					description = ONLY_SPAWNS_DURING_PIRATE_INVASION_WEEK_DESCRIPTION,
 				}),
 			})),
 			n(QUESTS, {
@@ -145,7 +237,7 @@ maproot(KHAZ_ALGAR, SIREN_ISLE, {
 			}),
 			pickpocketing({
 				i(234232, {	-- Technique: Glyph of the Ashvane Pistol Shot (RECIPE!)
-					description = "Can be pickpocketed from Pirates.",
+					description = CAN_BE_PICKPOCKETED_FROM_PIRATES_DESCRIPTION,
 				}),
 			}),
 			n(RARES, sharedData({
@@ -165,7 +257,7 @@ maproot(KHAZ_ALGAR, SIREN_ISLE, {
 			n(TREASURES, {
 				o(464233, {	-- Bilge Rat Supply Chest
 					-- Pirates
-					description = "Key drops from First Mate Shellshock\n/att n:228582",
+					description = KEY_DROPS_FROM_FIRST_MATE_SHELLSHOCK_ATT_N_DESCRIPTION,
 					coord = { 62.4, 90.8, SIREN_ISLE },
 					questID = 84529,
 					cost = { { "i", 228621, 1 } },	-- Bilge Rat Supply Key
@@ -181,7 +273,7 @@ maproot(KHAZ_ALGAR, SIREN_ISLE, {
 					q(84851, {	-- Tides of Greed
 						groups = {
 							i(228646, {	-- Legendary Skipper's Citrine
-								description = "Only counts for the achievement when looted from the respective World Quest.",
+								description = [[~L.ONLY_COUNTS_FOR_THE_ACHIEVEMENT_WHEN_LOOTED_FROM_DESCRIPTION]],
 							}),
 						},
 					}),
@@ -189,10 +281,10 @@ maproot(KHAZ_ALGAR, SIREN_ISLE, {
 			}),
 			n(ZONE_DROPS, {
 				i(233500, {	-- Crimson Snapdragon Treat (CI!)
-					description = "You must have the Prismatic Snapdragon Mount before this can drop.\n\nCan be looted from Pirates.",
+					description = YOU_MUST_HAVE_THE_PRISMATIC_SNAPDRAGON_MOUNT_BEFORE_DCDA7_DESCRIPTION,
 				}),
 				i(166358, {	-- Proper Parrot (PET!)
-					description = "Can be looted from Pirates.",
+					description = CAN_BE_LOOTED_FROM_PIRATES_DESCRIPTION,
 					crs = {
 						229190,	-- Bert and Benny
 						229171,	-- Bicephalic Bill

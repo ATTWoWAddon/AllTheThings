@@ -4,6 +4,44 @@
 -- CRIEVE NOTE: For MOP Classic, figure out what level you have to be below to queue for Theramore's Fall.
 -- Also determine if it gets removed prior to the expansion being over. (MOP_PHASE_LANDFALL or something?)
 
+-- Descriptions used by this file.
+local THIS_WAS_A_REWARD_FOR_COMPLETING_THE_THERAMORES_DESCRIPTION = createLocalizationString({
+	readable = "This was a reward for completing the Theramore's Fall scenario during the Mists of Pand...",
+	constant = "THIS_WAS_A_REWARD_FOR_COMPLETING_THE_THERAMORES_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This was a reward for completing the Theramore's Fall scenario during the Mists of Pandaria pre-patch.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "这是熊猫人之谜前夕期间完成塞拉摩的沦陷场景战役的奖励。",
+		-- TODO: tw = "",
+	},
+});
+local SELLS_THE_FOLLOWING_ITEMS_IF_YOU_COMPLETED_THE_DESCRIPTION = createLocalizationString({
+	readable = "Sells the following items if you completed the level 85 version of the Theramore's Fall...",
+	constant = "SELLS_THE_FOLLOWING_ITEMS_IF_YOU_COMPLETED_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Sells the following items if you completed the level 85 version of the Theramore's Fall Scenario on your current character during the Pre-Launch of MOP.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "如果你在当前角色于熊猫人之谜上线前夕完成了85级版本的塞拉摩的沦陷场景战役，则会出售以下物品。",
+		-- TODO: tw = "",
+	},
+});
+
 local OnUpdateForTheramoresFall = [[function(t)
 if
 -- #if BEFORE WOD
@@ -45,7 +83,7 @@ root(ROOTS.WorldEvents, n(EXPANSION_PRELAUNCH, { expansion(EXPANSION.MOP, { appl
 			}),
 			-- #endif
 			i(90041, {	-- Spoils of Theramore
-				description = "This was a reward for completing the Theramore's Fall scenario during the Mists of Pandaria pre-patch.",
+				description = THIS_WAS_A_REWARD_FOR_COMPLETING_THE_THERAMORES_DESCRIPTION,
 				groups = {
 					-- #if BEFORE 6.0.2
 					-- This was added to the Lunar Festival with 6.0.2
@@ -87,7 +125,7 @@ root(ROOTS.WorldEvents, n(EXPANSION_PRELAUNCH, { expansion(EXPANSION.MOP, { appl
 		-- #if AFTER 6.0.2
 		n(VENDORS, {
 			n(63546, {	-- Zidormi
-				description = "Sells the following items if you completed the level 85 version of the Theramore's Fall Scenario on your current character during the Pre-Launch of MOP.",
+				description = SELLS_THE_FOLLOWING_ITEMS_IF_YOU_COMPLETED_THE_DESCRIPTION,
 				coord = { 55.8, 49.6, DUSTWALLOW_MARSH },
 				timeline = { ADDED_5_0_4 },
 				groups = {

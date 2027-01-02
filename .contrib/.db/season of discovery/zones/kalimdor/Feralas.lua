@@ -2,6 +2,44 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local CLICK_ON_THE_SHRINE_TO_SEE_THE_MESSAGE_91086_DESCRIPTION = createLocalizationString({
+	readable = "Click on the shrine to see the message 'Hunt the white stag with tooth and claw.' Fight...",
+	constant = "CLICK_ON_THE_SHRINE_TO_SEE_THE_MESSAGE_91086_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Click on the shrine to see the message 'Hunt the white stag with tooth and claw.'\n\nFight a White Stag with only physical attacks while in feral form and then loo the Sacred Stag Heart.\n\nReturn to the shrine and use the heart. Defeat the avatar and receive its blessing.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "点击神龛，会看到消息“用牙齿和利爪猎杀白鹿。”\n\n在野性形态下仅使用物理攻击与白鹿战斗，然后拾取神圣鹿心。\n\n返回神龛并使用鹿心。击败化身，获得它的祝福。",
+		-- TODO: tw = "",
+	},
+});
+local AFTER_ACQUIRING_THE_SPENT_VOIDCORE_KILLING_ANY_MOB_DESCRIPTION = createLocalizationString({
+	readable = "After acquiring the Spent Voidcore, killing any mob in the zone can cause the Shadowy F...",
+	constant = "AFTER_ACQUIRING_THE_SPENT_VOIDCORE_KILLING_ANY_MOB_DESCRIPTION",
+	export = true,
+	text = {
+		en = "After acquiring the Spent Voidcore, killing any mob in the zone can cause the Shadowy Figure to appear.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "获得耗尽的虚空核心后，击杀该区域的任何怪物都有可能使暗影身影现身。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(KALIMDOR, FERALAS, {
 	lore = "Feralas is a rainforest surrounded by arid zones in southern Kalimdor. It is known for the mystery surrounding Dire Maul--a former city of the Highborne that remained hermetic and drew upon demonic energy to stay immortal. There is a strong Night Elf presence--both in Feathermoon Stronghold, the base of operations for the Sentinels, and in the numerous ruins scattered around the zones.",
 	icon = 236764,
@@ -65,7 +103,7 @@ maproot(KALIMDOR, FERALAS, {
 			}),
 			prof(FISHING, {
 				i(16967, {	-- Feralas Ahi
-					description = "Best fished at the given coords.",
+					description = [[~L.BEST_FISHED_AT_THE_GIVEN_COORDS_DESCRIPTION]],
 					coords = {
 						{ 62.0, 52.0, FERALAS },	-- Verdantis River
 					},
@@ -444,7 +482,7 @@ maproot(KALIMDOR, FERALAS, {
 				groups = {
 					objective(1, {	-- 0/10 Rage Scar Yeti Hide
 						provider = { "i", 18947 },	-- Rage Scar Yeti Hide
-						description = "Can also be looted via Skinning to speed up your progress.",
+						description = [[~L.CAN_ALSO_BE_LOOTED_VIA_SKINNING_TO_SPEED_DESCRIPTION]],
 						crs = {
 							5297,	-- Elder Rage Scar
 							5299,	-- Ferocious Rage Scar
@@ -463,7 +501,7 @@ maproot(KALIMDOR, FERALAS, {
 				groups = {
 					objective(1, {	-- 0/10 Rage Scar Yeti Hide
 						provider = { "i", 18947 },	-- Rage Scar Yeti Hide
-						description = "Can also be looted via Skinning to speed up your progress.",
+						description = [[~L.CAN_ALSO_BE_LOOTED_VIA_SKINNING_TO_SPEED_DESCRIPTION]],
 						crs = {
 							5297,	-- Elder Rage Scar
 							5299,	-- Ferocious Rage Scar
@@ -807,7 +845,7 @@ maproot(KALIMDOR, FERALAS, {
 				groups = {
 					objective(1, {	-- 0/10 Thick Yeti Hide
 						provider = { "i", 8973 },	-- Thick Yeti Hide
-						description = "Can also be looted via Skinning to speed up your progress.",
+						description = [[~L.CAN_ALSO_BE_LOOTED_VIA_SKINNING_TO_SPEED_DESCRIPTION]],
 						crs = {
 							5346,	-- Bloodroar the Stalker
 							5295,	-- Enraged Feral Scar
@@ -828,7 +866,7 @@ maproot(KALIMDOR, FERALAS, {
 				groups = {
 					objective(1, {	-- 0/10 Thick Yeti Hide
 						provider = { "i", 8973 },	-- Thick Yeti Hide
-						description = "Can also be looted via Skinning to speed up your progress.",
+						description = [[~L.CAN_ALSO_BE_LOOTED_VIA_SKINNING_TO_SPEED_DESCRIPTION]],
 						crs = {
 							5346,	-- Bloodroar the Stalker
 							5295,	-- Enraged Feral Scar
@@ -1262,7 +1300,7 @@ maproot(KALIMDOR, FERALAS, {
 							{ "n", 222705 },	-- Blightbark <Guardian of Feralas>
 						},
 						coord = { 58.6, 52.2, FERALAS },
-						description = "Click the shrine to receive a buff called Duty of the Warden.\n\nFight a Gordunni Warlock until it casts Shrink on you. Cast Remove Curse to receive a buff that says 'You have cast out what corrupts the spirit.\n\nFight a Zukk'ash Wasp until it Poisons you. Cast Abolish Poison to receive a buff that says 'Your duty is fulfilled.'\n\nReturn to the Shrine and then defeat the Treant Avatar that spawns once you approach it.",
+						description = [[~L.CLICK_THE_SHRINE_TO_RECEIVE_A_BUFF_CALLED_DESCRIPTION]],
 					}),
 					objective(2, {	-- Guardian of the Hinterlands
 						providers = {
@@ -1271,7 +1309,7 @@ maproot(KALIMDOR, FERALAS, {
 							{ "n", 222704 },	-- Sagefeather <Guardian of the Hinterlands>
 						},
 						coord = { 66.2, 53.1, THE_HINTERLANDS },
-						description = "Click on the shrine to see the message 'The calm comes before the storm.'\n\nCast Tranquility followed by Hurricane.\n\nDefeat the avatar and receive its blessing.",
+						description = [[~L.CLICK_ON_THE_SHRINE_TO_SEE_THE_MESSAGE_DESCRIPTION]],
 					}),
 					objective(3, {	-- Guardian of Azshara
 						providers = {
@@ -1280,7 +1318,7 @@ maproot(KALIMDOR, FERALAS, {
 							{ "n", 222703 },	-- Whisperwing <Guardian of Azshara>
 						},
 						coord = { 34.6, 49.0, AZSHARA },
-						description = "Click on the shrine to see the message 'Hunt the white stag with tooth and claw.'\n\nFight a White Stag with only physical attacks while in feral form and then loo the Sacred Stag Heart.\n\nReturn to the shrine and use the heart. Defeat the avatar and receive its blessing.",
+						description = CLICK_ON_THE_SHRINE_TO_SEE_THE_MESSAGE_91086_DESCRIPTION,
 					}),
 					i(220360, {	-- Rune of Efflorescence
 						classes = { DRUID },
@@ -1400,7 +1438,7 @@ maproot(KALIMDOR, FERALAS, {
 				},
 			}),
 			n(11447, {	-- Mushgog
-				description = "Spawns in the Dire Maul Arena.",
+				description = [[~L.SPAWNS_IN_THE_DIRE_MAUL_ARENA_DESCRIPTION]],
 			}),
 			n(5352, {	-- Old Grizzlegut
 				coords = {
@@ -1423,7 +1461,7 @@ maproot(KALIMDOR, FERALAS, {
 				},
 			}),
 			n(11498, {	-- Skarr the Broken [CATA+] / Skarr the Unbreakable
-				description = "Spawns in the Dire Maul Arena.",
+				description = [[~L.SPAWNS_IN_THE_DIRE_MAUL_ARENA_DESCRIPTION]],
 			}),
 			n(5356, {	-- Snarler
 				coords = {
@@ -1436,7 +1474,7 @@ maproot(KALIMDOR, FERALAS, {
 				},
 			}),
 			n(11497, {	-- The Razza
-				description = "Spawns in the Dire Maul Arena.",
+				description = [[~L.SPAWNS_IN_THE_DIRE_MAUL_ARENA_DESCRIPTION]],
 			}),
 		}),
 		n(TREASURES, {
@@ -1590,8 +1628,7 @@ maproot(KALIMDOR, FERALAS, {
 				},
 			}),
 			n(14637, {	-- Zorbin Fandazzle
-				description =
-					"Must complete quests |cFFFFD700Zapped Giants|r and |cFFFFD700Fuel For The Zapping|r before he will sell to you.",
+				description = [[~L.MUST_COMPLETE_QUESTS_ZAPPED_GIANTS_AND_FUEL_FOR_DESCRIPTION]],
 				sourceQuests = {
 					7721,	-- Fuel for the Zapping
 					7003,	-- Zapped Giants
@@ -1614,10 +1651,10 @@ maproot(KALIMDOR, FERALAS, {
 				},
 			}),
 			i(8705, {	-- OOX-22/FE Distress Beacon
-				description = "This item has a chance to drop from any creature in Feralas.",
+				description = [[~L.THIS_ITEM_HAS_A_CHANCE_TO_DROP_FROM_DESCRIPTION]],
 			}),
 			applyclassicphase(SOD_PHASE_TWO, i(216645, {	-- Mote of Darkness
-				description = "After acquiring the Spent Voidcore, killing any mob in the zone can cause the Shadowy Figure to appear.",
+				description = AFTER_ACQUIRING_THE_SPENT_VOIDCORE_KILLING_ANY_MOB_DESCRIPTION,
 				provider = { "n", 218241 },	-- Shadowy Figure
 			})),
 			applyclassicphase(SOD_PHASE_TWO, i(216635, {	-- Spent Voidcore
