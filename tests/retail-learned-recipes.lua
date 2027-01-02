@@ -67,4 +67,22 @@ known[BANDAGE] = nil
 update({}, {})
 check(charSpells[BANDAGE] == nil, "the recipe is removed once the character no longer knows the spell")
 
+-- Only look up the recipe type when it can change which spells the character keeps.
+local NEW, LOCKED, ENABLE = 6, 7, 8
+recipes[NEW] = { learned = false }
+recipes[LOCKED] = { learned = true, disabled = true }
+recipes[ENABLE] = { learned = false }
+charSpells[LOCKED], charSpells[ENABLE] = 1, 1
+env.C_TradeSkillUI.GetAllRecipeIDs = function() return { LEARNED, NEW, DISABLED, LOCKED, ENABLE } end
+local lookups = {}
+app.SearchForObject = function(field, id, require)
+	assert(field == "recipeID" and require == "key")
+	lookups[#lookups+1] = id
+	if id == LOCKED or id == ENABLE then return { isEnableTypeRecipe = 1 } end
+end
+update({}, {})
+check(#lookups == 2 and lookups[1] == LOCKED and lookups[2] == ENABLE, "only possible enable-type exceptions need a lookup")
+check(not charSpells[LOCKED], "a disabled learned enable-type recipe is removed")
+check(charSpells[ENABLE] == 1, "an unlearned enable-type recipe stays known while enabled")
+
 print(("retail-learned-recipes: %d assertions passed"):format(total))
