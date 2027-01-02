@@ -7789,7 +7789,7 @@ s(120195,5107,{crs={3381,3382,3383,3384},description="While technically this shi
 i(5051,{coords=14130488008480,cr=3444,description="Only drops from Dig Rats in The Barrens.",q=1}),
 i(5099,{b=1,coords=14130476005160,cr=3474,lvl=10,q=1,r=1,rwp=40003}),
 i(5020,{coords={14130444002360,14130474004180,14130536004000},crs={3272,3273,3394},q=1}),
-i(5102,{b=1,coords=14130496005960,cr=3473,lvl=10,q=1,r=1,rwp=40003}),
+i(5102,{b=1,coords={14130454006280,14130496005960},cr=3473,lvl=10,q=1,r=1,rwp=40003}),
 s(120183,5093,{b=1,coords={14130418007960,14130438008320},crs={3456,3457},f=20,lvl=16,q=1,rwp=40003}),
 s(120184,5094,{b=1,coords={14130416007900,14130422008160},cr=3459,f=8,lvl=19,q=1,rwp=40003}),
 r(8240,{description="Can drop from any mob in the Barrens.",itemID=6663,learnedAt=90,q=2,requireSkill=171}),

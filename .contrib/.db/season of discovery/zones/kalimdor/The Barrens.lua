@@ -3953,7 +3953,10 @@ maproot(KALIMDOR, THE_BARRENS, {
 				},
 			})),
 			i(5102, {	-- Owatanka's Tailspike (QS!)
-				coord = { 49.6, 59.6, THE_BARRENS },
+				coords = {
+					{ 45.4, 62.8, THE_BARRENS },
+					{ 49.6, 59.6, THE_BARRENS },
+				},
 				races = HORDE_ONLY,
 				cr = 3473,	-- Owatanka
 			}),

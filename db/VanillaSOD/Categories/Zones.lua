@@ -6300,7 +6300,7 @@ i(5020,{coords={14130444002360,14130474004180,14130536004000},crs={3272,3273,339
 i(208765,{b=1,c={5},coords=14130556002720,crs={3265,3266,3267,3268},description="The hand will open when you resurrect another player.",phase=1605,providers={{"i",208766}},q=2,g={
 i(205905,{b=1,c={5},f=55,q=2,g={
 r(425215)}})}}),
-i(5102,{b=1,coords=14130496005960,cr=3473,lvl=10,q=1,r=1}),
+i(5102,{b=1,coords={14130454006280,14130496005960},cr=3473,lvl=10,q=1,r=1}),
 s(158033,5093,{b=1,coords={14130418007960,14130438008320},crs={3456,3457},f=20,lvl=16,q=1}),
 s(158034,5094,{b=1,coords={14130416007900,14130422008160},cr=3459,f=8,lvl=19,q=1}),
 r(8240,{description="Can drop from any mob in the Barrens.",itemID=6663,learnedAt=90,q=2,requireSkill=171}),

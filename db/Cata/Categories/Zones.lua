@@ -12494,7 +12494,7 @@ s(120182,5092,{awp=100107,b=1,coords={14130426007900,14130430008320},cr=3458,f=2
 i(5051,{coords=1990494008820,cr=3444,description="Only drops from Dig Rats in Southern Barrens.",q=1}),
 r(6417,{awp=40300,b=1,coords=1990494008820,cr=3444,itemID=78342,learnedAt=90,q=2,requireSkill=185}),
 i(5099,{b=1,coords=14130476005160,cr=3474,lvl=10,q=1,r=1,rwp=40003,u=2}),
-i(5102,{b=1,coords=14130496005960,cr=3473,lvl=10,q=1,r=1,rwp=40003,u=2}),
+i(5102,{b=1,coords={14130454006280,14130496005960},cr=3473,lvl=10,q=1,r=1,rwp=40003,u=2}),
 s(120183,5093,{awp=100107,b=1,coords={14130418007960,14130438008320},crs={3456,3457},f=20,lvl=16,q=1,rwp=40003,u=2}),
 s(120184,5094,{awp=100107,b=1,coords={14130416007900,14130422008160},cr=3459,f=8,lvl=19,q=1,rwp=40003,u=2}),
 r(8240,{description="Can drop from any creature in the Barrens.",itemID=6663,learnedAt=90,q=2,requireSkill=171}),
