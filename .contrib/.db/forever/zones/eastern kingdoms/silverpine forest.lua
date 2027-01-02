@@ -802,7 +802,6 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.SILVERPINE_FOREST, {
 				qi = 210713,	-- Tortured Soul (PQI!)
 				coord = { 58.1, 69.8, MAP.SILVERPINE_FOREST },
 				timeline = { TIMELINE.ADDED_1_60_1 },
-				races = HORDE_ONLY,
 				lvl = 20,
 				groups = {
 					objective(1, {	-- 0/1 Tortured Soul slain
@@ -818,7 +817,6 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.SILVERPINE_FOREST, {
 			q(95884, {	-- The Offering Stone
 				qs = 271343,	-- Note Scrap (QS!)
 				coord = { 57.12, 71.02, MAP.SILVERPINE_FOREST },
-				races = HORDE_ONLY,
 				lvl = 20,
 				timeline = { TIMELINE.ADDED_1_60_1 },
 			}),
@@ -827,7 +825,6 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.SILVERPINE_FOREST, {
 				provider = { "o", 645153 },	-- Offering Stone
 				coord = { 58.1, 69.8, MAP.SILVERPINE_FOREST },
 				timeline = { TIMELINE.ADDED_1_60_1 },
-				races = HORDE_ONLY,
 				lvl = 20,
 				groups = {
 					objective(1, {	-- 0/1 Tortured Soul

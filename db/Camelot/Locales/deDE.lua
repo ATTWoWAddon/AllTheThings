@@ -1471,6 +1471,7 @@ localize(L.HEADER_NAMES, {
 	[-846] = "Rat der Dornen",
 	[-847] = "Sylvestris und Sturmgeist",
 	[-848] = "Zeitverlorenes Bataillon",
+	[-849] = "Stufe 4",
 })
 localize(L.HEADER_DESCRIPTIONS, {
 	[-36] = "Es muss möglicherweise ein bestimmter Feiertag aktiv sein, um hier genannte Dinge abschließen zu können.",

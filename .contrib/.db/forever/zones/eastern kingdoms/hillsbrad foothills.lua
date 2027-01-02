@@ -859,6 +859,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.HILLSBRAD_FOOTHILLS, {
 				qg = 1440,	-- Milton Sheaf <Librarian>
 				coord = { 77.1, 30.2, MAP.STORMWIND_CITY },
 				races = ALLIANCE_ONLY,
+				lvl = 20,
 			}),
 			q(546, {	-- Souvenirs of Death
 				sourceQuest = 527,	-- Battle of Hillsbrad (1/7)

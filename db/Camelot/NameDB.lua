@@ -182,6 +182,7 @@ localize(L.HEADER_NAMES, {
 	[-846] = "Council of Thorns",
 	[-847] = "Sylvestris and Stormwraith",
 	[-848] = "Time-Lost Battalion",
+	[-849] = "Tier 4",
 })
 localize(L.HEADER_DESCRIPTIONS, {
 	[-25] = "Warlocks can teach their demons new tricks. Some of the higher level grimoires can only be purchased from the Demon Trainer in your faction's capital cities.",
@@ -337,6 +338,7 @@ localize(L.HEADER_ICONS, {
 	[-846] = 136104,
 	[-847] = 136018,
 	[-848] = 134376,
+	[-849] = 237446,
 })
 localize(L.HEADER_EVENTS, {
 	[-37] = 1,
@@ -369,17 +371,16 @@ localize(L.EVENT_REMAPPING, {
 })
 -- Programmatic Event Scheduling
 _.Modules.Events.SetEventInformation(133899, {
-	_.Modules.Events.CreateSchedule({hour=0,minute=0,month=9,monthDay=23,weekday=3,year=2025},{hour=23,minute=59,month=3,monthDay=19,weekday=5,year=2026}),
 	_.Modules.Events.CreateSchedule({hour=0,minute=0,month=9,monthDay=23,weekday=4,year=2026},{hour=23,minute=59,month=3,monthDay=19,weekday=6,year=2027}),
-	_.Modules.Events.CreateSchedule({hour=0,minute=0,month=9,monthDay=23,weekday=5,year=2027},{hour=23,minute=59,month=3,monthDay=19,weekday=1,year=2028})
+	_.Modules.Events.CreateSchedule({hour=0,minute=0,month=9,monthDay=23,weekday=5,year=2027},{hour=23,minute=59,month=3,monthDay=19,weekday=1,year=2028}),
+	_.Modules.Events.CreateSchedule({hour=0,minute=0,month=9,monthDay=23,weekday=7,year=2028},{hour=23,minute=59,month=3,monthDay=19,weekday=2,year=2029})
 })
 _.Modules.Events.SetEventInformation(133889, {
-	_.Modules.Events.CreateSchedule({hour=0,minute=0,month=3,monthDay=20,weekday=5,year=2025},{hour=23,minute=59,month=9,monthDay=22,weekday=2,year=2025}),
 	_.Modules.Events.CreateSchedule({hour=0,minute=0,month=3,monthDay=20,weekday=6,year=2026},{hour=23,minute=59,month=9,monthDay=22,weekday=3,year=2026}),
-	_.Modules.Events.CreateSchedule({hour=0,minute=0,month=3,monthDay=20,weekday=7,year=2027},{hour=23,minute=59,month=9,monthDay=22,weekday=4,year=2027})
+	_.Modules.Events.CreateSchedule({hour=0,minute=0,month=3,monthDay=20,weekday=7,year=2027},{hour=23,minute=59,month=9,monthDay=22,weekday=4,year=2027}),
+	_.Modules.Events.CreateSchedule({hour=0,minute=0,month=3,monthDay=20,weekday=2,year=2028},{hour=23,minute=59,month=9,monthDay=22,weekday=6,year=2028})
 })
 _.Modules.Events.SetEventInformation(1, {
-	_.Modules.Events.CreateSchedule({hour=0,minute=0,month=11,monthDay=6,weekday=6,year=2026},{hour=0,minute=0,month=11,monthDay=16,weekday=2,year=2026},{remappedID=374}),
 	_.Modules.Events.CreateSchedule({hour=0,minute=0,month=12,monthDay=4,weekday=6,year=2026},{hour=0,minute=0,month=12,monthDay=14,weekday=2,year=2026},{remappedID=375}),
 	_.Modules.Events.CreateSchedule({hour=0,minute=0,month=1,monthDay=1,weekday=6,year=2027},{hour=0,minute=0,month=1,monthDay=11,weekday=2,year=2027},{remappedID=374}),
 	_.Modules.Events.CreateSchedule({hour=0,minute=0,month=2,monthDay=5,weekday=6,year=2027},{hour=0,minute=0,month=2,monthDay=15,weekday=2,year=2027},{remappedID=375}),
@@ -389,7 +390,8 @@ _.Modules.Events.SetEventInformation(1, {
 	_.Modules.Events.CreateSchedule({hour=0,minute=0,month=6,monthDay=4,weekday=6,year=2027},{hour=0,minute=0,month=6,monthDay=14,weekday=2,year=2027},{remappedID=375}),
 	_.Modules.Events.CreateSchedule({hour=0,minute=0,month=7,monthDay=2,weekday=6,year=2027},{hour=0,minute=0,month=7,monthDay=12,weekday=2,year=2027},{remappedID=374}),
 	_.Modules.Events.CreateSchedule({hour=0,minute=0,month=8,monthDay=6,weekday=6,year=2027},{hour=0,minute=0,month=8,monthDay=16,weekday=2,year=2027},{remappedID=375}),
-	_.Modules.Events.CreateSchedule({hour=0,minute=0,month=9,monthDay=3,weekday=6,year=2027},{hour=0,minute=0,month=9,monthDay=13,weekday=2,year=2027},{remappedID=374})
+	_.Modules.Events.CreateSchedule({hour=0,minute=0,month=9,monthDay=3,weekday=6,year=2027},{hour=0,minute=0,month=9,monthDay=13,weekday=2,year=2027},{remappedID=374}),
+	_.Modules.Events.CreateSchedule({hour=0,minute=0,month=10,monthDay=1,weekday=6,year=2027},{hour=0,minute=0,month=10,monthDay=11,weekday=2,year=2027},{remappedID=375})
 })
 -- Filter Database Module
 _.FilterConstants = {

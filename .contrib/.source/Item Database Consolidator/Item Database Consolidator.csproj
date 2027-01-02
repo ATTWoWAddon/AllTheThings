@@ -12,6 +12,8 @@
     <ApplicationIcon>..\..\assets\att_logo_128_new_jrX_icon.ico</ApplicationIcon>
   </PropertyGroup>
   <ItemGroup>
+    <!-- Compile the shared Lua writer into the tool so it needs no extra DLL. -->
+    <Compile Include="..\..\src\Shared\LuaFile.cs" Link="Shared\LuaFile.cs" />
     <PackageReference Include="KeraLua" />
     <PackageReference Include="NLua" />
   </ItemGroup>

@@ -1453,6 +1453,7 @@ localize(L.HEADER_NAMES, {
 	[-726] = "Anziani dell'Alleanza",
 	[-727] = "Anziani delle Spedizioni",
 	[-728] = "Anziani dell'Orda",
+	[-849] = "Livello 4",
 })
 localize(L.HEADER_DESCRIPTIONS, {
 	[-341] = "Gli elementi in questo elenco sono aspetti condivisi per l'elemento precedente. Nella modalità Aspetto unico, questo elenco può aiutarti a capire perché o perché un oggetto specifico verrebbe contrassegnato come Raccolto.",

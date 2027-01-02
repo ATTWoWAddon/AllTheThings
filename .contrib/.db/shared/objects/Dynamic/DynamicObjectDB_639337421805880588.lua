@@ -1,4 +1,4 @@
-﻿
+
 local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 	[419771] = {
 		readable = "Experiment Notes",

@@ -6282,8 +6282,6 @@ s(309629)/i(276228),	--
 s(309635)/i(276271),	-- Monster - Staff, Skyborne (White)
 s(309662)/i(276340),	-- Blademaster Hakama
 s(309695)/i(276469),	-- Monster - 2H Mace, Barrow Deeps - Dark
-s(309740)/i(276631),	--
-s(309741)/i(276632),	--
 s(309781)/i(276786),	--
 s(309910)/i(276897),	-- A Lesson in Destruction
 s(309948)/i(277212),	-- Soulwoven Epaulets

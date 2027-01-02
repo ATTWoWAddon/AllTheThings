@@ -518,14 +518,14 @@
         Convert the Lua Table to JSON.
       </summary>
       <param name="table">The table.</param>
-      <returns>The MiniJSON compliant data table.</returns>
+      <returns>The converted data table.</returns>
     </member>
     <member name="M:ATT.SavedVariables.LuaTableToJSON(NLua.LuaTable)">
       <summary>
         Convert the Lua Table to JSON.
       </summary>
       <param name="table">The table.</param>
-      <returns>The MiniJSON compliant data table.</returns>
+      <returns>The converted data table.</returns>
     </member>
     <member name="M:ATT.SavedVariables.ParseFile(System.String)">
       <summary>
@@ -632,6 +632,22 @@
         Save the collection data to the data writer.
       </summary>
       <param name="writer">The writer.</param>
+    </member>
+    <member name="T:ATT.LuaFile">
+      <summary>Writes generated Lua with the same encoding and line endings on every host.</summary>
+    </member>
+    <member name="F:ATT.LuaFile.LuaNewLine">
+      <summary>Line separator for generated Lua, including code embedded in strings.</summary>
+    </member>
+    <member name="M:ATT.LuaFile.ValidateLuaNewLine(System.String)">
+      <summary>Accepts only the two line separators supported by the Lua generators.</summary>
+      <exception cref="T:System.ArgumentOutOfRangeException">The separator is neither LF nor CRLF.</exception>
+    </member>
+    <member name="M:ATT.LuaFile.WriteIfDifferent(System.String,System.String,System.Boolean)">
+      <summary>Writes UTF-8 without a BOM and leaves an identical file untouched.</summary>
+      <param name="filename">Destination Lua file.</param>
+      <param name="content">Lua text, which may include platform-specific line endings.</param>
+      <param name="compact">Remove blank lines in the Parser's compact exports only.</param>
     </member>
     <member name="T:MiniJSON.Json">
       <summary>

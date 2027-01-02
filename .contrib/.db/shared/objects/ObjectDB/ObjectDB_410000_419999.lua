@@ -2990,6 +2990,20 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			tw = "豐收之種補給",
 		},
 	},
+[416431] = {
+		readable = "Long-Frayed Jar",
+		model = 4207247,
+		text = {
+			en = "Long-Frayed Jar",
+		},
+	},
+[416432] = {
+		readable = "Dedication Plaquard",
+		model = 4516809,
+		text = {
+			en = "Dedication Plaquard",
+		},
+	},
 [416448] = {
 		readable = "Lush Lavenbloom",
 		model = 4289130,

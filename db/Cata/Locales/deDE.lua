@@ -1745,6 +1745,7 @@ localize(ObjectNames, {
 	[13359] = "Katzenstatuette",
 	[13360] = "Relikt von Mathystra",
 	[13872] = "Mathystra-Relikt",
+	[13874] = "Schlangenflaum",
 	[13891] = "Schlangenflaum",
 	[13949] = "Eingedellte Eisentruhe",
 	[15084] = "Der Funkelmat 5200",
