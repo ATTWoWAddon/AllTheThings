@@ -121,7 +121,6 @@ instanceroot(234, {	-- Razorfen Kraul
 					i(6725),	-- Marbled Buckler
 					i(4197),	-- Berylline Pads
 					i(6742),	-- Stonefist Girdle
-					i(3041),	-- "Mage-Eye" Blunderbuss
 					i(274084, {	-- Quilboar Blaster
 						timeline = { TIMELINE.ADDED_1_60_1 },
 					}),
