@@ -2485,7 +2485,7 @@ maproot(DRAGON_ISLES, OHNAHRAN_PLAINS, {
 						provider = { "n", 186510 },	-- Sister of the Garden
 						coord = { 29.6, 56.6, OHNAHRAN_PLAINS },
 					}),
-					objective(4, {	-- 0/1 Speak to Erynna
+					objective(2, {	-- 0/1 Speak to Erynna
 						provider = { "n", 196718 },	-- Erynna
 						coord = { 29.4, 56.6, OHNAHRAN_PLAINS },
 					}),
