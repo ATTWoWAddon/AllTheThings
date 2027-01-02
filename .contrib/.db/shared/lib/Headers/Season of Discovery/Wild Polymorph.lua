@@ -15,7 +15,7 @@ WILD_POLYMORPH = createHeader({	-- Wild Polymorph
 		tw = "狂野變形",
 	},
 	description = {
-		en = "Cast Polymorph on critters afflicted by Wild Polymorph to turn them back into apprentices. Each one will give you a note. Collect 6 notes to learn the rune.",
+		en = "In Elwynn Forest, cast Polymorph on critters afflicted by Wild Polymorph to turn them back into apprentices. Loot the Azora Apprentice Notes they leave behind.\n\nIn Tirisfal Glades, cast Polymorph on Odd Melons and loot the Apothecary Notes they leave behind.\n\nCombine 6 notes of the same kind to create Spell Notes: Enlightenment. Use it to learn the rune.",
 		de = "Wirke „Polymorph“ auf Lebewesen, die von „Wilder Polymorph“ betroffen sind, um sie wieder in Lehrlinge zu verwandeln. Jeder wird Ihnen eine Notiz geben. Sammle 6 Notizen, um die Rune zu lernen.",
 		es = "Lanza Polimorfia sobre criaturas afectadas por Polimorfia Salvaje para convertirlas nuevamente en aprendices. Cada uno te dará una nota. Recoge 6 notas para aprender la runa.",
 		mx = "Lanza Polimorfia sobre criaturas afectadas por Polimorfia Salvaje para convertirlas nuevamente en aprendices. Cada uno te dará una nota. Recoge 6 notas para aprender la runa.",

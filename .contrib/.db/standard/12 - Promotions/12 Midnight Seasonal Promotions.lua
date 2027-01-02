@@ -49,7 +49,7 @@ local RAZER = createHeader({
 		tw = "Razer",
 	},
 	description = {
-		en = "Razer x World of Warcraft Mount Giveaway. Starts on January 21 2025 at 10:00AM PST and ends on January 31, 2026 at 11:59PM PST. No purchase necessary.",
+		en = "Razer x World of Warcraft Mount Giveaway. Starts on January 21, 2026, at 10:00 AM PST and ends on January 31, 2026, at 11:59 PM PST. No purchase necessary.",
 		-- TODO: de = "",
 		es = "Sorteo de montura Razer x World of Warcraft. Comienza el 21 de enero de 2025 a las 10:00 a. m. PST y finaliza el 31 de enero de 2026 a las 11:59 p. m. PST. No es necesario realizar ninguna compra.",
 		mx = "Sorteo de montura Razer x World of Warcraft. Comienza el 21 de enero de 2025 a las 10:00 a. m. PST y finaliza el 31 de enero de 2026 a las 11:59 p. m. PST. No es necesario comprar nada.",
@@ -79,7 +79,7 @@ local FANTA = createHeader({
 		tw = "芬達",
 	},
 	description = {
-		en = "Go to https://www.coca-cola.com/us/en/offerings/fanta/wanta-fanta/come-get-it, play a short game and get 1 reward per week. Sweepstakes starts on April 1, 2026 and ends at 11:59 pm ET on July 30, 2026 or once all rewards have been claimed, whichever occurs first. 2392 of each reward available per week. Resets at 12:00 am ET weekly. No purchase necessary.",
+		en = "Go to https://www.coca-cola.com/us/en/offerings/fanta/wanta-fanta/come-get-it and play a short game to claim an available reward. The offer starts on April 1, 2026, and ends at 11:59 pm ET on July 30, 2026, or once all rewards have been claimed, whichever occurs first. Each reward is available in limited quantities that reset weekly at 12:00 am ET. No purchase necessary.",
 		-- TODO: de = "",
 		es = "Visita https://www.coca-cola.com/us/en/offerings/fanta/wanta-fanta/come-get-it, juega un mini juego y consigue 1 premio por semana. El sorteo comienza el 1 de abril de 2026 y finaliza a las 23:59 (hora del este) del 30 de julio de 2026 o cuando se hayan reclamado todos los premios, lo que ocurra primero. Hay 2392 premios de cada tipo disponibles por semana. Se reinicia semanalmente a las 00:00 (ET). No es necesario realizar ninguna compra.",
 		mx = "Visita https://www.coca-cola.com/us/en/offerings/fanta/wanta-fanta/come-get-it, juega un minijuego y consigue 1 premio por semana. El sorteo empieza el 1 de abril de 2026 y acaba a las 23:59 (hora del este) del 30 de julio de 2026 o cuando se hayan reclamado todos los premios, lo que ocurra primero. Hay 2392 premios de cada tipo disponibles por semana. Se reinicia semanalmente a las 00:00 (ET). No es necesario realizar ninguna compra.",
@@ -100,7 +100,7 @@ local DUNGEONS_AND_DRAGONS = createHeader({
 		tw = "龍與地下城（D&D）",
 	},
 	description = {
-		en = "Special ingame items available alongside purchase of the D&D: World of Warcraft Ultimate or Collector Edition bundles.",
+		en = "Pre-orders of the D&D: World of Warcraft Physical + Digital Bundle or Ultimate Bundle included a code for special in-game items. Sealed copies of the Collector's Edition and Neon Ink Alt Cover also include a code.",
 	},
 });
 
