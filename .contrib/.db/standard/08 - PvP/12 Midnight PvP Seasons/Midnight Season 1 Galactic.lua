@@ -151,7 +151,7 @@ root(ROOTS.PVP, pvp(expansion(EXPANSION.MID, {
 								bloody(875, i(255930)),		-- Galactic Warmonger's Cudgel
 								bloody(1225, i(255938)),	-- Galactic Warmonger's Dagger
 								bloody(875, i(255939)),		-- Galactic Warmonger's Dirk
-								bloody(1750, i(255921)),	-- Galactic Warmonger's Flameshot
+								bloody(1750, i(255921)),	-- Galactic Warmonger's Longbow
 								bloody(1750, i(255926)),	-- Galactic Warmonger's Greatsword
 								bloody(875, i(255929)),		-- Galactic Warmonger's Hammer
 								bloody(1225, i(255919)),	-- Galactic Warmonger's Hatchet

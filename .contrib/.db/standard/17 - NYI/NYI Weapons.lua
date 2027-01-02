@@ -38,6 +38,7 @@ root(ROOTS.NeverImplemented, {
 				-- 5.0.1
 				expansion(EXPANSION.MOP, patch(0,1), {
 					i(76308),	-- Monster - Bow, Panda Great Wall
+					i(83456),	-- 5.0 QA PVP Test Hunter Bow
 					i(85758),	-- Monster - Bow_1h_PVPPandariaS1_D_01 - Blue
 					i(85759),	-- Monster - Bow_1h_PVPPandariaS1_D_01 - Green
 					i(85760),	-- Monster - Bow_1h_PVPPandariaS1_D_01 - Orange
@@ -887,12 +888,12 @@ root(ROOTS.NeverImplemented, {
 					i(13709),	-- Monster - Staff Green Sphere Glowing
 					i(13720),	-- Monster - Staff, Feathered Invert - Glow Black High
 					i(13721),	-- Monster - Staff, Wooden Handle Spiral Head White
-					i(13722),	-- Monster - Staff, Demon Skull Staff Low Purple Fl
+					i(13722),	-- Monster - Staff, Demon Skull Staff Low Purple Flame
 					i(13723),	-- Monster - Staff, Wood w/ Spiral Head White Low Purple Glow
 					i(13750),	-- Monster - Staff, Jeweled Blue Staff
 					i(13751),	-- Monster - Staff, Jeweled Yellow Staff
 					i(13753),	-- Monster - Staff, Jeweled Green Staff
-					i(14092),	-- Monster - Staff, Holy Staff Archbishop Benedictusame
+					i(14092),	-- Monster - Staff, Holy Staff Archbishop Benedictus
 					i(14618),	-- Monster - Staff, Jeweled Red Staff Low Red Flame
 					i(14706),	-- Monster - Staff, 3 Piece Taped Staff Purple
 					i(14707),	-- Monster - Staff, 3 Piece Taped Staff Blue
@@ -1501,9 +1502,12 @@ root(ROOTS.NeverImplemented, {
 			i(109380),	-- QA Combat Test Caster Offhand 4
 			i(165277),	-- Fallback Weapon - Offhand
 			i(167146),	-- QA Combat Test Caster Offhand 1
+			--
+			i(165883),	-- Holdable Item
 		}),
 		filter(ONE_HANDED_AXES, {
 			-- Load In Game
+			i(80980),	-- Axe of Aborted Deforestation (Never made it to Live, yet into our Appearances Tab)
 			i(80983),	-- Extravagant Tree Chopper (Never made it to Live, yet into our Appearances Tab)
 			i(117010),	-- Forester's Axe	(Never added in Game)
 			i(164967, {sourceID = 101181 }),	-- Steelforged Axe (CREATURE USE - TIER 2 VISUAL ONLY)
@@ -1534,6 +1538,7 @@ root(ROOTS.NeverImplemented, {
 			i(109438),	-- 7.0 QA Combat Test Caster 1h Mace 1
 			i(109470),	-- 6.0 QA Combat Test Strength 1h Mace
 			i(109533),	-- 7.0 QA Combat Test Caster 1H Mace 3
+			i(134067),	-- Blackswell Scalemender's Mace
 			i(159550),	-- 8.0 PH - Weapon - 1H Mace
 			i(165262),	-- Fallback Weapon - 1H Mace
 			i(167141),	-- QA Combat Test 1h Mace
@@ -1561,7 +1566,6 @@ root(ROOTS.NeverImplemented, {
 			i(124079),	-- Bloodthirsty Blade
 			i(124084),	-- Bloodslaked Blade
 			i(127852),	-- Armaments of the Black Wyrm [TEMP]
-			i(134067),	-- Blackswell Scalemender's Mace
 			i(171401),	-- Phaeweald Rapier
 		}),
 		filter(POLEARMS, {
@@ -1675,7 +1679,6 @@ root(ROOTS.NeverImplemented, {
 		filter(TWO_HANDED_AXES, {
 			-- Load In Game
 			i(69916),	-- Trollbane (Daakara)
-			i(80980),	-- Axe of Aborted Deforestation (Never made it to Live, yet into our Appearances Tab)
 			i(80984),	-- Expropriator's Greataxe
 			i(165265, {sourceID = 101571 }),	-- Fallback Weapon - 2H Axe
 			i(167142, {sourceID = 103289 }),	-- QA Combat Test 2H Axe
@@ -1693,8 +1696,6 @@ root(ROOTS.NeverImplemented, {
 			i(165263, {sourceID = 101569 }),	-- Fallback Weapon - 2H Mace
 			i(169818),	-- Quilboar Club
 			i(182565, { ItemAppearanceModifierID = 153 }),	-- NPE Weapon 2H Mace STR
-			i(182569, { ItemAppearanceModifierID = 153 }),	-- NPE Weapon 2H Sword STR
-			i(182579, { ItemAppearanceModifierID = 153 }),	-- NPE Weapon 2H Sword STR 2
 			-- ItemID/Retrieving
 			i(108794),	-- 7.0 PH Weapon - 2H Mace Agi
 			i(108795),	-- 7.0 PH Weapon - 2H Mace Str
@@ -1709,6 +1710,8 @@ root(ROOTS.NeverImplemented, {
 			i(81703),	-- Glorenzelg, High-Blade of the Silver Hand, added in 5.0.1 ??
 			i(165274, {sourceID = 101579 }),	-- Fallback Weapon - 2H Sword
 			i(182337),	-- Unholy Weapon
+			i(182569, { ItemAppearanceModifierID = 153 }),	-- NPE Weapon 2H Sword STR
+			i(182579, { ItemAppearanceModifierID = 153 }),	-- NPE Weapon 2H Sword STR 2
 			-- ItemID/Retrieving
 			i(23432),	-- Engraved Greatsword
 			i(49457),	-- Fury of the Flame
@@ -1730,8 +1733,6 @@ root(ROOTS.NeverImplemented, {
 			i(108807),	-- 7.0 PH Weapon - 1H Wand Int
 			i(109384),	-- 6.0 QA Combat Test Caster DPS Wand
 			i(165275),	-- Fallback Weapon - Wand
-			--
-			i(165883),	-- Unknown
 		}),
 		filter(WARGLAIVES, {
 			-- Load In Game
@@ -2052,7 +2053,7 @@ root(ROOTS.NeverImplemented, {
 			i(253388),	-- Tyrannus's Runeblade
 			i(235806),	-- Tytalor's Staff
 			i(248280),	-- Void Analysis Baton
-			i(257534),	-- Voidbreaker's
+			i(257534),	-- Voidbreaker's Baton
 			i(257235),	-- Voidbreaker's Cleaver
 			i(257239),	-- Voidbreaker's Knife
 			i(257236),	-- Voidbreaker's Runeaxe
@@ -2161,7 +2162,7 @@ root(ROOTS.NeverImplemented, {
 				i(64744),	-- Bloodthirsty Gladiator's Energy Staff (Epic BG Item, never made it out of beta)
 				i(64775),	-- Bloodthirsty Gladiator's Fleshslicer (Epic BG item never made it out of beta)
 				i(64755),	-- Bloodthirsty Gladiator's Greatsword (Epic BG item never made it out of beta)
-				i(64752),	-- Bloodthirsty Gladiator's Gravel (Epic BG Item, never made it out of beta)
+				i(64752),	-- Bloodthirsty Gladiator's Gavel (Epic BG Item, never made it out of beta)
 				i(64758),	-- Bloodthirsty Gladiator's Hacker (Epic BG Item, never made it out of beta)
 				i(64760),	-- Bloodthirsty Gladiator's Heavy Crossbow (Epic BG item never made it out of beta)
 				i(64783),	-- Bloodthirsty Gladiator's Longbow (Epic BG item never made it out of beta)
@@ -2210,7 +2211,7 @@ root(ROOTS.NeverImplemented, {
 				i(100278),	-- Grievous Gladiator's Staff
 				i(100554),	-- Grievous Gladiator's Bonegrinder
 				i(103178),	-- Grievous Gladiator's Heavy Crossbow
-				i(103197),	-- Grievous Gladiator's
+				i(103197),	-- Grievous Gladiator's Staff
 				i(103140),	-- Grievous Gladiator's Bonegrinder
 				i(100556),	-- Grievous Gladiator's Heavy Crossbow
 				i(100537),	-- Grievous Gladiator's Staff
@@ -2303,8 +2304,6 @@ root(ROOTS.NeverImplemented, {
 				i(91747),	-- Malevolent Gladiator's Fleshslicer
 				i(91751),	-- Malevolent Gladiator's Slasher
 				i(84893),	-- Malevolent Gladiator's Fleshslicer
-				i(94899),	-- Malevolent Gladiator's Baton of Light
-				i(94898),	-- Malevolent Gladiator's Touch of Death
 				-- i(91498),	-- Malevolent Gladiator's Heavy Crossbow	-- in NYI Sourceless
 			}),
 			--

@@ -54,7 +54,7 @@ root(ROOTS.PVP, pvp(filter(MOUNTS, {
 				i(186178, {	-- Vicious War Gorm [A] (MOUNT!)
 					timeline = { ADDED_10_0_2_LAUNCH },
 				}),
-				i(187681, {	-- Vicious War Gulper [A] (MOUNT!)
+				i(187681, {	-- Vicious War Croaker [A] (MOUNT!)
 					timeline = { ADDED_10_0_2_LAUNCH },
 				}),
 				i(142237, {	-- Vicious War Lion (MOUNT!)
@@ -131,7 +131,7 @@ root(ROOTS.PVP, pvp(filter(MOUNTS, {
 				i(186179, {	-- Vicious War Gorm [H] (MOUNT!)
 					timeline = { ADDED_10_0_2_LAUNCH },
 				}),
-				i(187680, {	-- Vicious War Gulper [H] (MOUNT!)
+				i(187680, {	-- Vicious War Croaker [H] (MOUNT!)
 					timeline = { ADDED_10_0_2_LAUNCH },
 				}),
 				i(124540, {	-- Vicious War Kodo (MOUNT!)

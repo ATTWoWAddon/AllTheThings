@@ -89,7 +89,7 @@ root(ROOTS.PVP, pvp(expansion(EXPANSION.WRATH, run(MarkOfWHOOOWHATNow, {
 					ach(16313),	-- Rival: Season 5
 					ach(16315),	-- Duelist: Season 5
 					ach(16314, {	-- Gladiator: Season 5
-						i(46708),	-- Deadly Gladiator's Twilight Drake
+						i(46708),	-- Deadly Gladiator's Frost Wyrm
 					}),
 					-- #endif
 				},
@@ -1023,7 +1023,7 @@ root(ROOTS.PVP, pvp(expansion(EXPANSION.WRATH, run(MarkOfWHOOOWHATNow, {
 					ach(17415),	-- Rival: Season 6
 					ach(17417),	-- Duelist: Season 6
 					ach(17416, {	-- Gladiator: Season 6
-						i(46171),	-- Furious Gladiator's Twilight Drake
+						i(46171),	-- Furious Gladiator's Frost Wyrm
 					}),
 					-- #endif
 				},
@@ -1395,7 +1395,7 @@ root(ROOTS.PVP, pvp(expansion(EXPANSION.WRATH, run(MarkOfWHOOOWHATNow, {
 					ach(18544),	-- Rival: Season 7
 					ach(18546),	-- Duelist: Season 7
 					ach(18545, {	-- Gladiator: Season 7
-						i(47840),	-- Relentless Gladiator's Twilight Drake
+						i(47840),	-- Relentless Gladiator's Frost Wyrm
 					}),
 					-- #endif
 				},
@@ -1773,7 +1773,7 @@ root(ROOTS.PVP, pvp(expansion(EXPANSION.WRATH, run(MarkOfWHOOOWHATNow, {
 					ach(18549),	-- Duelist: Season 8
 					ach(18550),	-- Challenger: Season 8
 					ach(18551, {	-- Gladiator: Season 8
-						i(50435),	-- Wrathful Gladiator's Twilight Drake
+						i(50435),	-- Wrathful Gladiator's Frost Wyrm
 					}),
 					-- #endif
 				},

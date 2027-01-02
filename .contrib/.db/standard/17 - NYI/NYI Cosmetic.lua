@@ -530,8 +530,8 @@ root(ROOTS.NeverImplemented, filter(COSMETIC, {
 				i(233087),	-- Short Lively War Skirt
 				i(233126),	-- Short Lively War Skirt and Leg Wraps
 				i(234982),	-- Spare Sailor's Short-Sleeved Tunic
-				i(233272),	-- Steam-Powered Cobalt Clock Cloak
-				i(233275),	-- Steam-Powered Violet Clock Cloak
+				i(233272),	-- Steam-Powered Cobalt Cloak
+				i(233275),	-- Steam-Powered Violet Cloak
 				i(235330),	-- Steam-Pressed Cobalt Cloak
 				i(235333),	-- Steam-Pressed Violet Cloak
 				i(232910),	-- Vivid Heartfelt Shoulder Cape
@@ -585,8 +585,8 @@ root(ROOTS.NeverImplemented, filter(COSMETIC, {
 				i(233220),	-- Lively Lunar Lantern
 				i(233269),	-- Long-Range Cobalt Clockstopper
 				i(233268),	-- Long-Range Violet Clockstopper
-				i(233259),	-- Purple Clockwork Doomfist
-				i(233253),	-- Purple Clockwork Mace
+				i(233259),	-- Violet Clockwork Doomfist
+				i(233253),	-- Violet Clockwork Mace
 				i(233229),	-- Silver Lunar Polearm
 			}),
 		}),
@@ -957,7 +957,7 @@ root(ROOTS.NeverImplemented, filter(COSMETIC, {
 			n(WEAPONS, {
 				i(248735),	-- Arcane Dirk of the Ice Queen
 				i(248817),	-- Arcane Wand of the Ice Queen
-				i(248829),	-- Arcane Great Axe of the Frost
+				i(248829),	-- Arcane Great Axe of the Frostwolf
 				i(248914),	-- Arcane Warglaives of the North
 				i(248728),	-- Bacon-Wrapped Smoked Ribs
 				i(250085),	-- Battered Pot Lid
@@ -971,7 +971,7 @@ root(ROOTS.NeverImplemented, filter(COSMETIC, {
 				i(251657),	-- Bunch of Pink Carrots
 				i(251658),	-- Bunch of Purple Carrots
 				i(251659),	-- Bunch of Yellow Carrots
-				i(251855),	-- Bunch of Orange Chilets
+				i(251855),	-- Bunch of Orange Chile
 				i(251856),	-- Bunch of Red Chile
 				i(251857),	-- Bunch of Yellow Chile
 				i(248739),	-- Dull Great Steak Knife
@@ -987,14 +987,14 @@ root(ROOTS.NeverImplemented, filter(COSMETIC, {
 				i(245663),	-- Holy Golden Greatsword
 				i(245664),	-- Holy Hologem Greatsword
 				i(248925),	-- Months Old Rye Bread
-				i(251660),	-- Offhand Bunch of Yellow Carro
-				i(251661),	-- Offhand Bunch of Purple Carro
+				i(251660),	-- Offhand Bunch of Yellow Carrots
+				i(251661),	-- Offhand Bunch of Purple Carrots
 				i(251662),	-- Offhand Bunch of Pink Carrots
 				i(251801),	-- Offhand Ears of Orange Corn
 				i(251802),	-- Offhand Ears of Purple Corn
-				i(251803),	-- Offhand Ears of White Cornolf
-				i(251870),	-- Offhand Bunch of Orange Chilewolf
-				i(251872),	-- Offhand Bunch of Red Chiletwolf
+				i(251803),	-- Offhand Ears of White Corn
+				i(251870),	-- Offhand Bunch of Orange Chile
+				i(251872),	-- Offhand Bunch of Red Chile
 				i(251873),	-- Offhand Bunch of Yellow Chile
 				i(248725),	-- Smoked Rib Surprise
 				i(248924),	-- Stale Mulgore Spice Bread

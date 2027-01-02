@@ -1579,7 +1579,7 @@ root(ROOTS.PVP, {
 				cl(PRIEST, {
 					un(REMOVED_FROM_GAME, i(115826)),	-- Primal Gladiator's Mooncloth Cord
 					un(REMOVED_FROM_GAME, i(115911)),	-- Primal Gladiator's Mooncloth Gloves
-					un(REMOVED_FROM_GAME, i(115912)),	-- Primal Gladiator's Mooncloth Hood
+					un(REMOVED_FROM_GAME, i(115912)),	-- Primal Gladiator's Mooncloth Helm
 					un(REMOVED_FROM_GAME, i(115913)),	-- Primal Gladiator's Mooncloth Leggings
 					un(REMOVED_FROM_GAME, i(115915)),	-- Primal Gladiator's Mooncloth Mantle
 					un(REMOVED_FROM_GAME, i(115914)),	-- Primal Gladiator's Mooncloth Robe
@@ -2133,8 +2133,8 @@ root(ROOTS.PVP, {
 									moh(2, i(125000)),	-- Wild Combatant's Satin Gloves (A)
 									moh(3, i(125001)),	-- Wild Combatant's Satin Hood (A)
 									moh(3, i(125002)),	-- Wild Combatant's Satin Leggings (A)
-									moh(2, i(125003)),	-- Wild Combatant's Satin Mantle (A)
-									moh(3, i(125004)),	-- Wild Combatant's Satin Robe (A)
+									moh(2, i(125004)),	-- Wild Combatant's Satin Mantle (A)
+									moh(3, i(125003)),	-- Wild Combatant's Satin Robe (A)
 								}),
 								cl(ROGUE, {
 									moh(12, iensemble(138609, {	-- Ensemble: Wild Combatant's Leather Armor (A)
@@ -2229,14 +2229,14 @@ root(ROOTS.PVP, {
 						cl(DRUID, {
 							i(124961),	-- Wild Combatant's Legguards (A)
 							i(124959),	-- Wild Combatant's Gloves (A)
-							i(124958),	-- Wild Combatant's Armor (A)
+							i(124958),	-- Wild Combatant's Tunic (A)
 							i(124962),	-- Wild Combatant's Spaulders (A)
 							i(124960),	-- Wild Combatant's Helm (A)
 						}),
 						cl(HUNTER, {
 							i(124977),	-- Wild Combatant's Leggings (A)
 							i(124975),	-- Wild Combatant's Gauntlets (A)
-							i(124974),	-- Wild Combatant's Tunic (A)
+							i(124974),	-- Wild Combatant's Armor (A)
 							i(124978),	-- Wild Combatant's Spaulders (A)
 							i(124976),	-- Wild Combatant's Helm (A)
 						}),
@@ -2250,7 +2250,7 @@ root(ROOTS.PVP, {
 						cl(MONK, {
 							i(124961),	-- Wild Combatant's Legguards (A)
 							i(124959),	-- Wild Combatant's Gloves (A)
-							i(124958),	-- Wild Combatant's Armor (A)
+							i(124958),	-- Wild Combatant's Tunic (A)
 							i(124962),	-- Wild Combatant's Spaulders (A)
 							i(124960),	-- Wild Combatant's Helm (A)
 						}),
@@ -2271,14 +2271,14 @@ root(ROOTS.PVP, {
 						cl(ROGUE, {
 							i(124961),	-- Wild Combatant's Legguards (A)
 							i(124959),	-- Wild Combatant's Gloves (A)
-							i(124958),	-- Wild Combatant's Armor (A)
+							i(124958),	-- Wild Combatant's Tunic (A)
 							i(124962),	-- Wild Combatant's Spaulders (A)
 							i(124960),	-- Wild Combatant's Helm (A)
 						}),
 						cl(SHAMAN, {
 							i(124977),	-- Wild Combatant's Leggings (A)
 							i(124975),	-- Wild Combatant's Gauntlets (A)
-							i(124974),	-- Wild Combatant's Tunic (A)
+							i(124974),	-- Wild Combatant's Armor (A)
 							i(124978),	-- Wild Combatant's Spaulders (A)
 							i(124976),	-- Wild Combatant's Helm (A)
 						}),
@@ -2298,8 +2298,8 @@ root(ROOTS.PVP, {
 						}),
 						n(NECK, {
 							un(REMOVED_FROM_GAME, i(125024)),	-- Wild Combatant's Choker of Cruelty (A)
-							un(REMOVED_FROM_GAME, i(125050)),	-- Wild Combatant's Choker of Prowess (A)
-							un(REMOVED_FROM_GAME, i(125025)),	-- Wild Combatant's Choker of Endurance (A)
+							un(REMOVED_FROM_GAME, i(125050)),	-- Wild Combatant's Choker of Endurance (A)
+							un(REMOVED_FROM_GAME, i(125025)),	-- Wild Combatant's Choker of Prowess (A)
 							un(REMOVED_FROM_GAME, i(124897)),	-- Wild Combatant's Necklace of Cruelty (A)
 							un(REMOVED_FROM_GAME, i(124898)),	-- Wild Combatant's Necklace of Prowess (A)
 							un(REMOVED_FROM_GAME, i(124942)),	-- Wild Combatant's Pendant of Contemplation (A)
@@ -2318,9 +2318,9 @@ root(ROOTS.PVP, {
 							un(REMOVED_FROM_GAME, i(124901)),	-- Wild Combatant's Ring of Triumph (A)
 							un(REMOVED_FROM_GAME, i(125027)),	-- Wild Combatant's Signet of Accuracy (A)
 							un(REMOVED_FROM_GAME, i(125026)),	-- Wild Combatant's Signet of Cruelty (A)
-							un(REMOVED_FROM_GAME, i(125051)),	-- Wild Combatant's Signet of Ruthlessness (A)
-							un(REMOVED_FROM_GAME, i(125052)),	-- Wild Combatant's Signet of Dedication (A)
-							un(REMOVED_FROM_GAME, i(125028)),	-- Wild Combatant's Signet of Endurance (A)
+							un(REMOVED_FROM_GAME, i(125051)),	-- Wild Combatant's Signet of Dedication (A)
+							un(REMOVED_FROM_GAME, i(125052)),	-- Wild Combatant's Signet of Endurance (A)
+							un(REMOVED_FROM_GAME, i(125028)),	-- Wild Combatant's Signet of Ruthlessness (A)
 						}),
 						n(TRINKET, {
 							un(REMOVED_FROM_GAME, i(125043)),	-- Wild Combatant's Badge of Adaptation (A)
@@ -2398,7 +2398,7 @@ root(ROOTS.PVP, {
 									moh(2, i(125395)),	-- Wild Combatant's Dragonhide Gloves (H)
 									moh(3, i(125396)),	-- Wild Combatant's Dragonhide Helm (H)
 									moh(3, i(125397)),	-- Wild Combatant's Dragonhide Legguards (H)
-									moh(3, i(125398)),	-- Wild Combatant's Dragonhide Robes (H)
+									moh(3, i(125398)),	-- Wild Combatant's Dragonhide Tunic (H)
 									moh(2, i(125399)),	-- Wild Combatant's Dragonhide Spaulders (H)
 								}),
 								cl(HUNTER, {
@@ -2815,7 +2815,7 @@ root(ROOTS.PVP, {
 									moh(3, i(124785)),	-- Wild Gladiator's Helm (A)
 									moh(3, i(124761)),	-- Wild Gladiator's Helm (leather) (A)
 									moh(3, i(124814)),	-- Wild Gladiator's Plate Helmet (A)
-									moh(3, i(124707)),	-- Wild Gladiator's Hood of Crruelty (A)
+									moh(3, i(124707)),	-- Wild Gladiator's Cowl of Cruelty (A)
 									moh(3, i(124766)),	-- Wild Gladiator's Headcover (A)
 									moh(3, i(124819)),	-- Wild Gladiator's Plate Visor (A)
 									moh(3, i(124790)),	-- Wild Gladiator's Coif (A)
@@ -2843,10 +2843,10 @@ root(ROOTS.PVP, {
 								}),
 								n(CHEST, {
 									moh(3, i(124704)),	-- Wild Gladiator's Robes of Prowess (A)
-									moh(3, i(124759)),	-- Wild Gladiator's Tunic (Leahter) (A)
+									moh(3, i(124759)),	-- Wild Gladiator's Tunic (Leather) (A)
 									moh(3, i(124783)),	-- Wild Gladiator's Armor (A)
 									moh(3, i(124812)),	-- Wild Gladiator's Plate Breastplate (A)
-									moh(3, i(124709)),	-- Wild Gladiator's Rainment of Cruelty(A)
+									moh(3, i(124709)),	-- Wild Gladiator's Raiment of Cruelty (A)
 									moh(3, i(124764)),	-- Wild Gladiator's Chestguard (Leather) (A)
 									moh(3, i(124788)),	-- Wild Gladiator's Chestguard (Mail) (A)
 									moh(3, i(124817)),	-- Wild Gladiator's Plate Chestguard (A)
@@ -3018,7 +3018,7 @@ root(ROOTS.PVP, {
 									moh(2, i(125195)),	-- Wild Gladiator's Dragonhide Gloves (H)
 									moh(3, i(125196)),	-- Wild Gladiator's Dragonhide Helm (H)
 									moh(3, i(125197)),	-- Wild Gladiator's Dragonhide Legguards (H)
-									moh(3, i(125198)),	-- Wild Gladiator's Dragonhide Robes (H)
+									moh(3, i(125198)),	-- Wild Gladiator's Dragonhide Tunic (H)
 									moh(2, i(125199)),	-- Wild Gladiator's Dragonhide Spaulders (H)
 								}),
 								cl(HUNTER, {
@@ -3116,7 +3116,7 @@ root(ROOTS.PVP, {
 									moh(3, i(125240)),	-- Wild Gladiator's Helm (H)
 									moh(3, i(125264)),	-- Wild Gladiator's Helm (H)
 									moh(3, i(125293)),	-- Wild Gladiator's Plate Helmet (H)
-									moh(3, i(125186)),	-- Wild Gladiator's Hood of Crruelty (H)
+									moh(3, i(125186)),	-- Wild Gladiator's Cowl of Cruelty (H)
 									moh(3, i(125245)),	-- Wild Gladiator's Headcover (H)
 									moh(3, i(125298)),	-- Wild Gladiator's Plate Visor (H)
 									moh(3, i(125269)),	-- Wild Gladiator's Coif (H)
@@ -3144,10 +3144,10 @@ root(ROOTS.PVP, {
 								}),
 								n(CHEST, {
 									moh(3, i(125183)),	-- Wild Gladiator's Robes of Prowess (H)
-									moh(3, i(125238)),	-- Wild Gladiator's Tunic (Leahter) (H)
+									moh(3, i(125238)),	-- Wild Gladiator's Tunic (Leather) (H)
 									moh(3, i(125262)),	-- Wild Gladiator's Armor (H)
 									moh(3, i(125291)),	-- Wild Gladiator's Plate Breastplate (H)
-									moh(3, i(125188)),	-- Wild Gladiator's Rainment of Cruelty(H)
+									moh(3, i(125188)),	-- Wild Gladiator's Raiment of Cruelty (H)
 									moh(3, i(125243)),	-- Wild Gladiator's Chestguard (Leather) (H)
 									moh(3, i(125267)),	-- Wild Gladiator's Chestguard (Mail) (H)
 									moh(3, i(125296)),	-- Wild Gladiator's Plate Chestguard (H)
@@ -3272,7 +3272,7 @@ root(ROOTS.PVP, {
 					un(REMOVED_FROM_GAME, i(125763)),	-- Wild Gladiator's Render
 					un(REMOVED_FROM_GAME, i(125632)),	-- Wild Gladiator's Bonegrinder
 					un(REMOVED_FROM_GAME, i(125650)),	-- Wild Gladiator's Heavy Crossbow
-					un(REMOVED_FROM_GAME, i(125631)),	-- Wild Gladiator's Decapi
+					un(REMOVED_FROM_GAME, i(125631)),	-- Wild Gladiator's Decapitator
 					un(REMOVED_FROM_GAME, i(125633)),	-- Wild Gladiator's Greatsword
 					un(REMOVED_FROM_GAME, i(125634)),	-- Wild Gladiator's Cleaver
 					un(REMOVED_FROM_GAME, i(125766)),	-- Wild Gladiator's Hacker
@@ -3384,7 +3384,7 @@ root(ROOTS.PVP, {
 				cl(PRIEST, {
 					un(REMOVED_FROM_GAME, i(125640)),	-- Wild Gladiator's Mooncloth Cord
 					un(REMOVED_FROM_GAME, i(125725)),	-- Wild Gladiator's Mooncloth Gloves
-					un(REMOVED_FROM_GAME, i(125726)),	-- Wild Gladiator's Mooncloth Hood
+					un(REMOVED_FROM_GAME, i(125726)),	-- Wild Gladiator's Mooncloth Helm
 					un(REMOVED_FROM_GAME, i(125727)),	-- Wild Gladiator's Mooncloth Leggings
 					un(REMOVED_FROM_GAME, i(125729)),	-- Wild Gladiator's Mooncloth Mantle
 					un(REMOVED_FROM_GAME, i(125728)),	-- Wild Gladiator's Mooncloth Robe
@@ -3420,7 +3420,7 @@ root(ROOTS.PVP, {
 					un(REMOVED_FROM_GAME, i(125759)),	-- Wild Gladiator's Mail Leggings
 					un(REMOVED_FROM_GAME, i(125760)),	-- Wild Gladiator's Mail Spaulders
 					un(REMOVED_FROM_GAME, i(125755)),	-- Wild Gladiator's Mail Waistguard
-					un(REMOVED_FROM_GAME, i(125681)),	-- Wild Gladiator's Mail Waistband
+					un(REMOVED_FROM_GAME, i(125681)),	-- Wild Gladiator's Linked Waistband
 					un(REMOVED_FROM_GAME, i(125745)),	-- Wild Gladiator's Ringmail Armor
 					un(REMOVED_FROM_GAME, i(125743)),	-- Wild Gladiator's Ringmail Footguards
 					un(REMOVED_FROM_GAME, i(125746)),	-- Wild Gladiator's Ringmail Gauntlets
@@ -3555,8 +3555,8 @@ root(ROOTS.PVP, {
 				ach(10097, {	-- Warmongering Gladiator: Warlords of Draenor Season 3
 					title(316),	-- Warmongering Gladiator <Name>
 				}),
-				ach(10146, {	-- Wild Gladiator's Felblood Gronnling
-					provider = { "i", 128282 },	-- Wild Gladiator's Felblood Gronnling
+				ach(10146, {	-- Warmongering Gladiator's Felblood Gronnling
+					provider = { "i", 128282 },	-- Warmongering Gladiator's Felblood Gronnling
 					filterID = MOUNTS,
 				}),
 				ach(11722, {timeline = {ADDED_7_2_0}}),	-- War-Mog-ering (PvP Season 18)
@@ -4943,7 +4943,7 @@ root(ROOTS.PVP, {
 									moh(3, i(126354)),	-- Warmongering Gladiator's Helm (H)
 									moh(3, i(126383)),	-- Warmongering Gladiator's Coif (H)
 									moh(3, i(126378)),	-- Warmongering Gladiator's Helm (H)
-									moh(3, i(126473)),	-- Warmongering Gladiator's Plate Helmet (H)
+									moh(3, i(126473)),	-- Warmongering Gladiator's Plate Helm (H)
 									moh(3, i(126412)),	-- Warmongering Gladiator's Plate Visor (H)
 								}),
 								n(SHOULDER, {
@@ -5108,7 +5108,7 @@ root(ROOTS.PVP, {
 					un(REMOVED_FROM_GAME, i(126877)),	-- Warmongering Gladiator's Render
 					un(REMOVED_FROM_GAME, i(126746)),	-- Warmongering Gladiator's Bonegrinder
 					un(REMOVED_FROM_GAME, i(126764)),	-- Warmongering Gladiator's Heavy Crossbow
-					un(REMOVED_FROM_GAME, i(126745)),	-- Warmongering Gladiator's Decapi
+					un(REMOVED_FROM_GAME, i(126745)),	-- Warmongering Gladiator's Decapitator
 					un(REMOVED_FROM_GAME, i(126747)),	-- Warmongering Gladiator's Greatsword
 					un(REMOVED_FROM_GAME, i(126748)),	-- Warmongering Gladiator's Cleaver
 					un(REMOVED_FROM_GAME, i(126880)),	-- Warmongering Gladiator's Hacker
@@ -5220,7 +5220,7 @@ root(ROOTS.PVP, {
 				cl(PRIEST, {
 					un(REMOVED_FROM_GAME, i(126754)),	-- Warmongering Gladiator's Mooncloth Cord
 					un(REMOVED_FROM_GAME, i(126839)),	-- Warmongering Gladiator's Mooncloth Gloves
-					un(REMOVED_FROM_GAME, i(126840)),	-- Warmongering Gladiator's Mooncloth Hood
+					un(REMOVED_FROM_GAME, i(126840)),	-- Warmongering Gladiator's Mooncloth Helm
 					un(REMOVED_FROM_GAME, i(126841)),	-- Warmongering Gladiator's Mooncloth Leggings
 					un(REMOVED_FROM_GAME, i(126843)),	-- Warmongering Gladiator's Mooncloth Mantle
 					un(REMOVED_FROM_GAME, i(126842)),	-- Warmongering Gladiator's Mooncloth Robe

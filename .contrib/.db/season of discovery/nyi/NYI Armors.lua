@@ -69,7 +69,7 @@ root(ROOTS.NeverImplemented, n(ARMOR, {
 		filter(TRINKET_F, {
 			i(13503),	-- Alchemists' Stone
 			i(20525),	-- Earthen Sigil
-			i(18355),	-- Ferras Collar
+			i(18355),	-- Ferra's Collar
 			i(20084),	-- Hunting Net
 			i(12805),	-- Orb of Fire
 			i(18438),	-- Sergeant's Mark

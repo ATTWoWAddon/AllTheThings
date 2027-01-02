@@ -72,7 +72,7 @@ root(ROOTS.NeverImplemented, n(ARMOR, {
 				i(13503),	-- Alchemists' Stone
 				-- #endif
 				i(20525),	-- Earthen Sigil
-				i(18355),	-- Ferras Collar
+				i(18355),	-- Ferra's Collar
 				i(20084),	-- Hunting Net
 				i(12805),	-- Orb of Fire
 				i(18438),	-- Sergeant's Mark
@@ -130,10 +130,10 @@ root(ROOTS.NeverImplemented, n(ARMOR, {
 			}),
 			filter(PLATE, {
 				i(27718),	-- Aldor Defender's Legplates
-				i(25797),	-- Crushing Grasp Says
+				i(25797),	-- Crushing Grasp
 				i(24137),	-- PH Plate Ramparts Reward
 				i(26041),	-- Vigilant Vambraces
-				i(29237),	-- Warpath Bracers Says
+				i(29237),	-- Warpath Bracers
 			}),
 			filter(SHIRTS, {
 				i(23351),	-- Battleworn Shirt
@@ -213,7 +213,7 @@ root(ROOTS.NeverImplemented, n(ARMOR, {
 				i(43848),	-- Bracers of Icy Resolve
 				i(38524),	-- Carapace of the Scarlet Commander
 				i(37175),	-- Glassy Silver Bracers
-				i(37468),	-- HF28 Plate Physical Boots Says
+				i(37468),	-- HF28 Plate Physical Boots4
 				i(37477),	-- Lost Crusader Chestplate
 				i(42885),	-- Mountaineer's Helm
 				i(39460),	-- Sabatons of the Rampaging Construct
@@ -291,8 +291,10 @@ root(ROOTS.NeverImplemented, n(ARMOR, {
 		-- 3.3.0
 		expansion(EXPANSION.WRATH, patch(3,3), {
 			filter(NECK_F, {
-				i(49312),	-- Purified Onyxia Blood Talisman
 				i(49314),	-- Sparkling Onyxia Tooth Pendant
+			}),
+			filter(TRINKET_F, {
+				i(49312),	-- Purified Onyxia Blood Talisman
 			}),
 		}),
 
@@ -707,7 +709,6 @@ root(ROOTS.NeverImplemented, n(ARMOR, {
 				i(69784),	-- Vicious Gladiator's Symbol of Cruelty
 				i(69786),	-- Vicious Gladiator's Symbol of Meditation
 				i(69785),	-- Vicious Gladiator's Symbol of Tenacity
-				i(69785),	-- Vicious Gladiator's Symbol of Tenacity
 			}),
 		}),
 
@@ -892,6 +893,11 @@ root(ROOTS.NeverImplemented, n(ARMOR, {
 		}),
 	}),
 	expansion(EXPANSION.MOP, {
+		-- The Malevolent wands use 84898 and 84899 in NYI Weapons.
+		filter(PLATE, {
+			i(94898),	-- Art Template Plate Hand - Plate_RaidDeathKnight_M_01 - Red
+			i(94899),	-- Art Template Plate Head - Plate_RaidDeathKnight_M_01 - Red
+		}),
 		-- 5.0.1
 		expansion(EXPANSION.MOP, patch(0,1), {
 			filter(BACK_F, {
@@ -1478,7 +1484,6 @@ root(ROOTS.NeverImplemented, n(ARMOR, {
 				i(83452),	-- 5.0 QA PVP Test Hunter Belt 2
 				i(83453),	-- 5.0 QA PVP Test Hunter Boots
 				i(83454),	-- 5.0 QA PVP Test Hunter Boots 2
-				i(83456),	-- 5.0 QA PVP Test Hunter Bow
 				i(83457),	-- 5.0 QA PVP Test Hunter Bracer
 				i(83458),	-- 5.0 QA PVP Test Hunter Bracer 2
 				i(83459),	-- 5.0 QA PVP Test Hunter Chest
@@ -2087,8 +2092,8 @@ root(ROOTS.NeverImplemented, n(ARMOR, {
 				i(97531),	-- Malevolent Gladiator's Badge of Dominance
 				i(97532),	-- Malevolent Gladiator's Badge of Dominance
 				i(97533),	-- Malevolent Gladiator's Medallion of Cruelty [H]
-				i(97845),	-- Malevolent Gladiator's Medallion of Cruelty [H]
-				i(97935),	-- Malevolent Gladiator's Medallion of Cruelty [H]
+				i(97845),	-- Malevolent Gladiator's Medallion of Tenacity [H]
+				i(97935),	-- Malevolent Gladiator's Medallion of Tenacity [H]
 				i(97936),	-- Malevolent Gladiator's Badge of Dominance
 			}),
 			n(WAIST, {
@@ -2363,9 +2368,7 @@ root(ROOTS.NeverImplemented, n(ARMOR, {
 				i(109303),	-- 7.0 QA Combat Test Caster Shoulders 2
 				i(109344),	-- 7.0 QA Combat Test Caster Shoulders 3
 				i(109473),	-- 7.0 QA Combat Test Caster Shoulders 4
-				i(114247),	-- Firefly Bracers
-				i(114275),	-- Firefly Cord
-				i(114255),	-- Firefly Sandals
+				i(107203),	-- Lasso Bracers, Powerup
 				i(105710),	-- Lasso Bracers, Humanoid
 				i(105928),	-- Magic Bunny Hat
 				i(104355),	-- Titan Rocket Boots
@@ -2422,7 +2425,6 @@ root(ROOTS.NeverImplemented, n(ARMOR, {
 				i(109349),	-- 6.0 QA Combat Test Leather Shoulders 2
 				i(109432),	-- 6.0 QA Combat Test Leather Shoulders 3
 				i(109486),	-- 6.0 QA Combat Test Leather Shoulders 4
-				i(107203),	-- Lasso Bracers, Powerup
 			}),
 			filter(MAIL, {
 				i(114277),	-- Leafscale Belt
@@ -2595,11 +2597,8 @@ root(ROOTS.NeverImplemented, n(ARMOR, {
 		expansion(EXPANSION.WOD, patch(0,3), {
 			filter(CLOTH, {
 				-- Does Not Load In Game --
-				i(120318),	-- Sol-Shaper's Sandals
-			}),
-			filter(LEATHER, {
-				-- Does Not Load In Game --
 				i(107337),	-- Practice Power Bracers
+				i(120318),	-- Sol-Shaper's Sandals
 			}),
 		}),
 	}),
@@ -2724,7 +2723,7 @@ root(ROOTS.NeverImplemented, n(ARMOR, {
 				i(150489),	-- Shroud of Forgiveness
 				i(150714),	-- Travel-Worn Shawl
 			}),
-			filter(MAIL, {
+			filter(PLATE, {
 				i(140011),	-- Duskwatch Adjudicator's Pauldrons
 			}),
 			n(TRIAL_OF_STYLE_HEADER, {
@@ -2935,7 +2934,6 @@ root(ROOTS.NeverImplemented, n(ARMOR, {
 			expansion(EXPANSION.BFA, patch(0,1), {
 				i(156753),	-- Turnabout Gloves
 				--
-				i(159170),	-- Freehold Handwraps
 				i(159183),	-- Foxhollow Cord
 				i(159190),	-- Foxhollow Bracelets
 				i(159216),	-- Sagehold Sash
@@ -2976,15 +2974,9 @@ root(ROOTS.NeverImplemented, n(ARMOR, {
 				i(154849),	-- Crimsonwood Bracers
 				i(154852),	-- Crimsonwood Gloves
 				i(154856),	-- Crimsonwood Belt
+				i(159170),	-- Freehold Handwraps
 				i(159201),	-- Briarback Treads
 				i(159203),	-- Briarback Gloves
-				i(159175),	-- Mistfall Belt
-				i(159176),	-- Mistfall Bracers
-				i(159177),	-- Mistfall Gloves
-				i(159178),	-- Mistfall Boots
-				i(159180),	-- Mistfall Legguards
-				i(159181),	-- Mistfall Spaulders
-				i(159182),	-- Mistfall Chainmail
 			}),
 			expansion(EXPANSION.BFA, patch(1,0), {
 				i(166786),	-- Disenchant Test Item
@@ -3013,6 +3005,13 @@ root(ROOTS.NeverImplemented, n(ARMOR, {
 			expansion(EXPANSION.BFA, patch(0,1), {
 				i(156754),	-- Throatcrusher Grips
 				i(154861),	-- Barrowknoll Boots
+				i(159175),	-- Mistfall Belt
+				i(159176),	-- Mistfall Bracers
+				i(159177),	-- Mistfall Gloves
+				i(159178),	-- Mistfall Boots
+				i(159180),	-- Mistfall Legguards
+				i(159181),	-- Mistfall Spaulders
+				i(159182),	-- Mistfall Chainmail
 				i(159208),	-- Eventide Cinch
 				i(159210),	-- Eventide Gloves
 				i(159213),	-- Eventide Leggings
@@ -3161,6 +3160,7 @@ root(ROOTS.NeverImplemented, n(ARMOR, {
 			}),
 			expansion(EXPANSION.SL, patch(2,0), {
 				i(188117),	-- Cypher Attunement Cloak
+				i(188180),	-- Cloak of the First Rogue
 				i(188186),	-- Drape of Dominion
 				i(184123),	-- Sinful Gladiator's Cape
 				i(184145),	-- Sinful Aspirant's Greatcloak
@@ -3230,7 +3230,6 @@ root(ROOTS.NeverImplemented, n(ARMOR, {
 			}),
 			expansion(EXPANSION.SL, patch(2,0), {
 				i(188182),	-- Cavalier Hat of the First Rogue
-				i(188180),	-- Cloak of the First Rogue
 				i(188181),	-- Gloves of the First Rogue
 				i(188183),	-- Pants of the First Rogue
 				i(188184),	-- Shoulderpads of the First Rogue
@@ -3923,6 +3922,7 @@ root(ROOTS.NeverImplemented, n(ARMOR, {
 				i(192036),	-- 10.0 PH Dragonscale Expedition Band
 				i(192027),	-- 10.0 PH Dragonscale Expedition Signet
 				i(189093),	-- 10.0 QRP Template <Descriptor> Band
+				i(189092),	-- 10.0 QRP Template <Descriptor> Ring
 				i(189091),	-- 10.0 QRP Template <Descriptor> Signet
 				i(189094),	-- 10.0 QRP Template <Descriptor> Signet
 				i(189119),	-- 10.0 QRP Template <Descriptor> Signet
@@ -3953,7 +3953,6 @@ root(ROOTS.NeverImplemented, n(ARMOR, {
 				i(189090),	-- 10.0 QRP Template <Descriptor> Bindings
 				i(189118),	-- 10.0 QRP Template <Descriptor> Boots
 				i(189078),	-- 10.0 QRP Template <Descriptor> Breeches
-				i(189117),	-- 10.0 QRP Template <Descriptor> Cover
 				i(189068),	-- 10.0 QRP Template <Descriptor> Gloves
 				i(189074),	-- 10.0 QRP Template <Descriptor> Hood
 				i(189079),	-- 10.0 QRP Template <Descriptor> Spaulders
@@ -4055,6 +4054,7 @@ root(ROOTS.NeverImplemented, n(ARMOR, {
 				i(189021),	-- 10.0 End Game Template <Descriptor> Striders
 				i(189085),	-- 10.0 QRP Template <Descriptor> Belt
 				i(189089),	-- 10.0 QRP Template <Descriptor> Bracers
+				i(189117),	-- 10.0 QRP Template <Descriptor> Cover
 				i(189071),	-- 10.0 QRP Template <Descriptor> Grips
 				i(189066),	-- 10.0 QRP Template <Descriptor> Hauberk
 				i(189073),	-- 10.0 QRP Template <Descriptor> Helm
@@ -4109,7 +4109,6 @@ root(ROOTS.NeverImplemented, n(ARMOR, {
 				i(192039),	-- 10.0 PH Dragonscale Expedition Choker
 				i(189099),	-- 10.0 QRP Template <Descriptor> Pendant
 				i(189100),	-- 10.0 QRP Template <Descriptor> Pendant
-				i(189092),	-- 10.0 QRP Template <Descriptor> Ring
 				i(189624),	-- 10.0 Raid Template - Generic - Neck
 				i(189005),	-- 10.0 Zone Uncommon Template <Descriptor> Necklace
 			}),
@@ -5715,6 +5714,8 @@ root(ROOTS.NeverImplemented, n(ARMOR, {
 			filter(CLOTH, {
 				i(239023, {modID = 2}),	-- Amice of the Returned
 				i(239023, {modID = 23}),	-- Amice of the Returned
+				i(239072, {modID = 2}),	-- Loa Betrayer's Vestments
+				i(239072, {modID = 23}),	-- Loa Betrayer's Vestments
 				i(239038, {modID = 2}),	-- Mantle of Void-Touched Waters
 				i(239038, {modID = 23}),	-- Mantle of Void-Touched Waters
 				i(239056, {modID = 2}),	-- Ruffled Poet Blouse
@@ -5737,8 +5738,6 @@ root(ROOTS.NeverImplemented, n(ARMOR, {
 				i(239026, {modID = 23}),	-- Gorak Tul's Mantle
 				i(239055, {modID = 2}),	-- Irontide Captain's Hat
 				i(239055, {modID = 23}),	-- Irontide Captain's Hat
-				i(239072, {modID = 2}),	-- Loa Betrayer's Vestments
-				i(239072, {modID = 23}),	-- Loa Betrayer's Vestments
 				i(239070, {modID = 2}),	-- Mantle of Fastidious Machinations
 				i(239070, {modID = 23}),	-- Mantle of Fastidious Machinations
 				i(239025, {modID = 2}),	-- Raiment of the Blighted Tribe
@@ -5805,14 +5804,14 @@ root(ROOTS.NeverImplemented, n(ARMOR, {
 			}),
 			filter(CLOAKS, {
 				i(237521),	-- Hemet's Cloak
-				i(231629),	-- zzOld
+				i(231636),	-- zzOld
 			}),
 			n(HEAD, {
 				i(243344),	-- Chef's Hat
 				i(237520, {sourceID = 285331 }),	-- Hemet's Hood
 			}),
 			filter(TABARDS, {
-				i(231636),	-- zzOld
+				i(231629),	-- zzOld
 			}),
 			header(HEADERS.LFGDungeon, 2805, {	-- Manaforge Omega
 				d(DIFFICULTY.RAID.LFR, bubbleDown({ bonusID = 6894, modID = 0, }, {
@@ -6715,6 +6714,7 @@ root(ROOTS.NeverImplemented, n(ARMOR, {
 				i(249572),	-- [PH] 12.0 Delves - Level-Up - Accessory - Neck
 				i(260414),	-- Amulet of the Ascendant Void
 				i(264605),	-- Choker of Unyielding Winds
+				i(251886),	-- Unstable Mana-Locket
 			}),
 			filter(PLATE, {
 				i(260868),	-- [DNT] Plate Feet Gear
@@ -6737,7 +6737,6 @@ root(ROOTS.NeverImplemented, n(ARMOR, {
 				i(251794),	-- Gris-gris of Confidence
 				i(262753),	-- Shard of VoidStalker's Bracers
 				i(249142),	-- TEMPLATE 12.0 Raid - Ranged DPS - Trinket
-				i(251886),	-- Unstable Mana-Locket
 				i(262754),	-- Void Pearl of Haste
 			}),
 		}),

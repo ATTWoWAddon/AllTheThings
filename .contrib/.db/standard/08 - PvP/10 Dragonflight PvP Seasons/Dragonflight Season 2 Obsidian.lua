@@ -30,7 +30,7 @@ root(ROOTS.PVP, pvp(expansion(EXPANSION.DF, {
 					i(205233),	-- Obsidian Gladiator's Slitherdrake (MOUNT!)
 					i(205865),	-- Winding Slitherdrake: Embodiment of the Obsidian Gladiator (MM!)
 				}),
-				ach(17778),	-- Obsidian Gladiator's Drake
+				ach(17778),	-- Obsidian Gladiator's Slitherdrake
 				ach(17764, {	-- Obsidian Gladiator: Dragonflight Season 2
 					title(499),	-- Obsidian Gladiator <Name>
 				}),
@@ -204,7 +204,7 @@ root(ROOTS.PVP, pvp(expansion(EXPANSION.DF, {
 						bloody(3000, iensemble(211141)),	-- Ensemble: Scalewarden's Cloth Armor
 						bloody(3000, iensemble(211139)),	-- Ensemble: Scalewarden's Leather Armor
 						bloody(3000, iensemble(211136)),	-- Ensemble: Scalewarden's Mail Armor
-						bloody(3000, iensemble(211134)),	-- Ensemble: Scalewarden's Plate Armo
+						bloody(3000, iensemble(211134)),	-- Ensemble: Scalewarden's Plate Armor
 						-- #endif
 					},
 				}),

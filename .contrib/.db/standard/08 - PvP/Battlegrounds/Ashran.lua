@@ -892,8 +892,8 @@ battleground(1478, {	-- Ashran
 					un(REMOVED_FROM_GAME, i(126764)),	-- Warmongering Gladiator's Heavy Crossbow
 					-- 2 Hand Axes
 					un(REMOVED_FROM_GAME, i(115817)),	-- Primal Gladiator's Decapitator
-					un(REMOVED_FROM_GAME, i(125631)),	-- Wild Gladiator's  Decapi
-					un(REMOVED_FROM_GAME, i(126745)),	-- Warmongering Gladiator's  Decapi
+					un(REMOVED_FROM_GAME, i(125631)),	-- Wild Gladiator's Decapitator
+					un(REMOVED_FROM_GAME, i(126745)),	-- Warmongering Gladiator's Decapitator
 					-- 2 Hand Swords
 					un(REMOVED_FROM_GAME, i(115819)),	-- Primal Gladiator's Greatsword
 					un(REMOVED_FROM_GAME, i(125633)),	-- Wild Gladiator's Greatsword
@@ -932,7 +932,7 @@ battleground(1478, {	-- Ashran
 					un(REMOVED_FROM_GAME, i(125644)),	-- Wild Gladiator's Endgame
 					un(REMOVED_FROM_GAME, i(125648)),	-- Wild Gladiator's Reprieve
 					un(REMOVED_FROM_GAME, i(126758)),	-- Warmongering Gladiator's Endgame
-					un(REMOVED_FROM_GAME, i(126762)),	-- Warmonger Gladiator's Reprieve
+					un(REMOVED_FROM_GAME, i(126762)),	-- Warmongering Gladiator's Reprieve
 					-- 1 Hand Sword
 					un(REMOVED_FROM_GAME, i(115822)),	-- Primal Gladiator's Quickblade
 					un(REMOVED_FROM_GAME, i(115950)),	-- Primal Gladiator's Mageblade
@@ -1065,7 +1065,7 @@ battleground(1478, {	-- Ashran
 						cl(PRIEST, {
 							un(REMOVED_FROM_GAME, i(115826)),	-- Primal Gladiator's Mooncloth Cord
 							un(REMOVED_FROM_GAME, i(115911)),	-- Primal Gladiator's Mooncloth Gloves
-							un(REMOVED_FROM_GAME, i(115912)),	-- Primal Gladiator's Mooncloth Hood
+							un(REMOVED_FROM_GAME, i(115912)),	-- Primal Gladiator's Mooncloth Helm
 							un(REMOVED_FROM_GAME, i(115913)),	-- Primal Gladiator's Mooncloth Leggings
 							un(REMOVED_FROM_GAME, i(115915)),	-- Primal Gladiator's Mooncloth Mantle
 							un(REMOVED_FROM_GAME, i(115914)),	-- Primal Gladiator's Mooncloth Robe
@@ -1213,7 +1213,7 @@ battleground(1478, {	-- Ashran
 						cl(PRIEST, {
 							un(REMOVED_FROM_GAME, i(125640)),	-- Wild Gladiator's Mooncloth Cord
 							un(REMOVED_FROM_GAME, i(125725)),	-- Wild Gladiator's Mooncloth Gloves
-							un(REMOVED_FROM_GAME, i(125726)),	-- Wild Gladiator's Mooncloth Hood
+							un(REMOVED_FROM_GAME, i(125726)),	-- Wild Gladiator's Mooncloth Helm
 							un(REMOVED_FROM_GAME, i(125727)),	-- Wild Gladiator's Mooncloth Leggings
 							un(REMOVED_FROM_GAME, i(125729)),	-- Wild Gladiator's Mooncloth Mantle
 							un(REMOVED_FROM_GAME, i(125728)),	-- Wild Gladiator's Mooncloth Robe
@@ -1362,7 +1362,7 @@ battleground(1478, {	-- Ashran
 						cl(PRIEST, {
 							un(REMOVED_FROM_GAME, i(126754)),	-- Warmongering Gladiator's Mooncloth Cord
 							un(REMOVED_FROM_GAME, i(126839)),	-- Warmongering Gladiator's Mooncloth Gloves
-							un(REMOVED_FROM_GAME, i(126840)),	-- Warmongering Gladiator's Mooncloth Hood
+							un(REMOVED_FROM_GAME, i(126840)),	-- Warmongering Gladiator's Mooncloth Helm
 							un(REMOVED_FROM_GAME, i(126841)),	-- Warmongering Gladiator's Mooncloth Leggings
 							un(REMOVED_FROM_GAME, i(126843)),	-- Warmongering Gladiator's Mooncloth Mantle
 							un(REMOVED_FROM_GAME, i(126842)),	-- Warmongering Gladiator's Mooncloth Robe
@@ -1461,8 +1461,8 @@ battleground(1478, {	-- Ashran
 					un(REMOVED_FROM_GAME, i(126764)),	-- Warmongering Gladiator's Heavy Crossbow
 					-- 2 Hand Axes
 					un(REMOVED_FROM_GAME, i(115817)),	-- Primal Gladiator's Decapitator
-					un(REMOVED_FROM_GAME, i(125631)),	-- Wild Gladiator's  Decapi
-					un(REMOVED_FROM_GAME, i(126745)),	-- Warmongering Gladiator's  Decapi
+					un(REMOVED_FROM_GAME, i(125631)),	-- Wild Gladiator's Decapitator
+					un(REMOVED_FROM_GAME, i(126745)),	-- Warmongering Gladiator's Decapitator
 					-- 2 Hand Swords
 					un(REMOVED_FROM_GAME, i(115819)),	-- Primal Gladiator's Greatsword
 					un(REMOVED_FROM_GAME, i(125633)),	-- Wild Gladiator's Greatsword
@@ -1501,7 +1501,7 @@ battleground(1478, {	-- Ashran
 					un(REMOVED_FROM_GAME, i(125644)),	-- Wild Gladiator's Endgame
 					un(REMOVED_FROM_GAME, i(125648)),	-- Wild Gladiator's Reprieve
 					un(REMOVED_FROM_GAME, i(126758)),	-- Warmongering Gladiator's Endgame
-					un(REMOVED_FROM_GAME, i(126762)),	-- Warmonger Gladiator's Reprieve
+					un(REMOVED_FROM_GAME, i(126762)),	-- Warmongering Gladiator's Reprieve
 					-- 1 Hand Sword
 					un(REMOVED_FROM_GAME, i(115822)),	-- Primal Gladiator's Quickblade
 					un(REMOVED_FROM_GAME, i(115950)),	-- Primal Gladiator's Mageblade
@@ -1634,7 +1634,7 @@ battleground(1478, {	-- Ashran
 						cl(PRIEST, {
 							un(REMOVED_FROM_GAME, i(115826)),	-- Primal Gladiator's Mooncloth Cord
 							un(REMOVED_FROM_GAME, i(115911)),	-- Primal Gladiator's Mooncloth Gloves
-							un(REMOVED_FROM_GAME, i(115912)),	-- Primal Gladiator's Mooncloth Hood
+							un(REMOVED_FROM_GAME, i(115912)),	-- Primal Gladiator's Mooncloth Helm
 							un(REMOVED_FROM_GAME, i(115913)),	-- Primal Gladiator's Mooncloth Leggings
 							un(REMOVED_FROM_GAME, i(115915)),	-- Primal Gladiator's Mooncloth Mantle
 							un(REMOVED_FROM_GAME, i(115914)),	-- Primal Gladiator's Mooncloth Robe
@@ -1782,7 +1782,7 @@ battleground(1478, {	-- Ashran
 						cl(PRIEST, {
 							un(REMOVED_FROM_GAME, i(125640)),	-- Wild Gladiator's Mooncloth Cord
 							un(REMOVED_FROM_GAME, i(125725)),	-- Wild Gladiator's Mooncloth Gloves
-							un(REMOVED_FROM_GAME, i(125726)),	-- Wild Gladiator's Mooncloth Hood
+							un(REMOVED_FROM_GAME, i(125726)),	-- Wild Gladiator's Mooncloth Helm
 							un(REMOVED_FROM_GAME, i(125727)),	-- Wild Gladiator's Mooncloth Leggings
 							un(REMOVED_FROM_GAME, i(125729)),	-- Wild Gladiator's Mooncloth Mantle
 							un(REMOVED_FROM_GAME, i(125728)),	-- Wild Gladiator's Mooncloth Robe
@@ -1931,7 +1931,7 @@ battleground(1478, {	-- Ashran
 						cl(PRIEST, {
 							un(REMOVED_FROM_GAME, i(126754)),	-- Warmongering Gladiator's Mooncloth Cord
 							un(REMOVED_FROM_GAME, i(126839)),	-- Warmongering Gladiator's Mooncloth Gloves
-							un(REMOVED_FROM_GAME, i(126840)),	-- Warmongering Gladiator's Mooncloth Hood
+							un(REMOVED_FROM_GAME, i(126840)),	-- Warmongering Gladiator's Mooncloth Helm
 							un(REMOVED_FROM_GAME, i(126841)),	-- Warmongering Gladiator's Mooncloth Leggings
 							un(REMOVED_FROM_GAME, i(126843)),	-- Warmongering Gladiator's Mooncloth Mantle
 							un(REMOVED_FROM_GAME, i(126842)),	-- Warmongering Gladiator's Mooncloth Robe

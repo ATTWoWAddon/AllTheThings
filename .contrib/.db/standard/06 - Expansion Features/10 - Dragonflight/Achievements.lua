@@ -310,8 +310,8 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 							i(200374),	-- Vault Delver's Epaulets
 						}),
 						cl(SHAMAN, {
-							i(200399),	-- Faceguard of Insued Earth
-							i(200401),	-- Calderas of Insued Earth
+							i(200399),	-- Faceguard of Infused Earth
+							i(200401),	-- Calderas of Infused Earth
 						}),
 						cl(WARLOCK, {
 							i(200336),	-- Scalesworn Cultist's Scorn
@@ -363,8 +363,8 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 							i(200374),	-- Vault Delver's Epaulets
 						}),
 						cl(SHAMAN, {
-							i(200399),	-- Faceguard of Insued Earth
-							i(200401),	-- Calderas of Insued Earth
+							i(200399),	-- Faceguard of Infused Earth
+							i(200401),	-- Calderas of Infused Earth
 						}),
 						cl(WARLOCK, {
 							i(200336),	-- Scalesworn Cultist's Scorn

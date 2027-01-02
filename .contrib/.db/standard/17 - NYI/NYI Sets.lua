@@ -187,14 +187,9 @@ root(ROOTS.NeverImplemented, n(SETS, {
 					i(32117),	-- Chancellor's Dragonhide Tunic
 					i(32118),	-- Chancellor's Kodohide Gloves
 					i(32119),	-- Chancellor's Kodohide Helm
-					i(32120),	-- Chancellor's Leather Legguards
 					i(32121),	-- Chancellor's Kodohide Spaulders
 					i(32122),	-- Chancellor's Kodohide Legguards
 					i(32123),	-- Chancellor's Kodohide Tunic
-					i(32124),	-- Chancellor's Leather Gloves
-					i(32125),	-- Chancellor's Leather Helm
-					i(32126),	-- Chancellor's Leather Spaulders
-					i(32127),	-- Chancellor's Leather Tunic
 					i(32128),	-- Chancellor's Wyrmhide Gloves
 					i(32129),	-- Chancellor's Wyrmhide Helm
 					i(32130),	-- Chancellor's Wyrmhide Legguards
@@ -229,8 +224,8 @@ root(ROOTS.NeverImplemented, n(SETS, {
 					i(32168),	-- Chancellor's Scaled Chestpiece
 					i(32169),	-- Chancellor's Scaled Handguards
 					i(32170),	-- Chancellor's Scaled Helm
-					i(32171),	-- Chancellor's Scaled Shoulders
-					i(32172),	-- Chancellor's Scaled Spaulders
+					i(32171),	-- Chancellor's Scaled Legguards
+					i(32172),	-- Chancellor's Scaled Shoulders
 				}),
 				cl(PRIEST, {
 					i(32098),	-- Chancellor's Mooncloth Cowl
@@ -251,6 +246,11 @@ root(ROOTS.NeverImplemented, n(SETS, {
 					i(7951),	-- Hands of Thero-Shan
 					i(7953),	-- Mask of Thero-Shan
 					i(7949),	-- Leggings of Thero-Shan
+					i(32124),	-- Chancellor's Leather Gloves
+					i(32125),	-- Chancellor's Leather Helm
+					i(32120),	-- Chancellor's Leather Legguards
+					i(32126),	-- Chancellor's Leather Spaulders
+					i(32127),	-- Chancellor's Leather Tunic
 				}),
 				cl(SHAMAN, {
 					i(20782, {sourceID = 8215 }),	-- 63 green shaman back
@@ -1367,7 +1367,7 @@ root(ROOTS.NeverImplemented, n(SETS, {
 				i(48881),	-- Koltira's Gauntlets of Conquest
 				i(48882),	-- Koltira's Helmet of Conquest
 				i(48883),	-- Koltira's Legplates of Conquest
-				i(48884),	-- Koltira's Shoulderpads of Conquest
+				i(48884),	-- Koltira's Shoulderplates of Conquest
 				i(48890),	-- Koltira's Chestguard of Conquest
 				i(48891),	-- Koltira's Faceguard of Conquest
 				i(48892),	-- Koltira's Handguards of Conquest
@@ -1522,21 +1522,6 @@ root(ROOTS.NeverImplemented, n(SETS, {
 				i(48848),	-- Nobundo's Grips
 				i(48849),	-- Nobundo's Shoulderguards
 				i(48850),	-- Nobundo's War-Kilt
-				i(48829),	-- Thrall's Handguards of Conquest
-				i(48830),	-- Thrall's Headpiece of Conquest
-				i(48831),	-- Thrall's Legguards of Conquest
-				i(48832),	-- Thrall's Spaulders of Conquest
-				i(48833),	-- Thrall's Tunic of Conquest
-				i(48841),	-- Thrall's Gloves of Conquest
-				i(48842),	-- Thrall's Hauberk of Conquest
-				i(48843),	-- Thrall's Helm of Conquest
-				i(48844),	-- Thrall's Kilt of Conquest
-				i(48845),	-- Thrall's Shoulderpads of Conquest
-				i(48851),	-- Thrall's Chestguard of Conquest
-				i(48852),	-- Thrall's Faceguard of Conquest
-				i(48853),	-- Thrall's Grips of Conquest
-				i(48854),	-- Thrall's Shoulderguards of Conquest
-				i(48855),	-- Thrall's War-Kilt of Conquest
 				i(48829),	-- Thrall's Handguards of Conquest
 				i(48830),	-- Thrall's Headpiece of Conquest
 				i(48831),	-- Thrall's Legguards of Conquest
@@ -2065,7 +2050,7 @@ root(ROOTS.NeverImplemented, n(SETS, {
 			-- #if BEFORE 7.2.0
 			-- Obtainable in PvP Ensemble in 7.2.0
 			n(SEASON_RUTHLESS, {
-				cl(DRUID, {
+				cl(MONK, {
 					i(88171),	-- Gladiator's Ironskin Gloves
 					i(88172),	-- Gladiator's Ironskin Helm
 					i(88173),	-- Gladiator's Ironskin Legguards
@@ -3983,8 +3968,8 @@ root(ROOTS.NeverImplemented, n(SETS, {
 						i(163304),	-- Honorbound Vanguard's Waistcord
 						i(163392),	-- 7th Legionnaire's Vestments
 						i(163393),	-- 7th Legionnaire's Raiment
-						i(163443),	-- Honorbound Vanguard's Vestments
-						i(163450),	-- Honorbound Vanguard's Raiment
+						i(163443),	-- Honorbound Vanguard's Raiment
+						i(163450),	-- Honorbound Vanguard's Cincture
 						i(163396),	-- 7th Legionnaire's Skullcap
 						i(163390),	-- 7th Legionnaire's Spaulders
 						i(163402),	-- 7th Legionnaire's Chain Belt
@@ -4041,8 +4026,8 @@ root(ROOTS.NeverImplemented, n(SETS, {
 						i(163352),	-- 7th Legionnaire's Steel Cloak
 						i(163354),	-- 7th Legionnaire's War Cloak
 						i(163353),	-- 7th Legionnaire's Greatcloak
-						i(163356),	-- Honorbound Artificier's Drape (different version used with locked to specific classes)
-						i(163358),	-- Honorbound Artificier's Greatcloak (different version used with locked to specific classes)
+						i(163356),	-- Honorbound Artificer's Drape (different version used with locked to specific classes)
+						i(163358),	-- Honorbound Artificer's Greatcloak (different version used with locked to specific classes)
 						i(163359),	-- Warfront Gear Cape
 						i(163361),	-- Honorbound Outrider's Greatcloak (different version used with locked to specific classes)
 						i(163362),	-- Honorbound Outrider's Cloak  (different version used with locked to specific classes)
@@ -4950,7 +4935,7 @@ root(ROOTS.NeverImplemented, n(SETS, {
 				cl(MONK, {
 					i(180562),	-- Tunic of Enveloped Dissonance
 					i(180563),	-- Leggings of Enveloped Dissonance
-					i(180564),	-- Pauldrons of Enveloped
+					i(180564),	-- Pauldrons of Enveloped Dissonance
 				}),
 				cl(PALADIN, {
 					i(180540),	-- Light's Vanguard Breastplate
@@ -5124,18 +5109,18 @@ root(ROOTS.NeverImplemented, n(SETS, {
 						i(174031),	-- Honorbound Artificer's Toeslips
 						i(174032),	-- Honorbound Artificer's Pantaloons
 						i(174033),	-- Honorbound Artificer's Wristwraps
-					}),
-					filter(LEATHER, {
-						i(174027),	-- 7th Legionnaire's Gloves
-						i(174028),	-- 7th Legionnaire's Vambraces
-						i(174034),	-- Honorbound Outrider's Wristcover
-						i(174035),	-- Honorbound Outrider's Chestcover
 						i(177092),	-- 7th Legionnaire's Legwraps
 						i(177094),	-- 7th Legionnaire's Cuffs
 						i(177095),	-- Honorbound Artificer's Sandals
 						i(177096),	-- Honorbound Artificer's Legwraps
 						i(177098),	-- Honorbound Artificer's Cuffs
 						i(177104),	-- Honorbound Artificer's Mitts
+					}),
+					filter(LEATHER, {
+						i(174027),	-- 7th Legionnaire's Gloves
+						i(174028),	-- 7th Legionnaire's Vambraces
+						i(174034),	-- Honorbound Outrider's Wristcover
+						i(174035),	-- Honorbound Outrider's Chestcover
 						i(177097),	-- Honorbound Outrider's Pants
 						i(177101),	-- Honorbound Outrider's Bracers
 						i(177105),	-- Honorbound Outrider's Gloves
@@ -5404,7 +5389,7 @@ root(ROOTS.NeverImplemented, n(SETS, {
 						i(188863),	-- Gauntlets of the First Eidolon
 						i(188870),	-- Girdle of the First Eidolon
 						i(188865),	-- Greaves of the First Eidolon
-						i(188867),	-- Shoulderplates of the First
+						i(188867),	-- Shoulderplates of the First Eidolon
 						i(188869),	-- Vambraces of the First Eidolon
 						i(188868),	-- Visage of the First Eidolon
 					}),
@@ -5539,7 +5524,7 @@ root(ROOTS.NeverImplemented, n(SETS, {
 						i(188863),	-- Gauntlets of the First Eidolon
 						i(188870),	-- Girdle of the First Eidolon
 						i(188865),	-- Greaves of the First Eidolon
-						i(188867),	-- Shoulderplates of the First
+						i(188867),	-- Shoulderplates of the First Eidolon
 						i(188869),	-- Vambraces of the First Eidolon
 						i(188868),	-- Visage of the First Eidolon
 					}),
@@ -5674,7 +5659,7 @@ root(ROOTS.NeverImplemented, n(SETS, {
 						i(188863),	-- Gauntlets of the First Eidolon
 						i(188870),	-- Girdle of the First Eidolon
 						i(188865),	-- Greaves of the First Eidolon
-						i(188867),	-- Shoulderplates of the First
+						i(188867),	-- Shoulderplates of the First Eidolon
 						i(188869),	-- Vambraces of the First Eidolon
 						i(188868),	-- Visage of the First Eidolon
 					}),
@@ -5809,7 +5794,7 @@ root(ROOTS.NeverImplemented, n(SETS, {
 						i(188863),	-- Gauntlets of the First Eidolon
 						i(188870),	-- Girdle of the First Eidolon
 						i(188865),	-- Greaves of the First Eidolon
-						i(188867),	-- Shoulderplates of the First
+						i(188867),	-- Shoulderplates of the First Eidolon
 						i(188869),	-- Vambraces of the First Eidolon
 						i(188868),	-- Visage of the First Eidolon
 					}),
@@ -5983,7 +5968,7 @@ root(ROOTS.NeverImplemented, n(SETS, {
 						i(188863),	-- Gauntlets of the First Eidolon
 						i(188870),	-- Girdle of the First Eidolon
 						i(188865),	-- Greaves of the First Eidolon
-						i(188867),	-- Shoulderplates of the First
+						i(188867),	-- Shoulderplates of the First Eidolon
 						i(188869),	-- Vambraces of the First Eidolon
 						i(188868),	-- Visage of the First Eidolon
 					}),
@@ -9041,14 +9026,14 @@ root(ROOTS.NeverImplemented, n(SETS, {
 						i(209130),	-- Verdant Gladiator's Leather Gloves
 						i(209131),	-- Verdant Gladiator's Leather Grips
 						i(209132),	-- Verdant Gladiator's Leather Helm
-						i(209127),	-- Verdant Gladiator's Leather Jerkin
+						i(209127),	-- Verdant Gladiator's Leather Vestments
 						i(209135),	-- Verdant Gladiator's Leather Legwraps
 						i(209133),	-- Verdant Gladiator's Leather Mask
 						i(209137),	-- Verdant Gladiator's Leather Shoulderpads
 						i(209136),	-- Verdant Gladiator's Leather Spaulders
 						i(209139),	-- Verdant Gladiator's Leather Strap
 						i(209129),	-- Verdant Gladiator's Leather Treads
-						i(209126),	-- Verdant Gladiator's Leather Vest
+						i(209126),	-- Verdant Gladiator's Leather Robe
 						i(209141),	-- Verdant Gladiator's Leather Wristguards
 						i(209140),	-- Verdant Gladiator's Leather Wristwraps
 						i(209144),	-- Verdant Gladiator's Shawl
@@ -9316,14 +9301,14 @@ root(ROOTS.NeverImplemented, n(SETS, {
 						i(209130),	-- Verdant Gladiator's Leather Gloves
 						i(209131),	-- Verdant Gladiator's Leather Grips
 						i(209132),	-- Verdant Gladiator's Leather Helm
-						i(209127),	-- Verdant Gladiator's Leather Jerkin
+						i(209127),	-- Verdant Gladiator's Leather Vestments
 						i(209135),	-- Verdant Gladiator's Leather Legwraps
 						i(209133),	-- Verdant Gladiator's Leather Mask
 						i(209137),	-- Verdant Gladiator's Leather Shoulderpads
 						i(209136),	-- Verdant Gladiator's Leather Spaulders
 						i(209139),	-- Verdant Gladiator's Leather Strap
 						i(209129),	-- Verdant Gladiator's Leather Treads
-						i(209126),	-- Verdant Gladiator's Leather Vest
+						i(209126),	-- Verdant Gladiator's Leather Robe
 						i(209141),	-- Verdant Gladiator's Leather Wristguards
 						i(209140),	-- Verdant Gladiator's Leather Wristwraps
 						i(209144),	-- Verdant Gladiator's Shawl
@@ -12175,7 +12160,7 @@ root(ROOTS.NeverImplemented, n(SETS, {
 						i(218555),	-- Forged Gladiator's Leather Vest
 						i(218570),	-- Forged Gladiator's Leather Wristguards
 						i(218569),	-- Forged Gladiator's Leather Wristwraps
-						i(218573),	-- Forged Gladiator's Leather Shawl
+						i(218573),	-- Forged Gladiator's Shawl
 					}),
 					cl(PALADIN, {
 						i(211988),	-- Entombed Seraph's Greatcloak
@@ -12558,7 +12543,7 @@ root(ROOTS.NeverImplemented, n(SETS, {
 						i(218555),	-- Forged Gladiator's Leather Vest
 						i(218570),	-- Forged Gladiator's Leather Wristguards
 						i(218569),	-- Forged Gladiator's Leather Wristwraps
-						i(218573),	-- Forged Gladiator's Leather Shawl
+						i(218573),	-- Forged Gladiator's Shawl
 					}),
 					cl(PALADIN, {
 						i(211988),	-- Entombed Seraph's Greatcloak
@@ -12947,14 +12932,14 @@ root(ROOTS.NeverImplemented, n(SETS, {
 					cl(HUNTER, {
 						i(218623),	-- Forged Gladiator's Chain Shoulderguard
 						i(218613),	-- Forged Gladiator's Chain Tunic
-						i(218629),	-- Forged Gladiator's Chain Drape
+						i(218629),	-- Forged Gladiator's Drape
 						i(218625),	-- Forged Gladiator's Chain Girdle
 						i(218615),	-- Forged Gladiator's Chain Boots
 						i(218617),	-- Forged Gladiator's Chain Handguards
 						i(218627),	-- Forged Gladiator's Chain Bracers
 						i(218619),	-- Forged Gladiator's Chain Faceguard
 						i(218621),	-- Forged Gladiator's Chain Breeches
-						i(218630),	-- Forged Gladiator's Chain Shawl
+						i(218630),	-- Forged Gladiator's Shawl
 					}),
 					cl(MAGE, {
 						i(218477),	-- Forged Gladiator's Drape
@@ -12978,7 +12963,7 @@ root(ROOTS.NeverImplemented, n(SETS, {
 						i(218568),	-- Forged Gladiator's Leather Strap
 						i(218558),	-- Forged Gladiator's Leather Treads
 						i(218570),	-- Forged Gladiator's Leather Wristguards
-						i(218573),	-- Forged Gladiator's Leather Shawl
+						i(218573),	-- Forged Gladiator's Shawl
 					}),
 					cl(PALADIN, {
 						i(218670),	-- Forged Gladiator's Chestplate
@@ -13202,9 +13187,9 @@ root(ROOTS.NeverImplemented, n(SETS, {
 						i(229302),	-- Leaves of Reclaiming Blight
 						i(229303),	-- Knots of Reclaiming Blight
 						i(229304),	-- Wickerbelt of Reclaiming Blight
-						i(229306),	-- Moccasins of Reclaiming Blight
+						i(229306),	-- Breeches of Reclaiming Blight
 						i(229308),	-- Grips of Reclaiming Blight
-						i(229309),	-- Breeches of Reclaiming Blight
+						i(229309),	-- Moccasins of Reclaiming Blight
 						i(229310),	-- Robes of Reclaiming Blight
 					}),
 					cl(EVOKER, {
@@ -13318,9 +13303,9 @@ root(ROOTS.NeverImplemented, n(SETS, {
 						i(229302),	-- Leaves of Reclaiming Blight
 						i(229303),	-- Knots of Reclaiming Blight
 						i(229304),	-- Wickerbelt of Reclaiming Blight
-						i(229306),	-- Moccasins of Reclaiming Blight
+						i(229306),	-- Breeches of Reclaiming Blight
 						i(229308),	-- Grips of Reclaiming Blight
-						i(229309),	-- Breeches of Reclaiming Blight
+						i(229309),	-- Moccasins of Reclaiming Blight
 						i(229310),	-- Robes of Reclaiming Blight
 					}),
 					cl(EVOKER, {
@@ -13434,9 +13419,9 @@ root(ROOTS.NeverImplemented, n(SETS, {
 						i(229302),	-- Leaves of Reclaiming Blight
 						i(229303),	-- Knots of Reclaiming Blight
 						i(229304),	-- Wickerbelt of Reclaiming Blight
-						i(229306),	-- Moccasins of Reclaiming Blight
+						i(229306),	-- Breeches of Reclaiming Blight
 						i(229308),	-- Grips of Reclaiming Blight
-						i(229309),	-- Breeches of Reclaiming Blight
+						i(229309),	-- Moccasins of Reclaiming Blight
 						i(229310),	-- Robes of Reclaiming Blight
 					}),
 					cl(EVOKER, {
@@ -13550,9 +13535,9 @@ root(ROOTS.NeverImplemented, n(SETS, {
 						i(229302),	-- Leaves of Reclaiming Blight
 						i(229303),	-- Knots of Reclaiming Blight
 						i(229304),	-- Wickerbelt of Reclaiming Blight
-						i(229306),	-- Moccasins of Reclaiming Blight
+						i(229306),	-- Breeches of Reclaiming Blight
 						i(229308),	-- Grips of Reclaiming Blight
-						i(229309),	-- Breeches of Reclaiming Blight
+						i(229309),	-- Moccasins of Reclaiming Blight
 						i(229310),	-- Robes of Reclaiming Blight
 					}),
 					cl(EVOKER, {
@@ -13708,9 +13693,9 @@ root(ROOTS.NeverImplemented, n(SETS, {
 						i(229302),	-- Leaves of Reclaiming Blight
 						i(229303),	-- Knots of Reclaiming Blight
 						i(229304),	-- Wickerbelt of Reclaiming Blight
-						i(229306),	-- Moccasins of Reclaiming Blight
+						i(229306),	-- Breeches of Reclaiming Blight
 						i(229308),	-- Grips of Reclaiming Blight
-						i(229309),	-- Breeches of Reclaiming Blight
+						i(229309),	-- Moccasins of Reclaiming Blight
 						i(229310),	-- Robes of Reclaiming Blight
 
 						-- Entire PvP set is also copied with this bonusID and same appearance
@@ -14097,9 +14082,9 @@ root(ROOTS.NeverImplemented, n(SETS, {
 						i(229302),	-- Leaves of Reclaiming Blight
 						i(229303),	-- Knots of Reclaiming Blight
 						i(229304),	-- Wickerbelt of Reclaiming Blight
-						i(229306),	-- Moccasins of Reclaiming Blight
+						i(229306),	-- Breeches of Reclaiming Blight
 						i(229308),	-- Grips of Reclaiming Blight
-						i(229309),	-- Breeches of Reclaiming Blight
+						i(229309),	-- Moccasins of Reclaiming Blight
 						i(229310),	-- Robes of Reclaiming Blight
 
 						-- Entire PvP set is also copied with this bonusID and same appearance
@@ -14453,10 +14438,10 @@ root(ROOTS.NeverImplemented, n(SETS, {
 						i(229303),	-- Knots of Reclaiming Blight
 						i(229304),	-- Wickerbelt of Reclaiming Blight
 						i(229305),	-- Jaws of Reclaiming Blight
-						i(229306),	-- Moccasins of Reclaiming Blight
+						i(229306),	-- Breeches of Reclaiming Blight
 						i(229307),	-- Branches of Reclaiming Blight
 						i(229308),	-- Grips of Reclaiming Blight
-						i(229309),	-- Breeches of Reclaiming Blight
+						i(229309),	-- Moccasins of Reclaiming Blight
 						i(229310),	-- Robes of Reclaiming Blight
 					}),
 					cl(EVOKER, {

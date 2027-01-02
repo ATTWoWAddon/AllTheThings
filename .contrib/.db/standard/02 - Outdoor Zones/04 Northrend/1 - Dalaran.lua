@@ -734,7 +734,7 @@ local EMBLEM_OF_VALOR_QUARTERMASTER_GROUPS = {
 	i(40801),	-- Hateful Gladiator's Plate Gauntlets
 	i(40819),	-- Hateful Gladiator's Plate Helm
 	i(40840),	-- Hateful Gladiator's Plate Legguards
-	i(40859),	-- Hateful Gladiator's Plate Spaulders
+	i(40859),	-- Hateful Gladiator's Plate Shoulders
 	i(40988),	-- Hateful Gladiator's Ringmail Armor
 	i(40999),	-- Hateful Gladiator's Ringmail Gauntlets
 	i(41011),	-- Hateful Gladiator's Ringmail Helm

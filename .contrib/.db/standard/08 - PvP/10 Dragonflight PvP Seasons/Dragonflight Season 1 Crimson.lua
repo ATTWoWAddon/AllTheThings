@@ -40,13 +40,13 @@ root(ROOTS.PVP, pvp(expansion(EXPANSION.DF, {
 				races = HORDE_ONLY,
 			}),
 			-- Solo
-			ach(17339, {	-- Crimson Legend: Dragonflight Season 1
+			ach(17339, {	-- Legend: Dragonflight Season 1
 				i(206343, {		-- Crimson Legend's Pennant (TOY!)
 					timeline = { ADDED_10_1_0, REMOVED_10_1_0 },
 				}),
 			}),
-			ach(16734, {	-- Crimson Soloist: Dragonflight Season 1
-				title(482),	-- Crimson Soloist <Name>
+			ach(16734, {	-- Crimson Legend: Dragonflight Season 1
+				title(482),	-- Crimson Legend <Name>
 			}),
 			-- Fashion
 			ach(16764, { timeline = { ADDED_10_0_2_LAUNCH, REMOVED_10_1_0, ADDED_11_0_5 } }),	-- Crimson Carpet Fashion
@@ -232,8 +232,8 @@ root(ROOTS.PVP, pvp(expansion(EXPANSION.DF, {
 							honor(700, i(201115)),	-- Crimson Aspirant's Silk Mantle
 							honor(700, i(201148)),	-- Crimson Aspirant's Silk Shawl
 							honor(700, i(201099)),	-- Crimson Aspirant's Silk Treads
-							honor(875, i(201094)),	-- Crimson Aspirant's Silk Tunic
-							honor(875, i(201126)),	-- Crimson Aspirant's Silk Vest
+							honor(875, i(201094)),	-- Crimson Aspirant's Silk Robe
+							honor(875, i(201126)),	-- Crimson Aspirant's Silk Vestments
 							honor(525, i(201121)),	-- Crimson Aspirant's Silk Wristwraps
 						}),
 						filter(FINGER_F, {
@@ -616,8 +616,8 @@ root(ROOTS.PVP, pvp(expansion(EXPANSION.DF, {
 								conquest(700, i(201660)),	-- Crimson Gladiator's Chain Monnion
 								conquest(700, i(201652)),	-- Crimson Gladiator's Chain Sabatons
 								conquest(700, i(201661)),	-- Crimson Gladiator's Chain Shoulderguard
-								conquest(875, i(201651)),	-- Crimson Gladiator's Chain Tunic
-								conquest(875, i(201650)),	-- Crimson Gladiator's Chain Vest
+								conquest(875, i(201651)),	-- Crimson Gladiator's Chain Robe
+								conquest(875, i(201650)),	-- Crimson Gladiator's Chain Vestments
 								conquest(525, i(201664)),	-- Crimson Gladiator's Chain Wristguards
 								conquest(525, i(201908)),	-- Crimson Gladiator's Cloak
 								conquest(525, i(201909)),	-- Crimson Gladiator's Drape
@@ -931,8 +931,8 @@ root(ROOTS.PVP, pvp(expansion(EXPANSION.DF, {
 					i(201660),	-- Crimson Gladiator's Chain Monnion
 					i(201652),	-- Crimson Gladiator's Chain Sabatons
 					i(201661),	-- Crimson Gladiator's Chain Shoulderguard
-					i(201651),	-- Crimson Gladiator's Chain Tunic
-					i(201650),	-- Crimson Gladiator's Chain Vest
+					i(201651),	-- Crimson Gladiator's Chain Robe
+					i(201650),	-- Crimson Gladiator's Chain Vestments
 					i(201664),	-- Crimson Gladiator's Chain Wristguards
 					i(201908),	-- Crimson Gladiator's Cloak
 					i(201909),	-- Crimson Gladiator's Drape

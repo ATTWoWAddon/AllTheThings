@@ -8053,7 +8053,7 @@ root(ROOTS.NeverImplemented, n(QUESTS, {
 		expansion(EXPANSION.DF, patch(0,2), {
 			q(72365),	-- [test] Learn to spend talent points
 			q(72643, {_drop = {"g"}}),	-- Dragon Isles Supplies
-			q(72357),	-- Review Box Used [DNT] (spellID 374484)
+			q(72357),	-- Review Box Used [DNT] (spellID 394484)
 			q(72434),	-- Ruby Lifeshrine Loop
 			q(72350),	--
 			q(72359),	--

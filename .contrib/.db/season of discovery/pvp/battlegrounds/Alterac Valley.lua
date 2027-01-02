@@ -679,8 +679,8 @@ battleground(ALTERAC_VALLEY, {
 				coord = { 79.4, 18.2, STORMWIND_CITY },
 				races = ALLIANCE_ONLY,
 				groups = {
-					objective(1, {	-- 0/3 Alterac Valey Mark of Honor
-						cost = {{ "i", 20560, 3 }},	-- 3x Alterac Valey Mark of Honor
+					objective(1, {	-- 0/3 Alterac Valley Mark of Honor
+						cost = {{ "i", 20560, 3 }},	-- 3x Alterac Valley Mark of Honor
 					}),
 				},
 			}),
@@ -692,8 +692,8 @@ battleground(ALTERAC_VALLEY, {
 				races = ALLIANCE_ONLY,
 				repeatable = true,
 				groups = {
-					objective(1, {	-- 0/3 Alterac Valey Mark of Honor
-						cost = {{ "i", 20560, 3 }},	-- 3x Alterac Valey Mark of Honor
+					objective(1, {	-- 0/3 Alterac Valley Mark of Honor
+						cost = {{ "i", 20560, 3 }},	-- 3x Alterac Valley Mark of Honor
 					}),
 				},
 			}),

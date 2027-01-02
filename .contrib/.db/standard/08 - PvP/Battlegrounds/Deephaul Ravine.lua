@@ -11,7 +11,7 @@ battleground(2345, {	-- Deephaul Ravine
 				-- Meta Achievement
 				sym = {{"meta_achievement",
 					40216,	-- Deephaul Ravine Expedience
-					40215,	-- Deepwind Ravine Shutout
+					40215,	-- Deephaul Ravine Shutout
 					40211,	-- Deephaul Ravine Veteran
 					40613,	-- Resilient Runner
 					40612,	-- Sprinting in the Ravine
@@ -22,7 +22,7 @@ battleground(2345, {	-- Deephaul Ravine
 				},
 			}),
 			ach(40216),	-- Deephaul Ravine Expedience
-			ach(40215),	-- Deepwind Ravine Shutout
+			ach(40215),	-- Deephaul Ravine Shutout
 			ach(40211),	-- Deephaul Ravine Veteran
 			ach(40210, {	-- Deephaul Ravine Victory
 				i(253170, {	-- Earthen Contender's Target (DECOR!)

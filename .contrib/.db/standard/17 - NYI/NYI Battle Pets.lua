@@ -7,7 +7,7 @@ root(ROOTS.NeverImplemented, filter(BATTLE_PETS, {
 		n(P1xx, {
 			-- Without SpeciesID Attached
 			i(21168, {	-- Baby Shark (PET!)
-				displayID = 21168,
+				displayID = 15595,
 			}),
 			i(11903, {	-- Cat Carrier (Corrupted Kitten) (PET!)
 				displayID = 9209,
@@ -323,7 +323,7 @@ root(ROOTS.NeverImplemented, filter(BATTLE_PETS, {
 				displayID = 16731,
 			}),
 			pet(831, {	-- Miss Mystical (PET!)
-				displayID = 65833,
+				displayID = 39163,
 			}),
 			pet(825, {	-- Mr. Growls (PET!)
 				displayID = 36549,
@@ -902,7 +902,7 @@ root(ROOTS.NeverImplemented, filter(BATTLE_PETS, {
 			i(163557, {	-- Gigan Tarantula (PET!)
 				-- displayID = ,
 			}),
-			i(154703, {	-- Hot Air Baloon (PET!)
+			i(154703, {	-- Hot Air Balloon (PET!)
 				-- displayID = ,
 			}),
 			i(163556, {	-- Mechanized Gulper (PET!)

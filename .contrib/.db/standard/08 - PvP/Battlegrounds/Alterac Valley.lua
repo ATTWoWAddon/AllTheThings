@@ -1296,7 +1296,7 @@ battleground(ALTERAC_VALLEY, {
 				races = ALLIANCE_ONLY,
 				groups = {
 					i(169297, {	-- Stormpike Insignia (TOY!)
-						sourceQuest = 56256,	-- The Battle for Alterac (A)
+						sourceQuest = 56256,	-- The Battle of Alterac (A)
 					}),
 				},
 			}),

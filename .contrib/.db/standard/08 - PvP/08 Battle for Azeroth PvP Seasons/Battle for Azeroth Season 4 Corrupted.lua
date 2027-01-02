@@ -395,7 +395,7 @@ root(ROOTS.PVP, pvp(expansion(EXPANSION.BFA, {
 							i(172849),	-- Corrupted Aspirant's Badge
 							i(172847),	-- Corrupted Aspirant's Emblem
 							i(172848),	-- Corrupted Aspirant's Insignia
-							i(172846),	-- Corrupted Aspirant's Medallion
+							i(172846),	-- Corrupted Aspirant's Bauble
 						}),
 					},
 				}),

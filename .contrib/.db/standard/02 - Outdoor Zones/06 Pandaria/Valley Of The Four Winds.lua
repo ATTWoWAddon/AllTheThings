@@ -2413,8 +2413,8 @@ maproot(PANDARIA, VALLEY_OF_THE_FOUR_WINDS, {
 						moh(1, i(103160)),	-- Grievous Gladiator's Cuffs of Accuracy
 						moh(1, i(103162)),	-- Grievous Gladiator's Cuffs of Meditation
 						moh(1, i(103161)),	-- Grievous Gladiator's Cuffs of Prowess
-						moh(1, i(100316)),	-- Grievous Gladiator's Wristguards of Accuracy
-						moh(1, i(103218)),	-- Grievous Gladiator's Wristguards of Alacrity
+						moh(1, i(103218)),	-- Grievous Gladiator's Wristguards of Accuracy
+						moh(1, i(103217)),	-- Grievous Gladiator's Wristguards of Alacrity
 					}),
 					n(WAIST, {
 						moh(1, i(103198)),	-- Grievous Gladiator's Belt of Cruelty
@@ -3264,11 +3264,11 @@ maproot(PANDARIA, VALLEY_OF_THE_FOUR_WINDS, {
 						moh(12, iensemble(138651, {	-- Ensemble: Prideful Gladiator's Leather Armor
 							timeline = { ADDED_7_1_5 },
 						})),
-						moh(2, i(102727)),	-- Prideful Gladiator's Leather Gloves
-						moh(3, i(102731)),	-- Prideful Gladiator's Leather Helm
+						moh(2, i(102663)),	-- Prideful Gladiator's Leather Gloves
+						moh(3, i(102710)),	-- Prideful Gladiator's Leather Helm
 						moh(3, i(102730)),	-- Prideful Gladiator's Leather Legguards
-						moh(2, i(102710)),	-- Prideful Gladiator's Leather Spaulders
-						moh(3, i(102663)),	-- Prideful Gladiator's Leather Tunic
+						moh(2, i(102731)),	-- Prideful Gladiator's Leather Spaulders
+						moh(3, i(102727)),	-- Prideful Gladiator's Leather Tunic
 					}),
 					cl(SHAMAN, {
 						moh(12, iensemble(138643, {	-- Ensemble: Prideful Gladiator's Ringmail Armor
