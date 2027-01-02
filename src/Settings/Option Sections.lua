@@ -244,6 +244,11 @@ local Builders = {
 			OnRefresh = function(self) SetUsable(self, IsUsable(option)); end,
 			OnValueChanged = option.OnChanged,
 		});
+		-- Compact captions match the slider's value without restyling other sliders.
+		if option.smallLabel and slider.Text then
+			slider.Text:SetFontObject(GameFontNormalSmall);
+			slider.Text:SetTextColor(slider.Label:GetTextColor());
+		end
 		slider.SettingsOption.advanced = option.advanced;
 		-- For the Changed Settings list
 		slider.SettingsOption.GetChange = function()

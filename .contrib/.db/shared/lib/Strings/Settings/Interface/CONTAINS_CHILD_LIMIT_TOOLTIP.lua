@@ -1,8 +1,8 @@
 createLocalizationString({
-	readable = "Limit the number of direct children shown under each entry in Contains. The total limit still applies to all rows, including top-level entries.",
+	readable = "Limit how many subentries appear directly under each parent in Contains. Set to 0 for unlimited.\n\nThe overall limit still applies to all rows.",
 	constant = "CONTAINS_CHILD_LIMIT_TOOLTIP",
 	export = true,
 	text = {
-		en = "Limit the number of direct children shown under each entry in Contains. The total limit still applies to all rows, including top-level entries.",
+		en = "Limit how many subentries appear directly under each parent in Contains. Set to 0 for unlimited.\n\nThe overall limit still applies to all rows.",
 	},
 })

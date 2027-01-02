@@ -1,8 +1,8 @@
 createLocalizationString({
-	readable = "Max subentries per parent (0 = unlimited)",
+	readable = "Max Subentries per Parent",
 	constant = "CONTAINS_CHILD_LIMIT_LABEL",
 	export = true,
 	text = {
-		en = "Max subentries per parent (0 = unlimited)",
+		en = "Max Subentries per Parent",
 	},
 })
