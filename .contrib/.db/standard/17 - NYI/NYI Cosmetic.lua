@@ -997,7 +997,6 @@ root(ROOTS.NeverImplemented, filter(COSMETIC, {
 				i(251872),	-- Offhand Bunch of Red Chiletwolf
 				i(251873),	-- Offhand Bunch of Yellow Chile
 				i(248725),	-- Smoked Rib Surprise
-				i(248727),	-- Smoked Rib Leftovers
 				i(248924),	-- Stale Mulgore Spice Bread
 				i(248729),	-- Steaming Pot of Stew
 				i(248732),	-- Stolen Pot of Stew

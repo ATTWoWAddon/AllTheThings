@@ -2613,6 +2613,8 @@ i(243597, 1235820);	-- Faith-Cursed Courser
 i(235554, 1217340);	-- Lost Mare of the Maddening Faire
 i(287513, 1323203);	-- Markeet of the Infinite
 i(235659, 1218014);	-- Night Court Courier
+i(288214, 1325226);	-- Reanimated Skeletal Raptor
+i(286634, 1320802);	-- Rumbling Jungle Stegodon
 i(275255, 1296315);	-- Shadowbound Storybook
 i(282278, 1313363);	-- Shadowpaw Wood Watcher
 i(282271, 1313280);	-- Stone-Carved Crusher
@@ -2625,8 +2627,6 @@ i(274262, 1293485);	-- [PH] Dino Size Test
 i(286632, 1320798);	-- Attuned Ancient Stegodon
 i(286633, 1320801);	-- Crackling Ancient Stegodon
 i(285296, 1318030);	-- Qi Yang, the Gallant Guide
-i(288214, 1325226);	-- Reanimated Skeletal Raptor
-i(286634, 1320802);	-- Rumbling Jungle Stegodon
 
 ------------------
 -- PATCH 12.2.0 --

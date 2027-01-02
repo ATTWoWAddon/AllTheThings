@@ -3058,7 +3058,7 @@ root(ROOTS.TradingPost, bubbleDown({ u = TRADING_POST }, {
 				traderstender(50, i(273133)),	-- Stylish Crimson Top Hat
 			}),
 		}),
-		Month(DECEMBER, { ADDED_12_1_7, "removed 12.1.7.99999" }, {	-- TODO: Timeline out correctly
+		Month(DECEMBER, { ADDED_12_1_7, "removed 12.1.7.71586" }, {
 			n(FILLED_TRAVELERS_LOG, {
 				iensemble(249745),	-- Ensemble: The Seafarer's Winter Collection
 			}),
@@ -3108,12 +3108,43 @@ root(ROOTS.TradingPost, bubbleDown({ u = TRADING_POST }, {
 		}),
 	}),
 	n(YEAR2027, {
-		Month(JANUARY, { ADDED_12_1_7, "removed 12.1.7.99999" }, {	-- TODO: Timeline out correctly
+		Month(JANUARY, { "added 12.1.7.71586", "removed 12.1.7.99999" }, {	-- TODO: Timeline out correctly
+			n(FILLED_TRAVELERS_LOG, {
+				i(286635),	-- Thundering Primal Stegodon (MOUNT!)
+			}),
 			filter(MOUNTS, {
-				traderstender(525, i(286635)),	-- Thundering Primal Stegodon (MOUNT!)
+				traderstender(500, i(288214)),	-- Reanimated Skeletal Raptor (MOUNT!)
+				traderstender(525, i(286634)),	-- Rumbling Jungle Stegodon (MOUNT!)
+				traderstender(500, i(260409)),	-- Savage Crimson Battle Turtle (MOUNT!)
 			}),
 			filter(BATTLE_PETS, {
 				traderstender(350, i(286654)),	-- Grump (PET!)
+			}),
+			filter(COSMETIC, {
+				traderstender(135, i(288181)),	-- Ancient Bone Fetish
+				traderstender(135, i(288212)),	-- Ancient Bone Sledge
+				traderstender(135, i(288180)),	-- Ancient Bone Wall
+				traderstender(135, i(288182)),	-- Ancient Predator's Sacrificial Blade
+				traderstender(40, i(274058)),	-- Bandit's Lively Highboot
+				traderstender(150, i(288176)),	-- Bonestalker's Bone Crusher
+				traderstender(150, i(288160)),	-- Bonestalker's Bonesaw
+				traderstender(50, i(270288)),	-- Crown of Lively Springflowers
+				traderstender(440, iensemble(249946)),	-- Ensemble: Villager's City Attire
+				traderstender(440, iensemble(250911)),	-- Ensemble: Villager's City Collection
+				traderstender(700, iensemble(288203)),	-- Ensemble: Wastewander Hunter's Kit
+				traderstender(50, i(274628)),	-- Gunslinger's Lively Lid
+				traderstender(135, i(288205)),	-- Hunter's Primal Bow
+				traderstender(150, i(260411)),	-- Iron Chainkini
+				traderstender(150, i(288159)),	-- Junglestalker's Primal Blade
+				traderstender(150, i(288173)),	-- Junglestalker's Skull Crusher
+				traderstender(50, i(279436)),	-- Lively Gloomcap
+				traderstender(150, i(288177)),	-- Primal Executioner
+				traderstender(135, i(288179)),	-- Rattling Snake Skull Scepter
+				traderstender(95, i(248727)),	-- Smoked Rib Leftovers
+				traderstender(100, i(260934)),	-- Thalassian Archer's Quiver
+				traderstender(80, i(260394)),	-- Thalassian Recruit's Bow
+				traderstender(40, i(288217)),	-- Trapper's Tan Slippers
+				traderstender(135, i(288207)),	-- Undulating Spine
 			}),
 		}),
 	}),

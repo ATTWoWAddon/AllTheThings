@@ -61,7 +61,7 @@ maproot(MAP.KALIMDOR, MAP.ORGRIMMAR, {
 					},
 				}),
 				n(3347, {	-- Yelmak <Expert Alchemist>
-					coord = { 55.6, 46.6, MAP.ORGRIMMAR },
+					coord = { 56.4, 33.2, MAP.ORGRIMMAR },
 					races = HORDE_ONLY,
 					sym = {
 						SymSelector.select("ALCHEMY_JOURNEYMAN"),
@@ -87,7 +87,7 @@ maproot(MAP.KALIMDOR, MAP.ORGRIMMAR, {
 					},
 				}),
 				n(3355, {	-- Saru Steelfury <Artisan Blacksmith>
-					coord = { 76.4, 34.4, MAP.ORGRIMMAR },
+					coord = { 82.2, 23.0, MAP.ORGRIMMAR },
 					races = HORDE_ONLY,
 					sym = {
 						SymSelector.select("BLACKSMITHING_EXPERT"),
@@ -182,7 +182,7 @@ maproot(MAP.KALIMDOR, MAP.ORGRIMMAR, {
 			}),
 			prof(FISHING, {
 				n(3332, {	-- Lumak <Fishing Trainer>
-					coord = { 66.6, 41.6, MAP.ORGRIMMAR },
+					coord = { 69.8, 29.6, MAP.ORGRIMMAR },
 					races = HORDE_ONLY,
 					sym = {
 						SymSelector.select("FISHING_APPRENTICE"),
@@ -253,7 +253,7 @@ maproot(MAP.KALIMDOR, MAP.ORGRIMMAR, {
 					},
 				}),
 				n(3328, {	-- Ormok <Rogue Trainer>
-					coord = { 44.6, 61.6, MAP.ORGRIMMAR },
+					coord = { 44.0, 54.6, MAP.ORGRIMMAR },
 					races = HORDE_ONLY,
 					sym = {
 						SymSelector.select("POISONS_RECIPES"),
@@ -1174,7 +1174,7 @@ maproot(MAP.KALIMDOR, MAP.ORGRIMMAR, {
 			}),
 			q(6608, {	-- You Too Good.
 				qg = 3332,	-- Lumak <Fishing Trainer>
-				coord = { 66.6, 41.6, MAP.ORGRIMMAR },	-- TODO: confirm if this is the correct coordinate for the fishing trainer in Orgrimmar
+				coord = { 69.8, 29.6, MAP.ORGRIMMAR },
 				requireSkill = FISHING,
 				learnedAt = 225,
 				races = HORDE_ONLY,
@@ -1384,7 +1384,7 @@ maproot(MAP.KALIMDOR, MAP.ORGRIMMAR, {
 				}},
 			}),
 			n(4043, {	-- Galthuk <Two-Handed Weapons Merchant>
-				coord = { 76.0, 37.2, MAP.ORGRIMMAR },
+				coord = { 82.0, 18.6, MAP.ORGRIMMAR },
 				races = HORDE_ONLY,
 				sym = {{ "select", "itemID",
 					2523,	-- Bullova
@@ -1396,7 +1396,7 @@ maproot(MAP.KALIMDOR, MAP.ORGRIMMAR, {
 				}},
 			}),
 			n(5188, {	-- Garyl <Tabard Vendor>
-				coord = { 47.6, 75.6, MAP.ORGRIMMAR },
+				coord = { 43.8, 74.6, MAP.ORGRIMMAR },
 				races = HORDE_ONLY,
 				sym = {{ "select", "itemID", 5976 }},	-- Guild Tabard
 			}),
@@ -1452,7 +1452,7 @@ maproot(MAP.KALIMDOR, MAP.ORGRIMMAR, {
 				}},
 			}),
 			n(3322, {	-- Kaja <Bow & Rifle Vendor>
-				coord = { 40.8, 49.6, MAP.ORGRIMMAR },
+				coord = { 52.2, 62.6, MAP.ORGRIMMAR },
 				races = HORDE_ONLY,
 				sym = {{ "select", "itemID",
 					3024,	-- BKP 2700 "Enforcer"
@@ -1467,7 +1467,7 @@ maproot(MAP.KALIMDOR, MAP.ORGRIMMAR, {
 				},
 			}),
 			n(3331, {	-- Kareth
-				coord = { 46.8, 63.6, MAP.ORGRIMMAR },
+				coord = { 45.4, 55.6, MAP.ORGRIMMAR },
 				races = HORDE_ONLY,
 				sym = {{"select","itemID",
 					2520,	-- Broadsword
@@ -1485,8 +1485,8 @@ maproot(MAP.KALIMDOR, MAP.ORGRIMMAR, {
 					2027,	-- Scimitar
 				}},
 			}),
-			n(5816, {	-- Katis
-				coord = { 45.8, 57.6, MAP.ORGRIMMAR },
+			n(5816, {	-- Katis <Wand Merchant>
+				coord = { 44.4, 48.4, MAP.ORGRIMMAR },
 				races = HORDE_ONLY,
 				sym = {{ "select", "itemID",
 					5239,	-- Blackbone Wand
@@ -1500,7 +1500,7 @@ maproot(MAP.KALIMDOR, MAP.ORGRIMMAR, {
 				}},
 			}),
 			n(3359, {	-- Kiro <War Harness Maker>
-				coord = { 66.8, 50.6, MAP.ORGRIMMAR },
+				coord = { 73.0, 42.0, MAP.ORGRIMMAR },
 				races = HORDE_ONLY,
 				groups = {
 					i(6526),	-- Battle Harness
@@ -1526,7 +1526,7 @@ maproot(MAP.KALIMDOR, MAP.ORGRIMMAR, {
 				},
 			}),
 			n(8122, {	-- Kizzak Sparks
-				coord = { 57.8, 56.6, MAP.ORGRIMMAR },
+				coord = { 74.4, 27.2, MAP.ORGRIMMAR },
 				races = HORDE_ONLY,
 				description = [[~L.THIS_NPC_IS_ONLY_AVAILABLE_ON_JULY_4TH_136FA_DESCRIPTION]],
 				groups = {
@@ -1548,7 +1548,7 @@ maproot(MAP.KALIMDOR, MAP.ORGRIMMAR, {
 				},
 			}),
 			n(3360, {	-- Koru
-				coord = { 76.2, 37.6, MAP.ORGRIMMAR },
+				coord = { 81.4, 18.8, MAP.ORGRIMMAR },
 				races = HORDE_ONLY,
 				sym = {{"select","itemID",
 					925,	-- Flail
@@ -1603,8 +1603,8 @@ maproot(MAP.KALIMDOR, MAP.ORGRIMMAR, {
 					{ "pop" },
 				},
 			}),
-			n(3330, {	-- Muragus
-				coord = { 46.0, 57.8, MAP.ORGRIMMAR },
+			n(3330, {	-- Muragus <Staff Merchant>
+				coord = { 44.4, 48.4, MAP.ORGRIMMAR },
 				races = HORDE_ONLY,
 				sym = {{ "select", "itemID",
 					2527,	-- Battle Staff
@@ -1641,7 +1641,7 @@ maproot(MAP.KALIMDOR, MAP.ORGRIMMAR, {
 				},
 			}),
 			n(3317, {	-- Ollanus <Cloth Armor Merchant>
-				coord = { 60.6, 58.6, MAP.ORGRIMMAR },
+				coord = { 56.2, 73.4, MAP.ORGRIMMAR },
 				races = HORDE_ONLY,
 				sym = {
 					{ "select", "symselector",
@@ -1668,7 +1668,7 @@ maproot(MAP.KALIMDOR, MAP.ORGRIMMAR, {
 				}),
 			}),
 			n(3334, {	-- Rekkul
-				coord = { 44.0, 58.4, MAP.ORGRIMMAR },
+				coord = { 42.2, 49.6, MAP.ORGRIMMAR },
 				races = HORDE_ONLY,
 			}),
 			-- TODO: Finish this part.
@@ -1713,7 +1713,7 @@ maproot(MAP.KALIMDOR, MAP.ORGRIMMAR, {
 				},
 			}),
 			n(3333, {	-- Shankys <Fishing Supplies>
-				coord = { 66.6, 41.6, MAP.ORGRIMMAR },
+				coord = { 70.0, 29.4, MAP.ORGRIMMAR },
 				races = HORDE_ONLY,
 				sym = {{ "select", "itemID",
 					6368,	-- Recipe: Rainbow Fin Albacore (RECIPE!)
@@ -1766,7 +1766,7 @@ maproot(MAP.KALIMDOR, MAP.ORGRIMMAR, {
 				}},
 			}),
 			n(3361, {	-- Shoma <Weapon Vendor>
-				coord = { 76.0, 37.8, MAP.ORGRIMMAR },
+				coord = { 81.4, 19.0, MAP.ORGRIMMAR },
 				races = HORDE_ONLY,
 				sym = {{ "select", "itemID",
 					2520,	-- Broadsword
@@ -1965,7 +1965,7 @@ maproot(MAP.KALIMDOR, MAP.ORGRIMMAR, {
 				}},
 			}),
 			n(3409, {	-- Zendo'jian <Weapon Vendor>
-				coord = { 75.0, 36.6, MAP.ORGRIMMAR },
+				coord = { 81.2, 18.8, MAP.ORGRIMMAR },
 				races = HORDE_ONLY,
 				sym = {{"select","itemID",
 					2946,	-- Balanced Throwing Dagger

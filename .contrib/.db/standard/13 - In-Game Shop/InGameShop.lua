@@ -267,19 +267,28 @@ root(ROOTS.InGameShop, bubbleDown({ u = REAL_MONEY }, {
 				ach(19030),	-- Squally
 				q(82809, {	-- Gryphons of a Feather
 					qg = 209681,	-- Squally
+					maps = {
+						VALDRAKKEN,
+						OHNAHRAN_PLAINS,
+						THALDRASZUS,
+						THE_WAKING_SHORES,
+					},
 					groups = {
 						objective(1, {	-- Speak with Kurdran Wildhammer
 							provider = { "n", 222277 },	-- Kurdran Wildhammer
 							coord = { 38.3, 94.9, VALDRAKKEN },
 						}),
 						objective(2, {	-- Flash found
-							provider = { "n", 224716 },	-- Flash
+							provider = { "n", 224722 },	-- Flash
+							coord = { 71.2, 25.7, THE_WAKING_SHORES },
 						}),
 						objective(3, {	-- Gale found
-							provider = { "n", 224717 },	-- Gale
+							provider = { "n", 224770 },	-- Gale
+							coord = { 58.4, 31.4, OHNAHRAN_PLAINS },
 						}),
 						objective(4, {	-- Thundo found
-							provider = { "n", 224718 },	-- Thundo
+							provider = { "n", 224768 },	-- Thundo
+							coord = { 49.3, 80.3, THALDRASZUS },
 						}),
 						i(224259),	-- Flash (PET!)
 						i(224261),	-- Gale (PET!)

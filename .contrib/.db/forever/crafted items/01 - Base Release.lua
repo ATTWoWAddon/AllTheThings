@@ -598,7 +598,7 @@ root(ROOTS.Craftables, {
 			}),
 			filter(TOYS, {
 				i(18660, {	-- World Enlarger (TOY!)
-					requireSkill = GNOMISH_ENGINEERING,	-- (BOP - Required)
+					description = "Any character can learn this toy, even without Engineering.",
 				}),
 			}),
 			filter(TRINKET_F, {

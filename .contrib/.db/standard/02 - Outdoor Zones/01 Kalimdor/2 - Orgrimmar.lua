@@ -804,7 +804,13 @@ maproot(KALIMDOR, ORGRIMMAR, {
 		n(PROFESSIONS, {
 			prof(ALCHEMY, {
 				n(3347, {	-- Yelmak <Alchemy Trainer>
-					coord = { 55.6, 46.6, ORGRIMMAR },
+					coord = {
+						-- #if AFTER CATA
+						55.6, 46.6, ORGRIMMAR,
+						-- #else
+						56.4, 33.2, ORGRIMMAR,
+						-- #endif
+					},
 					races = HORDE_ONLY,
 					groups = CLASSIC_CATA_ALCHEMY,
 				}),
@@ -821,7 +827,13 @@ maproot(KALIMDOR, ORGRIMMAR, {
 					groups = CLASSIC_ARMORSMITHING,
 				}),
 				n(3355, {	-- Saru Steelfury <Blacksmithing Trainer>
-					coord = { 76.4, 34.4, ORGRIMMAR },
+					coord = {
+						-- #if AFTER CATA
+						76.4, 34.4, ORGRIMMAR,
+						-- #else
+						82.2, 23.0, ORGRIMMAR,
+						-- #endif
+					},
 					races = HORDE_ONLY,
 					groups = CLASSIC_CATA_BLACKSMITHING,
 				}),
@@ -870,7 +882,13 @@ maproot(KALIMDOR, ORGRIMMAR, {
 			}),
 			prof(FISHING, {
 				n(3332, {	-- Lumak <Fishing Trainer>
-					coord = { 66.6, 41.6, ORGRIMMAR },
+					coord = {
+						-- #if AFTER CATA
+						66.6, 41.6, ORGRIMMAR,
+						-- #else
+						69.8, 29.6, ORGRIMMAR,
+						-- #endif
+					},
 					races = HORDE_ONLY,
 					groups = CLASSIC_CATA_FISHING,
 				}),
@@ -984,7 +1002,13 @@ maproot(KALIMDOR, ORGRIMMAR, {
 			}),
 			prof(POISONS, {
 				n(3328, {	-- Ormok <Rogue Trainer>
-					coord = { 44.6, 61.6, ORGRIMMAR },
+					coord = {
+						-- #if AFTER CATA
+						32.2, 65.4, ORGRIMMAR,
+						-- #else
+						44.0, 54.6, ORGRIMMAR,
+						-- #endif
+					},
 					races = HORDE_ONLY,
 					groups = appendGroups(CLASSIC_POISONS,
 						-- #if AFTER TBC
@@ -3366,7 +3390,13 @@ maproot(KALIMDOR, ORGRIMMAR, {
 				},
 			})),
 			n(4043, {	-- Galthuk <Two-Handed Weapons Merchant>
-				coord = { 76.0, 37.2, ORGRIMMAR },
+				coord = {
+					-- #if AFTER CATA
+					76.0, 37.2, ORGRIMMAR,
+					-- #else
+					82.0, 18.6, ORGRIMMAR,
+					-- #endif
+				},
 				races = HORDE_ONLY,
 				groups = {
 					i(2361, {	-- Battleworn Bludgeon
@@ -3406,11 +3436,13 @@ maproot(KALIMDOR, ORGRIMMAR, {
 			}),
 			n(5188, {	-- Garyl <Tabard Vendor>
 				coord =
-				-- #IF AFTER 10.0.5
+				-- #if AFTER 10.0.5
 				{ 46.4, 79.4, ORGRIMMAR },	-- moved due to Trading Post
-				-- #ELSE
+				-- #elseif AFTER CATA
 				{ 47.6, 75.6, ORGRIMMAR },
-				-- #ENDIF
+				-- #else
+				{ 43.8, 74.6, ORGRIMMAR },
+				-- #endif
 				races = HORDE_ONLY,
 				sym = {
 					{"select", "itemID",
@@ -3583,7 +3615,13 @@ maproot(KALIMDOR, ORGRIMMAR, {
 				}),
 			}),
 			n(3322, {	-- Kaja <Bow & Rifle Vendor>
-				coord = { 40.8, 49.6, ORGRIMMAR },
+				coord = {
+					-- #if AFTER CATA
+					40.8, 49.6, ORGRIMMAR,
+					-- #else
+					52.2, 62.6, ORGRIMMAR,
+					-- #endif
+				},
 				races = HORDE_ONLY,
 				groups = {
 					i(3024),	-- Bkp 2700 Enforcer
@@ -3628,7 +3666,13 @@ maproot(KALIMDOR, ORGRIMMAR, {
 				},
 			}),
 			n(3331, {	-- Kareth
-				coord = { 46.8, 63.6, ORGRIMMAR },
+				coord = {
+					-- #if AFTER CATA
+					41.4, 72.6, ORGRIMMAR,
+					-- #else
+					45.4, 55.6, ORGRIMMAR,
+					-- #endif
+				},
 				races = HORDE_ONLY,
 				sym = {{"select","itemID",
 					2520,	-- Broadsword
@@ -3655,8 +3699,14 @@ maproot(KALIMDOR, ORGRIMMAR, {
 					i(21099),	-- Recipe: Smoked Sagefish (RECIPE!)
 				},
 			}),
-			n(5816, {	-- Katis
-				coord = { 45.8, 57.6, ORGRIMMAR },
+			n(5816, {	-- Katis <Wand Merchant>
+				coord = {
+					-- #if AFTER CATA
+					38.6, 46.4, ORGRIMMAR,
+					-- #else
+					44.4, 48.4, ORGRIMMAR,
+					-- #endif
+				},
 				races = HORDE_ONLY,
 				groups = {
 					i(5239),	-- Blackbone Wand
@@ -3683,7 +3733,13 @@ maproot(KALIMDOR, ORGRIMMAR, {
 				},
 			}),
 			n(3359, {	-- Kiro <War Harness Maker>
-				coord = { 66.8, 50.6, ORGRIMMAR },
+				coord = {
+					-- #if AFTER CATA
+					66.8, 50.6, ORGRIMMAR,
+					-- #else
+					73.0, 42.0, ORGRIMMAR,
+					-- #endif
+				},
 				races = HORDE_ONLY,
 				groups = {
 					i(6526),	-- Battle Harness
@@ -3727,7 +3783,13 @@ maproot(KALIMDOR, ORGRIMMAR, {
 				}),
 			}),
 			n(8122, {	-- Kizzak Sparks
-				coord = { 57.8, 56.6, ORGRIMMAR },
+				coord = {
+					-- #if AFTER CATA
+					57.8, 56.6, ORGRIMMAR,
+					-- #else
+					74.4, 27.2, ORGRIMMAR,
+					-- #endif
+				},
 				races = HORDE_ONLY,
 					-- #if AFTER 10.1
 					description = [[~L.THIS_NPC_IS_ONLY_AVAILABLE_ON_JULY_4TH_DESCRIPTION]],
@@ -3759,7 +3821,13 @@ maproot(KALIMDOR, ORGRIMMAR, {
 				},
 			}),
 			n(3360, {	-- Koru
-				coord = { 76.2, 37.6, ORGRIMMAR },
+				coord = {
+					-- #if AFTER CATA
+					76.2, 37.6, ORGRIMMAR,
+					-- #else
+					81.4, 18.8, ORGRIMMAR,
+					-- #endif
+				},
 				races = HORDE_ONLY,
 				sym = {{"select","itemID",
 					1197,	-- Giant Mace
@@ -4521,8 +4589,14 @@ maproot(KALIMDOR, ORGRIMMAR, {
 					79740,	-- Plain Wooden Staff
 				}},
 			}),
-			n(3330, {	-- Muragus
-				coord = { 46.0, 57.8, ORGRIMMAR },
+			n(3330, {	-- Muragus <Staff Merchant>
+				coord = {
+					-- #if AFTER CATA
+					39.4, 46.8, ORGRIMMAR,
+					-- #else
+					44.4, 48.4, ORGRIMMAR,
+					-- #endif
+				},
 				races = HORDE_ONLY,
 				groups = {
 					i(2527),	-- Battle Staff
@@ -4649,7 +4723,13 @@ maproot(KALIMDOR, ORGRIMMAR, {
 				}},
 			}),
 			n(3317, {	-- Ollanus <Cloth Armor Merchant>
-				coord = { 60.6, 58.6, ORGRIMMAR },
+				coord = {
+					-- #if AFTER CATA
+					60.6, 58.6, ORGRIMMAR,
+					-- #else
+					56.2, 73.4, ORGRIMMAR,
+					-- #endif
+				},
 				races = HORDE_ONLY,
 				sym = {
 					{ "select", "symselector",
@@ -4814,7 +4894,13 @@ maproot(KALIMDOR, ORGRIMMAR, {
 				}),
 			}),
 			n(3334, {	-- Rekkul
-				coord = { 44.0, 58.4, ORGRIMMAR },
+				coord = {
+					-- #if AFTER CATA
+					30.4, 51.4, ORGRIMMAR,
+					-- #else
+					42.2, 49.6, ORGRIMMAR,
+					-- #endif
+				},
 				races = HORDE_ONLY,
 				-- #if AFTER MOP
 				sym = {{"select","itemID",
@@ -5116,9 +5202,9 @@ maproot(KALIMDOR, ORGRIMMAR, {
 			n(3333, {	-- Shankys <Fishing Supplies>
 				coords = {
 					-- #if AFTER CATA
-					{ 70.0, 29.4, ORGRIMMAR },
-					-- #else
 					{ 66.6, 41.6, ORGRIMMAR },
+					-- #else
+					{ 70.0, 29.4, ORGRIMMAR },
 					-- #endif
 				},
 				races = HORDE_ONLY,
@@ -5146,7 +5232,13 @@ maproot(KALIMDOR, ORGRIMMAR, {
 				sym = {{ "sub", "common_vendor", 3010 }},	-- Mani Winterhoof <Alchemy Supplies>
 			}),
 			n(3361, {	-- Shoma <Weapon Vendor>
-				coord = { 76.0, 37.8, ORGRIMMAR },
+				coord = {
+					-- #if AFTER CATA
+					76.0, 37.8, ORGRIMMAR,
+					-- #else
+					81.4, 19.0, ORGRIMMAR,
+					-- #endif
+				},
 				races = HORDE_ONLY,
 				groups = {
 					i(15905),	-- Brass Knuckles
@@ -5537,7 +5629,13 @@ maproot(KALIMDOR, ORGRIMMAR, {
 				},
 			}),
 			n(3409, {	-- Zendo'jian <Weapon Vendor>
-				coord = { 75.0, 36.6, ORGRIMMAR },
+				coord = {
+					-- #if AFTER CATA
+					75.0, 36.6, ORGRIMMAR,
+					-- #else
+					81.2, 18.8, ORGRIMMAR,
+					-- #endif
+				},
 				races = HORDE_ONLY,
 				sym = {{"select","itemID",
 					853,	-- Hatchet

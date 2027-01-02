@@ -504,7 +504,7 @@ h(-32,{
 fp(23,{coords=14540452006380,cr=3310,r=1})}),
 h(-44,{
 prof(171,{
-n(3347,{coords=14540556004660,r=1,g={
+n(3347,{coords=14540564003320,r=1,g={
 r(2259,{lvl=5,rank=1,requireSkill=171}),
 r(3101,{learnedAt=50,lvl=10,rank=2,requireSkill=171,rwp=80001}),
 flt(55,{
@@ -541,7 +541,7 @@ n(11177,{coords=14540798002380,r=1,g={
 r(9788,{learnedAt=200,requireSkill=9788,rwp=40003}),
 r(9974,{learnedAt=245,requireSkill=9788,rwp=40003}),
 r(9954,{learnedAt=225,requireSkill=9788,rwp=40003})}}),
-n(3355,{coords=14540764003440,r=1,g={
+n(3355,{coords=14540822002300,r=1,g={
 r(2018,{lvl=5,rank=1,requireSkill=164}),
 r(3100,{learnedAt=50,lvl=10,rank=2,requireSkill=164,rwp=80001}),
 r(3538,{learnedAt=125,lvl=20,rank=3,requireSkill=164,rwp=80001}),
@@ -724,7 +724,7 @@ r(3275,{requireSkill=129}),
 r(7928,{learnedAt=150,requireSkill=129}),
 r(3277,{learnedAt=80,requireSkill=129})}})}),
 prof(356,{
-n(3332,{coords=14540666004160,r=1,g={
+n(3332,{coords=14540698002960,r=1,g={
 r(7620,{lvl=5,rank=1,requireSkill=356}),
 r(7731,{learnedAt=50,lvl=10,rank=2,requireSkill=356,rwp=80001}),
 r(7738,{requireSkill=356})}})}),
@@ -799,7 +799,7 @@ r(16153,{learnedAt=250,requireSkill=186}),
 r(3304,{learnedAt=65,requireSkill=186}),
 r(10098,{learnedAt=230,requireSkill=186})}})}),
 prof(40,{
-n(3328,{coords=14540446006160,r=1,g={
+n(3328,{coords=14540440005460,r=1,g={
 r(6510,{c={4},rwp=20001}),
 r(3420,{c={4},rwp=30002}),
 r(3421,{c={4},rwp=30002}),
@@ -1035,14 +1035,14 @@ s(162122,15199,{b=1,f=9,q=1}),
 i(18839,{b=1,f=55,lvl=35,q=1}),
 i(18841,{b=1,f=55,lvl=41,q=1})}}),
 n(3367,{coords={14540465003660,14540508005870},description="This NPC walks between the Valley of Wisdom and Valley of Strength on the right path.",r=1}),
-n(4043,{coords=14540760003720,r=1,g={
+n(4043,{coords=14540820001860,r=1,g={
 s(156872,2523,{f=22,lvl=30,q=1}),
 s(156870,2521,{f=26,lvl=31,q=1}),
 s(156880,2531,{f=22,lvl=39,q=1}),
 s(156874,2525,{f=24,lvl=30,q=1}),
 s(156882,2533,{f=24,lvl=40,q=1}),
 s(156878,2529,{f=26,lvl=41,q=1})}}),
-n(5188,{coords=14540476007560,r=1,sym={{"select","itemID",31779,31804,36941,31776,19031,31404,31777,31778,31773,43300,32828,31405,15197,31780,31781,32445,31775,15199,43349,49054,35280,35279,40643,43348,35221,24004,19505}},g={
+n(5188,{coords=14540438007460,r=1,sym={{"select","itemID",31779,31804,36941,31776,19031,31404,31777,31778,31773,43300,32828,31405,15197,31780,31781,32445,31775,15199,43349,49054,35280,35279,40643,43348,35221,24004,19505}},g={
 s(158293,5976,{f=9,q=1})}}),
 n(3358,{coords=14540732002660,r=1,sym={{"sub","common_vendor",4599}}}),
 n(3335,{coords=14540462004660,r=1,g={
@@ -1054,7 +1054,7 @@ n(3410,{coords=14540778003860,r=1,rwp=40003,g={
 s(160245,11303,{f=32,isLimited=1,lvl=11,q=2}),
 s(160249,11307,{f=32,isLimited=1,lvl=42,q=2}),
 s(160248,11306,{f=32,isLimited=1,lvl=27,q=2})}}),
-n(3322,{coords=14540408004960,r=1,g={
+n(3322,{coords=14540522006260,r=1,g={
 s(157095,3024,{f=31,lvl=21,q=1}),
 s(157096,3025,{f=31,lvl=31,q=1}),
 s(157098,3027,{f=32,lvl=20,q=1}),
@@ -1062,8 +1062,8 @@ s(156864,2511,{f=31,lvl=9,q=1}),
 s(157094,3023,{f=31,lvl=16,q=1}),
 s(156862,2509,{f=31,lvl=4,q=1}),
 s(157097,3026,{f=32,lvl=16,q=1})}}),
-n(3331,{coords=14540468006360,r=1,sym={{"select","itemID",2520,1198,851,922,2024,2528,2207,2209,923,2526,2208,2534,2027}}}),
-n(5816,{coords=14540458005760,r=1,g={
+n(3331,{coords=14540454005560,r=1,sym={{"select","itemID",2520,1198,851,922,2024,2528,2207,2209,923,2526,2208,2534,2027}}}),
+n(5816,{coords=14540444004840,r=1,g={
 s(158068,5239,{f=27,lvl=41,q=1}),
 s(158059,5210,{f=27,lvl=20,q=1}),
 s(158066,5236,{f=27,lvl=29,q=1}),
@@ -1072,7 +1072,7 @@ s(158058,5209,{f=27,lvl=16,q=1}),
 s(158146,5347,{f=27,lvl=30,q=1}),
 s(158067,5238,{f=27,lvl=40,q=1}),
 s(158057,5208,{f=27,lvl=15,q=1})}}),
-n(3359,{coords=14540668005060,r=1,g={
+n(3359,{coords=14540730004200,r=1,g={
 s(158527,6526,{f=5,loc=42,lvl=32,q=1}),
 s(158524,6523,{f=5,loc=42,lvl=12,q=1}),
 s(158526,6525,{f=5,loc=42,lvl=22,q=1}),
@@ -1080,14 +1080,14 @@ s(158525,6524,{f=5,loc=42,lvl=17,q=1})}}),
 n(3346,{coords=14540536003800,r=1,sym={{"select","itemID",20753,20752,20758,6342,22307}},g={
 r(7793,{isLimited=1,itemID=6349,learnedAt=100,q=1,requireSkill=333}),
 r(7776,{isLimited=1,itemID=6346,learnedAt=80,q=2,requireSkill=333})}}),
-n(8122,{coords=14540578005660,description="This NPC is only available on July 4th (US) or September 30th (EU).",r=1,g={
+n(8122,{coords=14540744002720,description="This NPC is only available on July 4th (US) or September 30th (EU).",r=1,g={
 s(159281,8626,{f=1,q=1}),
 s(159280,8625,{f=1,q=1}),
 s(159279,8624,{f=1,q=1})}}),
 n(3348,{coords=14540562003420,r=1,g={
 r(17554,{isLimited=1,itemID=13478,learnedAt=265,q=1,requireSkill=171}),
 r(6624,{isLimited=1,itemID=5642,learnedAt=150,q=1,requireSkill=171})}}),
-n(3360,{coords=14540762003760,r=1,sym={{"select","itemID",1197,2030,928,852,854}},g={
+n(3360,{coords=14540814001880,r=1,sym={{"select","itemID",1197,2030,928,852,854}},g={
 s(156183,925,{f=23,lvl=20,q=1}),
 s(156573,2028,{f=23,lvl=16,q=1}),
 s(156182,924,{f=24,lvl=21,q=1}),
@@ -1240,7 +1240,7 @@ s(162925,16536,{b=1,c={8},f=4,loc=41,lvl=60,q=4})}}),
 n(3321,{coords=14540560007320,r=1,sym={{"select","symselector",23,26,31},{"pop"}},g={
 s(156779,2370,{f=5,loc=42,lvl=5,q=1})}}),
 n(46718,{coords=14540553005600,r=1,sym={{"select","itemID",79740}}}),
-n(3330,{coords=14540460005780,r=1,g={
+n(3330,{coords=14540444004840,r=1,g={
 s(156876,2527,{f=28,lvl=31,q=1}),
 s(156884,2535,{f=28,lvl=40,q=1})}}),(function(t)if _.RaceIndex==2 then	t.minReputation=nil end	return t end)(
 n(3362,{coords=14540694001240,minReputation={76,42000},r=1,g={
@@ -1252,7 +1252,7 @@ mnt(23252,{itemID=18798,lvl=60,q=4,r=1}),
 mnt(580,{itemID=1132,lvl=40,q=3,r=1}),
 mnt(16081,{itemID=12351,lvl=60,q=4,r=1,rwp=10400,u=2}),
 mnt(16080,{itemID=12330,lvl=60,q=4,r=1,rwp=10400,u=2})}})),
-n(3317,{coords=14540606005860,r=1,sym={{"select","symselector",7,13,15},{"pop"}},g={
+n(3317,{coords=14540562007340,r=1,sym={{"select","symselector",7,13,15},{"pop"}},g={
 s(157300,3428,{f=10,q=1}),
 s(162718,16059,{f=10,q=1}),
 s(162719,16060,{f=10,q=1})}}),
@@ -1261,7 +1261,7 @@ mnt(22718,{b=1,itemID=18247,lvl=40,pvp=1,q=4,r=1,rwp=20001}),
 mnt(22721,{b=1,itemID=18246,lvl=40,pvp=1,q=4,races={2,5,8},rwp=20001}),
 mnt(22724,{b=1,itemID=18245,lvl=40,pvp=1,q=4,r=1,rwp=20001}),
 mnt(22722,{b=1,itemID=18248,lvl=40,pvp=1,q=4,races={2,5,8},rwp=20001})}}),
-n(3334,{coords=14540440005840,r=1}),
+n(3334,{coords=14540422004960,r=1}),
 n(12799,{coords=14540416006860,r=1,g={
 s(162120,15197,{b=1,f=9,q=1}),
 i(18834,{b=1,c={1},f=53,q=3}),
@@ -1310,12 +1310,12 @@ s(163723,18860,{b=1,f=31,lvl=60,q=4}),
 s(165290,23468,{b=1,f=1,lvl=60,q=4}),
 s(165291,23469,{b=1,f=1,lvl=60,q=4}),
 s(163734,18874,{b=1,f=28,lvl=60,q=4})}}),
-n(3333,{coords=14540666004160,r=1,g={
+n(3333,{coords=14540700002940,r=1,g={
 r(20916,{itemID=17062,learnedAt=175,q=1,requireSkill=185}),
 r(7827,{itemID=6368,learnedAt=50,q=1,requireSkill=185}),
 r(7828,{itemID=6369,learnedAt=175,q=1,requireSkill=185})}}),
 n(5817,{coords=14540478008050,r=1,sym={{"sub","common_vendor",3010}}}),
-n(3361,{coords=14540760003780,r=1,g={
+n(3361,{coords=14540814001900,r=1,g={
 s(162639,15905,{f=34,lvl=10,q=1}),
 s(156869,2520,{f=25,lvl=31,q=1}),
 s(156224,1198,{f=26,lvl=10,q=1}),
@@ -1384,7 +1384,7 @@ n(3400,{coords=14540576005320,r=1,g={
 r(25954,{itemID=21219,learnedAt=175,q=1,requireSkill=185}),
 r(25704,{itemID=21099,learnedAt=80,q=1,requireSkill=185})}}),
 n(3405,{coords=14540550003960,r=1,sym={{"sub","common_vendor",4615}}}),
-n(3409,{coords=14540750003660,r=1,sym={{"select","itemID",853,2507,854,3026,1196,2495}},g={
+n(3409,{coords=14540812001880,r=1,sym={{"select","itemID",853,2507,854,3026,1196,2495}},g={
 s(156184,926,{f=22,lvl=20,q=1}),
 s(156570,2025,{f=22,lvl=15,q=1}),
 s(156574,2029,{f=21,lvl=15,q=1}),
@@ -5969,7 +5969,7 @@ s(158035,5107,{crs={3381,3382,3383,3384},description="While technically this shi
 i(5051,{coords=14130488008480,cr=3444,description="Only drops from Dig Rats in The Barrens.",q=1}),
 i(5099,{b=1,coords=14130476005160,cr=3474,lvl=10,q=1,r=1,rwp=40003}),
 i(5020,{coords={14130444002360,14130474004180,14130536004000},crs={3272,3273,3394},q=1}),
-i(5102,{b=1,coords=14130496005960,cr=3473,lvl=10,q=1,r=1,rwp=40003}),
+i(5102,{b=1,coords={14130454006280,14130496005960},cr=3473,lvl=10,q=1,r=1,rwp=40003}),
 s(158033,5093,{b=1,coords={14130418007960,14130438008320},crs={3456,3457},f=20,lvl=16,q=1,rwp=40003}),
 s(158034,5094,{b=1,coords={14130416007900,14130422008160},cr=3459,f=8,lvl=19,q=1,rwp=40003}),
 r(8240,{description="Can drop from any mob in the Barrens.",itemID=6663,learnedAt=90,q=2,requireSkill=171}),
@@ -10396,7 +10396,7 @@ qo(1,{cost={{"i",3712,10}},requireSkill=185}),
 qo(2,{cost={{"i",3713,1}},requireSkill=185}),
 r(3400,{itemID=3737,learnedAt=175,q=1,requireSkill=185}),
 i(3729,{f=55,lvl=25,q=1,requireSkill=185})}}),
-q(538,{coords=14530742000750,qg=1440,r=2,rwp=40003,sourceQuest=337}),
+q(538,{coords=14530742000750,lvl=20,qg=1440,r=2,rwp=40003,sourceQuest=337}),
 q(546,{coords=14240621201972,lvl=20,qg=2418,r=1,rwp=40003,sourceQuest=527,g={
 qo(1,{crs={232,2244,2260,2261,2264,2265,2266,2267,2268,2269,2270,2305,2335,2360,2387,2403,2404,2427,2428,2448,2449,2450,2451,2503},providers={{"i",3692}}}),
 i(3739,{b=1,f=52,q=2})}}),

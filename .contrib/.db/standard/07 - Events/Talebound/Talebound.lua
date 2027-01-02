@@ -433,6 +433,7 @@ root(ROOTS.WorldEvents, {
 						}),
 						i(288978, {	-- Hero Mistcrest Pouch
 							sourceAchievement = 64437,	-- Traveler's Cache Exchanged (60000 Ducats)
+							questID = 100349,
 						}),
 						i(288899, {	-- Hexed Tiny Tome (TOY!)
 							sourceAchievement = 64464,	-- Stories Shared

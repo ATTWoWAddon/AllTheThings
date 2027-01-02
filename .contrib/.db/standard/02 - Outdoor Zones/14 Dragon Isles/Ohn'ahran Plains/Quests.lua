@@ -2106,6 +2106,20 @@ maproot(DRAGON_ISLES, OHNAHRAN_PLAINS, {
 						sourceQuests = { 72591 },	-- A Debt That Must Be Paid
 						provider = { "n", 199323 },	-- Baine Bloodhoof
 						coord = { 66.6, 38.6, OHNAHRAN_PLAINS },
+						groups = {
+							objective(1, {	-- 0/1 Speak to the Khanam Matra
+								provider = { "n", 181198 },	-- Khanam Matra Sarest
+								coord = { 60.0, 37.5, OHNAHRAN_PLAINS },
+							}),
+							objective(2, {	-- 0/1 Speak to Sansok Khan
+								provider = { "n", 195543 },	-- Sansok Khan
+								coord = { 63.4, 41.4, OHNAHRAN_PLAINS },
+							}),
+							objective(3, {	-- 0/1 Speak to Scout Tomul
+								provider = { "n", 191485 },	-- Scout Tomul
+								coord = { 62.4, 41.6, OHNAHRAN_PLAINS },
+							}),
+						},
 					}),
 					q(72593, {	-- A Tomul-tuous Beginning
 						sourceQuests = { 72592 },	-- Scars from the Past
@@ -2138,13 +2152,35 @@ maproot(DRAGON_ISLES, OHNAHRAN_PLAINS, {
 						coord = { 69.3, 47.7, OHNAHRAN_PLAINS },
 						groups = {
 							objective(1, {	-- 0/1 Bloody Axe
-								provider = { "i", 202405 },	-- Bloody Axe
+								providers = {
+									{ "i", 202405 },	-- Bloody Axe
+									{ "o", 385942 },	-- Bloody Axe
+								},
+								coord = { 71.4, 44.6, OHNAHRAN_PLAINS },
 							}),
 							objective(2, {	-- 0/1 Unique Headdress
 								provider = { "i", 202415 },	-- Unique Headdress
+								coord = { 72.8, 51.0, OHNAHRAN_PLAINS },
+								cr = 200787,	-- Unidentified Tauren
 							}),
 							objective(3, {	-- 0/1 Tauren Necklace
-								provider = { "i", 202414 },	-- Tauren Necklace
+								providers = {
+									{ "i", 202414 },	-- Tauren Necklace
+									{ "o", 385946 },	-- Discarded Necklace
+								},
+								coord = { 74.5, 53.4, OHNAHRAN_PLAINS },
+							}),
+							objective(4, {	-- 0/3 Windtotem Survivors saved
+								providers = {
+									{ "n", 202740 },	-- Windtotem Survivor
+									{ "n", 202750 },	-- Windtotem Survivor
+									{ "n", 202751 },	-- Windtotem Survivor
+								},
+								coords = {
+									{ 71.8, 47.6, OHNAHRAN_PLAINS },
+									{ 74.8, 48.2, OHNAHRAN_PLAINS },
+									{ 76.4, 51.4, OHNAHRAN_PLAINS },
+								},
 							}),
 						},
 					}),
@@ -2160,6 +2196,20 @@ maproot(DRAGON_ISLES, OHNAHRAN_PLAINS, {
 						sourceQuests = { 74946 },	-- A Place of Refuge
 						provider = { "n", 200492 },	-- Scout Tomul
 						coord = { 73.3, 55.1, OHNAHRAN_PLAINS },
+						groups = {
+							objective(1, {	-- 0/1 Find the owner of the axe
+								provider = { "n", 200699 },	-- Ironhoof
+								coord = { 73.2, 56.4, OHNAHRAN_PLAINS },
+							}),
+							objective(2, {	-- 0/1 Find the owner of the necklace
+								provider = { "n", 200698 },	-- Tam Windtotem
+								coord = { 72.3, 57.2, OHNAHRAN_PLAINS },
+							}),
+							objective(3, {	-- 0/1 Find the owner of the headdress
+								provider = { "n", 200700 },	-- Koya Windtotem
+								coord = { 72.4, 55.5, OHNAHRAN_PLAINS },
+							}),
+						},
 					}),
 					q(72663, {	-- Pinewood Trail
 						sourceQuests = { 72594 },	-- Delivering Bad News
@@ -2172,7 +2222,16 @@ maproot(DRAGON_ISLES, OHNAHRAN_PLAINS, {
 						coord = { 80.9, 57.7, OHNAHRAN_PLAINS },
 						groups = {
 							objective(1, {	-- 0/15 Shikaar Banners planted
-								provider = { "i", 203470 },	-- Shikaar Banners
+								providers = {
+									{ "i", 203470 },	-- Shikaar Banners
+									{ "n", 193839 },	-- Nokhud Dominator
+									{ "n", 192367 },	-- Nokhud Galebringer
+									{ "n", 193958 },	-- Nokhud Galebringer
+									{ "n", 193840 },	-- Nokhud Raider
+									{ "n", 193750 },	-- Primalist Stormsage
+									{ "n", 192364 },	-- Windscale the Stormborn
+								},
+								coord = { 83.5, 54.8, OHNAHRAN_PLAINS },
 							}),
 						},
 					}),
@@ -2180,6 +2239,19 @@ maproot(DRAGON_ISLES, OHNAHRAN_PLAINS, {
 						sourceQuests = { 72663 },	-- Pinewood Trail
 						provider = { "n", 200932 },	-- Baine Bloodhoof
 						coord = { 80.9, 57.6, OHNAHRAN_PLAINS },
+						groups = {
+							objective(1, {	-- 0/6 Windtotem Captives freed
+								provider = { "n", 200983 },	-- Windtotem Captive
+								coords = {
+									{ 83.2, 55.6, OHNAHRAN_PLAINS },
+									{ 83.8, 53.6, OHNAHRAN_PLAINS },
+									{ 84.6, 52.8, OHNAHRAN_PLAINS },
+									{ 84.8, 55.8, OHNAHRAN_PLAINS },
+									{ 86.0, 54.5, OHNAHRAN_PLAINS },
+									{ 86.4, 53.4, OHNAHRAN_PLAINS },
+								},
+							}),
+						},
 					}),
 					q(72601, {	-- Bovan's Last Hope
 						sourceQuests = {
@@ -2221,6 +2293,20 @@ maproot(DRAGON_ISLES, OHNAHRAN_PLAINS, {
 						sourceQuests = { 72602 },	-- Optimistic Mystic
 						provider = { "n", 199409 },	-- Windsage Boku
 						coord = { 56.9, 71.6, OHNAHRAN_PLAINS },
+						groups = {
+							objective(1, {	-- 0/1 Items placed
+								provider = { "o", 386402 },	-- Incense Burner
+								coord = { 56.9, 71.6, OHNAHRAN_PLAINS },
+							}),
+							objective(2, {	-- 0/1 Vision witnessed
+								providers = {
+									{ "n", 199409 },	-- Windsage Boku
+									{ "n", 201424 },	-- Baine Bloodhoof <High Chieftain>
+									{ "n", 201425 },	-- Scout Tomul
+								},
+								coord = { 56.9, 71.6, OHNAHRAN_PLAINS },
+							}),
+						},
 					}),
 					q(72604, {	-- Desperate Rescue
 						sourceQuests = { 72603 },	-- What Words Are Worth
@@ -2232,7 +2318,25 @@ maproot(DRAGON_ISLES, OHNAHRAN_PLAINS, {
 						provider = { "n", 201488 },	-- Baine Bloodhoof
 						coord = { 38.1, 34.0, OHNAHRAN_PLAINS },
 						groups = {
-							i(203685),	-- Borrowed Potion of Invisibility
+							objective(1, {	-- 0/1 Borrowed Potion of Invisibility used
+								provider = { "i", 203685 },	-- Borrowed Potion of Invisibility
+							}),
+							objective(2, {	-- 0/1 Prisoner Transfer Notes found
+								provider = { "o", 393963 },	-- Prisoner Transfer Notes
+								coord = { 35.1, 36.5, OHNAHRAN_PLAINS },
+							}),
+							objective(3, {	-- 0/1 Interrogation Notes found
+								provider = { "o", 393964 },	-- Interrogation Notes
+								coord = { 35.1, 38.8, OHNAHRAN_PLAINS },
+							}),
+							objective(4, {	-- 0/1 Prisoner Update Notes found
+								provider = { "o", 393965 },	-- Prisoner Update Notes
+								coord = { 36.1, 40.7, OHNAHRAN_PLAINS },
+							}),
+							objective(5, {	-- 0/1 Bovan Windtotem found
+								provider = { "n", 199556 },	-- Bovan Windtotem
+								coord = { 33.2, 43.0, OHNAHRAN_PLAINS },
+							}),
 						},
 					}),
 					q(72606, {	-- See Red
@@ -2469,6 +2573,10 @@ maproot(DRAGON_ISLES, OHNAHRAN_PLAINS, {
 				provider = { "n", 195489 },	-- Scout Santuun
 				coord = { 34.2, 54.0, OHNAHRAN_PLAINS },
 				groups = {
+					objective(1, {	-- 0/2 Speak to Sisters of the Garden
+						provider = { "n", 186510 },	-- Sister of the Garden
+						coord = { 29.6, 56.6, OHNAHRAN_PLAINS },
+					}),
 					objective(4, {	-- 0/1 Speak to Erynna
 						provider = { "n", 196718 },	-- Erynna
 						coord = { 29.4, 56.6, OHNAHRAN_PLAINS },

@@ -137,7 +137,11 @@ root(ROOTS.Character, n(LORE, {
 					sourceQuests = { 63488 },	-- I Am the Blade of the Light
 					provider = { "n", 176882 },	-- Lady Liadrin
 					coord = { 35.6, 73.0, GHOSTLANDS },
-					groups = { i(191604) },	-- Veil-Touched Ranseur (Maybe only Paladin?)
+					groups = {
+						i(191604, {	-- Veil-Touched Ranseur
+							classes = { WARRIOR, PALADIN, HUNTER, DEATHKNIGHT, MONK },	-- Only given to classes which can equip polearms
+						}),
+					},
 				}),
 				q(65653, {	-- Victory for the Sin'dorei
 					sourceQuests = { 63489 },	-- Justice Long Overdue

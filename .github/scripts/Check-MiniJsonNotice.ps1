@@ -77,7 +77,9 @@ try {
 		'AssetDB Builder' {
 			$directory = [IO.Directory]::CreateDirectory((Join-Path $fixture '.tools')).FullName
 			$assetInput = [IO.Directory]::CreateDirectory((Join-Path $fixture '.raw/AssetDB')).FullName
-			[IO.File]::WriteAllText((Join-Path $assetInput 'ids.json'), '{"20":1,"3":2,"20":3,}')
+			foreach ($name in @('ids', 'TBC')) {
+				[IO.File]::WriteAllText((Join-Path $assetInput "$name.json"), '{"20":1,"3":2,"20":3,}')
+			}
 		}
 	}
 
@@ -129,13 +131,15 @@ try {
 	}
 
 	if ($Tool -eq 'AssetDB Builder') {
-		$pathToLua = Join-Path $fixture '.db/standard/00 - DB/AssetDB/ids.lua'
-		$expectedLua = @('-- #if ids', '_.AssetDB = {', '[3]=1,', '[20]=1,', '};', '-- #endif', '') -join [Environment]::NewLine
-		$utf8 = [Text.UTF8Encoding]::new($true)
-		$expectedBytes = [byte[]]($utf8.GetPreamble() + $utf8.GetBytes($expectedLua))
-		$actualBytes = [IO.File]::ReadAllBytes($pathToLua)
-		if ([Convert]::ToBase64String($actualBytes) -cne [Convert]::ToBase64String($expectedBytes)) {
-			throw 'AssetDB output Lua did not match the expected file bytes.'
+		# The tracked TBC export and newly named files must have the same LF endings and no BOM.
+		foreach ($name in @('ids', 'TBC')) {
+			$pathToLua = Join-Path $fixture ".db/standard/00 - DB/AssetDB/$name.lua"
+			$expectedLua = @("-- #if $name", '_.AssetDB = {', '[3]=1,', '[20]=1,', '};', '-- #endif', '') -join "`n"
+			$expectedBytes = [Text.UTF8Encoding]::new($false).GetBytes($expectedLua)
+			$actualBytes = [IO.File]::ReadAllBytes($pathToLua)
+			if ([Convert]::ToBase64String($actualBytes) -cne [Convert]::ToBase64String($expectedBytes)) {
+				throw "AssetDB output did not match the expected Lua bytes for $name."
+			}
 		}
 		Write-Host 'AssetDB output Lua matched the expected bytes.'
 	}

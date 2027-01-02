@@ -2397,7 +2397,7 @@ r(16153,{learnedAt=230,requireSkill=186}),
 r(3304,{learnedAt=65,requireSkill=186}),
 r(10098,{learnedAt=230,requireSkill=186})}})}),
 prof(40,{
-n(3328,{coords=14540446006160,r=1,g={
+n(3328,{coords=14540322006540,r=1,g={
 r(26786,{awp=20005,c={4},rwp=30002,u=2}),
 r(25347,{awp=20005,c={4},rwp=30002,u=2}),
 r(26969,{awp=20005,c={4},rwp=30002,u=2}),
@@ -3526,11 +3526,11 @@ s(124213,11306,{f=32,isLimited=1,lvl=27,q=2})}}),(function(t)if _.RaceIndex==9 t
 n(48510,{awp=40001,coords=14540362008660,minReputation={1133,42000},r=1,g={
 mnt(87091,{awp=40003,b=1,itemID=62462,lvl=40,q=4,r=1}),
 mnt(87090,{awp=40003,b=1,itemID=62461,lvl=20,q=3,r=1})}})),
-n(3331,{coords=14540468006360,r=1,sym={{"select","itemID",2520,1198,851,922,2024,2528,2207,2209,923,2526,2208,2534,2027}}}),
+n(3331,{coords=14540414007260,r=1,sym={{"select","itemID",2520,1198,851,922,2024,2528,2207,2209,923,2526,2208,2534,2027}}}),
 n(45551,{awp=40001,coords=14540390008560,r=1,rwp=70305,g={
 r(25954,{itemID=21219,learnedAt=175,q=1,requireSkill=185}),
 r(25704,{itemID=21099,learnedAt=80,q=1,requireSkill=185})}}),
-n(5816,{coords=14540458005760,r=1,g={
+n(5816,{coords=14540386004640,r=1,g={
 s(120295,5239,{f=27,lvl=41,q=1}),
 s(120273,5210,{f=27,lvl=20,q=1}),
 s(120292,5236,{f=27,lvl=29,q=1}),
@@ -3746,7 +3746,7 @@ r(6688,{isLimited=1,itemID=5772,learnedAt=115,q=1,requireSkill=197})}}),
 n(3321,{coords=14540600005560,r=1,sym={{"select","symselector",23,26,31},{"pop"}},g={
 s(117906,2370,{f=5,loc=42,lvl=5,q=1})}}),
 n(46718,{coords=14540553005600,r=1,sym={{"select","itemID",79740}}}),
-n(3330,{coords=14540460005780,r=1,g={
+n(3330,{coords=14540394004680,r=1,g={
 s(118026,2527,{f=28,lvl=31,q=1}),
 s(118034,2535,{f=28,lvl=40,q=1})}}),
 n(46512,{awp=40001,coords=14540450007760,r=1,sym={{"select","symselector",35,42},{"pop"},{"select","itemID",2451,17190}}}),
@@ -3844,7 +3844,7 @@ mnt(22724,{b=1,itemID=18245,lvl=40,pvp=1,q=4,r=1,rwp=20001,u=2}),
 mnt(22722,{awp=20001,b=1,cost={{"c",1901,2000}},itemID=29470,lvl=40,pvp=1,q=4,r=1}),
 mnt(22722,{b=1,itemID=18248,lvl=40,pvp=1,q=4,r=1,rwp=20001,u=2}),
 mnt(35028,{awp=20300,b=1,cost={{"c",1901,2000}},itemID=34129,lvl=40,pvp=1,q=4,r=1})}}),
-n(3334,{coords=14540440005840,r=1,g={
+n(3334,{coords=14540304005140,r=1,g={
 i(21835,{awp=30002,c={4},f=55,lvl=68,q=1,rwp=50004}),
 i(43237,{awp=30002,c={4},f=55,lvl=77,q=1,rwp=50004}),
 i(3775,{awp=30002,c={4},f=55,lvl=20,q=1,rwp=50004}),
@@ -4235,7 +4235,7 @@ s(139269,28923,{b=1,f=29,lvl=70,q=3,r=1,u=2}),
 s(139279,28933,{b=1,f=33,lvl=70,q=3,r=1,u=2}),
 s(139281,28935,{b=1,f=28,lvl=70,q=3,r=1,u=2}),
 s(139284,28938,{b=1,f=1,lvl=70,q=3,r=1,u=2})}}),
-n(3333,{coords=14540700002940,r=1,g={
+n(3333,{coords=14540666004160,r=1,g={
 r(20916,{itemID=17062,learnedAt=175,q=1,requireSkill=185}),
 r(7827,{itemID=6368,learnedAt=50,q=1,requireSkill=185}),
 r(7828,{itemID=6369,learnedAt=175,q=1,requireSkill=185})}}),
@@ -12494,7 +12494,7 @@ s(120182,5092,{awp=100107,b=1,coords={14130426007900,14130430008320},cr=3458,f=2
 i(5051,{coords=1990494008820,cr=3444,description="Only drops from Dig Rats in Southern Barrens.",q=1}),
 r(6417,{awp=40300,b=1,coords=1990494008820,cr=3444,itemID=78342,learnedAt=90,q=2,requireSkill=185}),
 i(5099,{b=1,coords=14130476005160,cr=3474,lvl=10,q=1,r=1,rwp=40003,u=2}),
-i(5102,{b=1,coords=14130496005960,cr=3473,lvl=10,q=1,r=1,rwp=40003,u=2}),
+i(5102,{b=1,coords={14130454006280,14130496005960},cr=3473,lvl=10,q=1,r=1,rwp=40003,u=2}),
 s(120183,5093,{awp=100107,b=1,coords={14130418007960,14130438008320},crs={3456,3457},f=20,lvl=16,q=1,rwp=40003,u=2}),
 s(120184,5094,{awp=100107,b=1,coords={14130416007900,14130422008160},cr=3459,f=8,lvl=19,q=1,rwp=40003,u=2}),
 r(8240,{description="Can drop from any creature in the Barrens.",itemID=6663,learnedAt=90,q=2,requireSkill=171}),
@@ -25095,7 +25095,7 @@ q(7321,{coords=14240623001905,lvl=28,qg=2393,r=1,requireSkill=185,rwp=40003,u=2,
 qo(1,{cost={{"i",3712,10}},requireSkill=185,u=2}),
 r(3400,{itemID=3737,learnedAt=175,q=1,requireSkill=185,u=2}),
 i(3729,{f=55,lvl=25,q=1,requireSkill=185,u=2})}}),
-q(538,{coords=14530742000750,qg=1440,r=2,rwp=40003,sourceQuest=337,u=2}),
+q(538,{coords=14530742000750,lvl=20,qg=1440,r=2,rwp=40003,sourceQuest=337,u=2}),
 q(546,{coords=14240621201972,lvl=20,qg=2418,r=1,rwp=40003,sourceQuest=527,u=2,g={
 qo(1,{crs={232,2244,2260,2261,2264,2265,2266,2267,2268,2269,2270,2305,2335,2360,2387,2403,2404,2427,2428,2448,2449,2450,2451,2503},providers={{"i",3692}},u=2}),
 i(3739,{b=1,f=52,q=2,u=2})}}),

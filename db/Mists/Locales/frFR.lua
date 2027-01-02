@@ -1812,6 +1812,7 @@ localize(ObjectNames, {
 	[13359] = "Figurine de chat",
 	[13360] = "Relique de Mathystra",
 	[13872] = "Relique de Mathystra",
+	[13874] = "Fleur de serpent",
 	[13891] = "Fleur de serpent",
 	[13949] = "Coffre de fer",
 	[15084] = "Le Brille-o-Matic 5200",

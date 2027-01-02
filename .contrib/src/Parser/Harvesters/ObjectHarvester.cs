@@ -390,19 +390,21 @@ namespace ATT
 		public static void ExportDirtyObjectsToFilePath(string filePath) => ExportObjectsToFilePath(DIRTY_OBJECT_FIELDS, filePath);
 
 		/// <summary>
-		/// Exports the provided objectDB to a given file path.
+		/// Writes a nonempty ObjectDB as Lua for manual review.
 		/// </summary>
-		/// <param name="db"></param>
-		/// <param name="filePath"></param>
+		/// <param name="db">Harvested fields keyed by object ID.</param>
+		/// <param name="filePath">Destination Lua file.</param>
+		/// <param name="filePrefix">Optional Lua source before the object assignments.</param>
 		public static void ExportObjectsToFilePath(IDictionary<long, IDictionary<string, object>> db, string filePath, string filePrefix = null)
 		{
 			var sb = ExportObjects(db);
 			if (sb != null)
 			{
 				Directory.CreateDirectory(Path.GetDirectoryName(filePath));
-				File.WriteAllText(filePath, sb
-					.Insert(0, (filePrefix ?? string.Empty) + Environment.NewLine + "local ObjectDB = ObjectDB; for objectID,objectData in pairs(")
-					.Append($")\ndo ObjectDB[objectID] = objectData; end{Environment.NewLine}").ToString(), Encoding.UTF8);
+				sb.Insert(0, (filePrefix ?? string.Empty) + LuaFile.LuaNewLine + "local ObjectDB = ObjectDB; for objectID,objectData in pairs(")
+					.Append(")").Append(LuaFile.LuaNewLine)
+					.Append("do ObjectDB[objectID] = objectData; end");
+				LuaFile.WriteIfDifferent(filePath, sb.ToString());
 			}
 		}
 

@@ -138,6 +138,13 @@ root(ROOTS.ExpansionFeatures, {
 						{ "i", 211855, 1 },	-- Scroll: STHENIC LUNATE
 					},
 					groups = {
+						i(277490),	-- Scroll of the Saber
+						i(276631, {	-- Coldflame Saber
+							cost = {
+								{ "i", 277490, 1 },	-- Scroll of the Saber
+								{ "i", 273637, 1 },	-- Blade of Silverlaine
+							},
+						}),
 						i(211800, {	-- Scroll of Reintegration
 							description = [[~L.CONSUMED_ON_USE_DESCRIPTION]],
 							classes = { MAGE },
@@ -207,6 +214,40 @@ root(ROOTS.ExpansionFeatures, {
 							classes = { MAGE },
 						}),
 						i(220792),	-- Scroll of Spatial Mending
+					},
+				}),
+				n(createHeader({	-- Tier 4
+					readable = "Comprehension - Tier 4",
+					icon = 237446,
+					text = {
+						en = "Tier 4",
+						de = "Stufe 4",
+						es = "Nivel 4",
+						mx = "Nivel 4",
+						fr = "Étage 4",
+						it = "Livello 4",
+						ko = "층 4",
+						pt = "Nível 4",
+						ru = "Уровень 4",
+						cn = "等级4",
+						tw = "等級 4",
+					},
+				}), {
+					cost = {
+						{ "i", 211779, 1 },	-- Comprehension Charm
+						{ "i", 281015, 1 },	-- Scroll: DOST OREM
+						{ "i", 281016, 1 },	-- Scroll: FORGOT HOOF THUD
+						{ "i", 281017, 1 },	-- Scroll: KEEP CLEF FOCI
+						{ "i", 281018, 1 },	-- Scroll: RARE SERVICHI RADAR
+					},
+					groups = {
+						i(277504),	-- Scroll of Wit
+						i(276632, {	-- Wit's Edge
+							cost = {
+								{ "i", 277504, 1 },	-- Scroll of Wit
+								{ "i", 13964, 1 },	-- Witchblade
+							},
+						}),
 					},
 				}),
 			}),

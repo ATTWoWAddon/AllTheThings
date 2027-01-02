@@ -420,9 +420,13 @@ jobs:
               Pop-Location
             }
             $luaPath = Join-Path $fixture '.db/standard/00 - DB/AssetDB/sample.lua'
-            $actual = [IO.File]::ReadAllText($luaPath).Replace("`r`n", "`n")
+            # Decoding the fixture would hide a BOM. Check the LF separators and final LF as bytes.
+            $actual = [IO.File]::ReadAllBytes($luaPath)
             $expected = @('-- #if sample', '_.AssetDB = {', '[3]=1,', '[20]=1,', '};', '-- #endif', '') -join "`n"
-            if ($actual -cne $expected) { throw "AssetDB Builder produced unexpected Lua: $actual" }
+            $expectedBytes = [Text.UTF8Encoding]::new($false).GetBytes($expected)
+            if ([Convert]::ToBase64String($actual) -cne [Convert]::ToBase64String($expectedBytes)) {
+              throw 'AssetDB Builder produced unexpected Lua bytes.'
+            }
           }
           finally {
             Remove-Item -LiteralPath $fixture -Recurse -Force

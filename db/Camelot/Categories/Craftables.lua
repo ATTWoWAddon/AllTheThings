@@ -810,7 +810,7 @@ toy(18986,{requireSkill=20219})}),
 flt(200,{
 r(11454,{description="This recipe is crafted by Gnomish Engineers and given to Blacksmiths to learn so that the Blacksmith can craft the item needed by the Engineer.\n\nIf you are missing this recipe, ask a Gnomish Engineer to craft it for you.",itemID=10713,learnedAt=200,requireSkill=164,skillID=2938})}),
 flt(102,{
-toy(18660,{requireSkill=20219})}),
+toy(18660,{description="Any character can learn this toy, even without Engineering."})}),
 flt(53,{
 i(10725,{b=1,f=53,requireSkill=20219,spellID=23133}),
 i(10645,{b=1,f=53,requireSkill=20219,spellID=13278}),

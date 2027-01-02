@@ -322,7 +322,6 @@ root(ROOTS.Unsorted, {
 			i(279431),	-- Grassy Gloomcap
 			i(279432),	-- Cloudy Gloomcap
 			i(279433),	-- Deep Gloomcap
-			i(279436),	-- Lively Gloomcap
 			i(279437),	-- Faded Gloomcap
 			i(279441),	-- Crimson Gloomcap
 			i(279442),	-- Violet Gloomcap
@@ -536,7 +535,6 @@ root(ROOTS.Unsorted, {
 				i(274052),	-- Bandit's Sepia Highboot
 				i(274053),	-- Bandit's Grassy Highboot
 				i(274055),	-- Bandit's Deep Highboot
-				i(274058),	-- Bandit's Lively Highboot
 				i(274059),	-- Bandit's Faded Highboot
 				i(274063),	-- Bandit's Crimson Highboot
 				i(274064),	-- Bandit's Violet Highboot
@@ -555,7 +553,6 @@ root(ROOTS.Unsorted, {
 				i(274622),	-- Gunslinger's Sepia Lid
 				i(274623),	-- Gunslinger's Grassy Lid
 				i(274625),	-- Gunslinger's Deep Lid
-				i(274628),	-- Gunslinger's Lively Lid
 				i(274629),	-- Gunslinger's Faded Lid
 				i(274633),	-- Gunslinger's Crimson Lid
 				i(274634),	-- Gunslinger's Violet Lid
@@ -608,7 +605,6 @@ root(ROOTS.Unsorted, {
 					i(270293),	-- Crown of Crimson Springflowers
 					i(270285),	-- Crown of Deep Springflowers
 					i(270283),	-- Crown of Grassy Springflowers
-					i(270288),	-- Crown of Lively Springflowers
 					i(270281),	-- Crown of Sepia Springflowers
 					i(270294),	-- Crown of Violet Springflowers
 				}),

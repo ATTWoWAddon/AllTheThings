@@ -104,10 +104,15 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.BLASTED_LANDS, {
 				qg = 3546,	-- Bernie Heisten
 				coord = { 63.4, 16.8, MAP.BLASTED_LANDS },
 				timeline = { TIMELINE.ADDED_1_60_1 },
+				races = ALLIANCE_ONLY,
 				lvl = 46,
 				groups = {
 					objective(1, {	-- 0/10 Redstone Basilisk Scale
 						provider = { "i", 280181 },	-- Redstone Basilisk Scale
+						crs = {
+							5990,	-- Redstone Basilisk
+							5991,	-- Redstone Crystalhide
+						},
 					}),
 				},
 			}),

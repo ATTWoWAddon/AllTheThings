@@ -54,6 +54,29 @@ instanceroot(240, {	-- Wailing Caverns
 					groups = {
 						objective(1, {	-- 0/20 Deviate Hide
 							provider = { "i", 6443 },	-- Deviate Hide
+							crs = {
+								5048,	-- Deviate Adder
+								3630,	-- Deviate Coiler
+								3632,	-- Deviate Creeper
+								5053,	-- Deviate Crocolisk
+								5056,	-- Deviate Dreadfang
+								5912,	-- Deviate Faerie Dragon
+								3637,	-- Deviate Guardian
+								3641,	-- Deviate Lurker
+								5762,	-- Deviate Moccasin
+								8886,	-- Deviate Python
+								3636,	-- Deviate Ravager
+								5761,	-- Deviate Shambler
+								3633,	-- Deviate Slayer
+								3634,	-- Deviate Stalker
+								3631,	-- Deviate Stinglash
+								5756,	-- Deviate Venomwing
+								5755,	-- Deviate Viper
+								3653,	-- Kresh
+								3654,	-- Mutanus the Devourer
+								3674,	-- Skum
+								5775,	-- Verdan the Everliving
+							},
 						}),
 						i(6480),	-- Slick Deviate Leggings
 						i(918),	-- Deviate Hide Pack
@@ -136,8 +159,10 @@ instanceroot(240, {	-- Wailing Caverns
 						objective(1, {	-- 0/10 Serpentbloom
 							providers = {
 								{ "i", 5339 },	-- Serpentbloom
+								{ "o", 13874 },	-- Serpentbloom
 								{ "o", 13891 },	-- Serpentbloom
 							},
+							coord = { 52.0, 55.2, KALIMDOR },	-- The cave outside the dungeon reports the Kalimdor map
 						}),
 						i(10919),	-- Apothecary Gloves
 					},
@@ -159,9 +184,15 @@ instanceroot(240, {	-- Wailing Caverns
 					},
 				}),
 				q(6981, {	-- The Glowing Shard
-					provider = { "i", 10441 },	-- Glowing Shard
-					qg = 3442,	-- Sputtervalve <Tinkers' Union>
-					coord = { 63.0, 37.2, THE_BARRENS },
+					qs = 10441,	-- Glowing Shard (QS!)
+					provider = { "n", 8418 },	-- Falla Sagewind
+					coord = { 48.2, 32.8, THE_BARRENS },
+					groups = {
+						objective(1, {	-- 0/1 Speak with someone in Ratchet about the Glowing Shard
+							provider = { "n", 3442 },	-- Sputtervalve <Tinkers' Union>
+							coord = { 63.0, 37.2, THE_BARRENS },
+						}),
+					},
 				}),
 			},
 		}),
@@ -186,9 +217,7 @@ instanceroot(240, {	-- Wailing Caverns
 			}),
 		}),
 		n(ZONE_DROPS, {
-			i(6443, {	-- Deviate Hide
-				description = [[~L.DROPS_FROM_DEVIATE_CREATURES_IN_THE_WAILING_CAVERNS_DESCRIPTION]],
-			}),
+
 			n(3840, {	-- Druid of the Fang
 				i(10413),	-- Gloves of the Fang
 			}),

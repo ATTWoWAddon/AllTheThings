@@ -2410,6 +2410,7 @@ maproot(EASTERN_KINGDOMS, HILLSBRAD_FOOTHILLS, {
 				coord = { 74.2, 7.5, STORMWIND_CITY },
 				timeline = { REMOVED_4_0_3 },
 				races = ALLIANCE_ONLY,
+				lvl = 20,
 			}),
 			q(546, {	-- Souvenirs of Death
 				sourceQuest = 527,	-- Battle of Hillsbrad (1/7)

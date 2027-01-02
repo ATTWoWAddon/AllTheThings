@@ -1174,6 +1174,13 @@ app:CreateWindow("Auctions", {
 		end
 		handlers.AUCTION_ITEM_LIST_UPDATE = ProcessAuctions;
 		handlers.REPLICATE_ITEM_LIST_UPDATE = ProcessAuctions;
+		-- Only visible windows are updated when something is collected or removed, and auctions are usually learned at the
+		-- mailbox or a vendor, with the Auction House closed: have the list updated in full the next time it is shown
+		local function UpdateOnNextShow()
+			if not self:IsVisible() then self.HasPendingUpdate = true; end
+		end
+		self:AddEventHandler("OnThingCollected", UpdateOnNextShow);
+		self:AddEventHandler("OnThingRemoved", UpdateOnNextShow);
 		-- Closing the Auction House before the scan data arrives loses the scan (and its cooldown): say so
 		local scanCloser = CreateFrame("Frame");
 		pcall(scanCloser.RegisterEvent, scanCloser, "AUCTION_HOUSE_CLOSED");
