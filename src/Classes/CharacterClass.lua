@@ -420,7 +420,7 @@ end);
 ---@param character ATTCharacterIdentity? # Saved label and realm. Missing labels use "???".
 ---@param realmName string # Exact local realm name returned by GetRealmName.
 ---@param normalizedRealmName string # Normalized local realm name returned by GetNormalizedRealmName.
----@param stripRealm boolean? # Also remove a remote saved realm when it is already shown by a group heading.
+---@param stripRealm boolean? # Hide remote realm suffixes by preference or when already shown in a group heading.
 ---@return string displayName # Saved UI text with the matching realm suffix omitted, retaining colors and quantities.
 function app.GetCharacterDisplayName(character, realmName, normalizedRealmName, stripRealm)
 	if not character then return "???"; end
@@ -429,6 +429,9 @@ function app.GetCharacterDisplayName(character, realmName, normalizedRealmName, 
 	if not realm then return text; end
 	if realm ~= "" and realm ~= realmName and realm ~= normalizedRealmName then
 		if not stripRealm then return text; end
+		-- Older Forever records can store a surname in the realm field. On a client that hides
+		-- realms, only shorten cached labels when the saved name already includes a surname.
+		if app.IsForever and realmName == "" and not (character.name and character.name:find("%S%s+%S")) then return text; end
 		realmName, normalizedRealmName = realm, realm;
 	end
 	-- Keep class colors and stack counts outside the literal suffix comparison.

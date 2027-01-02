@@ -324,6 +324,8 @@ local function BuildKnownByInfoForKind(tooltipInfo, kind)
 		-- Each setting controls its own grouping and sorting dimension.
 		local groupByRealm = settings:GetTooltipSetting("GroupByRealm");
 		local groupByFaction = settings:GetTooltipSetting("GroupByFaction");
+		-- A ruleset heading on Forever does not repeat a saved realm, so the checkbox still applies.
+		local stripRealm = (groupByRealm and realmName ~= "") or not settings:GetTooltipSetting("ShowRealmNames");
 		if groupByRealm or groupByFaction then
 			-- Compute the visible heading once per row and reuse it for sorting and grouping.
 			local labels;
@@ -370,7 +372,7 @@ local function BuildKnownByInfoForKind(tooltipInfo, kind)
 						FlushGroup();
 						realm, faction = characterRealm, characterFaction;
 					end
-					tinsert(names, GetCharacterDisplayName(character, realmName, normalizedRealmName, groupByRealm and realmName ~= ""));
+					tinsert(names, GetCharacterDisplayName(character, realmName, normalizedRealmName, stripRealm));
 				end
 			end
 			FlushGroup();
@@ -378,7 +380,7 @@ local function BuildKnownByInfoForKind(tooltipInfo, kind)
 			app.Sort(knownBy, app.SortDefaults.name);
 			local names = {};
 			for _,character in ipairs(knownBy) do
-				tinsert(names, GetCharacterDisplayName(character, realmName, normalizedRealmName));
+				tinsert(names, GetCharacterDisplayName(character, realmName, normalizedRealmName, stripRealm));
 			end
 			tooltipInfo[#tooltipInfo+1] = { left = kind:format(table.concat(names, ", ")), wrap = true, color = app.Colors.TooltipDescription }
 		end
@@ -553,11 +555,12 @@ local function ProcessForKnownBy(t, reference, tooltipInfo)
 					color = app.Colors.TooltipDescription,
 				}
 				local realmName, normalizedRealmName = GetRealmName(), GetNormalizedRealmName();
+				local stripRealm = not settings:GetTooltipSetting("ShowRealmNames");
 				for i,data in ipairs(knownBy) do
 					local character = data[1];
 					tooltipInfo[#tooltipInfo+1] = {
 						---@diagnostic disable-next-line: undefined-field
-						left = "  " .. GetCharacterDisplayName(character, realmName, normalizedRealmName),
+						left = "  " .. GetCharacterDisplayName(character, realmName, normalizedRealmName, stripRealm),
 						right = data[2] .. " / " .. data[3],
 					}
 				end
