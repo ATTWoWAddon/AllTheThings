@@ -44,6 +44,11 @@ local sections = {
 	{ title = L.TOOLTIPS_GROUP_CONTENTS, options = {
 		{ type = "check", key = "SummarizeThings", text = L.SUMMARIZE_CHECKBOX, tooltip = L.SUMMARIZE_CHECKBOX_TOOLTIP, requires = ENABLED },
 		{ type = "slider", name = "ATTSummarizeThingsSlider", key = "ContainsCount", advanced = true, search = L.SUMMARIZE_CHECKBOX, tooltip = L.CONTAINS_SLIDER_TOOLTIP, min = 1, max = 40, step = 1, format = "%.0f", indent = 1, requires = SUMMARIZE },
+		-- Limit nested rows independently of the total above.
+		{ type = "slider", name = "ATTContainsChildLimitSlider", key = "ContainsChildLimit", advanced = true,
+			text = rawget(L, "CONTAINS_CHILD_LIMIT_LABEL") or "Max subentries per parent (0 = unlimited)",
+			tooltip = rawget(L, "CONTAINS_CHILD_LIMIT_TOOLTIP") or "Limit the number of direct children shown under each entry in Contains. The total limit still applies to all rows, including top-level entries.",
+			min = 0, max = 40, step = 1, format = "%.0f", indent = 1, requires = SUMMARIZE },
 		-- CRIEVE NOTE: This feature is kinda neat, but really only makes sense for Classic.
 		app.IsClassic and { type = "check", key = "Show:CraftedItems", advanced = true, text = L.SHOW_CRAFTED_ITEMS_CHECKBOX, tooltip = L.SHOW_CRAFTED_ITEMS_CHECKBOX_TOOLTIP, indent = 1, requires = SUMMARIZE },
 		app.IsClassic and { type = "check", key = "Show:Recipes", advanced = true, text = L.SHOW_RECIPES_CHECKBOX, tooltip = L.SHOW_RECIPES_CHECKBOX_TOOLTIP, indent = 1, requires = SUMMARIZE },
