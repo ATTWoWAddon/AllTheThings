@@ -60,7 +60,7 @@ local THERE_ARE_A_FEW_MAWSWORN_CACHES_THAT_ARE_DESCRIPTION = createLocalizationS
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "有一些渊誓宝箱只能通过抓钩到达，但使用任务|cFF349cff《制定计划》|r中的过载百夫长会让这个成就容易得多。\n\n使用百夫长的|cFFFFFFFF净步飞升|r技能翻越墙壁，到达渊誓宝箱处。",
+		cn = "有一些渊誓宝箱单靠抓钩就能到达，但使用任务|cFF349cff《携手制定计划》|r中的过载百夫长会让这个成就容易得多。\n\n使用百夫长的|cFFFFFFFF净步飞升|r技能翻越墙壁，到达渊誓宝箱处。",
 		-- TODO: tw = "",
 	},
 });
@@ -78,7 +78,7 @@ local MAD_MAW_CONSTRUCT_WILL_SPAWN_IN_OR_AROUND_DESCRIPTION = createLocalization
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "在拾取另一枚|cFF1eff00四分五裂的远古指环|r后，疯狂的噬渊构造体会在破灭堡内或周边刷新。它刷新后，你只有很短的时间在它消失前将其击杀。",
+		cn = "在拾取另一块|cFF1eff00四分之一枚远古戒指|r后，疯狂的噬渊构造体会在破灭堡内或周边刷新。它刷新后，你只有很短的时间在它消失前将其击杀。",
 		-- TODO: tw = "",
 	},
 });
@@ -96,7 +96,7 @@ local THIS_RING_CAN_BE_FOUND_IN_PERDITION_HOLD_DESCRIPTION = createLocalizationS
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "在拾取另一枚|cFF1eff00四分五裂的远古指环|r后，可以在破灭堡找到这枚指环。",
+		cn = "在拾取另一块|cFF1eff00四分之一枚远古戒指|r后，可以在破灭堡找到这枚指环。",
 		-- TODO: tw = "",
 	},
 });
@@ -114,7 +114,7 @@ local THIS_ITEM_WILL_START_DROPPING_DURING_OR_AFTER_DESCRIPTION = createLocaliza
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "该物品会在任务|cFF349cff《制定计划》|r进行期间或完成后开始掉落。",
+		cn = "该物品会在任务|cFF349cff《携手制定计划》|r进行期间或完成后开始掉落。",
 		-- TODO: tw = "",
 	},
 });

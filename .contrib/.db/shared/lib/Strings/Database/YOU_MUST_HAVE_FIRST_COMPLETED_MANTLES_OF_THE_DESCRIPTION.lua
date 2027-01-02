@@ -13,7 +13,7 @@ YOU_MUST_HAVE_FIRST_COMPLETED_MANTLES_OF_THE_DESCRIPTION = createLocalizationStr
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "你必须先完成“黎明披风”才能购买此物品。",
+		cn = "你必须先完成“黎明衬肩”才能购买此物品。",
 		-- TODO: tw = "",
 	},
 });

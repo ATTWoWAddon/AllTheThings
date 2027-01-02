@@ -17,7 +17,7 @@ local YOU_WILL_NEED_OF_THESE_TORCHES_TO_COMPLETE_DESCRIPTION = createLocalizatio
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "你需要10支这样的火炬才能完成|cffffff00火炬杂耍者|r成就。",
+		cn = "你需要10支这样的火炬才能完成|cffffff00火炬杂耍|r成就。",
 		-- TODO: tw = "",
 	},
 });
@@ -107,7 +107,7 @@ local YOU_NEED_THE_MANTLE_OF_THE_FIRE_FESTIVAL_DESCRIPTION = createLocalizationS
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "你需要火焰节披肩、夏日祭服和夏日凉鞋来凑齐仲夏火焰节套装。",
+		cn = "你需要火焰节衬肩、夏日外衣和夏日拖鞋来凑齐仲夏火焰节套装。",
 		-- TODO: tw = "",
 	},
 });

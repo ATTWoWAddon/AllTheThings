@@ -53,7 +53,7 @@ local THIS_QUEST_IS_OFFERED_AS_A_REPLACEMENT_TO_DESCRIPTION = createLocalization
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "如果你放弃了|cFFFFD700前往凋零之地|r（28142），此任务会作为替代任务提供。",
+		cn = "如果你放弃了|cFFFFD700前往暮光凋零法阵|r（28142），此任务会作为替代任务提供。",
 		-- TODO: tw = "",
 	},
 });
@@ -71,7 +71,7 @@ local THIS_QUEST_POPS_UP_AND_GETS_AUTO_ACCEPTED_DESCRIPTION = createLocalization
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "完成|cFFFFD700年迈的女巫|r（28140）后，此任务会弹出并自动接受。\n如果你放弃了此任务，可以从拉科塔·风歌处获得替代任务|cFFFFD700前往凋零之地|r（28143）。",
+		cn = "完成|cFFFFD700巫婆长老|r（28140）后，此任务会弹出并自动接受。\n如果你放弃了此任务，可以从拉科塔·风歌处获得替代任务|cFFFFD700前往暮光凋零法阵|r（28143）。",
 		-- TODO: tw = "",
 	},
 });

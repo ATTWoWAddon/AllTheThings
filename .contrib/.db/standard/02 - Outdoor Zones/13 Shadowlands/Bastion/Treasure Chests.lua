@@ -179,7 +179,7 @@ local FOUND_SCATTERED_AROUND_THE_ZONE_THE_RIPE_PURIAN_DESCRIPTION = createLocali
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "散布在该区域各处。成熟的普里安用于打开银色保险箱和执事的金箱子。",
+		cn = "散布在该区域各处。熟透的莲榴用于打开银色保险箱和执事的金箱子。",
 		-- TODO: tw = "",
 	},
 });
@@ -233,7 +233,7 @@ local ASK_ELIOS_ABOUT_THE_STEWARD_OF_THE_DAY_DESCRIPTION = createLocalizationStr
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "向伊利亚斯询问当日执事，他会把其位置标记在你的地图上。带一颗成熟的普里安给那位执事，然后你就可以回来拾取宝箱了。",
+		cn = "向伊利亚斯询问当日执事，他会把其位置标记在你的地图上。带一颗熟透的莲榴给那位执事，然后你就可以回来拾取宝箱了。",
 		-- TODO: tw = "",
 	},
 });

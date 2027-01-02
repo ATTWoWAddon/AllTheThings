@@ -71,7 +71,7 @@ local ONLY_AVAILABLE_WHEN_THE_SWARMING_SOULS_WORLD_QUEST_DESCRIPTION = createLoc
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "仅在|cFFFFD700蜂拥的灵魂|r世界任务激活时可用。将迷失的灵魂交给宣罪祭司时，有几率生成该稀有。",
+		cn = "仅在|cFFFFD700蜂拥的灵魂|r世界任务激活时可用。将迷失的灵魂交给宣罪祭师时，有几率生成该稀有。",
 		-- TODO: tw = "",
 	},
 });

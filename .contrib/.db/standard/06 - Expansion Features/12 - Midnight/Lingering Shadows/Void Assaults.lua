@@ -107,7 +107,7 @@ local DIALOGUE_BECOMES_AVAILABLE_AFTER_COMPLETING_SEEKING_KNOWLEDGE_WE_DESCRIPTI
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "完成“探寻知识 第 2 周（共 5 周）：仪式化奥术”（96441）后开放对话。",
+		cn = "完成“求知若渴：仪式化奥术”（96441，第 2 周/共 5 周）后开放对话。",
 		-- TODO: tw = "",
 	},
 });

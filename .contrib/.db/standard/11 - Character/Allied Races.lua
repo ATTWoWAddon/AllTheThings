@@ -35,7 +35,7 @@ local THE_QUESTGIVER_WILL_APPEAR_CLOSE_TO_WHERE_YOU_DESCRIPTION = createLocaliza
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "取决于哪套任务是你第二组完成的，任务给予者会出现在你交付|cFFFFD700万物平衡|r或|cFFFFD700交给赖特|r的位置附近。",
+		cn = "取决于哪套任务是你第二组完成的，任务给予者会出现在你交付|cFFFFD700平衡存乎于万物|r或|cFFFFD700成功取货|r的位置附近。",
 		-- TODO: tw = "",
 	},
 });
@@ -53,7 +53,7 @@ local MUST_BE_EXALTED_WITH_VOLDUNAI_AND_COMPLETE_THE_DESCRIPTION = createLocaliz
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "必须与|cFFFFD700沃顿奈|r达到崇拜，并完成|cFFFFD700沙海秘辛|r成就。",
+		cn = "必须与|cFFFFD700沃顿奈|r达到崇拜，并完成|cFFFFD700深埋于沙的秘密|r成就。",
 		-- TODO: tw = "",
 	},
 });

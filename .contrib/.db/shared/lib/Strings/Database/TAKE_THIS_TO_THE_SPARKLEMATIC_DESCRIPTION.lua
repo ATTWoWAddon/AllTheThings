@@ -13,7 +13,7 @@ TAKE_THIS_TO_THE_SPARKLEMATIC_DESCRIPTION = createLocalizationString({
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "把这个拿到闪亮清洁机5200那里。",
+		cn = "把这个拿到超级清洁器5200型那里。",
 		-- TODO: tw = "",
 	},
 });

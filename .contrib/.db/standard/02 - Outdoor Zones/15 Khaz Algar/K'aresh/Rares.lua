@@ -53,7 +53,7 @@ local RARE_CAN_BE_SUMMONED_AND_KILLED_ONLY_DURING_DESCRIPTION = createLocalizati
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "只有在“吞噬者进攻：绿洲”期间，才能召唤并击杀该稀有怪。",
+		cn = "只有在“吞噬者攻击：绿洲”期间，才能召唤并击杀该稀有怪。",
 		-- TODO: tw = "",
 	},
 });
@@ -107,7 +107,7 @@ local RARE_CAN_BE_SUMMONED_AND_KILLED_ONLY_DURING_C271A_DESCRIPTION = createLoca
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "只有在“吞噬者进攻：生态穹顶：普里穆斯”期间，才能召唤并击杀该稀有怪。",
+		cn = "只有在“吞噬者攻击：尊主生态圆顶”期间，才能召唤并击杀该稀有怪。",
 		-- TODO: tw = "",
 	},
 });
@@ -125,7 +125,7 @@ local RARE_CAN_BE_SUMMONED_AND_KILLED_ONLY_DURING_C78AA_DESCRIPTION = createLoca
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "只有在“吞噬者进攻：中庭”期间，才能召唤并击杀该稀有怪。",
+		cn = "只有在“吞噬者攻击：中庭”期间，才能召唤并击杀该稀有怪。",
 		-- TODO: tw = "",
 	},
 });
@@ -143,7 +143,7 @@ local RARE_CAN_BE_SUMMONED_AND_KILLED_ONLY_DURING_0B30B_DESCRIPTION = createLoca
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "只有在“吞噬者进攻：塔扎维什”期间，才能召唤并击杀该稀有怪。",
+		cn = "只有在“吞噬者攻击：塔扎维什”期间，才能召唤并击杀该稀有怪。",
 		-- TODO: tw = "",
 	},
 });
@@ -161,7 +161,7 @@ local DEVOURED_ENERGY_PODS_CAN_BE_OBTAINED_BY_KILLING_DESCRIPTION = createLocali
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "|cff1eff00被吞噬的能量荚|r可通过击杀“吞噬者进攻”中的稀有精英首领获得。\n每个战团每周每个稀有精英可获得1个能量荚。",
+		cn = "|cff1eff00被吞噬的能量荚|r可通过击杀“吞噬者攻击”中的稀有精英首领获得。\n每个战团每周每个稀有精英可获得1个能量荚。",
 		-- TODO: tw = "",
 	},
 });

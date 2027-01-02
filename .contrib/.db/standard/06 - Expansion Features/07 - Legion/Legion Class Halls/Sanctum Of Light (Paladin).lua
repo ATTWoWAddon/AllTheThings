@@ -179,7 +179,7 @@ local THESE_MOUNTS_ARE_ONLY_AVAILABLE_TO_PALADINS_WHO_DESCRIPTION = createLocali
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "|c808080FA这些坐骑仅供完成了职业坐骑战役任务|r |cFFFFD700暗影涌动|r |c808080FA的圣骑士使用。",
+		cn = "|c808080FA这些坐骑仅供完成了职业坐骑战役任务|r |cFFFFD700阴影中的骚动|r |c808080FA的圣骑士使用。",
 		-- TODO: tw = "",
 	},
 });

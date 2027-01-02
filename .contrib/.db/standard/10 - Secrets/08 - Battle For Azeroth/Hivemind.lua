@@ -17,7 +17,7 @@ local BELOW_IS_A_DETAILED_EXPLANATION_ON_HOW_TO_DESCRIPTION = createLocalization
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "以下是获取蜂巢意识坐骑的详细说明。\n\n***这个秘密需要你启用调试模式才能看到这些步骤。要启用调试模式，右键点击小地图上的 ATT 图标，进入常规选项卡，然后勾选“|Cff15abff调试模式|r |cFFFFFFFF（显示全部）|r”复选框。***",
+		cn = "以下是获取主脑坐骑的详细说明。\n\n***这个秘密需要你启用调试模式才能看到这些步骤。要启用调试模式，右键点击小地图上的 ATT 图标，进入常规选项卡，然后勾选“|Cff15abff调试模式|r |cFFFFFFFF（显示全部）|r”复选框。***",
 		-- TODO: tw = "",
 	},
 });
@@ -71,7 +71,7 @@ local STEP_HIVEMIND_REQUIRES_A_FIVE_MAN_GROUP_FOUR_DESCRIPTION = createLocalizat
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "|cFFFFFFFF第3步：|r 蜂巢意识需要五人小队。四名成员必须各自收集一副不同的单片眼镜，小队才能继续这个秘密。",
+		cn = "|cFFFFFFFF第3步：|r 主脑需要五人小队。四名成员必须各自收集一副不同的单片眼镜，小队才能继续这个秘密。",
 		-- TODO: tw = "",
 	},
 });
@@ -287,7 +287,7 @@ local EXCHANGE_THE_FOLLOWING_ITEMS_WITH_THE_NPC_UNTIL_DESCRIPTION = createLocali
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "用以下物品与该非玩家角色兑换，直到获得 5 份|cFFFFD700闪耀鱼人润肤乳|r。\n",
+		cn = "用以下物品与该非玩家角色兑换，直到获得 5 份|cFFFFD700闪烁的鱼人皮润滑剂|r。\n",
 		-- TODO: tw = "",
 	},
 });
@@ -305,7 +305,7 @@ local EXCHANGE_THE_FOLLOWING_ITEMS_WITH_THE_NPC_UNTIL_23E1A_DESCRIPTION = create
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "用以下物品与该非玩家角色兑换，直到获得 50 份|cFFFFD700闪鳃闪光粉|r。\n",
+		cn = "用以下物品与该非玩家角色兑换，直到获得 50 份|cFFFFD700光鳞亮粉|r。\n",
 		-- TODO: tw = "",
 	},
 });
@@ -341,7 +341,7 @@ local STEP_PURCHASE_CAVITY_FREE_GREAT_SHARK_TOOTH_FROM_DESCRIPTION = createLocal
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "|cFFFFFFFF第2步：|r 购买 100 颗|cFFFFD700无蛀牙的巨型鲨鱼牙齿|r，出售者是|cFFFFD700暴躁的紫鳞鱼|r，他位于|cFFFFFFFF39.9, 77.6|r，具体在瓦丝琪尔的|cFFFFD700无底海渊|r。\n该非玩家角色在光渊海峡的海底附近游弋。\n",
+		cn = "|cFFFFFFFF第2步：|r 购买 100 颗|cFFFFD700无蛀牙的巨型鲨鱼牙齿|r，出售者是|cFFFFD700不稳定的紫鳞浮龙|r，他位于|cFFFFFFFF39.9, 77.6|r，具体在瓦丝琪尔的|cFFFFD700无底海渊|r。\n该非玩家角色在光渊海峡的海底附近游弋。\n",
 		-- TODO: tw = "",
 	},
 });
@@ -359,7 +359,7 @@ local STEP_PURCHASE_RAZOREEL_LARVA_FROM_MANTA_STARGAZER_AT_DESCRIPTION = createL
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "|cFFFFFFFF第3步：|r 购买 50 只|cFFFFD700剃刀鳗幼虫|r，出售者是|cFFFFD700观星蝠鲼|r，他位于|cFFFFFFFF54.3, 24.5|r，具体在瓦丝琪尔的|cFFFFD700烁光海床|r。\n该非玩家角色靠近海面，在烁光石窟附近徘徊。\n",
+		cn = "|cFFFFFFFF第3步：|r 购买 50 只|cFFFFD700剃刀鳗幼虫|r，出售者是|cFFFFD700观星鳐|r，他位于|cFFFFFFFF54.3, 24.5|r，具体在瓦丝琪尔的|cFFFFD700烁光海床|r。\n该非玩家角色靠近海面，在烁光石窟附近徘徊。\n",
 		-- TODO: tw = "",
 	},
 });
@@ -377,7 +377,7 @@ local STEP_PURCHASE_WELL_FED_DOCTOR_FISH_FROM_LIL_DESCRIPTION = createLocalizati
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "|cFFFFFFFF第4步：|r 购买 250 条|cFFFFD700饱食的医生鱼|r，出售者是|cFFFFD700小鲸鱼|r，他位于|cFFFFFFFF69.0, 47.86|r，具体在瓦丝琪尔的|cFFFFD700烁光海床|r。\n该非玩家角色靠近海底，就在瑟尔萨莱神殿废墟旁边。\n",
+		cn = "|cFFFFFFFF第4步：|r 购买 250 条|cFFFFD700饱食的医生鱼|r，出售者是|cFFFFD700小威利鲸|r，他位于|cFFFFFFFF69.0, 47.86|r，具体在瓦丝琪尔的|cFFFFD700烁光海床|r。\n该非玩家角色靠近海底，就在瑟尔萨莱神殿废墟旁边。\n",
 		-- TODO: tw = "",
 	},
 });
@@ -395,7 +395,7 @@ local STEP_PURCHASE_FRESHLY_MOLTED_CRAB_SKIN_FROM_GLOOMY_DESCRIPTION = createLoc
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "|cFFFFFFFF第5步：|r 购买 10 个|cFFFFD700刚蜕下的蟹壳|r，出售者是|cFFFFD700忧郁蓝鳍鱼|r，他位于|cFFFFFFFF65.9, 43.2|r，具体在瓦丝琪尔的|cFFFFD700无底海渊|r。\n该非玩家角色位于海底，在深渊裂口的西南方向游动。\n",
+		cn = "|cFFFFFFFF第5步：|r 购买 10 个|cFFFFD700刚蜕下的蟹壳|r，出售者是|cFFFFD700阴暗的蓝鱼|r，他位于|cFFFFFFFF65.9, 43.2|r，具体在瓦丝琪尔的|cFFFFD700无底海渊|r。\n该非玩家角色位于海底，在深渊裂口的西南方向游动。\n",
 		-- TODO: tw = "",
 	},
 });
@@ -413,7 +413,7 @@ local STEP_PURCHASE_GLITTERGILL_GLITTER_FROM_OL_FISHBREATH_AT_DESCRIPTION = crea
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "|cFFFFFFFF第6步：|r 购买 50 份|cFFFFD700闪鳃闪光粉|r，出售者是|cFFFFD700老鱼腥|r，他位于|cFFFFFFFF60.3, 58.5|r，具体在瓦丝琪尔的|cFFFFD700柯尔普萨之森|r。\n该非玩家角色靠近海面，在虎鲸坟场的浮游生物周围游动。\n",
+		cn = "|cFFFFFFFF第6步：|r 购买 50 份|cFFFFD700光鳞亮粉|r，出售者是|cFFFFD700老鱼泡|r，他位于|cFFFFFFFF60.3, 58.5|r，具体在瓦丝琪尔的|cFFFFD700柯尔普萨之森|r。\n该非玩家角色靠近海面，在虎鲸坟场的浮游生物周围游动。\n",
 		-- TODO: tw = "",
 	},
 });
@@ -467,7 +467,7 @@ local STEP_PURCHASE_GIANT_GIANT_TOENAIL_CLIPPING_FROM_GLOOMY_DESCRIPTION = creat
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "|cFFFFFFFF第2步：|r 购买 2 片|cFFFFD700巨型巨人的趾甲剪片|r，出售者是|cFFFFD700忧郁蓝鳍鱼|r，他位于|cFFFFFFFF65.9, 43.2|r，具体在瓦丝琪尔的|cFFFFD700无底海渊|r。\n\n该非玩家角色位于海底，在深渊裂口的西南方向游动。\n",
+		cn = "|cFFFFFFFF第2步：|r 购买 2 片|cFFFFD700巨型巨人的趾甲剪片|r，出售者是|cFFFFD700阴暗的蓝鱼|r，他位于|cFFFFFFFF65.9, 43.2|r，具体在瓦丝琪尔的|cFFFFD700无底海渊|r。\n\n该非玩家角色位于海底，在深渊裂口的西南方向游动。\n",
 		-- TODO: tw = "",
 	},
 });
@@ -485,7 +485,7 @@ local STEP_PURCHASE_MAKRURA_EYE_FROM_LITTLE_CARP_AT_DESCRIPTION = createLocaliza
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "|cFFFFFFFF第3步：|r 购买 4 只|cFFFFD700龙虾人眼睛|r，出售者是|cFFFFD700小鲤鱼|r，他位于|cFFFFFFFF45.8, 17.0|r，具体在瓦丝琪尔的|cFFFFD700无底海渊|r。\n\n该非玩家角色靠近海底，在深鳍山脊一带游动。\n",
+		cn = "|cFFFFFFFF第3步：|r 购买 4 只|cFFFFD700龙虾人眼睛|r，出售者是|cFFFFD700小金鱼|r，他位于|cFFFFFFFF45.8, 17.0|r，具体在瓦丝琪尔的|cFFFFD700无底海渊|r。\n\n该非玩家角色靠近海底，在深鳍山脊一带游动。\n",
 		-- TODO: tw = "",
 	},
 });
@@ -503,7 +503,7 @@ local STEP_PURCHASE_ACCIDENTALLY_SEVERED_SEAHORSE_FIN_FROM_VOLATILE_DESCRIPTION 
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "|cFFFFFFFF第4步：|r 购买 1 片|cFFFFD700意外断落的海马鳍|r，出售者是|cFFFFD700暴躁的紫鳞鱼|r，他位于|cFFFFFFFF39.9, 77.6|r，具体在瓦丝琪尔的|cFFFFD700无底海渊|r。\n\n该非玩家角色在光渊海峡的海底附近游弋。\n",
+		cn = "|cFFFFFFFF第4步：|r 购买 1 片|cFFFFD700意外断落的海马鳍|r，出售者是|cFFFFD700不稳定的紫鳞浮龙|r，他位于|cFFFFFFFF39.9, 77.6|r，具体在瓦丝琪尔的|cFFFFD700无底海渊|r。\n\n该非玩家角色在光渊海峡的海底附近游弋。\n",
 		-- TODO: tw = "",
 	},
 });
@@ -521,7 +521,7 @@ local STEP_PURCHASE_SHINY_SEA_SERPENT_SCALE_FROM_CRIMSON_DESCRIPTION = createLoc
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "|cFFFFFFFF第5步：|r 购买 3 片|cFFFFD700闪亮的海蛇鳞片|r，出售者是|cFFFFD700赤红怒鱼|r，他位于|cFFFFFFFF53.8, 89.1|r，具体在瓦丝琪尔的|cFFFFD700烁光海床|r。\n\n该非玩家角色靠近海底，在贝耶拉兰山左侧游动。\n",
+		cn = "|cFFFFFFFF第5步：|r 购买 3 片|cFFFFD700闪亮的海蛇鳞片|r，出售者是|cFFFFD700深红怒鱼|r，他位于|cFFFFFFFF53.8, 89.1|r，具体在瓦丝琪尔的|cFFFFD700烁光海床|r。\n\n该非玩家角色靠近海底，在贝耶拉兰山左侧游动。\n",
 		-- TODO: tw = "",
 	},
 });
@@ -539,7 +539,7 @@ local STEP_PURCHASE_SYMBIOTIC_PLANKTON_FROM_MANTA_STARGAZER_AT_DESCRIPTION = cre
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "|cFFFFFFFF第6步：|r 购买 40 份|cFFFFD700共生浮游生物|r，出售者是|cFFFFD700观星蝠鲼|r，他位于|cFFFFFFFF53.8, 23.4|r，具体在瓦丝琪尔的|cFFFFD700烁光海床|r。\n\n该非玩家角色靠近海面，在烁光石窟附近徘徊。\n\n你只需要 2 片鳞片，多出来的可以放着等它消失。\n",
+		cn = "|cFFFFFFFF第6步：|r 购买 40 份|cFFFFD700共生浮游生物|r，出售者是|cFFFFD700观星鳐|r，他位于|cFFFFFFFF53.8, 23.4|r，具体在瓦丝琪尔的|cFFFFD700烁光海床|r。\n\n该非玩家角色靠近海面，在烁光石窟附近徘徊。\n\n你只需要 2 片鳞片，多出来的可以放着等它消失。\n",
 		-- TODO: tw = "",
 	},
 });
@@ -557,7 +557,7 @@ local EXCHANGE_THE_GLITTERGILL_GLITTER_AND_SYMBIOTIC_PLANKTON_FOR_DESCRIPTION = 
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "将|cFFFFD700闪鳃闪光粉|r和|cFFFFD700共生浮游生物|r兑换成 5 份|cFFFFD700闪耀鱼人润肤乳|r，交易对象是|cFFFFD700芬利·莫格顿爵士|r，他位于|cFFFFFFFF44.6, 20.2|r，具体在瓦丝琪尔的|cFFFFD700烁光海床|r。\n\n该非玩家角色位于海面上的一座小岛上，身处一座瞭望塔的塔顶。\n",
+		cn = "将|cFFFFD700光鳞亮粉|r和|cFFFFD700共生浮游生物|r兑换成 5 份|cFFFFD700闪烁的鱼人皮润滑剂|r，交易对象是|cFFFFD700芬利·莫格顿爵士|r，他位于|cFFFFFFFF44.6, 20.2|r，具体在瓦丝琪尔的|cFFFFD700烁光海床|r。\n\n该非玩家角色位于海面上的一座小岛上，身处一座瞭望塔的塔顶。\n",
 		-- TODO: tw = "",
 	},
 });
@@ -575,7 +575,7 @@ local EXCHANGE_THE_FOLLOWING_ITEMS_WITH_THE_NPC_UNTIL_7F097_DESCRIPTION = create
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "用以下物品与该非玩家角色兑换，直到获得 5 份|cFFFFD700强效腹足动物黏液|r。\n",
+		cn = "用以下物品与该非玩家角色兑换，直到获得 5 份|cFFFFD700强力的蜗牛粘液|r。\n",
 		-- TODO: tw = "",
 	},
 });
@@ -611,7 +611,7 @@ local STEP_PURCHASE_VANTUS_BLACK_SQUID_INK_FROM_OL_DESCRIPTION = createLocalizat
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "|cFFFFFFFF第2步：|r 购买 30 瓶|cFFFFD700万图斯黑鱿鱼墨汁|r，出售者是|cFFFFD700老鱼腥|r，他位于|cFFFFFFFF60.6, 60.0|r，具体在瓦丝琪尔的|cFFFFD700柯尔普萨之森|r。\n\n该非玩家角色靠近海面，在虎鲸坟场的浮游生物周围游动。\n",
+		cn = "|cFFFFFFFF第2步：|r 购买 30 瓶|cFFFFD700万图斯黑鱿鱼墨汁|r，出售者是|cFFFFD700老鱼泡|r，他位于|cFFFFFFFF60.6, 60.0|r，具体在瓦丝琪尔的|cFFFFD700柯尔普萨之森|r。\n\n该非玩家角色靠近海面，在虎鲸坟场的浮游生物周围游动。\n",
 		-- TODO: tw = "",
 	},
 });
@@ -647,7 +647,7 @@ local STEP_PURCHASE_ROCK_ENCRUSTED_WHELK_SHELL_FROM_VOLATILE_DESCRIPTION = creat
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "|cFFFFFFFF第4步：|r 购买 3 个|cFFFFD700覆满岩石的海螺壳|r，出售者是|cFFFFD700暴躁的紫鳞鱼|r，他位于|cFFFFFFFF39.9, 77.6|r，具体在瓦丝琪尔的|cFFFFD700无底海渊|r。\n\n该非玩家角色在光渊海峡的海底附近游弋。\n",
+		cn = "|cFFFFFFFF第4步：|r 购买 3 个|cFFFFD700覆满岩石的海螺壳|r，出售者是|cFFFFD700不稳定的紫鳞浮龙|r，他位于|cFFFFFFFF39.9, 77.6|r，具体在瓦丝琪尔的|cFFFFD700无底海渊|r。\n\n该非玩家角色在光渊海峡的海底附近游弋。\n",
 		-- TODO: tw = "",
 	},
 });
@@ -665,7 +665,7 @@ local STEP_PURCHASE_POTENT_GASTROPOD_GLOOP_FROM_LITTLE_CARP_DESCRIPTION = create
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "|cFFFFFFFF第5步：|r 购买 5 份|cFFFFD700强效腹足动物黏液|r，出售者是|cFFFFD700小鲤鱼|r，他位于|cFFFFFFFF45.8, 17.0|r，具体在瓦丝琪尔的|cFFFFD700无底海渊|r。\n\n该非玩家角色靠近海底，在深鳍山脊一带游动。\n",
+		cn = "|cFFFFFFFF第5步：|r 购买 5 份|cFFFFD700强力的蜗牛粘液|r，出售者是|cFFFFD700小金鱼|r，他位于|cFFFFFFFF45.8, 17.0|r，具体在瓦丝琪尔的|cFFFFD700无底海渊|r。\n\n该非玩家角色靠近海底，在深鳍山脊一带游动。\n",
 		-- TODO: tw = "",
 	},
 });
@@ -683,7 +683,7 @@ local EXCHANGE_THE_FOLLOWING_ITEMS_WITH_THE_NPC_UNTIL_AD529_DESCRIPTION = create
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "用以下物品与该非玩家角色兑换，直到获得 5 个|cFFFFD700捕获的空化气泡|r。\n",
+		cn = "用以下物品与该非玩家角色兑换，直到获得 5 个|cFFFFD700捕获的空穴气泡|r。\n",
 		-- TODO: tw = "",
 	},
 });
@@ -719,7 +719,7 @@ local STEP_PURCHASE_VERY_PRETTY_CORAL_FROM_LIL_WHALEY_DESCRIPTION = createLocali
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "|cFFFFFFFF第2步：|r 购买 300 个|cFFFFD700非常漂亮的珊瑚|r，出售者是|cFFFFD700小鲸鱼|r，他位于|cFFFFFFFF69.8, 46.6|r，具体在瓦丝琪尔的|cFFFFD700烁光海床|r。\n\n该非玩家角色靠近海底，就在瑟尔萨莱神殿废墟旁边。\n",
+		cn = "|cFFFFFFFF第2步：|r 购买 300 个|cFFFFD700非常漂亮的珊瑚|r，出售者是|cFFFFD700小威利鲸|r，他位于|cFFFFFFFF69.8, 46.6|r，具体在瓦丝琪尔的|cFFFFD700烁光海床|r。\n\n该非玩家角色靠近海底，就在瑟尔萨莱神殿废墟旁边。\n",
 		-- TODO: tw = "",
 	},
 });
@@ -737,7 +737,7 @@ local STEP_PURCHASE_IRIDESCENT_SHIMMERRAY_SKIN_FROM_OL_FISHBREATH_DESCRIPTION = 
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "|cFFFFFFFF第3步：|r 购买 100 张|cFFFFD700虹彩闪光鳐鱼皮|r，出售者是|cFFFFD700老鱼腥|r，他位于|cFFFFFFFF60.6, 60.0|r，具体在瓦丝琪尔的|cFFFFD700柯尔普萨之森|r。\n\n该非玩家角色靠近海面，在虎鲸坟场的浮游生物周围游动。\n",
+		cn = "|cFFFFFFFF第3步：|r 购买 100 张|cFFFFD700虹彩闪光鳐鱼皮|r，出售者是|cFFFFD700老鱼泡|r，他位于|cFFFFFFFF60.6, 60.0|r，具体在瓦丝琪尔的|cFFFFD700柯尔普萨之森|r。\n\n该非玩家角色靠近海面，在虎鲸坟场的浮游生物周围游动。\n",
 		-- TODO: tw = "",
 	},
 });
@@ -755,7 +755,7 @@ local STEP_PURCHASE_LUXUROUS_LUXSCALE_SCALE_FROM_CRIMSON_ANGERFISH_DESCRIPTION =
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "|cFFFFFFFF第4步：|r 购买 20 片|cFFFFD700奢华光鳞鱼鳞片|r，出售者是|cFFFFD700赤红怒鱼|r，他位于|cFFFFFFFF53.8, 88.4|r，具体在瓦丝琪尔的|cFFFFD700烁光海床|r。\n\n该非玩家角色靠近海底，在贝耶拉兰山左侧游动。\n",
+		cn = "|cFFFFFFFF第4步：|r 购买 20 片|cFFFFD700奢华光鳞鱼鳞片|r，出售者是|cFFFFD700深红怒鱼|r，他位于|cFFFFFFFF53.8, 88.4|r，具体在瓦丝琪尔的|cFFFFD700烁光海床|r。\n\n该非玩家角色靠近海底，在贝耶拉兰山左侧游动。\n",
 		-- TODO: tw = "",
 	},
 });
@@ -773,7 +773,7 @@ local STEP_PURCHASE_CAPTURED_CAVITATION_BUBBLE_FROM_THE_BLACKFISH_DESCRIPTION = 
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "|cFFFFFFFF第5步：|r 购买 5 个|cFFFFD700捕获的空化气泡|r，出售者是|cFFFFD700黑鱼|r，他位于|cFFFFFFFF16.0, 82.2|r，具体在瓦丝琪尔的|cFFFFD700无底海渊|r。\n\n该非玩家角色在废弃礁石的西南角附近。\n",
+		cn = "|cFFFFFFFF第5步：|r 购买 5 个|cFFFFD700捕获的空穴气泡|r，出售者是|cFFFFD700黑鱼|r，他位于|cFFFFFFFF16.0, 82.2|r，具体在瓦丝琪尔的|cFFFFD700无底海渊|r。\n\n该非玩家角色在废弃礁石的西南角附近。\n",
 		-- TODO: tw = "",
 	},
 });
@@ -827,7 +827,7 @@ local STEP_HIVEMIND_REQUIRES_A_FIVE_MAN_GROUP_FOUR_5F0F2_DESCRIPTION = createLoc
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "|cFFFFFFFF第3步：|r 蜂巢意识需要五人小队。四名成员必须各自收集一副不同的单片眼镜，小队才能继续这个秘密。你们必须在同一个队伍中，所有队员的战争模式设置必须相同（全开或全关）。持有不同单片眼镜的四名小队成员必须分别前往苏拉玛的四只不同枯法者处，而另一人则留在达拉然。",
+		cn = "|cFFFFFFFF第3步：|r 主脑需要五人小队。四名成员必须各自收集一副不同的单片眼镜，小队才能继续这个秘密。你们必须在同一个队伍中，所有队员的战争模式设置必须相同（全开或全关）。持有不同单片眼镜的四名小队成员必须分别前往苏拉玛的四只不同枯法者处，而另一人则留在达拉然。",
 		-- TODO: tw = "",
 	},
 });
@@ -935,7 +935,7 @@ local THE_DAMAGE_THE_PERSON_TOOK_FROM_TAKING_THE_DESCRIPTION = createLocalizatio
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "那个人拾取猫咪玩具时受到的伤害就是密码。每只猫按以下顺序各代表一个数量级：蓬松松饼太太 > 影子 > 喵喵 > 灰烬 > 贝拉，每抚摸一次，对应数位就加 1。",
+		cn = "那个人拾取猫咪玩具时受到的伤害就是密码。每只猫按以下顺序各代表一个数量级：松饼夫人 > 小影 > 咪咪 > 小灰 > 贝拉，每抚摸一次，对应数位就加 1。",
 		-- TODO: tw = "",
 	},
 });

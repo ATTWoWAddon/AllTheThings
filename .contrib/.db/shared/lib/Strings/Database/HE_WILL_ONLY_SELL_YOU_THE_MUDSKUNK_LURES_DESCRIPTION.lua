@@ -13,7 +13,7 @@ HE_WILL_ONLY_SELL_YOU_THE_MUDSKUNK_LURES_DESCRIPTION = createLocalizationString(
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "只有在你上交“纳特的卷尺”之后，他才会卖给你泥臭鼬诱饵。",
+		cn = "只有在你上交“纳特的卷尺”之后，他才会卖给你臭泥鱼诱饵。",
 		-- TODO: tw = "",
 	},
 });

@@ -17,7 +17,7 @@ local REQUIRES_RENOWN_MUST_CHOOSE_NEMEA_IN_THE_PRIDE_DESCRIPTION = createLocaliz
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "需要名望4。必须在“骄傲或团结”任务中选择涅墨亚才能获得此随从。",
+		cn = "需要名望4。必须在“狮群还是灵豹”任务中选择涅美娅才能获得此随从。",
 		-- TODO: tw = "",
 	},
 });
@@ -35,7 +35,7 @@ local REQUIRES_RENOWN_MUST_CHOOSE_PELODIS_IN_THE_PRIDE_DESCRIPTION = createLocal
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "需要名望4。必须在“骄傲或团结”任务中选择佩洛迪斯才能获得此随从。",
+		cn = "需要名望4。必须在“狮群还是灵豹”任务中选择佩罗迪斯才能获得此随从。",
 		-- TODO: tw = "",
 	},
 });

@@ -107,7 +107,7 @@ local THERE_IS_A_PHASING_ISSUE_WITH_THIS_CHEST_DESCRIPTION = createLocalizationS
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "这个宝箱存在位面问题——你必须站在宝箱右侧的图腾后面，从岩石处点击它。这有点棘手。如果你所在的位面是河湾，宝箱会消失——你需要处在至高岭位面。",
+		cn = "这个宝箱存在位面问题——你必须站在宝箱右侧的图腾后面，从岩石处点击它。这有点棘手。如果当前区域显示为河湾，宝箱就会消失。请调整站位，直到区域显示为至高岭。",
 		-- TODO: tw = "",
 	},
 });

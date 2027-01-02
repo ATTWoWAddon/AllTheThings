@@ -35,7 +35,7 @@ local THIS_PET_IS_OBTAINED_BY_DOING_THE_FOLLOWING_DESCRIPTION = createLocalizati
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "这只宠物可以通过以下方式获得：\n1. 完成成就‘学富五车’\n2. 使用新获得的玩具‘奥术魔法的学派——精通’，将你传送到紫罗兰城堡顶部的尖塔。\n3. 与大法师瓦格斯互动。",
+		cn = "这只宠物可以通过以下方式获得：\n1. 完成成就‘进修’\n2. 使用新获得的玩具‘奥术魔法的学派——精通’，将你传送到紫罗兰城堡顶部的尖塔。\n3. 与大法师瓦格斯互动。",
 		-- TODO: tw = "",
 	},
 });

@@ -17,7 +17,7 @@ local ONLY_AVAILABLE_WHILE_THE_DAILY_QUEST_COUNTING_ARGALI_DESCRIPTION = createL
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "仅在每日任务数盘羊(66698)开放期间可用。",
+		cn = "仅在每日任务数绒羊(66698)开放期间可用。",
 		-- TODO: tw = "",
 	},
 });
@@ -53,7 +53,7 @@ local THIS_GOOD_BAKAR_WONT_SHOW_UP_UNTIL_YOU_DESCRIPTION = createLocalizationStr
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "这只乖巴卡尔在你开始|cffffff00泰瓦恩的烦恼|r之前不会出现。",
+		cn = "这只乖巴卡尔在你开始|cffffff00泰瓦恩的纷扰|r之前不会出现。",
 		-- TODO: tw = "",
 	},
 });

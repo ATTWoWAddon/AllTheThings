@@ -71,7 +71,7 @@ local CAN_BE_FOUND_IN_SECRET_FISH_BUBBLES_ANYWHERE_DESCRIPTION = createLocalizat
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "可在暗影国度各区域的秘密鱼气泡中找到。必须佩戴秘密鱼护目镜才能看到并拾取这些气泡。",
+		cn = "可在暗影国度各区域的秘密鱼气泡中找到。必须佩戴隐秘之鱼护目镜才能看到并拾取这些气泡。",
 		-- TODO: tw = "",
 	},
 });
@@ -107,7 +107,7 @@ local OFFERED_PRIOR_TO_COMPLETING_ANY_ZONE_META_QUEST_DESCRIPTION = createLocali
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "在完成任何区域主线任务之前提供。",
+		cn = "尚未完成任何区域援助总任务时提供。",
 		-- TODO: tw = "",
 	},
 });
@@ -125,7 +125,7 @@ local OFFERED_AFTER_COMPLETING_ZONE_META_QUEST_DESCRIPTION = createLocalizationS
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "完成 1 个区域主线任务后提供。",
+		cn = "完成 1 个区域援助总任务后提供。",
 		-- TODO: tw = "",
 	},
 });
@@ -143,7 +143,7 @@ local OFFERED_AFTER_COMPLETING_ZONE_META_QUESTS_DESCRIPTION = createLocalization
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "完成 2 个区域主线任务后提供。",
+		cn = "完成 2 个区域援助总任务后提供。",
 		-- TODO: tw = "",
 	},
 });
@@ -161,7 +161,7 @@ local OFFERED_AFTER_COMPLETING_ZONE_META_QUESTS_1CEFB_DESCRIPTION = createLocali
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "完成 3 个区域主线任务后提供。",
+		cn = "完成 3 个区域援助总任务后提供。",
 		-- TODO: tw = "",
 	},
 });

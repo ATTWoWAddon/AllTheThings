@@ -17,7 +17,7 @@ local ONLY_AVAILABLE_IF_YOUVE_DONE_ADVANCING_THE_EFFORT_DESCRIPTION = createLoca
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "仅当你在第 1 周完成了“推进行动”后才可用。",
+		cn = "仅当你在第 1 周完成了“挺进战线”后才可用。",
 		-- TODO: tw = "",
 	},
 });

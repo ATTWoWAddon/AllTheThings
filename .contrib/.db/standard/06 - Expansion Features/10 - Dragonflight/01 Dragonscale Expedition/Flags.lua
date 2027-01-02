@@ -17,7 +17,7 @@ local REQUIRES_RESEARCH_CARTOGRAPHERS_FLAG_AT_EXPEDITION_SUPPLY_KIT_DESCRIPTION 
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "需要在远征补给包处取得制图师研究旗帜。",
+		cn = "需要先在探险队补给包中研究“制图师的旗帜”。",
 		-- TODO: tw = "",
 	},
 });

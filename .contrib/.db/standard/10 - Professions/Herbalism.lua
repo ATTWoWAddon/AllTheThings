@@ -71,7 +71,7 @@ local FARM_AROUND_AETHRILS_TO_MAKE_THIS_QUEST_SPAWN_DESCRIPTION = createLocaliza
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "采集大约1000-4000个安瑟瑞尔，即可使此任务刷新。",
+		cn = "采集大约1000-4000个安瑟瑞尔花，即可使此任务刷新。",
 		-- TODO: tw = "",
 	},
 });
@@ -89,7 +89,7 @@ local FARM_AROUND_DREAMLEAVES_TO_MAKE_THIS_QUEST_SPAWN_DESCRIPTION = createLocal
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "采集大约1000-4000株梦叶草，即可使此任务刷新。",
+		cn = "采集大约1000-4000株入梦叶，即可使此任务刷新。",
 		-- TODO: tw = "",
 	},
 });
@@ -143,7 +143,7 @@ local FARM_AROUND_FJARNSKAGGLS_TO_MAKE_THIS_QUEST_SPAWN_DESCRIPTION = createLoca
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "采集大约1000-4000株峡湾草，即可使此任务刷新。",
+		cn = "采集大约1000-4000株夏斯卡格草，即可使此任务刷新。",
 		-- TODO: tw = "",
 	},
 });
@@ -233,7 +233,7 @@ local THIS_CAN_DROP_FROM_AKUNDAS_BITE_AT_ANY_DESCRIPTION = createLocalizationStr
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "此物品可在任何草药学等级从|cFFFFD700阿昆达之咬|r中掉落。你只能在库尔提拉斯/赞达拉草药学达到150级时上交。",
+		cn = "此物品可在任何草药学等级从|cFFFFD700阿昆达之噬|r中掉落。你只能在库尔提拉斯/赞达拉草药学达到150级时上交。",
 		-- TODO: tw = "",
 	},
 });
@@ -359,7 +359,7 @@ local THIS_CAN_DROP_FROM_SIRENS_POLLEN_AT_ANY_DESCRIPTION = createLocalizationSt
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "此物品可在任何草药学等级从|cFFFFD700塞壬花粉|r中掉落。你只能在库尔提拉斯草药学达到50级时上交。",
+		cn = "此物品可在任何草药学等级从|cFFFFD700海妖花粉|r中掉落。你只能在库尔提拉斯草药学达到50级时上交。",
 		-- TODO: tw = "",
 	},
 });
@@ -377,7 +377,7 @@ local THIS_CAN_DROP_FROM_SIRENS_POLLEN_AT_ANY_B049A_DESCRIPTION = createLocaliza
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "此物品可在任何草药学等级从|cFFFFD700塞壬花粉|r中掉落。你只能在赞达拉草药学达到50级时上交。",
+		cn = "此物品可在任何草药学等级从|cFFFFD700海妖花粉|r中掉落。你只能在赞达拉草药学达到50级时上交。",
 		-- TODO: tw = "",
 	},
 });
@@ -395,7 +395,7 @@ local THIS_CAN_DROP_FROM_SIRENS_POLLEN_AT_ANY_6781B_DESCRIPTION = createLocaliza
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "此物品可在任何草药学等级从|cFFFFD700塞壬花粉|r中掉落。你只能在赞达拉草药学达到150级时上交。",
+		cn = "此物品可在任何草药学等级从|cFFFFD700海妖花粉|r中掉落。你只能在赞达拉草药学达到150级时上交。",
 		-- TODO: tw = "",
 	},
 });
@@ -413,7 +413,7 @@ local THIS_CAN_DROP_FROM_WINTERS_KISS_AT_ANY_DESCRIPTION = createLocalizationStr
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "此物品可在任何草药学等级从|cFFFFD700冬吻花|r中掉落。你只能在库尔提拉斯/赞达拉草药学达到150级时上交。",
+		cn = "此物品可在任何草药学等级从|cFFFFD700凛冬之吻|r中掉落。你只能在库尔提拉斯/赞达拉草药学达到150级时上交。",
 		-- TODO: tw = "",
 	},
 });

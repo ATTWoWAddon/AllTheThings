@@ -13,7 +13,7 @@ CAN_BE_FOUND_INSIDE_THE_CHEMISTRY_LAB_IN_DESCRIPTION = createLocalizationString(
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "可以在通灵学院炼金实验室里拉斯特·霜语的房间内找到。",
+		cn = "可以在通灵学院炼金实验室里莱斯·霜语的房间内找到。",
 		-- TODO: tw = "",
 	},
 });

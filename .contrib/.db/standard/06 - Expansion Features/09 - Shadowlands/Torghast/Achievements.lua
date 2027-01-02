@@ -17,7 +17,7 @@ local CAN_BE_SPAWNED_FROM_CREATURES_WITHIN_THE_COLDHEART_DESCRIPTION = createLoc
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "在“寒心间层”塔内可由怪物触发刷新。",
+		cn = "在“凇心间隙”塔内可由怪物触发刷新。",
 		-- TODO: tw = "",
 	},
 });
@@ -53,7 +53,7 @@ local THIS_BOSS_CAN_BE_FOUND_IN_COLDHEART_INTERSTITIA_DESCRIPTION = createLocali
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "该首领可在寒心间层找到。",
+		cn = "该首领可在凇心间隙找到。",
 		-- TODO: tw = "",
 	},
 });
@@ -125,7 +125,7 @@ local THIS_BOSS_CAN_BE_FOUND_IN_SKOLDUS_HALL_DESCRIPTION = createLocalizationStr
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "该首领可在斯考杜斯之厅找到。",
+		cn = "该首领可在斯科杜斯之厅找到。",
 		-- TODO: tw = "",
 	},
 });
@@ -143,7 +143,7 @@ local THIS_BOSS_CAN_BE_FOUND_IN_FRACTURE_CHAMBERS_DESCRIPTION = createLocalizati
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "该首领可在碎裂骨室找到。",
+		cn = "该首领可在断骨密室找到。",
 		-- TODO: tw = "",
 	},
 });
@@ -161,7 +161,7 @@ local THIS_BOSS_CAN_BE_FOUND_IN_SKOLDUS_HALL_63A96_DESCRIPTION = createLocalizat
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "该首领可在斯考杜斯之厅、上层区域和碎裂骨室找到。",
+		cn = "该首领可在斯科杜斯之厅、上层区域和断骨密室找到。",
 		-- TODO: tw = "",
 	},
 });
@@ -179,7 +179,7 @@ local THIS_BOSS_CAN_BE_FOUND_IN_SKOLDUS_HALL_6F4D4_DESCRIPTION = createLocalizat
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "该首领可在斯考杜斯之厅和灵魂熔炉找到。",
+		cn = "该首领可在斯科杜斯之厅和灵魂熔炉找到。",
 		-- TODO: tw = "",
 	},
 });

@@ -31,7 +31,7 @@ local YOU_NEED_TO_BE_ON_OR_NEAR_SOMEONE_DESCRIPTION = createLocalizationString({
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "你需要靠近或与接了任务“那不是石头！”的玩家在一起，才能激活魔古雕像，使其与你交战并使用特殊技能。",
+		cn = "你需要自己接取任务“那不是一块石头！”，或靠近正在做该任务的玩家，才能激活魔古雕像，使其与你交战并使用特殊技能。",
 		-- TODO: tw = "",
 	},
 });

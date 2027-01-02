@@ -31,7 +31,7 @@ local HAVE_SHARED_SPAWN_WITH_MOONGLOW_CUTTLEFISH_SCHOOLS_BOREAN_DESCRIPTION = cr
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "与月光乌贼群共享刷新点。北风苔原的鱼群最多。",
+		cn = "与月光墨鱼群共享刷新点。北风苔原的鱼群最多。",
 		-- TODO: tw = "",
 	},
 });
@@ -139,7 +139,7 @@ local THE_FISHING_MASTERS_ARE_ON_A_DAILY_ROTATION_DESCRIPTION = createLocalizati
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "钓鱼大师们按天轮换，因此同一时间只有一位在场。顺序如下：\n\n1. 沙蕾丝\n2. 因普斯\n3. 水之伊莉西亚\n4. 守护者蕾娜\n5. 阿库勒·河角\n6. 科宾\n\n确保你离钓鱼大师足够近，以获得|cFFFFD700大鱼上钩|r增益，否则你将无法钓起这些物品（该增益可能直到你下坐骑后才会显示）。\n\n达到“挚友”的最快方式是组队钓鱼。\n",
+		cn = "钓鱼大师们按天轮换，因此同一时间只有一位在场。顺序如下：\n\n1. 莎乐丝\n2. 英帕斯\n3. “活水”伊丽西娅\n4. 守护者蕾娜\n5. 阿库勒·河角\n6. 科尔宾\n\n确保你离钓鱼大师足够近，以获得|cFFFFD700垂钓之乐|r增益，否则你将无法钓起这些物品（该增益可能直到你下坐骑后才会显示）。\n\n达到“挚友”的最快方式是组队钓鱼。\n",
 		-- TODO: tw = "",
 	},
 });
@@ -157,7 +157,7 @@ local THIS_ITEM_WILL_GIVE_YOU_A_BUFF_THAT_DESCRIPTION = createLocalizationString
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "该物品会赋予你一个增益，使你能看到并钓取欧德尔菲斯克鱼群。",
+		cn = "该物品会赋予你一个增益，使你能看到并钓取奥德菲斯鱼群。",
 		-- TODO: tw = "",
 	},
 });
@@ -175,7 +175,7 @@ local USING_THE_ITEM_WILL_PLACE_A_WHALE_BLOB_DESCRIPTION = createLocalizationStr
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "使用该物品会如物品描述所说，在你面前放置一块鲸脂。抛出鱼线，片刻后会有一只异种虫黄蜂飞下来，悬停在鲸脂上方。点击这只苍蝇，将“贪吃的苍蝇”加入背包。",
+		cn = "使用该物品会如物品描述所说，在你面前放置一块鲸脂。抛出鱼线，片刻后会有一只异种虫黄蜂飞下来，悬停在鲸脂上方。点击这只苍蝇，将“饥饿的苍蝇”加入背包。",
 		-- TODO: tw = "",
 	},
 });
@@ -211,7 +211,7 @@ local THIS_ITEM_WILL_ALLOW_YOU_TO_CATCH_THE_DESCRIPTION = createLocalizationStri
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "该物品使你能在苏拉玛钓到稀有鱼“污染符文鳞锦鲤”。",
+		cn = "该物品使你能在苏拉玛钓到稀有鱼“被污染的符鳞锦鲤”。",
 		-- TODO: tw = "",
 	},
 });
@@ -229,7 +229,7 @@ local THIS_ITEM_WILL_SUMMON_A_DROWNED_THISTLELEAF_WHICH_DESCRIPTION = createLoca
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "该物品会召唤一只溺水蓟叶，赋予你“蓟叶祝福”增益，提高你钓到荆棘比目鱼的几率。",
+		cn = "该物品会召唤一只溺水蓟叶，赋予你“蓟叶祝福”增益，提高你钓到尖刺比目鱼的几率。",
 		-- TODO: tw = "",
 	},
 });
@@ -247,7 +247,7 @@ local THIS_ITEM_WILL_ALLOW_YOU_TO_CATCH_THE_F7CB6_DESCRIPTION = createLocalizati
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "该物品使你能在苏拉玛钓到稀有鱼“食魔蛙”。",
+		cn = "该物品使你能在苏拉玛钓到稀有鱼“食魔青蛙”。",
 		-- TODO: tw = "",
 	},
 });
@@ -265,7 +265,7 @@ local THIS_ITEM_WILL_ALLOW_YOU_TO_CATCH_THE_8AE31_DESCRIPTION = createLocalizati
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "该物品使你能在至高岭钓到稀有鱼“寒河鲤鱼”。",
+		cn = "该物品使你能在至高岭钓到稀有鱼“冰河鲤鱼”。",
 		-- TODO: tw = "",
 	},
 });
@@ -301,7 +301,7 @@ local THIS_ITEM_WILL_ALLOW_YOU_TO_CATCH_THE_E4756_DESCRIPTION = createLocalizati
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "该物品使你能在至高岭钓到稀有鱼“远古至高岭鲑鱼”。",
+		cn = "该物品使你能在至高岭钓到稀有鱼“上古至高岭鲑鱼”。",
 		-- TODO: tw = "",
 	},
 });
@@ -409,7 +409,7 @@ local THIS_ITEM_WILL_ATTRACT_A_LORLATHIL_DRUID_THAT_DESCRIPTION = createLocaliza
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "该物品会吸引一名洛拉希德德鲁伊，对你施放“猫咪的喵叫”增益，提高你钓到远古苔鳃鱼的几率。",
+		cn = "该物品会吸引一名洛拉希德德鲁伊，对你施放“猫咪的喵叫”增益，提高你钓到上古藓鳃鲈鱼的几率。",
 		-- TODO: tw = "",
 	},
 });
@@ -427,7 +427,7 @@ local THIS_ITEM_WILL_GIVE_YOU_A_BUFF_THAT_A1A13_DESCRIPTION = createLocalization
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "该物品会赋予你一个增益，使你能看到并钓取幽灵皇后鱼群。",
+		cn = "该物品会赋予你一个增益，使你能看到并钓取幽灵女王鱼群。",
 		-- TODO: tw = "",
 	},
 });
@@ -463,7 +463,7 @@ local THIS_ITEM_WILL_ALLOW_YOU_TO_CATCH_THE_E92A6_DESCRIPTION = createLocalizati
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "该物品使你能在阿苏纳钓到稀有鱼“魔光鳚鱼”。",
+		cn = "该物品使你能在阿苏纳钓到稀有鱼“魔光鲇鱼”。",
 		-- TODO: tw = "",
 	},
 });
@@ -481,7 +481,7 @@ local USING_THIS_ITEM_WILL_AWAKEN_A_CONFUSED_SEERSPINE_DESCRIPTION = createLocal
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "使用该物品会唤醒一只困惑的先知脊鱼人，它会四处乱跑一小会儿，并在附近掉落一些先知脊河豚（以及其他鱼）。从鱼身上跑过去即可拾取。\n\n如果你在柱子顶端使用该物品，鱼人将无处可跑，这样就更容易拾取它掉落的全部鱼。\n",
+		cn = "使用该物品会唤醒一只困惑的先知脊鱼人，它会四处乱跑一小会儿，并在附近掉落一些幻脊河豚鱼（以及其他鱼）。从鱼身上跑过去即可拾取。\n\n如果你在柱子顶端使用该物品，鱼人将无处可跑，这样就更容易拾取它掉落的全部鱼。\n",
 		-- TODO: tw = "",
 	},
 });
@@ -589,7 +589,7 @@ local FIRST_ACQUIRE_THE_SECRET_FISH_GOGGLES_FROM_DANIELLE_DESCRIPTION = createLo
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "首先，在麦卡贡从丹妮尔·垂钓者处获得秘密鱼类护目镜。\n\n使用护目镜后，你会获得一个持续1小时的增益，使你能够看到秘密鱼，它们会出现在你角色周围的气泡中。看到后靠近并点击它，你就能获得一条鱼。那条鱼可能是争霸艾泽拉斯的鱼、当前区域的普通鱼，也可能是本成就所需的鱼之一（前提是你满足每种鱼的条件）。",
+		cn = "首先，在麦卡贡从丹妮尔·渔钓处获得隐秘之鱼护目镜。\n\n使用护目镜后，你会获得一个持续1小时的增益，使你能够看到秘密鱼，它们会出现在你角色周围的气泡中。看到后靠近并点击它，你就能获得一条鱼。那条鱼可能是争霸艾泽拉斯的鱼、当前区域的普通鱼，也可能是本成就所需的鱼之一（前提是你满足每种鱼的条件）。",
 		-- TODO: tw = "",
 	},
 });
@@ -877,7 +877,7 @@ local FOUND_IN_ANYPORT_DRUSTVAR_INSIDE_THE_TORTOLLAN_INN_DESCRIPTION = createLoc
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "可在德鲁斯瓦的安尼波特找到，位于名为“醉坦克”的始祖龟旅店内。",
+		cn = "可在德鲁斯瓦的安利港找到，位于名为“迷醉坦克酒吧”的始祖龟旅店内。",
 		-- TODO: tw = "",
 	},
 });
@@ -913,7 +913,7 @@ local CAN_BE_CAUGHT_IN_ALTERNATE_MECHAGON_WAIT_FOR_DESCRIPTION = createLocalizat
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "可在镜像麦卡贡钓到。等待克罗米给你“另一个地方”任务，或者通过麦卡贡科技制作一个个人时间置换器。",
+		cn = "可在镜像麦卡贡钓到。等待克罗米给你“平行空间”任务，或者通过麦卡贡科技制作一个个人时光置换器。",
 		-- TODO: tw = "",
 	},
 });

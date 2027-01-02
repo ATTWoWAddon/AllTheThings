@@ -17,7 +17,7 @@ local REQUIRES_CACHIAL_DESCRIPTION = createLocalizationString({
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "需要“卡奇亚尔理解”。",
+		cn = "需要“物拍词理解”。",
 		-- TODO: tw = "",
 	},
 });
@@ -35,7 +35,7 @@ local REQUIRES_DEALIC_UNDERSTANDING_DESCRIPTION = createLocalizationString({
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "需要“迪亚利克理解”。",
+		cn = "需要“中调语理解”。",
 		-- TODO: tw = "",
 	},
 });
@@ -53,7 +53,7 @@ local REQUIRES_ALTONIAN_UNDERSTANDING_DESCRIPTION = createLocalizationString({
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "需要“阿尔托尼亚理解”。",
+		cn = "需要“低音语理解”。",
 		-- TODO: tw = "",
 	},
 });
@@ -71,7 +71,7 @@ local REQUIRES_AEALIC_UNDERSTANDING_DESCRIPTION = createLocalizationString({
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "需要“艾亚利克理解”。",
+		cn = "需要“前调语理解”。",
 		-- TODO: tw = "",
 	},
 });
@@ -89,7 +89,7 @@ local REQUIRES_TREBALIM_UNDERSTANDING_DESCRIPTION = createLocalizationString({
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "需要“特雷巴林理解”。",
+		cn = "需要“浅频语理解”。",
 		-- TODO: tw = "",
 	},
 });

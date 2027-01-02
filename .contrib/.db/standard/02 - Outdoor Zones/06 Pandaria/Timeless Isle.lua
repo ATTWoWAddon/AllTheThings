@@ -197,7 +197,7 @@ local CAN_BE_FISHED_UP_FROM_JEWEL_DANIO_SCHOOLS_DESCRIPTION = createLocalization
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "可从宝石斑马鱼群中钓到。",
+		cn = "可从珍宝斑马鱼群中钓到。",
 		-- TODO: tw = "",
 	},
 });
@@ -485,7 +485,7 @@ local USE_THE_CLOUDSTRIKE_ABILITY_FROM_THE_CLOUDSTRIKE_FAMILY_DESCRIPTION = crea
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "使用云击家族头盔的云击技能击碎塌方的岩石。如果你在洞穴内挂机，或用闪现/战士跃击穿过岩石，你可以与碎石锤互动来打通道路。",
+		cn = "使用穿云家传头盔的云击技能击碎塌方的岩石。如果你在洞穴内挂机，或用闪现/战士跃击穿过岩石，你可以与碎石之锤互动来打通道路。",
 		-- TODO: tw = "",
 	},
 });

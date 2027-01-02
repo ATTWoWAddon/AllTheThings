@@ -179,7 +179,7 @@ local BOTH_VERSIONS_OF_ARACHNOID_HARVESTER_THE_CURRENT_TIMELINE_DESCRIPTION = cr
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "蛛形收割者的两个版本（当前时间线和另一条时间线）掉落相同的战利品，并共享每日拾取锁定。如果克罗米不在锈栓镇，你可以使用个人时间转移器前往另一条时间线。",
+		cn = "蛛形收割者的两个版本（当前时间线和另一条时间线）掉落相同的战利品，并共享每日拾取锁定。如果克罗米不在锈栓镇，你可以使用个人时光置换器前往另一条时间线。",
 		-- TODO: tw = "",
 	},
 });
@@ -413,7 +413,7 @@ local DOES_NOT_SPAWN_WHEN_THE_DAILY_QUEST_THE_DESCRIPTION = createLocalizationSt
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "当日常任务|cFFFFD700另一个地方|r进行期间不会刷新，必须使用个人时间转移器才能进入另一条时间线。",
+		cn = "当日常任务|cFFFFD700另一个地方|r进行期间不会刷新，必须使用个人时光置换器才能进入另一条时间线。",
 		-- TODO: tw = "",
 	},
 });

@@ -20,7 +20,7 @@ local SMOKE_STAINED_LOCKET_DESCRIPTION = createLocalizationString({
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "完成成就“莱雅娜的遗产”后，该物品会邮寄给你。",
+		cn = "完成成就“莱雅娜的遗物”后，该物品会邮寄给你。",
 		-- TODO: tw = "",
 	},
 });
@@ -149,7 +149,7 @@ local HAVE_HAVE_WE_MET_DESCRIPTION = createLocalizationString({
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "进度可通过任务“海加尔的保护者”推进：在该任务中，4 名德鲁伊会在当天被指派为你在塞西莉亚的栖地的守护者。其中一名普通德鲁伊通常会由一名具名角色替代。只有联盟玩家能获得萨拉西安作为守卫，而曼科里克只会为部落玩家出现。",
+		cn = "进度可通过任务“海加尔的保卫者”推进：在该任务中，4 名德鲁伊会在当天被指派为你在塞西莉亚的栖地的守护者。其中一名普通德鲁伊通常会由一名具名角色替代。只有联盟玩家能获得萨萨里安作为守卫，而曼科里克只会为部落玩家出现。",
 		-- TODO: tw = "",
 	},
 });
@@ -257,7 +257,7 @@ local ZENVORKAS_CACHE_DESCRIPTION = createLocalizationString({
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "内含一件随机的大灾变优秀品质世界掉落物品，还有一定几率包含宠物“灼热的小焦炭”。",
+		cn = "内含一件随机的大灾变优秀品质世界掉落物品，还有一定几率包含宠物“灼烧焰灵”。",
 		-- TODO: tw = "",
 	},
 });

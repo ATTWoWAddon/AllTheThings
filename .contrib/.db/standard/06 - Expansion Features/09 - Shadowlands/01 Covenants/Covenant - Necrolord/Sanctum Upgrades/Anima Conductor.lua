@@ -17,7 +17,7 @@ local A_MEMBER_OF_THE_NECROLORD_COVENANT_MUST_CHANNEL_DESCRIPTION = createLocali
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "必须有一名|cFF40bf40通灵领主盟约|r的成员向构造体之屋引导心能，才能召唤他。",
+		cn = "必须有一名|cFF40bf40通灵领主盟约|r的成员向造物密院引导心能，才能召唤他。",
 		-- TODO: tw = "",
 	},
 });
@@ -35,7 +35,7 @@ local CAN_BE_KILLED_AND_LOOTED_BY_ANY_COVENANT_DESCRIPTION = createLocalizationS
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "任何盟约的玩家都可以击杀并拾取，但必须有一名|cFF40bf40通灵领主盟约|r的成员向苦痛剧场引导心能，并拾取每日任务|cFF349cff渴望一战|r，才能将萨布丽尔加入角斗场的轮换阵容。",
+		cn = "任何盟约的玩家都可以击杀并拾取，但必须有一名|cFF40bf40通灵领主盟约|r的成员向伤逝剧场引导心能，并拾取每日任务|cFF349cff渴望一战|r，才能将萨布丽尔加入角斗场的轮换阵容。",
 		-- TODO: tw = "",
 	},
 });
@@ -53,7 +53,7 @@ local BECOMES_ACCESSIBLE_WHEN_SELECTING_THE_ANIMA_CONDUIT_TO_DESCRIPTION = creat
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "将心能导流器指向“候选者之屋”后即可进入\n需要点击区域内的3个符文来解锁",
+		cn = "将心能导流器指向“魂选密院”后即可进入\n需要点击区域内的3个符文来解锁",
 		-- TODO: tw = "",
 	},
 });

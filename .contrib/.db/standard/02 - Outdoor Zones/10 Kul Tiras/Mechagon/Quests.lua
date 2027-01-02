@@ -35,7 +35,7 @@ local THIS_QUEST_IS_ONLY_AVAILABLE_IF_YOU_PICK_DESCRIPTION = createLocalizationS
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "只有在|cFFFfffff土堆|r中拾取线索并处于|cFFefc400线索重重|r状态时，此任务才可接取。",
+		cn = "只有在|cFFFfffff土堆|r中拾取线索并正在进行|cFFefc400蛛丝马迹|r时，此任务才可接取。",
 		-- TODO: tw = "",
 	},
 });
@@ -53,7 +53,7 @@ local THIS_QUEST_IS_ONLY_AVAILABLE_IF_YOU_PICK_D93A9_DESCRIPTION = createLocaliz
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "只有在|cFFffffff浸水的卷轴筒|r中拾取线索并处于|cFFefc400线索重重|r状态时，此任务才可接取。",
+		cn = "只有在|cFFffffff浸水的卷轴筒|r中拾取线索并处于|cFFefc400蛛丝马迹|r状态时，此任务才可接取。",
 		-- TODO: tw = "",
 	},
 });
@@ -89,7 +89,7 @@ local DEPENDING_ON_WHICH_CLUE_YOU_PICK_UP_THE_DESCRIPTION = createLocalizationSt
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "取决于你拾取的是哪条线索，此任务的后续任务会为|cFFf0ef00外界影响|r成就计入不同的成就条件。\n\n|cFFffffff土堆|r > |cFFefc400渐生的谜团|r\n|cFFffffff炉石卡牌|r > |cFFefc400英雄壮举之时|r > |cFFefc400卡牌出击|r\n|cFFffffff浸水的卷轴筒|r > |cFFefc400历史的烂摊子|r\n\n在进行任何后续任务时，|cFFcc4d38凝结的原油|r有几率掉落一个可开启|cFFefc400海盗？我讨厌那些家伙！|r任务的物品，|cFFcc4d38剧毒潜伏者|r也有几率掉落一个可开启|cFFefc400奇怪的发现|r任务的物品。\n",
+		cn = "取决于你拾取的是哪条线索，此任务的后续任务会为|cFFf0ef00外界影响|r成就计入不同的成就条件。\n\n|cFFffffff土堆|r > |cFFefc400愈发神秘|r\n|cFFffffff炉石卡牌|r > |cFFefc400英雄时刻|r > |cFFefc400珍贵的卡组|r\n|cFFffffff浸水的卷轴筒|r > |cFFefc400历史性混乱|r\n\n在进行任何后续任务时，|cFFcc4d38凝结的原油|r有几率掉落一个可开启|cFFefc400海盗？我讨厌那些家伙！|r任务的物品，|cFFcc4d38剧毒潜伏者|r也有几率掉落一个可开启|cFFefc400奇怪的发现|r任务的物品。\n",
 		-- TODO: tw = "",
 	},
 });
@@ -107,7 +107,7 @@ local YOU_NEED_TO_BE_ON_EITHER_A_GROWING_DESCRIPTION = createLocalizationString(
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "你需要正在执行|cFFFFD700渐生的谜团|r、|cFFFFD700英雄壮举之时|r、|cFFFFD700卡牌出击|r或|cFFFFD700历史的烂摊子|r之一，才能获得此物品。",
+		cn = "你需要正在执行|cFFFFD700愈发神秘|r、|cFFFFD700英雄时刻|r、|cFFFFD700珍贵的卡组|r或|cFFFFD700历史性混乱|r之一，才能获得此物品。",
 		-- TODO: tw = "",
 	},
 });
@@ -341,7 +341,7 @@ local THIS_QUEST_IS_ONLY_AVAILABLE_IF_YOU_PICK_54D15_DESCRIPTION = createLocaliz
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "只有从|cFFffffff炉石卡牌|r上拾取线索，并且正在进行|cFFefc400线索无处不在|r时，才能接到此任务。",
+		cn = "只有从|cFFffffff炉石卡牌|r上拾取线索，并且正在进行|cFFefc400蛛丝马迹|r时，才能接到此任务。",
 		-- TODO: tw = "",
 	},
 });

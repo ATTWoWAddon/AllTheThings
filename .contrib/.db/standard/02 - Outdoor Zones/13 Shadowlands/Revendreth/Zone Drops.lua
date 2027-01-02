@@ -53,7 +53,7 @@ local DROPS_FROM_MOBS_IN_THE_ENDMIRE_AREA_DESCRIPTION = createLocalizationString
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "由终末泥沼一带的怪物掉落（|cFFFFFFFF62.5, 44.3|r）。",
+		cn = "由末日迷沼一带的怪物掉落（|cFFFFFFFF62.5, 44.3|r）。",
 		-- TODO: tw = "",
 	},
 });

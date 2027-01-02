@@ -89,7 +89,7 @@ local LOCATED_BY_CORRINS_CROSSING_IN_THE_EASTERN_PLAGUELANDS_DESCRIPTION = creat
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "位于东瘟疫之地的科林十字路口，靠近过去曾是旅馆的建筑。画在一楼，就在通往二楼的楼梯旁的墙边。",
+		cn = "位于东瘟疫之地的考林路口，靠近过去曾是旅馆的建筑。画在一楼，就在通往二楼的楼梯旁的墙边。",
 		-- TODO: tw = "",
 	},
 });

@@ -107,7 +107,7 @@ local TALK_TO_THE_NPC_AT_THE_NORTHERN_WAYPOINT_DESCRIPTION = createLocalizationS
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "与北边路标处的非玩家角色交谈，然后乘上一段浮木。结束时，你会获得“哇呼！”增益效果，这是看到松散土堆所必需的。",
+		cn = "与北边路标处的非玩家角色交谈，然后乘上一段浮木。结束时，你会获得“耶！”增益效果，这是看到松散土堆所必需的。",
 		-- TODO: tw = "",
 	},
 });
@@ -125,7 +125,7 @@ local TAKE_THE_LOG_RIDE_MUST_HAVE_WHEE_BUFF_DESCRIPTION = createLocalizationStri
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "乘坐原木滑道，必须拥有“欢呼！”增益效果才能使松散土堆可见。",
+		cn = "乘坐原木滑道，必须拥有“耶！”增益效果才能使松散土堆可见。",
 		-- TODO: tw = "",
 	},
 });
@@ -161,7 +161,7 @@ local DELIVER_THE_TUSKARR_SPEAR_TO_ELDOR_POA_IN_DESCRIPTION = createLocalization
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "将海象人长矛交给碧蓝林海的埃尔多·波亚（12.4 49.2）。\n将新获得的肖姆科长矛交给龙骨荒野的长老科纳尼（48.0 74.8）。\n最后将长矛交给北风苔原的雕像（33.63 58.45）。\n你可以右键点击任务以标记所有坐标。",
+		cn = "将海象人仪式长矛交给碧蓝林海的长老波雅（12.4 49.2）。\n将新获得的桑克的不屈之矛交给龙骨荒野的长者库纳尼（48.0 74.8）。\n最后将长矛交给北风苔原的雕像（33.63 58.45）。\n你可以右键点击任务以标记所有坐标。",
 		-- TODO: tw = "",
 	},
 });
@@ -215,7 +215,7 @@ local USE_TORCH_OF_PYRRETH_VALDRAKKEN_DESCRIPTION = createLocalizationString({
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "在瓦德拉肯 58.5, 23.6 处使用皮雷斯火炬。",
+		cn = "在瓦德拉肯 58.5, 23.6 处使用派利斯火炬。",
 		-- TODO: tw = "",
 	},
 });
@@ -269,7 +269,7 @@ local VERY_TINY_ROCKS_MANY_LOCATIONS_USE_IDOL_OF_DESCRIPTION = createLocalizatio
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "非常小的石头。位置很多。使用欧恩哈拉神像寻找它们。",
+		cn = "非常小的石头。位置很多。使用欧恩哈拉的神像寻找它们。",
 		-- TODO: tw = "",
 	},
 });
@@ -323,7 +323,7 @@ local USE_YOUR_IDOL_OF_OHNAHRA_TO_HELP_FIND_DESCRIPTION = createLocalizationStri
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "使用欧恩哈拉神像帮助你找到书页。\n\n全部找到后任务会自动开始。",
+		cn = "使用欧恩哈拉的神像帮助你找到书页。\n\n全部找到后任务会自动开始。",
 		-- TODO: tw = "",
 	},
 });
@@ -431,7 +431,7 @@ local REQUIRES_PEOPLE_WITH_TORCH_OF_PYRRETH_TO_SUMMON_DESCRIPTION = createLocali
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "需要 3 名拥有皮雷斯火炬的玩家才能召唤。",
+		cn = "需要 3 名拥有派利斯火炬的玩家才能召唤。",
 		-- TODO: tw = "",
 	},
 });

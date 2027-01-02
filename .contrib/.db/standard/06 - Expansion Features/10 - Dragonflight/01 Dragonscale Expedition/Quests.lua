@@ -35,7 +35,7 @@ local THIS_QUEST_WILL_BECOME_AVAILABLE_ON_THE_NEXT_DESCRIPTION = createLocalizat
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "完成|cffffff00它终将属于博物馆……|r后的下一次每周重置时，此任务将会开放。",
+		cn = "完成|cffffff00它（早晚）属于博物馆|r后的下一次每周重置时，此任务将会开放。",
 		-- TODO: tw = "",
 	},
 });

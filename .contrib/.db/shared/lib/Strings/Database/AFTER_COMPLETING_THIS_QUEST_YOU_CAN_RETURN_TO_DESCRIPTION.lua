@@ -13,7 +13,7 @@ AFTER_COMPLETING_THIS_QUEST_YOU_CAN_RETURN_TO_DESCRIPTION = createLocalizationSt
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "完成此任务后，你可以回到贝蒂娜那里，让她再给你一个计策。",
+		cn = "完成此任务后，可以再去找贝蒂娜领取一个黎明先锋。",
 		-- TODO: tw = "",
 	},
 });

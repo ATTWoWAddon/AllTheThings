@@ -17,7 +17,7 @@ local ENABLES_FISHING_IN_THE_VENOMOUS_WATERS_SURROUNDING_THE_DESCRIPTION = creat
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "使你能在盘蛇岛乌拉泰克神殿周围的剧毒水域中钓鱼。",
+		cn = "使你能在盘卷蛇岛乌拉泰克神殿周围的剧毒水域中钓鱼。",
 		-- TODO: tw = "",
 	},
 });

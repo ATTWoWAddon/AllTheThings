@@ -53,7 +53,7 @@ local IF_YOU_DID_NOT_COOK_WITH_NOMI_WHILE_DESCRIPTION = createLocalizationString
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "如果在潘达利亚做任务时没有与诺米一起烹饪，你将接到此任务，而不是“迷途知返的副厨”。",
+		cn = "如果在潘达利亚做任务时没有与诺米一起烹饪，你将接到此任务，而不是“大方的副厨师长”。",
 		-- TODO: tw = "",
 	},
 });

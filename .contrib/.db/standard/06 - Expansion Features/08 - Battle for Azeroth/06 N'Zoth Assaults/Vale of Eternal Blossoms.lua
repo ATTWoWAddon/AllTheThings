@@ -35,7 +35,7 @@ local THE_FASTEST_WAY_IS_TO_FARM_THEM_INSIDE_FDD37_DESCRIPTION = createLocalizat
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "最快的方法是在次级幻象中刷它们。要解锁这些内容和相关配方，你需要完成“坠入疯狂”任务。",
+		cn = "最快的方法是在次级幻象中刷它们。要解锁这些内容和相关配方，你需要完成“陷入疯狂”任务。",
 		-- TODO: tw = "",
 	},
 });
@@ -107,7 +107,7 @@ local MUST_BE_ON_OR_HAVE_COMPLETED_ONCE_MORE_DESCRIPTION = createLocalizationStr
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "必须正在进行或已完成|cFFFFD700再入科维斯|r才能接到此任务。",
+		cn = "必须正在进行或已完成|cFFFFD700再探库尔维斯|r才能接到此任务。",
 		-- TODO: tw = "",
 	},
 });

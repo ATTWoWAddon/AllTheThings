@@ -17,7 +17,7 @@ local REQUIRE_DEALIC_UNDERSTANDING_DESCRIPTION = createLocalizationString({
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "需要“迪亚利克理解”。",
+		cn = "需要“中调语理解”。",
 		-- TODO: tw = "",
 	},
 });
@@ -341,7 +341,7 @@ local REQUIRES_AEALIC_UNDERSTANDING_AND_CHAPTER_UNLOCK_RONDURE_LOCUS_DESCRIPTION
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "需要“艾亚利克理解”和第6章。\n在50.5, 27.6处解锁圆形定位阵列（靠近特尔提乌斯定位点）。\n收集60点宇宙能量，前往内部定位点，然后使用阿尔凯定位点前往圆形壁龛。\n\n藏在一颗大球附近的门框顶部后面。\n若最近被其他玩家拾取，则会消失。",
+		cn = "需要“前调语理解”和第6章。\n在50.5, 27.6处解锁圆形定位阵列（靠近特尔提乌斯定位点）。\n收集60点宇宙能量，前往内部定位点，然后使用阿尔凯定位点前往圆形壁龛。\n\n藏在一颗大球附近的门框顶部后面。\n若最近被其他玩家拾取，则会消失。",
 		-- TODO: tw = "",
 	},
 });
@@ -359,7 +359,7 @@ local REQUIRES_SOPRANIAN_UNDERSTANDING_AND_CHAPTER_UNLOCK_CAMBER_LOCUS_DESCRIPTI
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "需要“索普拉尼亚理解”和第6章。\n在47.7 34.5处解锁弧面定位阵列，位于容器房间的背面（可飞行抵达，或经由乌尔蒂姆斯定位点前往）。\n收集60点宇宙能量，前往内部定位点，然后使用阿尔凯定位点前往弧面壁龛。\n\n成功完成这个小游戏将奖励一张结构图。",
+		cn = "需要“高音语理解”和第6章。\n在47.7 34.5处解锁弧面定位阵列，位于容器房间的背面（可飞行抵达，或经由乌尔蒂姆斯定位点前往）。\n收集60点宇宙能量，前往内部定位点，然后使用阿尔凯定位点前往弧面壁龛。\n\n成功完成这个小游戏将奖励一张结构图。",
 		-- TODO: tw = "",
 	},
 });

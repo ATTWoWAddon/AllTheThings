@@ -35,7 +35,7 @@ local ONE_OF_YOUR_SHADES_ESCAPED_TO_MMARL_USE_DESCRIPTION = createLocalizationSt
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "你的一个幽影逃到了姆玛尔。使用 /target Another 找到它，然后与它交谈将其送回。必须按顺序与这些幽影互动，但顺序是随机的。如果看不到它们，可以先去找另一个幽影，或者从不同方向靠近。",
+		cn = "你的一个幽影逃到了姆玛尔。使用 /target 另一个你 找到它，然后与它交谈将其送回。必须按顺序与这些幽影互动，但顺序是随机的。如果看不到它们，可以先去找另一个幽影，或者从不同方向靠近。",
 		-- TODO: tw = "",
 	},
 });
@@ -53,7 +53,7 @@ local ONE_OF_YOUR_SHADES_ESCAPED_TO_THE_WEAVERS_DESCRIPTION = createLocalization
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "你的一个幽影逃到了编织者巢穴。使用 /target Another 找到它，然后与它交谈将其送回。必须按顺序与这些幽影互动，但顺序是随机的。如果看不到它们，可以先去找另一个幽影，或者从不同方向靠近。",
+		cn = "你的一个幽影逃到了编织者巢穴。使用 /target 另一个你 找到它，然后与它交谈将其送回。必须按顺序与这些幽影互动，但顺序是随机的。如果看不到它们，可以先去找另一个幽影，或者从不同方向靠近。",
 		-- TODO: tw = "",
 	},
 });
@@ -71,7 +71,7 @@ local ONE_OF_YOUR_SHADES_ESCAPED_TO_THE_FAERINS_DESCRIPTION = createLocalization
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "你的一个幽影逃到了费林的前线。使用 /target Another 找到它，然后与它交谈将其送回。必须按顺序与这些幽影互动，但顺序是随机的。如果看不到它们，可以先去找另一个幽影，或者从不同方向靠近。",
+		cn = "你的一个幽影逃到了菲琳之迈。使用 /target 另一个你 找到它，然后与它交谈将其送回。必须按顺序与这些幽影互动，但顺序是随机的。如果看不到它们，可以先去找另一个幽影，或者从不同方向靠近。",
 		-- TODO: tw = "",
 	},
 });
@@ -89,7 +89,7 @@ local ONE_OF_YOUR_SHADES_ESCAPED_TO_WILDCAMP_ORLAY_DESCRIPTION = createLocalizat
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "你的一个幽影逃到了奥尔莱荒野营地。使用 /target Another 找到它，然后与它交谈将其送回。必须按顺序与这些幽影互动，但顺序是随机的。如果看不到它们，可以先去找另一个幽影，或者从不同方向靠近。",
+		cn = "你的一个幽影逃到了奥尔莱荒野营地。使用 /target 另一个你 找到它，然后与它交谈将其送回。必须按顺序与这些幽影互动，但顺序是随机的。如果看不到它们，可以先去找另一个幽影，或者从不同方向靠近。",
 		-- TODO: tw = "",
 	},
 });
@@ -125,7 +125,7 @@ local STAND_IN_THE_POOL_AND_ACQUIRE_STACKS_OF_DESCRIPTION = createLocalizationSt
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "站在池中，获得100层“失形蜕变”减益效果。",
+		cn = "站在池中，获得100层“无明异变”减益效果。",
 		-- TODO: tw = "",
 	},
 });

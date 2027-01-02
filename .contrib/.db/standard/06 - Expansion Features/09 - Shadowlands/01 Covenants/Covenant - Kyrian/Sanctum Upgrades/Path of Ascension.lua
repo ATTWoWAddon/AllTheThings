@@ -53,7 +53,7 @@ local BLUEPRINTS_TEACH_DACTYLIS_RECIPES_THAT_ALLOW_YOU_TO_DESCRIPTION = createLo
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "图纸可以教会达克蒂利斯配方，让你制作装备供你的晋升者在对决之战中使用。",
+		cn = "图纸可以教会达克蒂利斯配方，让你制作装备供你的晋升者在晋升之路中使用。",
 		-- TODO: tw = "",
 	},
 });
@@ -125,7 +125,7 @@ local AVAILABLE_AFTER_DEFEATING_ATHANOS_MAD_MORTIMER_AND_THRANTIOK_DESCRIPTION =
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "在“勇气”难度下击败阿萨诺斯、疯狂莫蒂默和斯兰提奥克后可用。",
+		cn = "在“勇气”难度下击败阿萨诺斯、疯狂莫蒂默和兹兰提奥克后可用。",
 		-- TODO: tw = "",
 	},
 });
@@ -143,7 +143,7 @@ local REQUIRES_DEFEATING_THANTIOK_MAD_MORTIMER_AND_ATHANOS_ON_DESCRIPTION = crea
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "需要在“勇气”难度下击败塔恩提奥克、疯狂莫蒂默和阿萨诺斯，并解锁阿扎鲁克斯。",
+		cn = "需要在“勇气”难度下击败兹兰提奥克、疯狂莫蒂默和阿萨诺斯，并解锁阿扎鲁克斯。",
 		-- TODO: tw = "",
 	},
 });

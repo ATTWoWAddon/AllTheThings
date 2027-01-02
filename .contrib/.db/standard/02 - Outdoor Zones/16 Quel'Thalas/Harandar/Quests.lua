@@ -233,7 +233,7 @@ local DIALOGUE_BECOMES_AVAILABLE_DURING_ECHOES_AND_MEMORIES_DESCRIPTION = create
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "在“回响与回忆”（86911）期间可开始此对话。",
+		cn = "在“回响与记忆”（86911）期间可开始此对话。",
 		-- TODO: tw = "",
 	},
 });
@@ -269,7 +269,7 @@ local DIALOGUE_BECOMES_AVAILABLE_DURING_THE_HUNTER_AWAITS_DESCRIPTION = createLo
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "在“猎手在等待”（86836）期间可开始此对话。",
+		cn = "在“潜伏的猎手”（86836）期间可开始此对话。",
 		-- TODO: tw = "",
 	},
 });
@@ -287,7 +287,7 @@ local DIALOGUE_BECOMES_AVAILABLE_DURING_IN_SEARCH_OF_THE_DESCRIPTION = createLoc
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "在“追查问题”（86865）期间可开始此对话。",
+		cn = "在“搜寻问题”（86865）期间可开始此对话。",
 		-- TODO: tw = "",
 	},
 });
@@ -305,7 +305,7 @@ local DIALOGUE_BECOMES_AVAILABLE_DURING_CAN_WE_HEAL_THIS_DESCRIPTION = createLoc
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "在“我们能治好它吗？”（86866）期间可开始此对话。",
+		cn = "在“我们能治愈他们吗？”（86866）期间可开始此对话。",
 		-- TODO: tw = "",
 	},
 });

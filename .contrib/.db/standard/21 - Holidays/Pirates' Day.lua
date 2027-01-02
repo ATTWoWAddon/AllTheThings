@@ -53,7 +53,7 @@ local TO_PURCHASE_THIS_TOY_YOU_MUST_HAVE_EARNED_DESCRIPTION = createLocalization
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "要购买这个玩具，你必须先获得|cFFFFD700嘿，海军上将！|r成就。",
+		cn = "要购买这个玩具，你必须先获得|cFFFFD700遵命，船长！|r成就。",
 		-- TODO: tw = "",
 	},
 });

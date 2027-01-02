@@ -35,7 +35,7 @@ local THIS_QUEST_GETS_MARKED_AS_COMPLETED_WHEN_YOU_C0C72_DESCRIPTION = createLoc
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "当你完成“维林的复仇（1/2）”（27036）任务后，此任务会被标记为已完成。",
+		cn = "当你完成“维林的报复（1/2）”（27036）任务后，此任务会被标记为已完成。",
 		-- TODO: tw = "",
 	},
 });

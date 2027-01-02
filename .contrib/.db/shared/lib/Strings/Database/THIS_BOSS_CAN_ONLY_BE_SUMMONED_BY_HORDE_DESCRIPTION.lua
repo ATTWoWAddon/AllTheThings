@@ -13,7 +13,7 @@ THIS_BOSS_CAN_ONLY_BE_SUMMONED_BY_HORDE_DESCRIPTION = createLocalizationString({
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "此首领只能由正在进行《废墟之中》任务的部落玩家召唤。",
+		cn = "此首领只能由正在进行《废墟之间》任务的部落玩家召唤。",
 		-- TODO: tw = "",
 	},
 });

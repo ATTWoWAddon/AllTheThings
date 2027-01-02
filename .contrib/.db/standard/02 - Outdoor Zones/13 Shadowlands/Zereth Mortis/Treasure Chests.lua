@@ -53,7 +53,7 @@ local REQUIRES_SOPRANIAN_UNDERSTANDING_AND_CHAPTER_DESCRIPTION = createLocalizat
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "需要“索普拉尼亚理解”和第6章。",
+		cn = "需要“高音语理解”和第6章。",
 		-- TODO: tw = "",
 	},
 });
@@ -125,7 +125,7 @@ local REQUIRES_ALTONIAN_UNDERSTANDING_AND_CHAPTER_ACCESSIBLE_WITH_FLYI_DESCRIPTI
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "需要“阿尔托尼亚理解”和第6章。可飞行抵达，或经由昆图斯定位点跳下到达。",
+		cn = "需要“低音语理解”和第6章。可飞行抵达，或经由昆图斯定位点跳下到达。",
 		-- TODO: tw = "",
 	},
 });
@@ -143,7 +143,7 @@ local NEED_TO_HAVE_COMPLETED_DEALIC_UNDERSTANDING_AT_THERE_DESCRIPTION = createL
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "需要完成“迪亚利克理解”。在34.5, 70.5处有一只无核元水母（185282），对它使用波波克即可获得宝箱。",
+		cn = "需要完成“中调语理解”。在34.5, 70.5处有一只无核元水母（185282），对它使用波可波克即可获得宝箱。",
 		-- TODO: tw = "",
 	},
 });
@@ -197,7 +197,7 @@ local THIS_CHEST_ONLY_SPAWN_DURING_WQ_FROGIT_DESCRIPTION = createLocalizationStr
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "此宝箱只在世界任务“跳蛙”（65089）期间刷新。",
+		cn = "此宝箱只在世界任务“呱了”（65089）期间刷新。",
 		-- TODO: tw = "",
 	},
 });
@@ -215,7 +215,7 @@ local REQUIRES_AEALIC_UNDERSTANDING_AND_CHAPTER_DESCRIPTION = createLocalization
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "需要“艾亚利克理解”和第6章。",
+		cn = "需要“前调语理解”和第6章。",
 		-- TODO: tw = "",
 	},
 });
@@ -233,7 +233,7 @@ local GATHER_COSMIC_ENERGY_AND_GO_TO_INTERIOR_LOCUS_DESCRIPTION = createLocaliza
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "收集60点宇宙能量，前往内部定位点，然后使用阿尔凯定位点。放出波波克，激活并骑乘一颗宝珠，直到它抵达宝藏处。",
+		cn = "收集60点宇宙能量，前往内部定位点，然后使用阿尔凯定位点。放出波可波克，激活并骑乘一颗宝珠，直到它抵达宝藏处。",
 		-- TODO: tw = "",
 	},
 });
@@ -395,7 +395,7 @@ local REQUIRES_AEALIC_UNDERSTANDING_AND_CHAPTER_INSIDE_THE_TERRESTRIAL_DESCRIPTI
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "需要“艾亚利克理解”和第6章。在大地宝库洞穴内，进入后位于左侧墙壁旁。",
+		cn = "需要“前调语理解”和第6章。在大地宝库洞穴内，进入后位于左侧墙壁旁。",
 		-- TODO: tw = "",
 	},
 });
@@ -449,7 +449,7 @@ local AVAILABLE_INSIDE_THE_BLOOMING_FOUNDRY_DURING_GLIMMERCANES_QUESTL_DESCRIPTI
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "在“闪光藤蔓”任务线期间可于绽放熔炉（63.2, 73.1）内获得（需要“索普拉尼亚理解”）。你需要收集5个花粉云增益效果（绿色云雾）。",
+		cn = "在“闪光藤蔓”任务线期间可于绽放熔炉（63.2, 73.1）内获得（需要“高音语理解”）。你需要收集5个花粉云增益效果（绿色云雾）。",
 		-- TODO: tw = "",
 	},
 });
@@ -467,7 +467,7 @@ local REQUIRES_AEALIC_UNDERSTANDING_AND_CHAPTER_LEFT_OF_AN_DESCRIPTION = createL
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "需要“艾亚利克理解”和第6章。\n在上行石坡道的左侧，一个小壁龛里。",
+		cn = "需要“前调语理解”和第6章。\n在上行石坡道的左侧，一个小壁龛里。",
 		-- TODO: tw = "",
 	},
 });

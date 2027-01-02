@@ -13,7 +13,7 @@ YOU_GET_THIS_IF_YOU_DONT_MANAGE_TO_DESCRIPTION = createLocalizationString({
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "如果你从瓦拉斯塔兹处接到任务后未能及时击杀奈法利安，就会获得这个任务。",
+		cn = "从瓦拉斯塔兹处接到任务后，如果没能在时限内击杀奈法利安，之后击杀他就会掉落这件物品。",
 		-- TODO: tw = "",
 	},
 });

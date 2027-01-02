@@ -143,7 +143,7 @@ local THIS_QUESTLINE_BEGINS_WITH_THE_QUEST_BARBARIC_BATTLEMENTS_34321_DESCRIPTIO
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "此任务线始于任务“野蛮的城垛”，需要经典锻造技能达到140级。\n\n设计图：实心铁槌是一种库存仅有1张的限量配方，可以从凄凉之地鬼行者岗哨的穆兰处购买，也可以从阿拉希高地避难谷地的联盟专属商人詹诺斯·铁意处购买。",
+		cn = "此任务线始于任务“野人装甲”，需要经典锻造技能达到140级。\n\n设计图：结实的铁锤是一种每次库存只有1份的配方，可以从凄凉之地鬼行者岗哨的穆兰处购买，也可以从阿拉希高地避难谷地只向联盟出售商品的商人詹诺斯·铁意处购买。",
 		-- TODO: tw = "",
 	},
 });
@@ -161,7 +161,7 @@ local THIS_QUESTLINE_BEGINS_WITH_THE_QUEST_BARBARIC_BATTLEMENTS_58F3E_DESCRIPTIO
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "此任务线始于任务“野蛮的城垛”，需要经典锻造技能达到140级。",
+		cn = "此任务线始于任务“野人装甲”，需要经典锻造技能达到140级。",
 		-- TODO: tw = "",
 	},
 });

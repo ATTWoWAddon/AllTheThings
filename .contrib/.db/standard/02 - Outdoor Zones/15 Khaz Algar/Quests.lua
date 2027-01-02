@@ -17,7 +17,7 @@ local DIALOGUE_BECOMES_AVAILABLE_AFTER_ACCEPTING_GROUND_POUNDERS_DESCRIPTION = c
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "接取“地面重击者”（79146）后对话可用。",
+		cn = "接取“撼地勇士”（79146）后对话可用。",
 		-- TODO: tw = "",
 	},
 });
@@ -35,7 +35,7 @@ local DIALOGUE_BECOMES_AVAILABLE_AFTER_COMPLETING_TITANIC_FAILSAFE_DESCRIPTION =
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "完成“泰坦保险装置”（79157）后对话可用。",
+		cn = "完成“泰坦安全措施”（79157）后对话可用。",
 		-- TODO: tw = "",
 	},
 });
@@ -89,7 +89,7 @@ local DIALOGUE_BECOMES_AVAILABLE_AFTER_COMPLETING_FAREWELL_CITY_OF_DESCRIPTION =
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "完成“再见，魔法之城”（83773）后对话可用。返回多恩诺嘉尔基石大厅的卡德加处。",
+		cn = "完成“暂别魔法之城”（83773）后对话可用。返回多恩诺嘉尔基石大厅的卡德加处。",
 		-- TODO: tw = "",
 	},
 });
@@ -112,11 +112,11 @@ local DIALOGUE_BECOMES_AVAILABLE_AFTER_ACCEPTING_OFF_TO_TAZAVESH_DESCRIPTION = c
 	},
 });
 local DIALOGUE_BECOMES_AVAILABLE_AFTER_ACCEPTING_OFF_TO_TAZAVESH_12B9D_DESCRIPTION = createLocalizationString({
-	readable = "Dialogue becomes available after accepting 'Off to Tazavesh, Again' (85196), right afte...",
+	readable = "Dialogue becomes available after accepting 'Off to Tazavesh, Again' (85213), after asking Ve'nari...",
 	constant = "DIALOGUE_BECOMES_AVAILABLE_AFTER_ACCEPTING_OFF_TO_TAZAVESH_12B9D_DESCRIPTION",
 	export = true,
 	text = {
-		en = "Dialogue becomes available after accepting 'Off to Tazavesh, Again' (85196), right after talking to Ve'nari.",
+		en = "Dialogue becomes available after accepting 'Off to Tazavesh, Again' (85213) from Arator, then asking Ve'nari about getting to the Maw (objective 1) and speaking with Alleria (objective 2).",
 		-- TODO: de = "",
 		-- TODO: es = "",
 		-- TODO: mx = "",
@@ -125,7 +125,7 @@ local DIALOGUE_BECOMES_AVAILABLE_AFTER_ACCEPTING_OFF_TO_TAZAVESH_12B9D_DESCRIPTI
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "在与维娜丽交谈后接取“再次前往塔扎维什”（85196），对话随之可用。",
+		cn = "从阿拉托尔处接取“再次前往塔扎维什”（85213），然后向维娜丽询问前往噬渊的路线（目标 1），并与奥蕾莉亚交谈（目标 2），对话即可开启。",
 		-- TODO: tw = "",
 	},
 });
@@ -143,7 +143,7 @@ local DIALOGUE_BECOMES_AVAILABLE_AFTER_ACCEPTING_THE_LONG_VIGIL_DESCRIPTION = cr
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "接取“漫长守夜”（84943）和“前奏与准备”（84944）后对话可用。",
+		cn = "接取“漫长的守望”（84943）和“前序与准备”（84944）后对话可用。",
 		-- TODO: tw = "",
 	},
 });

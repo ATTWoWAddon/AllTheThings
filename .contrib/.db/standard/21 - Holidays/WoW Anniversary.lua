@@ -33,7 +33,7 @@ local DIALOGUE_BECOMES_AVAILABLE_AFTER_COMPLETING_DISTURBANCE_DETECTED_DESCRIPTI
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "完成“侦测到异动：黑石深渊”（82817）后解锁对话。",
+		cn = "完成“干扰检测：黑石深渊”（82817）后解锁对话。",
 		-- TODO: tw = "",
 	},
 });
@@ -70,7 +70,7 @@ local ACTIVATE_TORCH_OF_PYRRETH_AT_EACH_OF_THE_DESCRIPTION = createLocalizationS
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "在每个挖掘场激活皮雷斯的火炬。",
+		cn = "在每个挖掘场激活派利斯火炬。",
 		-- TODO: tw = "",
 	},
 });
@@ -88,7 +88,7 @@ local GO_TO_ISAANDRAE_SKYWAY_BALLOONIST_MARU_WILL_FIND_DESCRIPTION = createLocal
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "前往伊桑德蕾<天路气球师>处。玛露会找到并交给你[贝纳托克的水晶目镜]。",
+		cn = "前往伊珊德雷<天路气球师>处。玛露会找到并交给你[贝纳陶克的水晶目镜]。",
 		-- TODO: tw = "",
 	},
 });
@@ -106,7 +106,7 @@ local GO_BEHIND_THE_FASHION_SHOW_PLATFORM_MARU_WILL_DESCRIPTION = createLocaliza
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "前往时装秀平台后方。玛露会找到并交给你[贝纳托克的思维计算装置]。",
+		cn = "前往时装秀平台后方。玛露会找到并交给你[贝纳陶克的思绪计算仪]。",
 		-- TODO: tw = "",
 	},
 });
@@ -124,7 +124,7 @@ local GO_NEAR_TAIVAN_MARU_WILL_FIND_AND_GIVE_DESCRIPTION = createLocalizationStr
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "前往泰万附近。玛露会找到并交给你[贝纳托克的绒毛头盔衬垫]。",
+		cn = "前往泰瓦恩附近。玛露会找到并交给你[贝纳陶克的绒毛头盔内衬]。",
 		-- TODO: tw = "",
 	},
 });
@@ -142,7 +142,7 @@ local YOU_NEED_TO_GET_UP_TO_THE_QUEST_DESCRIPTION = createLocalizationString({
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "你需要将任务线推进到“援助的气息”任务，并接受它，才能购买这些物品。",
+		cn = "你需要将任务线推进到“一线帮助”任务，并接受它，才能购买这些物品。",
 		-- TODO: tw = "",
 	},
 });
@@ -196,7 +196,7 @@ local TALK_TO_THE_MEMBERS_OF_TEAM_SOLID_IN_DESCRIPTION = createLocalizationStrin
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "1. 按以下顺序与坚实小队的成员交谈，直到任务进度达到 48%。\n- 艾拉诺尔\n- 杜瑞林\n- 贾德森·雷克斯\n- 艾拉诺尔\n2. 在踏浪海滩使用皮雷斯的火炬揭示赫尔克罗普的尸体。\n3. 与附近的所有非玩家角色交谈。\n4. 与阿瑟尔顿·琼斯交谈以完成任务要求。",
+		cn = "1. 按以下顺序与固体队的成员交谈，直到任务进度达到 48%。\n- 艾拉诺尔\n- 杜瑞林\n- 贾德森·雷克斯\n- 艾拉诺尔\n2. 在踏浪海滩使用派利斯火炬揭示赫尔克罗普的尸体。\n3. 与附近的所有非玩家角色交谈。\n4. 与阿赛尔顿·琼斯交谈以完成任务要求。",
 		-- TODO: tw = "",
 	},
 });
@@ -232,7 +232,7 @@ local LOCATE_DIARY_PAGES_AROUND_THE_MARKED_SHED_AND_DESCRIPTION = createLocaliza
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "1. 在标记的棚屋周围找到 3 页日记，然后前往索拉查盆地。\n2. 与闪亮之柱顶部的架设望远镜互动，然后前往冰冠冰川。\n3. 用你的灵魂哨召唤雷克萨，告诉他关于变形者的事。",
+		cn = "1. 在标记的棚屋周围找到 3 页日记，然后前往索拉查盆地。\n2. 与光芒之柱顶部的“架设的望远镜”互动，然后前往冰冠冰川。\n3. 用斯比雷的哨子召唤雷克萨，告诉他关于变形者的事。",
 		-- TODO: tw = "",
 	},
 });
@@ -250,7 +250,7 @@ local USE_TORCH_OF_PYRRETH_TO_REVEAL_THE_PAGE_DESCRIPTION = createLocalizationSt
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "使用皮雷斯的火炬揭示书页。",
+		cn = "使用派利斯火炬揭示书页。",
 		-- TODO: tw = "",
 	},
 });
@@ -268,7 +268,7 @@ local SPEAK_TO_HEMET_LEEROY_AND_ADDIE_TO_SUSS_DESCRIPTION = createLocalizationSt
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "与赫米特、勒罗伊和艾迪交谈，查明侦探们的说辞，然后指认其中一人。在私酒贩哨站以东追赶闯入者并将其击杀。",
+		cn = "与赫米特、火车王里诺艾和艾迪交谈，查明侦探们的说辞，然后指认其中一人。在私酒贩哨站以东追赶闯入者并将其击杀。",
 		-- TODO: tw = "",
 	},
 });
@@ -286,7 +286,7 @@ local TALK_TO_YENNU_IN_ISKAARA_FIND_A_NOTE_DESCRIPTION = createLocalizationStrin
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "在伊斯卡拉与延努交谈，在龙鳞营地找到一张字条，并在马鲁凯附近找到他们的球，然后返回。在伯拉勒斯抚摸肯希，在公园里找到毛线球，然后再次与肯希交谈。",
+		cn = "在伊斯卡拉与耶努交谈，在龙鳞营地找到一张字条，并在马鲁凯附近找到他们的球，然后返回。在伯拉勒斯抚摸肯希，在公园里找到毛线球，然后再次与肯希交谈。",
 		-- TODO: tw = "",
 	},
 });
@@ -322,7 +322,7 @@ local TALK_TO_YENNU_IN_ISKAARA_FIND_A_NOTE_D6D27_DESCRIPTION = createLocalizatio
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "在伊斯卡拉与延努交谈，在龙鳞营地找到一张字条，并在马鲁凯附近找到他们的球，然后返回。在达萨罗抚摸纳茨，沿着掉落的毛发找到一个毛绒玩具，并把它交给他。",
+		cn = "在伊斯卡拉与耶努交谈，在龙鳞营地找到一张字条，并在马鲁凯附近找到他们的球，然后返回。在达萨罗抚摸疯狂松鼠，沿着掉落的毛发找到一个毛绒玩具，并把它交给他。",
 		-- TODO: tw = "",
 	},
 });
@@ -376,7 +376,7 @@ local TALK_TO_MARU_SUSPECT_A_DOG_THEN_VISIT_DESCRIPTION = createLocalizationStri
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "与玛露交谈，怀疑是一只狗，然后前往伯拉勒斯拜访城市规划师沃拉斯。\n在欧恩哈拉平原马鲁凯后方的山顶收集一个磨牙玩具。\n将磨牙玩具放入提拉凯的一个玩具箱中  然后跟随巴克幼犬从附近的洞穴收集玛露的玩具。",
+		cn = "与玛露交谈，怀疑是一只狗，然后前往伯拉勒斯拜访市政规划官沃尔拉斯。\n在欧恩哈拉平原马鲁凯后方的山顶收集一个玩具骨头。\n将玩具骨头放入提拉凯的一个玩具箱中  然后跟随巴克幼犬从附近的洞穴收集玛露的玩具。",
 		-- TODO: tw = "",
 	},
 });
@@ -394,7 +394,7 @@ local TALK_TO_MARU_SUSPECT_A_DOG_THEN_VISIT_7C8A4_DESCRIPTION = createLocalizati
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "与玛露交谈，怀疑是一只狗，然后前往达萨罗拜访马坦。\n在欧恩哈拉平原马鲁凯后方的山顶收集一个磨牙玩具。\n将磨牙玩具放入提拉凯的一个玩具箱中  然后跟随巴克幼犬从附近的洞穴收集玛露的玩具。",
+		cn = "与玛露交谈，怀疑是一只狗，然后前往达萨罗拜访玛坦。\n在欧恩哈拉平原马鲁凯后方的山顶收集一个玩具骨头。\n将玩具骨头放入提拉凯的一个玩具箱中  然后跟随巴克幼犬从附近的洞穴收集玛露的玩具。",
 		-- TODO: tw = "",
 	},
 });
@@ -430,7 +430,7 @@ local PLACE_THE_CHEW_TOY_INSIDE_THE_TOY_BOX_DESCRIPTION = createLocalizationStri
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "将磨牙玩具放入玩具箱，然后躲进附近的灌木丛。\n巴克幼犬叼走玩具后，跟着它前往洞穴。",
+		cn = "将玩具骨头放入玩具箱，然后躲进附近的灌木丛。\n巴克幼犬叼走玩具后，跟着它前往洞穴。",
 		-- TODO: tw = "",
 	},
 });
@@ -466,7 +466,7 @@ local TALK_TO_KELSEY_YANCE_IN_THE_OLD_PORT_DESCRIPTION = createLocalizationStrin
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "在旧港务局大楼与凯尔希·杨斯交谈，或在藏宝海湾最低层的一个房间里与甘特夫人交谈。从甘特夫人所在房间的一个木桶中收集恩惠宴会，然后将其展示给在码头附近巡逻的怒容罗莎。",
+		cn = "在旧港务局大楼与凯尔希·杨斯交谈，或在藏宝海湾最低层的一个房间里与甘特夫人交谈。从甘特夫人所在房间的一个木桶中收集恩惠大餐，然后将其展示给在码头附近巡逻的忧郁的罗莎。",
 		-- TODO: tw = "",
 	},
 });
@@ -502,7 +502,7 @@ local ACQUIRE_THE_REQUIRED_INGREDIENTS_THEN_TALK_TO_BOTTLENOSE_DESCRIPTION = cre
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "收集所需食材，然后与塔纳利斯的瓶鼻交谈。前往赫罗格的登陆点获取最后一种食材。",
+		cn = "收集所需食材，然后与塔纳利斯的瓶鼻交谈。前往洛斯加尔登陆点获取最后一种食材。",
 		-- TODO: tw = "",
 	},
 });
@@ -520,7 +520,7 @@ local IN_THE_MOUNTAINS_OF_HROTHGARS_LANDING_IN_ICECROWN_DESCRIPTION = createLoca
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "位于冰冠冰川赫罗格的登陆点的群山中，这里有秘密食材鱼，即使你从别处拿到了鱼，也必须来这里才能完成任务。",
+		cn = "位于冰冠冰川洛斯加尔登陆点的群山中，这里有秘密食材鱼，即使你从别处拿到了鱼，也必须来这里才能完成任务。",
 		-- TODO: tw = "",
 	},
 });
@@ -538,7 +538,7 @@ local FIND_CLUES_IN_THE_RUINS_OF_ULDUM_BY_DESCRIPTION = createLocalizationString
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "在奥丹姆废墟、沙锤氏族营地以东的一块岩石旁、祖尔法拉克入口左侧寻找线索，然后在加基森的旅馆与延努交谈。",
+		cn = "在奥丹姆废墟、沙锤氏族营地以东的一块岩石旁、祖尔法拉克入口左侧寻找线索，然后在加基森的旅馆与耶努交谈。",
 		-- TODO: tw = "",
 	},
 });
@@ -592,7 +592,7 @@ local AROUND_THE_WALL_TO_THE_LEFT_OF_ZULFARAKKS_DESCRIPTION = createLocalization
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "在祖尔法拉克入口左侧绕过墙。使用你的皮雷斯的火炬。",
+		cn = "在祖尔法拉克入口左侧绕过墙。使用你的派利斯火炬。",
 		-- TODO: tw = "",
 	},
 });
@@ -628,7 +628,7 @@ local SPEAK_TO_THE_TIME_DISPLACED_VISITORS_TOSS_LETTERS_DESCRIPTION = createLoca
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "与来自不同时间的访客交谈，向活动参与者抛撒信件，再次与北边营地的骨鼻交谈，然后沿着海滩向东北走一小段，与阿莉克丝一起庆祝。",
+		cn = "与来自不同时间的访客交谈，向活动参与者抛撒信件，再次与北边营地的骨鼻交谈，然后沿着海滩向东北走一小段，与阿莉克斯一起庆祝。",
 		-- TODO: tw = "",
 	},
 });
@@ -736,7 +736,7 @@ local BEHIND_THE_CRATE_NEXT_TO_ALYX_AFTER_LOOTING_DESCRIPTION = createLocalizati
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "在阿莉克丝旁边的箱子后面。拾取后与她交谈，她会告诉你去和阿方斯交谈。\n\n你需要获得 1 张卡牌，哪一张都无所谓，才能看到对话选项并开始任务。\n这张只是一个例子，因为它就在活动的主要任务发布者阿莉克丝附近。",
+		cn = "在阿莉克斯旁边的箱子后面。拾取后与她交谈，她会告诉你去和阿方斯交谈。\n\n你需要获得 1 张卡牌，哪一张都无所谓，才能看到对话选项并开始任务。\n这张只是一个例子，因为它就在活动的主要任务发布者阿莉克斯附近。",
 		-- TODO: tw = "",
 	},
 });
@@ -754,7 +754,7 @@ local SPEAK_TO_ALPHONSE_AFTER_HAVING_LOOTED_THE_SIX_DESCRIPTION = createLocaliza
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "拾取冰霜六后与阿方斯交谈以解锁此任务。使用欧恩哈拉神像在场地各处寻找更多散落的卡牌。",
+		cn = "拾取冰霜六后与阿方斯交谈以解锁此任务。使用欧恩哈拉的神像在场地各处寻找更多散落的卡牌。",
 		-- TODO: tw = "",
 	},
 });
@@ -808,7 +808,7 @@ local TO_THE_RIGHT_OF_LEEROYS_FOOD_STALL_DESCRIPTION = createLocalizationString(
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "在勒罗伊食品摊的右侧。",
+		cn = "在火车王里诺艾食品摊的右侧。",
 		-- TODO: tw = "",
 	},
 });
@@ -826,7 +826,7 @@ local BEHIND_BRIVELTHWERP_NEAR_THE_ICE_RINK_DESCRIPTION = createLocalizationStri
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "在溜冰场附近的布里维瑟普身后。",
+		cn = "在溜冰场附近的布里维普身后。",
 		-- TODO: tw = "",
 	},
 });
@@ -934,7 +934,7 @@ local NEXT_TO_THE_BOXES_BEHIND_LEEROYS_TENT_DESCRIPTION = createLocalizationStri
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "在勒罗伊帐篷后面的箱子旁。",
+		cn = "在火车王里诺艾帐篷后面的箱子旁。",
 		-- TODO: tw = "",
 	},
 });
@@ -1096,7 +1096,7 @@ local TALK_TO_RIKO_SHADEMASTER_KIRYN_THEN_SULLY_VISIT_DESCRIPTION = createLocali
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "与里科、暗影大师基琳交谈，然后与苏利交谈。前往翡翠林拜访吉兹莫的坟墓，然后追上他并回到里科那里。等待 5 分钟，让里科给你寄邮件。",
+		cn = "与里克、匿踪大师琪麟交谈，然后与苏利交谈。前往翡翠林拜访吉兹莫的坟墓，然后追上他并回到里克那里。等待 5 分钟，让里克给你寄邮件。",
 		-- TODO: tw = "",
 	},
 });
@@ -1114,7 +1114,7 @@ local SPEAK_TO_LASHK_BY_THE_STORY_TIME_STAGE_DESCRIPTION = createLocalizationStr
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "在故事时间舞台旁与拉什克交谈，在沃顿托尔塔卡避难所以南找到“诺拉的最后愿望”，然后用它在阿塔达萨以西的水下始祖龟婚礼上召唤卷轴贤者诺拉的灵魂并与她交谈。",
+		cn = "在故事时间舞台旁与拉什克交谈，在沃顿托尔塔卡避难所以南找到“诺拉的遗愿”，然后用它在阿塔达萨以西的水下始祖龟婚礼上召唤书卷贤者诺拉的灵魂并与她交谈。",
 		-- TODO: tw = "",
 	},
 });
@@ -1168,7 +1168,7 @@ local USE_NOLAS_LAST_WISH_TO_SUMMON_AND_SPEAK_DESCRIPTION = createLocalizationSt
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "在阿塔达萨以西的水下始祖龟婚礼上使用“诺拉的最后愿望”进行召唤并与她交谈。",
+		cn = "在阿塔达萨以西的水下始祖龟婚礼上使用“诺拉的遗愿”进行召唤并与她交谈。",
 		-- TODO: tw = "",
 	},
 });
@@ -1294,7 +1294,7 @@ local INTERACT_WITH_THE_JUMPING_SPIDER_IN_THE_BAMBOO_DESCRIPTION = createLocaliz
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "与翡翠林竹林野地的跳蛛以及昆莱山不息峰顶的山顶幼崽互动。",
+		cn = "与翡翠林竹林野地的跳蛛以及昆莱山不息峰顶的高山小羊互动。",
 		-- TODO: tw = "",
 	},
 });
@@ -1474,7 +1474,7 @@ local GO_TO_ZULDAZAR_IN_ZANDALAR_AT_YOU_WILL_DESCRIPTION = createLocalizationStr
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "前往赞达拉的祖达萨。在 54.3, 54.5 处你会找到尼克托。购买蛤蜊挖掘者，然后往上走到 54.2, 54.2。与杰拉德互动并把饮料交给他。",
+		cn = "前往赞达拉的祖达萨。在 54.3, 54.5 处你会找到尼克托。购买赶海人，然后往上走到 54.2, 54.2。与吉拉德互动并把饮料交给他。",
 		-- TODO: tw = "",
 	},
 });

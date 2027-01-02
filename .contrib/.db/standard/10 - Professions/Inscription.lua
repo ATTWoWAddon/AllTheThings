@@ -49,7 +49,7 @@ local THERE_IS_A_CHANCE_OF_GETTING_THIS_QUEST_DESCRIPTION = createLocalizationSt
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "研磨安瑟瑞尔时，有机会获得此任务。",
+		cn = "研磨安瑟瑞尔花时，有机会获得此任务。",
 		-- TODO: tw = "",
 	},
 });
@@ -67,7 +67,7 @@ local THERE_IS_A_CHANCE_OF_GETTING_THIS_QUEST_F1080_DESCRIPTION = createLocaliza
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "研磨梦叶草时，有机会获得此任务。",
+		cn = "研磨入梦叶时，有机会获得此任务。",
 		-- TODO: tw = "",
 	},
 });
@@ -85,7 +85,7 @@ local THERE_IS_A_CHANCE_OF_GETTING_THIS_QUEST_2573E_DESCRIPTION = createLocaliza
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "研磨峡湾草时，有机会获得此任务。",
+		cn = "研磨夏斯卡格草时，有机会获得此任务。",
 		-- TODO: tw = "",
 	},
 });
@@ -121,7 +121,7 @@ local THERE_IS_A_CHANCE_OF_GETTING_THIS_QUEST_1933E_DESCRIPTION = createLocaliza
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "研磨魔草时，有机会获得此任务。",
+		cn = "研磨邪能球茎时，有机会获得此任务。",
 		-- TODO: tw = "",
 	},
 });

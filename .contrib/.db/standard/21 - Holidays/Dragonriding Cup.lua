@@ -17,7 +17,7 @@ local FOR_EACH_ACHIEVEMENT_IN_THE_DRAGONRIDING_CUP_PLAYERS_DESCRIPTION = createL
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "在驭龙术杯中，每个成就都会让玩家获得一枚徽章；每条赛道最多可获得 9 枚徽章，需要在全部三条赛道上都获得金牌。",
+		cn = "在驭龙术杯中，每个成就都会让玩家获得一枚徽章；每条赛道最多可获得 9 枚徽章，需要在该赛道的普通、进阶和反向三种模式下都获得金牌。",
 		-- TODO: tw = "",
 	},
 });

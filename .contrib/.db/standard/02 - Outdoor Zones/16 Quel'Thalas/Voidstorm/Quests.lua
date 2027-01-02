@@ -17,7 +17,7 @@ local DIALOGUE_BECOMES_AVAILABLE_DURING_NO_PRAYER_FOR_THE_DESCRIPTION = createLo
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "在“恶者无需祷告”（86565）期间解锁对话。",
+		cn = "在“恶有恶报”（86565）期间解锁对话。",
 		-- TODO: tw = "",
 	},
 });
@@ -35,7 +35,7 @@ local AVAILABLE_AFTER_YOU_CURED_RENDOREI_SCOUT_DURING_EXPUNGING_DESCRIPTION = cr
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "在“清除探险者”（91560）期间治愈伦达雷侦察兵后解锁。",
+		cn = "在“清理探险者”（91560）期间治愈伦达雷侦察兵后解锁。",
 		-- TODO: tw = "",
 	},
 });
@@ -53,7 +53,7 @@ local VIGNETTE_IS_SHOWN_ON_THE_MAP_AFTER_COMPLETING_DESCRIPTION = createLocaliza
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "完成“是敌是友”后地图上会显示小事件标记，但任务给予者要等你完成“猛兽之歌”后才会出现。",
+		cn = "完成“魔鬼还是朋友”后地图上会显示小事件标记，但任务给予者要等你完成“野兽视界”后才会出现。",
 		-- TODO: tw = "",
 	},
 });
@@ -71,7 +71,7 @@ local IF_YOU_GET_STUCK_ON_THIS_QUEST_WHERE_DESCRIPTION = createLocalizationStrin
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "如果魔导师乌布里克没有出现导致你无法交任务、卡在此任务上，你需要继续推进战役，直到“幽影之邸”（86510）任务。",
+		cn = "如果魔导师乌布里克没有出现导致你无法交任务、卡在此任务上，你需要继续推进战役，直到“幽影之居”（86510）任务。",
 		-- TODO: tw = "",
 	},
 });
@@ -89,7 +89,7 @@ local BECOME_AVAILABLE_DURING_CUT_HER_STRINGS_DESCRIPTION = createLocalizationSt
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "在“斩断她的提线”（91147）期间解锁。",
+		cn = "在“切断控制”（91147）期间解锁。",
 		-- TODO: tw = "",
 	},
 });

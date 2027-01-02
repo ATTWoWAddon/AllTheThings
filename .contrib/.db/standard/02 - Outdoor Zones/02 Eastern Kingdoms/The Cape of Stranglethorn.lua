@@ -85,7 +85,7 @@ local ALTHOUGH_MARKED_AS_REMOVED_THIS_QUEST_IS_USED_DESCRIPTION = createLocaliza
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "虽然被标记为已移除，此任务仍被用作任务“|cFFFFD700超大份的复仇|r”（26602）的隐藏触发器。",
+		cn = "虽然被标记为已移除，此任务仍被用作任务“|cFFFFD700君子报仇，量足就行|r”（26602）的隐藏触发器。",
 		-- TODO: tw = "",
 	},
 });

@@ -323,7 +323,7 @@ local THE_SCHOOLS_HAVE_SHARED_SPAWN_WITH_MOONGLOW_CUTTLEFISH_DESCRIPTION = creat
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "这种鱼群与月光乌贼群共享刷新点。北风苔原的鱼群最多。",
+		cn = "这种鱼群与月光墨鱼群共享刷新点。北风苔原的鱼群最多。",
 		-- TODO: tw = "",
 	},
 });

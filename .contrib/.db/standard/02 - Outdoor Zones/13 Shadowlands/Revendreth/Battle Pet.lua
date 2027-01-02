@@ -35,7 +35,7 @@ local THERE_IS_ONLY_ONE_OF_THESE_UP_AT_DESCRIPTION = createLocalizationString({
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "每次只会出现一只，它在终末泥沼的水池周围奔跑。它死亡后约 5 分钟会重新刷新。",
+		cn = "每次只会出现一只，它在末日迷沼的水池周围奔跑。它死亡后约 5 分钟会重新刷新。",
 		-- TODO: tw = "",
 	},
 });

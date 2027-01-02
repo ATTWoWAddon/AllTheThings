@@ -13,7 +13,7 @@ KILL_HOSTILE_CREATURES_FOR_GRIME_ENCRUSTED_OBJECT_CLEAN_DESCRIPTION = createLoca
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "击杀敌对生物以获得[沾满污垢的物品]，在闪亮清洁机5200处清洗它们即可获得这个盒子。",
+		cn = "击杀敌对生物以获得[沾满污垢的物品]，在超级清洁器5200型处清洗它们即可获得这个盒子。",
 		-- TODO: tw = "",
 	},
 });

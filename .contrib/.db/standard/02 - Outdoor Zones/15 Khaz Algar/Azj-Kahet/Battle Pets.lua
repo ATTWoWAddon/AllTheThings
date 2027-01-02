@@ -17,7 +17,7 @@ local INTERACT_WITH_BLACK_BLOOD_EXTRACTOR_OBJECTS_IN_AREA_DESCRIPTION = createLo
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "与区域内的黑血提取器物件互动，直到获得至少10层“失形蜕变”减益效果，才能看到这只宠物。",
+		cn = "与区域内的黑血提取器物件互动，直到获得至少10层“无明异变”减益效果，才能看到这只宠物。",
 		-- TODO: tw = "",
 	},
 });
@@ -53,7 +53,7 @@ local INTERACT_WITH_BLACK_BLOOD_EXTRACTOR_OBJECTS_IN_AREA_9D833_DESCRIPTION = cr
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "与区域内的黑血提取器物件互动，直到获得至少10层“失形蜕变”减益效果，才能看到这只宠物。也可以在该区域各处作为后排宠物找到。",
+		cn = "与区域内的黑血提取器物件互动，直到获得至少10层“无明异变”减益效果，才能看到这只宠物。也可以在该区域各处作为后排宠物找到。",
 		-- TODO: tw = "",
 	},
 });

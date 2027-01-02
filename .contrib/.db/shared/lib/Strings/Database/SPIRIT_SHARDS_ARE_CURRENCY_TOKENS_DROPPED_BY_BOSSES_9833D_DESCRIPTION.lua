@@ -13,7 +13,7 @@ SPIRIT_SHARDS_ARE_CURRENCY_TOKENS_DROPPED_BY_BOSSES_9833D_DESCRIPTION = createLo
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "灵魂碎片是在奥金顿各副本中由首领掉落的货币代币。每个首领掉落一个碎片。这些碎片可以在奥蕾莉亚要塞（联盟）/裂石堡（部落）向灵魂贤者购买装备。",
+		cn = "灵魂碎片是在奥金顿各副本中由首领掉落的货币代币。每个首领掉落一个碎片。这些碎片可以在奥蕾莉亚要塞（联盟）/裂石堡（部落）向灵魂先知购买装备。",
 		-- TODO: tw = "",
 	},
 });

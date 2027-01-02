@@ -35,7 +35,7 @@ local NIBBLING_MINNOW_ARATHOR_HAMMERFISH_QUEENS_LUREBACK_DESCRIPTION = createLoc
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "啃咬米诺鱼、阿拉索锤鱼、女王诱背鱼",
+		cn = "轻吻鲦鱼、阿拉索锤头鲨、女王鮟鱇",
 		-- TODO: tw = "",
 	},
 });
@@ -53,7 +53,7 @@ local BISMUTH_BITTERLING_WHISPERING_STARGAZER_REGAL_DOTTYBACK_DESCRIPTION = crea
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "铋矿苦鱼、低语瞻星鱼、皇家准雀鲷",
+		cn = "铋鳑鲏、低语观星鲑、皇家拟雀鲷",
 		-- TODO: tw = "",
 	},
 });
@@ -71,7 +71,7 @@ local BLOODY_PERCH_ROARING_ANGLERSEEKER_SPIKED_SEA_RAVEN_DESCRIPTION = createLoc
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "血红河鲈、咆哮寻钓者、刺棘海鸦",
+		cn = "血红鲈、咆哮的渔夫寻猎者、尖刺绒杜父鱼",
 		-- TODO: tw = "",
 	},
 });
@@ -89,7 +89,7 @@ local DILLY_DALLY_DACE_DORNISH_PIKE_AZJ_KAHET_SLUM_DESCRIPTION = createLocalizat
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "慢吞吞鲦鱼、多恩梭鱼、艾基-卡赫特贫民窟鲨",
+		cn = "拖沓鲦、多恩梭鱼、艾基-卡赫特陋巷鲨",
 		-- TODO: tw = "",
 	},
 });
@@ -107,7 +107,7 @@ local CRYSTALLINE_STURGEON_SPECULAR_RAINBOWFISH_SANGUINE_DOGFISH_DESCRIPTION = c
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "水晶鲟鱼、镜光虹鱼、血红狗鲨",
+		cn = "晶脉鲟、高光虹鱼、血色狗鲨",
 		-- TODO: tw = "",
 	},
 });

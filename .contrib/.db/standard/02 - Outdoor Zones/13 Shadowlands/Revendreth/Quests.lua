@@ -53,7 +53,7 @@ local BECOMES_AVAILABLE_IN_THE_ENDMIRE_NORTH_OF_DARKHAVEN_DESCRIPTION = createLo
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "从界缘吞食者身上拾取易受影响的吞食者幼崽后，即可在暗港以北的终末泥沼接取该任务。",
+		cn = "从界缘吞食者身上拾取易受影响的吞食者幼崽后，即可在暗港以北的末日迷沼接取该任务。",
 		-- TODO: tw = "",
 	},
 });

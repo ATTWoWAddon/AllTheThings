@@ -17,7 +17,7 @@ local QUEST_ITEM_DROPS_FROM_NERUBIAN_ENEMIES_IN_THE_DESCRIPTION = createLocaliza
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "任务物品由该区域的蛛魔敌人掉落。\n你可能需要站在血池中获得几层“诡异蜕变”。",
+		cn = "任务物品由该区域的蛛魔敌人掉落。\n你可能需要站在血池中获得几层“无明异变”。",
 		-- TODO: tw = "",
 	},
 });

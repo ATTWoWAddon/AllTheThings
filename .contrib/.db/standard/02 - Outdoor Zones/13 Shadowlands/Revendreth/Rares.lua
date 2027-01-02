@@ -305,7 +305,7 @@ local TO_HAVE_A_CHANCE_FOR_THIS_ITEM_TO_DESCRIPTION = createLocalizationString({
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "要使其有几率掉落，你可能需要完成终末泥沼任务（/ATT quest:60480）。有备无患，这个任务只需要 1 分钟就能完成。",
+		cn = "要使其有几率掉落，你可能需要完成末日迷沼任务（/ATT quest:60480）。有备无患，这个任务只需要 1 分钟就能完成。",
 		-- TODO: tw = "",
 	},
 });

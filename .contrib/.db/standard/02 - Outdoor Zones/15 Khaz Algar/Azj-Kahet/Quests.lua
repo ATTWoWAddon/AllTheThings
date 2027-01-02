@@ -17,7 +17,7 @@ local DIALOGUE_BECOMES_AVAILABLE_AFTER_ACCEPTING_BOTH_LIKE_A_DESCRIPTION = creat
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "同时接受“像墙上的蜘蛛一样”(78231)和“改写被改写者”(78232)后，对话才会开启，但完成后会消失。",
+		cn = "同时接受“掠墙之蛛”(78231)和“反复覆写”(78232)后，对话才会开启，但完成后会消失。",
 		-- TODO: tw = "",
 	},
 });

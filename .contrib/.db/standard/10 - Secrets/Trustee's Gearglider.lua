@@ -35,7 +35,7 @@ local TO_THE_RIGHT_OF_THE_FIRST_MINIBOSS_AFTER_DESCRIPTION = createLocalizationS
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "在普莱克苏斯之后的第一个小首领右侧。",
+		cn = "在集能哨兵之后的第一个小首领右侧。",
 		-- TODO: tw = "",
 	},
 });
@@ -53,7 +53,7 @@ local ON_A_ROCK_PAST_FRACTILLUS_NEAR_THE_EDGE_DESCRIPTION = createLocalizationSt
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "在地图边缘附近，过了弗拉克提勒斯之后的一块岩石上。",
+		cn = "在地图边缘附近，过了弗兰克提鲁斯之后的一块岩石上。",
 		-- TODO: tw = "",
 	},
 });
@@ -71,7 +71,7 @@ local ON_TOP_OF_A_PIPE_IN_MANA_VENT_DESCRIPTION = createLocalizationString({
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "在铸炉编织者阿拉兹之前的法力喷口阿菲斯，一根管道的上方。\n\n该物品无法在已通关的副本中拾取！",
+		cn = "在熔炉编织者阿拉兹之前的法力喷口阿菲斯，一根管道的上方。\n\n该物品无法在已通关的副本中拾取！",
 		-- TODO: tw = "",
 	},
 });

@@ -35,7 +35,7 @@ local USE_THIS_ON_THE_ABYSSAL_ICON_LOCATED_AT_DESCRIPTION = createLocalizationSt
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "在斯托颂谷地坐标 73.5, 23.6 处的“深渊神像”上使用此物品。洞穴入口位于瀑布后面。",
+		cn = "在斯托颂谷地坐标 73.5, 23.6 处的“深渊标志”上使用此物品。洞穴入口位于瀑布后面。",
 		-- TODO: tw = "",
 	},
 });

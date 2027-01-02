@@ -85,7 +85,7 @@ local ONLY_ONE_OF_NEWS_FROM_ZANGARMARSH_AND_NEWS_DESCRIPTION = createLocalizatio
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "‘来自赞加沼泽的消息’（9796）和‘给拉科里娅的消息’（10105）只能接取其中一个。",
+		cn = "‘来自赞加沼泽的消息’（9796）和‘给拉克妮亚的消息’（10105）只能接取其中一个。",
 		-- TODO: tw = "",
 	},
 });
@@ -157,7 +157,7 @@ local MUST_HAVE_ACCEPTED_OR_COMPLETED_BALANCE_MUST_BE_DESCRIPTION = createLocali
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "必须已接受或完成|cFFFFD700必须保持平衡 (9720)|r才能拾取此物品。",
+		cn = "必须已接受或完成|cFFFFD700恢复平衡 (9720)|r才能拾取此物品。",
 		-- TODO: tw = "",
 	},
 });

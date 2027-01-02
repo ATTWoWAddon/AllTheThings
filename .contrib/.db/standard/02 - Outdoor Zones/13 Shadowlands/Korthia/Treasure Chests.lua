@@ -35,7 +35,7 @@ local FIND_AND_CLICK_ONE_OF_THE_SPARKLING_NOXIOUS_DESCRIPTION = createLocalizati
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "在掠夺者瞭望台找到并点击一只闪闪发光的|cFFFFFFFF剧毒飞蛾|r。树上枝桠间卡着一个|cFFFFFFFF摇摇欲坠的丝巢|r。使用飞蛾赋予的额外动作按钮技能，骑上一只裂皮兽爬上树，把巢撞下来。",
+		cn = "在掠夺者瞭望台找到并点击一只闪闪发光的|cFFFFFFFF剧毒飞蛾|r。树上枝桠间卡着一个|cFFFFFFFF摇摇欲坠的丝巢|r。使用飞蛾赋予的额外动作按钮技能，骑上裂皮兽，朝挂着巢穴的树干撞去，把巢撞下来。",
 		-- TODO: tw = "",
 	},
 });
@@ -161,7 +161,7 @@ local PILES_OF_BONES_RELIC_CACHES_AND_SHARDHIDE_STASHES_DESCRIPTION = createLoca
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "骨堆、遗物宝箱和裂皮兽藏匿物都共享同一系列 5 个日常任务。\n\n每日锁定仅针对获得遗物碎片——当天最后一个任务交付后，你仍然可以拾取这些宝藏，只是不会获得任何碎片。",
+		cn = "骨堆、遗物宝箱和裂皮兽藏匿物都共享同一系列 5 个日常任务。\n\n每日锁定仅针对获得遗物碎片——当天达到共享的拾取次数上限后，仍可继续拾取这些宝藏，只是不再获得遗物碎片。",
 		-- TODO: tw = "",
 	},
 });

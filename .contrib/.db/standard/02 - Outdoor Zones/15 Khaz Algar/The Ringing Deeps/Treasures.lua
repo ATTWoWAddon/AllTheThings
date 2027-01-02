@@ -35,7 +35,7 @@ local PURCHASE_FIRST_THEN_ORANGE_DESCRIPTION = createLocalizationString({
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "先购买第一种，再购买橙子浩劫！",
+		cn = "第1步购买这瓶，接下来购买香橙启示录！",
 		-- TODO: tw = "",
 	},
 });
@@ -53,7 +53,7 @@ local PURCHASE_FOURTH_DESCRIPTION = createLocalizationString({
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "购买第四种。",
+		cn = "第4步购买这瓶。",
 		-- TODO: tw = "",
 	},
 });
@@ -71,7 +71,7 @@ local PURCHASE_SECOND_NEXT_IS_OYSTER_DESCRIPTION = createLocalizationString({
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "购买第二种，接下来是牡蛎爆发。",
+		cn = "第2步购买这瓶，接下来是牡蛎爆发。",
 		-- TODO: tw = "",
 	},
 });
@@ -89,7 +89,7 @@ local PURCHASE_THIRD_NOW_LETS_GET_SOME_MANGORO_MADNESS_DESCRIPTION = createLocal
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "购买第三种，现在来点芒果狂潮吧。",
+		cn = "第3步购买这瓶，现在来点曼古鲁之狂吧。",
 		-- TODO: tw = "",
 	},
 });
@@ -107,7 +107,7 @@ local BLUESBERRY_BLAST_ORANGE_O_POCALYPSE_OYSTER_OUTBURST_MANGORO_DESCRIPTION = 
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "蓝莓轰炸 > 橙子浩劫 > 牡蛎爆发 > 芒果狂潮",
+		cn = "蓝莓轰击 → 香橙启示录 → 牡蛎爆发 → 曼古鲁之狂",
 		-- TODO: tw = "",
 	},
 });

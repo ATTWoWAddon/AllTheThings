@@ -17,7 +17,7 @@ local CURRENTLY_REQUIRES_COMPLETING_ALL_LEGENDS_ON_ONE_CHARACTER_DESCRIPTION = c
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "目前需要在同一名角色上完成全部 7 个传奇，并且由于“失落的传奇”（89268）的每周锁定是账号通用的，你每周只能在一个角色上获得一个传奇的进度！请谨慎选择！",
+		cn = "目前需要在同一名角色上完成全部 7 个传奇，并且由于“失落的传说”（89268）的每周锁定是账号通用的，你每周只能在一个角色上获得一个传奇的进度！请谨慎选择！",
 		-- TODO: tw = "",
 	},
 });
@@ -53,7 +53,7 @@ local YOU_NEED_TO_BE_ON_THE_RESPECTIVE_LEGENDS_DESCRIPTION = createLocalizationS
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "你需要接取对应的“传奇永不消逝”任务，才能看到这些传说物品。每周可以发现其中 3 个。",
+		cn = "你需要正在进行“传说永不灭亡”成就对应的剧情任务，才能看到这些传说物品。每周可以发现其中 3 个。",
 		-- TODO: tw = "",
 	},
 });

@@ -71,7 +71,7 @@ local GIVES_REPUTATION_AND_EXPERIENCE_FOR_YOUR_BODYGUARD_DESCRIPTION = createLoc
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "使你的保镖获得 250 点声望和 50 点经验。",
+		cn = "使你在纳沙塔尔所属阵营的声望提高 250 点，并使相应的保镖获得 50 点经验。",
 		-- TODO: tw = "",
 	},
 });

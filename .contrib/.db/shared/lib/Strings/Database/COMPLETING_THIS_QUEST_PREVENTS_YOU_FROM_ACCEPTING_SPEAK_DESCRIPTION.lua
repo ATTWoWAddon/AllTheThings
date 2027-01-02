@@ -13,7 +13,7 @@ COMPLETING_THIS_QUEST_PREVENTS_YOU_FROM_ACCEPTING_SPEAK_DESCRIPTION = createLoca
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "完成此任务后，你将无法接取银松森林中的“与迪林格尔交谈”和“劈砍者乌拉格”。",
+		cn = "完成此任务后，你将无法接取银松森林中的“迪林格尔”和“切割者奥拉格”。",
 		-- TODO: tw = "",
 	},
 });

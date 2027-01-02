@@ -71,7 +71,7 @@ local AFTER_COMPLETING_THE_CAMPAIGN_BEGINS_RETURN_TO_DALARAN_DESCRIPTION = creat
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "完成|cffffff00战役开始|r后，返回达拉然，这名非玩家角色会在几秒内主动接近你。",
+		cn = "完成|cffffff00反击开始|r后，返回达拉然，这名非玩家角色会在几秒内主动接近你。",
 		-- TODO: tw = "",
 	},
 });

@@ -13,7 +13,7 @@ THIS_QUEST_BECOMES_UNAVAILABLE_IF_YOU_COMPLETE_ESCAPE_3D9EC_DESCRIPTION = create
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "如果你完成了“武力逃脱”，此任务将无法接取。",
+		cn = "如果你完成了“杀出重围”，此任务将无法接取。",
 		-- TODO: tw = "",
 	},
 });

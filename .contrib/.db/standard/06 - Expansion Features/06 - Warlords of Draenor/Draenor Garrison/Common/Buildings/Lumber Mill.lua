@@ -71,7 +71,7 @@ local THIS_QUEST_REQUIRES_A_LEVEL_LUMBER_MILL_AS_DESCRIPTION = createLocalizatio
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "此任务需要 3 级伐木场，并且追随者绿林首领必须处于激活状态或被派驻在伐木场。",
+		cn = "此任务需要 3 级伐木场，并且追随者长青的菲拉克必须处于激活状态或被派驻在伐木场。",
 		-- TODO: tw = "",
 	},
 });

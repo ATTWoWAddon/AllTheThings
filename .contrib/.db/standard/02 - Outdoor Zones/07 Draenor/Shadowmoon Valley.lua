@@ -197,7 +197,7 @@ local THIS_VERSION_IS_OFFERED_IF_YOU_ABANDON_THE_DESCRIPTION = createLocalizatio
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "如果你放弃任务“|cFFFFD700月之暗面|r”（34054）并回到 |cFFFFD700先知维伦|r 处，则会提供此版本。",
+		cn = "如果你放弃任务“|cFFFFD700月之阴暗面|r”（34054）并回到 |cFFFFD700先知维伦|r 处，则会提供此版本。",
 		-- TODO: tw = "",
 	},
 });

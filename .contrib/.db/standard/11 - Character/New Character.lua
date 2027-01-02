@@ -467,7 +467,7 @@ local YOU_GET_THIS_QUEST_IN_YOUR_MAILBOX_NEXT_DESCRIPTION = createLocalizationSt
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "完成“当复仇燃起绿焰”后，你会在下次每周重置时从邮箱中收到此任务。",
+		cn = "完成“复仇翠焰”后，你会在下次每周重置时从邮箱中收到此任务。",
 		-- TODO: tw = "",
 	},
 });

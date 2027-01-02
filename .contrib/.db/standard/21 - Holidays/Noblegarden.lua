@@ -17,7 +17,7 @@ local USE_THE_BLOSSOMING_BRANCH_ON_SOMEONE_ELSE_AND_DESCRIPTION = createLocaliza
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "对别人使用绽放树枝，但愿对方也能回敬你。",
+		cn = "对别人使用开花的树枝，但愿对方也能回敬你。",
 		-- TODO: tw = "",
 	},
 });

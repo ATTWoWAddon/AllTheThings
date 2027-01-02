@@ -35,7 +35,7 @@ local FEED_THE_SAME_RAVENOUS_SLIME_A_CRITTER_BY_DESCRIPTION = createLocalization
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "使用|cFFFFD700棱彩水晶|r魅惑一只小动物，并将其喂给同一只|cFFFFD700饥渴软泥|r。这样做 5 天，就能从茧中获得一只随机宠物。每周你可以对每只|cFFFFD700饥渴软泥|r这样做一次。",
+		cn = "使用|cFFFFD700幻灵晶体|r魅惑一只小动物，并将其喂给同一只|cFFFFD700饥渴软泥|r。这样做 5 天，就能从茧中获得一只随机宠物。每周你可以对每只|cFFFFD700饥渴软泥|r这样做一次。",
 		-- TODO: tw = "",
 	},
 });

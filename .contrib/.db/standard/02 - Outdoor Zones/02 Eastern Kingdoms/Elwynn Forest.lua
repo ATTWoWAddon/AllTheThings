@@ -17,7 +17,7 @@ local THIS_QUEST_GETS_MARKED_AS_COMPLETED_WHEN_YOU_4D67F_DESCRIPTION = createLoc
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "当你完成“休息与放松”（37112）任务后，此任务会被标记为已完成。",
+		cn = "当你完成“休息和放松”（37112）任务后，此任务会被标记为已完成。",
 		-- TODO: tw = "",
 	},
 });

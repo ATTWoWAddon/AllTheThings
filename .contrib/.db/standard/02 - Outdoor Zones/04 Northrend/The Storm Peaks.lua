@@ -197,7 +197,7 @@ local EVERFROST_CHIP_SPAWNS_CAN_BE_HARD_TO_FIND_DESCRIPTION = createLocalization
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "永冻碎片的刷新点因为稀少而很难找到。它们可能刷新在布伦希尔达村与雷落之间的任何地方。\n\n尽管你在与霍迪尔之子处于仇恨状态时也能打开它们，但你不会得到任何永冻碎片！",
+		cn = "永冻薄片的刷新点因为稀少而很难找到。它们可能刷新在布伦希尔达村与落雷谷之间的任何地方。\n\n尽管你在与霍迪尔之子处于仇恨状态时也能打开它们，但你不会得到任何永冻薄片！",
 		-- TODO: tw = "",
 	},
 });

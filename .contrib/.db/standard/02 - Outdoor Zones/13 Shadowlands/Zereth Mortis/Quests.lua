@@ -53,7 +53,7 @@ local THIS_DAILY_IS_AVAILABLE_AFTER_RESEARCHING_ALTONIAN_UNDERSTANDING_DESCRIPTI
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "研究“阿尔托尼亚理解”后即可接取此日常任务。",
+		cn = "研究“低音语理解”后即可接取此日常任务。",
 		-- TODO: tw = "",
 	},
 });

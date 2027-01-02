@@ -17,7 +17,7 @@ local INTERACT_WITH_BLACK_BLOOD_EXTRACTORS_IN_AREA_OR_DESCRIPTION = createLocali
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "与区域内的黑血提取器互动，或站在黑血池中，直到获得至少50层“失形蜕变”减益效果，才能看到宝箱附近的腐化记忆。击杀它即可获得宝箱钥匙。",
+		cn = "与区域内的黑血提取器互动，或站在黑血池中，直到获得至少50层“无明异变”减益效果，才能看到宝箱附近的腐化记忆。击杀它即可获得宝箱钥匙。",
 		-- TODO: tw = "",
 	},
 });

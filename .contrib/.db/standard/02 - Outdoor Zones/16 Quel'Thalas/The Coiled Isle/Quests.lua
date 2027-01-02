@@ -35,7 +35,7 @@ local QUEST_BECOMES_AVAILABLE_AFTER_ACCEPTING_SAVING_THOSE_BOUND_DESCRIPTION = c
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "接受“拯救被束缚者”（92917）后任务解锁。",
+		cn = "接受“解救受困者”（92917）后任务解锁。",
 		-- TODO: tw = "",
 	},
 });
@@ -71,7 +71,7 @@ local DIALOGUE_BECOMES_AVAILABLE_AFTER_ACCEPTING_A_DARK_SHADOW_DESCRIPTION = cre
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "接受“阴影笼罩”（94529）后可进行此对话。",
+		cn = "接受“暗影笼罩”（94529）后可进行此对话。",
 		-- TODO: tw = "",
 	},
 });

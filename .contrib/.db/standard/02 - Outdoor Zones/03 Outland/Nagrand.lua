@@ -53,7 +53,7 @@ local COMPLETING_THE_IMPOTENT_LEADER_WILL_GRANT_NEUTRAL_WITH_DESCRIPTION = creat
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "完成[9888]‘无能的领袖’后，你在玛格汉中的声望将变为中立。",
+		cn = "完成[9888]‘落魄的领袖’后，你在玛格汉中的声望将变为中立。",
 		-- TODO: tw = "",
 	},
 });

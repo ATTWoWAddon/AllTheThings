@@ -107,7 +107,7 @@ local TURNING_IT_IN_REQUIRES_SKILL_IN_BLACKSMITHING_LEATHERWORKING_DESCRIPTION =
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "上交此物品需要锻造、制皮或裁缝技能达到 300 点。",
+		cn = "交还此任务需要锻造、制皮或裁缝技能达到 300 点。",
 		-- TODO: tw = "",
 	},
 });

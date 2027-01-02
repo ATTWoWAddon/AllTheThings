@@ -17,7 +17,7 @@ local THIS_QUEST_GETS_MARKED_AS_COMPLETED_WHEN_YOU_B4AAE_DESCRIPTION = createLoc
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "当你完成任务‘归还小雕像’（25805）后，此任务会被标记为已完成。",
+		cn = "当你完成任务‘归还雕像’（25805）后，此任务会被标记为已完成。",
 		-- TODO: tw = "",
 	},
 });

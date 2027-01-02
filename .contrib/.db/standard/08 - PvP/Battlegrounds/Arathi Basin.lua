@@ -17,7 +17,7 @@ local AVAILABLE_DURING_BRAWL_COMP_STOMP_DESCRIPTION = createLocalizationString({
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "可在乱斗：团队碾压期间获得",
+		cn = "可在“PvP乱斗：人机对决”期间获得。",
 		-- TODO: tw = "",
 	},
 });

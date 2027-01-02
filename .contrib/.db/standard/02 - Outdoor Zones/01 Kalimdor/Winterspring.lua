@@ -71,7 +71,7 @@ local THIS_QUEST_GETS_MARKED_AS_COMPLETED_WHEN_YOU_77D37_DESCRIPTION = createLoc
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "完成“雪人恐惧症”（28722）任务后，此任务会被标记为已完成。",
+		cn = "完成“雪怪恐惧症”（28722）任务后，此任务会被标记为已完成。",
 		-- TODO: tw = "",
 	},
 });
@@ -89,7 +89,7 @@ local THIS_QUEST_GETS_MARKED_AS_COMPLETED_WHEN_YOU_A0F38_DESCRIPTION = createLoc
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "完成“堕入腐化”（28464）任务后，此任务会被标记为已完成。",
+		cn = "完成“堕入腐蚀”（28464）任务后，此任务会被标记为已完成。",
 		-- TODO: tw = "",
 	},
 });

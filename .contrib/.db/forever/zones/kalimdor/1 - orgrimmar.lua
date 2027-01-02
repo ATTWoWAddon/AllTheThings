@@ -17,7 +17,7 @@ local PLANS_SOLID_IRON_MAUL_IS_A_IN_STOCK_DESCRIPTION = createLocalizationString
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "设计图：坚固的铁制战锤是一种每次库存只有 1 份的配方，可以从凄凉之地鬼行者岗哨的穆兰处购买，也可以从阿拉希高地避难谷地只向联盟出售商品的商人詹诺斯·铁意处购买。",
+		cn = "设计图：结实的铁锤是一种每次库存只有 1 份的配方，可以从凄凉之地鬼行者岗哨的穆兰处购买，也可以从阿拉希高地避难谷地只向联盟出售商品的商人詹诺斯·铁意处购买。",
 		-- TODO: tw = "",
 	},
 });

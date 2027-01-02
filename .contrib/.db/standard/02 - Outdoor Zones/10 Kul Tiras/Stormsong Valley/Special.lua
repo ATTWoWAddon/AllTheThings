@@ -17,7 +17,7 @@ local OBTAIN_AN_ANNEALED_HONEY_AMULET_FROM_MOBS_IN_DESCRIPTION = createLocalizat
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "前往斯托颂谷地米尔德霍尔蜜酒厂区域(|cFFFfffff69.2, 68.8|r)，从怪物身上获取|cFFFfffff淬炼蜂蜜护符|r。它的掉率很低，所以请耐心一些！\n\n在伯拉勒斯找到罗莎琳·米尔德霍尔，听她讲述自己的故事，把护符交给她，并收下她给你的信件。\n\n可以在以下任一位置找到罗莎琳：(|cFFFfffff51.5, 48.0|r)、(|cFFFfffff55.5, 62.5|r)、(|cFFFfffff58.1, 66.3|r)或(|cFFFfffff72.4, 73.3|r)。如果你无法进入建筑与她交谈，可以使用 /tar 并设置一个“与目标互动”的快捷键。",
+		cn = "前往斯托颂谷地米尔德霍尔蜜酒厂区域(|cFFFfffff69.2, 68.8|r)，从怪物身上获取|cFFFfffff退火蜂蜜护符|r。它的掉率很低，所以请耐心一些！\n\n在伯拉勒斯找到罗莎琳·米尔德霍尔，听她讲述自己的故事，把护符交给她，并收下她给你的信件。\n\n可以在以下任一位置找到罗莎琳：(|cFFFfffff51.5, 48.0|r)、(|cFFFfffff55.5, 62.5|r)、(|cFFFfffff58.1, 66.3|r)或(|cFFFfffff72.4, 73.3|r)。如果你无法进入建筑与她交谈，可以使用 /tar 并设置一个“与目标互动”的快捷键。",
 		-- TODO: tw = "",
 	},
 });
@@ -35,7 +35,7 @@ local GIVE_THE_LETTER_TO_ANCEL_MILDENHALL_IN_STORMSONG_DESCRIPTION = createLocal
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "把信交给斯托颂谷地(|cFFFfffff68.8, 65.2|r)处的安塞尔·米尔德霍尔，他就会向你提供|cFFFFD700蜜蜂邦布尔斯|r。",
+		cn = "把信交给斯托颂谷地(|cFFFfffff68.8, 65.2|r)处的安塞尔·米尔德霍尔，他就会向你提供|cFFFFD700邦邦|r。",
 		-- TODO: tw = "",
 	},
 });
@@ -53,7 +53,7 @@ local COMPLETE_THIS_DAILY_QUEST_TIMES_TO_RECEIVE_THE_DESCRIPTION = createLocaliz
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "完成此日常任务 7 次，即可在邮箱中收到宠物邦布尔斯。",
+		cn = "完成此日常任务 7 次，即可在邮箱中收到邦邦。",
 		-- TODO: tw = "",
 	},
 });

@@ -17,7 +17,7 @@ local OBTAIN_OF_THESE_BOOKS_TO_COMPLETE_THE_SET_DESCRIPTION = createLocalization
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "集齐 12 本此类书籍即可完成套装，并获得戒律牧师隐藏神器外观。\n\n|cFFE50D12重要：|r先从职业大厅的档案员墨炉和第四卷开始。",
+		cn = "集齐 12 本此类书籍即可完成套装，并获得戒律牧师隐藏神器外观。\n\n|cFFE50D12重要：|r先从职业大厅的档案员伊克弗吉和第四卷开始。",
 		-- TODO: tw = "",
 	},
 });
@@ -89,7 +89,7 @@ local YOU_MUST_GET_VOLUME_IV_FIRST_IN_ORDER_DESCRIPTION = createLocalizationStri
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "你必须先拿到第四卷，才能收集其他卷册。与档案员墨炉交谈。始终选择中间的答案（被动好奇，不带评判），他就会把第四卷交给你。",
+		cn = "你必须先拿到第四卷，才能收集其他卷册。与档案员伊克弗吉交谈。始终选择中间的答案（被动好奇，不带评判），他就会把第四卷交给你。",
 		-- TODO: tw = "",
 	},
 });
@@ -161,7 +161,7 @@ local IN_ORDER_TO_BE_ABLE_TO_LOOT_VOLUME_DESCRIPTION = createLocalizationString(
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "要拾取第八卷，你必须在从职业大厅的档案员墨炉处拿到第四卷之后，再击杀该稀有怪物。\n\n|cFFE50D12警告：|r如果多名牧师击杀了该稀有怪物，只有一人能拾取！",
+		cn = "要拾取第八卷，你必须在从职业大厅的档案员伊克弗吉处拿到第四卷之后，再击杀该稀有怪物。\n\n|cFFE50D12警告：|r如果多名牧师击杀了该稀有怪物，只有一人能拾取！",
 		-- TODO: tw = "",
 	},
 });
@@ -179,7 +179,7 @@ local IN_ORDER_TO_BE_ABLE_TO_LOOT_VOLUME_2BD81_DESCRIPTION = createLocalizationS
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "要拾取第九卷，你必须在从职业大厅的档案员墨炉处拿到第四卷之后，再击杀该稀有怪物。\n\n|cFFE50D12警告：|r如果多名牧师击杀了该稀有怪物，只有一人能拾取！",
+		cn = "要拾取第九卷，你必须在从职业大厅的档案员伊克弗吉处拿到第四卷之后，再击杀该稀有怪物。\n\n|cFFE50D12警告：|r如果多名牧师击杀了该稀有怪物，只有一人能拾取！",
 		-- TODO: tw = "",
 	},
 });
@@ -233,7 +233,7 @@ local IN_ORDER_TO_BE_ABLE_TO_LOOT_VOLUME_24429_DESCRIPTION = createLocalizationS
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "要拾取第十二卷，你必须在从职业大厅的档案员墨炉处拿到第四卷之后，再击杀该稀有怪物。\n\n|cFFE50D12警告：|r如果多名牧师击杀了该稀有怪物，只有一人能拾取！",
+		cn = "要拾取第十二卷，你必须在从职业大厅的档案员伊克弗吉处拿到第四卷之后，再击杀该稀有怪物。\n\n|cFFE50D12警告：|r如果多名牧师击杀了该稀有怪物，只有一人能拾取！",
 		-- TODO: tw = "",
 	},
 });
@@ -251,7 +251,7 @@ local ONCE_YOU_HAVE_OBTAINED_ALL_VOLUMES_RETURN_TO_DESCRIPTION = createLocalizat
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "收集齐全部 12 卷后，返回职业大厅找到档案员墨炉，将它们交给他，他就会把此物品交给你。",
+		cn = "收集齐全部 12 卷后，返回职业大厅找到档案员伊克弗吉，将它们交给他，他就会把此物品交给你。",
 		-- TODO: tw = "",
 	},
 });

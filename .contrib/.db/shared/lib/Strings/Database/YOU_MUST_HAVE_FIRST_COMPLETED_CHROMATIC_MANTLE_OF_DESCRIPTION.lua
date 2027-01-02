@@ -13,7 +13,7 @@ YOU_MUST_HAVE_FIRST_COMPLETED_CHROMATIC_MANTLE_OF_DESCRIPTION = createLocalizati
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "你必须先完成“多彩黎明披风”才能购买此物品。",
+		cn = "你必须先完成“多彩黎明衬肩”才能购买此物品。",
 		-- TODO: tw = "",
 	},
 });

@@ -17,7 +17,7 @@ local THIS_QUEST_POPS_UP_WHEN_KILLING_MOBS_IN_DESCRIPTION = createLocalizationSt
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "在厨房击杀怪物时此任务会弹出。尚不确定是否必须完成世界任务“巫术厨房”。",
+		cn = "在厨房击杀怪物时此任务会弹出。尚不确定是否需要世界任务“维克雷斯庄园：女巫厨房”处于开放状态。",
 		-- TODO: tw = "",
 	},
 });

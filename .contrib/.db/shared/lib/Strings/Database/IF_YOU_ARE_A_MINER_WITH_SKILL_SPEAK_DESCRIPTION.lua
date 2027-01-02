@@ -13,7 +13,7 @@ IF_YOU_ARE_A_MINER_WITH_SKILL_SPEAK_DESCRIPTION = createLocalizationString({
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "如果你是采矿技能达到230的矿工，与格鲁姆雷尔交谈，让他召唤出灵体圣杯。\n\n存入所需的物品后，再次与格鲁姆雷尔交谈，学习如何熔炼黑铁矿石。",
+		cn = "如果你是采矿技能达到230的矿工，与格鲁雷尔交谈，让他召唤出鬼魂之杯。\n\n存入所需的物品后，再次与格鲁雷尔交谈，学习如何熔炼黑铁矿石。",
 		-- TODO: tw = "",
 	},
 });

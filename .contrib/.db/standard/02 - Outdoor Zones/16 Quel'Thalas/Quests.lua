@@ -53,7 +53,7 @@ local BECOMES_AVAILABLE_AFTER_ACCEPTING_A_PATH_FORWARD_DESCRIPTION = createLocal
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "接受“前进之路”（92689）后解锁。",
+		cn = "接受“前行之路”（92689）后解锁。",
 		-- TODO: tw = "",
 	},
 });
@@ -71,7 +71,7 @@ local DIALOGUE_BECOMES_AVAILABLE_AFTER_THE_CUTSCENE_DURING_FROM_DESCRIPTION = cr
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "在“黑暗之中，光明”（90867）任务的过场动画结束后可进行此对话。",
+		cn = "在“光耀黑暗”（90867）任务的过场动画结束后可进行此对话。",
 		-- TODO: tw = "",
 	},
 });

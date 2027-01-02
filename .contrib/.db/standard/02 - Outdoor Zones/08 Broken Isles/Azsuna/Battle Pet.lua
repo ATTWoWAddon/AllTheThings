@@ -71,7 +71,7 @@ local BUY_AZSUNIAN_GRAPES_FROM_NALYSSE_DAWNSORROW_IN_AZSUNA_DESCRIPTION = create
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "1. 在阿苏纳从娜莉丝·晨愁处购买阿苏纳葡萄。\n2. 击杀血眼母鸟。\n3. /target Orphaned Bloodgazer\n4. 给失去母亲的血眼幼鸟喂食阿苏纳葡萄。\n5. 好好享受你的新血眼雏鸟吧！每天完成一个任务即可获得坐骑！|r",
+		cn = "1. 在阿苏纳从娜莉丝·晨愁处购买阿苏纳葡萄。\n2. 击杀血眼母鸟。\n3. /target 失怙的血眼龙\n4. 给失怙的血眼龙喂食阿苏纳葡萄。\n5. 好好享受你的新血眼雏鸟吧！每天完成一个任务即可获得坐骑！|r",
 		-- TODO: tw = "",
 	},
 });

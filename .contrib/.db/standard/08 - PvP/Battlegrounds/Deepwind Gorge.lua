@@ -17,7 +17,7 @@ local POST_REWORK_THIS_IS_ONLY_OBTAINABLE_IN_THE_DESCRIPTION = createLocalizatio
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "重做后，该物品只能在深风峡谷灌篮乱斗中获得。",
+		cn = "重做后，该成就只能在“PvP乱斗：深风大灌篮”中完成。",
 		-- TODO: tw = "",
 	},
 });

@@ -13,7 +13,7 @@ local EACH_WEEK_FINISH_DUNGEONS_WITH_DISTILLED_KNOWLEDGE_OF_DESCRIPTION = create
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "每周在'浓缩的时光之道知识'增益激活时完成4次地下城，达到4层后该增益会变为'时光之道精通'，从而完成当周的条件。",
+		cn = "每周在'时间流学识'增益激活时完成4次地下城，达到4层后该增益会变为'时间流精通'，从而完成当周的条件。",
 		-- TODO: tw = "",
 	},
 });

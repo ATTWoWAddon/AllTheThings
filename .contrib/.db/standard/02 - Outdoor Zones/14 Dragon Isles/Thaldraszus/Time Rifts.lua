@@ -17,7 +17,7 @@ local CAN_BE_COMPLETED_ONCE_PER_ACCOUNT_PER_WEEK_DESCRIPTION = createLocalizatio
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "每个账号每周可完成一次。\n\n注意：当此任务处于激活状态时，任何在此任务激活期间登录的角色都将无法接取“援助索莉多米”(77679)。",
+		cn = "每个账号每周可完成一次。\n\n注意：当此任务处于激活状态时，任何在此任务激活期间登录的角色都将无法接取“增援索莉多米”(77679)。",
 		-- TODO: tw = "",
 	},
 });

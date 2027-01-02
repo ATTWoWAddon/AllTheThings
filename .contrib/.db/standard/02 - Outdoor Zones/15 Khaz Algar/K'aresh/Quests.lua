@@ -35,7 +35,7 @@ local DIALOGUE_BECOMES_AVAILABLE_AFTER_YOU_ACCEPT_MY_PART_DESCRIPTION = createLo
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "接取“我的那部分交易”（90517）后对话可用。",
+		cn = "接取“我的约定”（90517）后对话可用。",
 		-- TODO: tw = "",
 	},
 });
@@ -71,7 +71,7 @@ local DIALOGUE_BECOMES_AVAILABLE_AFTER_YOU_ACCEPT_STALKING_STALKERS_DESCRIPTION 
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "接取“追踪跟踪者”（84867）后对话可用。",
+		cn = "接取“追捕迁跃兽”（84867）后对话可用。",
 		-- TODO: tw = "",
 	},
 });
@@ -89,7 +89,7 @@ local QUEST_BECOMES_AVAILABLE_AFTER_YOU_TALK_TO_NARATHE_DESCRIPTION = createLoca
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "在“追踪跟踪者”（84867）期间与娜拉瑟交谈后任务可用。",
+		cn = "在“追捕迁跃兽”（84867）期间与娜拉瑟交谈后任务可用。",
 		-- TODO: tw = "",
 	},
 });
@@ -107,7 +107,7 @@ local DIALOGUE_BECOMES_AVAILABLE_AFTER_YOU_ACCEPT_THATS_A_DESCRIPTION = createLo
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "接取“就此收工”（85037）后对话可用。",
+		cn = "接取“圆满的裹布”（85037）后对话可用。",
 		-- TODO: tw = "",
 	},
 });
@@ -125,7 +125,7 @@ local DIALOGUE_BECOMES_AVAILABLE_AFTER_YOU_ACCEPT_AN_ELEGY_DESCRIPTION = createL
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "接取“寂静世界的挽歌”（86456）后对话可用。",
+		cn = "接取“死寂世界的挽歌”（86456）后对话可用。",
 		-- TODO: tw = "",
 	},
 });
@@ -143,7 +143,7 @@ local DIALOGUE_BECOMES_AVAILABLE_AFTER_YOU_ACCEPT_OH_HONEY_DESCRIPTION = createL
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "接取“哦，甜心，甜心”（85258）后对话可用。",
+		cn = "接取“蜜意浓浓”（85258）后对话可用。",
 		-- TODO: tw = "",
 	},
 });
@@ -161,7 +161,7 @@ local DIALOGUE_BECOMES_AVAILABLE_AFTER_YOU_ACCEPT_GHOST_BUSTER_DESCRIPTION = cre
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "接取“捉鬼人”（86182）后对话可用。",
+		cn = "接取“捉鬼敢死队”（86182）后对话可用。",
 		-- TODO: tw = "",
 	},
 });
@@ -179,7 +179,7 @@ local DIALOGUE_BECOMES_AVAILABLE_AFTER_YOU_ACCEPT_SLATEBACK_SOCCER_DESCRIPTION =
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "接取“板背兽足球”（86195）后对话可用。",
+		cn = "接取“岩背足球”（86195）后对话可用。",
 		-- TODO: tw = "",
 	},
 });
@@ -215,7 +215,7 @@ local IT_MAY_BE_POSSIBLE_TO_ACQUIRE_THIS_QUEST_DESCRIPTION = createLocalizationS
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "如果你的此任务已经锁定，或许可以通过以下步骤接取（根据个人经验推测）：\n1. 不装备雷什裹布的情况下登出/登录。\n2. 前往卡雷什。\n3. 装备雷什裹布。\n4. 进入无束空间。\n此时任务就出现在我的任务日志中，而之前却没有。但聊天栏从未显示它在某个时刻被“接受”，所以我不确定它具体是在何时变为可用的。——拉纳韦",
+		cn = "如果你的此任务已经锁定，或许可以通过以下步骤接取（根据个人经验推测）：\n1. 不装备雷什裹布的情况下登出/登录。\n2. 前往卡雷什。\n3. 装备雷什裹布。\n4. 进入无束空间。\n此时任务就出现在我的任务日志中，而之前却没有。但聊天栏从未显示它在某个时刻被“接受”，所以我不确定它具体是在何时变为可用的。——Runaway",
 		-- TODO: tw = "",
 	},
 });
@@ -233,7 +233,7 @@ local THIS_QUEST_IS_AVAILABLE_DURING_WARRANT_ARCANA_MONGER_DESCRIPTION = createL
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "此任务可在“悬赏：奥术贩子索泽尔”期间接取。",
+		cn = "此任务可在“悬赏令：奥能贩子索·泽尔”期间接取。",
 		-- TODO: tw = "",
 	},
 });
@@ -251,7 +251,7 @@ local THIS_QUEST_IS_AVAILABLE_DURING_WARRANT_GRUBBER_FIND_DESCRIPTION = createLo
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "此任务可在“悬赏：格鲁伯”期间接取。\n找到并戳一戳窃贼窜鼠，它就会带你前往失窃的帷幕碎片藏匿处。",
+		cn = "此任务可在“悬赏令：格拉波尔”期间接取。\n找到并戳一戳窃贼窜鼠，它就会带你前往失窃的帷幕碎片藏匿处。",
 		-- TODO: tw = "",
 	},
 });
@@ -269,7 +269,7 @@ local THIS_QUEST_IS_AVAILABLE_DURING_WARRANT_GRUBBER_DESCRIPTION = createLocaliz
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "此任务可在“悬赏：格鲁伯”期间接取。",
+		cn = "此任务可在“悬赏令：格拉波尔”期间接取。",
 		-- TODO: tw = "",
 	},
 });
@@ -287,7 +287,7 @@ local THIS_QUEST_IS_AVAILABLE_DURING_WARRANT_HOLLOWBANE_FIND_DESCRIPTION = creat
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "此任务可在“悬赏：空灾”期间接取。\n找到并戳一戳窃贼窜鼠，它就会带你前往失窃的帷幕碎片藏匿处。",
+		cn = "此任务可在“悬赏令：空洞灾厄”期间接取。\n找到并戳一戳窃贼窜鼠，它就会带你前往失窃的帷幕碎片藏匿处。",
 		-- TODO: tw = "",
 	},
 });
@@ -305,7 +305,7 @@ local THIS_QUEST_IS_AVAILABLE_DURING_WARRANT_HOLLOWBANE_DESCRIPTION = createLoca
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "此任务可在“悬赏：空灾”期间接取。",
+		cn = "此任务可在“悬赏令：空洞灾厄”期间接取。",
 		-- TODO: tw = "",
 	},
 });
@@ -341,7 +341,7 @@ local THIS_QUEST_IS_AVAILABLE_DURING_WARRANT_PURPLE_PEAT_DESCRIPTION = createLoc
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "此任务可在“悬赏：紫色泥炭”期间接取。",
+		cn = "此任务可在“悬赏令：紫腐”期间接取。",
 		-- TODO: tw = "",
 	},
 });
@@ -359,7 +359,7 @@ local THIS_QUEST_IS_AVAILABLE_DURING_WARRANT_SHATTERPULSE_DESCRIPTION = createLo
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "此任务可在“悬赏：碎脉冲”期间接取。",
+		cn = "此任务可在“悬赏令：碎裂脉冲”期间接取。",
 		-- TODO: tw = "",
 	},
 });
@@ -377,7 +377,7 @@ local THIS_QUEST_IS_AVAILABLE_DURING_WARRANT_XYVOX_THE_DESCRIPTION = createLocal
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "此任务可在“悬赏：扭曲的塞沃克斯”期间接取。",
+		cn = "此任务可在“悬赏令：扭曲的赛·沃克斯”期间接取。",
 		-- TODO: tw = "",
 	},
 });

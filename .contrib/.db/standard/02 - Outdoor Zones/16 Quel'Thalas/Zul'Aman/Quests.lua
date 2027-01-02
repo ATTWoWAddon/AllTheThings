@@ -35,7 +35,7 @@ local DIALOGUE_BECOMES_AVAILABLE_AFTER_ACCEPTING_SHADEBASIN_WATCH_DESCRIPTION = 
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "接受“暗影盆地守望”（86657）后解锁对话。",
+		cn = "接受“影盆岗哨”（86657）后解锁对话。",
 		-- TODO: tw = "",
 	},
 });
@@ -53,7 +53,7 @@ local DIALOGUE_BECOMES_AVAILABLE_DURING_BROKEN_BRIDGES_DESCRIPTION = createLocal
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "在“断桥”（91062）期间解锁对话。",
+		cn = "在“桥断情伤”（91062）期间解锁对话。",
 		-- TODO: tw = "",
 	},
 });
@@ -89,7 +89,7 @@ local DIALOGUE_BECOMES_AVAILABLE_AFTER_COMPLETING_DEAD_END_DESCRIPTION = createL
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "完成“死路”（93012）后解锁对话。",
+		cn = "完成“走向绝路”（93012）后解锁对话。",
 		-- TODO: tw = "",
 	},
 });

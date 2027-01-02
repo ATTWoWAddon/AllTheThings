@@ -13,7 +13,7 @@ REQUIRES_SORPRANIAN_UNDERSTANDING_DESCRIPTION = createLocalizationString({
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "需要“索普拉尼亚理解”。",
+		cn = "需要“高音语理解”。",
 		-- TODO: tw = "",
 	},
 });

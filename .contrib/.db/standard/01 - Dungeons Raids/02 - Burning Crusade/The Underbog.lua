@@ -19,7 +19,7 @@ local DROPS_COMMONLY_FROM_ALL_UNDERBOG_MOBS_AND_CAN_DESCRIPTION = createLocaliza
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "幽暗沼泽的所有怪物都有较高几率掉落此物品，可以交给名为特舒的非玩家角色以换取孢子村声望。每次上交需要5朵血红木槿。特舒就在幽暗沼泽副本里面。",
+		cn = "幽暗沼泽的所有怪物都有较高几率掉落此物品，可以交给名为特舒的非玩家角色以换取孢子村声望。每次上交需要5朵红色木槿。特舒就在幽暗沼泽副本里面。",
 		-- TODO: tw = "",
 	},
 });
@@ -37,7 +37,7 @@ local DROPS_COMMONLY_FROM_ALL_UNDERBOG_MOBS_AND_CAN_DCE14_DESCRIPTION = createLo
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "幽暗沼泽的所有怪物都有较高几率掉落此物品，可以交给名为格尊特的非玩家角色以换取孢子村声望。每次上交需要5朵血红木槿。格尊特位于孢子村。",
+		cn = "幽暗沼泽的所有怪物都有较高几率掉落此物品，可以交给名为格尊特的非玩家角色以换取孢子村声望。每次上交需要5朵红色木槿。格尊特位于孢子村。",
 		-- TODO: tw = "",
 	},
 });

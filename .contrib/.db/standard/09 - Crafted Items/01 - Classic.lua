@@ -17,7 +17,7 @@ local HAS_TO_BE_USED_NEAR_THE_BRAZIER_OF_DESCRIPTION = createLocalizationString(
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "必须在“疯狂火盆”玩具附近使用，才能获得“屈服于疯狂”增益效果。",
+		cn = "必须在“疯狂之缘的火盆”玩具附近使用，才能获得“向疯狂屈服”增益效果。",
 		-- TODO: tw = "",
 	},
 });

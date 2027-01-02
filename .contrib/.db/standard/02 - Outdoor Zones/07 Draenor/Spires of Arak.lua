@@ -305,7 +305,7 @@ local SOME_NORTH_LOCATIONS_ARE_PHASED_UNTIL_COMPLETING_ORDERS_DESCRIPTION = crea
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "在完成“上级命令”(34658) 之前，部分北部地点处于相位中。",
+		cn = "在完成“高等鸦人首领”(34658) 之前，部分北部地点处于相位中。",
 		-- TODO: tw = "",
 	},
 });

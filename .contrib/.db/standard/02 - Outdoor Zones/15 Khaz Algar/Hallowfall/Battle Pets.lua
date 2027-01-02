@@ -107,7 +107,7 @@ local ONLY_SPAWNS_DURING_BELEDARS_VOID_STATE_FOUND_AROUND_DESCRIPTION = createLo
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "只在贝雷达的虚空状态下刷新。可在俯瞰水域的悬崖周围找到。",
+		cn = "只在贝雷达尔的虚空状态下刷新。可在俯瞰水域的悬崖周围找到。",
 		-- TODO: tw = "",
 	},
 });

@@ -161,7 +161,7 @@ local THIS_CAN_DROP_FROM_MONELITE_SEAM_AT_ANY_DESCRIPTION = createLocalizationSt
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "该物品在任何采矿技能等级下都可以从|cFFFFD700镍铜矿脉|r中掉落。只有库尔提拉斯采矿达到 150 点后才能上交。",
+		cn = "该物品在任何采矿技能等级下都可以从|cFFFFD700镍铜矿层|r中掉落。只有库尔提拉斯采矿达到 150 点后才能上交。",
 		-- TODO: tw = "",
 	},
 });
@@ -179,7 +179,7 @@ local THIS_CAN_DROP_FROM_MONELITE_SEAM_AT_ANY_9A3FE_DESCRIPTION = createLocaliza
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "该物品在任何采矿技能等级下都可以从|cFFFFD700镍铜矿脉|r中掉落。只有赞达拉采矿达到 150 点后才能上交。",
+		cn = "该物品在任何采矿技能等级下都可以从|cFFFFD700镍铜矿层|r中掉落。只有赞达拉采矿达到 150 点后才能上交。",
 		-- TODO: tw = "",
 	},
 });

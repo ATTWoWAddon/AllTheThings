@@ -17,7 +17,7 @@ local SHOW_ALL_TRACKABLE_THINGS_IS_REQUIRED_TO_SEE_DESCRIPTION = createLocalizat
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "***需要勾选“显示所有可追踪事项”才能看到全部步骤。***\n\n以下是获取谜语人的灵蛇坐骑的详细说明。\r\r注意：此进度每周都会重置，请务必在一次重置周期内完成。",
+		cn = "***需要勾选“显示所有可追踪事物”才能看到全部步骤。***\n\n以下是获取谜语人的灵蛇坐骑的详细说明。\r\r注意：此进度每周都会重置，请务必在一次重置周期内完成。",
 		-- TODO: tw = "",
 	},
 });

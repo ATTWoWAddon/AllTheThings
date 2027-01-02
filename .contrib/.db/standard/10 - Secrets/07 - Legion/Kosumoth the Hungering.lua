@@ -17,7 +17,7 @@ local QUEST_TRACKING_ENABLED_IS_REQUIRED_TO_SEE_ALL_DESCRIPTION = createLocaliza
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "***必须启用任务追踪才能看到所有步骤。***\n\n这将向你展示如何解锁|cFFFFD700饥渴的库苏莫斯|r，它有一个世界任务，可奖励|cFFFFD700饥渴之爪|r宠物或|cFFFFD700深海水母|r坐骑。",
+		cn = "***必须启用任务追踪才能看到所有步骤。***\n\n这将向你展示如何解锁|cFFFFD700饥渴的库苏莫斯|r，它有一个世界任务，可奖励|cFFFFD700饥饿之爪|r宠物或|cFFFFD700深海水母|r坐骑。",
 		-- TODO: tw = "",
 	},
 });

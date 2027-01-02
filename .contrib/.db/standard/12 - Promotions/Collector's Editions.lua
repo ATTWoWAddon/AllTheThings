@@ -38,7 +38,7 @@ local THESE_REWARDS_WERE_MADE_AVAILABLE_TO_ANYONE_WHO_5C4E1_DESCRIPTION = create
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "这些奖励面向所有购买《燃烧的远征》典藏版的玩家。\n\n网上可能仍有存货，但预计需要花费相当多的现实货币。\n\n注意：非欧盟账号兑换后不会获得卢奇的蛋。",
+		cn = "这些奖励面向所有购买《燃烧的远征》典藏版的玩家。\n\n网上可能仍有存货，但预计需要花费相当多的现实货币。\n\n注意：非欧服账号兑换后不会获得乐奇的蛋。",
 		-- TODO: tw = "",
 	},
 });
@@ -56,7 +56,7 @@ local THIS_WAS_ONLY_AVAILABLE_IN_THE_EU_DESCRIPTION = createLocalizationString({
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "此内容此前仅在欧盟地区提供。",
+		cn = "此内容此前仅在欧服提供。",
 		-- TODO: tw = "",
 	},
 });
@@ -308,7 +308,7 @@ local YOU_NEED_TO_PURCHASE_SHADOWLANDS_HEROIC_EDITION_TO_DESCRIPTION = createLoc
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "您需要购买《暗影国度》英雄版，才会从被蛊惑的永恒巨龙背上的引导宝珠中生成任务发布者。",
+		cn = "您需要购买《暗影国度》英雄版，才会从咒缚恒龙背上的指引宝珠中生成任务发布者。",
 		-- TODO: tw = "",
 	},
 });

@@ -17,7 +17,7 @@ local DROPS_FROM_SICKLETHORNS_WHILE_DOING_QUEST_WHO_ARE_DESCRIPTION = createLoca
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "在执行任务“你在骗谁？”时由镰棘掉落。",
+		cn = "在执行任务“你骗谁呢？”时由镰棘掉落。",
 		-- TODO: tw = "",
 	},
 });

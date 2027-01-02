@@ -57,6 +57,24 @@ local CAN_BE_FOUND_DURING_EXCAVATION_WORLD_QUESTS_LOOK_DESCRIPTION = createLocal
 		-- TODO: tw = "",
 	},
 });
+local WITH_KAIANA_FOLLOWING_YOU_USE_THE_EXTRA_ACTION_DESCRIPTION = createLocalizationString({
+	readable = "With Kaiana following you, use the extra action button near the Clue Seekers. You can...",
+	constant = "WITH_KAIANA_FOLLOWING_YOU_USE_THE_EXTRA_ACTION_DESCRIPTION",
+	export = true,
+	text = {
+		en = "With Kaiana following you, use the extra action button near the Clue Seekers. You can also click a Juicy Clue. Clicking one of the objects summons an Information-Stuffed Clue to kill.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在凯亚娜跟随你时，在线索探寻者附近使用额外动作按钮。你也可以点击多汁的线索。点击其中一个物体将召唤出一个塞满信息的线索，将其击杀。",
+		-- TODO: tw = "",
+	},
+});
 
 root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 	header(HEADERS.Faction, FACTION_AZEROTHIAN_ARCHIVES, {
@@ -692,7 +710,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 								coord = { 66.8, 43.0, OHNAHRAN_PLAINS },
 							}),
 							objective(2, {	-- 0/100% Information Collected
-								description = "With Kaiana following you, use the extra action button near the Clue Seekers. You can also click a Juicy Clue. Clicking one of the objects summons an Information-Stuffed Clue to kill.",
+								description = WITH_KAIANA_FOLLOWING_YOU_USE_THE_EXTRA_ACTION_DESCRIPTION,
 								providers = {
 									{ "n", 208088 },	-- Juicy Clue
 									{ "n", 207979 },	-- Clue Seeker

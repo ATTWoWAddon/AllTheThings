@@ -21,6 +21,24 @@ local ARCANE_CRYSTAL_IS_MOST_RELIABLY_OBTAINABLE_FROM_MINING_DESCRIPTION = creat
 		-- TODO: tw = "",
 	},
 });
+local ANY_CHARACTER_CAN_LEARN_THIS_TOY_EVEN_WITHOUT_ENGINEERING_DESCRIPTION = createLocalizationString({
+	readable = "Any character can learn this toy, even without Engineering.",
+	constant = "ANY_CHARACTER_CAN_LEARN_THIS_TOY_EVEN_WITHOUT_ENGINEERING_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Any character can learn this toy, even without Engineering.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "任何角色都可以学会此玩具，即使没有工程学。",
+		-- TODO: tw = "",
+	},
+});
 
 root(ROOTS.Craftables, {
 	prof(ALCHEMY, {
@@ -598,7 +616,7 @@ root(ROOTS.Craftables, {
 			}),
 			filter(TOYS, {
 				i(18660, {	-- World Enlarger (TOY!)
-					description = "Any character can learn this toy, even without Engineering.",
+					description = ANY_CHARACTER_CAN_LEARN_THIS_TOY_EVEN_WITHOUT_ENGINEERING_DESCRIPTION,
 				}),
 			}),
 			filter(TRINKET_F, {

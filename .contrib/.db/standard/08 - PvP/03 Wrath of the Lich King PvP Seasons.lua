@@ -89,7 +89,7 @@ local THIS_WAS_NEVER_REMOVED_FROM_THE_VENDOR_IN_DESCRIPTION = createLocalization
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "该物品在经典旧世中从未从商人处下架。",
+		cn = "该物品在怀旧服中一直没有从商人处下架。",
 		-- TODO: tw = "",
 	},
 });

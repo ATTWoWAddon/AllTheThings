@@ -35,7 +35,7 @@ local SPAWNS_AFTER_DEFEATING_HIGH_INTERROGATOR_GERSTAHN_HOUNDMASTER_GR_DESCRIPTI
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "在击败高阶审问官格斯塔恩、驯犬者格雷布玛，以及黑铁大道的秩序之环后生成。",
+		cn = "在击败高阶审问官格斯塔恩、驯犬者格雷布玛，并完成秩序之环后，会在黑铁大道生成。",
 		-- TODO: tw = "",
 	},
 });

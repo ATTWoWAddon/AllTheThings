@@ -71,7 +71,7 @@ local NEED_TO_BRING_A_SKAGGLDRYNK_AND_DRINK_IN_DESCRIPTION = createLocalizationS
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "需要携带斯卡格德林克，并在首领之门前饮下，该门位于审讯官托门托鲁姆之后的西侧区域。",
+		cn = "需要携带隐形饮剂，并在首领之门前饮下，该门位于审讯官托门托鲁姆之后的西侧区域。",
 		-- TODO: tw = "",
 	},
 });

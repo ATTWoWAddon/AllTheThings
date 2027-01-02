@@ -161,7 +161,7 @@ local IF_THE_QUEST_DOES_NOT_APPEAR_WHEN_YOU_DESCRIPTION = createLocalizationStri
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "如果你达到友好声望时任务没有出现，你可能需要重新登录。",
+		cn = "如果你达到友善声望时任务没有出现，你可能需要重新登录。",
 		-- TODO: tw = "",
 	},
 });

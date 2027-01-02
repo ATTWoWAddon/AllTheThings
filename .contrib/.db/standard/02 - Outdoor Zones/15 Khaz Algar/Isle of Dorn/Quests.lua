@@ -53,7 +53,7 @@ local DIALOGUE_BECOMES_AVAILABLE_AFTER_ACCEPTING_HYPOCENTER_DESCRIPTION = create
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "接取“震源”（78460）后对话可用。",
+		cn = "接取“灾难之源”（78460）后对话可用。",
 		-- TODO: tw = "",
 	},
 });
@@ -107,7 +107,7 @@ local DIALOGUE_BECOMES_AVAILABLE_AFTER_ACCEPTING_INTO_THE_DEEPS_DESCRIPTION = cr
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "接取“深入深渊”（80434）后对话可用，但一旦上交“深入深渊”（80434）便会消失。",
+		cn = "接取“深入地渊”（80434）后对话可用，但一旦上交“深入地渊”（80434）便会消失。",
 		-- TODO: tw = "",
 	},
 });

@@ -53,7 +53,7 @@ local THE_BATTERED_HILT_IS_A_SOMEWHAT_RARE_DROP_DESCRIPTION = createLocalization
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "破损的剑柄是冰冠冰川地下城“灵魂洪炉”、“萨隆矿坑”和“映像大厅”的较稀有掉落物。也可以在拍卖行购买。",
+		cn = "残破的剑柄是冰冠冰川地下城“灵魂洪炉”、“萨隆矿坑”和“映像大厅”的较稀有掉落物。也可以在拍卖行购买。",
 		-- TODO: tw = "",
 	},
 });
@@ -125,7 +125,7 @@ local THE_BATTERED_HILT_IS_A_SOMEWHAT_RARE_DROP_8873E_DESCRIPTION = createLocali
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "破损的剑柄是冰冠冰川地下城“灵魂洪炉”、“萨隆矿坑”和“映像大厅”的较稀有掉落物。也可以在拍卖行购买。",
+		cn = "残破的剑柄是冰冠冰川地下城“灵魂洪炉”、“萨隆矿坑”和“映像大厅”的较稀有掉落物。也可以在拍卖行购买。",
 		-- TODO: tw = "",
 	},
 });

@@ -35,7 +35,7 @@ local BRING_VERNON_A_SHINY_NEW_WEAPON_FROM_THE_DESCRIPTION = createLocalizationS
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "从桌上拿一件闪亮的新武器给弗农。",
+		cn = "从桌上拿一件闪亮的新武器给维农·威特洛克。",
 		-- TODO: tw = "",
 	},
 });
@@ -125,7 +125,7 @@ local BOW_TO_WILBER_DESCRIPTION = createLocalizationString({
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "向威尔伯使用 /bow。",
+		cn = "向威尔波·坎贝尔使用 /bow。",
 		-- TODO: tw = "",
 	},
 });
@@ -161,7 +161,7 @@ local EXHAUST_RIZZIS_DIALOGUE_WHILE_HOLDING_A_GIFT_FROM_DESCRIPTION = createLoca
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "手持从桌上拿的礼物，听里齐说完所有对话。",
+		cn = "手持从桌上拿的礼物，听莉齐说完所有对话。",
 		-- TODO: tw = "",
 	},
 });
@@ -197,7 +197,7 @@ local BRING_VERILAS_A_MYSTERY_GIFT_SEALED_LETTER_FROM_DESCRIPTION = createLocali
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "从桌上拿一份神秘礼物（密封信函）给维里拉斯。",
+		cn = "从桌上拿一份神秘礼物（密封信函）给维利拉斯·血日。",
 		-- TODO: tw = "",
 	},
 });
@@ -269,7 +269,7 @@ local WITH_A_LOVELY_CHARM_COLLECTORS_KIT_IN_YOUR_DESCRIPTION = createLocalizatio
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "背包中带有可爱护符收集工具包时，外出击杀与你角色等级相近的怪物。",
+		cn = "背包中带有可爱的情人符工具箱时，外出击杀与你角色等级相近的怪物。",
 		-- TODO: tw = "",
 	},
 });

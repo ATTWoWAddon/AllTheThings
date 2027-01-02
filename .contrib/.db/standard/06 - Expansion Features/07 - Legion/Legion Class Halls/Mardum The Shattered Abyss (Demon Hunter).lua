@@ -161,7 +161,7 @@ local IN_ORDER_TO_PURCHASE_THE_TOY_TINY_SET_DESCRIPTION = createLocalizationStri
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "|c808080FA要购买玩具|r |c00FF96AF迷你战刃套装|r|c808080FA，你必须完成职业坐骑任务|r |cFFFFD700邪能往返|r|c808080FA。\n|c808080FA完成后，你还必须在任一专精下解锁全部 52 个特质才能购买。|r",
+		cn = "|c808080FA要购买玩具|r |c00FF96AF迷你战刃套装|r|c808080FA，你必须完成职业坐骑任务|r |cFFFFD700邪能之旅|r|c808080FA。\n|c808080FA完成后，你还必须在任一专精下解锁全部 52 个特质才能购买。|r",
 		-- TODO: tw = "",
 	},
 });

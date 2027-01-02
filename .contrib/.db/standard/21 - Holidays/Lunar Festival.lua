@@ -19,7 +19,7 @@ local TO_PICK_UP_THIS_QUEST_YOU_MUST_HAVE_DESCRIPTION = createLocalizationString
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "要接取此任务，你必须已经收集到|cFF1eff00勇气之冠|r幻化。",
+		cn = "要接取此任务，你必须已经收集到|cFF1eff00勇气花冠|r幻化。",
 		-- TODO: tw = "",
 	},
 });
@@ -37,7 +37,7 @@ local TO_PICK_UP_THIS_QUEST_YOU_MUST_HAVE_E669F_DESCRIPTION = createLocalization
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "要接取此任务，你必须已经收集到|cFF1eff00暗花之冠|r幻化。",
+		cn = "要接取此任务，你必须已经收集到|cFF1eff00黑色末日花冠|r幻化。",
 		-- TODO: tw = "",
 	},
 });
@@ -55,7 +55,7 @@ local TO_PICK_UP_THIS_QUEST_YOU_MUST_HAVE_31146_DESCRIPTION = createLocalization
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "要接取此任务，你必须已经收集到|cFF1eff00好运之冠|r幻化。",
+		cn = "要接取此任务，你必须已经收集到|cFF1eff00好运花冠|r幻化。",
 		-- TODO: tw = "",
 	},
 });
@@ -73,7 +73,7 @@ local TO_PICK_UP_THIS_QUEST_YOU_MUST_HAVE_FA943_DESCRIPTION = createLocalization
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "要接取此任务，你必须已经收集到|cFF1eff00繁荣之冠|r幻化。",
+		cn = "要接取此任务，你必须已经收集到|cFF1eff00繁荣花冠|r幻化。",
 		-- TODO: tw = "",
 	},
 });
@@ -379,7 +379,7 @@ local THE_ELDER_IS_JUST_INSIDE_THE_RAPTOR_PENS_DESCRIPTION = createLocalizationS
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "长者就在迅猛龙围栏内，靠近德雷德大王。",
+		cn = "长者就在迅猛龙围栏内，靠近暴龙之王爵德。",
 		-- TODO: tw = "",
 	},
 });

@@ -161,7 +161,7 @@ local AWARDED_FOR_BEATING_THE_G_G_ENGINEERING_CHALLENGE_DESCRIPTION = createLoca
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "击败 G.G. 工程学挑战卡遭遇战后奖励。你需要用它来完成“珍贵的 13 齿护目镜装备”任务。",
+		cn = "击败 G.G. 工程学挑战卡遭遇战后奖励。你需要用它来完成“珍贵的13齿的目镜齿轮”任务。",
 		-- TODO: tw = "",
 	},
 });
@@ -251,7 +251,7 @@ local THROW_THIS_AT_BRAWLERS_WHILE_ON_THE_FLAUNT_DESCRIPTION = createLocalizatio
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "在进行“有本事就炫耀吧”任务时，将此物品扔向搏击者。",
+		cn = "在进行“炫富无极限”任务时，将此物品扔向搏击者。",
 		-- TODO: tw = "",
 	},
 });
@@ -287,7 +287,7 @@ local DRINK_THIS_WHILE_ON_THE_FLAUNT_IT_IF_DESCRIPTION = createLocalizationStrin
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "在进行“有本事就炫耀吧”任务时饮用此物品。",
+		cn = "在进行“炫富无极限”任务时饮用此物品。",
 		-- TODO: tw = "",
 	},
 });
@@ -449,7 +449,7 @@ local USE_THIS_WHILE_ON_THE_FLAUNT_IT_IF_DESCRIPTION = createLocalizationString(
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "在进行“有本事就炫耀吧”任务时使用此物品。",
+		cn = "在进行“炫富无极限”任务时使用此物品。",
 		-- TODO: tw = "",
 	},
 });
@@ -467,7 +467,7 @@ local USE_THIS_WHILE_ON_THE_THE_FINANCIAL_PARTICIPATION_DESCRIPTION = createLoca
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "在进行“财政参与激励”任务时使用此物品。",
+		cn = "在进行“财务动机”任务时使用此物品。",
 		-- TODO: tw = "",
 	},
 });
@@ -485,7 +485,7 @@ local USE_THIS_WHILE_ON_THE_UNDERCOVER_AGENT_NUGG_DESCRIPTION = createLocalizati
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "如果到此时你尚未达到 6 级，请在进行“卧底探员：纳格·伦博”任务时使用此物品。",
+		cn = "如果到此时你尚未达到 6 级，请在进行“卧底特工：纳格·朗博”任务时使用此物品。",
 		-- TODO: tw = "",
 	},
 });
@@ -503,7 +503,7 @@ local USE_THIS_WHILE_ON_THE_UNDERCOVER_AGENT_SILENT_DESCRIPTION = createLocaliza
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "如果到此时你尚未达到 6 级，请在进行“卧底探员：沉默的朱肖”任务时使用此物品。",
+		cn = "如果到此时你尚未达到 6 级，请在进行“卧底特工：缄默的加修”任务时使用此物品。",
 		-- TODO: tw = "",
 	},
 });

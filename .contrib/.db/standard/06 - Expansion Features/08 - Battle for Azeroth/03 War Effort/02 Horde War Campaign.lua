@@ -71,7 +71,7 @@ local THIS_VERSION_OF_THE_QUEST_IS_OFFERED_TO_DESCRIPTION = createLocalizationSt
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "此版本的任务会提供给账号上第一个使赞达拉帝国、塔兰吉远征队和沃顿奈达到友好声望的角色。你的小号达到120级时会接到一个名称相同但内容不同的任务，不过所有角色都能同时计入这两个任务的完成记录。",
+		cn = "此版本的任务会提供给账号上第一个使赞达拉帝国、塔兰吉远征队和沃顿奈达到友善声望的角色。你的小号达到120级时会接到一个名称相同但内容不同的任务，不过所有角色都能同时计入这两个任务的完成记录。",
 		-- TODO: tw = "",
 	},
 });
@@ -89,7 +89,7 @@ local THIS_VERSION_OF_THE_QUEST_IS_OFFERED_TO_BE91E_DESCRIPTION = createLocaliza
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "此版本的任务会提供给与已经完成原版《团结赞达拉》的角色同一账号下的小号。所有角色都会被认定完成了这两个任务。",
+		cn = "此版本的任务会提供给与已经完成原版《赞达拉众志成城》的角色同一账号下的小号。所有角色都会被认定完成了这两个任务。",
 		-- TODO: tw = "",
 	},
 });
@@ -143,7 +143,7 @@ local YOUR_OPTIONS_ARE_REMAINING_LOYAL_TO_SYLVANAS_OR_DESCRIPTION = createLocali
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "你的选择是继续效忠希尔瓦娜斯，或是背叛她以帮助萨鲁法尔。|cfffd1818只有背叛希尔瓦娜斯，你才能获得“破旧的披风”玩具。|r\n\n若要帮助希尔瓦娜斯，在与泽坎交谈时选择“我不会背叛我的大酋长，巨魔。”\n\n若要帮助萨鲁法尔，接取任务“残酷的消息”。\n",
+		cn = "你的选择是继续效忠希尔瓦娜斯，或是背叛她以帮助萨鲁法尔。|cfffd1818只有背叛希尔瓦娜斯，你才能获得“破旧的披风”玩具。|r\n\n若要帮助希尔瓦娜斯，在与泽坎交谈时选择“我不会背叛我的大酋长，巨魔。”\n\n若要帮助萨鲁法尔，接取任务“可怕的消息”。\n",
 		-- TODO: tw = "",
 	},
 });
@@ -161,7 +161,7 @@ local CHOOSING_TO_ESCAPE_WITH_EITRIGG_CONTINUES_WITH_NOT_DESCRIPTION = createLoc
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "选择与伊崔格一起逃离会接续“不是我的大酋长”任务线，并让你进入支持萨鲁法尔的任务线，否则你将延续希尔瓦娜斯效忠者任务线。",
+		cn = "选择与伊崔格一起逃离会接续“并非我的大酋长”任务线，并让你进入支持萨鲁法尔的任务线，否则你将延续希尔瓦娜斯效忠者任务线。",
 		-- TODO: tw = "",
 	},
 });

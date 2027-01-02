@@ -17,7 +17,7 @@ local CAN_BE_PICKED_UP_ONLY_DURING_CHROMIE_TIME_DESCRIPTION = createLocalization
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "仅在克罗米时间线期间可接取。",
+		cn = "仅在克罗米时间线期间可以解锁此飞行点。",
 		-- TODO: tw = "",
 	},
 });

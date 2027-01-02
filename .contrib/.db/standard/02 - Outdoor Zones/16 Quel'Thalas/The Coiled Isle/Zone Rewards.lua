@@ -17,7 +17,7 @@ local CAN_BE_FOUND_IN_WATERS_AND_AROUND_COASTAL_DESCRIPTION = createLocalization
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "可在盘曲岛的水域及沿海区域找到。",
+		cn = "可在盘卷蛇岛的水域及沿海区域找到。",
 		-- TODO: tw = "",
 	},
 });

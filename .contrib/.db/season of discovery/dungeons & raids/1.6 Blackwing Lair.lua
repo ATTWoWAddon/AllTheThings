@@ -71,7 +71,7 @@ local USE_DRAIL_SOUL_ON_THE_VOIDWALKER_ONCE_YOUVE_DESCRIPTION = createLocalizati
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "使用强效法术石、暗影结界，然后使用牺牲召唤出虚空行者后，对它施放吸取灵魂。",
+		cn = "使用特效法术石、暗影结界，然后使用牺牲召唤出虚空行者后，对它施放吸取灵魂。",
 		-- TODO: tw = "",
 	},
 });

@@ -35,7 +35,7 @@ local WHILE_THIS_SUPPOSEDLY_CAN_DROP_FROM_THE_DRONES_DESCRIPTION = createLocaliz
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "虽然据说这种东西可以从雄蜂身上掉落，但别费劲了。直接去洛克莫丹开箱子吧！",
+		cn = "虽然据说这种东西可以从迪菲亚苦工身上掉落，但别费劲了。直接去洛克莫丹开箱子吧！",
 		-- TODO: tw = "",
 	},
 });

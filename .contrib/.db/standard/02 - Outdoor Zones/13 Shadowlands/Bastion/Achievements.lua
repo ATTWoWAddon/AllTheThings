@@ -17,7 +17,7 @@ local REQUIRES_A_RIPE_PURIAN_TO_ACTIVATE_DESCRIPTION = createLocalizationString(
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "需要|cFFFFFFFF成熟的普里安果|r才能激活。",
+		cn = "需要|cFFFFFFFF熟透的莲榴|r才能激活。",
 		-- TODO: tw = "",
 	},
 });
@@ -863,7 +863,7 @@ local AFTER_YOU_FINISH_COLLECTING_ALL_THE_SHARDS_FROM_DESCRIPTION = createLocali
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "集齐晋升堡垒、通灵战潮和晋升高塔的所有碎片后，去找赫菲斯乌斯。把碎片交给他，他会将它们锻造成一把木槌。",
+		cn = "集齐晋升堡垒、通灵战潮和晋升高塔的所有碎片后，去找掌炉大师赫菲修斯。把碎片交给他，他会将它们锻造成一把使徒的水晶之锤。",
 		-- TODO: tw = "",
 	},
 });
@@ -881,7 +881,7 @@ local ONCE_YOU_HAVE_THE_MALLET_TAKE_IT_TO_DESCRIPTION = createLocalizationString
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "拿到木槌后，把它带到银风暮钟那里敲响钟。",
+		cn = "拿到使徒的水晶之锤后，把它带到银风暮钟那里敲响钟。",
 		-- TODO: tw = "",
 	},
 });

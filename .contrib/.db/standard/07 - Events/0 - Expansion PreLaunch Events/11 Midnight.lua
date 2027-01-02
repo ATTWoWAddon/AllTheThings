@@ -35,7 +35,7 @@ local DIALOGUE_BECOMES_AVAILABLE_AFTER_ACCEPTING_MIDNIGHT_DRESS_DESCRIPTION = cr
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "接受“午夜礼服”（90765）后对话将开放。",
+		cn = "接受“午夜教袍”（90765）后对话将开放。",
 		-- TODO: tw = "",
 	},
 });
@@ -53,7 +53,7 @@ local THIS_RARE_HAS_A_CHANCE_TO_BE_SUMMONED_DESCRIPTION = createLocalizationStri
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "该稀有怪物有几率在暮光高地任意位置被召唤。\n\n摧毁散落的短暂残影，迫使短暂虚空凝聚，从而引出“日蚀之声”。",
+		cn = "该稀有怪物有几率在暮光高地任意位置被召唤。\n\n摧毁迥异的幻球，迫使幻臾虚空凝聚，召出蚀变之声。",
 		-- TODO: tw = "",
 	},
 });

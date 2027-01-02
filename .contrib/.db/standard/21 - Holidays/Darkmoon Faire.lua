@@ -125,7 +125,7 @@ local YOU_NEED_TO_HAVE_COMPLETED_THE_MASTER_PIT_DESCRIPTION = createLocalization
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "你需要先完成“搏击大师”任务，才能从宝箱中拾取此物品。",
+		cn = "你需要先完成“格斗大师”任务，才能从宝箱中拾取此物品。",
 		-- TODO: tw = "",
 	},
 });
@@ -161,7 +161,7 @@ local FOUR_PEOPLE_FIGHTING_THE_DEATH_METAL_KNIGHT_WILL_DESCRIPTION = createLocal
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "与死亡金属骑士战斗的四名玩家需要成功履行“巡演上路”中的职责。从技术上讲，这个成就并不需要组队，但组队协调职责会更容易！",
+		cn = "与死亡金属骑士战斗的四名玩家需要成功履行“路演”中的职责。从技术上讲，这个成就并不需要组队，但组队协调职责会更容易！",
 		-- TODO: tw = "",
 	},
 });
@@ -287,7 +287,7 @@ local DOES_NOT_STACK_WITH_THE_WHEE_BUFF_FROM_DESCRIPTION = createLocalizationStr
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "与暗月马戏团的“欢呼”增益不叠加，并且会将其替换！",
+		cn = "与暗月马戏团的“耶！”增益不叠加，并且会将其替换！",
 		-- TODO: tw = "",
 	},
 });
@@ -305,7 +305,7 @@ local SHOULD_YOU_COMPLETE_FEL_SUSPICIONS_WITHOUT_KILLING_TWINKLE_DESCRIPTION = c
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "如果你在不击杀“闪光”的情况下完成“邪能疑云”（75639），此物品就会在暗月马戏团死斗中出现。",
+		cn = "如果你在不击杀“闪光”的情况下完成“邪心暗鬼”（75639），此物品就会在暗月马戏团死斗中出现。",
 		-- TODO: tw = "",
 	},
 });

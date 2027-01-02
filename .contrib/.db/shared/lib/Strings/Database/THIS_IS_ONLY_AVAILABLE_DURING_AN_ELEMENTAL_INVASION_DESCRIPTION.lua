@@ -13,7 +13,7 @@ THIS_IS_ONLY_AVAILABLE_DURING_AN_ELEMENTAL_INVASION_DESCRIPTION = createLocaliza
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "此物品仅在元素入侵期间可用。",
+		cn = "仅在元素入侵期间出现。",
 		-- TODO: tw = "",
 	},
 });

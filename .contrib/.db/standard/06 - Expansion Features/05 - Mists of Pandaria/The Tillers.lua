@@ -53,7 +53,7 @@ local ENIGMA_SEEDS_WILL_RESULT_IN_A_FOOLS_CAP_DESCRIPTION = createLocalizationSt
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "神秘种子会在田地里种出愚人菇、绿茶叶、雨粟花、柔丝草、雪莲花或黄金莲。与采集草药一样，黄金莲只会获得 1 个，其余草药则会获得 2-4 个。不过，与野外采集不同，从神秘种子收获的黄金莲不会给予[莲花好运]增益效果。",
+		cn = "神秘种子会在田地里种出愚人菇、绿茶叶、雨粟花、柔丝草、雪百合或黄金莲。与采集草药一样，黄金莲只会获得 1 个，其余草药则会获得 2-4 个。不过，与野外采集不同，从神秘种子收获的黄金莲不会给予[莲花好运]增益效果。",
 		-- TODO: tw = "",
 	},
 });
@@ -125,7 +125,7 @@ local ONCE_YOU_HIT_BEST_FRIEND_WITH_SHO_YOU_DESCRIPTION = createLocalizationStri
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "当你与肖成为挚友后，就会通过邮件收到此物。",
+		cn = "当你与阿烁成为挚友后，就会通过邮件收到此物。",
 		-- TODO: tw = "",
 	},
 });
@@ -143,7 +143,7 @@ local ONCE_YOU_HIT_BEST_FRIEND_WITH_OLD_HILLPAW_DESCRIPTION = createLocalization
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "当你与老丘爪成为挚友后，就会通过邮件收到此物。",
+		cn = "当你与老农山掌成为挚友后，就会通过邮件收到此物。",
 		-- TODO: tw = "",
 	},
 });
@@ -359,7 +359,7 @@ local YOU_CAN_USE_THIS_TO_UPROOT_PLANTED_CROPS_DESCRIPTION = createLocalizationS
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "你可以用它来拔除已种下但不想要的作物，例如允给你的日常任务要求改种更多歌铃花时！",
+		cn = "你可以用它来拔除已种下但不想要的作物，例如农夫老愚给你的日常任务要求改种更多歌铃花时！",
 		-- TODO: tw = "",
 	},
 });

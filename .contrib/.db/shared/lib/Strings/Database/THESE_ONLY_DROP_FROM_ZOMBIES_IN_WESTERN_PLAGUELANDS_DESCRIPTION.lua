@@ -13,7 +13,7 @@ THESE_ONLY_DROP_FROM_ZOMBIES_IN_WESTERN_PLAGUELANDS_DESCRIPTION = createLocaliza
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "只有当你的背包中有玻璃聚焦器时，这些物品才会从西瘟疫之地的僵尸身上掉落。",
+		cn = "只有当你的背包中有玻璃放大镜时，这些物品才会从西瘟疫之地的僵尸身上掉落。",
 		-- TODO: tw = "",
 	},
 });

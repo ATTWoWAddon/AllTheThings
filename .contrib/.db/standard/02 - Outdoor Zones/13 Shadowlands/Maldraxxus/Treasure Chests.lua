@@ -215,7 +215,7 @@ local REQUIRES_1XSTRENGTH_OF_BLOOD_1XPOTION_OF_UNUSUAL_STRENGTH_DESCRIPTION = cr
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "需要 1 份鲜血之力、1 份异常力量药水、2 份久经战阵（世界任务：旅途中的小磕碰）、4 份可食用红帽菇。",
+		cn = "需要 1 份猩红之力、1 瓶异常力量药水、2 层坚韧不拔（世界任务：一路磕磕绊绊）、4 层可食用的红伞菇。",
 		-- TODO: tw = "",
 	},
 });

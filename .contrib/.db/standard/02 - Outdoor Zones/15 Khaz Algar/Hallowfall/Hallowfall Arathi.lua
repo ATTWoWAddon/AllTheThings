@@ -179,7 +179,7 @@ local BRING_10X_SHADOWBLIND_GROUPER_BUY_OR_FISH_UP_DESCRIPTION = createLocalizat
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "带来10条暗影盲石斑鱼（购买或钓取）并喂给他",
+		cn = "带来10条影盲石斑鱼（购买或钓取）并喂给他",
 		-- TODO: tw = "",
 	},
 });

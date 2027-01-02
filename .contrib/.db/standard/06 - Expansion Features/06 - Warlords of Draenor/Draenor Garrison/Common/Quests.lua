@@ -125,7 +125,7 @@ local THIS_SATCHEL_IS_AN_AWARD_FROM_SOME_OF_DESCRIPTION = createLocalizationStri
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "这个挎包是部分要塞突袭周常任务的奖励，这些任务可以从萨鲁法尔大王和穆拉丁·铜须处接取。",
+		cn = "这个挎包是部分在要塞接取的团队副本周常任务的奖励，这些任务可以从萨鲁法尔大王和穆拉丁·铜须处接取。",
 		-- TODO: tw = "",
 	},
 });

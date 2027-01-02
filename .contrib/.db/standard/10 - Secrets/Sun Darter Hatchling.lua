@@ -251,7 +251,7 @@ local QTY_OBTAINED_FROM_KILLING_SCOTTY_IN_TOWNLONG_STEPPES_DESCRIPTION = createL
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "数量：1\n\n击杀螳螂高原的斯科蒂获得。\n\n斯科蒂就在树中央那座螳螂妖房屋的后面，你可以绕到房屋左侧走过去，或者飞到房屋正上方，再向下落入石缝之中。",
+		cn = "数量：1\n\n击杀螳螂高原的史考特获得。\n\n史考特就在树中央那座螳螂妖房屋的后面，你可以绕到房屋左侧走过去，或者飞到房屋正上方，再向下落入石缝之中。",
 		-- TODO: tw = "",
 	},
 });

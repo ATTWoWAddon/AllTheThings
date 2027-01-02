@@ -107,7 +107,7 @@ local ONLY_AVAILABLE_WHEN_WORLD_QUEST_BRIGHTBLADES_BONES_IS_DESCRIPTION = create
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "仅在世界任务|cffffffff明刃的骸骨|r (66070) 激活时可用。",
+		cn = "仅在世界任务|cffffffff辉刃之骨|r (66070) 激活时可用。",
 		-- TODO: tw = "",
 	},
 });

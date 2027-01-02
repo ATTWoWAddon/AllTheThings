@@ -53,7 +53,7 @@ local EAT_TRICKY_TREATS_QUICKLY_TO_TRIGGER_THE_DEBUFF_DESCRIPTION = createLocali
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "快速吃下2-10颗捣蛋糖果以触发减益效果。结果可能因人而异。",
+		cn = "快速吃下2-10颗奶糖以触发减益效果。结果可能因人而异。",
 		-- TODO: tw = "",
 	},
 });
@@ -197,7 +197,7 @@ local GHASTLY_RATS_GHOST_MAGGOTS_AND_SPECTRAL_SPINNERS_ARE_DESCRIPTION = createL
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "仅当应用了|cFFFFD700诡异爬虫|r装饰后，|cFFFFD700恐怖老鼠|r、|cFFFFD700幽灵蛆虫|r和|cFFFFD700幽灵纺蛛|r才会出现在你的要塞中。可在要塞中向|cFFFFD700伊兹·霍利菲兹|r用|cFFFFD7005份阴森补给品|r购买。",
+		cn = "仅当应用了|cFFFFD700恐怖爬行者|r装饰后，|cFFFFD700幽灵老鼠|r、|cFFFFD700幽灵蛆虫|r和|cFFFFD700幽灵织网蛛|r才会出现在你的要塞中。可在要塞中向|cFFFFD700伊兹·冬沫|r用|cFFFFD7005份恐怖补给品|r购买。",
 		-- TODO: tw = "",
 	},
 });
@@ -269,7 +269,7 @@ local ARACHNIS_IS_ONLY_PRESENT_IN_YOUR_GARRISON_ONCE_DESCRIPTION = createLocaliz
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "仅当应用了|cFFFFD700诡异爬虫|r装饰后，|cFFFFD700阿拉克尼斯|r才会出现在你的要塞中。可在你的要塞中向|cFFFFD700伊兹·霍利菲兹|r用|cFFFFD7005份阴森补给品|r购买。（此稀有生物全年都可出现。）",
+		cn = "仅当应用了|cFFFFD700恐怖爬行者|r装饰后，|cFFFFD700幽灵织网蛛|r才会出现在你的要塞中。可在你的要塞中向|cFFFFD700伊兹·冬沫|r用|cFFFFD7005份恐怖补给品|r购买。（此稀有生物全年都可出现。）",
 		-- TODO: tw = "",
 	},
 });
@@ -305,7 +305,7 @@ local THE_EXCHANGE_RATE_OF_CANDY_TO_TRICKY_TREATS_DESCRIPTION = createLocalizati
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "糖果兑换捣蛋糖果的比率每天都会变化，并且因街区而异。",
+		cn = "糖果兑换奶糖的比率每天都会变化，并且因街区而异。",
 		-- TODO: tw = "",
 	},
 });

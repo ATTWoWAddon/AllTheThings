@@ -161,7 +161,7 @@ local THESE_MOBS_ALL_SPAWN_IN_THE_THEATER_OF_DESCRIPTION = createLocalizationStr
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "这些怪物都生成于伤痛剧场——玛卓克萨斯中部的一个自由混战竞技场。",
+		cn = "这些怪物都生成于伤逝剧场——玛卓克萨斯中部的一个自由混战竞技场。",
 		-- TODO: tw = "",
 	},
 });
@@ -341,7 +341,7 @@ local GET_AN_ANI_MATTER_ORB_FROM_SYNDER_SIXFOLD_DESCRIPTION = createLocalization
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "在|cFFFFFFFF26.3, 42.7|r处从辛德·六倍那里获得一个|cFFFFFFFF活化物质宝珠|r（可以在进行周常任务|cFF349cff活化物质操纵者|r时领取，或者之后与辛德交谈，再向他要一个宝珠）。用它复活该稀有生成点附近的士兵，直到小地图上出现一个黄点，表示扎戈克斯已可被召唤。",
+		cn = "在|cFFFFFFFF26.3, 42.7|r处从辛德尔·六叠那里获得一个|cFFFFFFFF心能物质之球|r（可以在进行周常任务|cFF349cff心能物质活化器|r时领取，或者之后与辛德尔交谈，再向他要一个宝珠）。用它复活该稀有生成点附近的士兵，直到小地图上出现一个黄点，表示扎戈克斯已可被召唤。",
 		-- TODO: tw = "",
 	},
 });

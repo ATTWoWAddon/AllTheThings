@@ -17,7 +17,7 @@ local HAS_A_CHANCE_TO_BE_OFFERED_BY_A_DESCRIPTION = createLocalizationString({
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "使用由|cffffffff26.3, 42.7|r处的“辛德·六倍”所提供的|cffffffff活化物质宝珠|r时，可招募的活化体有几率提供此任务。",
+		cn = "使用由|cffffffff26.3, 42.7|r处的“辛德尔·六叠”所提供的|cffffffff心能物质之球|r时，可招募的活化体有几率提供此任务。",
 		-- TODO: tw = "",
 	},
 });

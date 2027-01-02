@@ -287,7 +287,7 @@ local SHARES_A_SPAWN_WITH_WASTEWANDER_HOST_COORDINATES_ARE_DESCRIPTION = createL
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "与废土旅团大军共享刷新。坐标是稀有生物可能出现的近似区域，但蹲守刷新不如刷怪可靠。",
+		cn = "与废土宿主共享刷新点。坐标仅标出稀有生物可能出现的大致范围，刷废土宿主比蹲守刷新更可靠。",
 		-- TODO: tw = "",
 	},
 });
@@ -575,7 +575,7 @@ local THIS_ITEM_WILL_NOT_DROP_UNTIL_YOU_FINISH_DESCRIPTION = createLocalizationS
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "在你完成直至“坠入疯狂”的前置任务线之前，该物品不会掉落。",
+		cn = "在你完成直至“陷入疯狂”的前置任务线之前，该物品不会掉落。",
 		-- TODO: tw = "",
 	},
 });

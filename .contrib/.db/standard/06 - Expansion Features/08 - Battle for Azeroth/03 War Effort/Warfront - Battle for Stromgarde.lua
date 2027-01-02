@@ -233,7 +233,7 @@ local AUTOMATICALLY_GRANTED_UPON_COMPLETING_UNITING_ZANDALAR_TO_UNLOCK_DESCRIPTI
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "完成《团结赞达拉》解锁世界任务时会自动获得。如果它没有弹出，请重新登录。我不得不重新登录两次才接到这个任务。",
+		cn = "完成《赞达拉众志成城》解锁世界任务时会自动获得。如果它没有弹出，请重新登录。我不得不重新登录两次才接到这个任务。",
 		-- TODO: tw = "",
 	},
 });

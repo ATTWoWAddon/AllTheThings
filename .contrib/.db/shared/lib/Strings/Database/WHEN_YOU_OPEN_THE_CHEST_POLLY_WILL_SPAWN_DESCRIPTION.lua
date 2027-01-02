@@ -13,7 +13,7 @@ WHEN_YOU_OPEN_THE_CHEST_POLLY_WILL_SPAWN_DESCRIPTION = createLocalizationString(
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "打开箱子时，波利会刷新并攻击你。使用专用捕捉器杀死它并拾取宝藏。",
+		cn = "打开箱子时，波利会刷新并攻击你。对它使用大饼干将其击杀并拾取宝藏。",
 		-- TODO: tw = "",
 	},
 });

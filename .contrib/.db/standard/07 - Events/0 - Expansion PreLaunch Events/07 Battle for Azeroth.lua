@@ -35,7 +35,7 @@ local UPON_EITHER_FAILING_OR_COMPLETING_A_FLICKER_OF_DESCRIPTION = createLocaliz
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "无论“希望的微光”是失败还是完成，此任务都会被自动接取。",
+		cn = "无论“一线希望”是失败还是完成，此任务都会被自动接取。",
 		-- TODO: tw = "",
 	},
 });

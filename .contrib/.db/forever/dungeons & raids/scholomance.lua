@@ -35,7 +35,7 @@ local THIS_BOSS_CAN_BE_SUMMONED_IN_RAS_FROSTWHISPERS_DESCRIPTION = createLocaliz
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "可以使用召唤火盆或符咒火盆在拉斯特·霜语的房间召唤此首领，这些火盆可以召唤任意幽魂。\n召唤地点：拉斯特·霜语的房间。",
+		cn = "可以使用对应的召唤火盆或符咒火盆在莱斯·霜语的房间召唤此首领，其中符咒火盆可以召唤任意幽魂。\n召唤地点：莱斯·霜语的房间。",
 		-- TODO: tw = "",
 	},
 });

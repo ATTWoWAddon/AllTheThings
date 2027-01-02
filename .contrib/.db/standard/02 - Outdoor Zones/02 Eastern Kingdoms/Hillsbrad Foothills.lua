@@ -125,7 +125,7 @@ local WARNING_IF_YOU_WANT_THE_ACHIEVEMENTS_YOULL_NEED_DESCRIPTION = createLocali
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "警告：如果你想要这些成就，你需要按照以下分步指南操作：（鸣谢：图斯特-阿泰什）\n\n1. 使用 /script AddTrackedAchievement(5365) 追踪绽放与毁灭进度\n2. 将其制作成宏\n  /script SelectGossipAvailableQuest(1)\n  /script SelectGossipActiveQuest(1)\n  /script CompleteQuest()\n  /script SelectGossipOption(1)\n  /script AcceptQuest()\n  /click StaticPopup1Button1\n3. 开始任务，然后立即点击离开载具。（任务应该会失败）\n4. 点击放弃任务（先不要确认！），然后与任务给予者对话。\n5. 在放弃任务弹窗仍然打开、同时显示非玩家角色的接受任务对话框时使用该宏。\n游戏应该会开始，下方显示0/7波次计数器，并且任务日志中没有植物任务。\n点击能量球直到生成6-8只僵尸。然后什么都不要种。（成就的一部分就是不种特定种类。）\n3只僵尸走到尽头会触发割草机并死亡。现在你的光辉事迹追踪器应该+1了。\n现在如果一只死亡骑士食尸鬼随机落在有割草机的路线上，等它一会儿，你会再获得光辉事迹追踪器+1。\n点击离开载具并重复步骤3-8\"",
+		cn = "警告：如果你想要这些成就，你需要按照以下分步指南操作：（鸣谢：Toasts-Atiesh）\n\n1. 使用 /script AddTrackedAchievement(5365) 追踪绽放与毁灭进度\n2. 将其制作成宏\n  /script SelectGossipAvailableQuest(1)\n  /script SelectGossipActiveQuest(1)\n  /script CompleteQuest()\n  /script SelectGossipOption(1)\n  /script AcceptQuest()\n  /click StaticPopup1Button1\n3. 开始任务，然后立即点击离开载具。（任务应该会失败）\n4. 点击放弃任务（先不要确认！），然后与任务给予者对话。\n5. 在放弃任务弹窗仍然打开、同时显示非玩家角色的接受任务对话框时使用该宏。\n游戏应该会开始，下方显示0/7波次计数器，并且任务日志中没有植物任务。\n点击能量球直到生成6-8只僵尸。然后什么都不要种。（成就的一部分就是不种特定种类。）\n3只僵尸走到尽头会触发割草机并死亡。现在你的光辉事迹追踪器应该+1了。\n现在如果一只死亡骑士食尸鬼随机落在有割草机的路线上，等它一会儿，你会再获得光辉事迹追踪器+1。\n点击离开载具并重复步骤3-8\"",
 		-- TODO: tw = "",
 	},
 });

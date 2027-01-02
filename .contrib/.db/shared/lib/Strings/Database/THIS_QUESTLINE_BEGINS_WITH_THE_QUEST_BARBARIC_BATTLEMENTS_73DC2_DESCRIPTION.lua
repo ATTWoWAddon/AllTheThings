@@ -13,7 +13,7 @@ THIS_QUESTLINE_BEGINS_WITH_THE_QUEST_BARBARIC_BATTLEMENTS_73DC2_DESCRIPTION = cr
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "此任务链始于任务“野蛮城垛”，需要锻造技能达到 140。",
+		cn = "此任务链始于任务“野人装甲”，需要锻造技能达到 140。",
 		-- TODO: tw = "",
 	},
 });

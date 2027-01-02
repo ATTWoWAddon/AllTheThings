@@ -107,7 +107,7 @@ local BUY_SMOKED_ELDERHORN_FROM_MARIUS_FELBANE_IN_HIGHMOUNTAIN_DESCRIPTION = cre
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "1. 在至高岭从马里斯·邪祸处购买熏制长角鹿肉。\n2. 击杀雪羽母鸟。\n3. /target Orphaned Snowfeather\n4. 给失去母亲的雪羽幼鸟喂食熏制长角鹿肉。\n5. 享受你的新雪羽雏鸟吧！|r",
+		cn = "1. 在至高岭从马里斯·邪祸处购买熏制长角鹿肉。\n2. 击杀雪羽母鸟。\n3. /target 失怙的雪羽龙\n4. 给失怙的雪羽龙喂食熏制长角鹿肉。\n5. 享受你的新雪羽雏鸟吧！|r",
 		-- TODO: tw = "",
 	},
 });

@@ -71,7 +71,7 @@ local POSSIBLE_TO_FIND_THE_GREAT_LUCKYDO_WHEN_CHORDY_DESCRIPTION = createLocaliz
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "当科迪找到宝藏时，有可能发现大幸运符。",
+		cn = "当乔迪找到宝藏时，有可能发现大幸运符。",
 		-- TODO: tw = "",
 	},
 });
@@ -89,7 +89,7 @@ local REWARDED_BY_THE_WEEKLY_QUESTS_FROM_YOUR_CONSTRUCTS_DESCRIPTION = createLoc
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "由你的造物的每周任务和科迪的寻宝奖励。",
+		cn = "由你的造物的每周任务和乔迪的寻宝奖励。",
 		-- TODO: tw = "",
 	},
 });
@@ -197,7 +197,7 @@ local THESE_ABOMINATION_CRAFTING_REAGENTS_CAN_RANDOMLY_BE_FOUND_DESCRIPTION = cr
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "在暗影国度任意区域使用弦弦的技能，都有几率随机找到这些憎恶制造材料。",
+		cn = "在暗影国度任意区域使用乔迪的技能，都有几率随机找到这些憎恶制造材料。",
 		-- TODO: tw = "",
 	},
 });
@@ -251,7 +251,7 @@ local THIS_BECOMES_AVAILABLE_WITHIN_CHILLS_REACH_DURING_A_DESCRIPTION = createLo
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "在任务“一笔掮客交易”期间，此内容会在寒风之触内开放。",
+		cn = "在任务“掮灵交易”期间，此内容会在寒风之触内开放。",
 		-- TODO: tw = "",
 	},
 });

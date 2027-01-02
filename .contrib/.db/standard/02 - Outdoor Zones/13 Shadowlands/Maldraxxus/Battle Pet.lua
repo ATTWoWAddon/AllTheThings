@@ -17,7 +17,7 @@ local FOUND_COMMONLY_IN_THE_HOUSE_OF_CONSTRUCTS_AND_DESCRIPTION = createLocaliza
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "常见于构造之屋以及伤痛剧场的东北方。",
+		cn = "常见于造物密院以及伤逝剧场的东北方。",
 		-- TODO: tw = "",
 	},
 });
@@ -71,7 +71,7 @@ local FOUND_COMMONLY_AROUND_THE_OUTSIDE_OF_THE_TOP_DESCRIPTION = createLocalizat
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "常见于伤痛剧场竞技场外围。",
+		cn = "常见于伤逝剧场竞技场外围。",
 		-- TODO: tw = "",
 	},
 });
@@ -89,7 +89,7 @@ local FOUND_AROUND_THE_GREEN_SLIME_POOLS_ABOVE_THE_DESCRIPTION = createLocalizat
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "可在绿色黏液池附近找到：(1) 瘟疫之屋上方；(2) 眼睛之屋西南方。",
+		cn = "可在绿色黏液池附近找到：(1) 凋零密院上方；(2) 锐眼密院西南方。",
 		-- TODO: tw = "",
 	},
 });

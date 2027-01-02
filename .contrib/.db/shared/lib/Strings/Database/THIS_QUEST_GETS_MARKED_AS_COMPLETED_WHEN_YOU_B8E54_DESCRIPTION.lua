@@ -13,7 +13,7 @@ THIS_QUEST_GETS_MARKED_AS_COMPLETED_WHEN_YOU_B8E54_DESCRIPTION = createLocalizat
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "当你完成“废墟之中”（6921）任务时，此任务会被标记为已完成。",
+		cn = "当你完成“废墟之间”（6921）任务时，此任务会被标记为已完成。",
 		-- TODO: tw = "",
 	},
 });

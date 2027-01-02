@@ -17,7 +17,7 @@ local SHE_WILL_ONLY_OFFER_TO_TEACH_YOU_THE_DESCRIPTION = createLocalizationStrin
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "只有在你通过完成阿塔哈卡神庙的“唤醒梦魇”任务已经收集过一次沉寂的梦魇披风之后，她才会提出教你这些配方。",
+		cn = "只有在你通过完成阿塔哈卡神庙的“唤醒梦魇”任务已经收集过一次失能梦魇之膜之后，她才会提出教你这些配方。",
 		-- TODO: tw = "",
 	},
 });

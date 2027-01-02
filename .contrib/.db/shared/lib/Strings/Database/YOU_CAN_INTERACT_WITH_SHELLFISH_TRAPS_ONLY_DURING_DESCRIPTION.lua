@@ -13,7 +13,7 @@ YOU_CAN_INTERACT_WITH_SHELLFISH_TRAPS_ONLY_DURING_DESCRIPTION = createLocalizati
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "你只能在任务 |cFFE50D12桶中之鱼|r（5421）期间与贝类陷阱互动。\n\n如果你想获得 |cFFFFFFFF大铁鱼竿|r，在拿到它之前|cFFFFFFFF不要|r上交任务。",
+		cn = "你只能在任务 |cFFE50D12坐享其成|r（5421）期间与贝类陷阱互动。\n\n如果你想获得 |cFFFFFFFF大铁鱼竿|r，在拿到它之前|cFFFFFFFF不要|r上交任务。",
 		-- TODO: tw = "",
 	},
 });

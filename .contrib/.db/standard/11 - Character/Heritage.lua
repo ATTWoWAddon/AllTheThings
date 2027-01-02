@@ -125,7 +125,7 @@ local TO_UNLOCK_THIS_QUESTLINE_YOU_NEED_TO_BE_F4D36_DESCRIPTION = createLocaliza
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "要解锁此任务线，你需要登录一名|cFFa335ee50级侏儒|r，且该角色已完成|cFFFFD700暂缓处决|r，即8.2战争战役。",
+		cn = "要解锁此任务线，你需要登录一名|cFFa335ee50级侏儒|r，且该角色已完成|cFFFFD700刀下留人|r，即8.2战争战役。",
 		-- TODO: tw = "",
 	},
 });
@@ -323,7 +323,7 @@ local DIALOGUE_BECOMES_AVAILABLE_AFTER_ACCEPTING_THOUSANDS_OF_YEARS_DESCRIPTION 
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "接受“数千年前……”（84466）后，即可获得此对话。",
+		cn = "接受“千百年前……”（84466）后，即可获得此对话。",
 		-- TODO: tw = "",
 	},
 });
@@ -341,7 +341,7 @@ local DIALOGUE_BECOMES_AVAILABLE_AFTER_ACCEPTING_THIS_WAS_HOME_DESCRIPTION = cre
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "接受“这里曾是家园”（84467）后，即可获得此对话。",
+		cn = "接受“永远的家”（84467）后，即可获得此对话。",
 		-- TODO: tw = "",
 	},
 });
@@ -395,7 +395,7 @@ local TO_UNLOCK_THIS_QUESTLINE_YOU_NEED_TO_BE_9CEC1_DESCRIPTION = createLocaliza
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "要解锁此任务线，你需要登录一名|cFFa335ee50级牛头人|r，且该角色已完成|cFFFFD700暂缓处决|r，即8.2战争战役。",
+		cn = "要解锁此任务线，你需要登录一名|cFFa335ee50级牛头人|r，且该角色已完成|cFFFFD700刀下留人|r，即8.2战争战役。",
 		-- TODO: tw = "",
 	},
 });

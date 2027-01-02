@@ -53,7 +53,7 @@ local THIS_QUEST_GETS_MARKED_AS_COMPLETED_WHEN_YOU_1AC4E_DESCRIPTION = createLoc
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "当你完成暴风城的任务‘继续前往暴风城’（26394）后，此任务会被标记为已完成。",
+		cn = "当你完成暴风城的任务‘前往暴风城’（26394）后，此任务会被标记为已完成。",
 		-- TODO: tw = "",
 	},
 });

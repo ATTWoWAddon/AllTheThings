@@ -17,7 +17,7 @@ local BUY_DRIED_BILBERRIES_FROM_NALYSSE_DAWNSORROW_IN_AZSUNA_DESCRIPTION = creat
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "1. 在阿苏纳向娜莉丝·晨悲购买越橘干。\n2. 击杀锐爪龙母兽。\n3. /target Orphaned Sharptalon\n4. 给孤苦无依的锐爪龙喂食越橘干。\n5. 好好享受你的新宠物锐爪雏龙吧！每天完成一个任务，就能获得一只坐骑！|r",
+		cn = "1. 在阿苏纳向娜莉丝·晨悲购买越橘干。\n2. 击杀锐爪龙母兽。\n3. /target 失怙的利爪龙\n4. 给失怙的利爪龙喂食越橘干。\n5. 好好享受你的新宠物锐爪雏龙吧！每天完成一个任务，就能获得一只坐骑！|r",
 		-- TODO: tw = "",
 	},
 });

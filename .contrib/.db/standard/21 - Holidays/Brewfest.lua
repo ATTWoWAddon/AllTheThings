@@ -14,7 +14,7 @@ local EVERY_HOUR_AT_THE_TOP_OF_THE_HOUR_DESCRIPTION = createLocalizationString({
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "每小时整点都会举行公开场景战役。\n\n要参加活动，首先完成三个必需的新手教程任务：\n1. 采集食材\n2. 酿酒大师的厨房\n3. 优雅上菜\n\n完成后，与活动组织者交谈以选择角色（采集、烹饪或上菜），并反复完成这些任务，在六分钟内填满共享进度条。\n\n六分钟结束后，发酵者凯格会来砸场。击败这名首领即可结束活动。",
+		cn = "每小时整点都会举行公开场景战役。\n\n要参加活动，首先完成三个必需的新手教程任务：\n1. 收集食材包\n2. 酒仙厨房\n3. 服务到位\n\n完成后，与活动组织者交谈以选择角色（采集、烹饪或上菜），并反复完成这些任务，在六分钟内填满共享进度条。\n\n六分钟结束后，发酵者凯格会来砸场。击败这名首领即可结束活动。",
 		-- TODO: tw = "",
 	},
 });
@@ -104,7 +104,7 @@ local MOUSE_OVER_COREN_SPECIAL_LOOT_FOR_A_MINI_DESCRIPTION = createLocalizationS
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "将鼠标悬停在“科林特殊战利品”上，即可查看如何大幅提高获得此物品几率的简要指南。",
+		cn = "将鼠标悬停在“科林特殊战利品”（Coren Special Loot Attempt (Daily Accountwide)）上，即可查看如何大幅提高获得此物品几率的简要指南。",
 		-- TODO: tw = "",
 	},
 });

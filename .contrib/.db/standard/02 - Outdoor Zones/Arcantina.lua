@@ -71,7 +71,7 @@ local LOCATED_TO_THE_LEFT_OF_THE_PATH_TOWARDS_DESCRIPTION = createLocalizationSt
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "位于通往无疤者奥马尔的道路左侧。",
+		cn = "位于通往无疤者奥摩尔的道路左侧。",
 		-- TODO: tw = "",
 	},
 });

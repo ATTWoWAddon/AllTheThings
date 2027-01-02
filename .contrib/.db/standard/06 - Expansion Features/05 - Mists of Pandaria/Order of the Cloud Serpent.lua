@@ -17,7 +17,7 @@ local GAIN_REPUTATION_WITH_THIS_FACTION_BY_TRAINING_A_DESCRIPTION = createLocali
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "通过训练云端祥龙幼龙来提升该阵营的声望，最终你将获得碧蓝云端祥龙、金色云端祥龙或翡翠云端祥龙坐骑之一。达到崇敬和崇拜后还会解锁更多奖励，包括玩具、更多坐骑以及珠宝加工图纸。\n\n任务链始于|cFFefc400野性难驯|r。\n\n",
+		cn = "通过训练云端翔龙幼龙来提升该阵营的声望，最终你将获得碧蓝云端翔龙、金色云端翔龙或翡翠云端翔龙坐骑之一。达到崇敬和崇拜后还会解锁更多奖励，包括玩具、更多坐骑以及珠宝加工图纸。\n\n任务链始于|cFFefc400局势失控|r。\n\n",
 		-- TODO: tw = "",
 	},
 });
@@ -35,7 +35,7 @@ local THE_FOLLOWING_PETS_REQUIRE_EXALTED_WITH_ORDER_OF_DESCRIPTION = createLocal
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "以下宠物需要云端祥龙骑士团崇拜，可在苗圃周围找到。",
+		cn = "以下宠物需要云端翔龙骑士团崇拜，可在苗圃周围找到。",
 		-- TODO: tw = "",
 	},
 });
@@ -179,7 +179,7 @@ local YOU_ARE_OFFERED_THIS_QUEST_AFTER_LOOTING_A_DESCRIPTION = createLocalizatio
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "如果你拾取了云端祥龙坐骑但尚未完成云端祥龙骑士团的前置引导任务，就会接到此任务。",
+		cn = "如果你拾取了云端翔龙坐骑但尚未完成云端翔龙骑士团的前置引导任务，就会接到此任务。",
 		-- TODO: tw = "",
 	},
 });
@@ -197,7 +197,7 @@ local THIS_IS_LEARNED_BY_COMPLETING_THE_RIDING_THE_DESCRIPTION = createLocalizat
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "在云端祥龙骑士团达到崇拜并完成翱翔天际任务链后即可学会。",
+		cn = "在云端翔龙骑士团达到崇拜并完成展翅高飞任务链后即可学会。",
 		-- TODO: tw = "",
 	},
 });
@@ -215,7 +215,7 @@ local COLLECT_THESE_UNTIL_EXALTED_FOR_TURN_IN_REPUTATION_DESCRIPTION = createLoc
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "在达到崇拜前收集这些物品，交给云端祥龙骑士团以换取声望。",
+		cn = "在达到崇拜前收集这些物品，交给云端翔龙骑士团以换取声望。",
 		-- TODO: tw = "",
 	},
 });
@@ -233,7 +233,7 @@ local PURCHASABLE_LEARNABLE_BY_ANY_CHARACTER_EXALTED_WITH_ORDER_DESCRIPTION = cr
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "任何与云端祥龙骑士团达到崇拜的角色均可购买/学习。",
+		cn = "任何与云端翔龙骑士团达到崇拜的角色均可购买/学习。",
 		-- TODO: tw = "",
 	},
 });

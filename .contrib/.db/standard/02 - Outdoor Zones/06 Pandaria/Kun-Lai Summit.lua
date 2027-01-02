@@ -481,7 +481,7 @@ local BEST_FARMED_BY_DOING_THE_BURLAP_GRIND_QUEST_DESCRIPTION = createLocalizati
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "通过完成“麻布苦差”任务刷取最佳。可能需要击杀数百只以上才会掉落。",
+		cn = "建议在进行“粗麻碾压者”任务期间刷取。可能需要击杀数百只猢狲才会掉落。",
 		-- TODO: tw = "",
 	},
 });

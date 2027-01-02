@@ -89,7 +89,7 @@ local YOU_WILL_ONLY_BE_ABLE_TO_OBTAIN_THE_DESCRIPTION = createLocalizationString
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "只有已经学会经典烹饪配方：安德麦蛤蜊浓汤，才能获得此配方。",
+		cn = "只有已学会经典烹饪食谱“安德麦蚌肉杂烩”，才能获得这张食谱。",
 		-- TODO: tw = "",
 	},
 });

@@ -17,7 +17,7 @@ local THE_BEST_PLACE_TO_GET_THIS_IS_IN_DESCRIPTION = createLocalizationString({
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "获得这个物品的最佳地点是“议会大厅”，那里全部六座神龛都位于同一个房间内。前往给出的坐标并进入建筑。左转后上楼。房间四周环绕着每位洛阿的神龛。",
+		cn = "完成这个成就的最佳地点是“议会大厅”，那里全部六座神龛都位于同一个房间内。前往给出的坐标并进入建筑。左转后上楼。房间四周环绕着每位洛阿的神龛。",
 		-- TODO: tw = "",
 	},
 });

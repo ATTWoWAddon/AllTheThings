@@ -71,7 +71,7 @@ local KILL_A_COLOSSAL_SKY_RAY_ON_TOP_OF_DESCRIPTION = createLocalizationString({
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "杀死一只位于海葵纳尔上方的|cFFFFD700巨型天空鳐|r来激活他。|cFFDD3333在开始风筝之前，请右键点击增益效果将其取消，确保所有随从都已解散。",
+		cn = "将一只|cFFFFD700巨型穹天鳐|r引到阿尼莫纳身边并击杀，以激活他。|cFFDD3333在开始风筝之前，请右键点击增益效果将其取消，确保所有随从都已解散。",
 		-- TODO: tw = "",
 	},
 });
@@ -161,7 +161,7 @@ local USE_A_PRISMATIC_CRYSTAL_TO_CHARM_A_MUCK_DESCRIPTION = createLocalizationSt
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "使用|cFFFFD700棱彩水晶|r魅惑一只|cFFFFD700泥沼蛞蝓|r，并把它带到海藻柳身边以激活他。",
+		cn = "使用|cFFFFD700幻灵晶体|r魅惑一只|cFFFFD700泥沼蛞蝓|r，并把它带到海藻柳身边以激活他。",
 		-- TODO: tw = "",
 	},
 });
@@ -359,7 +359,7 @@ local KILL_A_STAGHORN_REEFWALKER_ON_TOP_OF_URDUU_DESCRIPTION = createLocalizatio
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "杀死一只位于乌尔杜上方的|cFFFFD700鹿角礁行者|r来激活他。|cFFDD3333在开始风筝之前，请右键点击增益效果将其取消，确保所有随从都已解散。",
+		cn = "把一只|cFFFFD700鹿角堡礁行者|r引到乌尔杜身边并击杀，以激活他。|cFFDD3333在开始风筝之前，请右键点击增益效果将其取消，确保所有随从都已解散。",
 		-- TODO: tw = "",
 	},
 });

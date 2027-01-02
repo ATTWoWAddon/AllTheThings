@@ -107,7 +107,7 @@ local ONLY_AVAILABLE_WITH_THE_QUESTS_THE_LEGION_RETURNS_DESCRIPTION = createLoca
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "仅在拥有任务|cFFFFD700军团归来|r或|cFFFFD700做好准备|r时可接取。在回音群岛上永久可用。",
+		cn = "在杜隆塔尔，仅在进行任务|cFFFFD700军团归来|r或|cFFFFD700做好准备|r时能见到这名商人。回音群岛上的商人常驻。",
 		-- TODO: tw = "",
 	},
 });

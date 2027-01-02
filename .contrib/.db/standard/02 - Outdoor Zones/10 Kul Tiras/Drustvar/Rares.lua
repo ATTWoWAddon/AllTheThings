@@ -35,7 +35,7 @@ local KILLING_IDEJ_THE_WISE_WILL_CAUSE_TAPTAF_TO_DESCRIPTION = createLocalizatio
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "击杀智者伊杰后，会刷新塔普塔夫并给予你任务。",
+		cn = "击杀睿智的迪爵后，会刷新帕菲并给予你任务。",
 		-- TODO: tw = "",
 	},
 });

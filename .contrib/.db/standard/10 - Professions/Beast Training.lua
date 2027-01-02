@@ -13,7 +13,7 @@ local NO_KNOWN_SOURCES_CONTACT_CRIEVE_IF_YOU_FIND_DESCRIPTION = createLocalizati
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "没有已知来源，如果你发现了，请联系克里夫！",
+		cn = "没有已知来源，如果你发现了，请联系Crieve！",
 		-- TODO: tw = "",
 	},
 });
