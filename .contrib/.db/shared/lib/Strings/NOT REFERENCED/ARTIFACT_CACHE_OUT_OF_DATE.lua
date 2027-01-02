@@ -13,6 +13,6 @@ createLocalizationString({
 		pt = "O cache de Artefatos está desatualizado/impreciso e será recriado ao entrar com cada personagem!",	-- TODO: verify it.
 		ru = "Кэш Артефактов устарел и будет обновлен, когда перелогинитесь!",
 		cn = "考古缓存已过时/不准确，将在登录每个角色时重新缓存！",
-		tw = "考古學快取已過時/不準確，將在登錄每個角色時重新快取！",
+		tw = "神兵武器外觀快取已過時或不準確，登入各角色時會重新建立快取！",	-- TODO: verify it.
 	},
 })

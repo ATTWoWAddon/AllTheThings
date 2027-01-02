@@ -13,6 +13,6 @@ createLocalizationString({
 		pt = "Uma linha para cada Coisa, agrupadas em categorias.",	-- TODO: verify it.
 		ru = "Одна строка на каждую Штучку, сгруппированные по категориям.",	-- TODO: verify it.
 		cn = "每个事物一行，按类别分组。",	-- TODO: verify it.
-		tw = "每個事物一行，依分類分組。",	-- TODO: verify it.
+		tw = "每個項目各佔一列，依分類分組。",	-- TODO: verify it.
 	},
 })

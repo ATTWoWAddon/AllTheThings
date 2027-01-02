@@ -13,6 +13,6 @@ createLocalizationString({
 		pt = "Ctrl + clique direito para inverter a ordem",	-- TODO: verify it.
 		ru = "Ctrl + ПКМ, чтобы изменить порядок на обратный",	-- TODO: verify it.
 		cn = "Ctrl + 右键点击以反转顺序",	-- TODO: verify it.
-		tw = "Ctrl + 右鍵點擊以反轉順序",	-- TODO: verify it.
+		tw = "Ctrl + 右鍵點擊即可反轉排序順序",	-- TODO: verify it.
 	},
 })

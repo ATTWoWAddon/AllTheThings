@@ -13,6 +13,6 @@ createLocalizationString({
 		pt = "Próxima na cadeia",	-- TODO: verify it.
 		ru = "Далее в цепочке",	-- TODO: verify it.
 		cn = "任务链下一步",	-- TODO: verify it.
-		tw = "任務鏈下一步",	-- TODO: verify it.
+		tw = "任務鏈中的後續任務",	-- TODO: verify it.
 	},
 })

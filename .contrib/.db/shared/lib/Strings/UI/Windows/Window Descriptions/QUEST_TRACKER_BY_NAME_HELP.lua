@@ -13,6 +13,6 @@ createLocalizationString({
 		pt = "Ctrl + Shift + clique direito para listar as missões por nome",	-- TODO: verify it.
 		ru = "Ctrl + Shift + ПКМ — задания по названию",	-- TODO: verify it.
 		cn = "Ctrl + Shift + 右键点击：按名称列出任务",	-- TODO: verify it.
-		tw = "Ctrl + Shift + 右鍵點擊：依名稱列出任務",	-- TODO: verify it.
+		tw = "Ctrl + Shift + 右鍵點擊即可依名稱列出任務",	-- TODO: verify it.
 	},
 })

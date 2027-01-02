@@ -13,6 +13,6 @@ createLocalizationString({
 		pt = "Ctrl + Shift + clique direito para desativar esta Categoria Dinâmica",	-- TODO: verify it.
 		ru = "Ctrl + Shift + ПКМ, чтобы деактивировать эту Динамическую Категорию",	-- TODO: verify it.
 		cn = "Ctrl + Shift + 右键点击以停用此动态类别",	-- TODO: verify it.
-		tw = "Ctrl + Shift + 右鍵點擊以停用此動態類別",	-- TODO: verify it.
+		tw = "Ctrl + Shift + 右鍵點擊即可停用此動態類別",	-- TODO: verify it.
 	},
 })

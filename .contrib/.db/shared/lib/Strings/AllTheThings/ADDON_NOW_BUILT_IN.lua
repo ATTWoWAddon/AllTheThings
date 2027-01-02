@@ -13,6 +13,6 @@ createLocalizationString({
 		pt = "%s agora está integrado ao ATT. Você pode desativá-lo ou desinstalá-lo.",	-- TODO: verify it.
 		ru = "%s теперь встроен в ATT. Его можно отключить или удалить.",	-- TODO: verify it.
 		cn = "%s 现已内置于 ATT 中。你可以禁用或卸载它。",	-- TODO: verify it.
-		tw = "%s 現已內建於 ATT 中。你可以停用或移除它。",	-- TODO: verify it.
+		tw = "%s 現已內建於 ATT。你可以停用或解除安裝它。",	-- TODO: verify it.
 	},
 })

@@ -260,6 +260,7 @@ maproot(EASTERN_KINGDOMS, WESTERN_PLAGUELANDS, {
 				icon = 131038,
 				text = {
 					en = "Bless the Fallen",
+					tw = "為死者祝福",	-- TODO: verify it.
 				},
 			}), {
 				questID = 83756,	-- Bless the Fallen HQT
@@ -281,6 +282,7 @@ maproot(EASTERN_KINGDOMS, WESTERN_PLAGUELANDS, {
 				icon = 131038,
 				text = {
 					en = "Burn the Fallen Knight",
+					tw = "火化死去的騎士",
 				},
 			}), {
 				qg = 227519,	-- Fallen Knight

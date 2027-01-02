@@ -13,6 +13,6 @@ createLocalizationString({
 		pt = "O jogo não lista as missões sob um cabeçalho recolhido no registro de missões. Expanda-o lá para vê-las aqui.",	-- TODO: verify it.
 		ru = "Игра не передаёт задания под заголовком, свёрнутым в журнале заданий. Разверните его там, чтобы увидеть их здесь.",	-- TODO: verify it.
 		cn = "游戏不会列出任务日志中已折叠标题下的任务。在任务日志中展开它即可在此处看到。",	-- TODO: verify it.
-		tw = "遊戲不會列出任務日誌中已摺疊標題下的任務。在任務日誌中展開它即可在此處看到。",	-- TODO: verify it.
+		tw = [[~"請在" .. QUEST_LOG .. "中展開此分類，這裡才會顯示其中的任務。"]],	-- TODO: verify it.
 	},
 })

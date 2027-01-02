@@ -4,5 +4,6 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Loading the vendor prices of %d items first...",
+		tw = "正在載入 %d 件物品的商人收購價……",	-- TODO: verify it.
 	},
 })

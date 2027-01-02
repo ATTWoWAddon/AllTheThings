@@ -4,5 +4,6 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = [[~"Bound on %s |T" .. _.asset("known_circle_yellow") .. ":0|t"]],
+		tw = [[~"已綁定至 %s |T" .. _.asset("known_circle_yellow") .. ":0|t"]],	-- TODO: verify it.
 	},
 })

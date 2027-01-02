@@ -1116,7 +1116,7 @@ root(ROOTS.SeasonOfDiscovery, applyclassicphase(SOD_PHASE_ONE, {
 			-- TODO: pt = "",
 			-- TODO: ru = "",
 			cn = "该事件围绕遍布艾泽拉斯的传送门展开，通常会出现一个翡翠巨龙世界首领。这些新事件以 PvE 为核心，要求玩家在传送门周围及其内部完成任务。\n\n该事件旨在提供终局内容与变化，带来新阵营翡翠守望者以及新物品和套装，同时也补充升级体验。玩家最早在25级就可以开始进行梦魇进犯，以获取经验和声望。\n\n梦魇进犯也设计为组队进行，任务最多可分享给另外4名玩家。部分任务还会要求击杀首领类敌人，或要求你使用采集专业。这并不意味着你不能单人完成，只是效率很可能不高。",
-			tw = "此事件以遍布艾澤拉斯的傳送門為核心，傳送門通常會出現 Emerald Dragon World Boss。這些新事件著重 PvE，要求玩家在傳送門周圍或內部完成任務。\n\n事件旨在提供滿等玩法與更多變化，包括新陣營 Emerald Wardens、新物品與套裝，也豐富升級過程。角色最早從 25 級起即可參加 Nightmare Incursions，取得經驗值與聲望。\n\nNightmare Incursions 也以組隊玩法為設計方向，每項任務最多可分享給另外 4 名玩家。有些任務要求擊敗首領級敵人或運用採集專業技能。這不代表無法單人完成，只是效率可能較低。",	-- TODO: verify it.
+			tw = "夢魘入侵在探索賽季第3階段推出時，玩家可以在艾澤拉斯各地的傳送門周圍和門內進行 PvE 任務。這些傳送門通常有翡翠龍世界首領出沒。\n\n玩家從 25 級起就能參加，獲得經驗值和翡翠守望者的聲望。滿等玩家也能取得新的裝備和套裝。\n\n部分任務可分享給最多 4 名隊友。有些任務需要擊敗首領，有些則需要採集專業技能。你也可以單獨參加，但組隊通常更有效率。",
 		},
 	}), {
 		groups = {
@@ -3450,7 +3450,7 @@ root(ROOTS.SeasonOfDiscovery, applyclassicphase(SOD_PHASE_ONE, {
 					-- TODO: pt = "",
 					-- TODO: ru = "",
 					cn = "启迪等级一",
-					tw = "Inspiration Rank One",	-- TODO: verify it.
+					tw = "啟迪（等級 1）",	-- TODO: verify it.
 				},
 				description = {
 					en = "After receiving your squire, summon him forth using the Relic and then level him up by getting into combat and keeping him alive.",
@@ -3496,7 +3496,7 @@ root(ROOTS.SeasonOfDiscovery, applyclassicphase(SOD_PHASE_ONE, {
 					-- TODO: pt = "",
 					-- TODO: ru = "",
 					cn = "启迪等级二",
-					tw = "Inspiration Rank Two",	-- TODO: verify it.
+					tw = "啟迪（等級 2）",	-- TODO: verify it.
 				},
 			}), {
 				providers = {

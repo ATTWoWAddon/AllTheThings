@@ -13,6 +13,6 @@ createLocalizationString({
 		pt = "Ctrl + clique direito para listar primeiro as menos concluídas",	-- TODO: verify it.
 		ru = "Ctrl + ПКМ — сначала наименее завершённые",	-- TODO: verify it.
 		cn = "Ctrl + 右键点击：完成度最低的排在最前",	-- TODO: verify it.
-		tw = "Ctrl + 右鍵點擊：完成度最低的排在最前",	-- TODO: verify it.
+		tw = "Ctrl + 右鍵點擊即可優先列出完成度最低的副本",	-- TODO: verify it.
 	},
 })

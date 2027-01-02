@@ -31,7 +31,7 @@ local PHASE_CONDUITS = createHeader({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "相位导管是用于进入、退出和在无拘之域（相位潜行）中瞬间移动的传送器。除了两个位置（在征服者之痕）外，所有位置都相互连接。",
-		tw = "Phase Conduits 是用來進出 Untethered Space，以及在其中各處瞬間移動的傳送裝置（Phase Diving）。除了 Vanquisher's Wake 的兩個地點外，其餘地點彼此相連。",	-- TODO: verify it.
+		tw = "相位深潛時，你可以使用相位導體進出離繫空間，或在導體之間傳送，但無法傳送至鎮壓者之地。",	-- TODO: verify it.
 	},
 });
 

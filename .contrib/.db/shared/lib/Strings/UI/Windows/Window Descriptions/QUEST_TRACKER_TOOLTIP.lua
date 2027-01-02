@@ -13,6 +13,6 @@ createLocalizationString({
 		pt = "As missões do seu registro, com seus objetivos e todas as recompensas. Acompanha seu registro de missões conforme você aceita, abandona e entrega missões.",	-- TODO: verify it.
 		ru = "Задания из вашего журнала с их целями и всеми наградами. Обновляется вместе с журналом, когда вы берёте, отменяете и сдаёте задания.",	-- TODO: verify it.
 		cn = "任务日志中的任务，包括其目标和所有奖励。会随你接受、放弃和交付任务同步更新。",	-- TODO: verify it.
-		tw = "任務日誌中的任務，包括其目標與所有獎勵。會隨你接受、放棄和交付任務同步更新。",	-- TODO: verify it.
+		tw = [[~QUEST_LOG .. "中的任務，以及它們的目標和所有獎勵。當你接受、放棄或交回任務時，這份清單會跟隨" .. QUEST_LOG .. "更新。"]],	-- TODO: verify it.
 	},
 })

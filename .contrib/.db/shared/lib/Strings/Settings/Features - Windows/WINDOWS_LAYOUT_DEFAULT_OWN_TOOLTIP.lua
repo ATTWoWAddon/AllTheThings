@@ -13,6 +13,6 @@ createLocalizationString({
 		pt = "Mostra o que a própria janela lista, por categorias ou plana, como foi deixada.",	-- TODO: verify it.
 		ru = "Показывает то, что содержит само окно, по категориям или плоским списком, как было оставлено.",	-- TODO: verify it.
 		cn = "显示窗口自身列出的内容，保持上次设置的分类或平铺方式。",	-- TODO: verify it.
-		tw = "顯示視窗本身列出的內容，維持上次設定的分組或不分組。",	-- TODO: verify it.
+		tw = "顯示此視窗原有的內容，並沿用上次的分類或平鋪檢視。",	-- TODO: verify it.
 	},
 })

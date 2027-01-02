@@ -13,6 +13,6 @@ createLocalizationString({
 		pt = "Ctrl + Shift + clique direito para listar primeiro as missões mais perto de serem concluídas",	-- TODO: verify it.
 		ru = "Ctrl + Shift + ПКМ — сначала почти выполненные задания",	-- TODO: verify it.
 		cn = "Ctrl + Shift + 右键点击：最接近完成的任务排在最前",	-- TODO: verify it.
-		tw = "Ctrl + Shift + 右鍵點擊：最接近完成的任務排在最前",	-- TODO: verify it.
+		tw = "Ctrl + Shift + 右鍵點擊即可在各分類中依完成度由高到低排列任務",	-- TODO: verify it.
 	},
 })

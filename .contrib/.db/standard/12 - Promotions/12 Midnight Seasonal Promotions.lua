@@ -101,6 +101,7 @@ local DUNGEONS_AND_DRAGONS = createHeader({
 	},
 	description = {
 		en = "Special ingame items available alongside purchase of the D&D: World of Warcraft Ultimate or Collector Edition bundles.",
+		tw = "符合資格的《D&D: World of Warcraft》預購方案附有兌換碼，可用來兌換下列遊戲內物品。",	-- TODO: verify it.
 	},
 });
 
